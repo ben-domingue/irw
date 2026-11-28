@@ -95,3 +95,7 @@ keuleers_2012_blp,curated:lexical_decision #1428,"visual lexical decision, Briti
 brysbaert_2016_dlp2,curated:lexical_decision #1428,"visual lexical decision, Dutch (DLP2); item = string shown"
 brysbaert_2019_dcp,curated:lexical_decision #1428,"online visual lexical decision, Dutch (Dutch Crowdsourcing Project); item = string shown"
 mandera_2020_ecp,curated:lexical_decision #1428,"online visual lexical decision, English (English Crowdsourcing Project); item = string shown"
+adelman_2014_fpp,curated:lexical_decision #1428,"masked-primed visual lexical decision, English (Form Priming Project; 28 prime types); item = target string"
+adelman_2014_fpp_spelling,curated:lexical_decision #1428,"spelling decision (correct spelling vs misspelling), English (Form Priming Project); item = source code"
+stein_2024_help_ld,curated:lexical_decision #1428,"visual lexical decision, Hebrew (HeLP); item = string shown"
+stein_2024_help_naming,curated:lexical_decision #1428,"word naming, Hebrew (HeLP); item = word shown"
