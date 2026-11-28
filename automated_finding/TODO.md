@@ -9,6 +9,8 @@ The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (
 - [ ] Ben: ~80 code-named tables -- source hunt before upload, or upload as is? Rasyidin (121/230 straightline) keep?
 - [ ] Upload the 308 response tables (1,277,542 responses) to shard 11 once those are settled.
 - [ ] 8 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (SODDQ 24501126 is the best of them).
+- [ ] Covariate labels: park_2025_kr_auto_satisfaction and rodriguez_2020_school_engagement HARVESTED 2026-11-28; after
+  publication and the next weekly pipeline run, `build.py`, `audit_gaps.py --write`, PR.
 - [ ] Item text later, cheap: phillips_2023, mola_2025, park_2025, madhyamapurush_2026, lainidi_2026,
   rajandran_2024, prihandoko_2026, sarmiento_2025; liu_2024_nev held (adapted battery).
 - [ ] Code-named, no source found: hindarwati_2026 x11, karmawan_2026_dl, zegarrajara_2026_ux1-3 (2026-11-27 batch).
