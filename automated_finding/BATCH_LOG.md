@@ -28354,3 +28354,92 @@ it is registered in this PR (`metadata/redivis_config.R`, `red_up/targets.py`, `
 #3453), so it is now the default for new response data. An earlier plan to pack 319 of the 402 into shards 1-8 at
 990 each (83 left over) was dropped in its favour. Until this PR merges, the installed `red_up` reads the main
 checkout's registry and does not know shard 10 -- run `python3 -m red_up` from this branch. Ben publishes.
+
+## 2026-11-27 — repos sweep (mode 3): 15 new topics x 9 languages, 79 tables, 120,611 responses from 15 deposits; 17 item text tables
+
+Ben, in-session: "can you do a search? let's get some new data!", then "go ahead and build the good ones". Advice asked
+of the two other live sessions first (automated-finding-43: fabrication screens from #3768 -- timestamp span / N,
+raw-vs-processed marginals, round counts, whole-row duplicate submissions; avoid shard 2; irw-e8: nothing in
+flight). Reserved-source guard: `selftest` ok, all 24 good-row URLs/DOIs `check-stdin` clear. Worktree
+`~/irw-wt/sweep-1127`, branch `ben-domingue/repos-sweep-2026-11-27`. Then Ben: "push the uploads. add dictionary,
+tags, codebooks, etc. also please get itemtext where available".
+
+**Terms** (135; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously
+logged): affective commitment, cashless payment, customer satisfaction, cyberloafing, destination loyalty, digital
+transformation, e-government, employee voice, fintech adoption, flipped classroom, gamification, metacognitive
+awareness, mobile banking, nursing competence, safety culture. **Outage:** DNS failed from query 82 ("flipped
+classroom") to the end, so 54 queries reached no source; all 54 were re-run (`runs/candidates_2026-11-27_supp.csv`)
+with every source answering. Merged: 613 + 570 new = **1,182 candidates**; after the seen ledger, **796 triaged** in
+two runs with `--retriage` (no `--backlog`): run 1 (387) 179 no_usable_file, 91 human_assistance, 63 download_failed,
+22 not_item_response, 11 good, 11 pii_suspected, 7 below_min_n, 3 file_too_large; run 2 (409) 192 no_usable_file,
+101 human_assistance, 57 download_failed, 25 below_min_n, 13 good, 10 not_item_response, 9 pii_suspected, 2
+license_restricted. Step 2b: 96 recoverable_format, 37 human_review (archived to
+`human_review/human_review_zenodo_2026-11-28.csv` and `_figshare_2026-11-28.csv`), 36 worth_retrying, 12
+not_item_response, 11 aggregate_continuous; 1 conjoint routed to `data/conjoint/candidates.csv`; refined flags
+recorded in `repo_triage_seen_keys.csv`.
+
+Leads: `leads/repos_leads_2026-11-27.csv`, 187 rows -- 15 shipped, 6 rejected_content, 3 skipped_pii, 163 unworked
+(the 143 recoverable/worth_retrying/aggregate rows and 20 pii_suspected rows; only the 24 good rows were worked).
+
+**Shipped** (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` clean; every
+script balances its source columns and pins its whole-row duplicate count): hamali_2025 x3, liu_2024_nev x4 (Dataverse
+CC0; paper's Table 1 names eight dimensions but no item table, so the four-table split is IRW's reading of the
+wording), kalenyuk_2026 x6 (110 Ukrainian universities, id = institution), hindarwati_2026 x11 (codes only; a
+different deposit from hindarwati_2025), marsintauli_2025 x8 (UTAUT), chen_2026 x4 (7-point), lianto_2026 x4,
+charnila_2026 x7, karmawan_2026 x4, sasmoko_2025 x2, carrillolabella_2026 x4 (pre/post `wave`; block membership
+asserted from the depositor's block means), zegarrajara_2026 x5, zhou_2026 x6, nguyen_2021_mbank x9 (Codebook sheet
+labels every covariate; two repeat submissions dropped), moreira_2021_mobile_banking x2 (Portuguese stems as
+headers; item = position within block, asserted on the first/last stems). Generator-built scripts share one
+self-contained template; each header states every source column's fate.
+
+**Fabrication screens** (new this batch, from #3768): every script asserts its whole-row duplicate count, and each
+nonzero count was examined. Rejected on them: zenodo 15475375 (58 duplicate pairs of varied 29-item rows, every pair
+exactly 175 rows apart -- a pasted block), figshare 33113048 (40 exact copies of 53-column rows incl. demographics,
+one pattern five times, concentrated in rows 540-627), zenodo 21150718 (identical varied rows in consecutive runs
+115-117, 121-123, 125-126, no timestamps). Kept with the count pinned: duplicates that are straightliners or
+near-straight rows in the modal demographic cell, scattered through the file (hamali 47, sasmoko 72 of which 70
+straightliners, marsintauli 11, karmawan 10, charnila 3, lianto 3, carrillolabella 2). Timestamp span / N was
+unremarkable wherever a timestamp existed (median gaps 1.7 min to 74 min).
+
+**Skipped:** names -- zenodo 15784103, 20746734, 17688974 (`Nama` columns). Content -- zenodo 15619670 (seven items
+only 4-5, a text cell, 7s on a 1-5 scale), Mendeley bzcrpt47zz (HSOPSC pre-scored to 0/1), Mendeley b2cx644vhx (the
+same file as jxggw8v8zc). Dropped columns under the geographic rule: Hamali region, Liu city, Kalenyuk
+region/oblast/city/institution name, Zegarra Zona, Zhou Region, Moreira city; Liu company names dropped too.
+
+**Item text:** 17 tables shipped, 4 held, by `itemtext_verification/make_itemtext_repos_2026-11-27.py` after the
+response tables were final. kalenyuk_2026 x6 (Ukrainian stems, prompts and 1/5 anchors from the Google Forms headers;
+English is IRW's translation), nguyen_2021_mbank x9 (English stems + anchors from the workbook's Codebook sheet, each
+stem asserted in the deposited questionnaire docx; the deposit has no Vietnamese version), moreira_2021_mobile_banking
+x2 (Portuguese stems as column headers, prompts and anchors from the section-header columns; English is IRW's).
+All `data_labels` + `study_materials`, NOT_NEEDED rows in `itemtext/mapping_verification.csv`; gates
+(`normalize_nulls.R`, `validate_items.R --resp-csv`, `audit_batch.R --resp-dir`, `irw-validate`) all PASS, no
+anomalies. Rights: stems searched verbatim (two per deposit, no hits), new register rows KALENYUK-SMARTUNI,
+NGUYEN-2021-MBANK, MOREIRA-2021-MBANK (ship, study-authored under the deposit's CC BY). **Held:** liu_2024_nev x4 --
+the paper says every item is "from mature academic scales, with corrections" (Hess, Vial, Hu, Qian et al. and
+others), so it falls under the adapted-battery precedent (register row Liu-2024-NEV-adapted-battery, hold); the
+built `__items.csv` sit in `data/itemtext/` (local store). Every other table's provenance row says where its text is
+(codes only in the deposit). Owed: itemtext_issues.qmd entries for kalenyuk_2026 x6 and moreira_2021 x2 (IRW
+translation; the public_note text is in each provenance row).
+
+**Covariate labels:** no .sav/.dta scripts this batch, so no harvest owed.
+
+Staged: 79 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 79 tags/tags_auto.csv rows, 79
+itemtext_provenance rows, 135 search_terms_log rows.
+
+**Uploaded 2026-11-28** by Claude (Ben's go-ahead in-session): 79 response tables to the item_response_warehouse_11
+draft (43 -> 122 tables), 79/79 row-count verified by `red_up`; then 17 item text tables to the irw_text_4 draft (213
+-> 230), 17/17 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
+
+**Renamed 2026-11-28 (draft only, before publication):** Ben asked for the code-named tables to be resolved from
+their sources. Charnila's paper (doi:10.18488/29.v13i1.4782; measurement table) names DFI "Digital financial
+inclusion" and CU "Continuous usage": charnila_2026_dfi -> _digital_fin_inclusion, _continued_use ->
+_continuous_usage, paper DOI added to the dictionary rows. Zhou's figshare description expands IMC, ALA, GME, VR/AR,
+SLF and names the outcome "m-learning in Chinese cultural education" (MCCE): zhou_2026_imc/_ala/_gme/_vrar/_slf/_mcce
+-> _interactive_multimedia/_adaptive_learning/_gamification/_vr_ar/_social_learning/_cultural_education. Lianto's
+figshare subject tags name "voice behaviour" and "employee engagement": lianto_2026_vb/_ee -> _voice_behaviour /
+_employee_engagement. The 10 new names were uploaded to the item_response_warehouse_11 draft (10/10 row-count
+verified) and the 10 old names deleted from it (none was ever released; draft back at 122). No source found for
+hindarwati_2026 x11 (Zenodo record is a title only; a Binus Online conference, 4-5 Aug 2026), karmawan_2026_dl (no
+description, no paper) or zegarrajara_2026_ux1-3 (the record names "user experience" but not its three
+dimensions); those keep the deposit's codes.
+

@@ -1,5 +1,20 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-11-27 (mode 3, 15 new topics x 9 languages) — 79 tables + 17 item text tables uploaded
+
+Full write-up in `BATCH_LOG.md` (2026-11-27). Branch `ben-domingue/repos-sweep-2026-11-27`.
+
+- [x] **UPLOADED 2026-11-28 by Claude (Ben's go-ahead in-session):** 79 response tables to the
+  item_response_warehouse_11 draft (79/79 row-count verified) and 17 item text tables to the irw_text_4 draft
+  (17/17 verified). The 4 held liu_2024_nev `__items.csv` stay in data/itemtext/.
+- [ ] Ben publishes item_response_warehouse_11, then irw_text_4; then merge the PR.
+- [ ] Ben: liu_2024_nev_* splits 36 items into four tables by reading the wording (the paper names eight dimensions
+  but gives no item table) -- ship as is? Still code-named (no source found): hindarwati_2026_* x11,
+  karmawan_2026_dl, zegarrajara_2026_ux1-3. Charnila, Zhou and Lianto codes resolved and renamed 2026-11-28.
+- [x] Issues-page entries for kalenyuk_2026 x6 and moreira_2021 x2: datapages/irw#469 (merge once irw_text_4 is published).
+- [ ] 163 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (96 recoverable_format, 36 worth_retrying, 11
+  aggregate_continuous, 20 pii_suspected).
+
 ## Reverse-keyed items restored 2026-11-27 (branch data/restore-reverse-keyed)
 
 Full write-up in `BATCH_LOG.md` (2026-11-27b). Outputs in `automated_finding/irw_output/`.
