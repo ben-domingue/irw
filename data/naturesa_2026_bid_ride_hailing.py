@@ -5,9 +5,10 @@
 #   Datasets [Data set]. Zenodo.
 # License: CC BY 4.0 (Zenodo record metadata)
 # Data: "Variable Dataset_clean.csv" (semicolon-separated), 365 ride-hailing customers, six coded blocks, all 1-5. The
-#   record's title names satisfaction and trust; SQ / SYQ read as service and system quality.
-# Tables, item = the deposit's code: _service_quality (SQ1-5), _system_quality (SYQ1-5), _trust (TR1-3),
-#   _satisfaction (CS1-3); _bp (BP1-5) and _cy (CY1-3) are not expanded and keep the codes.
+#   record's title names satisfaction and trust and its keywords "bid price, ride-hailing, customer satisfaction,
+#   trust"; SQ / SYQ read as service and system quality.
+# Tables, item = the deposit's code: _bid_price (BP1-5, the record keyword), _service_quality (SQ1-5),
+#   _system_quality (SYQ1-5), _trust (TR1-3), _satisfaction (CS1-3); _cy (CY1-3) is not expanded and keeps its code.
 # Covariates: none in the file.
 # Screens: no timestamp. 76 rows repeat another: all rows involved are straightliners (69 answer 5 to every item),
 #   kept; pinned below.
@@ -34,14 +35,14 @@ ID_COL = None
 WAVE_COL = None
 COVS = {}
 COV_MAPS = {}
-BLOCKS = {'naturesa_2026_bp': ['BP1', 'BP2', 'BP3', 'BP4', 'BP5'],
+BLOCKS = {'naturesa_2026_bid_price': ['BP1', 'BP2', 'BP3', 'BP4', 'BP5'],
  'naturesa_2026_service_quality': ['SQ1', 'SQ2', 'SQ3', 'SQ4', 'SQ5'],
  'naturesa_2026_system_quality': ['SYQ1', 'SYQ2', 'SYQ3', 'SYQ4', 'SYQ5'],
  'naturesa_2026_trust': ['TR1', 'TR2', 'TR3'],
  'naturesa_2026_satisfaction': ['CS1', 'CS2', 'CS3'],
  'naturesa_2026_cy': ['CY1', 'CY2', 'CY3']}
 # (lo, hi) response range per table
-RANGES = {'naturesa_2026_bp': (1, 5),
+RANGES = {'naturesa_2026_bid_price': (1, 5),
  'naturesa_2026_service_quality': (1, 5),
  'naturesa_2026_system_quality': (1, 5),
  'naturesa_2026_trust': (1, 5),

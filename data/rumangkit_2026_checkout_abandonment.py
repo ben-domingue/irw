@@ -6,7 +6,8 @@
 # License: CC BY 4.0 (Zenodo record metadata)
 # Data: "Optimizing E-Commerce 150.csv": 150 Indonesian e-commerce users, five four-item blocks, 1-5 as observed. The
 #   record names payment system trust, checkout abandonment, perceived ease of use and perceived security, which match
-#   TRUST, CA, PEOU and PS; PMV is not expanded and keeps its code.
+#   TRUST, CA, PEOU and PS. Paper: Rumangkit et al., IEEE ICISS 2026, doi:10.1109/ICISS71466.2026.11715150, whose
+#   abstract names "payment method diversity" ("the variety of payment method had no effect"): PMV.
 # Tables, item = the deposit's code.
 # Covariates: none in the file.
 # Screens: no timestamp; 1 row repeats another; pinned below.
@@ -33,13 +34,13 @@ ID_COL = None
 WAVE_COL = None
 COVS = {}
 COV_MAPS = {}
-BLOCKS = {'rumangkit_2026_pmv': ['PMV1', 'PMV2', 'PMV3', 'PMV4'],
+BLOCKS = {'rumangkit_2026_payment_method_variety': ['PMV1', 'PMV2', 'PMV3', 'PMV4'],
  'rumangkit_2026_perceived_ease_of_use': ['PEOU1', 'PEOU2', 'PEOU3', 'PEOU4'],
  'rumangkit_2026_perceived_security': ['PS1', 'PS2', 'PS3', 'PS4'],
  'rumangkit_2026_payment_trust': ['TRUST1', 'TRUST2', 'TRUST3', 'TRUST4'],
  'rumangkit_2026_checkout_abandonment': ['CA1', 'CA2', 'CA3', 'CA4']}
 # (lo, hi) response range per table
-RANGES = {'rumangkit_2026_pmv': (1, 5),
+RANGES = {'rumangkit_2026_payment_method_variety': (1, 5),
  'rumangkit_2026_perceived_ease_of_use': (1, 5),
  'rumangkit_2026_perceived_security': (1, 5),
  'rumangkit_2026_payment_trust': (1, 5),

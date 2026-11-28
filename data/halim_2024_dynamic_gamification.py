@@ -8,11 +8,14 @@
 # License: CC BY 4.0 (both Zenodo records)
 # Data: the same 400 Indonesian students in both deposits: their 30 shared columns (GA, MO, LE, SA) agree on every
 #   row in the deposited order (asserted below), so the two files are one sample and are joined by row. 13953035 adds
-#   GE, GD, GM and KN; 13909805 adds AP, RE and CO. All 1-5. Neither record expands the codes beyond its title.
-# Tables, item = the deposit's code: _motivation (MO1-8), _learning_engagement (LE1-8), _satisfaction (SA1-7),
-#   _knowledge (KN1-5), _academic_performance (AP1-6), named from the records' titles and abstract (motivation,
-#   engagement, satisfaction, knowledge, academic performance); _ga, _ge, _gd, _gm (four gamification blocks) and _re,
-#   _co are not expanded and keep the codes.
+#   GE, GD, GM and KN; 13909805 adds AP, RE and CO. All 1-5. Each record's description lists its constructs in the
+#   order of the file's column blocks: 13953035 "gamification, game elements, dynamics, mechanics, motivation, learning
+#   engagement, learning satisfaction, and knowledge" (GA, GE, GD, GM, MO, LE, SA, KN); 13909805 "motivation, learning
+#   engagement, academic achievement, relevance, confidence, and satisfaction" (blocks MO, LE, SA, AP, RE, CO). Papers:
+#   IEEE ICIMCIS 2024, doi:10.1109/ICIMCIS63449.2024.10956346; IEEE CENIM 2024, doi:10.1109/CENIM64038.2024.10882727.
+# Tables, item = the deposit's code, names by that order: _gamification (GA), _game_elements (GE), _game_dynamics
+#   (GD), _game_mechanics (GM), _motivation (MO), _learning_engagement (LE), _satisfaction (SA), _knowledge (KN),
+#   _academic_performance (AP), _relevance (RE), _confidence (CO).
 # Covariates: none in the files.
 # Screens: no timestamp; 30 rows of the joined file repeat another row, all straightliners or all-5s-but-one, scattered;
 #   pinned below.
@@ -39,29 +42,29 @@ ID_COL = None
 WAVE_COL = None
 COVS = {}
 COV_MAPS = {}
-BLOCKS = {'halim_2024_ga': ['GA1', 'GA2', 'GA3', 'GA4', 'GA5', 'GA6', 'GA7'],
- 'halim_2024_ge': ['GE1', 'GE2', 'GE3', 'GE4', 'GE5', 'GE6'],
- 'halim_2024_gd': ['GD1', 'GD2', 'GD3', 'GD4', 'GD5', 'GD6', 'GD7'],
- 'halim_2024_gm': ['GM1', 'GM2', 'GM3', 'GM4', 'GM5', 'GM6', 'GM7'],
+BLOCKS = {'halim_2024_gamification': ['GA1', 'GA2', 'GA3', 'GA4', 'GA5', 'GA6', 'GA7'],
+ 'halim_2024_game_elements': ['GE1', 'GE2', 'GE3', 'GE4', 'GE5', 'GE6'],
+ 'halim_2024_game_dynamics': ['GD1', 'GD2', 'GD3', 'GD4', 'GD5', 'GD6', 'GD7'],
+ 'halim_2024_game_mechanics': ['GM1', 'GM2', 'GM3', 'GM4', 'GM5', 'GM6', 'GM7'],
  'halim_2024_motivation': ['MO1', 'MO2', 'MO3', 'MO4', 'MO5', 'MO6', 'MO7', 'MO8'],
  'halim_2024_learning_engagement': ['LE1', 'LE2', 'LE3', 'LE4', 'LE5', 'LE6', 'LE7', 'LE8'],
  'halim_2024_satisfaction': ['SA1', 'SA2', 'SA3', 'SA4', 'SA5', 'SA6', 'SA7'],
  'halim_2024_knowledge': ['KN1', 'KN2', 'KN3', 'KN4', 'KN5'],
  'halim_2024_academic_performance': ['AP1', 'AP2', 'AP3', 'AP4', 'AP5', 'AP6'],
- 'halim_2024_re': ['RE1', 'RE2', 'RE3', 'RE4', 'RE5', 'RE6'],
- 'halim_2024_co': ['CO1', 'CO2', 'CO3', 'CO4', 'CO5', 'CO6', 'CO7']}
+ 'halim_2024_relevance': ['RE1', 'RE2', 'RE3', 'RE4', 'RE5', 'RE6'],
+ 'halim_2024_confidence': ['CO1', 'CO2', 'CO3', 'CO4', 'CO5', 'CO6', 'CO7']}
 # (lo, hi) response range per table
-RANGES = {'halim_2024_ga': (1, 5),
- 'halim_2024_ge': (1, 5),
- 'halim_2024_gd': (1, 5),
- 'halim_2024_gm': (1, 5),
+RANGES = {'halim_2024_gamification': (1, 5),
+ 'halim_2024_game_elements': (1, 5),
+ 'halim_2024_game_dynamics': (1, 5),
+ 'halim_2024_game_mechanics': (1, 5),
  'halim_2024_motivation': (1, 5),
  'halim_2024_learning_engagement': (1, 5),
  'halim_2024_satisfaction': (1, 5),
  'halim_2024_knowledge': (1, 5),
  'halim_2024_academic_performance': (1, 5),
- 'halim_2024_re': (1, 5),
- 'halim_2024_co': (1, 5)}
+ 'halim_2024_relevance': (1, 5),
+ 'halim_2024_confidence': (1, 5)}
 # source columns deliberately not shipped, with the reason
 NOT_CARRIED = {}
 

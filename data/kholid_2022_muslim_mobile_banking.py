@@ -5,9 +5,12 @@
 #   [Data set]. Mendeley Data.
 # License: CC BY 4.0 (Mendeley Data record)
 # Data: COGENT_ADOPTION M_BANKING_PLS.xlsx, Sheet1: 219 Indonesian Muslim bank customers, twelve blocks (RA, COM, COMX,
-#   TR, OB, SAT, CUA, PR, RE, AT, INT, AU), all 1-5. The record's one-line description does not expand the codes, so
-#   every table keeps its code (kholid_2022_mbank_<code>); several look like diffusion-of-innovation attributes, but
-#   that is a reading, not a statement in the deposit.
+#   TR, OB, SAT, CUA, PR, RE, AT, INT, AU), all 1-5. Paper: Sudarsono H, Kholid MN, Trisanty A, Maisaroh M (2022),
+#   Cogent Business & Management 9:2154102, doi:10.1080/23311975.2022.2154102. Its Table 2 prints each construct with
+#   its item codes: Relative advantage (RA), Compatibility (COM), Complexity (COMX), Trialability (TR), Observability
+#   (OB), Perceived risk (PR), Religiosity (RE), Intention (INT); its abstract names customer awareness, which the paper
+#   codes AW and the deposit CUA. The paper reports RA1-4 where the deposit has RA1-6. SAT, AT and AU are not in the
+#   paper's model and keep their codes (kholid_2022_mbank_sat, _at, _au).
 # Covariates: none in the file.
 # Screens: no timestamp; 9 rows repeat another's answers (straightliners and two near-all-5 rows); pinned below.
 # PII: none.
@@ -33,30 +36,30 @@ ID_COL = None
 WAVE_COL = None
 COVS = {}
 COV_MAPS = {}
-BLOCKS = {'kholid_2022_mbank_ra': ['RA1', 'RA2', 'RA3', 'RA4', 'RA5', 'RA6'],
- 'kholid_2022_mbank_com': ['COM1', 'COM2', 'COM3', 'COM4', 'COM5'],
- 'kholid_2022_mbank_comx': ['COMX1', 'COMX2', 'COMX3', 'COMX4', 'COMX5'],
- 'kholid_2022_mbank_tr': ['TR1', 'TR2', 'TR3', 'TR4', 'TR5'],
- 'kholid_2022_mbank_ob': ['OB1', 'OB2', 'OB3', 'OB4', 'OB5'],
+BLOCKS = {'kholid_2022_mbank_relative_advantage': ['RA1', 'RA2', 'RA3', 'RA4', 'RA5', 'RA6'],
+ 'kholid_2022_mbank_compatibility': ['COM1', 'COM2', 'COM3', 'COM4', 'COM5'],
+ 'kholid_2022_mbank_complexity': ['COMX1', 'COMX2', 'COMX3', 'COMX4', 'COMX5'],
+ 'kholid_2022_mbank_trialability': ['TR1', 'TR2', 'TR3', 'TR4', 'TR5'],
+ 'kholid_2022_mbank_observability': ['OB1', 'OB2', 'OB3', 'OB4', 'OB5'],
  'kholid_2022_mbank_sat': ['SAT1', 'SAT2', 'SAT3', 'SAT4', 'SAT5'],
- 'kholid_2022_mbank_cua': ['CUA1', 'CUA2', 'CUA3', 'CUA4', 'CUA5'],
- 'kholid_2022_mbank_pr': ['PR1', 'PR2', 'PR3', 'PR4', 'PR5'],
- 'kholid_2022_mbank_re': ['RE1', 'RE2', 'RE3', 'RE4', 'RE5'],
+ 'kholid_2022_mbank_customer_awareness': ['CUA1', 'CUA2', 'CUA3', 'CUA4', 'CUA5'],
+ 'kholid_2022_mbank_perceived_risk': ['PR1', 'PR2', 'PR3', 'PR4', 'PR5'],
+ 'kholid_2022_mbank_religiosity': ['RE1', 'RE2', 'RE3', 'RE4', 'RE5'],
  'kholid_2022_mbank_at': ['AT1', 'AT2', 'AT3', 'AT4', 'AT5'],
- 'kholid_2022_mbank_int': ['INT1', 'INT2', 'INT3', 'INT4', 'INT5'],
+ 'kholid_2022_mbank_intention': ['INT1', 'INT2', 'INT3', 'INT4', 'INT5'],
  'kholid_2022_mbank_au': ['AU1', 'AU2', 'AU3', 'AU4', 'AU5']}
 # (lo, hi) response range per table
-RANGES = {'kholid_2022_mbank_ra': (1, 5),
- 'kholid_2022_mbank_com': (1, 5),
- 'kholid_2022_mbank_comx': (1, 5),
- 'kholid_2022_mbank_tr': (1, 5),
- 'kholid_2022_mbank_ob': (1, 5),
+RANGES = {'kholid_2022_mbank_relative_advantage': (1, 5),
+ 'kholid_2022_mbank_compatibility': (1, 5),
+ 'kholid_2022_mbank_complexity': (1, 5),
+ 'kholid_2022_mbank_trialability': (1, 5),
+ 'kholid_2022_mbank_observability': (1, 5),
  'kholid_2022_mbank_sat': (1, 5),
- 'kholid_2022_mbank_cua': (1, 5),
- 'kholid_2022_mbank_pr': (1, 5),
- 'kholid_2022_mbank_re': (1, 5),
+ 'kholid_2022_mbank_customer_awareness': (1, 5),
+ 'kholid_2022_mbank_perceived_risk': (1, 5),
+ 'kholid_2022_mbank_religiosity': (1, 5),
  'kholid_2022_mbank_at': (1, 5),
- 'kholid_2022_mbank_int': (1, 5),
+ 'kholid_2022_mbank_intention': (1, 5),
  'kholid_2022_mbank_au': (1, 5)}
 # source columns deliberately not shipped, with the reason
 NOT_CARRIED = {}

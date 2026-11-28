@@ -6,9 +6,11 @@
 # License: CC BY 4.0 (Zenodo record metadata)
 # Data: "Kuesioner AI dan pengaruhnya terhadap sustainabilitas B2B (Responses).xlsx": sheet "Form Responses 1" holds
 #   109 respondents; Sheet2 holds 90 rows that are all among those 109 (checked), so only the first sheet is read.
-#   Blocks IED1-5, CP1-6, AIA1-3, BS1-4 (1-5). The record has no description; AIA and BS plausibly stand for AI adoption
-#   and business sustainability (the title), but the deposit does not say, so every table keeps its code.
-# Tables, item = the deposit's code.
+#   Blocks IED1-5, CP1-6, AIA1-3, BS1-4 (1-5). The record cites the instrument's source, Singh & Mishra (2025), Acta
+#   Psychologica, doi:10.1016/j.actpsy.2025.105762, whose abstract defines the four: "Artificial Intelligence Adoption
+#   (AIA) on Internal Environmental Dynamism (IED), Competitive Pressures (CP) and Business Sustainability (BS)".
+# Tables, item = the deposit's code: _internal_env_dynamism (IED), _competitive_pressures (CP), _ai_adoption (AIA),
+#   _business_sustainability (BS).
 # Covariates (as labelled, slugged Indonesian): cov_age_group, cov_company_size, cov_industry, cov_experience.
 # Screens: no timestamp; 4 rows repeat another: rows with demographics but no item answers at all (they contribute
 #   no responses); pinned below.
@@ -38,12 +40,15 @@ COVS = {'Jenis/tipe industri yang dijalani': 'cov_industry',
  'Pengalaman kerja di sektor B2B atau penggunaan AI': 'cov_experience',
  'Umur': 'cov_age_group'}
 COV_MAPS = {}
-BLOCKS = {'effata_2026_ied': ['IED1', 'IED2', 'IED3', 'IED4', 'IED5'],
- 'effata_2026_cp': ['CP1', 'CP2', 'CP3', 'CP4', 'CP5', 'CP6'],
- 'effata_2026_aia': ['AIA1', 'AIA2', 'AIA3'],
- 'effata_2026_bs': ['BS1', 'BS2', 'BS3', 'BS4']}
+BLOCKS = {'effata_2026_internal_env_dynamism': ['IED1', 'IED2', 'IED3', 'IED4', 'IED5'],
+ 'effata_2026_competitive_pressures': ['CP1', 'CP2', 'CP3', 'CP4', 'CP5', 'CP6'],
+ 'effata_2026_ai_adoption': ['AIA1', 'AIA2', 'AIA3'],
+ 'effata_2026_business_sustainability': ['BS1', 'BS2', 'BS3', 'BS4']}
 # (lo, hi) response range per table
-RANGES = {'effata_2026_ied': (1, 5), 'effata_2026_cp': (1, 5), 'effata_2026_aia': (1, 5), 'effata_2026_bs': (1, 5)}
+RANGES = {'effata_2026_internal_env_dynamism': (1, 5),
+ 'effata_2026_competitive_pressures': (1, 5),
+ 'effata_2026_ai_adoption': (1, 5),
+ 'effata_2026_business_sustainability': (1, 5)}
 # source columns deliberately not shipped, with the reason
 NOT_CARRIED = {}
 

@@ -4,10 +4,14 @@
 #   Fei S (2025). Volunteer Service Impact on E-Government Adoption Dataset [Data set]. Harvard Dataverse.
 # License: CC0 1.0 (Dataverse dataset licence)
 # Data: 2025CIT474.xlsx: 474 participants in volunteer-led digital training. The record names information quality,
-#   perceived compatibility, relative advantage and e-government use; no codebook.
+#   perceived compatibility, relative advantage and e-government use; no codebook. Paper: Fei S (2026), Exploring the
+#   role of volunteer service usage in E-government adoption, Cities, doi:10.1016/j.cities.2026.107262; its abstract
+#   names information quality, compatibility, relative advantages and "reliability of local authority services" as
+#   influences on "citizens' intention to engage in community activities, satisfaction, and actual adoption".
 # Tables, item = the deposit's code: _relative_advantage (RA1-4, 1-5), _compatibility (CP1-4, 1-5),
-#   _intention_to_use (IU1-6, 1-5), _information_quality (IQ1-5, 1-6); _sf (SF1-6, 1-6), _ad (AD1-3, 1-5) and _rl
-#   (RL1-5, 1-5) are not expanded and keep the codes. Ranges as observed.
+#   _participation_intention (IU1-6, 1-5; the abstract's intention to engage in community activities),
+#   _information_quality (IQ1-5, 1-6), _satisfaction (SF1-6, 1-6), _adoption (AD1-3, 1-5), _reliability (RL1-5, 1-5;
+#   reliability of local authority services). Ranges as observed.
 # Covariates: none carried (gd, age, ex, edu and vol are unlabelled codes).
 # Screens: no timestamp; 2 rows repeat another in every column; pinned below.
 # PII: none.
@@ -33,21 +37,21 @@ ID_COL = None
 WAVE_COL = None
 COVS = {}
 COV_MAPS = {}
-BLOCKS = {'fei_2025_sf': ['SF1', 'SF2', 'SF3', 'SF4', 'SF5', 'SF6'],
+BLOCKS = {'fei_2025_satisfaction': ['SF1', 'SF2', 'SF3', 'SF4', 'SF5', 'SF6'],
  'fei_2025_relative_advantage': ['RA1', 'RA2', 'RA3', 'RA4'],
  'fei_2025_compatibility': ['CP1', 'CP2', 'CP3', 'CP4'],
- 'fei_2025_intention_to_use': ['IU1', 'IU2', 'IU3', 'IU4', 'IU5', 'IU6'],
- 'fei_2025_ad': ['AD1', 'AD2', 'AD3'],
+ 'fei_2025_participation_intention': ['IU1', 'IU2', 'IU3', 'IU4', 'IU5', 'IU6'],
+ 'fei_2025_adoption': ['AD1', 'AD2', 'AD3'],
  'fei_2025_information_quality': ['IQ1', 'IQ2', 'IQ3', 'IQ4', 'IQ5'],
- 'fei_2025_rl': ['RL1', 'RL2', 'RL3', 'RL4', 'RL5']}
+ 'fei_2025_reliability': ['RL1', 'RL2', 'RL3', 'RL4', 'RL5']}
 # (lo, hi) response range per table
-RANGES = {'fei_2025_sf': (1, 6),
+RANGES = {'fei_2025_satisfaction': (1, 6),
  'fei_2025_relative_advantage': (1, 5),
  'fei_2025_compatibility': (1, 5),
- 'fei_2025_intention_to_use': (1, 5),
- 'fei_2025_ad': (1, 5),
+ 'fei_2025_participation_intention': (1, 5),
+ 'fei_2025_adoption': (1, 5),
  'fei_2025_information_quality': (1, 6),
- 'fei_2025_rl': (1, 5)}
+ 'fei_2025_reliability': (1, 5)}
 # source columns deliberately not shipped, with the reason
 NOT_CARRIED = {'age': 'unlabelled code',
  'edu': 'unlabelled code',

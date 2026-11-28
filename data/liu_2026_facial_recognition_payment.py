@@ -5,8 +5,14 @@
 #   attitude transfer theories (data) [Data set]. Zenodo.
 # License: CC BY 4.0 (Zenodo record metadata)
 # Data: finaldata_frp.xlsx, Sheet1: 487 Chinese consumers on facial recognition payment; eight coded blocks, all
-#   1-7. The record gives no codebook and does not expand the codes, so the tables keep them.
-# Tables, item = the deposit's code: liu_2026_frp_pm, _pe, _py, _pc, _att, _atp, _mob, _ext.
+#   1-7. The record gives no codebook. Paper: Liu H, Liu L (2026), International Journal of Human-Computer Interaction,
+#   doi:10.1080/10447318.2026.2699373. Its abstract names network externalities of FRT ("perceived critical mass,
+#   external prestige, compatibility, and complementarity"), "attitude toward FRT", "attitude toward FRP" and "usage
+#   intention" for mobile-based and external-device-based FRP; the codes are read against that list (abstract only;
+#   the full text was not reachable).
+# Tables, item = the deposit's code: liu_2026_frp_critical_mass (PM), _external_prestige (PE), _attitude_frt (ATT),
+#   _attitude_frp (ATP), _intention_mobile (MOB), _intention_external (EXT); _py and _pc keep their codes, because
+#   compatibility and complementarity cannot be told apart from the initials.
 # Covariates: cov_age (years). Gender (0/1), education and income are unlabelled codes, not carried.
 # Screens: no timestamp; 2 rows repeat another's answers in every column but NO; pinned below.
 # PII: none.
@@ -32,23 +38,23 @@ ID_COL = 'NO'
 WAVE_COL = None
 COVS = {'AGE': 'cov_age'}
 COV_MAPS = {}
-BLOCKS = {'liu_2026_frp_pm': ['PM1', 'PM2', 'PM3', 'PM4'],
- 'liu_2026_frp_pe': ['PE1', 'PE2', 'PE3', 'PE4'],
+BLOCKS = {'liu_2026_frp_critical_mass': ['PM1', 'PM2', 'PM3', 'PM4'],
+ 'liu_2026_frp_external_prestige': ['PE1', 'PE2', 'PE3', 'PE4'],
  'liu_2026_frp_py': ['PY1', 'PY2', 'PY3'],
  'liu_2026_frp_pc': ['PC1', 'PC2', 'PC3', 'PC4'],
- 'liu_2026_frp_att': ['ATT1', 'ATT2', 'ATT3', 'ATT4', 'ATT5'],
- 'liu_2026_frp_atp': ['ATP1', 'ATP2', 'ATP3', 'ATP4', 'ATP5'],
- 'liu_2026_frp_mob': ['MOB1', 'MOB2', 'MOB3', 'MOB4'],
- 'liu_2026_frp_ext': ['EXT1', 'EXT2', 'EXT3', 'EXT4']}
+ 'liu_2026_frp_attitude_frt': ['ATT1', 'ATT2', 'ATT3', 'ATT4', 'ATT5'],
+ 'liu_2026_frp_attitude_frp': ['ATP1', 'ATP2', 'ATP3', 'ATP4', 'ATP5'],
+ 'liu_2026_frp_intention_mobile': ['MOB1', 'MOB2', 'MOB3', 'MOB4'],
+ 'liu_2026_frp_intention_external': ['EXT1', 'EXT2', 'EXT3', 'EXT4']}
 # (lo, hi) response range per table
-RANGES = {'liu_2026_frp_pm': (1, 7),
- 'liu_2026_frp_pe': (1, 7),
+RANGES = {'liu_2026_frp_critical_mass': (1, 7),
+ 'liu_2026_frp_external_prestige': (1, 7),
  'liu_2026_frp_py': (1, 7),
  'liu_2026_frp_pc': (1, 7),
- 'liu_2026_frp_att': (1, 7),
- 'liu_2026_frp_atp': (1, 7),
- 'liu_2026_frp_mob': (1, 7),
- 'liu_2026_frp_ext': (1, 7)}
+ 'liu_2026_frp_attitude_frt': (1, 7),
+ 'liu_2026_frp_attitude_frp': (1, 7),
+ 'liu_2026_frp_intention_mobile': (1, 7),
+ 'liu_2026_frp_intention_external': (1, 7)}
 # source columns deliberately not shipped, with the reason
 NOT_CARRIED = {'EDUCATION': 'unlabelled demographic code',
  'GENDER': 'unlabelled demographic code',

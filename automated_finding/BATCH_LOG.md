@@ -28504,3 +28504,16 @@ offsets, straightlining shares -- and never infers why. The 2026-11-27/28 entrie
 were reworded the same day. Also ruled: chen_2026_* (published) stays, its raw twin figshare 31999269 with IP
 addresses notwithstanding -- the IRW copy carries no PII; rasyidin_2026 ships with its straightlining stated in the
 dictionary Notes.
+
+**Source hunt on the code-named tables, 2026-11-28** (Ben: "do the source hunt on those code-named tables"): 70
+staged tables over 17 deposits. 31 renamed before upload, each to a name a source states (content byte-identical,
+only the name changed): effata_2026 x4 (the cited instrument source, Singh & Mishra 2025, Acta Psychologica,
+abbreviation list), halim_2024 x6 (each record lists its constructs in the order of its column blocks), kholid_2022
+x9 (Sudarsono et al. 2022, Cogent Business & Management, Table 2; customer_awareness from its abstract), liu_2026_frp
+x6 (IJHCI 2026 abstract; PY and PC stay codes, compatibility vs complementarity), fei_2025 x4 (Cities 2026 abstract;
+_intention_to_use became _participation_intention, the source's "intention to engage in community activities"),
+rumangkit_2026 x1 (IEEE ICISS 2026 abstract), naturesa_2026 x1 (record keyword). Paper DOIs added to those
+dictionary rows. Kept as codes (no source, or initials only): bahida pc/cf (French initials), yan cvoc/yvoc (pinyin),
+kholid sat/at/au, liu py/pc, naturesa cy, and every block of halim_2025, marin, nafisa, pilathottathil, rifelin,
+sari, silalahi, wang_2026_tea -- none of those records has a description, companion file or findable paper.
+
