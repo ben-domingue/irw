@@ -1,19 +1,17 @@
 # IRW Automated Finding — TODO
 
-## Repos sweep 2026-11-27 (mode 3, 15 new topics x 9 languages) — 79 tables + 17 item text tables uploaded
+## Leads 2026-11-28 (the 2026-11-27 sweep's 163 leads) — 308 tables staged, not uploaded
 
-Full write-up in `BATCH_LOG.md` (2026-11-27). Branch `ben-domingue/repos-sweep-2026-11-27`.
+Full write-up in `BATCH_LOG.md` (2026-11-28). Branch `ben-domingue/repos-leads-2026-11-28`.
+The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (#3795, datapages/irw#469).
 
-- [x] **UPLOADED 2026-11-28 by Claude (Ben's go-ahead in-session):** 79 response tables to the
-  item_response_warehouse_11 draft (79/79 row-count verified) and 17 item text tables to the irw_text_4 draft
-  (17/17 verified). The 4 held liu_2024_nev `__items.csv` stay in data/itemtext/.
-- [ ] Ben publishes item_response_warehouse_11, then irw_text_4; then merge the PR.
-- [ ] Ben: liu_2024_nev_* splits 36 items into four tables by reading the wording (the paper names eight dimensions
-  but gives no item table) -- ship as is? Still code-named (no source found): hindarwati_2026_* x11,
-  karmawan_2026_dl, zegarrajara_2026_ux1-3. Charnila, Zhou and Lianto codes resolved and renamed 2026-11-28.
-- [x] Issues-page entries for kalenyuk_2026 x6 and moreira_2021 x2: datapages/irw#469 (merge once irw_text_4 is published).
-- [ ] 163 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (96 recoverable_format, 36 worth_retrying, 11
-  aggregate_continuous, 20 pii_suspected).
+- [ ] Ben: chen_2026_* (published) has a raw twin with IP addresses (figshare 31999269) -- keep or withdraw?
+- [ ] Ben: ~80 code-named tables -- source hunt before upload, or upload as is? Rasyidin (121/230 straightline) keep?
+- [ ] Upload the 308 response tables (1,277,542 responses) to shard 11 once those are settled.
+- [ ] 8 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (SODDQ 24501126 is the best of them).
+- [ ] Item text later, cheap: phillips_2023, mola_2025, park_2025, madhyamapurush_2026, lainidi_2026,
+  rajandran_2024, prihandoko_2026, sarmiento_2025; liu_2024_nev held (adapted battery).
+- [ ] Code-named, no source found: hindarwati_2026 x11, karmawan_2026_dl, zegarrajara_2026_ux1-3 (2026-11-27 batch).
 
 ## Reverse-keyed items restored 2026-11-27 (branch data/restore-reverse-keyed)
 

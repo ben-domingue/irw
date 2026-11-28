@@ -28443,3 +28443,57 @@ hindarwati_2026 x11 (Zenodo record is a title only; a Binus Online conference, 4
 description, no paper) or zegarrajara_2026_ux1-3 (the record names "user experience" but not its three
 dimensions); those keep the deposit's codes.
 
+## 2026-11-28 — the 2026-11-27 sweep's 163 unworked leads: 308 tables, 1,277,542 responses from 52 deposits
+
+Ben, in-session: "work the unworked leads". Every unworked row of `leads/repos_leads_2026-11-27.csv` was downloaded
+and profiled, scored by shape (rows >= 100, item-like columns >= 4), and worked in three sequential lanes, one
+agent at a time: lane A the 35 largest buildable, lane B the other 46 buildable, lane C a reasoned status pass over
+the 76 the scorer judged unbuildable (it built 4 the scorer had missed: text-Likert, a semicolon file, a labelled
+.sav). Same procedure and screens as the main batch: licence on the record, reserved + dedupe checks, PII rules,
+pinned EXPECTED_DUP_ROWS with every nonzero count examined, `irw-validate --profile upload` and
+`irw_lint_covariates.py` clean on all 308. Scripts generated from one template (configs cfgA/cfgA2/cfgB/cfgC).
+Staged, not uploaded. Branch `ben-domingue/repos-leads-2026-11-28` (#3795 was squash-merged).
+
+**Outcomes** (all 163 now carry a status): 68 shipped (52 deposits; halim_2024 joins two Zenodo versions), 95
+rejected_content, 12 skipped_pii, 4 blocked_licence, 8 unworked.
+
+**Shipped, largest:** phillips_2023 x10 (348,029; nature and well-being, Dryad, README codebook), scholl_2022 x8
+(140,700; PLOS Biology raw questionnaire file: AMI, OCI-R, BDI, STAI-T, LSAS...), park_2025_kr_auto_satisfaction
+(93,647; .SAV), zhang_2026 x3 (78,848; nurse competence), mola_2025 x11 (66,270; Cordoba e-government,
+diccionario), kamijo_2025 x5, manansala_2026 x7, lainidi_2026 x17 (two waves, workbook codebook), rodriguez_2020 x2,
+hidayat_2018 x3, halim_2024 x11, becker_2026 x11 (pre/post), bahida_2026 x8, pilathottathil_2024 x9, kholid_2022
+x12, eliyana_2024 x4, wang_2026_tea x7, and 35 smaller deposits (lane outcome notes carry each one's tables and
+responses).
+
+**Fabrication screen rejections (12):** copied varied rows at fixed or recurring offsets, appended blocks or
+near-total duplication -- 17280244 (358 of 458 rows duplicated), 29108447 (rows 342-350 pasted as 365-373),
+64rpxnfjnz, dhh4mmw3f3, TARODQ, 15553416, 17782174, 21571970, 20604729, 31842274, 8th5428b7n (237 rows repeat a
+varied 47-item pattern), 17226436 (offset 52). Also 19980905 ships "Dataset Sintetico.docx" (synthetic).
+
+**PII skips (12):** names/emails (22237145, 23591175, 15781579, xw6r4), IP addresses (hkef8, 23879284, 31999269),
+phone numbers / dates of birth (YPHKGP, 15585147), and the duplicates decided with them. 31999269 is the raw
+export behind the published chen_2026_* (figshare 32005956, same 254 people, items match); the published copy
+carries no PII -- Ben to rule whether the twin precedent touches it.
+
+**Other rejections:** firm/region/government panels (15+), political/economic replication files, bibliometric
+exports, literature-review extraction tables, composite or summary scores only, N < 100, data file not matching its
+record, transactions (23008861). **Blocked licence:** OSF vdfgw, 34z9x, mv6sk, qh37w (no licence set).
+
+**Unworked (8), each needing a source or a design call:** 18138574 (no construct grouping), 33264093 (unlabelled
+.dta, no codebook), VUFJWS (composites do not map to item blocks), 3490549 (pinyin composites), 24501126 SODDQ (489
+columns with pre-reversed copies; worth a dedicated build), 33106901 (SUS once per participant per app: what is
+id?), 16934152 (quizzes, no README), 47jrp8w56h (dimension codes only on the imputed sheet).
+
+**Construct names:** about 80 tables keep the deposit's codes because nothing in the deposit expands them (each
+header says so); Ben asked to decide whether to run a source hunt before upload. sarmiento_2025's five groups are
+IRW's reading of statement order. Kamijo's vignette ratings were routed to the conjoint ledger. Manansala's
+free-text gender held one surname, nulled as incidental.
+
+**Item text:** none built; cheap later for Phillips (README), Mola (diccionario), Park (codebook), Madhyamapurush
+(Questionnaire_Items sheet), Lainidi (codebook sheet), Rajandran (.sav labels), Prihandoko (Codebook_Indikator),
+Sarmiento (Spanish headers). **Covariate labels:** harvest owed for park_2025_kr_auto_satisfaction and
+rodriguez_2020_school_engagement (.sav) -- run with this PR.
+
+Staged: 308 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 308 tags_auto rows, 308
+itemtext_provenance rows; leads file statuses updated in place.
+
