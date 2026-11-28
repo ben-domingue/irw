@@ -12,7 +12,7 @@
 # id: a row index.
 # Covariates: none in the file.
 # Screens: no timestamp column. 12 rows repeat another row exactly; 15 respondents straightline and the one other pair
-#   is all 5s but one 4, so they are read as respondents rather than copies. Pinned below.
+#   is all 5s but one 4; kept. Pinned below.
 # PII: none.
 # Item text: not shipped -- codes only in the deposit.
 import io

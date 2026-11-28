@@ -14,7 +14,7 @@
 # Covariates: none in the file.
 # Screens: no timestamp column. Responses are concentrated at 4-5: 70 of 247 teachers straightline (all 4s or all
 #   5s), which accounts for the 72 rows that repeat another's answers (the other two groups are all 5s but one 4);
-#   none are copied blocks. Pinned below.
+#   no varied pattern recurs. Pinned below.
 # PII: none (R-numbers only).
 # Item text: not shipped -- dimension names only.
 import io

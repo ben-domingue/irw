@@ -11,8 +11,8 @@
 #   _perceived_usability (PU1-3), _interactivity (ITY1-3), _chatbots (CB1-4), _image_search (IS1-4),
 #   _recommendation_system (RS1-3), _customer_satisfaction (CS1-5), _purchase_decision (PD1-3). All 1-6.
 # Covariates: none in the file.
-# Screens: no timestamp; 8 rows repeat another's answers (straightliners and two alternating 1/4 and 4/6 patterns,
-#   careless rather than copied); pinned below.
+# Screens: no timestamp; 8 rows repeat another's answers (straightliners and two alternating 1/4 and 4/6
+#   patterns); pinned below.
 # PII: none.
 # Item text: in Operational Variable Table.xlsx (English); items adapted from the cited references (ref1-ref4), so it
 #   would need rights rows before shipping; not shipped this batch.

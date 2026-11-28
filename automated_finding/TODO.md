@@ -5,8 +5,11 @@
 Full write-up in `BATCH_LOG.md` (2026-11-28). Branch `ben-domingue/repos-leads-2026-11-28`.
 The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (#3795, datapages/irw#469).
 
-- [ ] Ben: chen_2026_* (published) has a raw twin with IP addresses (figshare 31999269) -- keep or withdraw?
-- [ ] Ben: ~80 code-named tables -- source hunt before upload, or upload as is? Rasyidin (121/230 straightline) keep?
+- [x] Ruled 2026-11-28: chen_2026_* stays (its raw twin's IPs are not in the IRW copy); rasyidin_2026 ships with the
+  straightlining stated in its dictionary Notes; public text never guesses at fabrication (BATCH_LOG 2026-11-28).
+- [ ] Ask Ben: does the chen ruling also clear zenodo 15260103 (name-free copy of the named figshare 28667843, skipped
+  2026-11-23)? Names are the skip-whole tier, so it is not automatic.
+- [ ] Source hunt running on the 70 code-named staged tables (17 deposits); rename the sourced ones before upload.
 - [ ] Upload the 308 response tables (1,277,542 responses) to shard 11 once those are settled.
 - [ ] 8 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (SODDQ 24501126 is the best of them).
 - [ ] Covariate labels: park_2025_kr_auto_satisfaction and rodriguez_2020_school_engagement HARVESTED 2026-11-28; after

@@ -28358,7 +28358,7 @@ checkout's registry and does not know shard 10 -- run `python3 -m red_up` from t
 ## 2026-11-27 — repos sweep (mode 3): 15 new topics x 9 languages, 79 tables, 120,611 responses from 15 deposits; 17 item text tables
 
 Ben, in-session: "can you do a search? let's get some new data!", then "go ahead and build the good ones". Advice asked
-of the two other live sessions first (automated-finding-43: fabrication screens from #3768 -- timestamp span / N,
+of the two other live sessions first (automated-finding-43: duplicate-row screens from #3768 -- timestamp span / N,
 raw-vs-processed marginals, round counts, whole-row duplicate submissions; avoid shard 2; irw-e8: nothing in
 flight). Reserved-source guard: `selftest` ok, all 24 good-row URLs/DOIs `check-stdin` clear. Worktree
 `~/irw-wt/sweep-1127`, branch `ben-domingue/repos-sweep-2026-11-27`. Then Ben: "push the uploads. add dictionary,
@@ -28392,10 +28392,10 @@ labels every covariate; two repeat submissions dropped), moreira_2021_mobile_ban
 headers; item = position within block, asserted on the first/last stems). Generator-built scripts share one
 self-contained template; each header states every source column's fate.
 
-**Fabrication screens** (new this batch, from #3768): every script asserts its whole-row duplicate count, and each
-nonzero count was examined. Rejected on them: zenodo 15475375 (58 duplicate pairs of varied 29-item rows, every pair
-exactly 175 rows apart -- a pasted block), figshare 33113048 (40 exact copies of 53-column rows incl. demographics,
-one pattern five times, concentrated in rows 540-627), zenodo 21150718 (identical varied rows in consecutive runs
+**Duplicate-row screen** (new this batch, from #3768): every script asserts its whole-row duplicate count, and each
+nonzero count was examined. Rejected on it: zenodo 15475375 (58 duplicate pairs of varied 29-item rows, every pair
+exactly 175 rows apart), figshare 33113048 (40 exact repeats of 53-column rows incl. demographics, one pattern five
+times, concentrated in rows 540-627), zenodo 21150718 (identical varied rows in consecutive runs
 115-117, 121-123, 125-126, no timestamps). Kept with the count pinned: duplicates that are straightliners or
 near-straight rows in the modal demographic cell, scattered through the file (hamali 47, sasmoko 72 of which 70
 straightliners, marsintauli 11, karmawan 10, charnila 3, lianto 3, carrillolabella 2). Timestamp span / N was
@@ -28465,10 +28465,10 @@ hidayat_2018 x3, halim_2024 x11, becker_2026 x11 (pre/post), bahida_2026 x8, pil
 x12, eliyana_2024 x4, wang_2026_tea x7, and 35 smaller deposits (lane outcome notes carry each one's tables and
 responses).
 
-**Fabrication screen rejections (12):** copied varied rows at fixed or recurring offsets, appended blocks or
-near-total duplication -- 17280244 (358 of 458 rows duplicated), 29108447 (rows 342-350 pasted as 365-373),
+**Duplicate-row rejections (12):** varied rows repeated exactly, at fixed or recurring offsets, in repeated blocks,
+or near-total duplication -- 17280244 (358 of 458 rows duplicated), 29108447 (rows 342-350 repeat as 365-373),
 64rpxnfjnz, dhh4mmw3f3, TARODQ, 15553416, 17782174, 21571970, 20604729, 31842274, 8th5428b7n (237 rows repeat a
-varied 47-item pattern), 17226436 (offset 52). Also 19980905 ships "Dataset Sintetico.docx" (synthetic).
+varied 47-item pattern), 17226436 (offset 52). Also 19980905: the deposit's own "Dataset Sintetico.docx" describes the data as generated.
 
 **PII skips (12):** names/emails (22237145, 23591175, 15781579, xw6r4), IP addresses (hkef8, 23879284, 31999269),
 phone numbers / dates of birth (YPHKGP, 15585147), and the duplicates decided with them. 31999269 is the raw
@@ -28497,3 +28497,10 @@ rodriguez_2020_school_engagement (.sav) -- run with this PR.
 Staged: 308 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 308 tags_auto rows, 308
 itemtext_provenance rows; leads file statuses updated in place.
 
+
+**Public wording, ruled 2026-11-28 (ben-domingue):** "we don't make guesses about fabrication in public". Repo text
+(script headers, this log, leads notes, dictionary/tags notes, PR text) states what was observed -- duplicate counts,
+offsets, straightlining shares -- and never infers why. The 2026-11-27/28 entries, leads notes and 10 script headers
+were reworded the same day. Also ruled: chen_2026_* (published) stays, its raw twin figshare 31999269 with IP
+addresses notwithstanding -- the IRW copy carries no PII; rasyidin_2026 ships with its straightlining stated in the
+dictionary Notes.

@@ -10,7 +10,7 @@
 #   _satisfaction (CS1-3); _bp (BP1-5) and _cy (CY1-3) are not expanded and keep the codes.
 # Covariates: none in the file.
 # Screens: no timestamp. 76 rows repeat another: all rows involved are straightliners (69 answer 5 to every item),
-#   read as respondents rather than copies; pinned below.
+#   kept; pinned below.
 # PII: none.
 # Item text: not shipped -- codes only; "Questionnaire data results.numbers" (Apple Numbers) not read.
 import io

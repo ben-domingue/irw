@@ -12,7 +12,7 @@
 #   (HM1-2), _habit (HB1-2), _facilitating_conditions (FC1-3), _behavioral_intention (BI1-3), _use_behavior (UB1-2).
 # Covariates: none in the file.
 # Screens: no timestamp column; 11 rows repeat another row's full item pattern (14 rows involved), all
-#   straightline or all-5s-but-one, read as respondents rather than copies and kept. Pinned below.
+#   straightline or all-5s-but-one; kept. Pinned below.
 # PII: none.
 # Item text: not shipped -- codes only in the deposit.
 import io
