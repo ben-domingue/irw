@@ -1997,3 +1997,8 @@ yeoh_2026_emo,core,data/yeoh_2026_ai_live_host.py,2026-11-27
 yeoh_2026_int,core,data/yeoh_2026_ai_live_host.py,2026-11-27
 yeoh_2026_rfi,core,data/yeoh_2026_ai_live_host.py,2026-11-27
 yeoh_2026_tri,core,data/yeoh_2026_ai_live_host.py,2026-11-27
+adelman_2014_fpp,core,data/adelman_2014_fpp.py,2026-11-28
+adelman_2014_fpp_spelling,core,data/adelman_2014_fpp.py,2026-11-28
+adelman_2014_fpp_vocab,core,data/adelman_2014_fpp.py,2026-11-28
+stein_2024_help_ld,core,data/stein_2024_help.R,2026-11-28
+stein_2024_help_naming,core,data/stein_2024_help.R,2026-11-28
