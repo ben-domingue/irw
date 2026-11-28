@@ -28429,3 +28429,17 @@ itemtext_provenance rows, 135 search_terms_log rows.
 **Uploaded 2026-11-28** by Claude (Ben's go-ahead in-session): 79 response tables to the item_response_warehouse_11
 draft (43 -> 122 tables), 79/79 row-count verified by `red_up`; then 17 item text tables to the irw_text_4 draft (213
 -> 230), 17/17 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
+
+**Renamed 2026-11-28 (draft only, before publication):** Ben asked for the code-named tables to be resolved from
+their sources. Charnila's paper (doi:10.18488/29.v13i1.4782; measurement table) names DFI "Digital financial
+inclusion" and CU "Continuous usage": charnila_2026_dfi -> _digital_fin_inclusion, _continued_use ->
+_continuous_usage, paper DOI added to the dictionary rows. Zhou's figshare description expands IMC, ALA, GME, VR/AR,
+SLF and names the outcome "m-learning in Chinese cultural education" (MCCE): zhou_2026_imc/_ala/_gme/_vrar/_slf/_mcce
+-> _interactive_multimedia/_adaptive_learning/_gamification/_vr_ar/_social_learning/_cultural_education. Lianto's
+figshare subject tags name "voice behaviour" and "employee engagement": lianto_2026_vb/_ee -> _voice_behaviour /
+_employee_engagement. The 10 new names were uploaded to the item_response_warehouse_11 draft (10/10 row-count
+verified) and the 10 old names deleted from it (none was ever released; draft back at 122). No source found for
+hindarwati_2026 x11 (Zenodo record is a title only; a Binus Online conference, 4-5 Aug 2026), karmawan_2026_dl (no
+description, no paper) or zegarrajara_2026_ux1-3 (the record names "user experience" but not its three
+dimensions); those keep the deposit's codes.
+

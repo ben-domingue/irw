@@ -8,8 +8,8 @@
 #   (straight-line and acquiescence patterns removed, Mahalanobis outliers removed, per the record), so ID runs to
 #   659. No codebook or anchors; every response is within 1-7, so 1-7 (seven-point).
 # Tables, item = the deposit's code: _co_existential_peace (OCP1-6) and _just_relational_peace (JRP1-6), the two
-#   constructs the title names; _vb (VB1-6) and _ee (EE1-6), whose abbreviations the record does not expand, so the
-#   tables keep the codes.
+#   constructs the title names; _voice_behaviour (VB1-6) and _employee_engagement (EE1-6), the record's own subject
+#   tags ("voice behaviour", "employee engagement") read against the two remaining codes.
 # Covariates: none in the file.
 # Screens: no timestamp column. 3 rows repeat another's full 24-item pattern: IDs 42/446/561 and 87/401, each an
 #   OCP block near 1 then every other item at 7, IDs far apart; kept as respondents. Pinned below. The deposit is
@@ -39,13 +39,13 @@ COVS = {}
 COV_MAPS = {}
 BLOCKS = {'lianto_2026_co_existential_peace': ['OCP1', 'OCP2', 'OCP3', 'OCP4', 'OCP5', 'OCP6'],
  'lianto_2026_just_relational_peace': ['JRP1', 'JRP2', 'JRP3', 'JRP4', 'JRP5', 'JRP6'],
- 'lianto_2026_vb': ['VB1', 'VB2', 'VB3', 'VB4', 'VB5', 'VB6'],
- 'lianto_2026_ee': ['EE1', 'EE2', 'EE3', 'EE4', 'EE5', 'EE6']}
+ 'lianto_2026_voice_behaviour': ['VB1', 'VB2', 'VB3', 'VB4', 'VB5', 'VB6'],
+ 'lianto_2026_employee_engagement': ['EE1', 'EE2', 'EE3', 'EE4', 'EE5', 'EE6']}
 # (lo, hi) response range per table
 RANGES = {'lianto_2026_co_existential_peace': (1, 7),
  'lianto_2026_just_relational_peace': (1, 7),
- 'lianto_2026_vb': (1, 7),
- 'lianto_2026_ee': (1, 7)}
+ 'lianto_2026_voice_behaviour': (1, 7),
+ 'lianto_2026_employee_engagement': (1, 7)}
 # source columns deliberately not shipped, with the reason
 NOT_CARRIED = {}
 

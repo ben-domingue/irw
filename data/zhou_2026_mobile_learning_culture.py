@@ -5,9 +5,12 @@
 #   Applications [Data set]. figshare.
 # License: CC BY 4.0 (figshare record)
 # Data: m-learning-Data.xlsx, Sheet1: 140 mobile-learning users in Beijing, Shanghai and Guangzhou; six five-item
-#   blocks (IMC, ALA, GME, VRAR, SLF, MCCE), all 1-5 as observed; the record gives no anchors and does not expand the
-#   codes, so the tables keep them.
-# Tables: zhou_2026_<code>, item = the deposit's code.
+#   blocks (IMC, ALA, GME, VRAR, SLF, MCCE), all 1-5 as observed; the record gives no anchors. Its description expands
+#   five codes -- interactive multimedia content (IMC), adaptive learning algorithms (ALA), gamification elements
+#   (GME), Virtual Reality & Augmented Reality (VR/AR), social learning features (SLF) -- and names the outcome
+#   "m-learning in Chinese cultural education", whose initials MCCE is read as.
+# Tables, item = the deposit's code: _interactive_multimedia, _adaptive_learning, _gamification, _vr_ar,
+#   _social_learning, _cultural_education.
 # Covariates: cov_age_group, cov_gender, cov_education, cov_occupation, cov_ml_experience, cov_usage_frequency (as
 #   labelled). Region (three cities) is dropped under the geographic rule.
 # Screens: no timestamp column; no whole-row duplicates and no duplicate item patterns.
@@ -39,19 +42,19 @@ COVS = {'Age Group': 'cov_age_group',
  'Occupation': 'cov_occupation',
  'Usage Frequency': 'cov_usage_frequency'}
 COV_MAPS = {}
-BLOCKS = {'zhou_2026_imc': ['IMC1', 'IMC2', 'IMC3', 'IMC4', 'IMC5'],
- 'zhou_2026_ala': ['ALA1', 'ALA2', 'ALA3', 'ALA4', 'ALA5'],
- 'zhou_2026_gme': ['GME1', 'GME2', 'GME3', 'GME4', 'GME5'],
- 'zhou_2026_vrar': ['VRAR1', 'VRAR2', 'VRAR3', 'VRAR4', 'VRAR5'],
- 'zhou_2026_slf': ['SLF1', 'SLF2', 'SLF3', 'SLF4', 'SLF5'],
- 'zhou_2026_mcce': ['MCCE1', 'MCCE2', 'MCCE3', 'MCCE4', 'MCCE5']}
+BLOCKS = {'zhou_2026_interactive_multimedia': ['IMC1', 'IMC2', 'IMC3', 'IMC4', 'IMC5'],
+ 'zhou_2026_adaptive_learning': ['ALA1', 'ALA2', 'ALA3', 'ALA4', 'ALA5'],
+ 'zhou_2026_gamification': ['GME1', 'GME2', 'GME3', 'GME4', 'GME5'],
+ 'zhou_2026_vr_ar': ['VRAR1', 'VRAR2', 'VRAR3', 'VRAR4', 'VRAR5'],
+ 'zhou_2026_social_learning': ['SLF1', 'SLF2', 'SLF3', 'SLF4', 'SLF5'],
+ 'zhou_2026_cultural_education': ['MCCE1', 'MCCE2', 'MCCE3', 'MCCE4', 'MCCE5']}
 # (lo, hi) response range per table
-RANGES = {'zhou_2026_imc': (1, 5),
- 'zhou_2026_ala': (1, 5),
- 'zhou_2026_gme': (1, 5),
- 'zhou_2026_vrar': (1, 5),
- 'zhou_2026_slf': (1, 5),
- 'zhou_2026_mcce': (1, 5)}
+RANGES = {'zhou_2026_interactive_multimedia': (1, 5),
+ 'zhou_2026_adaptive_learning': (1, 5),
+ 'zhou_2026_gamification': (1, 5),
+ 'zhou_2026_vr_ar': (1, 5),
+ 'zhou_2026_social_learning': (1, 5),
+ 'zhou_2026_cultural_education': (1, 5)}
 # source columns deliberately not shipped, with the reason
 NOT_CARRIED = {'Region': 'geographic, dropped by rule'}
 

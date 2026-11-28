@@ -6,10 +6,12 @@
 # License: CC BY 4.0 (Zenodo record metadata)
 # Data: "Respondent Data.xlsx", sheet DATA: 420 rural Indonesian women, items coded by construct (ATT, SN, PBC, PWE,
 #   BI, CU, DFI; five items each). No codebook or anchors in the deposit; every response is within 1-5, so 1-5.
-# Tables, item = the deposit's code. ATT/SN/PBC/BI are the standard theory-of-planned-behaviour abbreviations
-#   (attitude, subjective norm, perceived behavioural control, behavioural intention); PWE is read as perceived women's
-#   empowerment and CU as continued use, from the record title; DFI is not expanded anywhere, so its table keeps the
-#   code (_dfi).
+# Paper: Charnila D, Winjaniatun SN, Rinawati Simanjuntak E (2026). The role of women's perceived empowerment in
+#   sustaining mobile banking engagement: Evidence from rural Indonesia. doi:10.18488/29.v13i1.4782. Its measurement
+#   table lists ATT1-5 "Attitude toward technology", SN, PBC, PWE "Perceived women's empowerment", BI, CU "Continuous
+#   usage" and DFI "Digital financial inclusion", five items each, matching the deposit's codes.
+# Tables, item = the deposit's code, constructs as the paper names them: _attitude, _subjective_norm,
+#   _behavioral_control, _women_empowerment, _behavioral_intention, _continuous_usage, _digital_fin_inclusion.
 # Covariates: none in the file.
 # Screens: no timestamp column; 3 rows repeat another's item pattern (NO 33/407 and 45/52/87), each all 5s
 #   but one or two 4s, read as respondents rather than copies. Pinned below.
@@ -41,16 +43,16 @@ BLOCKS = {'charnila_2026_attitude': ['ATT1', 'ATT2', 'ATT3', 'ATT4', 'ATT5'],
  'charnila_2026_behavioral_control': ['PBC1', 'PBC2', 'PBC3', 'PBC4', 'PBC5'],
  'charnila_2026_women_empowerment': ['PWE1', 'PWE2', 'PWE3', 'PWE4', 'PWE5'],
  'charnila_2026_behavioral_intention': ['BI1', 'BI2', 'BI3', 'BI4', 'BI5'],
- 'charnila_2026_continued_use': ['CU1', 'CU2', 'CU3', 'CU4', 'CU5'],
- 'charnila_2026_dfi': ['DFI1', 'DFI2', 'DFI3', 'DFI4', 'DFI5']}
+ 'charnila_2026_continuous_usage': ['CU1', 'CU2', 'CU3', 'CU4', 'CU5'],
+ 'charnila_2026_digital_fin_inclusion': ['DFI1', 'DFI2', 'DFI3', 'DFI4', 'DFI5']}
 # (lo, hi) response range per table
 RANGES = {'charnila_2026_attitude': (1, 5),
  'charnila_2026_subjective_norm': (1, 5),
  'charnila_2026_behavioral_control': (1, 5),
  'charnila_2026_women_empowerment': (1, 5),
  'charnila_2026_behavioral_intention': (1, 5),
- 'charnila_2026_continued_use': (1, 5),
- 'charnila_2026_dfi': (1, 5)}
+ 'charnila_2026_continuous_usage': (1, 5),
+ 'charnila_2026_digital_fin_inclusion': (1, 5)}
 # source columns deliberately not shipped, with the reason
 NOT_CARRIED = {}
 
