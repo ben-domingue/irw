@@ -63,6 +63,11 @@ class RankingsTest(unittest.TestCase):
     def test_undefined_column_is_an_error(self):
         self.assertIn("rank_columns", checks(table().assign(precinct="A"), "error"))
 
+    def test_entry_column_may_vary_within_ballot(self):
+        df = table()
+        df["entry_jockey"] = range(len(df))  # one value per item in a ranking
+        self.assertNotIn("rank_columns", checks(df, "error"))
+
     def test_cov_varying_within_ballot_is_an_error(self):
         df = table()
         df.loc[0, "cov_precinct"] = "Z"

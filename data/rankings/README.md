@@ -20,6 +20,7 @@ python3 -I data/rankings/mao_2013_mturk_rankings.py build <raw dir> <out dir>   
 python3 -I data/rankings/vanderstraeten_2012_votepluriel_irv.py build <raw dir> <out dir>  # Vote au pluriel 2012 IRV (PrefLib 00074)
 python3 -I data/rankings/kamwa_2017_fortdefrance.py build <raw dir> <out dir>  # Fort-de-France 2017 IRV and Borda-4 (PrefLib 00072)
 python3 -I data/rankings/caragiannis_2017_patrasiq.py build <raw dir> <out dir>  # PatrasIQ 2016 cities survey, two questions (PrefLib 00034)
+python3 -I data/rankings/kra_racing.py build <raw dir> <out dir>  # KRA horse races, Busan and Jeju 2019-2023 (data.go.kr 15116930)
 python3 -m irw_validate.rankings --design data/rankings/design_tables.csv <out dir>/*.csv
 ```
 
@@ -41,6 +42,7 @@ One row per respondent × task × marked position. The core column names are kep
 | `resp` | the position marked, `1` = first choice, **as recorded**. Positions are not renumbered after a skip: a ballot marked at positions 1 and 3 keeps `resp` 1 and 3. |
 | `cov_<name>` | ballot- or respondent-level columns from the source, as text, repeated on every row of the ballot: `cov_precinct`, `cov_ballot_style`, `cov_counting_group`, `cov_district`, `cov_voting_location`. `fairvote_cvr.py` strips leading and trailing whitespace from their values (#3024). |
 | `trial_<name>` | task-level details, if any (question order, survey arm). |
+| `entry_<name>` | an attribute of one item **in one ranking**, which may vary within a ballot: the jockey who rode a horse in that race, the weight it carried, its starting gate (Ben, 2026-11-29). Unlike `cov_`, which is constant within a ballot, and unlike core's `itemcov_`, which is fixed for an item across the table. |
 
 A source column is not a covariate, and is dropped, only when it is constant across the whole
 source deposit. The name `cov_count` is reserved: a `Count` column in a cast vote record is the
@@ -55,6 +57,7 @@ Rules:
 - **One position, one row, except ties.** An overvote is one row. Two items at the same position within `id × task` are a tie (equal ranks, as Debian ballots allow), kept as recorded; the validator reports `n_tied_ballots` as a warning (Ben, 2026-10-15: ties may exist, as in competitions). `rank_metadata` carries `n_tied_ballots` per table. Tables number a tie two ways: Debian keeps the voter's own numbers (1, 1, 2), and decoded mid-ranks (`ojwang_2020_sweetpotato_traits`) give a tie group its lowest position (1, 1, 3), so a gap after a tie means different things in the two.
 - **`(overvote)`** is a row at the position where more than one candidate was marked; the source does not say which, so nothing else can be stored. **`(write-in)`** is a row with that item unless the source names the written-in candidate. Both are the one string in every table, like `(not shown)` in conjoint.
 - **One contest per table**: one option set, one electorate, one date (ruling 4). A survey with several ranking questions is one table with `task` distinguishing them.
+- **Observed-outcome rankings pool contests (Ben, 2026-11-29).** Where the ranking is an objectively observed finishing order rather than a respondent's ordering (races), one contest is too thin for the floor, so a table pools many contests run under one organiser and one regime (a track over a span of years): `id` is the contest, `item` the entrant, and the field varies from contest to contest. The design record's `method` is `race`. Entrants that started but have no finishing position (disqualified, did not finish) have no row, as a skipped position has none; the build script and design record count them. Ruling 4 still applies to ballots, juries and surveys.
 
 ### Candidate codes
 

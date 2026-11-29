@@ -40,6 +40,9 @@ adami_2025_y1,core,none,2026-11-27
 adami_2025_y2,core,none,2026-11-27
 adami_2025_z1,core,none,2026-11-27
 adebiyi_2026_representational_fluency,core,https://ndownloader.figshare.com/files/69495567,2026-10-07
+adelman_2014_fpp,core,none,2026-11-28
+adelman_2014_fpp_spelling,core,none,2026-11-28
+adelman_2014_fpp_vocab,core,none,2026-11-28
 adesta_2025_ai_adoption,core,none,2026-11-28
 adesta_2025_competitive_pressure,core,none,2026-11-28
 adesta_2025_employee_adaptability,core,none,2026-11-28
@@ -3248,6 +3251,8 @@ kovacevic_lepojevic_2024_pssm,core,none,2026-11-02
 kozuh_2018_course_attitudes,core,https://doi.org/10.1371/journal.pone.0201919.s001,2026-11-02
 kozuh_2018_programming_motivation,core,https://doi.org/10.1371/journal.pone.0201919.s001,2026-11-02
 kozuh_2018_programming_tasks,core,https://doi.org/10.1371/journal.pone.0201919.s001,2026-11-02
+kra_busan_2019_2023,rank,none,2026-11-29
+kra_jeju_2019_2023,rank,none,2026-11-29
 krajewski_2025_criminal_opportunities,conj,none,2026-10-07
 krakowski_2023_informal_justice,conj,https://dataverse.harvard.edu/api/access/datafile/7019308,2026-10-08
 krakowski_2023_violence,conj,https://dataverse.harvard.edu/api/access/datafile/7019308,2026-10-08
@@ -6627,6 +6632,8 @@ stapleton_2021_tipi,core,none,2026-10-10
 stark_2021_pic_expectations,core,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0254644.s002,2026-11-09
 stecula_2020_antivax,core,none,2026-10-10
 steenwegen_2024_community_education,conj,https://dataverse.harvard.edu/api/access/datafile/9849455,2026-10-09
+stein_2024_help_ld,core,none,2026-11-28
+stein_2024_help_naming,core,none,2026-11-28
 stiglic_2019_wemwbs,core,none,2026-11-04
 stoetzer_2023_covid_triage_br,conj,https://dataverse.harvard.edu/api/access/datafile/5804123,2026-10-07
 stoetzer_2023_covid_triage_de,conj,https://dataverse.harvard.edu/api/access/datafile/5804123,2026-10-07
@@ -7955,11 +7962,6 @@ ziller_2021_state_surveillance,conj,https://dataverse.harvard.edu/api/access/dat
 zoorob_2021_brs,core,none,2026-11-10
 zoorob_2021_wellbeing,core,none,2026-11-10
 zou_2020_ev_purchase,conj,https://dataverse.harvard.edu/api/access/datafile/4619721,2026-10-08
-adelman_2014_fpp,core,none,2026-11-28
-adelman_2014_fpp_spelling,core,none,2026-11-28
-adelman_2014_fpp_vocab,core,none,2026-11-28
-stein_2024_help_ld,core,none,2026-11-28
-stein_2024_help_naming,core,none,2026-11-28
 madrid_jdm_futsal,comps,https://datos.madrid.es/dataset/300257-0-deportes-colectivos-historico/resource/300257-28-deportes-colectivos-historico/download/descripcionwebpartidos_.pdf,2026-11-29
 madrid_jdm_basketball,comps,https://datos.madrid.es/dataset/300257-0-deportes-colectivos-historico/resource/300257-28-deportes-colectivos-historico/download/descripcionwebpartidos_.pdf,2026-11-29
 madrid_jdm_football7,comps,https://datos.madrid.es/dataset/300257-0-deportes-colectivos-historico/resource/300257-28-deportes-colectivos-historico/download/descripcionwebpartidos_.pdf,2026-11-29

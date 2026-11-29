@@ -37,7 +37,9 @@ from .model import Finding, Report
 from .pii import check_pii
 
 REQUIRED = ("id", "task", "item", "resp")
-PREFIXES = ("cov_", "trial_")
+PREFIXES = ("cov_", "trial_", "entry_")
+#: entry_ (Ben, 2026-11-29): an attribute of one item in one ranking (the jockey or the weight a
+#: horse carried in one race). It may vary within a ballot, unlike cov_; see data/rankings/README.md.
 #: The reserved item values (data/rankings/README.md, "Layout").
 RESERVED = {"(write-in)", "(overvote)"}
 CODE = re.compile(r"^c\d{2,}$")

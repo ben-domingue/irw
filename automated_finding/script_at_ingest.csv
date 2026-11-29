@@ -12,6 +12,9 @@ adami_2025_x3,core,data/adami_2025_purchase_retention.py,2026-11-27
 adami_2025_y1,core,data/adami_2025_purchase_retention.py,2026-11-27
 adami_2025_y2,core,data/adami_2025_purchase_retention.py,2026-11-27
 adami_2025_z1,core,data/adami_2025_purchase_retention.py,2026-11-27
+adelman_2014_fpp,core,data/adelman_2014_fpp.py,2026-11-28
+adelman_2014_fpp_spelling,core,data/adelman_2014_fpp.py,2026-11-28
+adelman_2014_fpp_vocab,core,data/adelman_2014_fpp.py,2026-11-28
 adesta_2025_ai_adoption,core,data/adesta_2025_sme_ai_adoption.py,2026-11-28
 adesta_2025_competitive_pressure,core,data/adesta_2025_sme_ai_adoption.py,2026-11-28
 adesta_2025_employee_adaptability,core,data/adesta_2025_sme_ai_adoption.py,2026-11-28
@@ -1085,6 +1088,8 @@ kornelia_2026_key_opinion_leader,core,data/kornelia_2026_florist_ewom.py,2026-11
 kornelia_2026_purchase_intention,core,data/kornelia_2026_florist_ewom.py,2026-11-23
 kornelia_2026_visual_branding,core,data/kornelia_2026_florist_ewom.py,2026-11-23
 kottwitz_2017_jobsatinfo14,cov,data/covariance/pmc_article_tables_am.py,2026-11-19
+kra_busan_2019_2023,rank,data/rankings/kra_racing.py,2026-11-29
+kra_jeju_2019_2023,rank,data/rankings/kra_racing.py,2026-11-29
 krejcova_2025_heas,core,data/krejcova_2025_heas_czech.py,2026-11-21
 kristianingsih_2026_x1,core,data/kristianingsih_2026_genz_adaptability.py,2026-11-23
 kristianingsih_2026_x2,core,data/kristianingsih_2026_genz_adaptability.py,2026-11-23
@@ -1991,6 +1996,8 @@ sreen_2017_subjective_norm,core,data/sreen_2017_green_purchase.py,2026-11-27
 stanifer_2015_ckdattitudes8,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
 stanifer_2015_ckdknowledge10,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
 stanifer_2015_ckdpractices8,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
+stein_2024_help_ld,core,data/stein_2024_help.R,2026-11-28
+stein_2024_help_naming,core,data/stein_2024_help.R,2026-11-28
 stewart_2020_chymhanx6,cov,data/covariance/pmc_article_tables_ai.py,2026-11-18
 suarezpinilla_2019_videos,core,data/timing_db/timing_db.R,2026-11-25
 sucipto_2026_genai_actual_use,core,data/sucipto_2026_genai_finlit.py,2026-11-25
@@ -2423,8 +2430,3 @@ zhu_2026_ls_vsc,core,data/zhu_2026_live_streaming_loneliness.py,2026-11-25
 zieff_2023_snapiv18,cov,data/covariance/pmc_article_tables_ad.py,2026-11-18
 zmavc_2022_bsmas6,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
 zulkiewicz_2024_antiindustry7,cov,data/covariance/pmc_article_tables_av.py,2026-11-19
-adelman_2014_fpp,core,data/adelman_2014_fpp.py,2026-11-28
-adelman_2014_fpp_spelling,core,data/adelman_2014_fpp.py,2026-11-28
-adelman_2014_fpp_vocab,core,data/adelman_2014_fpp.py,2026-11-28
-stein_2024_help_ld,core,data/stein_2024_help.R,2026-11-28
-stein_2024_help_naming,core,data/stein_2024_help.R,2026-11-28
