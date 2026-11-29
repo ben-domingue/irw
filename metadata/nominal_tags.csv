@@ -1,8 +1,35 @@
 table,age range,child age (for child-focused studies),sample,construct type,measurement tool,item format,primary language(s),construct name
 asap20train_nom,NA,NA,NA,NA,NA,NA,NA,NA
+berry_2020_cce_hindi_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Likert Scale/selected response,hin,"NCERT Hindi test, grades 7-8 (Haryana CCE evaluation)"
+berry_2020_cce_math_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Likert Scale/selected response,hin,"NCERT mathematics test, grades 7-8 (Haryana CCE evaluation)"
 blum_2018_imak_nom,NA,NA,NA,NA,NA,NA,NA,NA
 borges_brazil_residency_2024_cbt_nom,NA,NA,NA,NA,NA,NA,NA,NA
 borges_brazil_residency_2024_pbt_nom,NA,NA,NA,NA,NA,NA,NA,NA
+cabrerapommiez_2023_lecdis_nom,NA,NA,"Educational, Targeted/specific",Cognitive/educational,Test,Likert Scale/selected response,spa,Lecdis diagnostic test of disciplinary academic reading
+canada_eqao_g03_math_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,Mixed,eng; fra,EQAO grade 3 mathematics (Ontario)
+canada_eqao_g03_read_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,Mixed,eng; fra,EQAO grade 3 reading (Ontario)
+canada_eqao_g03_write_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,Mixed,eng; fra,EQAO grade 3 writing (Ontario)
+canada_eqao_g06_math_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,Mixed,eng; fra,EQAO grade 6 mathematics (Ontario)
+canada_eqao_g06_read_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,Mixed,eng; fra,EQAO grade 6 reading (Ontario)
+canada_eqao_g06_write_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,Mixed,eng; fra,EQAO grade 6 writing (Ontario)
+canada_eqao_g09_math_academic_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Mixed,eng; fra,"EQAO Grade 9 mathematics, academic (Ontario)"
+canada_eqao_g09_math_applied_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Mixed,eng; fra,"EQAO Grade 9 mathematics, applied (Ontario)"
+canada_eqao_g10_osslt_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Mixed,eng; fra,"OSSLT literacy (reading and writing), Ontario"
+chile_2010_inicia_pcdgeneralista_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2010: disciplinary knowledge test for generalist primary teachers (PCD Generalista)
+chile_2010_inicia_pcdlenguaje_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2010: disciplinary knowledge test in language (PCD Lenguaje)
+chile_2010_inicia_pcdmatematica_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2010: disciplinary knowledge test in mathematics (PCD Matemática)
+chile_2010_inicia_pcdp_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2010: disciplinary knowledge test for early childhood educators (PCDP)
+chile_2011_inicia_pcdbasica_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2011: disciplinary knowledge test for primary teachers (PCD Básica)
+chile_2011_inicia_pcdp_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2011: disciplinary knowledge test for early childhood educators (PCDP)
+chile_2011_inicia_pcpbasica_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2011: pedagogical knowledge test for primary teachers (PCP Básica)
+chile_2012_inicia_pcdbasica_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2012: disciplinary knowledge test for primary teachers (PCD Básica)
+chile_2012_inicia_pcdhistoria_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2012: disciplinary knowledge test in history (PCD Historia)
+chile_2012_inicia_pcdlenguaje_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2012: disciplinary knowledge test in language (PCD Lenguaje)
+chile_2012_inicia_pcdmatematica_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2012: disciplinary knowledge test in mathematics (PCD Matemática)
+chile_2012_inicia_pcdparvulos_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2012: disciplinary knowledge test for early childhood educators (PCD Párvulos)
+chile_2012_inicia_pcpbasica_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2012: pedagogical knowledge test for primary teachers (PCP Básica)
+chile_2012_inicia_pcpmedia_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2012: pedagogical knowledge test for secondary teachers (PCP Media)
+chile_2012_inicia_pcpparvulos_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2012: pedagogical knowledge test for early childhood educators (PCP Párvulos)
 choi_2020_ednet_listening_nom,NA,NA,"Educational, Internet-based",Cognitive/educational,Test,Likert Scale/selected response,eng,"TOEIC Listening (EdNet KT1, parts 1-4)"
 choi_2020_ednet_reading_nom,NA,NA,"Educational, Internet-based",Cognitive/educational,Test,Likert Scale/selected response,eng,"TOEIC Reading (EdNet KT1, parts 5-7)"
 cifar10h_nom,Adult (18+),NA,Internet-based,Cognitive/educational,Test,Likert Scale/selected response,eng,Image classification (CIFAR-10 object categories)
@@ -66,6 +93,14 @@ goldberg_2018_spa_computer_use_nom,NA,NA,NA,NA,NA,NA,NA,NA
 hachenberger_2025_stroop_main_nom,Adult (18+),NA,Targeted/specific,Cognitive/educational,Test,Likert Scale/selected response,ger,Stroop task
 hachenberger_2025_stroop_pilot_nom,Adult (18+),NA,Targeted/specific,Cognitive/educational,Test,Likert Scale/selected response,ger,Stroop task
 himmelstein-berlin_numeracy-2025_nom,NA,NA,NA,NA,NA,NA,NA,NA
+lithuania_2012_nssa_g04_mat_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade mathematics"
+lithuania_2012_nssa_g04_sk_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade reading"
+lithuania_2014_nssa_g04_mat_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade mathematics"
+lithuania_2014_nssa_g04_pp_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade world knowledge"
+lithuania_2014_nssa_g04_sk_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade reading"
+lithuania_2015_nssa_g04_mat_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade mathematics"
+lithuania_2015_nssa_g04_pp_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade world knowledge"
+lithuania_2015_nssa_g04_sk_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade reading"
 mthimkhulu_2023_pirls_reading_nom,NA,NA,NA,NA,NA,NA,NA,NA
 much_tte_2025_concentrationtask_nom,NA,NA,NA,NA,NA,NA,NA,NA
 much_tte_2025_matrixreasoning_nom,NA,NA,NA,NA,NA,NA,NA,NA
