@@ -5,6 +5,7 @@ alzahrani_2026_arabic_ld,curated:lexical_decision #1428,"visual lexical decision
 brysbaert_2016_dlp2,curated:lexical_decision #1428,"visual lexical decision, Dutch (DLP2); item = string shown"
 brysbaert_2019_dcp,curated:lexical_decision #1428,"online visual lexical decision, Dutch (Dutch Crowdsourcing Project); item = string shown"
 chromy_2026_czeled,curated:lexical_decision #1428,"visual lexical decision, Czech word forms (CzeLeD); item = string shown"
+fernandes_2023_mirror_ld,curated:lexical_decision #1428,"masked-primed visual lexical decision with mirrored-letter primes, European Portuguese, two studies (beginning readers to adults, with reading measures for grades 2-4; dyslexic and control adults), cov_study; item = target string"
 haro_2024_emotional_ld,curated:lexical_decision #1428,"visual lexical decision, Spanish emotional words; item = string shown"
 keuleers_2012_blp,curated:lexical_decision #1428,"visual lexical decision, British English (BLP); item = string shown"
 mandera_2020_ecp,curated:lexical_decision #1428,"online visual lexical decision, English (English Crowdsourcing Project); item = string shown"
