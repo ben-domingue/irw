@@ -336,9 +336,29 @@ def parse_coding_all(coding):
             for m in ANCHOR.finditer((coding or "").replace("\r", ""))}
 
 
+def bibtex_fields(bib):
+    """{field: value} for every `field = {value}` in a BibTeX entry. Braces in
+    the value may nest to any depth: openESM's titles protect capitals with
+    doubled braces ('... affect: {{An}} intensive ...'), which a one-level
+    pattern cannot match, so the title was dropped."""
+    bib, out, end = bib or "", {}, 0
+    for m in re.finditer(r"(\w+)\s*=\s*\{", bib):
+        if m.start() < end:                   # inside the previous value
+            continue
+        depth, i = 1, m.end()
+        while i < len(bib) and depth:
+            depth += {"{": 1, "}": -1}.get(bib[i], 0)
+            i += 1
+        if depth:                             # unbalanced: stop here
+            break
+        out[m.group(1)] = bib[m.end():i - 1]
+        end = i
+    return out
+
+
 def bibtex_to_reference(bib):
     """A first draft of the APA reference from openESM's BibTeX. Check it."""
-    f = dict(re.findall(r"(\w+)\s*=\s*\{((?:[^{}]|\{[^{}]*\})*)\}", bib or ""))
+    f = bibtex_fields(bib)
     if not f:
         return TODO
     clean = lambda s: re.sub(r"[{}]", "", s).strip()
