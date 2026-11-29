@@ -41,9 +41,10 @@ Columns:
 - agent_a / agent_b: the city's team codes, home (local) team first, as the source
   orders them. A code identifies a team's entry in one season: the same club re-enters
   under a new code each year (of 27,888 senior codes, 1,723 appear in two seasons and
-  none in more), so the codes do NOT link a team across seasons. team_a / team_b carry
-  the team names as printed, which a user can use to link seasons at their own risk:
-  names are not unique (5,673 names map to more than one code, within and across sports).
+  none in more), so the codes do NOT link a team across seasons. Team names are not
+  carried (Ben, 2026-11-29): they are free text, a few of 12,259 look like a person's full
+  name, and they would link seasons only unreliably (5,673 names map to more than one code).
+  Nor are the referee's remarks (Observaciones), venue names or coordinates.
 - score_a / score_b: goals, points or sets (volleyball: sets won, best of five; three
   volleyball rows carry point-like values, kept as recorded).
 - winner: agent_a / agent_b / draw from the scores.
@@ -112,7 +113,7 @@ SPORTS = {s for v in TABLES.values() for s in v} | {
 SENIOR = {"SENIOR", "SENIOR MASCULINO", "SENIOR FEMENINO", "SENIOR MIXTO"}
 MADRID = ZoneInfo("Europe/Madrid")
 COLUMNS = ["agent_a", "agent_b", "winner", "score_a", "score_b", "date", "homefield",
-           "season", "sex", "district", "group", "round", "category", "team_a", "team_b"]
+           "season", "sex", "district", "group", "round", "category"]
 
 
 def md5(path):
@@ -200,8 +201,7 @@ def main(src, out):
             "season": t["Codigo_temporada"].astype(int), "sex": t["Sexo_grupo"],
             "district": t["Distrito"],
             "group": t["Codigo_temporada"] + "-" + t["Codigo_competicion"] + "-" + t["Codigo_fase"] + "-" + t["Codigo_grupo"],
-            "round": t["Jornada"].astype(int), "category": t["Nombre_categoria"],
-            "team_a": t["Equipo_local"], "team_b": t["Equipo_visitante"]})
+            "round": t["Jornada"].astype(int), "category": t["Nombre_categoria"]})
         dec = o[o["winner"] != "draw"]
         p = (dec["winner"] == "agent_a").mean()
         z = (p - 0.5) / math.sqrt(0.25 / len(dec))
