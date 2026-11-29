@@ -209,7 +209,16 @@ def main(src, out):
             o["homefield"] = "agent_a"
         o = o[[c for c in COLUMNS if c in o.columns]].sort_values(["date", "group", "round"], kind="stable")
         assert len(o) >= 1000, table
-        o.to_csv(os.path.join(out, table + ".csv"), index=False)
+        ## the family has no validator (irw_validate checks item/resp tables), so the
+        ## structure is asserted here, and the file is written with csv as the other
+        ## competitions builders do (aiide_starcraft.py)
+        assert o["winner"].isin(["agent_a", "agent_b", "draw"]).all()
+        assert (o["agent_a"] != o["agent_b"]).all() and o.notna()[["agent_a", "agent_b", "date"]].all().all()
+        assert ((o["winner"] == "draw") == (o["score_a"] == o["score_b"])).all()
+        with open(os.path.join(out, table + ".csv"), "w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(list(o.columns))
+            w.writerows(o.astype(object).where(o.notna(), "").itertuples(index=False, name=None))
         agents = len(set(o["agent_a"]) | set(o["agent_b"]))
         report.append(f"  wrote {table}: {len(o)} matches, {agents} team codes, "
                       f"{o['group'].nunique()} groups, draws {int((o['winner'] == 'draw').sum())}, "
