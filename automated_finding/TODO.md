@@ -11,7 +11,9 @@ The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (
 - [x] Source hunt on the 70 code-named staged tables: 31 renamed 2026-11-28; 39 keep codes (no source).
 - [x] **Uploaded 2026-11-28 by Claude (Ben's go-ahead in-session):** 308 response tables (1,277,542 responses) to the
   item_response_warehouse_11 draft, 308/308 row-count verified. Ben published 2026-11-29; #3796 merged.
-- [ ] 8 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (SODDQ 24501126 is the best of them).
+- [x] 8 unworked leads worked 2026-11-29: 6 shipped (39 tables), 2 rejected (BATCH_LOG 2026-11-29).
+- [x] **Uploaded 2026-11-29 by Claude (Ben's go-ahead in-session):** the 39 lead tables (169,110 responses) to the
+  item_response_warehouse_11 draft (430 -> 469), 39/39 row-count verified. Ben publishes; then merge #3800.
 - [ ] Covariate labels: park_2025_kr_auto_satisfaction and rodriguez_2020_school_engagement HARVESTED 2026-11-28; after
   publication and the next weekly pipeline run, `build.py`, `audit_gaps.py --write`, PR.
 - [x] Item text BUILT 2026-11-29 (BATCH_LOG 2026-11-29): 50 tables staged in `automated_finding/itemtext_output/`,

@@ -28572,3 +28572,40 @@ dictionary rows. Kept as codes (no source, or initials only): bahida pc/cf (Fren
 kholid sat/at/au, liu py/pc, naturesa cy, and every block of halim_2025, marin, nafisa, pilathottathil, rifelin,
 sari, silalahi, wang_2026_tea -- none of those records has a description, companion file or findable paper.
 
+
+## 2026-11-29 — the last 8 unworked leads of 2026-11-27: 6 deposits, 39 tables, 169,110 responses; 2 rejected
+
+Ben, in-session: "work those 8 leads". Branch `ben-domingue/itemtext-leads-2026-11-29`. Every lead in
+`leads/repos_leads_2026-11-27.csv` now has a terminal status (74 shipped, 97 rejected_content, 12 skipped_pii,
+4 blocked_licence). All 39 tables pass `irw-validate --profile upload` and `irw_lint_covariates.py` (0 errors, 0
+warnings); every script pins its whole-row-duplicate count and accounts for every source column.
+
+- **anon_2026 (SODDQ, Zenodo 24501126) x6, 84,509 responses.** 602 Prolific adults: the 91-item development pool,
+  SODS, LPFS-BF 2.0, PSS-10, QCAE (QCAE half), E4N (other half; the deposit never expands the code). Pool items are raw
+  (59 of 68 R-keyed items correlate negatively with the NR mean). The deposit stores PSS 4/5/7/8 and QCAE 17/29
+  reversed and QCAE item 2 reversed under the name `QCAE_31_A` (identical to its own `AE_PR_QCAE_2_REVdone`); the
+  names make the reversal verifiable, so raw scoring is restored (4 - x, 5 - x). NIH Toolbox single items (three
+  pre-reversed), momentary items, unlabelled sliders and all derived scores not carried; PROLIFIC_PID dropped.
+- **kilavlevin_2025 (Zenodo 16934152) x2, 5,176.** Flipped-classroom anatomy course, 250 students. The final's
+  1/2/0 coding (correct / incorrect / not counted) reproduces the deposit's "partial grade" for every row; shipped
+  0/1. The weekly quizzes (85-99% of rows reproduced) and the retest (117 of 123) are not shipped: coding not
+  established. 12 session ratings (Zoom vs classroom) ship.
+- **maier_2022 (Mendeley 47jrp8w56h) x9, 6,446.** Product safety culture, 126 respondents. The record's appendix
+  labels every statement Cat-<page><position>; mapped onto the raw sheet and checked against the deposit's SPSS sheet:
+  all 52 shared labels agree cell for cell, equal or (the 19 marked inverse) exactly 6 - x. Raw ships.
+- **demo_2021 (Dataverse VUFJWS) x10, 26,026.** 286 Brazilian employees. The instrument PDF fixes x1-x91; the six
+  HRM blocks and the three well-being blocks reproduce the deposit's composites exactly (AVDC uses 24-26 and 28; the
+  authors' dropped item 27 is kept). The 30 virtues items ship as one table (factors not recoverable).
+- **dewi_2026 (Zenodo 18138574) x4, 7,137.** The workbook's second header row carries DL/DI/DLT/DT codes. 12 duplicate
+  rows, all straightliners, kept.
+- **zhu_2019 (Zenodo 3490549) x8, 39,816.** 948 Chongqing residents; each pinyin composite equals the sum of one
+  question block (checked every row). Same sample as Lin & Zeng (2025, SAGE Open, doi:10.1177/21582440251382154), whose
+  abstract names the theory but whose full text was not reachable, so tables keep the depositor's codes. Q4 is
+  urban/rural (539 / 409, the article's split).
+- **Rejected:** figshare 33264093 (Ha 2026, no codebook; labels repeat names); figshare 33106901 (about 85
+  participants, below the floor; rows are per-app SUS sessions).
+
+Staged: 39 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 39 tags_auto rows, 16 itemtext_provenance
+rows (anon, kilavlevin, zhu). Item text for maier, dewi and demo is with the item text lane (#3799), which writes their
+provenance rows. **Uploaded 2026-11-29** by Claude (Ben: "yes"): 39/39 to the item_response_warehouse_11 draft
+(430 -> 469), row-count verified by `red_up`. Ben publishes.
