@@ -53,6 +53,9 @@ DEWI-2026-DT (ship), DEMO-2021-SET (hold). 63 `__items.csv` now staged; these 13
 rights_register warnings on code collisions are leads only: rajandran's A1-10 match the Honarvar-KAP code pattern and
 PQ1-10 the Prodromal Questionnaire pattern; the wording shipped is the dengue KAP's own.
 
+**Uploaded 2026-11-29** by Claude (Ben: "yes"): 63/63 item text tables to the irw_text_4 draft, row-count verified,
+after the 13 maier/dewi response tables reached shard 11. Stamped `uploaded`. Issues entries: datapages/irw#470.
+
 ## 2026-11-27b — reverse-keyed items restored in 11 merged scripts (Ben's never-drop ruling)
 
 Ben ruled 2026-11-27: never drop reverse-keyed items, or a block, because it cannot be verified whether the depositors
