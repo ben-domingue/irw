@@ -1,4 +1,4 @@
-# item-text tables in the Redivis shards as of 2026-11-28
+# item-text tables in the Redivis shards as of 2026-11-29
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
 table,shard,status
@@ -489,6 +489,13 @@ deilkas_2019_saq,irw_text_3,published
 dejesus_2017_lequesne,irw_text,published
 dejesus_2017_sf36,irw_text,published
 dejonckheere_2018_esm_affect,irw_text_3,published
+demo_2021_hrm_involvement,irw_text_4,published
+demo_2021_hrm_performance,irw_text_4,published
+demo_2021_hrm_recruitment,irw_text_4,published
+demo_2021_hrm_rewards,irw_text_4,published
+demo_2021_hrm_training,irw_text_4,published
+demo_2021_hrm_work_conditions,irw_text_4,published
+demo_2021_org_virtues,irw_text_4,published
 den_kay_2025,irw_text_3,published
 denning_2020_saq,irw_text_4,published
 depression_anxiety_stress,irw_text,published
@@ -496,6 +503,10 @@ depue_2023_gds15,irw_text_3,published
 depue_2023_pwi,irw_text_3,published
 depue_2023_subjcog,irw_text_3,published
 derubeis_2017_arsq,irw_text,published
+dewi_2026_digital_infrastructure,irw_text_4,published
+dewi_2026_digital_leadership,irw_text_4,published
+dewi_2026_digital_literacy,irw_text_4,published
+dewi_2026_digital_transformation,irw_text_4,published
 di_riso_2025_contact_behavior,irw_text_2,published
 di_riso_2025_mask_emotion,irw_text,published
 ding_2020_covid_knowledge,irw_text_3,published
@@ -1264,6 +1275,22 @@ kuczyk_2024_facemask_fbe,irw_text_2,published
 kumlander_2018_scs,irw_text_2,published
 kushnir2017_anrt,irw_text,published
 kushnir2017_ftnd,irw_text_2,published
+lainidi_2026_silence_attitude,irw_text_4,published
+lainidi_2026_silence_control,irw_text_4,published
+lainidi_2026_silence_descriptive_norm,irw_text_4,published
+lainidi_2026_silence_injunctive_norm,irw_text_4,published
+lainidi_2026_silence_intent_certainty,irw_text_4,published
+lainidi_2026_silence_intention,irw_text_4,published
+lainidi_2026_silence_moral_norm,irw_text_4,published
+lainidi_2026_silence_situations,irw_text_4,published
+lainidi_2026_voice_attitude,irw_text_4,published
+lainidi_2026_voice_control,irw_text_4,published
+lainidi_2026_voice_descriptive_norm,irw_text_4,published
+lainidi_2026_voice_injunctive_norm,irw_text_4,published
+lainidi_2026_voice_intent_certainty,irw_text_4,published
+lainidi_2026_voice_intention,irw_text_4,published
+lainidi_2026_voice_moral_norm,irw_text_4,published
+lainidi_2026_voice_situations,irw_text_4,published
 laksmita_2020_mspss,irw_text_2,published
 lam_2015_gses,irw_text_4,published
 latifi_2026_insect_fear,irw_text_2,published
@@ -1393,8 +1420,25 @@ machado_2020_cat_separation,irw_text_2,published
 machivallianism_test_main,irw_text,published
 machivallianism_test_tipi,irw_text,published
 machivallianism_test_vcl,irw_text,published
+madhyamapurush_2026_authenticity,irw_text_4,published
+madhyamapurush_2026_behavioral_intention,irw_text_4,published
+madhyamapurush_2026_cultural_experience,irw_text_4,published
+madhyamapurush_2026_food_quality,irw_text_4,published
+madhyamapurush_2026_perceived_value,irw_text_4,published
+madhyamapurush_2026_physical_environment,irw_text_4,published
+madhyamapurush_2026_satisfaction,irw_text_4,published
+madhyamapurush_2026_service_quality,irw_text_4,published
 magiccats_ozono_2020,irw_text_2,published
 maharani_2025_ecommerce_uiux,irw_text_3,published
+maier_2022_psc_commitment,irw_text_4,published
+maier_2022_psc_communication,irw_text_4,published
+maier_2022_psc_ethics,irw_text_4,published
+maier_2022_psc_external,irw_text_4,published
+maier_2022_psc_holism,irw_text_4,published
+maier_2022_psc_regulation,irw_text_4,published
+maier_2022_psc_safety_systems,irw_text_4,published
+maier_2022_psc_trust,irw_text_4,published
+maier_2022_psc_understanding,irw_text_4,published
 majeed_2024_luxury_purchase,irw_text_2,published
 makkiyah_2023_eq,irw_text_3,published
 makkiyah_2023_gse,irw_text_3,published
@@ -1410,6 +1454,8 @@ malik_2018_organizational_motivation,irw_text_2,published
 malik_2018_social_motivation,irw_text_2,published
 malinowska_2021_saq_nurses,irw_text_2,published
 malinowska_2021_saq_physicians,irw_text_2,published
+manansala_2026_digital_accessibility,irw_text_4,published
+manansala_2026_satisfaction,irw_text_4,published
 mancone_2024_ravlt_recall,irw_text_2,published
 manolika_2021_mini_ipip,irw_text_2,published
 manolika_2021_movie_preferences,irw_text_2,published
@@ -1580,6 +1626,12 @@ modzelewska_2021_hbeliefs,irw_text_3,published
 moe2025_scs,irw_text_2,published
 mohammed_2021_job_satisfaction,irw_text,published
 mohammed_2021_patient_safety_culture,irw_text_2,published
+mola_2025_civic_engagement,irw_text_4,published
+mola_2025_digital_competence,irw_text_4,published
+mola_2025_online_part_political,irw_text_4,published
+mola_2025_online_part_social,irw_text_4,published
+mola_2025_satisfaction,irw_text_4,published
+mola_2025_trust_government,irw_text_4,published
 molino_2018_d5_scale,irw_text_2,published
 monier_2026_pot,irw_text_2,published
 montana_blasco_2026_content_freq,irw_text_3,published
@@ -1777,6 +1829,7 @@ paraguay_2021_women_partner,irw_text_3,published
 paraguay_2021_women_permission,irw_text_3,published
 paraguay_2021_women_public,irw_text_3,published
 paraguay_2021_women_roles,irw_text_3,published
+park_2025_kr_auto_satisfaction,irw_text_4,published
 pass20_klosowska_2025_dass_online,irw_text_2,published
 pass_vangsness_2019,irw_text,published
 pcl5_xiong_2025,irw_text_3,published
@@ -1837,6 +1890,11 @@ pezzuti_2025_coolpeople_main_trendy_usa,irw_text,published
 pezzuti_2025_coolpeople_powerful,irw_text,published
 pezzuti_2025_coolpeople_single-items,irw_text,published
 pezzuti_2025_coolpeople_warm,irw_text,published
+phillips_2023_behavior_change,irw_text_4,published
+phillips_2023_compliance,irw_text_4,published
+phillips_2023_covid_health_exp,irw_text_4,published
+phillips_2023_nature_engagement,irw_text_4,published
+phillips_2023_pandemic_stress,irw_text_4,published
 phq9_xiong_2025,irw_text_3,published
 phq_BrummerHoffman_2021,irw_text_2,published
 phq_insomnia_wang2025,irw_text,published
@@ -1886,6 +1944,9 @@ presenteeism_golz_2024,irw_text_2,published
 preussmattsson_2022_ownership,irw_text,published
 previc_bohn2023,irw_text_2,published
 prihandoko_2025_ews,irw_text_3,published
+prihandoko_2026_academic_alienation,irw_text_4,published
+prihandoko_2026_cyberloafing,irw_text_4,published
+prihandoko_2026_digital_disconnected,irw_text_4,published
 prilyasinta_2026_connectedness,irw_text_3,published
 prilyasinta_2026_identity,irw_text_3,published
 prilyasinta_2026_intensity,irw_text_3,published
@@ -1933,6 +1994,8 @@ queiros_2018_qcae,irw_text_2,published
 quinn_2023_roommate_cesd,irw_text_2,published
 rahm_2017_panas,irw_text_2,published
 rahman_2022_phq9,irw_text_2,published
+rajandran_2024_dengue_attitude,irw_text_4,published
+rajandran_2024_dengue_practice,irw_text_4,published
 rajeev_2025_bigfive,irw_text_3,published
 rajeev_2025_panas,irw_text_3,published
 rajeev_2025_superstition,irw_text_3,published
@@ -2749,6 +2812,13 @@ zhang_2025_normative_pressure,irw_text_2,published
 zhang_2025_parent_literacy_beliefs,irw_text_3,published
 zhang_2026_ai_companion,irw_text_3,published
 zhang_2026_episode_affect,irw_text_3,published
+zhang_2026_ich_cultural_heritage_value,irw_text_4,published
+zhang_2026_ich_cultural_identity,irw_text_4,published
+zhang_2026_ich_design_aesthetics,irw_text_4,published
+zhang_2026_ich_emotional_attachment,irw_text_4,published
+zhang_2026_ich_emotional_connection,irw_text_4,published
+zhang_2026_ich_knowledge_acquisition,irw_text_4,published
+zhang_2026_ich_perceived_playfulness,irw_text_4,published
 zhang_2026_ipip_fairness,irw_text_3,published
 zhang_2026_ipip_forgiveness,irw_text_3,published
 zhang_2026_ipip_gratitude,irw_text_3,published
