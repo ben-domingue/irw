@@ -23,6 +23,10 @@ The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (
 - [x] **Uploaded 2026-11-29 by Claude (Ben's go-ahead in-session):** 63 item text tables to the irw_text_4 draft
   (230 -> 293), 63/63 row-count verified; `uploaded` stamped in itemtext_provenance.csv and mapping_verification.csv.
   Issues-page entries: datapages/irw#470 (mola x6, prihandoko x3 translations; zhang_2026_ich x7 code order). Ben publishes.
+- [x] **demo_2021 ruled 2026-11-29 (Ben: "let's go with your suggestion"):** org_virtues + hrm x6 SHIP (DEMO-2021-OWN:
+  both scales' authors are on the CC0 Dataverse record); positive_affect, negative_affect, work_realization stay HELD
+  (DEMO-2021-EBET). The 7 built (Portuguese + IRW English), gated, uploaded to the irw_text_4 draft (293 -> 300), 7/7
+  verified, stamped. Issues-page entries on datapages/irw. Ben publishes.
 - [ ] Code-named, no source found: hindarwati_2026 x11, karmawan_2026_dl, zegarrajara_2026_ux1-3 (2026-11-27 batch).
 
 ## Reverse-keyed items restored 2026-11-27 (branch data/restore-reverse-keyed)
