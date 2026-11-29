@@ -28452,7 +28452,9 @@ the 76 the scorer judged unbuildable (it built 4 the scorer had missed: text-Lik
 .sav). Same procedure and screens as the main batch: licence on the record, reserved + dedupe checks, PII rules,
 pinned EXPECTED_DUP_ROWS with every nonzero count examined, `irw-validate --profile upload` and
 `irw_lint_covariates.py` clean on all 308. Scripts generated from one template (configs cfgA/cfgA2/cfgB/cfgC).
-Staged, not uploaded. Branch `ben-domingue/repos-leads-2026-11-28` (#3795 was squash-merged).
+**Uploaded 2026-11-28** by Claude (Ben: "yes, upload them"): all 308 to the item_response_warehouse_11 draft
+(122 -> 430 tables), 308/308 row-count verified by `red_up`, no retries. No item text in this batch. Ben publishes.
+Branch `ben-domingue/repos-leads-2026-11-28` (#3795 was squash-merged).
 
 **Outcomes** (all 163 now carry a status): 68 shipped (52 deposits; halim_2024 joins two Zenodo versions), 95
 rejected_content, 12 skipped_pii, 4 blocked_licence, 8 unworked.
