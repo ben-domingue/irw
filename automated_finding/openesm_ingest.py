@@ -356,6 +356,30 @@ def bibtex_fields(bib):
     return out
 
 
+NAME_PARTICLES = {"van", "von", "de", "der", "den", "ter", "ten", "te", "het",
+                  "'t", "op", "zu", "da", "das", "do", "dos", "di", "du", "del",
+                  "della", "la", "le"}
+
+
+def bibtex_name(a):
+    """One BibTeX author -> (last, first). Takes 'Last, First' and biblatex's
+    extended form ('family=Woerkom, given=Marianne, prefix=van, ...'). APA
+    keeps a name particle with the surname ('van Woerkom, M.'), so useprefix
+    is ignored: openESM sets it both ways for 'van'. A prefix that is not a
+    particle is a given name Zotero misread ('family=Sun, given=Tai,
+    prefix=hui' in 0017_jang; Crossref has Sun, Tai hui) and goes back there."""
+    if not re.match(r"\s*(?:family|given)=", a):
+        last, _, first = a.partition(",")
+        return last.strip(), first.strip()
+    k = dict(p.strip().split("=", 1) for p in a.split(",") if "=" in p)
+    last, first, pre = (k.get(x, "").strip() for x in ("family", "given", "prefix"))
+    if pre and all(w.lower() in NAME_PARTICLES for w in pre.split()):
+        last = f"{pre} {last}"
+    elif pre:
+        first = f"{first} {pre[:1].upper()}{pre[1:]}".strip()   # -> T. H.
+    return last, first
+
+
 def bibtex_to_reference(bib):
     """A first draft of the APA reference from openESM's BibTeX. Check it."""
     f = bibtex_fields(bib)
@@ -364,9 +388,9 @@ def bibtex_to_reference(bib):
     clean = lambda s: re.sub(r"[{}]", "", s).strip()
     names = []
     for a in clean(f.get("author", "")).split(" and "):
-        last, _, first = a.partition(",")
-        ini = " ".join(p[0] + "." for p in re.split(r"[\s-]+", first.strip()) if p)
-        names.append(f"{last.strip()}, {ini}".strip(", "))
+        last, first = bibtex_name(a)
+        ini = " ".join(p[0] + "." for p in re.split(r"[\s-]+", first) if p)
+        names.append(f"{last}, {ini}".strip(", "))
     auth = (", ".join(names[:-1]) + ", & " + names[-1]) if len(names) > 1 else names[0]
     year = (f.get("year") or f.get("date", "")[:4])
     venue = clean(f.get("journaltitle") or f.get("journal") or "")

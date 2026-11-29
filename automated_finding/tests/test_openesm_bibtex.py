@@ -1,13 +1,14 @@
 """openesm_ingest.bibtex_to_reference: titles with doubled braces ({{An}}) must
 not be dropped (#3421). The two entries are openESM's own BibTeX for
-0015_flueckiger and 0051_johannes."""
+0015_flueckiger and 0051_johannes; 0017_jang's tests biblatex's extended
+name format (family=Sun, given=Tai, prefix=hui)."""
 import sys
 import unittest
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE))
-from openesm_ingest import bibtex_fields, bibtex_to_reference  # noqa: E402
+from openesm_ingest import bibtex_fields, bibtex_name, bibtex_to_reference  # noqa: E402
 
 FLUECKIGER = (
     "@article{flueckiger2014,\n"
@@ -44,6 +45,24 @@ JOHANNES = (
     "  doi = {10.1080/15213269.2020.1768122}\n"
     "}")
 
+JANG = (
+    "@article{jang2024,\n"
+    "  title = {A digital phenotyping dataset for impending panic symptoms: "
+    "{{A}} prospective longitudinal study},\n"
+    "  shorttitle = {A digital phenotyping dataset for impending panic symptoms},\n"
+    "  author = {Jang, Sooyoung and family=Sun, given=Tai, prefix=hui, "
+    "useprefix=false and Shin, Seunghyun and Lee, Heon-Jeong and Shin, Yu-Bin "
+    "and Yeom, Ji Won and Park, Yu Rang and Cho, Chul-Hyun},\n"
+    "  date = {2024-11-21},\n"
+    "  journaltitle = {Scientific Data},\n"
+    "  shortjournal = {Sci Data},\n"
+    "  volume = {11},\n"
+    "  number = {1},\n"
+    "  pages = {1264},\n"
+    "  publisher = {Nature Publishing Group},\n"
+    "  doi = {10.1038/s41597-024-04147-6}\n"
+    "}")
+
 
 class TestBibtex(unittest.TestCase):
     def test_flueckiger_title_kept(self):
@@ -61,6 +80,28 @@ class TestBibtex(unittest.TestCase):
             "relationship between online vigilance and affective well-being in "
             "everyday life: Combining smartphone logging with experience sampling. "
             "Media Psychology, 24(5), 581-605.")
+
+    def test_jang_extended_name(self):
+        # Crossref (10.1038/s41597-024-04147-6) has Sun, Tai hui
+        self.assertEqual(
+            bibtex_to_reference(JANG),
+            "Jang, S., Sun, T. H., Shin, S., Lee, H. J., Shin, Y. B., Yeom, J. W., "
+            "Park, Y. R., & Cho, C. H. (2024). A digital phenotyping dataset for "
+            "impending panic symptoms: A prospective longitudinal study. "
+            "Scientific Data, 11(1), 1264.")
+
+    def test_extended_name_forms(self):
+        self.assertEqual(bibtex_name("family=Sun, given=Tai, prefix=hui, useprefix=false"),
+                         ("Sun", "Tai Hui"))
+        self.assertEqual(bibtex_name("family=Halem, given=Sjoerd, prefix=van, useprefix=true"),
+                         ("van Halem", "Sjoerd"))
+        # 0063_van_woerkom: useprefix=false on a real particle; APA keeps it
+        self.assertEqual(bibtex_name("family=Woerkom, given=Marianne, prefix=van, useprefix=false"),
+                         ("van Woerkom", "Marianne"))
+        self.assertEqual(bibtex_name("family=Berg, given=Anna, prefix=van der"),
+                         ("van der Berg", "Anna"))
+        self.assertEqual(bibtex_name("family=Siepe, given=Björn S."), ("Siepe", "Björn S."))
+        self.assertEqual(bibtex_name("Mata, Jutta"), ("Mata", "Jutta"))
 
     def test_title_is_not_shorttitle(self):
         f = bibtex_fields(FLUECKIGER)
