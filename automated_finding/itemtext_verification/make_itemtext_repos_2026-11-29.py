@@ -2,7 +2,7 @@
 """Item text for the 2026-11-27 repos sweep and its 2026-11-28 leads (automated_finding Step 3.5, built after the
 response tables were published).
 
-    python3 make_itemtext_repos_2026-11-29.py <src_root> [<resp_dir>]
+    python3 make_itemtext_repos_2026-11-29.py <src_root> [<resp_dir>] [<builder,builder,...>]
 
 <src_root> holds one sub-directory per deposit with that deposit's files exactly as downloaded:
   lainidi/   figshare 35134597: "TPB 2026 study data.xlsx" (Variable codebook sheet),
@@ -15,6 +15,9 @@ response tables were published).
   prihandoko/ Zenodo 20927847: Data_SmartPLS_Cyberloafing_DigitalDisconnectedness_AcademicAlienation.xlsx
   rajandran/ Dataverse 10.7910/DVN/NZHDQX: data_original (the .sav, format=original)
   park/      Dataverse 10.7910/DVN/OH8PKW: codebook.xlsx (datafile 12100298)
+  maier/     Mendeley 10.17632/47jrp8w56h v4: raw.xlsx ("2021-11-02 Survey raw and imputed (english).xlsx"),
+             appendix.pdf (Product_Safety_Culture_APPENDIX.pdf; needs pdftotext)
+  dewi/      Zenodo 18138574: data.xlsx (the record's one workbook)
 <resp_dir> defaults to automated_finding/irw_output and must hold the published response tables.
 
 Each builder ties text to the IRW item code by the SAME derivation the data/ script uses (the code printed beside
@@ -27,6 +30,7 @@ named third-party instrument (or that reproduce one) are not built here; see ite
 English in *_translated for mola_2025_* and prihandoko_2026_* is IRW's own translation.
 """
 import csv
+import difflib
 import re
 import subprocess
 import sys
@@ -465,7 +469,72 @@ def park(src):
     write(table, rows_for(table, inst, items, {}, section, item_anchors=an), translated=False)
 
 
+# ---------------------------------------------------------------------------------------------
+MAIER_ORDER = ["Saf", "Eth", "Eco", "Und", "Com", "Tru", "Reg", "Who", "Cmt"]
+MAIER_F = ["Saf-F1", "Cmt-F2", "Eth-F3", "Eco-F4", "Und-F5", "Com-F6", "Tru-F7", "Reg-F8", "Who-F9", "Cmt-F10"]
+MAIER_TABLES = {"Saf": "safety_systems", "Eth": "ethics", "Eco": "external", "Und": "understanding",
+                "Com": "communication", "Tru": "trust", "Reg": "regulation", "Who": "holism", "Cmt": "commitment"}
+
+
+def _squash(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def maier(src):
+    """Mendeley 10.17632/47jrp8w56h v4, CC BY 4.0. The English raw sheet's 55 statement columns are headed
+    "Q<k> - How much do you agree with the statements? [<page>] - <statement>"; data/maier_2022_product_safety_culture.py
+    labels them positionally with the appendix's Cat-<page><position> labels (LABELS below, the same derivation).
+    That position-to-label step is checked here against the record's Product_Safety_Culture_APPENDIX.pdf Table A1,
+    which prints every label beside its statement: each header's statement must equal Table A1's statement for the
+    label it was given (letters and digits only; a shared run of at least 20 of the statement's first 40 characters
+    in the 200 after the label, so the PDF's hyphenation, 'recognizably'/'recognisably' and Cmt-E9's 'as to' pass) -- so the tie is by text, not by position. Prompt -> section_prompt (one per page); no anchor wording
+    is deposited, so option_text is blank. The survey ran in German (90) and English (36); the English statements
+    ship (the German workbook has the German)."""
+    labels = [f"{c}-{p}{i + 1}" for p in "ABCDE" for i, c in enumerate(MAIER_ORDER)] + MAIER_F
+    d = pd.read_excel(Path(src) / "maier" / "raw.xlsx", sheet_name="Rawdata (valid-only)", nrows=0)
+    heads = list(d.columns[3:58])
+    t = subprocess.run(["pdftotext", "-layout", str(Path(src) / "maier" / "appendix.pdf"), "-"],
+                       capture_output=True, text=True, check=True).stdout
+    a1 = _squash(t[t.index("Table A1"):t.index("Table A2")])
+    text, prompt = {}, {}
+    for lab, h in zip(labels, heads):
+        m = re.match(r"^(Q\d - How much do you agree with the statements\?) \[([A-F])\] - (.+)$", h.strip())
+        assert m and m.group(2) == lab.split("-")[1][0], (lab, h)
+        text[lab] = m.group(3)
+        prompt[lab] = m.group(1).split(" - ", 1)[1]
+        # Table A1 row: the label, the category, then the statement; compare the statement's first 28 letters
+        k = a1.rfind(_squash(lab))   # last hit: the caption names Eco-E3, Reg-C7, Reg-F8 first
+        assert k >= 0, lab
+        stem, seg = _squash(m.group(3))[:40], a1[k:k + 200]
+        hit = difflib.SequenceMatcher(None, stem, seg, autojunk=False).find_longest_match(0, len(stem), 0, len(seg))
+        assert hit.size >= 20, (lab, m.group(3))
+    inst = "Product safety culture survey (Maier 2022), Table A1 of the deposited appendix"
+    for code, short in MAIER_TABLES.items():
+        table = f"maier_2022_psc_{short}"
+        its = [lab for lab in labels if lab.startswith(code + "-")]
+        section = {c: (f"{table}_page_{c.split('-')[1][0].lower()}", prompt[c], "") for c in its}
+        write(table, rows_for(table, inst, {c: text[c] for c in its}, {}, section), translated=False)
+
+
+# ---------------------------------------------------------------------------------------------
+def dewi(src):
+    """Zenodo 18138574, CC BY 4.0. The workbook's first row is the English statement ("In my organization, ..."),
+    its second row the item code, column by column; data/dewi_2026_digital_transformation.py keeps the code, so
+    code and text come from one column. No anchors in the deposit: option_text blank."""
+    d = pd.read_excel(Path(src) / "dewi" / "data.xlsx", header=None, nrows=2)
+    text = {str(d.iat[1, c]).strip(): str(d.iat[0, c]) for c in d.columns}
+    inst = ("Digital leadership, digital infrastructure, digital literacy and digital transformation questionnaire, "
+            "Indonesian pulp and paper sector (Dewi, Sofian, Simangunsong & Syahchari 2026)")
+    for table, pre in (("dewi_2026_digital_leadership", "DL"), ("dewi_2026_digital_infrastructure", "DI"),
+                       ("dewi_2026_digital_literacy", "DLT"), ("dewi_2026_digital_transformation", "DT")):
+        codes = [c for c in text if re.fullmatch(pre + r"\d+", c)]
+        write(table, rows_for(table, inst, {c: text[c] for c in codes}, {}), translated=False)
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
-    for f in (lainidi, phillips, madhya, zhang, manansala, mola, prihandoko, rajandran, park):
+    only = sys.argv[3].split(",") if len(sys.argv) > 3 else None
+    for f in (lainidi, phillips, madhya, zhang, manansala, mola, prihandoko, rajandran, park, maier, dewi):
+        if only and f.__name__ not in only:
+            continue
         f(root)

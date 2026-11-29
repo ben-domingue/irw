@@ -40,6 +40,16 @@ AGQ-3x2 (all hold).
 questionnaire (provenance corrected); its metacognition items are the MAI (hold) and its achievement goals the 3x2 AGQ
 (new hold row AGQ-3x2) in any case.
 
+**Addendum, same day: three deposits from the 8-leads lane (response tables staged, not yet uploaded; 23 tables).**
+Built 13: maier_2022_psc x9 (the author's own product safety culture survey, English column headers; every
+position-assigned label re-checked against the statement Table A1 of the deposited appendix prints for it -- mapping
+VERIFIED; the appendix's "Confidential - ISO 16016" footer is a template mark on a CC BY 4.0 deposit) and dewi_2026 x4
+(code and statement in one column; no source cited, stems matched no published instrument). Held 10: demo_2021 x10
+(Portuguese instrument PDF; organizational moral virtues, EPPRH and EBET are published Brazilian scales; two scale
+authors are among the depositors, so a ruling could ship them). Gates: validate_items 13/13 PASS, audit_batch 11 PASS /
+2 WARN (Eco-E3, Reg-C7, Reg-F8, the author's high-missingness items), irw-validate clean. Register rows MAIER-2022-PSC,
+DEWI-2026-DT (ship), DEMO-2021-SET (hold). 63 `__items.csv` now staged; these 13 must follow their response tables.
+
 rights_register warnings on code collisions are leads only: rajandran's A1-10 match the Honarvar-KAP code pattern and
 PQ1-10 the Prodromal Questionnaire pattern; the wording shipped is the dengue KAP's own.
 

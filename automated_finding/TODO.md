@@ -16,7 +16,9 @@ The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (
   publication and the next weekly pipeline run, `build.py`, `audit_gaps.py --write`, PR.
 - [x] Item text BUILT 2026-11-29 (BATCH_LOG 2026-11-29): 50 tables staged in `automated_finding/itemtext_output/`,
   gated. 62 of the 112 candidates not built (named or adapted third-party instruments held; wording unreachable).
-- [ ] Upload the 50 item text tables to irw_text_4 (Ben's go-ahead), stamp `uploaded` in itemtext_provenance.csv and
+- [x] Addendum 2026-11-29: maier_2022_psc x9 and dewi_2026 x4 built (13 more staged; upload only after their response
+  tables); demo_2021 x10 held (DEMO-2021-SET; two scale authors are depositors -- Ben's ruling could ship them).
+- [ ] Upload the 63 item text tables to irw_text_4 (Ben's go-ahead), stamp `uploaded` in itemtext_provenance.csv and
   mapping_verification.csv, then itemtext_issues.qmd entries for the 9 IRW-translated tables (mola_2025 x6,
   prihandoko_2026 x3).
 - [ ] Code-named, no source found: hindarwati_2026 x11, karmawan_2026_dl, zegarrajara_2026_ux1-3 (2026-11-27 batch).
