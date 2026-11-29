@@ -97,6 +97,19 @@ LICENCES = {
     "CC BY-SA 4.0": "CC BY-SA 4.0", "CC0 1.0": "CC0 1.0", "GPL-3.0": "GPL-3.0",
 }
 
+# Labels LICENCES does not know, read and ruled on for one record each:
+# record -> (licence carried, sentence for the dictionary notes).
+LICENCE_RULINGS = {
+    "0075": ("CC0 1.0",
+             "Licence: CC0 1.0 with an added no-reidentification clause (LICENSE "
+             "in github.com/digital-wellbeing/open-play, section 5): \"Users must "
+             "not attempt to reidentify, deanonymize, or otherwise link the data "
+             "to specific individuals. This includes combining the dataset with "
+             "other information sources for the purpose of reidentification.\" "
+             "The clause also bars sharing derived data in a way that could "
+             "enable reidentification. Cleared on #3421 (2026-11-15)."),
+}
+
 
 
 def norm_licence(name):
@@ -124,6 +137,7 @@ NA_LABEL = re.compile(r"not applicable|\bn/?a\b|don.?t know|no answer|"
 ANCHOR = re.compile(r"(-?\d+(?:\.\d+)?)\s*=\s*(.*?)\s*"
                     r"(?=(?:\s-?\d+(?:\.\d+)?\s*=)|\n|$)")
 TODO = "TODO"
+COMPOSITE = re.compile(r"\b(?:mean|average|sum|total|product(?: term)?) of\b", re.I)
 MIN_IDS = 100                               # datastandard.md sample floor
 ESM_MIN_IDS = 30                            # ESM floor (#3421): people, and
 ESM_MIN_MEDIAN = 20                         # pooled median responses per person per item
@@ -197,18 +211,31 @@ def download(rec, filename):
     return path
 
 
+def osf_node(guid):
+    """The OSF project behind a guid. openESM sometimes links a file
+    (0039_kuczynski's osf.io/huz67 is DailyDiary.csv in project wtbx8), and a
+    licence belongs to the project, so follow a file to the node holding it."""
+    r = requests.get(f"https://api.osf.io/v2/nodes/{guid}/", headers=HEADERS, timeout=60)
+    if r.status_code == 404:
+        f = get_json(f"https://api.osf.io/v2/files/{guid}/")
+        node = f["data"]["relationships"]["target"]["data"]["id"]
+        return get_json(f"https://api.osf.io/v2/nodes/{node}/"), f"file {guid} in node {node}"
+    r.raise_for_status()
+    return r.json(), f"node {guid}"
+
+
 def original_licence(link):
     """Best effort: the original deposit's licence from OSF or Zenodo."""
     link = link or ""
     try:
         m = re.search(r"osf\.io/([a-z0-9]{5})", link, re.I)
         if m:
-            node = get_json(f"https://api.osf.io/v2/nodes/{m.group(1)}/")
+            node, where = osf_node(m.group(1))
             rel = node["data"]["relationships"].get("license")
             if not rel:
-                return "none recorded on OSF", f"OSF API, node {m.group(1)}"
+                return "none recorded on OSF", f"OSF API, {where}"
             lic = get_json(rel["links"]["related"]["href"])
-            return lic["data"]["attributes"]["name"], f"OSF API, node {m.group(1)}"
+            return lic["data"]["attributes"]["name"], f"OSF API, {where}"
         m = re.search(r"figshare\.com/articles/(?:[^/]+/)*?(\d{6,})", link)
         if m:
             art = get_json(f"https://api.figshare.com/v2/articles/{m.group(1)}")
@@ -342,7 +369,7 @@ def plan(args):
     if state and not state.startswith("planned") and not args.force:
         sys.exit(f"{did} is already in IRW ({state}). --force to re-plan anyway.")
     label = rec.get("license", "")
-    if label not in LICENCES:
+    if label not in LICENCES and num not in LICENCE_RULINGS:
         sys.exit(f"{did}: openESM licence {label!r} is not one this tool knows. "
                  "Read it and rule on it first (datastandard.md, 'Before you start').")
 
@@ -388,6 +415,9 @@ def plan(args):
              "not built; resolve this flag by saying so, and emit nothing.")
 
     # ---- order, wave, date -------------------------------------------------
+    # A structure column can be present and empty: 0046_ringwald ships day and
+    # beep as NA throughout.
+    filled = lambda c: c in df.columns and df[c].notna().any()
     times = [c for c in df.columns if feats.get(c, {}).get("variable_type") in TIME_TYPES]
     prefer = ["answer", "start", "creat", "complet", "end", "issued", "sent", "schedul"]
     times.sort(key=lambda c: next((i for i, p in enumerate(prefer)
@@ -420,21 +450,22 @@ def plan(args):
         if dup:
             flag(f"{dup} prompts share a time stamp with another prompt of the "
                  "same person; they will be numbered in file order. Check why.")
-        if "counter" in df.columns or {"day", "beep"} <= set(df.columns):
-            key = ["counter"] if "counter" in df.columns else ["day", "beep"]
+        key = (["counter"] if filled("counter")
+               else [c for c in ("day", "beep") if filled(c)] if filled("day") else [])
+        if key:
             o = df[["id"] + key].assign(_t=ts).dropna(subset=["_t"])
             disagree = int((o.groupby("id")["_t"].rank(method="first")
-                            != o.sort_values(key).groupby("id").cumcount()
+                            != o.sort_values(key, kind="stable").groupby("id").cumcount()
                             .reindex(o.index) + 1).sum())
             if disagree:
                 flag(f"time order and {key} order disagree for {disagree} prompts. "
                      "Usually the time stamp is right (in 0018_bailon the file "
                      "listed App rows before Web rows); confirm.")
-    elif "counter" in df.columns:
+    elif filled("counter"):
         order = {"by": "counter", "column": "counter"}
         flag("no time stamps: `wave` = openESM `counter` (the scheduled prompt "
              "number), so missed prompts leave gaps; no `date`.")
-    elif {"day", "beep"} <= set(df.columns):
+    elif filled("day") and filled("beep"):
         b = pd.to_numeric(df["beep"], errors="coerce")
         d = pd.to_numeric(df["day"], errors="coerce")
         order = {"by": "day_beep", "day_min": int(d.min()), "beep_min": int(b.min()),
@@ -444,7 +475,11 @@ def plan(args):
              f"the sampling scheme ({rec.get('sampling_scheme')!r}); no `date`.")
     else:
         order = {"by": TODO}
-        flag("no time stamp, counter or day/beep: decide what `wave` is")
+        empty = [c for c in ("counter", "day", "beep") if c in df.columns and not filled(c)]
+        flag("no time stamp, counter or day/beep"
+             + (f" ({', '.join(empty)} present but empty throughout)" if empty else "")
+             + ": decide what `wave` is. File order is not evidence of time order; "
+             "check the paper or the original deposit before using it.")
 
     # ---- items ---------------------------------------------------------------
     issues = {"range": [], "na": Counter(), "ac": [], "noanchor": []}
@@ -613,11 +648,24 @@ def plan(args):
                  "not_shipped, or merge the table into one that clears the floor "
                  "only if it is the same instrument. The "
                  "generated script checks the tables as shipped.")
-    singles = [t["name"] for t in tables if len(t["items"]) == 1]
-    if singles:
-        flag(f"{len(singles)} proposed table(s) hold a single item ({', '.join(singles)}). "
-             "Decide for each whether it belongs with a neighbouring table of the "
-             "same questionnaire, stands alone, or is not shipped.")
+    small = [f"{t['name']} ({len(t['items'])})" for t in tables if len(t["items"]) < 3]
+    if small:
+        flag(f"{len(small)} proposed table(s) hold fewer than 3 items: {', '.join(small)}. "
+             "datastandard.md's floor is 3 distinct items (ruled 2026-10-19), and "
+             "merging with an unrelated block does not clear it. Merge each into a "
+             "neighbouring table only if it is the same questionnaire; otherwise "
+             "move it to `not_shipped`.")
+    composite = []
+    for e in [e for t in tables for e in t["items"]] + candidates:
+        f = feats[e["column"]]
+        m = COMPOSITE.search(f.get("description", "") + " " + coding_of(f))
+        if m:
+            composite.append(f"{e['column']} ({m.group(0)!r})")
+    if composite:
+        flag("Described as computed from other items, so a composite, not a "
+             f"response (datastandard.md, 'Subscale aggregate columns'): "
+             f"{'; '.join(composite)}. Move each to `not_shipped` unless the paper "
+             "or deposit shows it is a single raw rating.")
     for t in tables:
         if len(t["name"]) > 40:
             flag(f"table name {t['name']} is over 40 characters")
@@ -648,7 +696,7 @@ def plan(args):
 
     olic, how = original_licence(rec.get("link_to_data"))
     olic = norm_licence(olic) if olic != TODO else olic
-    carried = LICENCES[label]
+    carried, ruled_note = LICENCE_RULINGS.get(num, (LICENCES.get(label), ""))
     flag(f"Licence: openESM {label!r}; original deposit {olic!r} ({how}). IRW "
          "carries openESM's label when it is stricter (ruled 2026-10-04); if the "
          "two differ, the difference goes in the notes and in the report to openESM.")
@@ -672,9 +720,11 @@ def plan(args):
             n_days=rec.get("n_days"), n_beeps_per_day=rec.get("n_beeps_per_day")),
         original_licence=OrderedDict(value=olic, how=how),
         licence=carried,
+        licence_note=ruled_note,
         reference=bibtex_to_reference(rec.get("reference_a")),
         script=script,
         input=OrderedDict(n_rows=len(df), n_ids=int(df["id"].nunique())),
+        exclude_ids=[],
         order=order, date=date,
         tables=tables, candidates=candidates, not_shipped=not_shipped,
         itemtext=OrderedDict(
@@ -769,6 +819,11 @@ def check_spec(spec):
     errs += [f"flag {i}: no resolution -- {f['what'][:70]}"
              for i, f in enumerate(spec["flags"], 1)
              if not (f.get("resolution") or "").strip()]
+    ex = spec.get("exclude_ids", [])
+    if not isinstance(ex, list) or len(set(map(str, ex))) != len(ex):
+        errs.append("exclude_ids: a list of distinct ids")
+    errs += [f"{t['name']}: dict_note must be a string" for t in spec["tables"]
+             if not isinstance(t.get("dict_note", ""), str)]
     if spec["candidates"]:
         errs.append("candidates is not empty: move each into a table or not_shipped")
     names = [t["name"] for t in spec["tables"]]
@@ -851,6 +906,7 @@ MIN_IDS, ESM_MIN_IDS, ESM_MIN_MEDIAN = {min_ids}, {esm_min_ids}, {esm_min_median
 REC = {zrec!r}
 FILENAME = {filename!r}
 N_ROWS, N_IDS = {n_rows!r}, {n_ids!r}
+EXCLUDE_IDS = {exclude_ids}        # dropped; why is in the coding notes
 ORDER = {order}
 DATE = {date}
 ITEMTEXT = {itemtext_spec}
@@ -951,6 +1007,10 @@ def main():
     os.makedirs(ITEMDIR, exist_ok=True)
     df = load()
     assert len(df) == N_ROWS and df["id"].nunique() == N_IDS, df.shape
+    if EXCLUDE_IDS:
+        gone = df["id"].astype(str).isin(EXCLUDE_IDS)
+        assert df.loc[gone, "id"].nunique() == len(EXCLUDE_IDS), "an EXCLUDE_IDS id is absent"
+        df = df.loc[~gone].copy()
     df = add_wave_date(df)
     keep = ["id", "wave"] + (["date"] if DATE else [])
     for table in TABLES:
@@ -1017,6 +1077,8 @@ def emit(args):
     if out.exists() and not args.force:
         sys.exit(f"{out.relative_to(SRC)} exists; --force to overwrite")
     olic = spec["original_licence"]["value"]
+    # the reference's DOI: openESM's unless the reviewed spec cites another version
+    paper_doi = spec.get("paper_doi") or o["paper_doi"]
     licence_note = ("" if norm_licence(olic) == spec["licence"] else
                     f" (the openESM copy's label, carried; the original "
                     f"deposit is {olic})")
@@ -1028,9 +1090,10 @@ def emit(args):
     header = "\n".join(textwrap.fill(line, 79, subsequent_indent="    ") for line in [
         f"Original deposit: {o['link_to_data']} ({olic})",
         f"Paper: {spec['reference']} "
-        f"doi:{re.sub(r'^https?://(dx[.])?doi[.]org/', '', o['paper_doi'] or '')}",
+        f"doi:{re.sub(r'^https?://(dx[.])?doi[.]org/', '', paper_doi or '')}",
         f"Data: {o['filename']}",
-        f"License: {spec['licence']}{licence_note}",
+        f"License: {spec['licence']}{licence_note}"
+        + (f". {spec['licence_note']}" if spec.get("licence_note") else ""),
         "Item text: " + (f"shipped, {it['language']}, translation_source="
                          f"{it['translation_source']}" if it["ship"] else
                          "not shipped (see coding notes)"),
@@ -1049,6 +1112,7 @@ def emit(args):
         not_shipped="\n".join(f"{c:<22} {why}" for c, why in spec["not_shipped"].items())
         or "(none)",
         n_rows=spec["input"]["n_rows"], n_ids=spec["input"]["n_ids"],
+        exclude_ids=pprint.pformat(sorted(map(str, spec.get("exclude_ids", []))), width=70),
         min_ids=MIN_IDS, esm_min_ids=ESM_MIN_IDS, esm_min_median=ESM_MIN_MEDIAN,
         order=pprint.pformat(spec["order"], width=70),
         date=pprint.pformat(spec["date"], width=70),
@@ -1065,12 +1129,14 @@ def emit(args):
                     "copy used are carried."
                     if licence_note else
                     f"; original deposit {o['link_to_data']}, also {olic}.")
+                 + (f" {spec['licence_note']}" if spec.get("licence_note") else "")
+                 + (f" {t['dict_note']}" if t.get("dict_note") else "")
                  + f" See data/{spec['script']}.py.")
         dict_rows.append(OrderedDict(
             table=t["name"], description=t["description"],
             url=f"https://zenodo.org/records/{o['zenodo_record']}",
             reference=spec["reference"],
-            doi=re.sub(r"^https?://(dx\.)?doi\.org/", "", o["paper_doi"] or ""),
+            doi=re.sub(r"^https?://(dx\.)?doi\.org/", "", paper_doi or ""),
             doi_data=o["zenodo_version_doi"], original_license=spec["licence"],
             public_reshare="Public", derived_license=spec["licence"],
             notes=notes, codebook_url=o["codebook_url"]))
