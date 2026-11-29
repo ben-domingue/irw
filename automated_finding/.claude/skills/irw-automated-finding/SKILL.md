@@ -432,7 +432,7 @@ medium confidence, each naming the real difficulty the builder solved
 (a mixed conspiracy block, a carried-forward PHQ-9 in an EMA panel, a wide
 pre/post design), so none would have been closed. All 4 high-confidence
 flags were rejected datasets. 5 rejected datasets mapped cleanly: they were
-turned down for reasons outside the file (synthetic-looking data, one per
+turned down for reasons outside the file (duplicate rows or no inter-item structure, one per
 series, a duplicate deposit), which is why a `lead` is a proposal. On a
 dataset built by hand (zenodo 14870714, `sanchezgarcia_2025_*`) the mapping
 matched the build exactly: 4 scales, 80 items, 4 covariates, the same
