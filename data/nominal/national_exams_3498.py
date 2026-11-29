@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""<core>_nom: nominal companions of the national-exams tables (irw#3498) whose
+core table records the option each person marked (resp_raw).
+
+Core tables and their scripts (data/national_exams_3498/):
+  chile_<year>_inicia_<test>          chile_inicia.py              (15 tables; Biología, Física and Química 2012 are under the floor and were never written)
+  lithuania_<year>_nssa_g04_<subj>    lithuania_nssa.py            (8 of 21 tables)
+  canada_eqao_*                       eqao_pj.py, eqao_g9.py, eqao_osslt.py (9 tables)
+  cabrerapommiez_2023_lecdis          cabrerapommiez_2023_lecdis.py
+  berry_2020_cce_{hindi,math}         berry_2020_cce.py
+Source, licence and every coding decision are in the core script's header; the
+licence of each nominal table is the core table's.
+
+Built as the nominal standard describes (datastandard.md, "The raw response
+(`resp_raw`) and the nominal family"): the core table's resp_raw becomes `text`,
+resp stays the core score, and every other column is carried as it is. Two
+differences from a plain rename, both because these tests mix multiple-choice and
+open questions in one table:
+
+1. Only multiple-choice items are kept. An item is multiple choice when its
+   resp_raw records the keyed option, i.e. some row has resp_raw set and resp = 1.
+   Open questions carry resp_raw only as a not-answered code (Lithuania 99,
+   Chile 2011 9 and 8), always scored 0, so they never pass; a multiple-choice
+   item that nobody answered correctly would also fail, and the script prints
+   every dropped item so that would show. Tables with no option at all
+   (Lithuania grade 8 and 2016 grade 6, every writing table; Uruguay Aristas)
+   get no companion.
+2. Chile 2010 leaves resp_raw empty for an omitted or invalid mark (scored 0);
+   in the nominal table that is the category "omitted_or_invalid", so an omission
+   stays a recorded choice, as ENEM keeps "." (data/nominal/enem.R). Every other
+   table must have resp_raw on every row of a kept item; the script asserts it.
+
+Codes for blank and multiple marks are kept as the core table spells them (see
+each core header), never mapped to missing.
+
+Reads the core CSVs the core scripts wrote, from a directory given as the first
+argument (how the first build was made, 2026-11-29), or else the published core
+tables via irw.fetch.
+
+Usage: python3 national_exams_3498.py [core_csv_dir or -] [out_dir] [table_prefix,...]
+"""
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT))
+from irw_validate._checks import run_qc  # noqa: E402
+
+CHILE = (["chile_2010_inicia_" + t for t in ("pcdgeneralista", "pcdlenguaje", "pcdmatematica", "pcdp")]
+         + ["chile_2011_inicia_" + t for t in ("pcdbasica", "pcdp", "pcpbasica")]
+         + ["chile_2012_inicia_" + t for t in ("pcdbasica", "pcdhistoria",
+                                                "pcdlenguaje", "pcdmatematica", "pcdparvulos",
+                                                "pcpbasica", "pcpmedia", "pcpparvulos")])
+LITHUANIA = (["lithuania_2012_nssa_g04_" + s for s in ("mat", "sk")]
+             + ["lithuania_2014_nssa_g04_" + s for s in ("mat", "pp", "sk")]
+             + ["lithuania_2015_nssa_g04_" + s for s in ("mat", "pp", "sk")])
+EQAO = (["canada_eqao_g%s_%s" % (g, s) for g in ("03", "06") for s in ("read", "write", "math")]
+        + ["canada_eqao_g09_math_academic", "canada_eqao_g09_math_applied", "canada_eqao_g10_osslt"])
+OTHER = ["cabrerapommiez_2023_lecdis", "berry_2020_cce_hindi", "berry_2020_cce_math"]
+CORE = CHILE + LITHUANIA + EQAO + OTHER
+
+## tables whose core resp_raw is empty for a documented reason, and the category it becomes
+EMPTY_MEANS = {t: "omitted_or_invalid" for t in CHILE if t.startswith("chile_2010_")}
+
+
+CHUNK = 2_000_000
+
+
+def read_core(name, core_dir, usecols=None):
+    """The core table as text, so every value is written back exactly as the core CSV
+    has it, in chunks: the EQAO tables run to 6 GB."""
+    if core_dir is not None:
+        yield from pd.read_csv(core_dir / f"{name}.csv", dtype=str, keep_default_na=False,
+                               usecols=usecols, chunksize=CHUNK)
+        return
+    import irw
+    df = pd.DataFrame(irw.fetch(name)).astype(str).replace({"nan": "", "<NA>": "", "None": ""})
+    yield df if usecols is None else df[usecols]
+
+
+def parts(name, core_dir):
+    """The core table one wave at a time when its waves are written in order (the EQAO
+    scripts write year by year), else whole. Rows keep the core order either way."""
+    buf, last, by_wave = [], None, True
+    for chunk in read_core(name, core_dir):
+        if not by_wave or "wave" not in chunk.columns:
+            buf.append(chunk)
+            continue
+        w = chunk["wave"].astype(int).to_numpy()
+        if (w[1:] < w[:-1]).any() or (last is not None and w[0] < last):
+            by_wave = False  ## interleaved waves (berry): keep the table whole
+            buf.append(chunk)
+            continue
+        cuts = [0] + [i for i in range(1, len(w)) if w[i] != w[i - 1]] + [len(w)]
+        for a, b in zip(cuts[:-1], cuts[1:]):
+            if last is not None and w[a] != last and buf:
+                yield pd.concat(buf)
+                buf = []
+            buf.append(chunk.iloc[a:b])
+            last = w[a]
+    if buf:
+        yield pd.concat(buf)
+
+
+def keyed_items(name, core_dir):
+    """Items whose resp_raw records the keyed option on some row: the multiple-choice items."""
+    keyed, items = set(), set()
+    for c in read_core(name, core_dir, usecols=["item", "resp", "resp_raw"]):
+        items.update(c["item"].unique())
+        keyed.update(c.loc[(c["resp_raw"] != "") & c["resp"].isin(["1", "1.0"]), "item"].unique())
+    return keyed, sorted(items - keyed)
+
+
+def to_nominal(core, name, keyed):
+    assert "resp_raw" in core.columns and "text" not in core.columns, name
+    df = core.loc[core["item"].isin(keyed)].rename(columns={"resp_raw": "text"})
+    empty = df["text"] == ""
+    if name in EMPTY_MEANS:
+        assert (df.loc[empty, "resp"].isin(["0", "0.0"])).all(), name
+        df.loc[empty, "text"] = EMPTY_MEANS[name]
+    else:
+        assert not empty.any(), (name, int(empty.sum()))
+    ## kept rows are the core rows, in core order, unchanged but for the rename
+    for c in [c for c in core.columns if c != "resp_raw"]:
+        assert df[c].equals(core.loc[df.index, c]), (name, c)
+    cols = ["id", "item", "resp", "text"] + [c for c in df.columns
+                                             if c not in ("id", "item", "resp", "text")]
+    return df[cols], int(empty.sum())
+
+
+def check(df, name):
+    resp = pd.to_numeric(df["resp"].replace("", None)).astype(float)
+    assert resp.dropna().isin([0.0, 1.0]).all(), (name, resp.value_counts().to_dict())
+    qc = df.copy()
+    for c in ("id", "resp"):
+        qc[c] = pd.to_numeric(qc[c].replace("", None)).astype(float)
+    checks = run_qc(qc, permitted_values={i: {0, 1} for i in qc["item"].unique()})
+    fails = [(c.name, c.detail) for c in checks if c.status == "fail"]
+    assert not fails, (name, fails)
+
+
+def main():
+    core_dir = Path(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1] != "-" else None
+    out_dir = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(".")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    only = sys.argv[3].split(",") if len(sys.argv) > 3 else None
+    for name in CORE:
+        if only and not any(name.startswith(o) for o in only):
+            continue
+        nom = name + "_nom"
+        assert len(nom) <= 40, nom
+        keyed, dropped = keyed_items(name, core_dir)
+        assert keyed, name
+        out = out_dir / f"{nom}.csv"
+        n_core = n_rows = n_empty = 0
+        ids, items, text = set(), set(), {}
+        ## a wave of a big table is checked on its own; the id x item key never spans
+        ## waves there, since year is in both id and item
+        for i, core in enumerate(parts(name, core_dir)):
+            df, e = to_nominal(core, name, keyed)
+            check(df, name)
+            df.to_csv(out, index=False, mode="w" if i == 0 else "a", header=(i == 0))
+            n_core += len(core); n_rows += len(df); n_empty += e
+            ids.update(df["id"].unique()); items.update(df["item"].unique())
+            for k, v in df["text"].value_counts().items():
+                text[k] = text.get(k, 0) + v
+        assert items == keyed, name
+        print(f"{nom}: rows {n_rows} of {n_core}, ids {len(ids)}, items {len(items)} kept / "
+              f"{len(dropped)} dropped, filled {n_empty}, text {text}")
+        if dropped:
+            print("   dropped:", " ".join(dropped))
+
+
+if __name__ == "__main__":
+    main()
