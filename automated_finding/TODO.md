@@ -12,8 +12,8 @@ The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (
 - [x] **Uploaded 2026-11-28 by Claude (Ben's go-ahead in-session):** 308 response tables (1,277,542 responses) to the
   item_response_warehouse_11 draft, 308/308 row-count verified. Ben published 2026-11-29; #3796 merged.
 - [x] 8 unworked leads worked 2026-11-29: 6 shipped (39 tables), 2 rejected (BATCH_LOG 2026-11-29).
-- [ ] Upload the 39 lead tables (anon_2026 x6, kilavlevin_2025 x2, maier_2022 x9, demo_2021 x10, dewi_2026 x4,
-  zhu_2019 x8; 169,110 responses) on Ben's go-ahead, then merge the 2026-11-29 PR after publish.
+- [x] **Uploaded 2026-11-29 by Claude (Ben's go-ahead in-session):** the 39 lead tables (169,110 responses) to the
+  item_response_warehouse_11 draft (430 -> 469), 39/39 row-count verified. Ben publishes; then merge #3800.
 - [ ] Covariate labels: park_2025_kr_auto_satisfaction and rodriguez_2020_school_engagement HARVESTED 2026-11-28; after
   publication and the next weekly pipeline run, `build.py`, `audit_gaps.py --write`, PR.
 - [ ] Item text later, cheap: phillips_2023, mola_2025, park_2025, madhyamapurush_2026, lainidi_2026,

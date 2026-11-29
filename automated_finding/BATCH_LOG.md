@@ -28558,4 +28558,5 @@ warnings); every script pins its whole-row-duplicate count and accounts for ever
 
 Staged: 39 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 39 tags_auto rows, 16 itemtext_provenance
 rows (anon, kilavlevin, zhu). Item text for maier, dewi and demo is with the item text lane (#3799), which writes their
-provenance rows. Not uploaded.
+provenance rows. **Uploaded 2026-11-29** by Claude (Ben: "yes"): 39/39 to the item_response_warehouse_11 draft
+(430 -> 469), row-count verified by `red_up`. Ben publishes.
