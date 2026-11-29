@@ -16,7 +16,7 @@
 #   The two screening questions (in Jabodetabek? owner/manager using digital tools?) are "Ya" for everyone: not carried.
 # Screens: timestamps span 9 days, median gap 9.6 min; no whole-row duplicates; 22 rows share an item pattern
 #   with another, all near-straightline (all 5s but one 4, or one long 3/4/5 pattern twice) and with different
-#   demographics and timestamps hours apart, read as respondents rather than copies.
+#   demographics and timestamps hours apart; kept.
 # PII: none (no names or emails).
 # Item text: not shipped -- codes only in the deposit.
 import io

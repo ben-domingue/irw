@@ -11,7 +11,7 @@
 #   (DL, not expanded in the deposit).
 # Covariates: cov_gender, cov_age_group, cov_education (as labelled). UseFreq is empty in every row: not carried.
 # Screens: no timestamp column; 10 rows repeat another row in every column but the id: five groups of
-#   straightliners and one near-straight pair, none adjacent, read as respondents rather than copies. Pinned below.
+#   straightliners and one near-straight pair, none adjacent; kept. Pinned below.
 # PII: none.
 # Item text: not shipped -- codes only in the deposit.
 import io

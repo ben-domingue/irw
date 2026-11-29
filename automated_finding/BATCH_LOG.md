@@ -18626,8 +18626,8 @@ New lessons:
 - **"Totals only" was the commonest reject** (4 of 6). The triage's
   `resp_scale_mixed` fires on mixed-range composite columns just as readily as
   on item blocks.
-- **Padding, not resubmission:** a row repeated under *different*
-  demographics is a fabricated copy, and it condemns the file. A row repeated
+- **Duplicate rows vs resubmission:** a row repeated under *different*
+  demographics is a duplicate-row failure, and it rejects the file. A row repeated
   with identical demographics is a resubmission, which is dropped.
 
 Staged: 69 rows in `dictionary_auto.csv` (with `codebook_at_ingest.csv`) and
@@ -19430,7 +19430,7 @@ All 28 pass `run_qc` (no fail) and `irw-validate --profile upload`. Item text pa
 `check_provenance.R`. `CAad8` (CAQ) has no endorsements in 5,395 respondents; shipped.
 
 **Skipped (6):** DVN/JXWDRA (Qualtrics IPAddress column, PII; actually ~70 items, not 6);
-zenodo 21120591 (respondent names, PII); DVN/JSBBMR (looks randomly generated: uniform items,
+zenodo 21120591 (respondent names, PII); DVN/JSBBMR (uniform items,
 r ~ 0, templated interview quotes); zenodo 16813728 (undocumented 0/1/2 recode, N exactly
 100, corrupted mean column); zenodo 22088275 (FO3 = OE4 cell for cell, headers match neither
 codebook nor study); mendeley mtm2hbmwky (no multi-item instrument).
@@ -20543,8 +20543,7 @@ verified on each Zenodo record page (not from the triage row).
   (105 distinct vectors over 119 rows), the 5-item wellbeing block runs to
   r = -0.89 against the 9-item technology-use block, and the 1-5 midpoint is
   used once in 2,261 cells and never at all in 13 of the 19 items. Any one of
-  those is survivable; together they say the matrix was not collected the way it
-  is deposited.
+  those is survivable; together they fail the screen.
 - **zenodo.22585 and zenodo.164836 — aggregate only.** Subscale percentage
   scores and category bands in the first; LSRP totals, 30 NEO-PI facet scores,
   EPQ/UPPS dimensions and trust-game outcomes in the second. No item-level
@@ -20602,7 +20601,7 @@ where the holder's own terms are unclear" (Ben, 2026-09-09).
   rumangkit_2026 (nine 3-item blocks), maharani_2025 (seven), hu_2026 (thirteen)
   each ship as one table, under the reading already applied to jo_2023 /
   diredja_2025 / fang_2026 / xu_2026.
-- **rumangkit_2026 was checked for fabrication and passed.** 26 of its 27 items
+- **rumangkit_2026 was checked for response quality and passed.** 26 of its 27 items
   concentrate over 60% on one value inside a 3-5 range, which is what prompted
   the check. Within-block r = 0.48 against between-block r = 0.045, no
   straightlining, no duplicated response vectors: a real block structure in a
@@ -27986,7 +27985,7 @@ trial-level experiments, sensor logs and acoustic recordings -- nothing shippabl
 **Skipped:** PII -- Mendeley dm9dbndrn9 (name column, 209 filled), 3nscrfxyw9 (141 IP addresses + an email), Zenodo
 23243721 (Email_merge, Telefon), figshare 30315763 (Email), figshare 30662138 (ip). Pre-scored reversals -- Mendeley
 88kb9t8my6 (NEO IPIP 120, 573; non-standard numbering, reversed items unverifiable), Zenodo 20153132 (STAI, N=101).
-Synthetic-looking -- OSF zy5c7 (ships target_alpha / target_beta beside the achieved values). Duplicates of IRW's
+Content -- OSF zy5c7 (ships target_alpha / target_beta beside the achieved values). Duplicates of IRW's
 openpsychometrics BIG5 (`bfi_goldberg_1992_*`): figshare 96542, Zenodo 7596072. Undocumented codes: masstige
 (DVN/GFX52J), Shibuya CSR (Zenodo 7928253/7882674), Turkish smartphone addiction (13380083), Bali brand
 experience (23182815, duplicated .1 columns), food platform (14234145/14577345). Licence -- OSF au6m5, 234ng and
@@ -28300,7 +28299,7 @@ cells set missing (Kadlera PPI21=35, POPS=67). Construct names read from undocum
 `hsiao_2024_*_ps/_dq`, `abuhassim_2024_ba`; each header says so.
 
 **Skipped:** names -- figshare 28667843 (`NAMA RESPONDEN`, 125 first names), zenodo 20645612 (`Nama`); its name-free
-twin zenodo 15260103 skipped with it (Ben may rule that copy shippable). IP addresses -- zenodo 22860692 (393 IPs),
+twin zenodo 15260103 skipped with it (Ben 2026-11-29: stays skipped). IP addresses -- zenodo 22860692 (393 IPs),
 figshare 26712757 (449 IPs). Pant 2023/2025 (Mendeley f5t2hfsb6g / d843wgpj6s): same respondents in the same row
 order but PV1-3 disagree between deposits -- both held. figshare 32714616 is already `quinello_2026_ai_maturity`.
 Dataverse HZ8IIB is a record database, not item responses.
@@ -28358,7 +28357,7 @@ checkout's registry and does not know shard 10 -- run `python3 -m red_up` from t
 ## 2026-11-27 — repos sweep (mode 3): 15 new topics x 9 languages, 79 tables, 120,611 responses from 15 deposits; 17 item text tables
 
 Ben, in-session: "can you do a search? let's get some new data!", then "go ahead and build the good ones". Advice asked
-of the two other live sessions first (automated-finding-43: fabrication screens from #3768 -- timestamp span / N,
+of the two other live sessions first (automated-finding-43: duplicate-row screens from #3768 -- timestamp span / N,
 raw-vs-processed marginals, round counts, whole-row duplicate submissions; avoid shard 2; irw-e8: nothing in
 flight). Reserved-source guard: `selftest` ok, all 24 good-row URLs/DOIs `check-stdin` clear. Worktree
 `~/irw-wt/sweep-1127`, branch `ben-domingue/repos-sweep-2026-11-27`. Then Ben: "push the uploads. add dictionary,
@@ -28392,10 +28391,10 @@ labels every covariate; two repeat submissions dropped), moreira_2021_mobile_ban
 headers; item = position within block, asserted on the first/last stems). Generator-built scripts share one
 self-contained template; each header states every source column's fate.
 
-**Fabrication screens** (new this batch, from #3768): every script asserts its whole-row duplicate count, and each
-nonzero count was examined. Rejected on them: zenodo 15475375 (58 duplicate pairs of varied 29-item rows, every pair
-exactly 175 rows apart -- a pasted block), figshare 33113048 (40 exact copies of 53-column rows incl. demographics,
-one pattern five times, concentrated in rows 540-627), zenodo 21150718 (identical varied rows in consecutive runs
+**Duplicate-row screen** (new this batch, from #3768): every script asserts its whole-row duplicate count, and each
+nonzero count was examined. Rejected on it: zenodo 15475375 (58 duplicate pairs of varied 29-item rows, every pair
+exactly 175 rows apart), figshare 33113048 (40 exact repeats of 53-column rows incl. demographics, one pattern five
+times, concentrated in rows 540-627), zenodo 21150718 (identical varied rows in consecutive runs
 115-117, 121-123, 125-126, no timestamps). Kept with the count pinned: duplicates that are straightliners or
 near-straight rows in the modal demographic cell, scattered through the file (hamali 47, sasmoko 72 of which 70
 straightliners, marsintauli 11, karmawan 10, charnila 3, lianto 3, carrillolabella 2). Timestamp span / N was
@@ -28442,4 +28441,85 @@ verified) and the 10 old names deleted from it (none was ever released; draft ba
 hindarwati_2026 x11 (Zenodo record is a title only; a Binus Online conference, 4-5 Aug 2026), karmawan_2026_dl (no
 description, no paper) or zegarrajara_2026_ux1-3 (the record names "user experience" but not its three
 dimensions); those keep the deposit's codes.
+
+## 2026-11-28 — the 2026-11-27 sweep's 163 unworked leads: 308 tables, 1,277,542 responses from 52 deposits
+
+Ben, in-session: "work the unworked leads". Every unworked row of `leads/repos_leads_2026-11-27.csv` was downloaded
+and profiled, scored by shape (rows >= 100, item-like columns >= 4), and worked in three sequential lanes, one
+agent at a time: lane A the 35 largest buildable, lane B the other 46 buildable, lane C a reasoned status pass over
+the 76 the scorer judged unbuildable (it built 4 the scorer had missed: text-Likert, a semicolon file, a labelled
+.sav). Same procedure and screens as the main batch: licence on the record, reserved + dedupe checks, PII rules,
+pinned EXPECTED_DUP_ROWS with every nonzero count examined, `irw-validate --profile upload` and
+`irw_lint_covariates.py` clean on all 308. Scripts generated from one template (configs cfgA/cfgA2/cfgB/cfgC).
+**Uploaded 2026-11-28** by Claude (Ben: "yes, upload them"): all 308 to the item_response_warehouse_11 draft
+(122 -> 430 tables), 308/308 row-count verified by `red_up`, no retries. No item text in this batch. Ben publishes.
+Branch `ben-domingue/repos-leads-2026-11-28` (#3795 was squash-merged).
+
+**Outcomes** (all 163 now carry a status): 68 shipped (52 deposits; halim_2024 joins two Zenodo versions), 95
+rejected_content, 12 skipped_pii, 4 blocked_licence, 8 unworked.
+
+**Shipped, largest:** phillips_2023 x10 (348,029; nature and well-being, Dryad, README codebook), scholl_2022 x8
+(140,700; PLOS Biology raw questionnaire file: AMI, OCI-R, BDI, STAI-T, LSAS...), park_2025_kr_auto_satisfaction
+(93,647; .SAV), zhang_2026 x3 (78,848; nurse competence), mola_2025 x11 (66,270; Cordoba e-government,
+diccionario), kamijo_2025 x5, manansala_2026 x7, lainidi_2026 x17 (two waves, workbook codebook), rodriguez_2020 x2,
+hidayat_2018 x3, halim_2024 x11, becker_2026 x11 (pre/post), bahida_2026 x8, pilathottathil_2024 x9, kholid_2022
+x12, eliyana_2024 x4, wang_2026_tea x7, and 35 smaller deposits (lane outcome notes carry each one's tables and
+responses).
+
+**Duplicate-row rejections (12):** varied rows repeated exactly, at fixed or recurring offsets, in repeated blocks,
+or near-total duplication -- 17280244 (358 of 458 rows duplicated), 29108447 (rows 342-350 repeat as 365-373),
+64rpxnfjnz, dhh4mmw3f3, TARODQ, 15553416, 17782174, 21571970, 20604729, 31842274, 8th5428b7n (237 rows repeat a
+varied 47-item pattern), 17226436 (offset 52). Also 19980905: the deposit's own "Dataset Sintetico.docx" describes the data as generated.
+
+**PII skips (12):** names/emails (22237145, 23591175, 15781579, xw6r4), IP addresses (hkef8, 23879284, 31999269),
+phone numbers / dates of birth (YPHKGP, 15585147), and the duplicates decided with them. 31999269 is the raw
+export behind the published chen_2026_* (figshare 32005956, same 254 people, items match); the published copy
+carries no PII -- Ben to rule whether the twin precedent touches it.
+
+**Other rejections:** firm/region/government panels (15+), political/economic replication files, bibliometric
+exports, literature-review extraction tables, composite or summary scores only, N < 100, data file not matching its
+record, transactions (23008861). **Blocked licence:** OSF vdfgw, 34z9x, mv6sk, qh37w (no licence set).
+
+**Unworked (8), each needing a source or a design call:** 18138574 (no construct grouping), 33264093 (unlabelled
+.dta, no codebook), VUFJWS (composites do not map to item blocks), 3490549 (pinyin composites), 24501126 SODDQ (489
+columns with pre-reversed copies; worth a dedicated build), 33106901 (SUS once per participant per app: what is
+id?), 16934152 (quizzes, no README), 47jrp8w56h (dimension codes only on the imputed sheet).
+
+**Construct names:** about 80 tables keep the deposit's codes because nothing in the deposit expands them (each
+header says so); Ben asked to decide whether to run a source hunt before upload. sarmiento_2025's five groups are
+IRW's reading of statement order. Kamijo's vignette ratings were routed to the conjoint ledger. Manansala's
+free-text gender held one surname, nulled as incidental.
+
+**Item text:** none built; cheap later for Phillips (README), Mola (diccionario), Park (codebook), Madhyamapurush
+(Questionnaire_Items sheet), Lainidi (codebook sheet), Rajandran (.sav labels), Prihandoko (Codebook_Indikator),
+Sarmiento (Spanish headers). **Covariate labels:** harvest owed for park_2025_kr_auto_satisfaction and
+rodriguez_2020_school_engagement (.sav) -- run with this PR.
+
+Staged: 308 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 308 tags_auto rows, 308
+itemtext_provenance rows; leads file statuses updated in place.
+
+
+**Public wording, ruled 2026-11-28 (ben-domingue):** "we don't make guesses about fabrication in public". Repo text
+(script headers, this log, leads notes, dictionary/tags notes, PR text) states what was observed -- duplicate counts,
+offsets, straightlining shares -- and never infers why. The 2026-11-27/28 entries, leads notes and 10 script headers
+were reworded the same day. Also ruled: chen_2026_* (published) stays, its raw twin figshare 31999269 with IP
+addresses notwithstanding -- the IRW copy carries no PII; rasyidin_2026 ships with its straightlining stated in the
+dictionary Notes.
+
+Older text reworded 2026-11-29 (Ben: "go ahead and edit that fabricated language"): lead notes, BATCH_LOG entries,
+the 2026-10-18 re-mine ledger, the skill, the lie_2026 header and two withdrawal scripts' comments now state only the
+observed facts. `tools/withdrawals/withdraw_fabricated_2026_11_27.py` keeps its filename (provenance cites the path).
+Merged PR titles and commit messages cannot be edited.
+
+**Source hunt on the code-named tables, 2026-11-28** (Ben: "do the source hunt on those code-named tables"): 70
+staged tables over 17 deposits. 31 renamed before upload, each to a name a source states (content byte-identical,
+only the name changed): effata_2026 x4 (the cited instrument source, Singh & Mishra 2025, Acta Psychologica,
+abbreviation list), halim_2024 x6 (each record lists its constructs in the order of its column blocks), kholid_2022
+x9 (Sudarsono et al. 2022, Cogent Business & Management, Table 2; customer_awareness from its abstract), liu_2026_frp
+x6 (IJHCI 2026 abstract; PY and PC stay codes, compatibility vs complementarity), fei_2025 x4 (Cities 2026 abstract;
+_intention_to_use became _participation_intention, the source's "intention to engage in community activities"),
+rumangkit_2026 x1 (IEEE ICISS 2026 abstract), naturesa_2026 x1 (record keyword). Paper DOIs added to those
+dictionary rows. Kept as codes (no source, or initials only): bahida pc/cf (French initials), yan cvoc/yvoc (pinyin),
+kholid sat/at/au, liu py/pc, naturesa cy, and every block of halim_2025, marin, nafisa, pilathottathil, rifelin,
+sari, silalahi, wang_2026_tea -- none of those records has a description, companion file or findable paper.
 

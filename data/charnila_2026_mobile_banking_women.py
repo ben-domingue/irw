@@ -14,7 +14,7 @@
 #   _behavioral_control, _women_empowerment, _behavioral_intention, _continuous_usage, _digital_fin_inclusion.
 # Covariates: none in the file.
 # Screens: no timestamp column; 3 rows repeat another's item pattern (NO 33/407 and 45/52/87), each all 5s
-#   but one or two 4s, read as respondents rather than copies. Pinned below.
+#   but one or two 4s; kept. Pinned below.
 # PII: none.
 # Item text: not shipped -- codes only in the deposit.
 import io

@@ -15,7 +15,7 @@
 # id: a row index. ID_Alumno codes (two letters and two digits, e.g. LA13) may be initials, so they are not carried.
 # Covariates: none in the file.
 # Screens: no timestamp column; 2 student-waves repeat another student's same-wave answers exactly (pinned
-#   below); no student's file is a copy of another's.
+#   below); no student's answers repeat another student's at both waves.
 # PII: see id above.
 # Item text: not shipped -- block names only; the item wording is in the article.
 import io

@@ -16,7 +16,7 @@
 # Screens: no timestamp column; marginals unremarkable (all five options used on every item). 47 rows repeat another
 #   row in every column but No.; 57 of the 67 rows involved are straightliners (all 3s, 4s or 5s) and the rest are
 #   near-straight, all in the modal demographic cells (Jabodetabek, Gen Z) and scattered through the file (No. 5, 37,
-#   109, ... 711), so they are read as respondents rather than copied submissions and kept. Pinned below.
+#   109, ... 711); all kept. Pinned below.
 # PII: none (no names, emails or free text beyond the platform list).
 # Item text: not shipped -- codes only in the deposit; the wording is in the (unlinked) article.
 import io
