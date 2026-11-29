@@ -137,7 +137,8 @@ NA_LABEL = re.compile(r"not applicable|\bn/?a\b|don.?t know|no answer|"
 ANCHOR = re.compile(r"(-?\d+(?:\.\d+)?)\s*=\s*(.*?)\s*"
                     r"(?=(?:\s-?\d+(?:\.\d+)?\s*=)|\n|$)")
 TODO = "TODO"
-COMPOSITE = re.compile(r"\b(?:mean|average|sum|total|product(?: term)?) of\b", re.I)
+COMPOSITE = re.compile(r"\b(?:mean|average|sum|total|product(?: term)?)(?: scores?)? of\b",
+                       re.I)                # 0021: "Average score of the items"
 MIN_IDS = 100                               # datastandard.md sample floor
 ESM_MIN_IDS = 30                            # ESM floor (#3421): people, and
 ESM_MIN_MEDIAN = 20                         # pooled median responses per person per item
