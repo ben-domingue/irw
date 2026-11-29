@@ -1,6 +1,6 @@
 """Withdraw matosaslopez_2024_teacher_assessment from item_response_warehouse_4 (irw#2559).
 
-Its ten teacher-rating items look randomly generated, not answered: across 2,223 students the mean inter-item
+Its ten teacher-rating items show no inter-item structure: across 2,223 students the mean inter-item
 r is 0.003 (max |r| 0.045, alpha 0.03), and responses are flat on 1-5 (4,397 / 4,547 / 4,497 / 4,402 / 4,387;
 chi-square vs uniform p = 0.33), in both the Likert and BARS arms. Same author's 2022 BARS teacher items run
 r = 0.58-0.73. The okeke2025 pattern (#2422). Ben 2026-09-29: withdraw it, keep the sibling.

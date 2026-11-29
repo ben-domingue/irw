@@ -1,8 +1,43 @@
 # IRW Automated Finding — TODO
 
-## Repos leads 2026-11-25c — 403 tables (86 deposits, 2,170,946 responses) uploaded to shard 10 + 81 item text tables
+## Leads 2026-11-28 (the 2026-11-27 sweep's 163 leads) — 308 tables live on shard 11 (published 2026-11-29)
 
-Full write-up in `BATCH_LOG.md` (2026-11-25c). PR #3729 (branch `data/repos-leads-2026-11-25`, rebased onto main).
+Full write-up in `BATCH_LOG.md` (2026-11-28). Branch `ben-domingue/repos-leads-2026-11-28`.
+The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (#3795, datapages/irw#469).
+
+- [x] Ruled 2026-11-28: chen_2026_* stays (its raw twin's IPs are not in the IRW copy); rasyidin_2026 ships with the
+  straightlining stated in its dictionary Notes; public text never guesses at fabrication (BATCH_LOG 2026-11-28).
+- [x] Ruled 2026-11-29: zenodo 15260103 (name-free copy of the named figshare 28667843) stays skipped.
+- [x] Source hunt on the 70 code-named staged tables: 31 renamed 2026-11-28; 39 keep codes (no source).
+- [x] **Uploaded 2026-11-28 by Claude (Ben's go-ahead in-session):** 308 response tables (1,277,542 responses) to the
+  item_response_warehouse_11 draft, 308/308 row-count verified. Ben published 2026-11-29; #3796 merged.
+- [ ] 8 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (SODDQ 24501126 is the best of them).
+- [ ] Covariate labels: park_2025_kr_auto_satisfaction and rodriguez_2020_school_engagement HARVESTED 2026-11-28; after
+  publication and the next weekly pipeline run, `build.py`, `audit_gaps.py --write`, PR.
+- [ ] Item text later, cheap: phillips_2023, mola_2025, park_2025, madhyamapurush_2026, lainidi_2026,
+  rajandran_2024, prihandoko_2026, sarmiento_2025; liu_2024_nev held (adapted battery).
+- [ ] Code-named, no source found: hindarwati_2026 x11, karmawan_2026_dl, zegarrajara_2026_ux1-3 (2026-11-27 batch).
+
+## Reverse-keyed items restored 2026-11-27 (branch data/restore-reverse-keyed)
+
+Full write-up in `BATCH_LOG.md` (2026-11-27b). Outputs in `automated_finding/irw_output/`.
+- [x] **Uploaded 2026-11-27 evening by Claude (Ben: "please upload push and edit"):** 15 new tables, all row-count
+  verified. Shard 8 draft (4): shen_2018_bfi, perez_fuentes_2020_covid_threat, kawakami_2020_jcq,
+  kabir_2021_elearning_stress. Shard 11 draft (11; shards 9 and 10 are full): liu_2024_{rcbs,cses,ffmq},
+  muffato_2023_{bfi44,atot,pebs}, fazi_2026_stai_{s,t}, kim_2023_learning_selfdirected, akulume_2024_donation_attitude,
+  ucarer_2026_scs_sf. Ben publishes 8 and 11.
+- [x] **may_2020_hsps replaced on the item_response_warehouse_9 draft (2026-11-27, Ben: ship as one table):** 30 items
+  (R1-R3 added), 64,405 rows, 1/1 verified. R1-R3 flip sign between samples, read as BTT acquiescence; header says
+  split by cov_study before scoring.
+- [x] **gerber_2022_eas_temperament replaced on the item_response_warehouse_3 draft (2026-11-27, Ben: yes):** the R
+  items now ship as deposited (no 6 - x) and keep the R in the item name (ACT2R, ACT5R, SOC4R, TIM2R, TIM3R, TIM5R);
+  9,938 rows, 1/1 verified.
+- [ ] **Ben: sheet edit.** The core dictionary row for gerber_2022_eas_temperament says "reverse-worded items
+  recoded"; drop that phrase (they are no longer recoded).
+- [ ] table_changes rows owed on release (#3561): may_2020_hsps (R1-R3 added), gerber_2022_eas_temperament (R items
+  no longer recoded; item names gain R).
+- [ ] Leads skipped whole for pre-scored reversals, workable under the new ruling: Mendeley 88kb9t8my6 (NEO IPIP
+  120), Zenodo 20153132 (STAI, N = 101).
 
 - [x] **UPLOADED 2026-11-25 by Claude (Ben's go-ahead in-session):** 403 response tables to the item_response_warehouse_10
   draft (all row-count verified; ding_2026_who5 re-uploaded by Ben after an interrupted run left it empty) and 81 item text
@@ -65,7 +100,8 @@ Full write-up in `BATCH_LOG.md` (2026-11-23 — repos sweep).
   draft and 35 to the item_response_warehouse_2 draft, 128/128 row-count verified; no item text tables.
 - [x] **Published 2026-11-23/24** (shard 9 v1.10, shard 2 v36.1; all 128 tables in the releases). Shard 9 is now at 990 of
   1000: the next batch needs another shard.
-- [ ] Ben: ship zenodo 15260103 (name-free twin of the named-respondent figshare 28667843)? Pant 2023/2025 organic
+- [x] zenodo 15260103: skipped for good (Ben 2026-11-29).
+- [ ] Pant 2023/2025 organic
   pair (PV1-3 disagree): hold both, or ship one?
 - [ ] Covariate labels: the 9 .sav scripts (vilkaitevaitone_2026_ewom, kadlera_2025_ppis/_pops and lane 2's six) were
   HARVESTED 2026-11-24; logs in ~/.cache/irw/covariate_labels/logs. `build.py` only labels tables in metadata.csv, which
@@ -88,6 +124,42 @@ Full write-up in `BATCH_LOG.md` (2026-11-23 — repos sweep).
   `metadata/10_collections.R` halts if a curated member is missing from published metadata. Branch
   `data/psychophysics-collection`, worktree `~/irw-wt/psychophysics-collection`.
 
+## Repos leads 2026-11-20 lane 2 (2026-11-27) — 307 tables uploaded to shards 10/8/7/6/2/11 + 11 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-11-27). Branch `data/repos-leads-2026-11-20-lane2`.
+
+- [x] **UPLOADED 2026-11-27 by Claude (Ben's go-ahead in-session):** 307 response tables, all row-count verified --
+  item_response_warehouse_10 78, _8 74, _7 29, _6 55, _2 70, _11 1 (grant_2025_policy_support, by Ben); 11 item text
+  tables to irw_text_4 (11/11 verified). Ben published 10, 8, 7, 6.
+- [ ] **Shard 2 is blocked on Redivis.** Ben unreleased v36.2 at ~08:55 on 2026-11-27; since then every write to the
+  `next` draft fails with "The version 'vnext' is still in the process of being unreleased" (20 retries to 10:25; Ben
+  contacting Redivis support). The draft holds this batch's 70 tables: 69 verified, `thai_2021_government_support`
+  EMPTY (0 rows; created but never loaded when v36.2 went out). Live is v36.1, which does not have it. Once unstuck:
+  1. `python3 -m red_up --yes --dataset item_response_warehouse_2 automated_finding/runs/upload_2026-11-27/retry_2b`
+     (run from this branch's worktree; the dir holds that one CSV, 400 rows; replaces the empty table) and check it
+     reports 1/1 verified. `runs/` is gitignored, so if this worktree is gone use the copy in ~/Downloads/
+     thai_2021_government_support.csv, or rerun the thai_2021 data script.
+  2. Ben publishes shard 2, then irw_text_4 (11 item text tables; saleem_2021_gad7 and elshanhaby_2026_manipulation_check
+     describe shard 2 tables).
+- [x] **Re-uploaded 2026-11-27 evening (reverse-keyed items restored):** javadizadeh_2022_{staffing,training,trust}
+  replaced on the item_response_warehouse_10 draft (3/3 row-count verified; now 10/9/18 items);
+  ji_2024_environmental_concern new on the item_response_warehouse_8 draft (1/1 verified). Ben publishes 10 and 8.
+- [ ] Merge #3768 once shard 2 and irw_text_4 are published.
+- [x] **WITHDRAWN 2026-11-27 (#3788, Ben's go-ahead):** lie_2026 e-wallet x4 (shard 6) and amin_2026 x9 (shard 7),
+  deleted from new drafts, 13/13 verified. Ben publishes the shard 6 and 7 drafts.
+- [ ] Ben: possible re-cuts, not done. yeoh_2026_ai_live_host (20/400 rows share 8 identical 23-item patterns, scales
+  partial) stays live for now. Exact duplicate submissions were kept: saleem_2021_gad7_reopening 60/552 (N 492
+  without them), sreen_2017 4, rahmah_2026 / adami_2025 / astini_2026 1 each (astini would sit at exactly N=100).
+- [ ] Covariate-label harvest after merge (`metadata/covariate_labels/harvest.py`) for the .sav/.dta scripts:
+  aji_2020, castillo_2018 (xlsx, skip), cetinkaya_2025, grant_2025, hartl_2015, hoang_2020, ji_2024, le_2023, mccall_2026,
+  ostos_2010, samaranayake_2026, syed_2026, tsai_2026, valera_2012 x2.
+- [ ] 61 item text tables held locally (`itemtext_hold_2026-11-27.csv`, files in Dropbox data/itemtext/): adapted
+  batteries and named instruments with no located grant; a clearance is an upload, not a redo.
+- [ ] Item text not built, wording in the deposit: javadizadeh_2022 (Codebook.xlsx; fire and police number items
+  differently -- map by wording), hartl_2015 (S1 Table PDF has the full German stems), amin_2026 (raw-instrument
+  headers), hoang_2020 (Survey questionnaire.docx), prasad_2026 (headers garbled 'na' -> '6'), mccall_2026 willingness
+  items (stem missing from the labels).
+
 ## Repos sweep 2026-11-20 (mode 3, 15 new topics x 9 languages) — 169 tables uploaded to the shard 9 draft
 
 Full write-up in `BATCH_LOG.md` (2026-11-20 — repos sweep).
@@ -95,9 +167,8 @@ Full write-up in `BATCH_LOG.md` (2026-11-20 — repos sweep).
 - [x] **UPLOADED 2026-11-21 by Claude (Ben's go-ahead in-session, "please do the uploads")**: 169 response tables
   (396,057 responses) to the item_response_warehouse_9 draft, 169/169 row-count verified; Ben publishes.
   (35 deposits; list in BATCH_LOG). No item text.
-- [ ] 104 `unworked` leads in `leads/repos_leads_2026-11-20.csv`: 36 never opened because Mendeley's public API
-  returned 502 all session (re-profile them first), ~66 Zenodo/figshare/Dataverse/OSF rows not yet opened (green
-  purchase, destination image, service quality, tax-compliance experiments), and 2 holds below.
+- [x] 104 `unworked` leads in `leads/repos_leads_2026-11-20.csv`: worked 2026-11-27 (lane 2, BATCH_LOG 2026-11-27):
+  58 shipped (307 tables), 35 rejected, 5 blocked_licence, 4 skipped_pii; the 2 holds below stay unworked.
 - [ ] Holds: Novela (Zenodo 17302208, blocks observed 1-4 vs 2-5 -- a shifted 4-point scale?) and Rigglets (Mendeley
   wv525y5dn2, anchors printed Strongly agree..Strongly disagree; which end is 1?). Both need the paper or the authors.
 - [ ] Item text later, cheap from deposit files: fransisca_2026_*, prihatna_2025/2026_* (stems are the headers,
@@ -204,8 +275,8 @@ Full write-up in `BATCH_LOG.md` (2026-11-10h lane B). Hand-off: `~/irw-wt/hour-1
 
 - [x] **UPLOADED 2026-11-10 by Claude (Ben authorized in-session)** to item_response_warehouse_9 draft, 25/25 row-count verified; Ben publishes. Was: 25 response tables (587,820 responses) from
   `~/irw-wt/hour-1110-b/automated_finding/irw_output/`. No item text tables.
-- [ ] **Ben: 5 holds** -- XD2QMD Chile dental (N 946 vs 935), 3JDN9S SDL (pre-scored
-  reversals), BVYQBN R-SPQ-2F (paper mean off), kim_2017_pharmacy_skills_inclusion (split
+- [ ] **Ben: 5 holds** -- XD2QMD Chile dental (N 946 vs 935), 3JDN9S SDL (resolved 2026-11-27:
+  shipped as kim_2023_learning_selfdirected under the never-drop ruling), BVYQBN R-SPQ-2F (paper mean off), kim_2017_pharmacy_skills_inclusion (split
   answers), zenodo.18219501 (no anchors). Details and yes/no actions in the hand-off.
 - [ ] 63 `unworked` + 5 `deferred` leads in `leads/repos_leads_2026-11-10hb.csv`. Next: DVN/DJNHCM (8-case OSCE checklists,
   4 days), DVN/CQD7CX (accreditation-standard ratings by rater group), DVN/0SNQKN (pain vignettes).
