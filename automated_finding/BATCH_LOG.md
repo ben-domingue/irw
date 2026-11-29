@@ -7,6 +7,55 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-11-29 — item text for the 2026-11-27 sweep and 2026-11-28 leads: 50 of 112 candidate tables built
+
+Ben, in-session: "get item text for everything that is available". Candidates: every published table from the two
+batches whose provenance said the wording was in the deposit or a linked paper (112 tables, 18 deposits; the 238
+"codes only" tables were not candidates). Built by `itemtext_verification/make_itemtext_repos_2026-11-29.py`, which
+asserts each table's item and resp sets equal the published response table. Gates: `normalize_nulls.R`,
+`validate_items.R --resp-csv` 50/50 PASS, `audit_batch.R --resp-dir` 46 PASS / 4 WARN (row-count skew from
+conditional questions: mola platform satisfaction asked only of users, park Q180303/Q180401 and rajandran PQ7 asked
+of a subset, phillips BEH_8), `irw-validate` clean. Staged in `automated_finding/itemtext_output/` (50 `__items.csv`),
+not uploaded.
+
+**Built (50):** lainidi_2026 x16 (study-specific TPB questionnaire, codebook + docx prompts), phillips_2023 x5 (the
+study's own blocks), madhyamapurush_2026 x8, zhang_2026_ich x7 (questionnaire prints no codes: construct membership
+pinned by content and count, within-construct order is IRW's reading -- mapping PARTIAL), manansala_2026 x2
+(satisfaction, digital accessibility), mola_2025 x6 (Spanish, IRW English), prihandoko_2026 x3 (Indonesian, IRW
+English), rajandran_2024 x2 (.sav labels), park_2025 x1 (English codebook; Korean not deposited). Register rows
+LAINIDI-2026-TPB, PHILLIPS-2023-OWN, MADHYAMAPURUSH-2026-LFT, ZHANG-2026-ICH, MANANSALA-2026-OWN, MOLA-2025-OWN,
+PRIHANDOKO-2026, RAJANDRAN-2024-KAP, PARK-2025-SACS (all ship).
+
+**Held, a named or adapted third-party instrument (50):** scholl_2022 x8 (published
+questionnaires, codes only anyway), roz_2026 x5 (every block a cited published scale), sarmiento_2025 x5 (UTAUT items
+in Spanish), nathanael_2025 x8 and inayah_2026 x8 (items each tagged to cited references: adapted batteries),
+phillips_2023 x5 (NCI, RULS-6, RRQ, K10, PEI, each named in the README), lainidi_2026_burnout (BAT-12), manansala_2026
+x5 (Yi & Gong 2013 co-creation facets; logistics-service-quality dimensions), mola_2025 x5 (e-government adoption
+batteries). Err on exclusion. New register rows: PHILLIPS-2023-NAMED, MANANSALA-2026-NAMED, MOLA-2025-EGOV,
+SCHOLL-2022-SET, ROZ-2026-SET, SARMIENTO-2025-UTAUT, NATHANAEL-2025-adapted-battery, INAYAH-2026-adapted-battery,
+AGQ-3x2 (all hold).
+
+**Not built, wording not reachable (12):** hamali_2025 x3 and carrillolabella_2026 x4 (no article linked or found), rodriguez_2020 x2
+(the publisher refused the fetch), hidayat_2018 x3 -- whose s001.pdf turns out to be a research permit letter, not the
+questionnaire (provenance corrected); its metacognition items are the MAI (hold) and its achievement goals the 3x2 AGQ
+(new hold row AGQ-3x2) in any case.
+
+**Addendum, same day: three deposits from the 8-leads lane (response tables staged, not yet uploaded; 23 tables).**
+Built 13: maier_2022_psc x9 (the author's own product safety culture survey, English column headers; every
+position-assigned label re-checked against the statement Table A1 of the deposited appendix prints for it -- mapping
+VERIFIED; the appendix's "Confidential - ISO 16016" footer is a template mark on a CC BY 4.0 deposit) and dewi_2026 x4
+(code and statement in one column; no source cited, stems matched no published instrument). Held 10: demo_2021 x10
+(Portuguese instrument PDF; organizational moral virtues, EPPRH and EBET are published Brazilian scales; two scale
+authors are among the depositors, so a ruling could ship them). Gates: validate_items 13/13 PASS, audit_batch 11 PASS /
+2 WARN (Eco-E3, Reg-C7, Reg-F8, the author's high-missingness items), irw-validate clean. Register rows MAIER-2022-PSC,
+DEWI-2026-DT (ship), DEMO-2021-SET (hold). 63 `__items.csv` now staged; these 13 must follow their response tables.
+
+rights_register warnings on code collisions are leads only: rajandran's A1-10 match the Honarvar-KAP code pattern and
+PQ1-10 the Prodromal Questionnaire pattern; the wording shipped is the dengue KAP's own.
+
+**Uploaded 2026-11-29** by Claude (Ben: "yes"): 63/63 item text tables to the irw_text_4 draft, row-count verified,
+after the 13 maier/dewi response tables reached shard 11. Stamped `uploaded`. Issues entries: datapages/irw#470.
+
 ## 2026-11-27b — reverse-keyed items restored in 11 merged scripts (Ben's never-drop ruling)
 
 Ben ruled 2026-11-27: never drop reverse-keyed items, or a block, because it cannot be verified whether the depositors

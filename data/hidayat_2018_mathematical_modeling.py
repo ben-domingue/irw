@@ -13,7 +13,8 @@
 # Covariates: cov_gender (1/2 as coded; the paper reports 483 male and 55 female, matching 1 = male) and cov_semester.
 # Screens: no timestamp; no whole-row duplicates.
 # PII: none.
-# Item text: not shipped -- codes only; s001.pdf in the same supplement is the questionnaire.
+# Item text: not shipped -- codes only; s001.pdf in the same supplement is a research permit letter, not the
+#   questionnaire (checked 2026-11-29).
 import io
 import re
 import sys
