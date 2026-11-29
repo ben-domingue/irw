@@ -56,6 +56,19 @@ PQ1-10 the Prodromal Questionnaire pattern; the wording shipped is the dengue KA
 **Uploaded 2026-11-29** by Claude (Ben: "yes"): 63/63 item text tables to the irw_text_4 draft, row-count verified,
 after the 13 maier/dewi response tables reached shard 11. Stamped `uploaded`. Issues entries: datapages/irw#470.
 
+**demo_2021 ruling, same day (Ben: "let's go with your suggestion").** The Dataverse record (10.7910/DVN/VUFJWS,
+CC0 1.0) lists Demo and Gomide Junior as authors, so Parts I-II of the instrument -- the organizational moral virtues
+scale and the EPPRH -- are the originators' own open release: register row DEMO-2021-SET split into DEMO-2021-OWN
+(ship) and DEMO-2021-EBET (hold; Paschoal & Tamayo are not on the deposit). Built 7 by the same builder (`demo`):
+demo_2021_org_virtues and demo_2021_hrm_{recruitment,involvement,training,work_conditions,performance,rewards}.
+Portuguese as administered (instructions, Part I stem, 1-5 anchors), English in `*_translated` is IRW's. Every
+statement and both instruction paragraphs are asserted in the PDF's text in printed order (a typo, a swap or a
+wrong-part statement each fail). Mapping `paper_order`, PARTIAL (HRM composites pin block membership; order within a
+block is the printed order). Response 3 is "Não concordo nem discordo / Não se aplica" (neutral and N/A share a code).
+Gates: normalize_nulls, validate_items 7/7 PASS, audit_batch 7 PASS, irw-validate clean against the new register.
+**Uploaded** by Claude to the irw_text_4 draft (293 -> 300): draft set = exactly the 7, rows and distinct items match,
+no duplicate rows. Stamped. Held 3 (EBET) keep their NOT SHIPPED provenance rows. Ben publishes.
+
 ## 2026-11-27b — reverse-keyed items restored in 11 merged scripts (Ben's never-drop ruling)
 
 Ben ruled 2026-11-27: never drop reverse-keyed items, or a block, because it cannot be verified whether the depositors

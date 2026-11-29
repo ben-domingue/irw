@@ -18,6 +18,8 @@ response tables were published).
   maier/     Mendeley 10.17632/47jrp8w56h v4: raw.xlsx ("2021-11-02 Survey raw and imputed (english).xlsx"),
              appendix.pdf (Product_Safety_Culture_APPENDIX.pdf; needs pdftotext)
   dewi/      Zenodo 18138574: data.xlsx (the record's one workbook)
+  demo/      Dataverse 10.7910/DVN/VUFJWS: instrument.pdf ("Research Instrument - without identification.pdf",
+             datafile 5371934; needs pdftotext)
 <resp_dir> defaults to automated_finding/irw_output and must hold the published response tables.
 
 Each builder ties text to the IRW item code by the SAME derivation the data/ script uses (the code printed beside
@@ -26,8 +28,10 @@ published response table exactly.
 
 Rights (itemtext/instrument_rights_register.csv rows dated 2026-11-29): every block shipped here is study-authored
 wording with no named source in the deposit, shipped on the deposit's own licence. Blocks the deposit ties to a
-named third-party instrument (or that reproduce one) are not built here; see itemtext_provenance.csv.
-English in *_translated for mola_2025_* and prihandoko_2026_* is IRW's own translation.
+named third-party instrument (or that reproduce one) are not built here; see itemtext_provenance.csv. The one
+exception is demo(): two published Brazilian scales whose own authors deposited them under CC0 (Ben's 2026-11-29
+ruling, register row DEMO-2021-OWN).
+English in *_translated for mola_2025_*, prihandoko_2026_* and demo_2021_* is IRW's own translation.
 """
 import csv
 import difflib
@@ -531,10 +535,218 @@ def dewi(src):
         write(table, rows_for(table, inst, {c: text[c] for c in codes}, {}), translated=False)
 
 
+# ---------------------------------------------------------------------------------------------
+# Demo et al. (2021), Parts I and II of the deposited instrument, in printed order (Portuguese, IRW English).
+DEMO_V = [
+    ("Estabelece relações de aceitação com seus empregados.",
+     "Establishes relationships of acceptance with its employees."),
+    ("Dá assistência aos seus empregados, independentemente de qualquer regra ou acordo estabelecido.",
+     "Assists its employees, regardless of any established rule or agreement."),
+    ("Evita o alcance dos benefícios próprios, em curto prazo.",
+     "Refrains from pursuing its own short-term benefits."),
+    ("Age de forma ética.", "Acts ethically."),
+    ("Ajuda seus empregados sem esperar retribuições por parte deles.",
+     "Helps its employees without expecting anything in return from them."),
+    ("Distingue o que é certo e o que é errado em suas condutas.",
+     "Distinguishes between what is right and what is wrong in its conduct."),
+    ("Evita vantagens em suas condutas.", "Avoids taking advantage in its conduct."),
+    ("Compreende os sentimentos de seus empregados.", "Understands the feelings of its employees."),
+    ("Fornece informações precisas de sua realidade.", "Provides accurate information about its situation."),
+    ("Fornece informações verdadeiras de sua realidade.", "Provides truthful information about its situation."),
+    ("Expressa a compreensão das perspectivas de seus empregados.",
+     "Expresses understanding of the perspectives of its employees."),
+    ("Respeita os direitos dos empregados.", "Respects the rights of employees."),
+    ("Atribui, a cada empregado, o que lhe é de direito.", "Gives each employee what he or she is entitled to."),
+    ("Confia que o empregado se comportará de forma comprometida a ela no futuro.",
+     "Trusts that the employee will behave in a way committed to it in the future."),
+    ("Evita uma oportunidade conhecida de satisfação, em curto prazo, de auto interesse.",
+     "Forgoes a known opportunity for short-term satisfaction of its self-interest."),
+    ("Estabelece relações de cooperação com seus empregados.",
+     "Establishes relationships of cooperation with its employees."),
+    ("Expressa a compreensão dos sentimentos de seus empregados.",
+     "Expresses understanding of the feelings of its employees."),
+    ("Fornece informações fiéis de sua realidade.", "Provides faithful information about its situation."),
+    ("Confia que o empregado se comportará de forma ética no futuro.",
+     "Trusts that the employee will behave ethically in the future."),
+    ("Estabelece relações de apoio aos seus empregados.", "Establishes relationships of support with its employees."),
+    ("Confia que o empregado se comportará de forma leal a ela no futuro.",
+     "Trusts that the employee will behave loyally toward it in the future."),
+    ("Beneficia seus empregados sem esperar retribuições por parte deles.",
+     "Benefits its employees without expecting anything in return from them."),
+    ("Designa, a cada empregado, as atribuições que lhes cabem.",
+     "Assigns each employee the duties that belong to him or her."),
+    ("Confia que o empregado se comportará de forma íntegra no futuro.",
+     "Trusts that the employee will behave with integrity in the future."),
+    ("Confia que o empregado cumprirá os acordos e/ou as regras estabelecidas.",
+     "Trusts that the employee will abide by the established agreements and/or rules."),
+    ("Confia que o empregado cumprirá as regras de comportamento moral estabelecidas.",
+     "Trusts that the employee will abide by the established rules of moral behavior."),
+    ("Confia que o empregado se comportará de forma honrosa no futuro.",
+     "Trusts that the employee will behave honorably in the future."),
+    ("Compreende as perspectivas de seus empregados.", "Understands the perspectives of its employees."),
+    ("Age de forma correta.", "Acts correctly."),
+    ("Sacrifica-se pelos seus empregados sem esperar retribuições por parte deles.",
+     "Makes sacrifices for its employees without expecting anything in return from them."),
+]
+_ORG = "A organização onde eu trabalho"
+_ORG_EN = "The organization where I work"
+_NA = "Na organização onde eu trabalho,"
+_NA_EN = "In the organization where I work,"
+DEMO_H = [
+    ("Os processos de recrutamento (externo e interno) de candidatos a ocuparem vagas na organização onde eu "
+     "trabalho são amplamente divulgados.",
+     "The recruitment processes (external and internal) for candidates to fill vacancies in the organization where "
+     "I work are widely publicized."),
+    ("Os processos seletivos da organização onde eu trabalho são disputados, atraindo pessoas competentes.",
+     "The selection processes of the organization where I work are competitive, attracting competent people."),
+    ("Os testes de seleção da organização onde eu trabalho são conduzidos por pessoas capacitadas e imparciais.",
+     "The selection tests of the organization where I work are conducted by qualified and impartial people."),
+    (f"{_ORG} utiliza-se de vários instrumentos de seleção (ex: entrevistas, provas, etc.).",
+     f"{_ORG_EN} uses several selection instruments (e.g., interviews, tests, etc.)."),
+    (f"{_ORG} divulga aos candidatos informações a respeito das etapas e critérios do processo seletivo.",
+     f"{_ORG_EN} gives candidates information about the stages and criteria of the selection process."),
+    (f"{_ORG} comunica aos candidatos seu desempenho ao final do processo seletivo.",
+     f"{_ORG_EN} tells candidates how they performed at the end of the selection process."),
+    (f"{_ORG} se preocupa com meu bem-estar.", f"{_ORG_EN} cares about my well-being."),
+    (f"{_ORG} me trata com respeito e atenção.", f"{_ORG_EN} treats me with respect and attention."),
+    (f"{_ORG} procura conhecer minhas necessidades e expectativas profissionais.",
+     f"{_ORG_EN} seeks to know my professional needs and expectations."),
+    (f"{_ORG} estimula a minha participação nas tomadas de decisão e resolução de problemas.",
+     f"{_ORG_EN} encourages my participation in decision-making and problem-solving."),
+    (f"{_ORG} reconhece o trabalho que faço e os resultados que apresento (ex: elogios, matérias em jornais "
+     "internos, etc.).",
+     f"{_ORG_EN} recognizes the work I do and the results I deliver (e.g., praise, stories in internal "
+     "newsletters, etc.)."),
+    (f"{_NA} os colaboradores e suas chefias desfrutam da troca constante de informações para o bom desempenho "
+     "das funções.",
+     f"{_NA_EN} employees and their managers enjoy a constant exchange of information for the good performance "
+     "of their duties."),
+    (f"{_NA} há um clima de compreensão e confiança dos chefes em relação aos seus colaboradores.",
+     f"{_NA_EN} there is a climate of understanding and trust from managers toward their employees."),
+    (f"{_NA} há um clima de confiança e cooperação entre os colegas de trabalho.",
+     f"{_NA_EN} there is a climate of trust and cooperation among coworkers."),
+    (f"{_NA} há coerência entre discurso e prática gerenciais.",
+     f"{_NA_EN} there is consistency between what management says and what it does."),
+    (f"{_ORG} me ajuda a desenvolver as competências necessárias à boa realização das minhas funções (ex: "
+     "treinamentos, participação em congressos, etc.).",
+     f"{_ORG_EN} helps me develop the competencies needed to perform my duties well (e.g., training, attending "
+     "conferences, etc.)."),
+    ("Eu consigo aplicar no meu trabalho os conhecimentos e comportamentos aprendidos nos treinamentos/eventos de "
+     "que participo.",
+     "I am able to apply in my work the knowledge and behaviors learned in the training sessions/events I take "
+     "part in."),
+    (f"{_ORG} estimula a aprendizagem e a produção de conhecimento.",
+     f"{_ORG_EN} encourages learning and the production of knowledge."),
+    (f"{_ORG} preocupa-se com a minha saúde e qualidade de vida.",
+     f"{_ORG_EN} cares about my health and quality of life."),
+    (f"{_ORG} me oferece benefícios básicos (ex: plano de saúde, auxílio transporte, auxílio alimentação, etc.).",
+     f"{_ORG_EN} offers me basic benefits (e.g., health plan, transportation allowance, meal allowance, etc.)."),
+    (f"{_NA} existem ações e programas de prevenção de acidentes e enfrentamento de incidentes.",
+     f"{_NA_EN} there are actions and programs for preventing accidents and dealing with incidents."),
+    (f"{_ORG} preocupa-se com a segurança de seus colaboradores, controlando o acesso de pessoas estranhas na "
+     "empresa.",
+     f"{_ORG_EN} cares about the safety of its employees, controlling the access of outsiders to the company."),
+    ("As instalações e as condições físicas (iluminação, ventilação, ruído e temperatura) do local onde eu trabalho "
+     "são ergonômicas (adequadas e confortáveis).",
+     "The facilities and physical conditions (lighting, ventilation, noise and temperature) of the place where I "
+     "work are ergonomic (suitable and comfortable)."),
+    (f"{_ORG} realiza avaliações de desempenho e competências periodicamente.",
+     f"{_ORG_EN} carries out performance and competency appraisals periodically."),
+    (f"{_NA} a avaliação de desempenho e competências subsidia as decisões sobre promoções e aumento de salário.",
+     f"{_NA_EN} the performance and competency appraisal informs decisions on promotions and salary increases."),
+    (f"{_NA} a avaliação de desempenho e competências subsidia a elaboração de um plano de desenvolvimento dos "
+     "colaboradores.",
+     f"{_NA_EN} the performance and competency appraisal informs the preparation of a development plan for "
+     "employees."),
+    (f"{_NA} os critérios e os resultados da avaliação de desempenho e competências são discutidos com os "
+     "colaboradores.",
+     f"{_NA_EN} the criteria and results of the performance and competency appraisal are discussed with "
+     "employees."),
+    (f"{_NA} os critérios e os resultados da avaliação de desempenho e competências são divulgados para os "
+     "colaboradores.",
+     f"{_NA_EN} the criteria and results of the performance and competency appraisal are made known to "
+     "employees."),
+    (f"{_ORG} me oferece remuneração compatível com as minhas competências e formação/escolaridade.",
+     f"{_ORG_EN} offers me pay that matches my competencies and training/education."),
+    (f"{_NA} recebo incentivos (ex: promoções/funções comissionadas, bônus/prêmios/gratificações, etc.).",
+     f"{_NA_EN} I receive incentives (e.g., promotions/commissioned positions, bonuses/awards/allowances, etc.)."),
+    ("Na definição de seu sistema de recompensas, a organização onde eu trabalho considera as expectativas e "
+     "sugestões de seus colaboradores.",
+     "In defining its reward system, the organization where I work takes into account the expectations and "
+     "suggestions of its employees."),
+    (f"{_NA} minha remuneração é influenciada pelos meus resultados.",
+     f"{_NA_EN} my pay is influenced by my results."),
+]
+DEMO_ANCH = {1: ("Discordo totalmente", "Strongly disagree"), 2: ("Discordo", "Disagree"),
+             3: ("Não concordo nem discordo / Não se aplica", "Neither agree nor disagree / Not applicable"),
+             4: ("Concordo", "Agree"), 5: ("Concordo totalmente", "Strongly agree")}
+DEMO_INSTR = (
+    "Você deve avaliar cada uma das {n} afirmativas seguintes na coluna à direita, de acordo com a escala abaixo, "
+    "indicando o quanto você concorda ou discorda de cada uma delas, escolhendo o número (de 1 a 5) que melhor "
+    "reflete a sua {what}. Por favor, não deixe nenhum item em branco!",
+    "Please rate each of the following {n} statements in the column on the right, using the scale below, "
+    "indicating how much you agree or disagree with each one by choosing the number (from 1 to 5) that best "
+    "reflects your {what}. Please do not leave any item blank!")
+DEMO_WHAT = {
+    "v": ("percepção de virtudes morais na organização em que você trabalha",
+          "perception of moral virtues in the organization where you work"),
+    "hrm": ("percepção em relação às políticas de recursos humanos da organização em que você trabalha",
+            "perception of the human resources policies of the organization where you work")}
+
+
+def _in_order(pdf_text, statements):
+    """Each statement must occur in the PDF text, word by word, after the previous one. pdftotext -layout breaks
+    long statements around their printed item number, so a bare number may sit between any two words."""
+    pos = 0
+    for s in statements:
+        pat = r"(?:\s+\d{1,2})?\s+".join(re.escape(w) for w in s.split())
+        m = re.compile(pat).search(pdf_text, pos)
+        assert m, s
+        pos = m.end()
+
+
+def demo(src):
+    """Harvard Dataverse 10.7910/DVN/VUFJWS, CC0 1.0. "Research Instrument - without identification.pdf" (datafile
+    5371934) prints Part I (30 organizational moral virtues statements) and Part II (32 HRM policies and practices
+    statements, EPPRH) numbered 1-30 and 1-32; data/demo_2021_org_virtues_wellbeing.py codes x1-x30 as v1-v30 and
+    x31-x62 as hrm1-hrm32 in that order (each HRM block's mean equals the deposit's composite), so the tie is by
+    printed position. Every Portuguese statement is asserted in the PDF's own text, in printed order. Anchors are
+    the parts' printed 1-5 agreement scale (3 = "Não concordo nem discordo / Não se aplica"). Ships on Ben's
+    2026-11-29 ruling (register row DEMO-2021-OWN): the two scales' authors (Demo; Gomide Junior) are authors of this
+    CC0 record. Part III (EBET, Paschoal & Tamayo 2008) stays held (DEMO-2021-EBET). English is IRW's translation."""
+    t = subprocess.run(["pdftotext", "-layout", str(Path(src) / "demo" / "instrument.pdf"), "-"],
+                       capture_output=True, text=True, check=True).stdout
+    p1, p2, p3 = t.index("PARTE I: VIRTUDES"), t.index("PARTE II: POL"), t.index("PARTE III: BEM")
+    _in_order(t[p1:p2], [s for s, _ in DEMO_V])
+    _in_order(t[p2:p3], [s for s, _ in DEMO_H])
+    _in_order(t[p1:p2], [DEMO_INSTR[0].format(n=30, what=DEMO_WHAT["v"][0])])
+    _in_order(t[p2:p3], [DEMO_INSTR[0].format(n=32, what=DEMO_WHAT["hrm"][0])])
+    authors = "Demo, Neiva, Coura, Gomide Junior & Costa 2021"
+    inst_v = ("Escala de Percepção de Virtudes Morais Organizacionais (Gomide Junior and colleagues), as administered "
+              f"in {authors}")
+    inst_h = f"Escala de Políticas e Práticas de Recursos Humanos (EPPRH; Demo et al. 2012), as administered in {authors}"
+    for table, key, lo, hi in (("demo_2021_org_virtues", "v", 1, 30),
+                               ("demo_2021_hrm_recruitment", "hrm", 1, 6),
+                               ("demo_2021_hrm_involvement", "hrm", 7, 15),
+                               ("demo_2021_hrm_training", "hrm", 16, 18),
+                               ("demo_2021_hrm_work_conditions", "hrm", 19, 23),
+                               ("demo_2021_hrm_performance", "hrm", 24, 28),
+                               ("demo_2021_hrm_rewards", "hrm", 29, 32)):
+        src_list = DEMO_V if key == "v" else DEMO_H
+        items = {f"{key}{i}": src_list[i - 1] for i in range(lo, hi + 1)}
+        n = 30 if key == "v" else 32
+        section = ({c: (f"{table}_1", "A organização onde eu trabalho...", "The organization where I work...")
+                    for c in items} if key == "v" else None)
+        rows = rows_for(table, inst_v if key == "v" else inst_h, items, DEMO_ANCH, section, language="Portuguese",
+                        instructions=DEMO_INSTR[0].format(n=n, what=DEMO_WHAT[key][0]),
+                        instructions_tr=DEMO_INSTR[1].format(n=n, what=DEMO_WHAT[key][1]))
+        write(table, rows, translated=True)
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
     only = sys.argv[3].split(",") if len(sys.argv) > 3 else None
-    for f in (lainidi, phillips, madhya, zhang, manansala, mola, prihandoko, rajandran, park, maier, dewi):
+    for f in (lainidi, phillips, madhya, zhang, manansala, mola, prihandoko, rajandran, park, maier, dewi, demo):
         if only and f.__name__ not in only:
             continue
         f(root)
