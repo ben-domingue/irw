@@ -18626,8 +18626,8 @@ New lessons:
 - **"Totals only" was the commonest reject** (4 of 6). The triage's
   `resp_scale_mixed` fires on mixed-range composite columns just as readily as
   on item blocks.
-- **Padding, not resubmission:** a row repeated under *different*
-  demographics is a fabricated copy, and it condemns the file. A row repeated
+- **Duplicate rows vs resubmission:** a row repeated under *different*
+  demographics is a duplicate-row failure, and it rejects the file. A row repeated
   with identical demographics is a resubmission, which is dropped.
 
 Staged: 69 rows in `dictionary_auto.csv` (with `codebook_at_ingest.csv`) and
@@ -19430,7 +19430,7 @@ All 28 pass `run_qc` (no fail) and `irw-validate --profile upload`. Item text pa
 `check_provenance.R`. `CAad8` (CAQ) has no endorsements in 5,395 respondents; shipped.
 
 **Skipped (6):** DVN/JXWDRA (Qualtrics IPAddress column, PII; actually ~70 items, not 6);
-zenodo 21120591 (respondent names, PII); DVN/JSBBMR (looks randomly generated: uniform items,
+zenodo 21120591 (respondent names, PII); DVN/JSBBMR (uniform items,
 r ~ 0, templated interview quotes); zenodo 16813728 (undocumented 0/1/2 recode, N exactly
 100, corrupted mean column); zenodo 22088275 (FO3 = OE4 cell for cell, headers match neither
 codebook nor study); mendeley mtm2hbmwky (no multi-item instrument).
@@ -20543,8 +20543,7 @@ verified on each Zenodo record page (not from the triage row).
   (105 distinct vectors over 119 rows), the 5-item wellbeing block runs to
   r = -0.89 against the 9-item technology-use block, and the 1-5 midpoint is
   used once in 2,261 cells and never at all in 13 of the 19 items. Any one of
-  those is survivable; together they say the matrix was not collected the way it
-  is deposited.
+  those is survivable; together they fail the screen.
 - **zenodo.22585 and zenodo.164836 — aggregate only.** Subscale percentage
   scores and category bands in the first; LSRP totals, 30 NEO-PI facet scores,
   EPQ/UPPS dimensions and trust-game outcomes in the second. No item-level
@@ -20602,7 +20601,7 @@ where the holder's own terms are unclear" (Ben, 2026-09-09).
   rumangkit_2026 (nine 3-item blocks), maharani_2025 (seven), hu_2026 (thirteen)
   each ship as one table, under the reading already applied to jo_2023 /
   diredja_2025 / fang_2026 / xu_2026.
-- **rumangkit_2026 was checked for fabrication and passed.** 26 of its 27 items
+- **rumangkit_2026 was checked for response quality and passed.** 26 of its 27 items
   concentrate over 60% on one value inside a 3-5 range, which is what prompted
   the check. Within-block r = 0.48 against between-block r = 0.045, no
   straightlining, no duplicated response vectors: a real block structure in a
@@ -27986,7 +27985,7 @@ trial-level experiments, sensor logs and acoustic recordings -- nothing shippabl
 **Skipped:** PII -- Mendeley dm9dbndrn9 (name column, 209 filled), 3nscrfxyw9 (141 IP addresses + an email), Zenodo
 23243721 (Email_merge, Telefon), figshare 30315763 (Email), figshare 30662138 (ip). Pre-scored reversals -- Mendeley
 88kb9t8my6 (NEO IPIP 120, 573; non-standard numbering, reversed items unverifiable), Zenodo 20153132 (STAI, N=101).
-Synthetic-looking -- OSF zy5c7 (ships target_alpha / target_beta beside the achieved values). Duplicates of IRW's
+Content -- OSF zy5c7 (ships target_alpha / target_beta beside the achieved values). Duplicates of IRW's
 openpsychometrics BIG5 (`bfi_goldberg_1992_*`): figshare 96542, Zenodo 7596072. Undocumented codes: masstige
 (DVN/GFX52J), Shibuya CSR (Zenodo 7928253/7882674), Turkish smartphone addiction (13380083), Bali brand
 experience (23182815, duplicated .1 columns), food platform (14234145/14577345). Licence -- OSF au6m5, 234ng and
@@ -28300,7 +28299,7 @@ cells set missing (Kadlera PPI21=35, POPS=67). Construct names read from undocum
 `hsiao_2024_*_ps/_dq`, `abuhassim_2024_ba`; each header says so.
 
 **Skipped:** names -- figshare 28667843 (`NAMA RESPONDEN`, 125 first names), zenodo 20645612 (`Nama`); its name-free
-twin zenodo 15260103 skipped with it (Ben may rule that copy shippable). IP addresses -- zenodo 22860692 (393 IPs),
+twin zenodo 15260103 skipped with it (Ben 2026-11-29: stays skipped). IP addresses -- zenodo 22860692 (393 IPs),
 figshare 26712757 (449 IPs). Pant 2023/2025 (Mendeley f5t2hfsb6g / d843wgpj6s): same respondents in the same row
 order but PV1-3 disagree between deposits -- both held. figshare 32714616 is already `quinello_2026_ai_maturity`.
 Dataverse HZ8IIB is a record database, not item responses.
@@ -28506,6 +28505,11 @@ offsets, straightlining shares -- and never infers why. The 2026-11-27/28 entrie
 were reworded the same day. Also ruled: chen_2026_* (published) stays, its raw twin figshare 31999269 with IP
 addresses notwithstanding -- the IRW copy carries no PII; rasyidin_2026 ships with its straightlining stated in the
 dictionary Notes.
+
+Older text reworded 2026-11-29 (Ben: "go ahead and edit that fabricated language"): lead notes, BATCH_LOG entries,
+the 2026-10-18 re-mine ledger, the skill, the lie_2026 header and two withdrawal scripts' comments now state only the
+observed facts. `tools/withdrawals/withdraw_fabricated_2026_11_27.py` keeps its filename (provenance cites the path).
+Merged PR titles and commit messages cannot be edited.
 
 **Source hunt on the code-named tables, 2026-11-28** (Ben: "do the source hunt on those code-named tables"): 70
 staged tables over 17 deposits. 31 renamed before upload, each to a name a source states (content byte-identical,

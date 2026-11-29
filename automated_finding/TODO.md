@@ -1,17 +1,16 @@
 # IRW Automated Finding — TODO
 
-## Leads 2026-11-28 (the 2026-11-27 sweep's 163 leads) — 308 tables uploaded to shard 11, awaiting publish
+## Leads 2026-11-28 (the 2026-11-27 sweep's 163 leads) — 308 tables live on shard 11 (published 2026-11-29)
 
 Full write-up in `BATCH_LOG.md` (2026-11-28). Branch `ben-domingue/repos-leads-2026-11-28`.
 The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (#3795, datapages/irw#469).
 
 - [x] Ruled 2026-11-28: chen_2026_* stays (its raw twin's IPs are not in the IRW copy); rasyidin_2026 ships with the
   straightlining stated in its dictionary Notes; public text never guesses at fabrication (BATCH_LOG 2026-11-28).
-- [ ] Ask Ben: does the chen ruling also clear zenodo 15260103 (name-free copy of the named figshare 28667843, skipped
-  2026-11-23)? Names are the skip-whole tier, so it is not automatic.
+- [x] Ruled 2026-11-29: zenodo 15260103 (name-free copy of the named figshare 28667843) stays skipped.
 - [x] Source hunt on the 70 code-named staged tables: 31 renamed 2026-11-28; 39 keep codes (no source).
 - [x] **Uploaded 2026-11-28 by Claude (Ben's go-ahead in-session):** 308 response tables (1,277,542 responses) to the
-  item_response_warehouse_11 draft, 308/308 row-count verified. Ben publishes; then merge #3796.
+  item_response_warehouse_11 draft, 308/308 row-count verified. Ben published 2026-11-29; #3796 merged.
 - [ ] 8 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (SODDQ 24501126 is the best of them).
 - [ ] Covariate labels: park_2025_kr_auto_satisfaction and rodriguez_2020_school_engagement HARVESTED 2026-11-28; after
   publication and the next weekly pipeline run, `build.py`, `audit_gaps.py --write`, PR.
@@ -101,7 +100,8 @@ Full write-up in `BATCH_LOG.md` (2026-11-23 — repos sweep).
   draft and 35 to the item_response_warehouse_2 draft, 128/128 row-count verified; no item text tables.
 - [x] **Published 2026-11-23/24** (shard 9 v1.10, shard 2 v36.1; all 128 tables in the releases). Shard 9 is now at 990 of
   1000: the next batch needs another shard.
-- [ ] Ben: ship zenodo 15260103 (name-free twin of the named-respondent figshare 28667843)? Pant 2023/2025 organic
+- [x] zenodo 15260103: skipped for good (Ben 2026-11-29).
+- [ ] Pant 2023/2025 organic
   pair (PV1-3 disagree): hold both, or ship one?
 - [ ] Covariate labels: the 9 .sav scripts (vilkaitevaitone_2026_ewom, kadlera_2025_ppis/_pops and lane 2's six) were
   HARVESTED 2026-11-24; logs in ~/.cache/irw/covariate_labels/logs. `build.py` only labels tables in metadata.csv, which
