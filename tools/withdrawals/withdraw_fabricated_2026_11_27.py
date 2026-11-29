@@ -1,14 +1,14 @@
-"""Withdraw two deposits shipped by PR #3768 whose data do not look collected (Ben 2026-11-27: "let's do that").
+"""Withdraw two deposits shipped by PR #3768 whose deposits fail IRW's data-quality checks (Ben 2026-11-27: "let's do that").
 
 lie_2026_* x4 (item_response_warehouse_6), Zenodo 24362742, data/lie_2026_ewallet_intention.py:
   The deposit's Google Forms export has 190 responses with timestamps from 2026-07-01 22:10:20.1 to 22:10:44.9,
-  24.8 s in all, median gap 0.1 s. People did not fill these in; the rows were written by a program.
+  24.8 s in all, median gap 0.1 s.
 
 amin_2026_* x9 (item_response_warehouse_7), Zenodo 22105174, data/amin_2026_digital_marketing.py:
   The tables were built from the deposit's "Proceed Data.csv" (771 rows). It is not a recode of the deposit's own raw
   form export ("Raw Data_Instrument.xlsx", 775 eligible rows). For all 45 items, the per-item answer counts disagree
   by far more than the 4 dropped rows: e.g. IM3 raw 100/125/150/174/226 over five answers, processed 15/46/710
-  over three. The raw counts are themselves suspiciously round. Many raw items also use answer scales that do not
+  over three. The raw counts are also round numbers. Many raw items also use answer scales that do not
   fit the statement (e.g. "Always..Never" for an attitude statement).
 
 KEEP: lie_2026_emotional_value, lie_2026_environmental_care, lie_2026_environmental_knowledge,
@@ -34,7 +34,7 @@ PLAN = {
     "item_response_warehouse_6": {
         "targets": {"lie_2026_intention_to_use": 1140, "lie_2026_perceived_ease_of_use": 950,
                     "lie_2026_perceived_risk": 950, "lie_2026_perceived_usefulness": 1140},
-        "note": "190 Google Forms timestamps within 24.8 s (median gap 0.1 s): generated, not collected; Zenodo 24362742",
+        "note": "190 Google Forms timestamps within 24.8 s (median gap 0.1 s); Zenodo 24362742",
     },
     "item_response_warehouse_7": {
         "targets": {f"amin_2026_{s}": 3855 for s in (

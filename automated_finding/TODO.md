@@ -1,5 +1,23 @@
 # IRW Automated Finding — TODO
 
+## Leads 2026-11-28 (the 2026-11-27 sweep's 163 leads) — 308 tables live on shard 11 (published 2026-11-29)
+
+Full write-up in `BATCH_LOG.md` (2026-11-28). Branch `ben-domingue/repos-leads-2026-11-28`.
+The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (#3795, datapages/irw#469).
+
+- [x] Ruled 2026-11-28: chen_2026_* stays (its raw twin's IPs are not in the IRW copy); rasyidin_2026 ships with the
+  straightlining stated in its dictionary Notes; public text never guesses at fabrication (BATCH_LOG 2026-11-28).
+- [x] Ruled 2026-11-29: zenodo 15260103 (name-free copy of the named figshare 28667843) stays skipped.
+- [x] Source hunt on the 70 code-named staged tables: 31 renamed 2026-11-28; 39 keep codes (no source).
+- [x] **Uploaded 2026-11-28 by Claude (Ben's go-ahead in-session):** 308 response tables (1,277,542 responses) to the
+  item_response_warehouse_11 draft, 308/308 row-count verified. Ben published 2026-11-29; #3796 merged.
+- [ ] 8 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (SODDQ 24501126 is the best of them).
+- [ ] Covariate labels: park_2025_kr_auto_satisfaction and rodriguez_2020_school_engagement HARVESTED 2026-11-28; after
+  publication and the next weekly pipeline run, `build.py`, `audit_gaps.py --write`, PR.
+- [ ] Item text later, cheap: phillips_2023, mola_2025, park_2025, madhyamapurush_2026, lainidi_2026,
+  rajandran_2024, prihandoko_2026, sarmiento_2025; liu_2024_nev held (adapted battery).
+- [ ] Code-named, no source found: hindarwati_2026 x11, karmawan_2026_dl, zegarrajara_2026_ux1-3 (2026-11-27 batch).
+
 ## Reverse-keyed items restored 2026-11-27 (branch data/restore-reverse-keyed)
 
 Full write-up in `BATCH_LOG.md` (2026-11-27b). Outputs in `automated_finding/irw_output/`.
@@ -34,7 +52,7 @@ Full write-up in `BATCH_LOG.md` (2026-11-27b). Outputs in `automated_finding/irw
 - [x] Ruled 2026-11-25: b108 shipped with the RA-name column dropped (gracia_2026_*); b14 and b45 HELD (blocked_licence);
   code-named construct tables ship as they are.
 - [ ] Unworked leads b37, b44, b60, b125, b127 (reasons in the lead notes).
-- [ ] Covariate labels: after these tables are published and the weekly pipeline runs, `build.py`, `audit_gaps.py --write`, PR.
+- [x] Covariate labels: done 2026-11-26 in #3754 (+69 tables); irw_meta published.
 
 ## Repos backlog drain 2026-11-25b — 143 unworked leads
 
@@ -82,9 +100,10 @@ Full write-up in `BATCH_LOG.md` (2026-11-23 — repos sweep).
   draft and 35 to the item_response_warehouse_2 draft, 128/128 row-count verified; no item text tables.
 - [x] **Published 2026-11-23/24** (shard 9 v1.10, shard 2 v36.1; all 128 tables in the releases). Shard 9 is now at 990 of
   1000: the next batch needs another shard.
-- [ ] Ben: ship zenodo 15260103 (name-free twin of the named-respondent figshare 28667843)? Pant 2023/2025 organic
+- [x] zenodo 15260103: skipped for good (Ben 2026-11-29).
+- [ ] Pant 2023/2025 organic
   pair (PV1-3 disagree): hold both, or ship one?
-- [ ] Covariate labels: the 9 .sav scripts (vilkaitevaitone_2026_ewom, kadlera_2025_ppis/_pops and lane 2's six) were
+- [x] (Done 2026-11-26, #3754: built; endeshaw/ghulman/perttula were a false never_examined, fixed in build.py/audit_gaps.py.) Covariate labels: the 9 .sav scripts (vilkaitevaitone_2026_ewom, kadlera_2025_ppis/_pops and lane 2's six) were
   HARVESTED 2026-11-24; logs in ~/.cache/irw/covariate_labels/logs. `build.py` only labels tables in metadata.csv, which
   the 2026-11-24 pipeline built before the shards were published. After the next weekly pipeline run: `build.py`,
   `audit_gaps.py --write`, PR. endeshaw_2026, ghulman_2025, perttula_2026 sit in gaps.csv as never_examined although
@@ -261,7 +280,7 @@ Full write-up in `BATCH_LOG.md` (2026-11-10h lane B). Hand-off: `~/irw-wt/hour-1
   answers), zenodo.18219501 (no anchors). Details and yes/no actions in the hand-off.
 - [ ] 63 `unworked` + 5 `deferred` leads in `leads/repos_leads_2026-11-10hb.csv`. Next: DVN/DJNHCM (8-case OSCE checklists,
   4 days), DVN/CQD7CX (accreditation-standard ratings by rater group), DVN/0SNQKN (pain vignettes).
-- [ ] Re-run `metadata/covariate_labels/build.py` after release so mastrothanasis_2026_sprs_s
+- [x] (Done 2026-11-26, #3754.) Re-run `metadata/covariate_labels/build.py` after release so mastrothanasis_2026_sprs_s
   (harvest log already in ~/.cache/irw/covariate_labels/logs) gets its value labels.
 - [ ] Cheap item text follow-ups (need register rows): CHIRP/IPAS stems are in the GL0RPU
   Variable Labels sheets; virtual-OSCE statements are the AWC1IP column headers.

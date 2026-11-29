@@ -18,4 +18,5 @@ roar_lexical,curated:lexical_decision #1428,visual lexical decision (ROAR); item
 spalex_aguasvivas_2020,curated:lexical_decision #1428,"online visual lexical decision, Spanish (SPALEX); item = string shown"
 stein_2024_help_ld,curated:lexical_decision #1428,"visual lexical decision, Hebrew (HeLP); item = string shown"
 stein_2024_help_naming,curated:lexical_decision #1428,"word naming, Hebrew (HeLP); item = word shown"
+tsang_2023_meldch,curated:lexical_decision #1428,"visual lexical decision, Chinese, simplified and traditional script groups (MELD-CH); item = word, form shown in itemcov_simplified / itemcov_traditional"
 tucker_2019_mald,curated:lexical_decision #1428,"auditory lexical decision, English (MALD 1.1); item = string shown"
