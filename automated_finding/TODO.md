@@ -14,8 +14,13 @@ The 2026-11-27 sweep itself (79 tables + 17 item text) is published and merged (
 - [ ] 8 `unworked` leads in `leads/repos_leads_2026-11-27.csv` (SODDQ 24501126 is the best of them).
 - [ ] Covariate labels: park_2025_kr_auto_satisfaction and rodriguez_2020_school_engagement HARVESTED 2026-11-28; after
   publication and the next weekly pipeline run, `build.py`, `audit_gaps.py --write`, PR.
-- [ ] Item text later, cheap: phillips_2023, mola_2025, park_2025, madhyamapurush_2026, lainidi_2026,
-  rajandran_2024, prihandoko_2026, sarmiento_2025; liu_2024_nev held (adapted battery).
+- [x] Item text BUILT 2026-11-29 (BATCH_LOG 2026-11-29): 50 tables staged in `automated_finding/itemtext_output/`,
+  gated. 62 of the 112 candidates not built (named or adapted third-party instruments held; wording unreachable).
+- [x] Addendum 2026-11-29: maier_2022_psc x9 and dewi_2026 x4 built (13 more staged; upload only after their response
+  tables); demo_2021 x10 held (DEMO-2021-SET; two scale authors are depositors -- Ben's ruling could ship them).
+- [x] **Uploaded 2026-11-29 by Claude (Ben's go-ahead in-session):** 63 item text tables to the irw_text_4 draft
+  (230 -> 293), 63/63 row-count verified; `uploaded` stamped in itemtext_provenance.csv and mapping_verification.csv.
+  Issues-page entries: datapages/irw#470 (mola x6, prihandoko x3 translations; zhang_2026_ich x7 code order). Ben publishes.
 - [ ] Code-named, no source found: hindarwati_2026 x11, karmawan_2026_dl, zegarrajara_2026_ux1-3 (2026-11-27 batch).
 
 ## Reverse-keyed items restored 2026-11-27 (branch data/restore-reverse-keyed)
