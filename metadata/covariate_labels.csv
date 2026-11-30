@@ -2698,6 +2698,30 @@ celikbas_2022_pmq,cov_ses,3,üst-orta
 celikbas_2022_pmq,cov_ses,4,yüksek
 celikbas_2022_pmq,cov_substance_use,0,yok
 celikbas_2022_pmq,cov_substance_use,1,sigara
+cetinkaya_2025_italy_travel_motives,cov_age_group,1,20 and under
+cetinkaya_2025_italy_travel_motives,cov_age_group,2,21-40 years
+cetinkaya_2025_italy_travel_motives,cov_age_group,3,41-55 years
+cetinkaya_2025_italy_travel_motives,cov_age_group,4,56-74
+cetinkaya_2025_italy_travel_motives,cov_age_group,5,Over 75 years
+cetinkaya_2025_italy_travel_motives,cov_education,2,College/University
+cetinkaya_2025_italy_travel_motives,cov_education,3,Secondary/High school
+cetinkaya_2025_italy_travel_motives,cov_education,4,Post graduate
+cetinkaya_2025_italy_travel_motives,cov_employment,1,Employer
+cetinkaya_2025_italy_travel_motives,cov_employment,2,Retired
+cetinkaya_2025_italy_travel_motives,cov_employment,3,Employee
+cetinkaya_2025_italy_travel_motives,cov_employment,4,Unemployed
+cetinkaya_2025_italy_travel_motives,cov_employment,5,Worker
+cetinkaya_2025_italy_travel_motives,cov_employment,6,Student
+cetinkaya_2025_italy_travel_motives,cov_employment,7,Other
+cetinkaya_2025_italy_travel_motives,cov_gender,1,Female
+cetinkaya_2025_italy_travel_motives,cov_gender,2,Male
+cetinkaya_2025_italy_travel_motives,cov_marital_status,1,Single
+cetinkaya_2025_italy_travel_motives,cov_marital_status,2,Married
+cetinkaya_2025_italy_travel_motives,cov_marital_status,3,Married with children
+cetinkaya_2025_italy_travel_motives,cov_visits_to_italy,1,First time
+cetinkaya_2025_italy_travel_motives,cov_visits_to_italy,2,2 or 3
+cetinkaya_2025_italy_travel_motives,cov_visits_to_italy,3,4 or 5
+cetinkaya_2025_italy_travel_motives,cov_visits_to_italy,4,6 or more
 chatzoudes_2021_emotional_exhaustion,cov_age,1,18-25
 chatzoudes_2021_emotional_exhaustion,cov_age,2,25-35
 chatzoudes_2021_emotional_exhaustion,cov_age,3,35-45
@@ -7728,6 +7752,102 @@ jarbin_2020_mfq_self,cov_dx_depression,0,none
 jarbin_2020_mfq_self,cov_dx_depression,1,YES
 jarbin_2020_mfq_self,cov_gender,0,boy
 jarbin_2020_mfq_self,cov_gender,1,girl
+ji_2024_environmental_concern,cov_education,1,初中及以下
+ji_2024_environmental_concern,cov_education,2,高中（中专）
+ji_2024_environmental_concern,cov_education,3,大学（大专）
+ji_2024_environmental_concern,cov_education,4,硕士研究生及以上
+ji_2024_environmental_concern,cov_gender,1,男
+ji_2024_environmental_concern,cov_gender,2,女
+ji_2024_environmental_concern,cov_income,1,3万元及以下
+ji_2024_environmental_concern,cov_income,2,3~5万元
+ji_2024_environmental_concern,cov_income,3,5~10万元
+ji_2024_environmental_concern,cov_income,4,10~15万元
+ji_2024_environmental_concern,cov_income,5,15~20万元
+ji_2024_environmental_concern,cov_income,6,20万以上
+ji_2024_ethical_identity,cov_education,1,初中及以下
+ji_2024_ethical_identity,cov_education,2,高中（中专）
+ji_2024_ethical_identity,cov_education,3,大学（大专）
+ji_2024_ethical_identity,cov_education,4,硕士研究生及以上
+ji_2024_ethical_identity,cov_gender,1,男
+ji_2024_ethical_identity,cov_gender,2,女
+ji_2024_ethical_identity,cov_income,1,3万元及以下
+ji_2024_ethical_identity,cov_income,2,3~5万元
+ji_2024_ethical_identity,cov_income,3,5~10万元
+ji_2024_ethical_identity,cov_income,4,10~15万元
+ji_2024_ethical_identity,cov_income,5,15~20万元
+ji_2024_ethical_identity,cov_income,6,20万以上
+ji_2024_green_purchase_intention,cov_education,1,初中及以下
+ji_2024_green_purchase_intention,cov_education,2,高中（中专）
+ji_2024_green_purchase_intention,cov_education,3,大学（大专）
+ji_2024_green_purchase_intention,cov_education,4,硕士研究生及以上
+ji_2024_green_purchase_intention,cov_gender,1,男
+ji_2024_green_purchase_intention,cov_gender,2,女
+ji_2024_green_purchase_intention,cov_income,1,3万元及以下
+ji_2024_green_purchase_intention,cov_income,2,3~5万元
+ji_2024_green_purchase_intention,cov_income,3,5~10万元
+ji_2024_green_purchase_intention,cov_income,4,10~15万元
+ji_2024_green_purchase_intention,cov_income,5,15~20万元
+ji_2024_green_purchase_intention,cov_income,6,20万以上
+ji_2024_health_consciousness,cov_education,1,初中及以下
+ji_2024_health_consciousness,cov_education,2,高中（中专）
+ji_2024_health_consciousness,cov_education,3,大学（大专）
+ji_2024_health_consciousness,cov_education,4,硕士研究生及以上
+ji_2024_health_consciousness,cov_gender,1,男
+ji_2024_health_consciousness,cov_gender,2,女
+ji_2024_health_consciousness,cov_income,1,3万元及以下
+ji_2024_health_consciousness,cov_income,2,3~5万元
+ji_2024_health_consciousness,cov_income,3,5~10万元
+ji_2024_health_consciousness,cov_income,4,10~15万元
+ji_2024_health_consciousness,cov_income,5,15~20万元
+ji_2024_health_consciousness,cov_income,6,20万以上
+ji_2024_mc_caring_environment,cov_education,1,初中及以下
+ji_2024_mc_caring_environment,cov_education,2,高中（中专）
+ji_2024_mc_caring_environment,cov_education,3,大学（大专）
+ji_2024_mc_caring_environment,cov_education,4,硕士研究生及以上
+ji_2024_mc_caring_environment,cov_gender,1,男
+ji_2024_mc_caring_environment,cov_gender,2,女
+ji_2024_mc_caring_environment,cov_income,1,3万元及以下
+ji_2024_mc_caring_environment,cov_income,2,3~5万元
+ji_2024_mc_caring_environment,cov_income,3,5~10万元
+ji_2024_mc_caring_environment,cov_income,4,10~15万元
+ji_2024_mc_caring_environment,cov_income,5,15~20万元
+ji_2024_mc_caring_environment,cov_income,6,20万以上
+ji_2024_mc_caring_others,cov_education,1,初中及以下
+ji_2024_mc_caring_others,cov_education,2,高中（中专）
+ji_2024_mc_caring_others,cov_education,3,大学（大专）
+ji_2024_mc_caring_others,cov_education,4,硕士研究生及以上
+ji_2024_mc_caring_others,cov_gender,1,男
+ji_2024_mc_caring_others,cov_gender,2,女
+ji_2024_mc_caring_others,cov_income,1,3万元及以下
+ji_2024_mc_caring_others,cov_income,2,3~5万元
+ji_2024_mc_caring_others,cov_income,3,5~10万元
+ji_2024_mc_caring_others,cov_income,4,10~15万元
+ji_2024_mc_caring_others,cov_income,5,15~20万元
+ji_2024_mc_caring_others,cov_income,6,20万以上
+ji_2024_mc_temperance,cov_education,1,初中及以下
+ji_2024_mc_temperance,cov_education,2,高中（中专）
+ji_2024_mc_temperance,cov_education,3,大学（大专）
+ji_2024_mc_temperance,cov_education,4,硕士研究生及以上
+ji_2024_mc_temperance,cov_gender,1,男
+ji_2024_mc_temperance,cov_gender,2,女
+ji_2024_mc_temperance,cov_income,1,3万元及以下
+ji_2024_mc_temperance,cov_income,2,3~5万元
+ji_2024_mc_temperance,cov_income,3,5~10万元
+ji_2024_mc_temperance,cov_income,4,10~15万元
+ji_2024_mc_temperance,cov_income,5,15~20万元
+ji_2024_mc_temperance,cov_income,6,20万以上
+ji_2024_perceived_behav_control,cov_education,1,初中及以下
+ji_2024_perceived_behav_control,cov_education,2,高中（中专）
+ji_2024_perceived_behav_control,cov_education,3,大学（大专）
+ji_2024_perceived_behav_control,cov_education,4,硕士研究生及以上
+ji_2024_perceived_behav_control,cov_gender,1,男
+ji_2024_perceived_behav_control,cov_gender,2,女
+ji_2024_perceived_behav_control,cov_income,1,3万元及以下
+ji_2024_perceived_behav_control,cov_income,2,3~5万元
+ji_2024_perceived_behav_control,cov_income,3,5~10万元
+ji_2024_perceived_behav_control,cov_income,4,10~15万元
+ji_2024_perceived_behav_control,cov_income,5,15~20万元
+ji_2024_perceived_behav_control,cov_income,6,20万以上
 jiao_2024_computer_skills,cov_age_band,1,17 and under
 jiao_2024_computer_skills,cov_age_band,2,18-29
 jiao_2024_computer_skills,cov_age_band,3,30-39
@@ -9901,6 +10021,102 @@ latifi_2026_insect_fear,cov_rank_child,4,Fourth
 latifi_2026_insect_fear,cov_rank_child,5,Fifth
 latifi_2026_insect_fear,cov_schooltype,1,Public school
 latifi_2026_insect_fear,cov_schooltype,2,Private school
+le_2023_citizen_care,cov_age_group,1,>=56
+le_2023_citizen_care,cov_age_group,2,18-25
+le_2023_citizen_care,cov_age_group,3,36-45
+le_2023_citizen_care,cov_age_group,4,26-35
+le_2023_citizen_care,cov_age_group,5,46-55
+le_2023_citizen_care,cov_education,1,High School
+le_2023_citizen_care,cov_education,2,Bachelor's Degree
+le_2023_citizen_care,cov_education,3,Master's Degree
+le_2023_citizen_care,cov_education,4,Doctoral Degree
+le_2023_citizen_care,cov_education,5,Associate Degree
+le_2023_citizen_care,cov_gender,1,Male
+le_2023_citizen_care,cov_gender,2,Female
+le_2023_ease_of_interaction,cov_age_group,1,>=56
+le_2023_ease_of_interaction,cov_age_group,2,18-25
+le_2023_ease_of_interaction,cov_age_group,3,36-45
+le_2023_ease_of_interaction,cov_age_group,4,26-35
+le_2023_ease_of_interaction,cov_age_group,5,46-55
+le_2023_ease_of_interaction,cov_education,1,High School
+le_2023_ease_of_interaction,cov_education,2,Bachelor's Degree
+le_2023_ease_of_interaction,cov_education,3,Master's Degree
+le_2023_ease_of_interaction,cov_education,4,Doctoral Degree
+le_2023_ease_of_interaction,cov_education,5,Associate Degree
+le_2023_ease_of_interaction,cov_gender,1,Male
+le_2023_ease_of_interaction,cov_gender,2,Female
+le_2023_fulfillment,cov_age_group,1,>=56
+le_2023_fulfillment,cov_age_group,2,18-25
+le_2023_fulfillment,cov_age_group,3,36-45
+le_2023_fulfillment,cov_age_group,4,26-35
+le_2023_fulfillment,cov_age_group,5,46-55
+le_2023_fulfillment,cov_education,1,High School
+le_2023_fulfillment,cov_education,2,Bachelor's Degree
+le_2023_fulfillment,cov_education,3,Master's Degree
+le_2023_fulfillment,cov_education,4,Doctoral Degree
+le_2023_fulfillment,cov_education,5,Associate Degree
+le_2023_fulfillment,cov_gender,1,Male
+le_2023_fulfillment,cov_gender,2,Female
+le_2023_loyalty,cov_age_group,1,>=56
+le_2023_loyalty,cov_age_group,2,18-25
+le_2023_loyalty,cov_age_group,3,36-45
+le_2023_loyalty,cov_age_group,4,26-35
+le_2023_loyalty,cov_age_group,5,46-55
+le_2023_loyalty,cov_education,1,High School
+le_2023_loyalty,cov_education,2,Bachelor's Degree
+le_2023_loyalty,cov_education,3,Master's Degree
+le_2023_loyalty,cov_education,4,Doctoral Degree
+le_2023_loyalty,cov_education,5,Associate Degree
+le_2023_loyalty,cov_gender,1,Male
+le_2023_loyalty,cov_gender,2,Female
+le_2023_perceived_value,cov_age_group,1,>=56
+le_2023_perceived_value,cov_age_group,2,18-25
+le_2023_perceived_value,cov_age_group,3,36-45
+le_2023_perceived_value,cov_age_group,4,26-35
+le_2023_perceived_value,cov_age_group,5,46-55
+le_2023_perceived_value,cov_education,1,High School
+le_2023_perceived_value,cov_education,2,Bachelor's Degree
+le_2023_perceived_value,cov_education,3,Master's Degree
+le_2023_perceived_value,cov_education,4,Doctoral Degree
+le_2023_perceived_value,cov_education,5,Associate Degree
+le_2023_perceived_value,cov_gender,1,Male
+le_2023_perceived_value,cov_gender,2,Female
+le_2023_satisfaction,cov_age_group,1,>=56
+le_2023_satisfaction,cov_age_group,2,18-25
+le_2023_satisfaction,cov_age_group,3,36-45
+le_2023_satisfaction,cov_age_group,4,26-35
+le_2023_satisfaction,cov_age_group,5,46-55
+le_2023_satisfaction,cov_education,1,High School
+le_2023_satisfaction,cov_education,2,Bachelor's Degree
+le_2023_satisfaction,cov_education,3,Master's Degree
+le_2023_satisfaction,cov_education,4,Doctoral Degree
+le_2023_satisfaction,cov_education,5,Associate Degree
+le_2023_satisfaction,cov_gender,1,Male
+le_2023_satisfaction,cov_gender,2,Female
+le_2023_security_privacy,cov_age_group,1,>=56
+le_2023_security_privacy,cov_age_group,2,18-25
+le_2023_security_privacy,cov_age_group,3,36-45
+le_2023_security_privacy,cov_age_group,4,26-35
+le_2023_security_privacy,cov_age_group,5,46-55
+le_2023_security_privacy,cov_education,1,High School
+le_2023_security_privacy,cov_education,2,Bachelor's Degree
+le_2023_security_privacy,cov_education,3,Master's Degree
+le_2023_security_privacy,cov_education,4,Doctoral Degree
+le_2023_security_privacy,cov_education,5,Associate Degree
+le_2023_security_privacy,cov_gender,1,Male
+le_2023_security_privacy,cov_gender,2,Female
+le_2023_trustworthiness,cov_age_group,1,>=56
+le_2023_trustworthiness,cov_age_group,2,18-25
+le_2023_trustworthiness,cov_age_group,3,36-45
+le_2023_trustworthiness,cov_age_group,4,26-35
+le_2023_trustworthiness,cov_age_group,5,46-55
+le_2023_trustworthiness,cov_education,1,High School
+le_2023_trustworthiness,cov_education,2,Bachelor's Degree
+le_2023_trustworthiness,cov_education,3,Master's Degree
+le_2023_trustworthiness,cov_education,4,Doctoral Degree
+le_2023_trustworthiness,cov_education,5,Associate Degree
+le_2023_trustworthiness,cov_gender,1,Male
+le_2023_trustworthiness,cov_gender,2,Female
 le_2024_digicas_hps,cov_device,1,PC
 le_2024_digicas_hps,cov_device,2,labtop
 le_2024_digicas_hps,cov_device,3,smartphone
@@ -11925,6 +12141,48 @@ orovou_2021_lec5,cov_csection_type,1,Emergency
 orovou_2021_lec5,cov_csection_type,2,Elective
 orovou_2021_pcl5,cov_csection_type,1,Emergency
 orovou_2021_pcl5,cov_csection_type,2,Elective
+ostos_2010_principal_leadership,cov_age_group,1,18 a 30 años
+ostos_2010_principal_leadership,cov_age_group,2,31 a 40 años
+ostos_2010_principal_leadership,cov_age_group,3,40 a màs años
+ostos_2010_principal_leadership,cov_education,1,Primaria
+ostos_2010_principal_leadership,cov_education,2,Secundaria
+ostos_2010_principal_leadership,cov_education,3,superior
+ostos_2010_principal_leadership,cov_employment,1,Trabajador del hogar
+ostos_2010_principal_leadership,cov_employment,2,Independiente
+ostos_2010_principal_leadership,cov_employment,3,Obrero
+ostos_2010_principal_leadership,cov_employment,4,Empleado
+ostos_2010_principal_leadership,cov_marital_status,1,Casado
+ostos_2010_principal_leadership,cov_marital_status,2,Conviviente
+ostos_2010_principal_leadership,cov_marital_status,3,Divorciado
+ostos_2010_principal_leadership,cov_marital_status,4,Soltero
+ostos_2010_principal_leadership,cov_marital_status,5,Separado
+ostos_2010_principal_leadership,cov_marital_status,6,Viudo
+ostos_2010_principal_leadership,cov_school,1,[institution name withheld]
+ostos_2010_principal_leadership,cov_school,2,[institution name withheld]
+ostos_2010_principal_leadership,cov_school,3,[institution name withheld]
+ostos_2010_principal_leadership,cov_school,4,[institution name withheld]
+ostos_2010_principal_leadership,cov_school,5,[institution name withheld]
+ostos_2010_service_quality,cov_age_group,1,18 a 30 años
+ostos_2010_service_quality,cov_age_group,2,31 a 40 años
+ostos_2010_service_quality,cov_age_group,3,40 a màs años
+ostos_2010_service_quality,cov_education,1,Primaria
+ostos_2010_service_quality,cov_education,2,Secundaria
+ostos_2010_service_quality,cov_education,3,superior
+ostos_2010_service_quality,cov_employment,1,Trabajador del hogar
+ostos_2010_service_quality,cov_employment,2,Independiente
+ostos_2010_service_quality,cov_employment,3,Obrero
+ostos_2010_service_quality,cov_employment,4,Empleado
+ostos_2010_service_quality,cov_marital_status,1,Casado
+ostos_2010_service_quality,cov_marital_status,2,Conviviente
+ostos_2010_service_quality,cov_marital_status,3,Divorciado
+ostos_2010_service_quality,cov_marital_status,4,Soltero
+ostos_2010_service_quality,cov_marital_status,5,Separado
+ostos_2010_service_quality,cov_marital_status,6,Viudo
+ostos_2010_service_quality,cov_school,1,[institution name withheld]
+ostos_2010_service_quality,cov_school,2,[institution name withheld]
+ostos_2010_service_quality,cov_school,3,[institution name withheld]
+ostos_2010_service_quality,cov_school,4,[institution name withheld]
+ostos_2010_service_quality,cov_school,5,[institution name withheld]
 ozen_2026_epworth,cov_dialysis_duration,1,bir yıl
 ozen_2026_epworth,cov_dialysis_duration,2,2-5 yıl
 ozen_2026_epworth,cov_dialysis_duration,3,6-10 yıl
@@ -12901,6 +13159,12 @@ rafii_2024_lead_knowledge,cov_parent_race,3,Indian
 rafii_2024_lead_knowledge,cov_parent_race,4,Others
 rafii_2024_lead_knowledge,cov_parent_sex,1,Male
 rafii_2024_lead_knowledge,cov_parent_sex,2,Female
+rajandran_2024_dengue_attitude,cov_marital,0,Married
+rajandran_2024_dengue_attitude,cov_marital,1,Single
+rajandran_2024_dengue_attitude,cov_marital,2,Divorced
+rajandran_2024_dengue_practice,cov_marital,0,Married
+rajandran_2024_dengue_practice,cov_marital,1,Single
+rajandran_2024_dengue_practice,cov_marital,2,Divorced
 rapallini_2023_raven,cov_children,0,No children
 rapallini_2023_raven,cov_children,1,One
 rapallini_2023_raven,cov_children,2,Two
@@ -13512,6 +13776,22 @@ samadieh_2026_vitality,cov_gender,1,Female
 samadieh_2026_vitality,cov_gender,2,Male
 samadieh_2026_vitality,cov_marital_status,1,single
 samadieh_2026_vitality,cov_marital_status,2,Married
+samaranayake_2026_math_task_anxiety,cov_division,1,Intermediate
+samaranayake_2026_math_task_anxiety,cov_division,2,Senior
+samaranayake_2026_math_task_anxiety,cov_international_student,1,Yes
+samaranayake_2026_math_task_anxiety,cov_international_student,2,No
+samaranayake_2026_math_task_anxiety,cov_math_ability_self,1,Fairly Savvy
+samaranayake_2026_math_task_anxiety,cov_math_ability_self,2,Better than most
+samaranayake_2026_math_task_anxiety,cov_math_ability_self,3,Good Enough
+samaranayake_2026_math_task_anxiety,cov_math_ability_self,4,I struggle with math
+samaranayake_2026_math_test_anxiety,cov_division,1,Intermediate
+samaranayake_2026_math_test_anxiety,cov_division,2,Senior
+samaranayake_2026_math_test_anxiety,cov_international_student,1,Yes
+samaranayake_2026_math_test_anxiety,cov_international_student,2,No
+samaranayake_2026_math_test_anxiety,cov_math_ability_self,1,Fairly Savvy
+samaranayake_2026_math_test_anxiety,cov_math_ability_self,2,Better than most
+samaranayake_2026_math_test_anxiety,cov_math_ability_self,3,Good Enough
+samaranayake_2026_math_test_anxiety,cov_math_ability_self,4,I struggle with math
 sanchezmoreno_2024_loneliness,cov_children,1,Sí
 sanchezmoreno_2024_loneliness,cov_children,2,No
 sanchezmoreno_2024_loneliness,cov_education,1,Sin estudios o estudios primarios sin completar
@@ -14097,6 +14377,36 @@ sun_2018_trust,cov_education,5,college graduation
 sun_2018_trust,cov_education,6,postgraduate degree
 sun_2018_trust,cov_gender,0,female
 sun_2018_trust,cov_gender,1,male
+syed_2026_climate_engagement,cov_age_group,1,18-21 (Younger Gen Z)
+syed_2026_climate_engagement,cov_age_group,2,22-25 (Mid Gen Z)
+syed_2026_climate_engagement,cov_age_group,3,26-29 (Older Gen Z)
+syed_2026_climate_engagement,cov_education,1,Undergraduate
+syed_2026_climate_engagement,cov_education,2,Postgraduate
+syed_2026_climate_engagement,cov_gender,1,Male
+syed_2026_climate_engagement,cov_gender,2,Female
+syed_2026_climate_engagement,cov_residence,1,Urban
+syed_2026_climate_engagement,cov_residence,2,Suburban
+syed_2026_climate_engagement,cov_residence,3,Rural
+syed_2026_eco_anxiety,cov_age_group,1,18-21 (Younger Gen Z)
+syed_2026_eco_anxiety,cov_age_group,2,22-25 (Mid Gen Z)
+syed_2026_eco_anxiety,cov_age_group,3,26-29 (Older Gen Z)
+syed_2026_eco_anxiety,cov_education,1,Undergraduate
+syed_2026_eco_anxiety,cov_education,2,Postgraduate
+syed_2026_eco_anxiety,cov_gender,1,Male
+syed_2026_eco_anxiety,cov_gender,2,Female
+syed_2026_eco_anxiety,cov_residence,1,Urban
+syed_2026_eco_anxiety,cov_residence,2,Suburban
+syed_2026_eco_anxiety,cov_residence,3,Rural
+syed_2026_pro_environmental_behavior,cov_age_group,1,18-21 (Younger Gen Z)
+syed_2026_pro_environmental_behavior,cov_age_group,2,22-25 (Mid Gen Z)
+syed_2026_pro_environmental_behavior,cov_age_group,3,26-29 (Older Gen Z)
+syed_2026_pro_environmental_behavior,cov_education,1,Undergraduate
+syed_2026_pro_environmental_behavior,cov_education,2,Postgraduate
+syed_2026_pro_environmental_behavior,cov_gender,1,Male
+syed_2026_pro_environmental_behavior,cov_gender,2,Female
+syed_2026_pro_environmental_behavior,cov_residence,1,Urban
+syed_2026_pro_environmental_behavior,cov_residence,2,Suburban
+syed_2026_pro_environmental_behavior,cov_residence,3,Rural
 szigeti_2022_bpq,cov_gender,0,férfi
 szigeti_2022_bpq,cov_gender,1,n?
 szigeti_2022_bpq,cov_partnered,1,"egyedülűlló, elvált, özvegy"
@@ -15705,6 +16015,214 @@ trumbull_2024_snap_ocpd,cov_race,7,"Other Asian or other Asian American (include
 trumbull_2024_snap_ocpd,cov_race,8,East Indian
 trumbull_2024_snap_ocpd,cov_race,11,Other
 trumbull_2024_snap_ocpd,cov_race,12,More than one other racial group (list all:
+tsai_2026_civic_engagement,cov_age_group,1,18-24 years
+tsai_2026_civic_engagement,cov_age_group,2,25-34 years
+tsai_2026_civic_engagement,cov_age_group,3,35-44 years old
+tsai_2026_civic_engagement,cov_age_group,4,45-54 years old
+tsai_2026_civic_engagement,cov_age_group,5,55-64 years old
+tsai_2026_civic_engagement,cov_age_group,6,65 years and older
+tsai_2026_civic_engagement,cov_education,1,High school and below
+tsai_2026_civic_engagement,cov_education,2,Associate degree
+tsai_2026_civic_engagement,cov_education,3,Bachelor's degree
+tsai_2026_civic_engagement,cov_education,4,Master's degree or above
+tsai_2026_civic_engagement,cov_gender,1,Male
+tsai_2026_civic_engagement,cov_gender,2,Female
+tsai_2026_civic_engagement,cov_gender,3,Other
+tsai_2026_civic_engagement,cov_occupation,1,Students
+tsai_2026_civic_engagement,cov_occupation,2,"Military personnel, civil servants, and teachers"
+tsai_2026_civic_engagement,cov_occupation,3,Employees of businesses/private organizations
+tsai_2026_civic_engagement,cov_occupation,4,Self-employed/business ownersy
+tsai_2026_civic_engagement,cov_occupation,5,Professionals
+tsai_2026_civic_engagement,cov_occupation,6,Home caregivers/domestic managers
+tsai_2026_civic_engagement,cov_occupation,7,Retirees
+tsai_2026_civic_engagement,cov_occupation,8,Other
+tsai_2026_civic_engagement,cov_years_resident,1,Less than 1 year
+tsai_2026_civic_engagement,cov_years_resident,2,1-5 years
+tsai_2026_civic_engagement,cov_years_resident,3,6-10 years
+tsai_2026_civic_engagement,cov_years_resident,4,11-20 years
+tsai_2026_civic_engagement,cov_years_resident,5,21 years or more
+tsai_2026_cultural_participation,cov_age_group,1,18-24 years
+tsai_2026_cultural_participation,cov_age_group,2,25-34 years
+tsai_2026_cultural_participation,cov_age_group,3,35-44 years old
+tsai_2026_cultural_participation,cov_age_group,4,45-54 years old
+tsai_2026_cultural_participation,cov_age_group,5,55-64 years old
+tsai_2026_cultural_participation,cov_age_group,6,65 years and older
+tsai_2026_cultural_participation,cov_education,1,High school and below
+tsai_2026_cultural_participation,cov_education,2,Associate degree
+tsai_2026_cultural_participation,cov_education,3,Bachelor's degree
+tsai_2026_cultural_participation,cov_education,4,Master's degree or above
+tsai_2026_cultural_participation,cov_gender,1,Male
+tsai_2026_cultural_participation,cov_gender,2,Female
+tsai_2026_cultural_participation,cov_gender,3,Other
+tsai_2026_cultural_participation,cov_occupation,1,Students
+tsai_2026_cultural_participation,cov_occupation,2,"Military personnel, civil servants, and teachers"
+tsai_2026_cultural_participation,cov_occupation,3,Employees of businesses/private organizations
+tsai_2026_cultural_participation,cov_occupation,4,Self-employed/business ownersy
+tsai_2026_cultural_participation,cov_occupation,5,Professionals
+tsai_2026_cultural_participation,cov_occupation,6,Home caregivers/domestic managers
+tsai_2026_cultural_participation,cov_occupation,7,Retirees
+tsai_2026_cultural_participation,cov_occupation,8,Other
+tsai_2026_cultural_participation,cov_years_resident,1,Less than 1 year
+tsai_2026_cultural_participation,cov_years_resident,2,1-5 years
+tsai_2026_cultural_participation,cov_years_resident,3,6-10 years
+tsai_2026_cultural_participation,cov_years_resident,4,11-20 years
+tsai_2026_cultural_participation,cov_years_resident,5,21 years or more
+tsai_2026_place_dependence,cov_age_group,1,18-24 years
+tsai_2026_place_dependence,cov_age_group,2,25-34 years
+tsai_2026_place_dependence,cov_age_group,3,35-44 years old
+tsai_2026_place_dependence,cov_age_group,4,45-54 years old
+tsai_2026_place_dependence,cov_age_group,5,55-64 years old
+tsai_2026_place_dependence,cov_age_group,6,65 years and older
+tsai_2026_place_dependence,cov_education,1,High school and below
+tsai_2026_place_dependence,cov_education,2,Associate degree
+tsai_2026_place_dependence,cov_education,3,Bachelor's degree
+tsai_2026_place_dependence,cov_education,4,Master's degree or above
+tsai_2026_place_dependence,cov_gender,1,Male
+tsai_2026_place_dependence,cov_gender,2,Female
+tsai_2026_place_dependence,cov_gender,3,Other
+tsai_2026_place_dependence,cov_occupation,1,Students
+tsai_2026_place_dependence,cov_occupation,2,"Military personnel, civil servants, and teachers"
+tsai_2026_place_dependence,cov_occupation,3,Employees of businesses/private organizations
+tsai_2026_place_dependence,cov_occupation,4,Self-employed/business ownersy
+tsai_2026_place_dependence,cov_occupation,5,Professionals
+tsai_2026_place_dependence,cov_occupation,6,Home caregivers/domestic managers
+tsai_2026_place_dependence,cov_occupation,7,Retirees
+tsai_2026_place_dependence,cov_occupation,8,Other
+tsai_2026_place_dependence,cov_years_resident,1,Less than 1 year
+tsai_2026_place_dependence,cov_years_resident,2,1-5 years
+tsai_2026_place_dependence,cov_years_resident,3,6-10 years
+tsai_2026_place_dependence,cov_years_resident,4,11-20 years
+tsai_2026_place_dependence,cov_years_resident,5,21 years or more
+tsai_2026_place_identity,cov_age_group,1,18-24 years
+tsai_2026_place_identity,cov_age_group,2,25-34 years
+tsai_2026_place_identity,cov_age_group,3,35-44 years old
+tsai_2026_place_identity,cov_age_group,4,45-54 years old
+tsai_2026_place_identity,cov_age_group,5,55-64 years old
+tsai_2026_place_identity,cov_age_group,6,65 years and older
+tsai_2026_place_identity,cov_education,1,High school and below
+tsai_2026_place_identity,cov_education,2,Associate degree
+tsai_2026_place_identity,cov_education,3,Bachelor's degree
+tsai_2026_place_identity,cov_education,4,Master's degree or above
+tsai_2026_place_identity,cov_gender,1,Male
+tsai_2026_place_identity,cov_gender,2,Female
+tsai_2026_place_identity,cov_gender,3,Other
+tsai_2026_place_identity,cov_occupation,1,Students
+tsai_2026_place_identity,cov_occupation,2,"Military personnel, civil servants, and teachers"
+tsai_2026_place_identity,cov_occupation,3,Employees of businesses/private organizations
+tsai_2026_place_identity,cov_occupation,4,Self-employed/business ownersy
+tsai_2026_place_identity,cov_occupation,5,Professionals
+tsai_2026_place_identity,cov_occupation,6,Home caregivers/domestic managers
+tsai_2026_place_identity,cov_occupation,7,Retirees
+tsai_2026_place_identity,cov_occupation,8,Other
+tsai_2026_place_identity,cov_years_resident,1,Less than 1 year
+tsai_2026_place_identity,cov_years_resident,2,1-5 years
+tsai_2026_place_identity,cov_years_resident,3,6-10 years
+tsai_2026_place_identity,cov_years_resident,4,11-20 years
+tsai_2026_place_identity,cov_years_resident,5,21 years or more
+tsai_2026_reliability,cov_age_group,1,18-24 years
+tsai_2026_reliability,cov_age_group,2,25-34 years
+tsai_2026_reliability,cov_age_group,3,35-44 years old
+tsai_2026_reliability,cov_age_group,4,45-54 years old
+tsai_2026_reliability,cov_age_group,5,55-64 years old
+tsai_2026_reliability,cov_age_group,6,65 years and older
+tsai_2026_reliability,cov_education,1,High school and below
+tsai_2026_reliability,cov_education,2,Associate degree
+tsai_2026_reliability,cov_education,3,Bachelor's degree
+tsai_2026_reliability,cov_education,4,Master's degree or above
+tsai_2026_reliability,cov_gender,1,Male
+tsai_2026_reliability,cov_gender,2,Female
+tsai_2026_reliability,cov_gender,3,Other
+tsai_2026_reliability,cov_occupation,1,Students
+tsai_2026_reliability,cov_occupation,2,"Military personnel, civil servants, and teachers"
+tsai_2026_reliability,cov_occupation,3,Employees of businesses/private organizations
+tsai_2026_reliability,cov_occupation,4,Self-employed/business ownersy
+tsai_2026_reliability,cov_occupation,5,Professionals
+tsai_2026_reliability,cov_occupation,6,Home caregivers/domestic managers
+tsai_2026_reliability,cov_occupation,7,Retirees
+tsai_2026_reliability,cov_occupation,8,Other
+tsai_2026_reliability,cov_years_resident,1,Less than 1 year
+tsai_2026_reliability,cov_years_resident,2,1-5 years
+tsai_2026_reliability,cov_years_resident,3,6-10 years
+tsai_2026_reliability,cov_years_resident,4,11-20 years
+tsai_2026_reliability,cov_years_resident,5,21 years or more
+tsai_2026_suitability,cov_age_group,1,18-24 years
+tsai_2026_suitability,cov_age_group,2,25-34 years
+tsai_2026_suitability,cov_age_group,3,35-44 years old
+tsai_2026_suitability,cov_age_group,4,45-54 years old
+tsai_2026_suitability,cov_age_group,5,55-64 years old
+tsai_2026_suitability,cov_age_group,6,65 years and older
+tsai_2026_suitability,cov_education,1,High school and below
+tsai_2026_suitability,cov_education,2,Associate degree
+tsai_2026_suitability,cov_education,3,Bachelor's degree
+tsai_2026_suitability,cov_education,4,Master's degree or above
+tsai_2026_suitability,cov_gender,1,Male
+tsai_2026_suitability,cov_gender,2,Female
+tsai_2026_suitability,cov_gender,3,Other
+tsai_2026_suitability,cov_occupation,1,Students
+tsai_2026_suitability,cov_occupation,2,"Military personnel, civil servants, and teachers"
+tsai_2026_suitability,cov_occupation,3,Employees of businesses/private organizations
+tsai_2026_suitability,cov_occupation,4,Self-employed/business ownersy
+tsai_2026_suitability,cov_occupation,5,Professionals
+tsai_2026_suitability,cov_occupation,6,Home caregivers/domestic managers
+tsai_2026_suitability,cov_occupation,7,Retirees
+tsai_2026_suitability,cov_occupation,8,Other
+tsai_2026_suitability,cov_years_resident,1,Less than 1 year
+tsai_2026_suitability,cov_years_resident,2,1-5 years
+tsai_2026_suitability,cov_years_resident,3,6-10 years
+tsai_2026_suitability,cov_years_resident,4,11-20 years
+tsai_2026_suitability,cov_years_resident,5,21 years or more
+tsai_2026_tangibles,cov_age_group,1,18-24 years
+tsai_2026_tangibles,cov_age_group,2,25-34 years
+tsai_2026_tangibles,cov_age_group,3,35-44 years old
+tsai_2026_tangibles,cov_age_group,4,45-54 years old
+tsai_2026_tangibles,cov_age_group,5,55-64 years old
+tsai_2026_tangibles,cov_age_group,6,65 years and older
+tsai_2026_tangibles,cov_education,1,High school and below
+tsai_2026_tangibles,cov_education,2,Associate degree
+tsai_2026_tangibles,cov_education,3,Bachelor's degree
+tsai_2026_tangibles,cov_education,4,Master's degree or above
+tsai_2026_tangibles,cov_gender,1,Male
+tsai_2026_tangibles,cov_gender,2,Female
+tsai_2026_tangibles,cov_gender,3,Other
+tsai_2026_tangibles,cov_occupation,1,Students
+tsai_2026_tangibles,cov_occupation,2,"Military personnel, civil servants, and teachers"
+tsai_2026_tangibles,cov_occupation,3,Employees of businesses/private organizations
+tsai_2026_tangibles,cov_occupation,4,Self-employed/business ownersy
+tsai_2026_tangibles,cov_occupation,5,Professionals
+tsai_2026_tangibles,cov_occupation,6,Home caregivers/domestic managers
+tsai_2026_tangibles,cov_occupation,7,Retirees
+tsai_2026_tangibles,cov_occupation,8,Other
+tsai_2026_tangibles,cov_years_resident,1,Less than 1 year
+tsai_2026_tangibles,cov_years_resident,2,1-5 years
+tsai_2026_tangibles,cov_years_resident,3,6-10 years
+tsai_2026_tangibles,cov_years_resident,4,11-20 years
+tsai_2026_tangibles,cov_years_resident,5,21 years or more
+tsai_2026_transparency,cov_age_group,1,18-24 years
+tsai_2026_transparency,cov_age_group,2,25-34 years
+tsai_2026_transparency,cov_age_group,3,35-44 years old
+tsai_2026_transparency,cov_age_group,4,45-54 years old
+tsai_2026_transparency,cov_age_group,5,55-64 years old
+tsai_2026_transparency,cov_age_group,6,65 years and older
+tsai_2026_transparency,cov_education,1,High school and below
+tsai_2026_transparency,cov_education,2,Associate degree
+tsai_2026_transparency,cov_education,3,Bachelor's degree
+tsai_2026_transparency,cov_education,4,Master's degree or above
+tsai_2026_transparency,cov_gender,1,Male
+tsai_2026_transparency,cov_gender,2,Female
+tsai_2026_transparency,cov_gender,3,Other
+tsai_2026_transparency,cov_occupation,1,Students
+tsai_2026_transparency,cov_occupation,2,"Military personnel, civil servants, and teachers"
+tsai_2026_transparency,cov_occupation,3,Employees of businesses/private organizations
+tsai_2026_transparency,cov_occupation,4,Self-employed/business ownersy
+tsai_2026_transparency,cov_occupation,5,Professionals
+tsai_2026_transparency,cov_occupation,6,Home caregivers/domestic managers
+tsai_2026_transparency,cov_occupation,7,Retirees
+tsai_2026_transparency,cov_occupation,8,Other
+tsai_2026_transparency,cov_years_resident,1,Less than 1 year
+tsai_2026_transparency,cov_years_resident,2,1-5 years
+tsai_2026_transparency,cov_years_resident,3,6-10 years
+tsai_2026_transparency,cov_years_resident,4,11-20 years
+tsai_2026_transparency,cov_years_resident,5,21 years or more
 tu_2022_achievement_motivation,cov_gender,1,male
 tu_2022_achievement_motivation,cov_gender,2,female
 tu_2022_achievement_motivation,cov_grade,1,大一
@@ -15780,6 +16298,38 @@ valenzuela_2026_ai_attitudes_negative,cov_age,3,Más de 18
 valenzuela_2026_ai_attitudes_positive,cov_age,1,Menos de 16
 valenzuela_2026_ai_attitudes_positive,cov_age,2,De 16 a 18
 valenzuela_2026_ai_attitudes_positive,cov_age,3,Más de 18
+valera_2012_parents_administrative,cov_education,1,Primaria
+valera_2012_parents_administrative,cov_education,2,Secundaria
+valera_2012_parents_administrative,cov_education,3,Superior
+valera_2012_parents_community,cov_education,1,Primaria
+valera_2012_parents_community,cov_education,2,Secundaria
+valera_2012_parents_community,cov_education,3,Superior
+valera_2012_parents_institutional,cov_education,1,Primaria
+valera_2012_parents_institutional,cov_education,2,Secundaria
+valera_2012_parents_institutional,cov_education,3,Superior
+valera_2012_parents_pedagogical,cov_education,1,Primaria
+valera_2012_parents_pedagogical,cov_education,2,Secundaria
+valera_2012_parents_pedagogical,cov_education,3,Superior
+valera_2012_students_administrative,cov_grade,1,Primer año
+valera_2012_students_administrative,cov_grade,2,Segundo año
+valera_2012_students_administrative,cov_grade,3,Tercer año
+valera_2012_students_administrative,cov_grade,4,Cuarto año
+valera_2012_students_administrative,cov_grade,5,Quinto año
+valera_2012_students_community,cov_grade,1,Primer año
+valera_2012_students_community,cov_grade,2,Segundo año
+valera_2012_students_community,cov_grade,3,Tercer año
+valera_2012_students_community,cov_grade,4,Cuarto año
+valera_2012_students_community,cov_grade,5,Quinto año
+valera_2012_students_institutional,cov_grade,1,Primer año
+valera_2012_students_institutional,cov_grade,2,Segundo año
+valera_2012_students_institutional,cov_grade,3,Tercer año
+valera_2012_students_institutional,cov_grade,4,Cuarto año
+valera_2012_students_institutional,cov_grade,5,Quinto año
+valera_2012_students_pedagogical,cov_grade,1,Primer año
+valera_2012_students_pedagogical,cov_grade,2,Segundo año
+valera_2012_students_pedagogical,cov_grade,3,Tercer año
+valera_2012_students_pedagogical,cov_grade,4,Cuarto año
+valera_2012_students_pedagogical,cov_grade,5,Quinto año
 van_beveren_2019_cdi,cov_gender,1,boy
 van_beveren_2019_cdi,cov_gender,2,girl
 van_beveren_2019_feelkj,cov_gender,1,boy
