@@ -336,17 +336,61 @@ def parse_coding_all(coding):
             for m in ANCHOR.finditer((coding or "").replace("\r", ""))}
 
 
+def bibtex_fields(bib):
+    """{field: value} for every `field = {value}` in a BibTeX entry. Braces in
+    the value may nest to any depth: openESM's titles protect capitals with
+    doubled braces ('... affect: {{An}} intensive ...'), which a one-level
+    pattern cannot match, so the title was dropped."""
+    bib, out, end = bib or "", {}, 0
+    for m in re.finditer(r"(\w+)\s*=\s*\{", bib):
+        if m.start() < end:                   # inside the previous value
+            continue
+        depth, i = 1, m.end()
+        while i < len(bib) and depth:
+            depth += {"{": 1, "}": -1}.get(bib[i], 0)
+            i += 1
+        if depth:                             # unbalanced: stop here
+            break
+        out[m.group(1)] = bib[m.end():i - 1]
+        end = i
+    return out
+
+
+NAME_PARTICLES = {"van", "von", "de", "der", "den", "ter", "ten", "te", "het",
+                  "'t", "op", "zu", "da", "das", "do", "dos", "di", "du", "del",
+                  "della", "la", "le"}
+
+
+def bibtex_name(a):
+    """One BibTeX author -> (last, first). Takes 'Last, First' and biblatex's
+    extended form ('family=Woerkom, given=Marianne, prefix=van, ...'). APA
+    keeps a name particle with the surname ('van Woerkom, M.'), so useprefix
+    is ignored: openESM sets it both ways for 'van'. A prefix that is not a
+    particle is a given name Zotero misread ('family=Sun, given=Tai,
+    prefix=hui' in 0017_jang; Crossref has Sun, Tai hui) and goes back there."""
+    if not re.match(r"\s*(?:family|given)=", a):
+        last, _, first = a.partition(",")
+        return last.strip(), first.strip()
+    k = dict(p.strip().split("=", 1) for p in a.split(",") if "=" in p)
+    last, first, pre = (k.get(x, "").strip() for x in ("family", "given", "prefix"))
+    if pre and all(w.lower() in NAME_PARTICLES for w in pre.split()):
+        last = f"{pre} {last}"
+    elif pre:
+        first = f"{first} {pre[:1].upper()}{pre[1:]}".strip()   # -> T. H.
+    return last, first
+
+
 def bibtex_to_reference(bib):
     """A first draft of the APA reference from openESM's BibTeX. Check it."""
-    f = dict(re.findall(r"(\w+)\s*=\s*\{((?:[^{}]|\{[^{}]*\})*)\}", bib or ""))
+    f = bibtex_fields(bib)
     if not f:
         return TODO
     clean = lambda s: re.sub(r"[{}]", "", s).strip()
     names = []
     for a in clean(f.get("author", "")).split(" and "):
-        last, _, first = a.partition(",")
-        ini = " ".join(p[0] + "." for p in re.split(r"[\s-]+", first.strip()) if p)
-        names.append(f"{last.strip()}, {ini}".strip(", "))
+        last, first = bibtex_name(a)
+        ini = " ".join(p[0] + "." for p in re.split(r"[\s-]+", first) if p)
+        names.append(f"{last}, {ini}".strip(", "))
     auth = (", ".join(names[:-1]) + ", & " + names[-1]) if len(names) > 1 else names[0]
     year = (f.get("year") or f.get("date", "")[:4])
     venue = clean(f.get("journaltitle") or f.get("journal") or "")
