@@ -62,3 +62,5 @@ maass_2019_reproduction,curated:timing_db #3686,auditory interval reproduction a
 maass_2019_mci_reproduction,curated:timing_db #3686,auditory interval reproduction by older adults with aMCI and controls; item = target duration
 makowski_2025_illusion_retest,curated:psychophysics #3686,"Illusion Game (Ebbinghaus, Mueller-Lyer, Vertical-Horizontal) test-retest; item = illusion x strength x difference"
 makowski_2025_illusion_perceptual,curated:psychophysics #3686,Illusion Game perceptual baseline without illusion; item = illusion x signed difference (strength 0)
+tsukahara_2020_discrimination,curated:psychophysics #3686,"adaptive pitch, loudness, line-length and circle-size discrimination; item = task x stimulus difference"
+poole_2020_toj,curated:timing_db #3686,auditory temporal order judgement with silent / noise / click-train gaps; item = gap condition x SOA
