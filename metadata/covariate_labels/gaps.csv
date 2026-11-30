@@ -1017,6 +1017,7 @@ erf_breuer_2017_frmfr,data/erf_breuer_2017.r,r_script,harvest.py cannot re-run R
 erf_breuer_2017_frmmc,data/erf_breuer_2017.r,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 erf_breuer_2017_tai,data/erf_breuer_2017.r,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 fcupanas_cffsdas_reyna_2018_7pt,data/fcupanas_cffsdas_reyna_2018.r,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
+fernandes_2023_mirror_ld,data/fernandes_2023_mirror_ld.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 gilbert_meta_10,data/gilbert_hte/il_hte_10_11_12.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 gilbert_meta_102,data/gilbert_meta_102through104.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 gilbert_meta_103,data/gilbert_meta_102through104.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
