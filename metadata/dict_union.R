@@ -1782,20 +1782,6 @@ LICENSE_OVERRIDES <- list(
         original   = "CC BY 4.0",
         why        = "PeerJ 10.7717/peerj.18709 is published CC BY 4.0 (Crossref licence), which covers its supplementary data"
     ),
-    ## imps2025_hf: workshop data from the Obradovic lab, held out of the 11-02
-    ## conversion above because no terms were on file. Licensed CC BY 4.0 on
-    ## 2026-11-15; changed to CC BY-NC 4.0 on 2026-11-30 (agreed with the lab
-    ## 2026-11-19, terms on file by email). `CC BY 4.0` is in `superseded` so
-    ## the change lands on the row biblio.csv already holds. Once the sheet's
-    ## Derived License reads CC BY-NC 4.0 this entry is a no-op; delete it then.
-    list(
-        url        = "itemresponsewarehouse\\.org/training\\.html",
-        issue      = "#3316",
-        superseded = c("Permission via Email", "CC BY 4.0"),
-        derived    = "CC BY-NC 4.0",
-        original   = "Permission via Email",
-        why        = "Obradovic lab shared the data for the IMPS 2025 workshop; non-commercial terms agreed with the lab by email (2026-11-19)"
-    ),
     ## joreskog_moustaki_2001: Ben rebuilt the response patterns from the
     ## frequency table (Table 3) of the paper, which is a subscription article
     ## with no licence. Both cells said Missing (NA). The paper's empirical
