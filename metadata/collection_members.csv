@@ -84,6 +84,11 @@ amatus_cipora_2024_gad,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 amatus_cipora_2024_gad,gad7,supplied
 amatus_cipora_2024_pisa_me,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
 amatus_cipora_2024_stai,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+amenta_2025_icp,lexical_decision,curated:lexical_decision #1428
+amenta_2025_icp,longitudinal,rule:meta:longitudinal
+amenta_2025_icp,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+amenta_2025_icp,response_time,rule:var:rt
+amenta_2025_icp,trials,curated:lexical_decision #1428
 amiot_2022_swls,swls,name
 amiot_2022_ucla_loneliness,ucla_ls,name
 amorim_2026_ctar,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
@@ -346,6 +351,9 @@ bringmann_2013_esm_mood,rct,rule:var:treat
 broadband_inventories,response_time,rule:var:rt
 brouwer_2026_reading_emotions,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 brudek_2026_rses,self_esteem,rule:cname:rosenberg|self.?esteem|\brses\b
+brysbaert_2014_concreteness,rater_mediated,rule:var:rater
+brysbaert_2014_concreteness,stimulus_norms,curated:#2983
+brysbaert_2014_concreteness,word_norms,curated:#2983
 brysbaert_2016_dlp2,lexical_decision,curated:lexical_decision #1428
 brysbaert_2016_dlp2,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 brysbaert_2016_dlp2,response_time,rule:var:rt
@@ -1296,8 +1304,18 @@ FEDSP_Trzcinska_2023_MonKnow,self_esteem,rule:cname:rosenberg|self.?esteem|\brse
 FEDSP_Trzcinska_2023_PSPCSA,longitudinal,rule:meta:longitudinal
 FEDSP_Trzcinska_2023_PSPCSA,self_esteem,rule:cname:rosenberg|self.?esteem|\brses\b
 feng_2025_qlq_swb32,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+fernandes_2023_mirror_ld,lexical_decision,curated:lexical_decision #1428
+fernandes_2023_mirror_ld,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+fernandes_2023_mirror_ld,response_time,rule:var:rt
+fernandes_2023_mirror_ld,trials,curated:lexical_decision #1428
 fernandez_dominguez_2017_cvp,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 fernandez_prados_2025_aias,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+ferrand_2010_flp,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+ferrand_2010_flp,response_time,rule:var:rt
+ferrand_2018_megalex_auditory,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+ferrand_2018_megalex_auditory,response_time,rule:var:rt
+ferrand_2018_megalex_visual,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+ferrand_2018_megalex_visual,response_time,rule:var:rt
 fezzey_2023_narq,dark_triad,rule:cname:dark triad|machiavell|narciss|psychopath
 ffm_AGR,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
 ffm_AGR,response_time,rule:var:rt
@@ -3175,6 +3193,7 @@ polis_2022_klimarat_mobility,longitudinal,rule:meta:longitudinal
 polis_2022_klimarat_production,longitudinal,rule:meta:longitudinal
 polis_2025_bowling_green_2050,longitudinal,rule:meta:longitudinal
 political_psychology,longitudinal,rule:meta:longitudinal
+poole_2020_toj,psychophysics,curated:timing_db #3686
 poole_2020_toj,response_time,rule:var:rt
 PPPASBPNSSedaisw_Pedro_2022_EBSV,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 PPPASBPNSSedaisw_Pedro_2022_PANAS,affect_panas,rule:cname:panas|positive and negative af
@@ -3906,6 +3925,7 @@ tsang_2023_meldch,response_time,rule:var:rt
 tsang_2023_meldch,trials,curated:lexical_decision #1428
 tsuboi_2020_cued_recall,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 tsujimura_2022_bdi,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
+tsukahara_2020_discrimination,psychophysics,curated:psychophysics #3686
 tsukahara_2020_lettersets,response_time,rule:var:rt
 tsukahara_2020_numberseries,response_time,rule:var:rt
 tsukahara_2020_rapm,response_time,rule:var:rt

@@ -331,6 +331,7 @@ amatus_cipora_2024_sdq_l,Adult (18+),NA,"Educational, Internet-based",Cognitive/
 amatus_cipora_2024_sdq_m,Adult (18+),NA,"Educational, Internet-based",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,"ger, fre",Math Self-Concept
 amatus_cipora_2024_stai,Adult (18+),NA,"Educational, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"ger, fre",State-Trait Anxiety Inventory
 amatus_cipora_2024_tai,Adult (18+),NA,"Educational, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,"ger, fre",Self-Description Questionnaire
+amenta_2025_icp,Adult (18+),NA,Internet-based,Cognitive/educational,Test,Likert Scale/selected response,ita,"Lexical decision (Italian, online vocabulary test)"
 american_multiracial_face,Adult (18+),NA,"Educational, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,American Multiracial Faces Database
 ami_cv_hewitt2024,Child (<18y),"Child (6-12y), Adolescent (12-18y)",Clinical,"Affective/mental health, Cognitive/educational",Survey/questionnaire,Likert Scale/selected response,eng,Apathy-Motivation Index Child Version
 amiot_2022_mlq_presence,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,"eng, fre",NA
@@ -2622,6 +2623,7 @@ feng_2024_professional_development,NA,NA,Workplace,NA,Survey/questionnaire,Liker
 feng_2024_work_engagement,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 feng_2024_work_values,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 feng_2025_qlq_swb32,Adult (18+),NA,Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,Spiritual wellbeing (EORTC QLQ-SWB32)
+fernandes_2023_mirror_ld,Mixed,"Child (6-12y), Adolescent (12-18y)","Clinical, Educational",Cognitive/educational,Test,Likert Scale/selected response,por,Lexical decision (European Portuguese)
 fernandez_dominguez_2017_cvp,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,spa,"Professional Quality of Life questionnaire (CVP-35), intrinsic motivation"
 fernandez_dominguez_2017_ebpq,Adult (18+),NA,Workplace,"Behavioral, Cognitive/educational",Survey/questionnaire,Likert Scale/selected response,spa,"Evidence-Based Practice Questionnaire (EBPQ-19), knowledge/skills and practice"
 fernandez_dominguez_2017_hsebp72,Adult (18+),NA,Workplace,"Behavioral, Opinion/attitude",Survey/questionnaire,Likert Scale/selected response,spa,Health Sciences-Evidence Based Practice questionnaire (HS-EBP)
@@ -2638,6 +2640,9 @@ fernandez_prados_2025_gaais,Adult (18+),NA,"Educational, Targeted/specific",Opin
 fernandeztalaverano_2026_eqim20,Child (<18y),Adolescent (12-18y),Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,spa,Emotional intelligence (EQ-i-M20)
 fernandeztalaverano_2026_pss,Child (<18y),Adolescent (12-18y),Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,spa,Suicidal ideation (Paykel Suicide Scale)
 fernandeztalaverano_2026_vei,Child (<18y),Adolescent (12-18y),Educational,Behavioral,Survey/questionnaire,Likert Scale/selected response,spa,Peer victimization at school (VE-I)
+ferrand_2010_flp,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,fre,Lexical decision (French)
+ferrand_2018_megalex_auditory,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,fre,Auditory lexical decision (French)
+ferrand_2018_megalex_visual,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,fre,Lexical decision (French)
 fezzey_2023_narq,Adult (18+),NA,"Internet-based, Workplace",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Narcissistic Admiration and Rivalry Questionnaire (NARQ)
 fezzey_2023_riasec60,Adult (18+),NA,"Internet-based, Workplace",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,O*NET RIASEC interest items (60)
 fezzey_2023_voc_interests,Adult (18+),NA,"Internet-based, Workplace",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,"Vocational interests (RIASEC, 54 items)"

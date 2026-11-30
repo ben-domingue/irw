@@ -340,6 +340,7 @@ amboseli_baboons_g2,https://zenodo.org/records/4968348,zenodo,4968348,no_match,2
 amboseli_baboons_g3,https://zenodo.org/records/4968348,zenodo,4968348,no_match,2026-11-20
 amboseli_baboons_g4,https://zenodo.org/records/4968348,zenodo,4968348,no_match,2026-11-20
 amboseli_baboons_g5,https://zenodo.org/records/4968348,zenodo,4968348,no_match,2026-11-20
+amenta_2025_icp,https://osf.io/e4x7w/,osf,e4x7w,hit:name_readme,2026-11-30
 american_multiracial_face,https://osf.io/qsdrp/,osf,qsdrp,hit:name_codebook,2026-10-02
 AMI_CV_Hewitt2024,https://osf.io/t5js9/,osf,t5js9,no_match,2026-11-20
 amiot_2022_mlq_presence,https://osf.io/56sbh/,osf,56sbh,error:401,2026-10-02
@@ -1061,6 +1062,7 @@ brudek_2026_dap,https://doi.org/10.6084/m9.figshare.34961983.v1,figshare,3496198
 brudek_2026_hfs,https://doi.org/10.6084/m9.figshare.34961983.v1,figshare,34961983,hit:labelled_data,2026-11-26
 brudek_2026_religious_meaning,https://doi.org/10.6084/m9.figshare.34961983.v1,figshare,34961983,hit:labelled_data,2026-11-26
 brudek_2026_rses,https://doi.org/10.6084/m9.figshare.34961983.v1,figshare,34961983,hit:labelled_data,2026-11-26
+brysbaert_2014_concreteness,https://osf.io/qpmf4/,osf,qpmf4,hit:recorded_at_ingest,2026-11-30
 brysbaert_2016_dlp2,https://osf.io/jfkvw/,osf,jfkvw,no_match,2026-11-29
 brysbaert_2019_dcp,https://osf.io/5fk8d/,osf,5fk8d,no_match,2026-11-29
 brysbaert_2024_expected_utility,https://osf.io/udjzq/,osf,udjzq,hit:recorded_at_ingest,2026-11-27
@@ -2856,6 +2858,8 @@ feng_2024_professional_development,https://journals.plos.org/plosone/article/fil
 feng_2024_work_engagement,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0310078.s001,plos,10.1371/journal.pone.0310078,hit:labelled_data,2026-11-20
 feng_2024_work_values,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0310078.s001,plos,10.1371/journal.pone.0310078,hit:labelled_data,2026-11-20
 feng_2025_qlq_swb32,https://doi.org/10.1371/journal.pone.0321790.s001,plos,10.1371/journal.pone.0321790,hit:questionnaire,2026-11-03
+fernandes_2023_mirror_ld,https://osf.io/3b6n2/,osf,3b6n2,hit:labelled_data,2026-11-30
+fernandes_2023_mirror_ld,https://osf.io/z38w9/,osf,z38w9,no_match,2026-11-30
 fernandez_dominguez_2017_cvp,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0177172.s003,plos,10.1371/journal.pone.0177172,hit:questionnaire,2026-11-16
 fernandez_dominguez_2017_ebpq,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0177172.s003,plos,10.1371/journal.pone.0177172,hit:questionnaire,2026-11-10
 fernandez_dominguez_2017_hsebp72,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0177172.s004,plos,10.1371/journal.pone.0177172,hit:questionnaire,2026-11-10
@@ -2872,6 +2876,9 @@ fernandez_prados_2025_gaais,https://data.mendeley.com/datasets/2gwnjx729x/3,mend
 fernandeztalaverano_2026_eqim20,https://data.mendeley.com/datasets/r3kwfdb84d/2,mendeley,r3kwfdb84d,hit:labelled_data,2026-11-20
 fernandeztalaverano_2026_pss,https://data.mendeley.com/datasets/r3kwfdb84d/2,mendeley,r3kwfdb84d,hit:labelled_data,2026-11-20
 fernandeztalaverano_2026_vei,https://data.mendeley.com/datasets/r3kwfdb84d/2,mendeley,r3kwfdb84d,hit:labelled_data,2026-11-20
+ferrand_2010_flp,https://osf.io/f8kc4/,osf,f8kc4,hit:name_readme,2026-11-30
+ferrand_2018_megalex_auditory,https://osf.io/7z6th/,osf,7z6th,no_match,2026-11-30
+ferrand_2018_megalex_visual,https://osf.io/7z6th/,osf,7z6th,no_match,2026-11-30
 fezzey_2023_narq,https://doi.org/10.23668/psycharchives.12668,skip,,hit:recorded_at_ingest,
 fezzey_2023_riasec60,https://doi.org/10.23668/psycharchives.12668,skip,,hit:recorded_at_ingest,
 fezzey_2023_voc_interests,https://doi.org/10.23668/psycharchives.12668,skip,,hit:recorded_at_ingest,

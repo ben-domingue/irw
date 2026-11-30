@@ -331,6 +331,7 @@ amatus_cipora_2024_sdq_l,3,cov_age|cov_age_range|cov_sex,1106,55,1106,9,0.0081,0
 amatus_cipora_2024_sdq_m,3,cov_age|cov_age_range|cov_sex,1106,55,1106,9,0.0081,0.0515,ok
 amatus_cipora_2024_stai,3,cov_age|cov_age_range|cov_sex,1106,55,1106,9,0.0081,0.0515,ok
 amatus_cipora_2024_tai,3,cov_age|cov_age_range|cov_sex,1106,55,1106,9,0.0081,0.0515,ok
+amenta_2025_icp,4,cov_age|cov_country|cov_education|cov_gender,177111,12853,177111,4000,0.0226,0.075,ok
 american_multiracial_face,0,,1145,1,1145,0,0,0,no_qi
 AMI_CV_Hewitt2024,0,,189,1,189,0,0,0,no_qi
 amiot_2022_mlq_presence,3,cov_age_band|cov_education|cov_gender,2423,192,2423,33,0.0136,0.0541,ok
@@ -1044,6 +1045,7 @@ brudek_2026_dap,4,cov_age|cov_education|cov_marital|cov_residence,375,254,375,18
 brudek_2026_hfs,4,cov_age|cov_education|cov_marital|cov_residence,375,254,375,182,0.4853,0.912,ok
 brudek_2026_religious_meaning,4,cov_age|cov_education|cov_marital|cov_residence,375,254,375,182,0.4853,0.912,ok
 brudek_2026_rses,4,cov_age|cov_education|cov_marital|cov_residence,375,254,375,182,0.4853,0.912,ok
+brysbaert_2014_concreteness,4,cov_age|cov_education|cov_gender|cov_language,63039,1009,1740131,0,0,0,ok
 brysbaert_2016_dlp2,3,cov_age|cov_gender|cov_region,81,33,81,15,0.1852,0.6543,ok
 brysbaert_2019_dcp,5,cov_age|cov_country|cov_education|cov_gender|cov_province,328723,15692,328723,5183,0.0158,0.0421,ok
 brysbaert_2024_expected_utility,0,,24037,1,24037,0,0,0,no_qi
@@ -2682,6 +2684,7 @@ feng_2024_professional_development,3,cov_age|cov_education|cov_gender,873,33,873
 feng_2024_work_engagement,3,cov_age|cov_education|cov_gender,873,33,873,11,0.0126,0.0263,ok
 feng_2024_work_values,3,cov_age|cov_education|cov_gender,873,33,873,11,0.0126,0.0263,ok
 feng_2025_qlq_swb32,2,cov_age|cov_religious_belief,200,54,200,15,0.075,0.355,ok
+fernandes_2023_mirror_ld,3,cov_age|cov_gender|cov_grade,215,115,215,64,0.2977,0.8326,ok
 fernandez_dominguez_2017_cvp,2,cov_age|cov_sex,211,71,211,21,0.0995,0.5308,ok
 fernandez_dominguez_2017_ebpq,2,cov_age|cov_sex,211,71,211,21,0.0995,0.5308,ok
 fernandez_dominguez_2017_hsebp72,2,cov_age|cov_sex,869,93,869,6,0.0069,0.0391,ok
@@ -2698,6 +2701,9 @@ fernandez_prados_2025_gaais,4,cov_age_band|cov_degree|cov_female|cov_ideology,22
 fernandeztalaverano_2026_eqim20,4,cov_age|cov_grade|cov_school|cov_sex,311,35,311,6,0.0193,0.0772,ok
 fernandeztalaverano_2026_pss,4,cov_age|cov_grade|cov_school|cov_sex,311,35,311,6,0.0193,0.0772,ok
 fernandeztalaverano_2026_vei,4,cov_age|cov_grade|cov_school|cov_sex,311,35,311,6,0.0193,0.0772,ok
+ferrand_2010_flp,0,,974,1,974,0,0,0,no_qi
+ferrand_2018_megalex_auditory,0,,101,1,101,0,0,0,no_qi
+ferrand_2018_megalex_visual,0,,96,1,96,0,0,0,no_qi
 fezzey_2023_narq,1,cov_age,386,48,386,3,0.0078,0.1192,ok
 fezzey_2023_riasec60,1,cov_age,386,48,386,3,0.0078,0.1192,ok
 fezzey_2023_voc_interests,1,cov_age,386,48,386,3,0.0078,0.1192,ok

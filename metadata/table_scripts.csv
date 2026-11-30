@@ -311,6 +311,7 @@ amarilla_2020_barthel,data/amarilla_2020_hip_fracture.py
 amarilla_2020_eq5d,data/amarilla_2020_hip_fracture.py
 amarilla_2020_lawton_brody,data/amarilla_2020_hip_fracture.py
 amarilla_2020_sf12,data/amarilla_2020_hip_fracture.py
+amenta_2025_icp,data/amenta_2025_icp.py
 AMI_CV_Hewitt2024,data/AMI_CV.R
 amilani_2020_oidp8,data/covariance/pmc_article_tables_ai.py
 amin_2026_brand_awareness,data/amin_2026_digital_marketing.py
@@ -2738,6 +2739,7 @@ feng_2024_work_engagement,data/feng_2024_teacher_work_values.py
 feng_2024_work_values,data/feng_2024_teacher_work_values.py
 feraco_2026_seb,data/covariance/github_feraco2026_seb.py
 fereidooni_2024_ssod11,data/covariance/pmc_article_tables_af.py
+fernandes_2023_mirror_ld,data/fernandes_2023_mirror_ld.R
 fernandez_dominguez_2017_cvp,data/fernandez_dominguez_2017_hsebp.py
 fernandez_dominguez_2017_ebpq,data/fernandez_dominguez_2017_hsebp.py
 fernandez_dominguez_2017_hsebp72,data/fernandez_dominguez_2017_hsebp.py
@@ -2753,6 +2755,9 @@ fernandez_prados_2025_gaais,data/fernandez_prados_2025_ai_attitudes.py
 fernandeztalaverano_2026_eqim20,data/fernandeztalaverano_2026_bullying.py
 fernandeztalaverano_2026_pss,data/fernandeztalaverano_2026_bullying.py
 fernandeztalaverano_2026_vei,data/fernandeztalaverano_2026_bullying.py
+ferrand_2010_flp,data/ferrand_2010_flp.py
+ferrand_2018_megalex_auditory,data/ferrand_2018_megalex.py
+ferrand_2018_megalex_visual,data/ferrand_2018_megalex.py
 ferrari_2025_status_threat,data/conjoint/ferrari_2025.R
 ferrer_2025_liberal_democracy,data/conjoint/ferrer_2025.R
 ferwerda_2023_guideline_violators,data/conjoint/ferwerda_2023.R
