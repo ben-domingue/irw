@@ -1782,18 +1782,6 @@ LICENSE_OVERRIDES <- list(
         original   = "CC BY 4.0",
         why        = "PeerJ 10.7717/peerj.18709 is published CC BY 4.0 (Crossref licence), which covers its supplementary data"
     ),
-    ## imps2025_hf: workshop data from the Obradovic lab, held out of the 11-02
-    ## conversion above because no terms were on file. Ben wrote to Jelena
-    ## Obradovic on 2026-11-15 that IRW will license it CC BY 4.0, inviting an
-    ## objection (oneoff/email-drafts-2026-11-15/obradovic_imps2025.txt).
-    list(
-        url        = "itemresponsewarehouse\\.org/training\\.html",
-        issue      = "#3316",
-        superseded = "Permission via Email",
-        derived    = "CC BY 4.0",
-        original   = "Permission via Email",
-        why        = "Obradovic lab shared the data for the IMPS 2025 workshop; Ben's 2026-11-15 email to Obradovic states the CC BY 4.0 licence"
-    ),
     ## joreskog_moustaki_2001: Ben rebuilt the response patterns from the
     ## frequency table (Table 3) of the paper, which is a subscription article
     ## with no licence. Both cells said Missing (NA). The paper's empirical

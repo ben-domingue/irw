@@ -1,11 +1,11 @@
+## Kimochis study only (cohort "k"). The source also supplied a second study
+## (plus_hf_merged.rds, cohort "plus", grades 3-5) that may not be redistributed,
+## so it is not read here and was removed from the published table on 2026-11-30
+## (tools/withdrawals/redact_imps2025_hf_plus.py). Do not add it back.
 k<-readRDS("kimochis_hf.rds")
-p<-readRDS("plus_hf_merged.rds")
-p$cohort<-'plus'
 k$cohort<-'k'
 k$rt<-k$rt_all*1000
 k$time_limit<-3000
-test<-grepl("Spring",p$time)
-p$time_limit<-ifelse(test,1250,750)
 
 ## > names(p)
 ##  [1] "stud_id"    "sch_id"     "teach_id"   "pl_grade"   "pl_fem"     "pl_age"    
@@ -17,11 +17,9 @@ p$time_limit<-ifelse(test,1250,750)
 ## [13] "acc_to"     "rt_all"     "to"         "ar"         "switch"     "grade"     
 ## [19] "female"     "age"       
 
-p<-p[,c("stud_id","pl_grade","pl_fem","pl_age","trial_num","resp_side","rt","block","time_limit","stim_side","time","stim_shape","cohort")]
 k<-k[,c("id","grade","female","age","trial_num","resp_side","rt","block","time_limit","stim_side","time","stim_shape","cohort")]
-names(p)<-names(k)
 k$id<-paste("k",k$id)
-df<-data.frame(rbind(p,k))
+df<-data.frame(k)
 df$resp_side<-tolower(df$resp_side)
 df$stim_side<-tolower(df$stim_side)
 df$stim_shape<-tolower(df$stim_shape)

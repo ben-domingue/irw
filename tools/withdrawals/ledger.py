@@ -39,8 +39,9 @@ COLUMNS = ["table", "dataset", "kind", "withdrawn", "reason", "family", "refs",
 #: `source_withdrawn`: the author took the source deposit down (#2565).
 #: `out_of_scope`: not item responses, e.g. a table whose only "response" is a
 #: physical measure such as amount consumed (#1700).
+#: `consent`: the participants' consent does not cover redistribution.
 REASONS = {"rights", "wrong_data", "duplicate", "personal_data", "misnamed",
-           "unlicensed", "source_withdrawn", "out_of_scope"}
+           "unlicensed", "source_withdrawn", "out_of_scope", "consent"}
 KINDS = {"whole", "partial"}
 
 
