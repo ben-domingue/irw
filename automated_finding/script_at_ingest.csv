@@ -2431,3 +2431,6 @@ zieff_2023_snapiv18,cov,data/covariance/pmc_article_tables_ad.py,2026-11-18
 zmavc_2022_bsmas6,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
 zulkiewicz_2024_antiindustry7,cov,data/covariance/pmc_article_tables_av.py,2026-11-19
 fernandes_2023_mirror_ld,core,data/fernandes_2023_mirror_ld.R,2026-11-29
+ferrand_2010_flp,core,data/ferrand_2010_flp.py,2026-11-30
+ferrand_2018_megalex_visual,core,data/ferrand_2018_megalex.py,2026-11-30
+ferrand_2018_megalex_auditory,core,data/ferrand_2018_megalex.py,2026-11-30
