@@ -1,5 +1,6 @@
 table,column,kind,was,now
 16_personalityfactors,Original_License,conflict,Permission via Email,Missing (NA)
+amenta_2025_icp,Original_License,fill,NA,Permission via Email
 anunciacao_2025_emotional_management,Derived_License,conflict,CC BY 4.0,Permission via Email
 anunciacao_2025_emotional_relationships,Derived_License,conflict,CC BY 4.0,Permission via Email
 anunciacao_2025_emotional_responsibility,Derived_License,conflict,CC BY 4.0,Permission via Email
@@ -19,28 +20,10 @@ anunciacao_2025_personality_order,Derived_License,conflict,CC BY 4.0,Permission 
 anunciacao_2025_personality_persistence,Derived_License,conflict,CC BY 4.0,Permission via Email
 anunciacao_2025_personality_succorance,Derived_License,conflict,CC BY 4.0,Permission via Email
 Aspirations_Sonmez_2022,Original_License,conflict,Permission via Email,Missing (NA)
-ballou_2025_bangs,Original_License,fill,NA,CC0 1.0
-ballou_2025_bpnsfs,Original_License,fill,NA,CC0 1.0
 brain_hemisphere,Original_License,conflict,Permission via Email,Missing (NA)
-brand_2026_czelex,Original_License,fill,NA,CC BY-NC-SA 4.0
 broadband_inventories,Original_License,conflict,Permission via Email,Missing (NA)
-brysbaert_2024_expected_utility,Original_License,fill,NA,CC BY 4.0
+brysbaert_2014_concreteness,Original_License,fill,NA,Permission via Email
 cdm_timss07,Description,conflict,Subsample of TIMSS 2007 grade 4 mathematics items from Austria (booklets 4 and 5) with Q matrix,Subsample of TIMSS items from Australia with Q matrix
-chile_2010_inicia_pcdgeneralista,Original_License,fill,NA,Permission via Email
-chile_2010_inicia_pcdlenguaje,Original_License,fill,NA,Permission via Email
-chile_2010_inicia_pcdmatematica,Original_License,fill,NA,Permission via Email
-chile_2010_inicia_pcdp,Original_License,fill,NA,Permission via Email
-chile_2011_inicia_pcdbasica,Original_License,fill,NA,Permission via Email
-chile_2011_inicia_pcdp,Original_License,fill,NA,Permission via Email
-chile_2011_inicia_pcpbasica,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdbasica,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdhistoria,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdlenguaje,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdmatematica,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdparvulos,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcpbasica,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcpmedia,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcpparvulos,Original_License,fill,NA,Permission via Email
 close_relationships,Original_License,conflict,Permission via Email,Missing (NA)
 COACH_Chen_2022_CSQ,Description,conflict,"Consultation Satisfaction Questionnaire short form (CSQ-9), items 1-8, 5-point agree-disagree",Client Satisfaction Questionnaire 8-item
 colombia_2023_politics_anticorruption,Derived_License,conflict,Custom,Permission via Email
@@ -81,7 +64,6 @@ conner_2017_vitality,Description,conflict,"SF-36 Vitality (energy/fatigue) subsc
 consideration_future_consequences,Original_License,conflict,Permission via Email,Missing (NA)
 cordova2019_clinical_edu_environment,Description,conflict,"Perception of clinical educational environment by physiotherapy interns (PHEEM, 40 items, Chile)","Perception of clinical educational environment by physiotherapy interns (DREEM-based, Chile)"
 depression_anxiety_stress,Original_License,conflict,Permission via Email,Missing (NA)
-devarda_2025_iconicita,Original_License,fill,NA,CC BY-NC 4.0
 dmirt_forsberg_2024,Derived_License,conflict,GPL-3.0,CC BY 4.0
 encceja_2018_ef_ci,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
 encceja_2018_ef_ci,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
@@ -311,6 +293,10 @@ evpromisi_stone_2021_cdiag,Description,conflict,"Study's own 12-item chronic-dia
 experimental_iq,Original_License,conflict,Permission via Email,Missing (NA)
 face_memory_test,Original_License,conflict,Permission via Email,Missing (NA)
 feminist_perspectives,Original_License,conflict,Permission via Email,Missing (NA)
+fernandes_2023_mirror_ld,Original_License,fill,NA,CC BY 4.0
+ferrand_2010_flp,Original_License,fill,NA,Permission via Email
+ferrand_2018_megalex_auditory,Original_License,fill,NA,Permission via Email
+ferrand_2018_megalex_visual,Original_License,fill,NA,Permission via Email
 ffm_AGR,Original_License,conflict,Permission via Email,Missing (NA)
 ffm_CSN,Original_License,conflict,Permission via Email,Missing (NA)
 ffm_EST,Original_License,conflict,Permission via Email,Missing (NA)
@@ -320,7 +306,6 @@ fisher_temperment,Original_License,conflict,Permission via Email,Missing (NA)
 gcbs_brotherton_2013,Original_License,conflict,Permission via Email,Missing (NA)
 gcbs_brotherton_2013_tipi,Original_License,conflict,Permission via Email,Missing (NA)
 gcbs_brotherton_2013_vcl,Original_License,conflict,Permission via Email,Missing (NA)
-green_2025_aoa,Original_License,fill,NA,CC BY 4.0
 grit,Original_License,conflict,Permission via Email,Missing (NA)
 guatemala_2024_homes_avenues,Derived_License,conflict,Custom,Permission via Email
 guatemala_2024_homes_country,Derived_License,conflict,Custom,Permission via Email
@@ -339,10 +324,6 @@ guatemala_2024_homes_transparency,Derived_License,conflict,Custom,Permission via
 guatemala_2024_homes_transport,Derived_License,conflict,Custom,Permission via Email
 guatemala_2024_homes_trash,Derived_License,conflict,Custom,Permission via Email
 guatemala_2024_homes_water,Derived_License,conflict,Custom,Permission via Email
-hawks_2023_anxdep,Original_License,fill,NA,CC BY-NC 4.0
-hawks_2023_attention,Original_License,fill,NA,CC BY-NC 4.0
-hawks_2023_panas_na,Original_License,fill,NA,CC BY-NC 4.0
-hawks_2023_panas_pa,Original_License,fill,NA,CC BY-NC 4.0
 hexaco_ashton_2014_a,Original_License,conflict,Permission via Email,Missing (NA)
 hexaco_ashton_2014_a,URL__for_data_,conflict,http://openpsychometrics.org/_rawdata/,https://ipip.ori.org/newhexaco_pi_key.htm
 hexaco_ashton_2014_c,Original_License,conflict,Permission via Email,Missing (NA)
@@ -355,7 +336,6 @@ hexaco_ashton_2014_o,Original_License,conflict,Permission via Email,Missing (NA)
 hexaco_ashton_2014_o,URL__for_data_,conflict,http://openpsychometrics.org/_rawdata/,https://ipip.ori.org/newhexaco_pi_key.htm
 hexaco_ashton_2014_x,Original_License,conflict,Permission via Email,Missing (NA)
 hexaco_ashton_2014_x,URL__for_data_,conflict,http://openpsychometrics.org/_rawdata/,https://ipip.ori.org/newhexaco_pi_key.htm
-hoebeke_2022_rumination,Original_License,fill,NA,CC BY 4.0
 humor_styles,Original_License,conflict,Permission via Email,Missing (NA)
 hypersensitive_narcissism,Original_License,conflict,Permission via Email,Missing (NA)
 iat_difference,Derived_License,conflict,CC0 1.0,CC BY 4.0
@@ -367,7 +347,6 @@ ipip_openpsychometrics_ad,Original_License,conflict,Permission via Email,Missing
 ipip_openpsychometrics_as,Original_License,conflict,Permission via Email,Missing (NA)
 ipip_openpsychometrics_do,Original_License,conflict,Permission via Email,Missing (NA)
 ipip_openpsychometrics_sc,Original_License,conflict,Permission via Email,Missing (NA)
-johannes_2021_mood,Original_License,fill,NA,CC BY 4.0
 joreskog_moustaki_2001,Derived_License,conflict,Custom,Missing (NA)
 joreskog_moustaki_2001,Original_License,conflict,Transcribed from a published table (no data licence),Missing (NA)
 jovanovic_2026_conscientiousness_bfi,Derived_License,conflict,CC BY 4.0,"Permission via Email, CC BY 4.0"
@@ -375,29 +354,17 @@ jovanovic_2026_conscientiousness_dass_d,Derived_License,conflict,CC BY 4.0,"Perm
 jovanovic_2026_conscientiousness_panas_na,Derived_License,conflict,CC BY 4.0,"Permission via Email, CC BY 4.0"
 jovanovic_2026_conscientiousness_spane_na,Derived_License,conflict,CC BY 4.0,"Permission via Email, CC BY 4.0"
 jovanovic_2026_conscientiousness_yips,Derived_License,conflict,CC BY 4.0,"Permission via Email, CC BY 4.0"
+karabiyik_2020_attitudes,Derived_License,conflict,CC0 1.0,CC0
+karabiyik_2020_attitudes,Original_License,conflict,CC0 1.0,CC0
+karabiyik_2020_cyberloafing,Derived_License,conflict,CC0 1.0,CC0
+karabiyik_2020_cyberloafing,Original_License,conflict,CC0 1.0,CC0
+karabiyik_2020_descriptive_norms,Derived_License,conflict,CC0 1.0,CC0
+karabiyik_2020_descriptive_norms,Original_License,conflict,CC0 1.0,CC0
+karabiyik_2020_intentions,Derived_License,conflict,CC0 1.0,CC0
+karabiyik_2020_intentions,Original_License,conflict,CC0 1.0,CC0
+karabiyik_2020_prescriptive_norms,Derived_License,conflict,CC0 1.0,CC0
+karabiyik_2020_prescriptive_norms,Original_License,conflict,CC0 1.0,CC0
 li_2024_bdyz,Description,conflict,"4-item Expressive Suppression subscale of the ERQ (Gross & John, 2003; 1-7 Likert; deposit ships the items labelled 1/2/6/9), same sample as li_2024_fa","4-item body-image scale subset (items 1/2/6/9 only, 1-7 Likert), same sample as li_2024_fa"
-lithuania_2012_nssa_g04_mat,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2012_nssa_g04_ras,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2012_nssa_g04_sk,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2012_nssa_g08_mat,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2012_nssa_g08_ras,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2012_nssa_g08_sk,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g04_mat,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g04_pp,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g04_ras,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g04_sk,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g08_mat,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g08_ras,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g08_sk,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2015_nssa_g04_mat,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2015_nssa_g04_pp,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2015_nssa_g04_ras,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2015_nssa_g04_sk,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2015_nssa_g08_gm,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2015_nssa_g08_sm,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2016_nssa_g06_mat,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2016_nssa_g06_sk,Original_License,fill,NA,CC BY-SA 4.0
-lynott_2020_sensorimotor,Original_License,fill,NA,CC BY 4.0
 machivallianism_test_main,Original_License,conflict,Permission via Email,Missing (NA)
 machivallianism_test_tipi,Original_License,conflict,Permission via Email,Missing (NA)
 machivallianism_test_vcl,Original_License,conflict,Permission via Email,Missing (NA)
@@ -490,9 +457,6 @@ personalitychange_kramer_2025_sa,Original_License,conflict,CC BY 4.0,CC BY-SA 4.
 personalitychange_kramer_2025_sccs,Original_License,conflict,CC BY 4.0,CC BY-SA 4.0
 personalitychange_kramer_2025_si,Original_License,conflict,CC BY 4.0,CC BY-SA 4.0
 personalitychange_kramer_2025_swls,Original_License,conflict,CC BY 4.0,CC BY-SA 4.0
-poole_2020_toj,Original_License,fill,NA,Permission via Email
-preininger_2025_sociolex_images,Original_License,fill,NA,CC BY-NC-SA 4.0
-preininger_2025_sociolex_words,Original_License,fill,NA,CC BY-NC-SA 4.0
 protestant_workethic,Original_License,conflict,Permission via Email,Missing (NA)
 psychoneurotic_inventory,Original_License,conflict,Permission via Email,Missing (NA)
 riasec,Original_License,conflict,Permission via Email,Missing (NA)
@@ -512,24 +476,6 @@ transyouth_leshin_2026_parents_support,Original_License,conflict,CC BY-NC 4.0,CC
 transyouth_leshin_2026_youth_anx,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
 transyouth_leshin_2026_youth_dep,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
 transyouth_leshin_2026_youth_posaff,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
-uruguay_2017_aristas_g03_lec,Original_License,fill,NA,Permission via Email
-uruguay_2017_aristas_g03_mat,Original_License,fill,NA,Permission via Email
-uruguay_2017_aristas_g06_lec,Original_License,fill,NA,Permission via Email
-uruguay_2017_aristas_g06_mat,Original_License,fill,NA,Permission via Email
-uruguay_2018_aristas_g09_lec,Original_License,fill,NA,Permission via Email
-uruguay_2018_aristas_g09_mat,Original_License,fill,NA,Permission via Email
-uruguay_2018_aristasrural_g09_lec,Original_License,fill,NA,Permission via Email
-uruguay_2018_aristasrural_g09_mat,Original_License,fill,NA,Permission via Email
-uruguay_2020_aristas_g03_lec,Original_License,fill,NA,Permission via Email
-uruguay_2020_aristas_g03_mat,Original_License,fill,NA,Permission via Email
-uruguay_2020_aristas_g06_lec,Original_License,fill,NA,Permission via Email
-uruguay_2020_aristas_g06_mat,Original_License,fill,NA,Permission via Email
-uruguay_2022_aristas_g09_lec,Original_License,fill,NA,Permission via Email
-uruguay_2022_aristas_g09_mat,Original_License,fill,NA,Permission via Email
-uruguay_2023_aristas_g03_lec,Original_License,fill,NA,Permission via Email
-uruguay_2023_aristas_g03_mat,Original_License,fill,NA,Permission via Email
-uruguay_2023_aristas_g06_lec,Original_License,fill,NA,Permission via Email
-uruguay_2023_aristas_g06_mat,Original_License,fill,NA,Permission via Email
 vocabulary_iq,Original_License,conflict,Permission via Email,Missing (NA)
 wilkins_2018_phq9,Derived_License,conflict,CC0 1.0,CC0
 wilkins_2018_phq9,Original_License,conflict,CC0 1.0,CC0

@@ -451,6 +451,13 @@ deilkas_2019_saq,"Safety Attitudes Questionnaire, nursing home version (62 items
 dejesus_2017_lequesne,Lequesne Functional Index (Índice Funcional de Lequesne),6.52380952380952,35.2619047619048,22.3571428571429,5.68285714285715,Portuguese,table
 dejesus_2017_sf36,"SF-36 (Medical Outcomes Study 36-Item Short-Form Health Survey), Brazilian Portuguese version",10.0857142857143,60.9571428571429,16.9571428571429,5.81846153846154,Portuguese,table
 dejonckheere_2018_esm_affect,Dejonckheere et al. (2018) experience sampling: momentary affect sliders,8,36.6,17.1,2.28,Dutch,table
+demo_2021_hrm_involvement,"Escala de Políticas e Práticas de Recursos Humanos (EPPRH; Demo et al. 2012), as administered in Demo, Neiva, Coura, Gomide Junior & Costa 2021",15.7777777777778,99.4444444444444,19,11.3,Portuguese,table
+demo_2021_hrm_performance,"Escala de Políticas e Práticas de Recursos Humanos (EPPRH; Demo et al. 2012), as administered in Demo, Neiva, Coura, Gomide Junior & Costa 2021",18.2,123.8,19,15.81,Portuguese,table
+demo_2021_hrm_recruitment,"Escala de Políticas e Práticas de Recursos Humanos (EPPRH; Demo et al. 2012), as administered in Demo, Neiva, Coura, Gomide Junior & Costa 2021",16.1666666666667,109,19,14.8978571428571,Portuguese,table
+demo_2021_hrm_rewards,"Escala de Políticas e Práticas de Recursos Humanos (EPPRH; Demo et al. 2012), as administered in Demo, Neiva, Coura, Gomide Junior & Costa 2021",15.25,106.25,19,13.1633333333333,Portuguese,table
+demo_2021_hrm_training,"Escala de Políticas e Práticas de Recursos Humanos (EPPRH; Demo et al. 2012), as administered in Demo, Neiva, Coura, Gomide Junior & Costa 2021",18,112.666666666667,19,11.7066666666667,Portuguese,table
+demo_2021_hrm_work_conditions,"Escala de Políticas e Práticas de Recursos Humanos (EPPRH; Demo et al. 2012), as administered in Demo, Neiva, Coura, Gomide Junior & Costa 2021",17.8,117.4,19,12.86,Portuguese,table
+demo_2021_org_virtues,"Escala de Percepção de Virtudes Morais Organizacionais (Gomide Junior and colleagues), as administered in Demo, Neiva, Coura, Gomide Junior & Costa 2021",8.56666666666667,57.3333333333333,19,9.17,Portuguese,table
 den_kay_2025,Denialism Scale,8.25,50.25,17.5714285714286,7.06388888888889,English,standard_omission
 denning_2020_saq,"Safety Attitudes Questionnaire (SAQ), 36 statements as administered",10.8888888888889,65.8055555555556,13.8,9.25571428571429,English,standard_omission
 depression_anxiety_stress,"Depression Anxiety Stress Scales (DASS-42), Ten Item Personality Inventory (TIPI), and a 16-word vocabulary checklist",6.78148148148148,39.1518518518519,34.2814814814815,NA,unknown,unestablished
@@ -458,6 +465,10 @@ depue_2023_gds15,"Geriatric Depression Scale, 15-item short form (GDS-15; Sheikh
 depue_2023_pwi,"Personal Wellbeing Index - Adult (PWI-A), 5th edition (International Wellbeing Group, 2013), with the optional general life satisfaction item; administered in the Dutch version (Van Beuningen & de Jonge, 2011)",11,58.375,5.45454545454545,NA,Dutch,table
 depue_2023_subjcog,"Subjective cognitive change questions (ad hoc, De Pue et al. 2021, 2023); administered in Dutch",14.2083333333333,98.3333333333333,13.2708333333333,NA,Dutch,table
 derubeis_2017_arsq,"Adult Rejection Sensitivity Questionnaire (ARSQ), German version",17.75,93.425,7.25,7.27791979949875,German,table
+dewi_2026_digital_infrastructure,"Digital leadership, digital infrastructure, digital literacy and digital transformation questionnaire, Indonesian pulp and paper sector (Dewi, Sofian, Simangunsong & Syahchari 2026)",11,76,2,14.6566666666667,English,standard_omission
+dewi_2026_digital_leadership,"Digital leadership, digital infrastructure, digital literacy and digital transformation questionnaire, Indonesian pulp and paper sector (Dewi, Sofian, Simangunsong & Syahchari 2026)",12.3846153846154,94.8461538461538,2,16.6233333333333,English,standard_omission
+dewi_2026_digital_literacy,"Digital leadership, digital infrastructure, digital literacy and digital transformation questionnaire, Indonesian pulp and paper sector (Dewi, Sofian, Simangunsong & Syahchari 2026)",10.5333333333333,78.6,2,15.64,English,standard_omission
+dewi_2026_digital_transformation,"Digital leadership, digital infrastructure, digital literacy and digital transformation questionnaire, Indonesian pulp and paper sector (Dewi, Sofian, Simangunsong & Syahchari 2026)",11.1666666666667,83.5,2,15.0874242424242,English,standard_omission
 di_riso_2025_contact_behavior,Ad hoc Socio-Demographic Interview: Attitudes toward physical touch,1,2,8.2,-3.4,Italian,table
 di_riso_2025_mask_emotion,Ad Hoc Socio-Demographic Interview - Emotions experienced when wearing face masks,1,2,8.2,-3.4,Italian,table
 ding_2020_covid_knowledge,"COVID-19 knowledge items (Part three) of the authors' cognition-attitude survey of Chinese college students, Ding et al. (2020)",6.84615384615385,38.3076923076923,3.17307692307692,6.30666666666667,Chinese,table
@@ -1142,6 +1153,12 @@ jordan_2020_resilience,Brief Resilience Scale (BRS),11,56.1666666666667,10.2,3.2
 jovanovic_2026_conscientiousness_yips,Youth Internalizing Problems Screener (YIPS),1,2,9.75,-3.4,Serbian,table
 jung_2018_media_use,"Health-related media use (past week), 5-item media-use battery (question B3)",1,2,13.3333333333333,-3.4,Korean; Chinese; Japanese,table
 K-PCQ_Huh_2022,Korean version of the Pornography Craving Questionnaire (K-PCQ),10.1666666666667,51.4166666666667,8.71428571428571,1.94388888888889,Korean,table
+kalenyuk_2026_barriers,Survey on Smart University development and digital transformation (Kalenyuk & Tsymbal 2026),1.75,14,7.4,8.79,Ukrainian,table
+kalenyuk_2026_business_ties,Survey on Smart University development and digital transformation (Kalenyuk & Tsymbal 2026),6.8,51,9,10.35,Ukrainian,table
+kalenyuk_2026_government_ties,Survey on Smart University development and digital transformation (Kalenyuk & Tsymbal 2026),7.4,55.2,9,10.74,Ukrainian,table
+kalenyuk_2026_infrastructure,Survey on Smart University development and digital transformation (Kalenyuk & Tsymbal 2026),9.25,61.75,9,12.5,Ukrainian,table
+kalenyuk_2026_process_digitisation,Survey on Smart University development and digital transformation (Kalenyuk & Tsymbal 2026),1.33333333333333,12.6666666666667,10.2,32,Ukrainian,table
+kalenyuk_2026_triple_helix,Survey on Smart University development and digital transformation (Kalenyuk & Tsymbal 2026),9,65.4,9,12.4257142857143,Ukrainian,table
 kalichman1995_scs,Sexual Compulsivity Scale (SCS),11.7,62.6,16.25,6.47318181818182,English,standard_omission
 kanwal_2024_csr,"Perceived corporate social responsibility (CSR towards employees, community, environment and customers)",11.7692307692308,87.7692307692308,8.2,16.9611764705882,English,standard_omission
 kanwal_2024_goc,Green organizational climate,8.44444444444444,73.5555555555556,8.2,20.3415384615385,English,standard_omission
@@ -1234,6 +1251,22 @@ kuczyk_2024_facemask_fbe,"Questionnaire on expectations and experiences with wea
 kumlander_2018_scs,Self-Compassion Scale (SCS),14.6923076923077,79.1923076923077,14.6,7.79611111111111,Finnish,table
 kushnir2017_anrt,"Attitudes toward Nicotine Replacement Therapy (ANRT), 12 items",10.6666666666667,61.1666666666667,16,5.42,English,standard_omission
 kushnir2017_ftnd,Fagerström Test for Nicotine Dependence (FTND),13.625,70,9.1875,3.84,English,standard_omission
+lainidi_2026_silence_attitude,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",3,19.5,3.78571428571429,17.64,English,standard_omission
+lainidi_2026_silence_control,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",11.5,64.5,14.4285714285714,7.06318181818182,English,standard_omission
+lainidi_2026_silence_descriptive_norm,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",10.3333333333333,64.6666666666667,14.4285714285714,8.18954545454545,English,standard_omission
+lainidi_2026_silence_injunctive_norm,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",10.5,69.1666666666667,14.4285714285714,8.98979797979798,English,standard_omission
+lainidi_2026_silence_intent_certainty,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",19.3333333333333,117,8.57142857142857,11.0966666666667,English,standard_omission
+lainidi_2026_silence_intention,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",14,89.3333333333333,14.2857142857143,9.25571428571429,English,standard_omission
+lainidi_2026_silence_moral_norm,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",12.3333333333333,74,14.4285714285714,8.37,English,standard_omission
+lainidi_2026_silence_situations,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",13,84.4,12,9.92666666666667,English,standard_omission
+lainidi_2026_voice_attitude,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",3,19.5,3.78571428571429,17.64,English,standard_omission
+lainidi_2026_voice_control,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",11.5,61.3333333333333,14.4285714285714,5.93681818181818,English,standard_omission
+lainidi_2026_voice_descriptive_norm,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",11.6666666666667,70.5,14.4285714285714,7.77166666666667,English,standard_omission
+lainidi_2026_voice_injunctive_norm,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",10.1666666666667,63.5,14.4285714285714,7.79787878787879,English,standard_omission
+lainidi_2026_voice_intent_certainty,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",16.3333333333333,98,8.57142857142857,9.83052631578948,English,standard_omission
+lainidi_2026_voice_intention,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",11,70.3333333333333,14.2857142857143,8.00909090909091,English,standard_omission
+lainidi_2026_voice_moral_norm,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",12.3333333333333,69.6666666666667,14,6.01,English,standard_omission
+lainidi_2026_voice_situations,"Theory of Planned Behaviour questionnaire for employee silence and voice in healthcare (Lainidi, Keyworth & O'Connor 2026)",13,84.4,12,9.92666666666667,English,standard_omission
 laksmita_2020_mspss,"Multidimensional Scale of Perceived Social Support (MSPSS), Indonesian version",1,2,15.1428571428571,-3.4,Indonesian,table
 lam_2015_gses,"General Self-Efficacy Scale (GSE), Schwarzer & Jerusalem (1995); administered in its Chinese version (CGSES), English original shown",1,2,13.25,-3.4,Chinese,table
 latifi_2026_insect_fear,Insect Fear Questionnaire for School-Aged Children,1,2,9.075,-3.4,Persian,table
@@ -1363,8 +1396,25 @@ machado_2020_cat_separation,"Questionnaire for cat owners: identification of beh
 machivallianism_test_main,MACH-IV,13.2,71.05,10.2,NA,unknown,unestablished
 machivallianism_test_tipi,Ten Item Personality Inventory (TIPI),2.5,23.9,17.5714285714286,15.8683333333333,English,standard_omission
 machivallianism_test_vcl,Vocabulary check-list (16-word validity check),1,6.8125,8,8.4,English,standard_omission
+madhyamapurush_2026_authenticity,Local Food Tourism Experience Survey (Madhyamapurush 2026),10.5,72.5,10.2,11.0322727272727,English,standard_omission
+madhyamapurush_2026_behavioral_intention,Local Food Tourism Experience Survey (Madhyamapurush 2026),11.75,66.5,10.2,8.45576923076923,English,standard_omission
+madhyamapurush_2026_cultural_experience,Local Food Tourism Experience Survey (Madhyamapurush 2026),12.25,77.25,10.2,9.90307692307693,English,standard_omission
+madhyamapurush_2026_food_quality,Local Food Tourism Experience Survey (Madhyamapurush 2026),10.5,65.25,10.2,9.74833333333333,English,standard_omission
+madhyamapurush_2026_perceived_value,Local Food Tourism Experience Survey (Madhyamapurush 2026),10.5,64.5,10.2,9.82428571428572,English,standard_omission
+madhyamapurush_2026_physical_environment,Local Food Tourism Experience Survey (Madhyamapurush 2026),11,71,10.2,9.87678571428572,English,standard_omission
+madhyamapurush_2026_satisfaction,Local Food Tourism Experience Survey (Madhyamapurush 2026),11.5,69,10.2,9.15333333333333,English,standard_omission
+madhyamapurush_2026_service_quality,Local Food Tourism Experience Survey (Madhyamapurush 2026),9.5,58.75,10.2,8.33424242424243,English,standard_omission
 magiccats_ozono_2020,MagicCATs post-experiment ratings (interest in magic tricks; performing magic tricks),5.76923076923077,34.6923076923077,5.15384615384615,6.41666666666667,English,standard_omission
 maharani_2025_ecommerce_uiux,UI/UX and e-commerce profitability questionnaire (TAM-based),1,2,6.66666666666667,-3.4,Indonesian,table
+maier_2022_psc_commitment,"Product safety culture survey (Maier 2022), Table A1 of the deposited appendix",11.4285714285714,75.7142857142857,2,12.8354545454545,English,standard_omission
+maier_2022_psc_communication,"Product safety culture survey (Maier 2022), Table A1 of the deposited appendix",9.83333333333333,69.3333333333333,2,11.4571428571429,English,standard_omission
+maier_2022_psc_ethics,"Product safety culture survey (Maier 2022), Table A1 of the deposited appendix",15,77.5,2,9.37125,English,standard_omission
+maier_2022_psc_external,"Product safety culture survey (Maier 2022), Table A1 of the deposited appendix",11.8333333333333,75,2,8.95166666666667,English,standard_omission
+maier_2022_psc_holism,"Product safety culture survey (Maier 2022), Table A1 of the deposited appendix",9.83333333333333,64,2,8.63090909090909,English,standard_omission
+maier_2022_psc_regulation,"Product safety culture survey (Maier 2022), Table A1 of the deposited appendix",14.3333333333333,90.5,2,13.7288461538462,English,standard_omission
+maier_2022_psc_safety_systems,"Product safety culture survey (Maier 2022), Table A1 of the deposited appendix",8.66666666666667,58.6666666666667,2,11.325,English,standard_omission
+maier_2022_psc_trust,"Product safety culture survey (Maier 2022), Table A1 of the deposited appendix",12.6666666666667,77.5,2,8.80452380952381,English,standard_omission
+maier_2022_psc_understanding,"Product safety culture survey (Maier 2022), Table A1 of the deposited appendix",12.5,76.1666666666667,2,8.4771978021978,English,standard_omission
 majeed_2024_luxury_purchase,"Online Luxury Purchase Intention Questionnaire (Majeed et al., 2024)",11.6774193548387,69.1290322580645,10.2,9.05428571428572,English,standard_omission
 makkiyah_2023_eq,"Emotional intelligence scale (WLEIS, 16 items)",9.8125,50.4375,2,6.27555555555556,Indonesian,table
 makkiyah_2023_gse,General Self-Efficacy Scale (10 items),12.4,66.3,2,7.35484848484849,Indonesian,table
@@ -1380,6 +1430,8 @@ malik_2018_organizational_motivation,"Physician Motivation Tool (Malik et al. 20
 malik_2018_social_motivation,"Physician motivation tool (Malik et al. 2018), socio-cultural motivation section",10.7142857142857,62.9285714285714,10.2,8.00909090909091,English,standard_omission
 malinowska_2021_saq_nurses,"Safety Attitudes Questionnaire - Short Form, Polish version (SAQ-SF PL)",10.9268292682927,67.5121951219512,20.3333333333333,9.74,Polish,table
 malinowska_2021_saq_physicians,"Safety Attitudes Questionnaire - Short Form, Polish version (SAQ-SF PL)",10.9268292682927,65.8048780487805,20.3333333333333,8.89777777777778,Polish,table
+manansala_2026_digital_accessibility,Last-mile delivery value co-creation survey (Manansala 2026),11,67.75,2,10.7266666666667,English,standard_omission
+manansala_2026_satisfaction,Last-mile delivery value co-creation survey (Manansala 2026),12.3333333333333,81.3333333333333,2,13.2211538461538,English,standard_omission
 mancone_2024_ravlt_recall,"Rey Auditory Verbal Learning Test (RAVLT), five immediate-recall learning trials",1,2,2,-3.4,English,standard_omission
 manolika_2021_mini_ipip,"Mini-IPIP (Mini International Personality Item Pool; Donnellan, Oswald, Baird & Lucas, 2006)",1,2,14,-3.4,Greek,table
 manolika_2021_movie_preferences,"Movie genre preferences (21 film genres; Manolika, 2022)",1,2,12.8,-3.4,Greek,table
@@ -1551,6 +1603,12 @@ modzelewska_2021_hbeliefs,"Reaction to the Current Coronavirus Epidemic - Belief
 moe2025_scs,"Self-Compassion Scale (SCS; Neff, 2003), Italian version (Veneziani, Fuochi & Voci, 2017)",14.6153846153846,78.8461538461538,5.4,7.79611111111111,Italian,table
 mohammed_2021_job_satisfaction,"Safety Attitudes Questionnaire (SAQ), Job Satisfaction domain",7.6,36,10.2,2.31142857142857,English,standard_omission
 mohammed_2021_patient_safety_culture,Hospital Survey on Patient Safety Culture (HSOPSC),9.35714285714286,53.7619047619048,10.0714285714286,6.21333333333333,English,standard_omission
+mola_2025_civic_engagement,"Encuesta sobre uso e intencion de continuidad de uso del Gobierno Electronico en Cordoba (Mola, Dominguez, Ortiz, Gonzalez Marchelli & Reyna 2025)",10.4,55.4,7.4,7.77333333333333,Spanish,table
+mola_2025_digital_competence,"Encuesta sobre uso e intencion de continuidad de uso del Gobierno Electronico en Cordoba (Mola, Dominguez, Ortiz, Gonzalez Marchelli & Reyna 2025)",10.7777777777778,65.5555555555556,3.6,8.0541452991453,Spanish,table
+mola_2025_online_part_political,"Encuesta sobre uso e intencion de continuidad de uso del Gobierno Electronico en Cordoba (Mola, Dominguez, Ortiz, Gonzalez Marchelli & Reyna 2025)",10.6,61.2,3.6,9.55,Spanish,table
+mola_2025_online_part_social,"Encuesta sobre uso e intencion de continuidad de uso del Gobierno Electronico en Cordoba (Mola, Dominguez, Ortiz, Gonzalez Marchelli & Reyna 2025)",5.4,36.6,3.6,6.27555555555556,Spanish,table
+mola_2025_satisfaction,"Encuesta sobre uso e intencion de continuidad de uso del Gobierno Electronico en Cordoba (Mola, Dominguez, Ortiz, Gonzalez Marchelli & Reyna 2025)",19,112.4,11.2,11.68,Spanish,table
+mola_2025_trust_government,"Encuesta sobre uso e intencion de continuidad de uso del Gobierno Electronico en Cordoba (Mola, Dominguez, Ortiz, Gonzalez Marchelli & Reyna 2025)",2,20,7.6,20.59,Spanish,table
 molino_2018_d5_scale,"Questionnaire section 5: Entrepreneurial Intention (items 1-5, adapted from Liñán & Chen, 2009) and Support from family and friends (items 6-8, ad hoc)",10.375,59.375,7.71428571428571,7.19,Italian,table
 monier_2026_pot,Passage-of-Time (PoT) judgment questions,9.57142857142857,48.7142857142857,3.57142857142857,NA,French,table
 montana_blasco_2026_content_freq,"SMARS 2024 frequency of viewing content types on social media (P7.1), 20 items",6.55,49.75,8.2,14.9034210526316,Spanish,table
@@ -1560,6 +1618,8 @@ montana_blasco_2026_tiktok_wellbeing,"SMARS 2024 Digital Well-being on TikTok Sc
 moon_2023_korean_proficiency,"Korean communication ability (Lee et al., 2013)",1,13.75,6.8,NA,Korean; Vietnamese; Chinese; Filipino; English,table
 moon_2023_selfesteem,"Self-esteem (Prenatal Psychosocial Profile self-esteem subscale; Curry, Campbell & Christian, 1994; Kim, 2000)",7.54545454545455,37.4545454545455,5,NA,Korean; Vietnamese; Chinese; Filipino; English,table
 morano_2019_self_efficacy,"Pictorial physical self-efficacy scale for children (Morano et al., 2019; adapted from Colella et al., 2008)",1,2,30,-3.4,Italian,table
+moreira_2021_mobile_banking_relationship,Mobile banking utilitarian factors and relationship marketing questionnaire (Moreira 2021),10.4666666666667,68.5333333333333,8.8,11.13,Portuguese,table
+moreira_2021_mobile_banking_utilitarian,Mobile banking utilitarian factors and relationship marketing questionnaire (Moreira 2021),12.3888888888889,74.3333333333333,8.8,10.0985714285714,Portuguese,table
 moreno_jorquera_2025_amtb_att_learn,"Attitude/Motivation Test Battery (AMTB), 43-item Mexican Spanish version (Sandoval-Pineda 2011) with Chilean lexical adaptations",6.4,36.6,2,6.62,Spanish,table
 moreno_jorquera_2025_amtb_att_people,"Attitude/Motivation Test Battery (AMTB), 43-item Mexican Spanish version (Sandoval-Pineda 2011) with Chilean lexical adaptations",11.5,66.75,2,7.01973684210527,Spanish,table
 moreno_jorquera_2025_amtb_course,"Attitude/Motivation Test Battery (AMTB), 43-item Mexican Spanish version (Sandoval-Pineda 2011) with Chilean lexical adaptations",11.4,61,2,5.24,Spanish,table
@@ -1642,6 +1702,15 @@ ngo_2025_green_pbc,Green perceived behavioral control,11.75,66.25,2,7.40125,Engl
 ngo_2025_green_purchase_behavior,Green purchasing behaviour scale (Ngo & Nguyen 2025 TPB battery; items adapted from Joshi & Rahman),13,93,2,13.965,English,standard_omission
 ngo_2025_green_purchase_intention,Green purchasing intention,9.5,49.5,2,2.58404761904762,English,standard_omission
 ngo_2025_green_subjective_norm,Green subjective norm (four-item scale based on Onel),13.25,95,2,11.505,English,standard_omission
+nguyen_2021_mbank_attitude,Intention and recommendation to use mobile banking apps questionnaire (Nguyen 2021),11,63.3333333333333,10.2,8.00909090909091,English,standard_omission
+nguyen_2021_mbank_innovativeness,Intention and recommendation to use mobile banking apps questionnaire (Nguyen 2021),11.6666666666667,61,10.2,7.77333333333333,English,standard_omission
+nguyen_2021_mbank_intention_to_use,Intention and recommendation to use mobile banking apps questionnaire (Nguyen 2021),12.3333333333333,60.3333333333333,10.2,5.81846153846154,English,standard_omission
+nguyen_2021_mbank_perceived_ease_of_use,Intention and recommendation to use mobile banking apps questionnaire (Nguyen 2021),10.3333333333333,54,10.2,6.27555555555556,English,standard_omission
+nguyen_2021_mbank_perceived_risk,Intention and recommendation to use mobile banking apps questionnaire (Nguyen 2021),14.3333333333333,88.3333333333333,10.2,9.25571428571429,English,standard_omission
+nguyen_2021_mbank_perceived_trust,Intention and recommendation to use mobile banking apps questionnaire (Nguyen 2021),11.6666666666667,66.6666666666667,10.2,6.705,English,standard_omission
+nguyen_2021_mbank_perceived_usefulness,Intention and recommendation to use mobile banking apps questionnaire (Nguyen 2021),9.66666666666667,58.6666666666667,10.2,8.54153846153846,English,standard_omission
+nguyen_2021_mbank_recommendation,Intention and recommendation to use mobile banking apps questionnaire (Nguyen 2021),18,96.3333333333333,10.2,9.20947368421053,English,standard_omission
+nguyen_2021_mbank_social_image,Intention and recommendation to use mobile banking apps questionnaire (Nguyen 2021),16.6666666666667,83.6666666666667,10.2,5.99333333333333,English,standard_omission
 nguyen_2024_sleep_hygiene,Sleep hygiene behaviour items,1,2,11.6,-3.4,Persian,table
 nguyen_2026_autonomy_academic_motivation,"Academic Motivation (Nguyen 2026 learner-autonomy questionnaire, section B)",1,2,7.4,-3.4,Vietnamese,table
 nguyen_2026_autonomy_academic_pressure,"Academic Pressure / Academic Stress (Nguyen 2026 learner-autonomy questionnaire, section A)",1,2,7.4,-3.4,Vietnamese,table
@@ -1739,6 +1808,7 @@ paraguay_2021_women_partner,"Encuesta Nacional sobre Situación de las Mujeres e
 paraguay_2021_women_permission,"Encuesta Nacional sobre Situación de las Mujeres en Paraguay (ENSIMUP) 2021, INE Paraguay - Sección XI Impacto físico y emocional de las situaciones vividas, pregunta 1120",27,151.5,6.33333333333333,11.892037037037,Spanish,table
 paraguay_2021_women_public,"Encuesta Nacional sobre Situación de las Mujeres en Paraguay (ENSIMUP) 2021, INE Paraguay - Sección VI Ámbito público, pregunta 601",32.8095238095238,195.857142857143,2,15.6579310344828,Spanish,table
 paraguay_2021_women_roles,"Encuesta Nacional sobre Situación de las Mujeres en Paraguay (ENSIMUP) 2021, INE Paraguay - Sección XII Decisiones, roles y aportes, pregunta 1202",15.6666666666667,79.3333333333333,11.3333333333333,6.92582706766918,Spanish,table
+park_2025_kr_auto_satisfaction,"2024 Syndicated Automotive Consumer Study (SACS), South Korean Overall Customer Satisfaction",24.6666666666667,143.666666666667,20.9,11.1669078947368,English,standard_omission
 pass20_klosowska_2025_dass_online,"Depression Anxiety Stress Scales - 21 (DASS-21; Lovibond & Lovibond 1995), Polish version, administered in the online sample of Kłosowska et al. (2025), 'Development, psychometric properties and cut-off scores of the Polish Version of the 20-item Pain Anxiety Symptoms Scale (PASS-20) in a Chronic Pain Sample', deposit doi:10.57903/UJ/JSJTEV",9.66666666666667,50.6666666666667,18.25,NA,Polish,table
 pass_vangsness_2019,Procrastination Assessment Scale for Students,14.25,87,9,NA,unknown,unestablished
 pcl5_xiong_2025,"PTSD Checklist for DSM-5 (PCL-5), Chinese version",1,2,10.4,-3.4,Chinese,table
@@ -1802,6 +1872,11 @@ pezzuti_2025_coolpeople_main_trendy_usa,Coolness ratings of fashionableness and 
 pezzuti_2025_coolpeople_powerful,"Ratings of power, influence, and status",7.25,36.75,5.85714285714286,NA,unknown,unestablished
 pezzuti_2025_coolpeople_single-items,Ratings for single-item depictions of key personality or value traits,1.3,10.6,5.85714285714286,NA,unknown,unestablished
 pezzuti_2025_coolpeople_warm,Warmth and friendliness ratings of nominees across key studies,8.25,48.25,5.85714285714286,NA,unknown,unestablished
+phillips_2023_behavior_change,"Nature and well-being during the SARS-CoV-2 pandemic survey (Phillips, Wells, Brown, Tralins & Bonter 2023)",3.76470588235294,20.9411764705882,11.6,1.31333333333334,English,standard_omission
+phillips_2023_compliance,"Nature and well-being during the SARS-CoV-2 pandemic survey (Phillips, Wells, Brown, Tralins & Bonter 2023)",5.66666666666667,38.6666666666667,14,6.31,English,standard_omission
+phillips_2023_covid_health_exp,"Nature and well-being during the SARS-CoV-2 pandemic survey (Phillips, Wells, Brown, Tralins & Bonter 2023)",12.7142857142857,74.8571428571429,2.5,6.78,English,standard_omission
+phillips_2023_nature_engagement,"Nature and well-being during the SARS-CoV-2 pandemic survey (Phillips, Wells, Brown, Tralins & Bonter 2023)",3.53333333333333,24.7333333333333,10.6,6.62,English,standard_omission
+phillips_2023_pandemic_stress,"Nature and well-being during the SARS-CoV-2 pandemic survey (Phillips, Wells, Brown, Tralins & Bonter 2023)",10.4,61.7,14,7.84388888888889,English,standard_omission
 phq9_xiong_2025,Patient Health Questionnaire-9 (PHQ-9),12,69.2222222222222,15.25,NA,Chinese,table
 phq_BrummerHoffman_2021,Augmented PHQ-9,11.8888888888889,66.4444444444444,17.1,6.705,Portuguese,table
 phq_insomnia_wang2025,The Patient Health Questionnaire (PHQ-9),11.7777777777778,68.7777777777778,15.25,NA,unknown,unestablished
@@ -1853,6 +1928,9 @@ presenteeism_golz_2024,Hägerbäumer Presenteeism Scale (English version; Golz e
 preussmattsson_2022_ownership,"Illusory body-ownership questionnaire (Preuss Mattsson, Coppi, Chancel & Ehrsson, 2022), statements S1-S6, administered after each of 4 visuo-vestibular x visuo-tactile synchrony conditions",8.83333333333333,41.6666666666667,12.5,NA,unknown,unestablished
 previc_bohn2023,"PREVIC: Parent Report of Expressive Vocabulary in Children (Bohn et al., 2025) - initial 379-word item pool",1.0844327176781,6.68601583113456,3,8.4,German,table
 prihandoko_2025_ews,Employee Well-Being Score (EWS),14.8461538461538,88,2,10.1545454545455,Indonesian,table
+prihandoko_2026_academic_alienation,"Cyberloafing, digital disconnectedness and academic alienation questionnaire (Prihandoko 2026)",14.6666666666667,83.75,2,7.99358974358975,Indonesian,table
+prihandoko_2026_cyberloafing,"Cyberloafing, digital disconnectedness and academic alienation questionnaire (Prihandoko 2026)",12.9,76.4,2,9.74346153846154,Indonesian,table
+prihandoko_2026_digital_disconnected,"Cyberloafing, digital disconnectedness and academic alienation questionnaire (Prihandoko 2026)",13.6666666666667,82.8888888888889,2,7.63384615384615,Indonesian,table
 prilyasinta_2026_connectedness,Balinese language motivation questionnaire (Prilyasinta & Purnawan 2026; tripartite motivation framework),8.25,45.75,2,7.87964285714286,Indonesian,table
 prilyasinta_2026_identity,Balinese language motivation questionnaire (Prilyasinta & Purnawan 2026; tripartite motivation framework),8.33333333333333,46,2,9.655,Indonesian,table
 prilyasinta_2026_intensity,Balinese language motivation questionnaire (Prilyasinta & Purnawan 2026; tripartite motivation framework),11.3333333333333,70.5555555555556,2,10.4515789473684,Indonesian,table
@@ -1902,6 +1980,8 @@ queiros_2018_qcae,"Questionário de Empatia Afetiva e Cognitiva (Portuguese vers
 quinn_2023_roommate_cesd,Center for Epidemiologic Studies Depression Scale (CES-D),6.4,31.25,42.75,1.89833333333334,English,standard_omission
 rahm_2017_panas,"Positive and Negative Affect Schedule (PANAS), German version of Krohne, Egloff, Kohlmann & Tausch (1996)",1,7.4,13,8.4,German,table
 rahman_2022_phq9,Patient Health Questionnaire-9 (PHQ-9),9.77777777777778,58.8888888888889,23,7.36857142857143,English,standard_omission
+rajandran_2024_dengue_attitude,"Knowledge, attitude and practice questionnaire on dengue, PPR Sri Pantai (Rajandran 2024)",11.3,68,10.2,9.73833333333334,English,standard_omission
+rajandran_2024_dengue_practice,"Knowledge, attitude and practice questionnaire on dengue, PPR Sri Pantai (Rajandran 2024)",10.6,56.4,2.5,5.54142857142857,English,standard_omission
 rajeev_2025_bigfive,"30-item Big Five (O.C.E.A.N.) inventory, IPIP-style statements",4.5,25.0666666666667,2,5.24333333333333,English,standard_omission
 rajeev_2025_panas,Positive and Negative Affect Schedule (PANAS),1,7.4,2,8.4,English,standard_omission
 rajeev_2025_superstition,"Superstitious beliefs questionnaire (17 statements, study-specific)",12.4117647058824,66.7058823529412,2,6.78,English,standard_omission
@@ -2729,6 +2809,13 @@ zhang_2025_normative_pressure,"Normative Pressure (NP) scale, 4 items (Zhang et 
 zhang_2025_parent_literacy_beliefs,"Parent questionnaire on pre-literacy beliefs, practices and child pre-literacy (Jiang & Zhang)",10.4,57.52,2,5.86363636363636,zho,table
 zhang_2026_ai_companion,"Emotional companion AI user experience and behaviour survey (27 items, study-specific)",1,2,2,-3.4,Chinese,table
 zhang_2026_episode_affect,"Episode-level happiness, social connection and meaning (Day Reconstruction Method diary)",8.33333333333333,52,4.14285714285714,8.89777777777778,English,standard_omission
+zhang_2026_ich_cultural_heritage_value,Questionnaire on Player Experience and Cultural Identity in MMORPGs (Sword of Justice Mobile; Zhang 2026),23.3333333333333,160,6.57142857142857,15.6380952380952,English,standard_omission
+zhang_2026_ich_cultural_identity,Questionnaire on Player Experience and Cultural Identity in MMORPGs (Sword of Justice Mobile; Zhang 2026),22.6666666666667,153.666666666667,6.57142857142857,16.344,English,standard_omission
+zhang_2026_ich_design_aesthetics,Questionnaire on Player Experience and Cultural Identity in MMORPGs (Sword of Justice Mobile; Zhang 2026),20.75,155.75,6.57142857142857,17.1709523809524,English,standard_omission
+zhang_2026_ich_emotional_attachment,Questionnaire on Player Experience and Cultural Identity in MMORPGs (Sword of Justice Mobile; Zhang 2026),25.6666666666667,166.666666666667,6.57142857142857,16.98,English,standard_omission
+zhang_2026_ich_emotional_connection,Questionnaire on Player Experience and Cultural Identity in MMORPGs (Sword of Justice Mobile; Zhang 2026),22.75,152.5,6.57142857142857,16.820119047619,English,standard_omission
+zhang_2026_ich_knowledge_acquisition,Questionnaire on Player Experience and Cultural Identity in MMORPGs (Sword of Justice Mobile; Zhang 2026),22.3333333333333,156.333333333333,6.57142857142857,15.9539130434783,English,standard_omission
+zhang_2026_ich_perceived_playfulness,Questionnaire on Player Experience and Cultural Identity in MMORPGs (Sword of Justice Mobile; Zhang 2026),18,135.666666666667,6.57142857142857,17.2,English,standard_omission
 zhang_2026_ipip_fairness,IPIP Fairness scale (International Personality Item Pool),5.75,37.25,18.4,6.62,English,standard_omission
 zhang_2026_ipip_forgiveness,IPIP Forgiveness scale (International Personality Item Pool),6.25,35.5,18.4,2.68666666666667,English,standard_omission
 zhang_2026_ipip_gratitude,IPIP Gratitude scale (International Personality Item Pool),7.25,37.75,18.4,3.79111111111111,English,standard_omission
