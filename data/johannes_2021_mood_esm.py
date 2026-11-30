@@ -77,9 +77,9 @@ Coding notes
 * No covariates. Age and gender are in the deposit's intake file
   (raw_data_intake.csv) if wanted later.
 * openESM's 77 are the paper's 77 with complete logging and survey data (of
-  111 recruited, the rest lost to technical problems). The paper's two
-  further exclusions (persons 51 and 66) are kept and described in the
-  coding notes.
+  111 recruited, the rest lost to technical problems). Of the paper's two
+  further exclusions, person 66 (a technical fault) is dropped and person 51
+  (too few surveys, an analysis choice) is kept; see the coding notes.
 * CC BY 4.0 at the source (OSF ps3rk) and on openESM; nothing differs. (The
   article's CC BY-NC-ND covers the paper, not the data.)
 * Title added from Crossref (10.1080/15213269.2020.1768122): Media
