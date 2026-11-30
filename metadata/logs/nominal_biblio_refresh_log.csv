@@ -1,31 +1,4 @@
 table,column,kind,was,now
-berry_2020_cce_hindi_nom,Original_License,fill,NA,CC0 1.0
-berry_2020_cce_math_nom,Original_License,fill,NA,CC0 1.0
-cabrerapommiez_2023_lecdis_nom,Original_License,fill,NA,CC BY 4.0
-canada_eqao_g03_math_nom,Original_License,fill,NA,Permission via Email
-canada_eqao_g03_read_nom,Original_License,fill,NA,Permission via Email
-canada_eqao_g03_write_nom,Original_License,fill,NA,Permission via Email
-canada_eqao_g06_math_nom,Original_License,fill,NA,Permission via Email
-canada_eqao_g06_read_nom,Original_License,fill,NA,Permission via Email
-canada_eqao_g06_write_nom,Original_License,fill,NA,Permission via Email
-canada_eqao_g09_math_academic_nom,Original_License,fill,NA,Permission via Email
-canada_eqao_g09_math_applied_nom,Original_License,fill,NA,Permission via Email
-canada_eqao_g10_osslt_nom,Original_License,fill,NA,Permission via Email
-chile_2010_inicia_pcdgeneralista_nom,Original_License,fill,NA,Permission via Email
-chile_2010_inicia_pcdlenguaje_nom,Original_License,fill,NA,Permission via Email
-chile_2010_inicia_pcdmatematica_nom,Original_License,fill,NA,Permission via Email
-chile_2010_inicia_pcdp_nom,Original_License,fill,NA,Permission via Email
-chile_2011_inicia_pcdbasica_nom,Original_License,fill,NA,Permission via Email
-chile_2011_inicia_pcdp_nom,Original_License,fill,NA,Permission via Email
-chile_2011_inicia_pcpbasica_nom,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdbasica_nom,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdhistoria_nom,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdlenguaje_nom,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdmatematica_nom,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcdparvulos_nom,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcpbasica_nom,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcpmedia_nom,Original_License,fill,NA,Permission via Email
-chile_2012_inicia_pcpparvulos_nom,Original_License,fill,NA,Permission via Email
 encceja_2018_ef_ci_nom,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
 encceja_2018_ef_ci_nom,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 encceja_2018_ef_hg_nom,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
@@ -243,13 +216,5 @@ enem_2025_1mil_lc_nom,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 enem_2025_1mil_mt_nom,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
 enem_2025_1mil_mt_nom,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 experimental_iq_nom,Original_License,conflict,Permission via Email,Missing (NA)
-lithuania_2012_nssa_g04_mat_nom,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2012_nssa_g04_sk_nom,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g04_mat_nom,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g04_pp_nom,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2014_nssa_g04_sk_nom,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2015_nssa_g04_mat_nom,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2015_nssa_g04_pp_nom,Original_License,fill,NA,CC BY-SA 4.0
-lithuania_2015_nssa_g04_sk_nom,Original_License,fill,NA,CC BY-SA 4.0
 preference_inventory_nom,Original_License,conflict,Permission via Email,Missing (NA)
 vocabulary_iq_nom,Original_License,conflict,Permission via Email,Missing (NA)
