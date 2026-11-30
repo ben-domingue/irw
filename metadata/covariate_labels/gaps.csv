@@ -43,10 +43,25 @@ stahl_2021_mrs,data/stahl_2021_epistemic_values.py,considered_none_kept,"ambiguo
 alcoholhealthwarninglabel_brennan_2022_awareness_harms_followup,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
 alcoholhealthwarninglabel_brennan_2022_emotional_arousal_followup,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
 alcoholhealthwarninglabel_brennan_2022_intentions_postexposure,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
+anon_2026_e4n,data/anon_2026_soddq.py,harvest_empty,"the .sav labels only filter_$; cov_age, the one covariate shipped, is continuous and carries no value labels"
+anon_2026_lpfs_bf,data/anon_2026_soddq.py,harvest_empty,"the .sav labels only filter_$; cov_age, the one covariate shipped, is continuous and carries no value labels"
+anon_2026_pss,data/anon_2026_soddq.py,harvest_empty,"the .sav labels only filter_$; cov_age, the one covariate shipped, is continuous and carries no value labels"
+anon_2026_qcae,data/anon_2026_soddq.py,harvest_empty,"the .sav labels only filter_$; cov_age, the one covariate shipped, is continuous and carries no value labels"
+anon_2026_soddq_item_pool,data/anon_2026_soddq.py,harvest_empty,"the .sav labels only filter_$; cov_age, the one covariate shipped, is continuous and carries no value labels"
+anon_2026_sods,data/anon_2026_soddq.py,harvest_empty,"the .sav labels only filter_$; cov_age, the one covariate shipped, is continuous and carries no value labels"
 antunez_2015_lotr,data/antunez_2015_circadian_optimism.py,harvest_empty,the raw source file was not on disk when the harvest ran
 antunez_2015_rmeq,data/antunez_2015_circadian_optimism.py,harvest_empty,the raw source file was not on disk when the harvest ran
+astini_2026_brand_attitude,data/astini_2026_green_promotion.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+astini_2026_brand_image,data/astini_2026_green_promotion.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+astini_2026_perceived_greenwashing,data/astini_2026_green_promotion.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 banerjee_2025_arithmetic_market,data/banerjee_2025_arithmetic.py,harvest_empty,the raw source file was not on disk when the harvest ran
 banerjee_2025_arithmetic_school,data/banerjee_2025_arithmetic.py,harvest_empty,the raw source file was not on disk when the harvest ran
+batsukh_2024_brand_trust,data/batsukh_2024_cashmere_brand_trust.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+bramastya_2026_environmental_concern,data/bramastya_2026_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+bramastya_2026_environmental_knowledge,data/bramastya_2026_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+bramastya_2026_green_merchant_trust,data/bramastya_2026_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+bramastya_2026_green_purchase_intention,data/bramastya_2026_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+bramastya_2026_green_purchase_value,data/bramastya_2026_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 c19prc_uk_mcbride_2021_activity,data/c19prc_uk_mcbride_2021_build.py,harvest_empty,unknown -- read the .out
 c19prc_uk_mcbride_2021_aq10,data/c19prc_uk_mcbride_2021_build.py,harvest_empty,unknown -- read the .out
 c19prc_uk_mcbride_2021_bces,data/c19prc_uk_mcbride_2021_build.py,harvest_empty,unknown -- read the .out
@@ -128,11 +143,42 @@ ding_2014_overcommitment,data/ding_2014_healthcare_workers.py,harvest_empty,"the
 ding_2014_sas,data/ding_2014_healthcare_workers.py,harvest_empty,"the .sav labels only A3M, a grouped age band the script does not ship; the A1/A2/A3 columns behind its three cov_* carry no value labels"
 green_2025_job_impact,data/green_2025_ai_job_expectations.py,harvest_empty,the raw source file was not on disk when the harvest ran
 green_2025_policy_preferences,data/green_2025_ai_job_expectations.py,harvest_empty,the raw source file was not on disk when the harvest ran
+hoang_2020_behavioral_intention,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+hoang_2020_facilitating_conditions,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+hoang_2020_habit,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+hoang_2020_hedonic_motivation,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+hoang_2020_perceived_ease_of_use,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+hoang_2020_perceived_risk,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+hoang_2020_perceived_trust,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+hoang_2020_perceived_usefulness,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+hoang_2020_pm,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+hoang_2020_social_influence,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
+ilieva_2023_adoption,data/ilieva_2023_ewallet_bulgaria.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+ilieva_2023_facilitating_conditions,data/ilieva_2023_ewallet_bulgaria.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+ilieva_2023_intention_to_use,data/ilieva_2023_ewallet_bulgaria.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+ilieva_2023_lifestyle_compatibility,data/ilieva_2023_ewallet_bulgaria.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+ilieva_2023_perceived_ease_of_use,data/ilieva_2023_ewallet_bulgaria.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+ilieva_2023_perceived_trust,data/ilieva_2023_ewallet_bulgaria.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+ilieva_2023_perceived_usefulness,data/ilieva_2023_ewallet_bulgaria.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+ilieva_2023_social_influence,data/ilieva_2023_ewallet_bulgaria.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+javadizadeh_2022_communication,data/javadizadeh_2022_trust_service_quality.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+javadizadeh_2022_motivation_public_svc,data/javadizadeh_2022_trust_service_quality.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+javadizadeh_2022_org_safety,data/javadizadeh_2022_trust_service_quality.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+javadizadeh_2022_psm,data/javadizadeh_2022_trust_service_quality.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+javadizadeh_2022_service_quality,data/javadizadeh_2022_trust_service_quality.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+javadizadeh_2022_staffing,data/javadizadeh_2022_trust_service_quality.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+javadizadeh_2022_training,data/javadizadeh_2022_trust_service_quality.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+javadizadeh_2022_trust,data/javadizadeh_2022_trust_service_quality.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 jovanovic_2026_conscientiousness_bfi,data/jovanovic_2026_conscientiousness.py,harvest_empty,the raw source file was not on disk when the harvest ran
 jovanovic_2026_conscientiousness_dass_d,data/jovanovic_2026_conscientiousness.py,harvest_empty,the raw source file was not on disk when the harvest ran
 jovanovic_2026_conscientiousness_panas_na,data/jovanovic_2026_conscientiousness.py,harvest_empty,the raw source file was not on disk when the harvest ran
 jovanovic_2026_conscientiousness_spane_na,data/jovanovic_2026_conscientiousness.py,harvest_empty,the raw source file was not on disk when the harvest ran
 jovanovic_2026_conscientiousness_yips,data/jovanovic_2026_conscientiousness.py,harvest_empty,the raw source file was not on disk when the harvest ran
+karabiyik_2020_attitudes,data/karabiyik_2020_tra_cyberloafing.py,harvest_empty,the .sav carries no value labels; cov_age and cov_gender_code ship unlabelled codes
+karabiyik_2020_cyberloafing,data/karabiyik_2020_tra_cyberloafing.py,harvest_empty,the .sav carries no value labels; cov_age and cov_gender_code ship unlabelled codes
+karabiyik_2020_descriptive_norms,data/karabiyik_2020_tra_cyberloafing.py,harvest_empty,the .sav carries no value labels; cov_age and cov_gender_code ship unlabelled codes
+karabiyik_2020_intentions,data/karabiyik_2020_tra_cyberloafing.py,harvest_empty,the .sav carries no value labels; cov_age and cov_gender_code ship unlabelled codes
+karabiyik_2020_prescriptive_norms,data/karabiyik_2020_tra_cyberloafing.py,harvest_empty,the .sav carries no value labels; cov_age and cov_gender_code ship unlabelled codes
 li_2025_corporate_performance,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
 li_2025_market_environment,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
 li_2025_marketing_culture,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
@@ -141,8 +187,17 @@ li_2025_marketing_exploration,data/li_2025_marketing_capability.py,harvest_empty
 li_2025_marketing_learning,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
 li_2025_marketing_operation,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
 li_2025_policy_environment,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
+liu_2024_cses,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
+liu_2024_ffmq,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
+liu_2024_rcbs,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
 mohammed_2021_job_satisfaction,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
 mohammed_2021_patient_safety_culture,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
+nguyen_2026_consumer_effectiveness,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+nguyen_2026_eco_label_info_quality,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+nguyen_2026_green_purchase_intention,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+nguyen_2026_green_trust,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+nguyen_2026_perceived_greenwashing,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+nguyen_2026_price_consciousness,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 nolte_2017_hlq_appraisal,data/nolte_2017_hlq.py,harvest_empty,the raw source file was not on disk when the harvest ran
 nolte_2017_hlq_engage_providers,data/nolte_2017_hlq.py,harvest_empty,the raw source file was not on disk when the harvest ran
 nolte_2017_hlq_find_information,data/nolte_2017_hlq.py,harvest_empty,the raw source file was not on disk when the harvest ran
@@ -165,6 +220,39 @@ parentalempathy_gonzalez_2021_pareqs_tripleF,data/parentalempathy.py,harvest_emp
 parentalempathy_gonzalez_2021_parycsupport_tripleF,data/parentalempathy.py,harvest_empty,the raw source file was not on disk when the harvest ran
 parentalempathy_gonzalez_2021_pem_tripleF,data/parentalempathy.py,harvest_empty,the raw source file was not on disk when the harvest ran
 parentalempathy_gonzalez_2021_reacctcompliance_tripleF,data/parentalempathy.py,harvest_empty,the raw source file was not on disk when the harvest ran
+sorokowska_2024_cfns_parent_report,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sorokowska_2024_cfpq,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sorokowska_2024_cgn_caregiver,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sorokowska_2024_child_anxiety,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sorokowska_2024_child_food_neophobia,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sorokowska_2024_child_general_neophobia,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sorokowska_2024_fns_parent,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sorokowska_2024_odor_identification,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sorokowska_2024_odor_liking,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sorokowska_2024_parent_general_neophobia,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sreen_2017_attitude,data/sreen_2017_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sreen_2017_collectivism,data/sreen_2017_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sreen_2017_environmental_knowledge,data/sreen_2017_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sreen_2017_long_term_orientation,data/sreen_2017_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sreen_2017_man_nature_orientation,data/sreen_2017_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sreen_2017_perceived_behav_control,data/sreen_2017_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sreen_2017_purchase_intention,data/sreen_2017_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sreen_2017_subjective_norm,data/sreen_2017_green_purchase.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sun_2026_m,data/sun_2026_ai_green_benefits.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sun_2026_tj,data/sun_2026_ai_green_benefits.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+sun_2026_y,data/sun_2026_ai_green_benefits.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+takeuchi_2026_attitude_source_dest,data/takeuchi_2026_destination_image.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+takeuchi_2026_destination_image,data/takeuchi_2026_destination_image.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+takeuchi_2026_need_for_cognition,data/takeuchi_2026_destination_image.py,harvest_empty,"the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+traba_2026_affect,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+traba_2026_ag,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+traba_2026_ai_literacy,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+traba_2026_cf,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+traba_2026_ct,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+traba_2026_fup,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+traba_2026_intention_to_use_genai,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+traba_2026_is,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+traba_2026_up,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 turska_kawa_2025_conspiracy_beliefs,data/turska_kawa_2025_religiosity_conspiracy.py,harvest_empty,the raw source file was not on disk when the harvest ran
 vila_lopez_2023_awareness,data/vila_lopez_2023_brand_attachment.py,harvest_empty,the raw source file was not on disk when the harvest ran
 vila_lopez_2023_credibility,data/vila_lopez_2023_brand_attachment.py,harvest_empty,the raw source file was not on disk when the harvest ran
@@ -203,8 +291,21 @@ wallace_2026_s2c_pfi,data/wallace_2026_mindsets.py,harvest_empty,the raw source 
 wallace_2026_s2c_selfcert,data/wallace_2026_mindsets.py,harvest_empty,the raw source file was not on disk when the harvest ran
 wallace_2026_s2c_uncertmind,data/wallace_2026_mindsets.py,harvest_empty,the raw source file was not on disk when the harvest ran
 wang_2026_pmpu,data/wang_2026_pmpu_diary.py,harvest_empty,the raw source file was not on disk when the harvest ran
+xu_2026_community_immersion,data/xu_2026_influencer_motivation.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+xu_2026_community_influence,data/xu_2026_influencer_motivation.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+xu_2026_community_membership,data/xu_2026_influencer_motivation.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+xu_2026_face,data/xu_2026_influencer_motivation.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+xu_2026_fluency,data/xu_2026_influencer_motivation.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+xu_2026_interaction_intention,data/xu_2026_influencer_motivation.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+xu_2026_perceived_authenticity,data/xu_2026_influencer_motivation.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+xu_2026_perceived_betrayal,data/xu_2026_influencer_motivation.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
+xu_2026_perceived_trust,data/xu_2026_influencer_motivation.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 xue_2024_study2_efa,data/xue_2024_covid_study.py,harvest_empty,the raw source file was not on disk when the harvest ran
 xue_2024_study3_cfa,data/xue_2024_covid_study.py,harvest_empty,the raw source file was not on disk when the harvest ran
+yan_2025_supervisor_commitment,data/yan_2025_supervisor_support_voice.py,harvest_empty,the .sav carries no value labels; cov_org is an organisation number
+yan_2025_supervisor_support,data/yan_2025_supervisor_support_voice.py,harvest_empty,the .sav carries no value labels; cov_org is an organisation number
+yan_2025_voice_cvoc,data/yan_2025_supervisor_support_voice.py,harvest_empty,the .sav carries no value labels; cov_org is an organisation number
+yan_2025_voice_yvoc,data/yan_2025_supervisor_support_voice.py,harvest_empty,the .sav carries no value labels; cov_org is an organisation number
 abbasi_2024_bfi,data/abbasi_2024_paternal_ppd.py,never_examined,no harvest log was ever built for this script
 abbasi_2024_epds,data/abbasi_2024_paternal_ppd.py,never_examined,no harvest log was ever built for this script
 abdelrheem_2026_eci,data/abdelrheem_2026_mindfulness.py,never_examined,no harvest log was ever built for this script

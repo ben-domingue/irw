@@ -1,8 +1,12 @@
 script	recorded_exit	in_harvest_status	why_empty	last_output_line
 alcoholhealthwarninglabel_brennan_2022	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/Alcohol Health Warning Study_Data file.dta does not exist!
+anon_2026_soddq	0	yes	the .sav labels only filter_$; cov_age, the one covariate shipped, is continuous and carries no value labels	total responses 84509
 antunez_2015_circadian_optimism		no	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/runs/hr5/raw/zenodo_18681901__Dataset.sav does not exist!
+astini_2026_green_promotion	0	yes	the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	astini_2026_perceived_greenwashing 707 101 7
 banerjee_2025_arithmetic	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File s3b/0_deid_data.tab does not exist!
+batsukh_2024_cashmere_brand_trust	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	batsukh_2024_brand_trust 3854 787 5
 bentall_2021_over_purchasing	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File journal.pone.0246339_S1_Data.sav does not exist!
+bramastya_2026_green_purchase	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	bramastya_2026_green_purchase_intention 812 203 4
 c19prc_uk_mcbride_2021_build	1	yes	unknown -- read the .out	Pass the directory as the first argument, e.g. python build_irw.py ~/c19prc
 chaple_gil_2021_gad7		no	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/runs/hr5/raw/zenodo_5117904__! Base datos ansiedad estudiantes covid19.sav does no
 coroiu_2018_scs	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File KOERNER_SCS_for OSF data sharing (2018 01 15).SAV does not exist!
@@ -17,12 +21,18 @@ ebp_tafla_2024	0	yes	the raw source file was not on disk when the harvest ran	Er
 fecker_2026_mansplaining		no	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/runs/hr5/raw/zenodo_22014024__Data set_Mansplaining and Flow Experience in Alpine 
 gerard_2018_metatraits	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/dataverse_files/525_PDA.sav does not exist!
 green_2025_ai_job_expectations		no	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/runs/hr5/raw/g1jvq4__AIpaper_Data_R&Pclean.dta does not exist!
+hoang_2020_ewallet_vietnam	0	yes	the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes	hoang_2020_behavioral_intention 1244 311 4
+ilieva_2023_ewallet_bulgaria	0	yes	the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	ilieva_2023_adoption 1028 257 4
 item_slope_west_2024_bscs	0	yes	the raw source file was not on disk when the harvest ran	Error loading raw_data/RISRdat.sav: File raw_data/RISRdat.sav does not exist!
+javadizadeh_2022_trust_service_quality	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	javadizadeh_2022_org_safety 1422 237 6
 jovanovic_2026_conscientiousness	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/osfstorage-archive (3)/1. SAMPLE 1 Data.sav does not exist!
+karabiyik_2020_tra_cyberloafing	0	yes	the .sav carries no value labels; cov_age and cov_gender_code ship unlabelled codes	total responses 7490
 li_2025_marketing_capability	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/raw_downloads/li_2025_pone0326329_s1data.sav does not exist!
+liu_2024_bdi2	0	yes	the .sav carries no value labels; cov_age, the one covariate shipped, is continuous	[write] liu_2024_ffmq: 25123 responses, 646 ids x 39 items
 lsbq_maleki_2025	0	yes	the raw source file was not on disk when the harvest ran	Error loading raw_data/RAW Data.LSBQ.sav: File raw_data/RAW Data.LSBQ.sav does not exist!
 mohammed_2021_patient_safety	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/raw_downloads/mohammed_2021_pone0245966_s1data.sav does not exist!
 moral_absolutism_goyal_2025	0	yes	unknown -- read the .out	File 'raw_data/Study 9 Data.sav' not found.
+nguyen_2026_eco_label	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	nguyen_2026_green_purchase_intention 1173 391 3
 nolte_2017_hlq	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File journal.pone.0172340_S1_File.sav does not exist!
 osorio_2025_parenting_differentiation		no	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/runs/hr5/raw/zenodo_15345328__final_db_substances.dta does not exist!
 parentalempathy	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File Repository Copy Undergrad Analog Data.sav does not exist!
@@ -30,9 +40,16 @@ rfq_wozniakprus_2021	0	yes	the raw source file was not on disk when the harvest 
 sadism_west_2026	0	yes	the raw source file was not on disk when the harvest ran	Error loading file: File raw_data/SadismLR.sav does not exist!
 saha_2026_cesd_depression	1	yes	the harvest raised KeyError	KeyError: 'files'
 simo_sanz_2018_spai	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File journal.pone.0205389_S1_File.sav does not exist!
+sorokowska_2024_child_food_neophobia	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	sorokowska_2024_cfpq 12310 258 48
+sreen_2017_green_purchase	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	sreen_2017_environmental_knowledge 2260 452 5
 srsi_dandachifitzgerald_2023	0	yes	the raw source file was not on disk when the harvest ran	Error reading file: File SRSI_Project1_Dutch_French_Equivalence.sav does not exist!
+sun_2026_ai_green_benefits	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	sun_2026_tj 2525 721 4
+takeuchi_2026_destination_image	0	yes	the source is CSV, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	takeuchi_2026_need_for_cognition 2795 466 6
+traba_2026_ai_higher_ed	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	traba_2026_intention_to_use_genai 2250 450 5
 turska_kawa_2025_religiosity_conspiracy		no	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/runs/hr5/raw/zenodo_17234245__Religiosity and Conspiracy Beliefs Patterns of Relat
 vila_lopez_2023_brand_attachment		no	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/runs/hr5/raw/zenodo_10254868__base de datos general.sav does not exist!
 wallace_2026_mindsets	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/dqw9f-osfstorage-archive/Studies In Main Text/Study 2 Data and Code/Study 2 Data no ID.sav does not exi
 wang_2026_pmpu_diary		no	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/runs/hr5/raw/zenodo_20826719__data.sav does not exist!
+xu_2026_influencer_motivation	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	xu_2026_community_immersion 2232 186 3
 xue_2024_covid_study	0	yes	the raw source file was not on disk when the harvest ran	No COVID data found. Place CSV(s) in covid/Data/ or Full-dataset and coding.xlsx in covid/.
+yan_2025_supervisor_support_voice	0	yes	the .sav carries no value labels; cov_org is an organisation number	total responses 6877
