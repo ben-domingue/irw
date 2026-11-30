@@ -825,6 +825,24 @@ same as the license/dictionary checks. It's a heuristic (only catches
 datasets mentioned with a recognizable ID in `BATCH_LOG.md`'s prose) —
 treat a 0-match result as "no repeats caught," not "no repeats exist."
 
+### `seen_set.py` (#3742)
+The set of deposits and papers the tracked ledgers already hold, for a scouting
+script to check a candidate against: `data/rankings/candidates.csv` and
+`data/conjoint/candidates.csv` (column `doi`), and `metadata/conj_biblio.csv`
+(`DOI__for_paper_`, `DOI__for_data_`, `URL__for_data_`; an OSF deposit often shows
+up only as the data URL). DOIs are lowercased and unwrapped from `doi.org` and
+`doi:`, and a `10.17605/osf.io/<node>` DOI, an `osf.io/<node>` URL and a bare node id
+are all `osf:<node>`. Empty and `NA` cells are ignored, and a ledger missing one of
+its columns raises.
+```python
+sys.path.insert(0, "<repo>/automated_finding")
+import seen_set
+seen = seen_set.seen_set("<repo>")      # or rankings=, conjoint=, biblio= paths
+seen_set.is_seen(seen, "https://doi.org/10.17605/OSF.IO/AB3CD")
+```
+`python seen_set.py [REPO_ROOT]` prints the rows read and keys per ledger. The test is
+`tests/test_seen_set.py`.
+
 ## Tests
 
 CI runs `automated_finding/tests` under unittest discovery
