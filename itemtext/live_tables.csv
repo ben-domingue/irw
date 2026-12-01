@@ -1,4 +1,4 @@
-# item-text tables in the Redivis shards as of 2026-11-29
+# item-text tables in the Redivis shards as of 2026-12-01
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
 table,shard,status
@@ -1761,6 +1761,8 @@ nomt_hooper_2024_study2,irw_text_2,published
 nordhoff_2021_motive,irw_text_3,published
 nordhoff_2021_safety,irw_text_2,published
 nordhoff_2021_trust,irw_text_2,published
+nugroho_2026_microplastic_content,irw_text_4,published
+nugroho_2026_sustainable_consumption,irw_text_4,published
 number_pattern_game,irw_text_2,published
 nurmalita_2026_financial_literacy,irw_text_4,published
 nurmalita_2026_financial_stability,irw_text_4,published
@@ -2084,6 +2086,10 @@ sakal_2026_ai_resistance,irw_text_3,published
 saleem_2021_gad7,irw_text_4,published
 salleh_2023_aim_iam_fim,irw_text_2,published
 sapa_personality,irw_text,published
+saragih_2026_corporate_image,irw_text_4,published
+saragih_2026_corporate_reputation,irw_text_4,published
+saragih_2026_csr,irw_text_4,published
+saragih_2026_tech_innovation,irw_text_4,published
 sariyska_2019_food_frequency,irw_text_3,published
 sas_deters_2022,irw_text,published
 schafer_2016_music_effects,irw_text_2,published
@@ -2596,6 +2602,10 @@ tothe_2021_study_motivation,irw_text_4,published
 tothe_2021_study_satisfaction,irw_text_4,published
 tran_2023_gad7,irw_text_2,published
 tran_2023_phq9,irw_text_2,published
+tran_2026_bl_context,irw_text_4,published
+tran_2026_bl_input,irw_text_4,published
+tran_2026_bl_process,irw_text_4,published
+tran_2026_bl_product,irw_text_4,published
 trivia_fastrich_2017,irw_text_2,published
 trusz_2022_iieq_parent,irw_text_3,published
 trusz_2022_iieq_self,irw_text_3,published
