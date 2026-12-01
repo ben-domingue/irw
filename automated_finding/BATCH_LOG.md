@@ -28622,3 +28622,68 @@ Staged: 39 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 39 tags
 rows (anon, kilavlevin, zhu). Item text for maier, dewi and demo is with the item text lane (#3799), which writes their
 provenance rows. **Uploaded 2026-11-29** by Claude (Ben: "yes"): 39/39 to the item_response_warehouse_11 draft
 (430 -> 469), row-count verified by `red_up`. Ben publishes.
+
+## 2026-11-30 — repos sweep (mode 3): 15 new topics x 9 languages, 51 tables, 127,029 responses from 13 deposits; 10 item text tables
+
+Ben, in-session: "Fire an automated search", then "go ahead and build tables/dictionary/tags/itemtext/etc for those that
+pass triage". Reserved-source guard: `selftest` ok, all 17 good-row URLs/DOIs `check-stdin` clear. Worktree
+`~/irw-wt/sweep-1130`, branch `ben-domingue/repos-sweep-2026-11-30`.
+
+**Terms** (135; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously logged;
+Japanese "patient safety culture" logged as 医療安全文化 since 患者安全文化 is also the Chinese term): self-directed
+learning, employer branding, green human resource management, organizational agility, school climate, classroom
+management, computational thinking, artificial intelligence acceptance, caregiver burden, patient safety culture,
+knowledge hiding, employee wellbeing, sustainable consumption, corporate social responsibility, blended learning. Every
+source answered (no outage). **1,219 candidates**; after the seen ledger, **652 triaged** in one run with `--retriage`:
+345 no_usable_file, 181 human_assistance, 26 download_failed, 25 below_min_n, 23 pii_suspected, 21 not_item_response,
+17 good, 13 license_restricted, 1 error. Step 2b: 95 recoverable_format, 39 human_review (archived to
+`human_review/human_review_zenodo_2026-11-30.csv`), 29 worth_retrying, 9 not_item_response, 9 aggregate_continuous; 0
+conjoints; refined flags recorded in `repo_triage_seen_keys.csv`.
+
+Leads: `leads/repos_leads_2026-11-30.csv`, 173 rows -- 13 shipped, 3 rejected_content, 1 skipped_pii, 156 unworked
+(the 133 recoverable/worth_retrying/aggregate rows and 23 pii_suspected rows; only the 17 good rows were worked).
+
+**Shipped** (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors / 0
+warnings; every script balances its source columns and pins its whole-row duplicate count over items + covariates):
+kuo_2025_ai x5 (Mendeley; stem sheet and coded sheet asserted equal), moraes_2026_genai x7 (Portuguese code prefixes),
+harlianto_2025 x5 (ICM/ICD unnamed, keep codes), nugroho_2026 x2 (split fixed by the workbook's own X1/Y sums),
+ikram_2025 x6, ganesh_2023_presor (nine-point PRESOR), rebolledo_2026 x3 (OSF codebook), saragih_2026 x4, alkandi_2024
+x4 (blocks from the article's ESM 1 questionnaire, doi:10.1007/s43621-025-01182-0), tran_2026_bl x4 (CIPP standards,
+Codebook sheet), huang_2022_bl x8 (code-named: neither record nor file names the blocks), putra_2022_computational_thinking
+(22 tasks 0/1, children), temple_2019_cfc14 (Dataverse format=original .sav; items as deposited, no reversal).
+Generator-built scripts share one self-contained template.
+
+**Duplicate-row screen:** ganesh_2023: _index 255/256 are the same varied 16-item row with the same demographics, one
+after the other -- repeat submission, second dropped. harlianto_2025: 31 of 250 rows give one value per block on every
+block, 27 of them in file rows 128-178, 18 whole-row duplicates among them -- shipped as deposited, the dictionary Notes
+state the straightlining (rasyidin precedent, 2026-11-28). Kept with the count pinned: straightliners or near-straight
+rows (moraes 3, rebolledo 24, alkandi 3, tran 1); putra 14 are identical 0/1 score patterns, expected.
+
+**Rejected:** figshare 28454885 (MSCEIT student survey: 15 items, mean inter-item r 0.00); Mendeley tz26kwv64c (green
+marketing, N = 600: within-block r a uniform ~0.5 in all 11 blocks while subscales of one construct correlate 0.17 and
+other antecedent blocks ~0.00; excluded on the coin flip); Mendeley 6vv8fxcyzk (three summary columns, not item
+response). **Skipped (names):** Dataverse DVN/BWSAUN (`姓名` column of students' full names on the survey sheets).
+Dropped columns under the geographic rule: nugroho Domisili (Surabaya district), saragih Domisili (city).
+
+**Item text:** 10 tables shipped by `itemtext_verification/make_itemtext_repos_2026-11-30.py` after the response tables
+were final: tran_2026_bl x4 (English from the Codebook sheet, tied by column name; anchors from its note),
+nugroho_2026 x2 and saragih_2026 x4 (Indonesian stems as headers, English is IRW's translation; no anchors in the
+deposits). All `data_labels` + `study_materials`, NOT_NEEDED rows in `itemtext/mapping_verification.csv`; gates
+(`normalize_nulls.R`, `validate_items.R --resp-csv`, `audit_batch.R --resp-dir`, `irw-validate`) all PASS, no
+anomalies. Rights: stems searched verbatim, no hits; new register rows TRAN-2026-BL, NUGROHO-2026-MICRO,
+SARAGIH-2026-XYZ (ship). **Held:** rebolledo_2026 (CSR items are Maignan 2001; MAIGNAN-2001-CSR, hold), alkandi_2024
+(CSR block is Turker 2009, battery adapts published scales; TURKER-2009-CSR, hold), ganesh_2023 (PRESOR; PRESOR, hold).
+**Not built:** kuo_2025 (headers are the depositor's English with item 1-2 left in Chinese and each part's first
+item fused with its instructions). Every other table's provenance row says where its text is. Owed: itemtext_issues.qmd
+entries for nugroho_2026 x2 and saragih_2026 x4 (IRW translation; public_note in each provenance row).
+
+**Covariate labels:** temple_2019_cfc14 reads a .sav with value labels; harvested (`--commit HEAD`); `build.py` keeps
+live tables only, so the labels are built after publication (TODO).
+
+Staged: 51 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 51 tags/tags_auto.csv rows, 51
+itemtext_provenance rows, 10 mapping_verification rows, 6 register rows, 135 search_terms_log rows. Response tables in
+`automated_finding/irw_output/` (51), item text in `automated_finding/itemtext_output/` (10), both in the worktree.
+
+**Uploaded 2026-11-30** by Claude (Ben's go-ahead in-session): 51 response tables to the item_response_warehouse_11
+draft (475 -> 526 tables), 51/51 row-count verified by `red_up`; then 10 item text tables to the irw_text_4 draft (300 ->
+310), 10/10 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
