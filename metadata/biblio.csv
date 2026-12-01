@@ -610,6 +610,16 @@ ahmad_2020_pharmacy_satisfaction,NA,10.5061/dryad.q573n5th1,"Ahmad, N., Ismail, 
   copyright = {Creative Commons Zero v1.0 Universal}
 }
 ",
+ahmad_2026_ai_recommendation_quality,NA,10.5281/zenodo.23324852,"Ahmad, Iftikhar (2026). Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.23324852",https://zenodo.org/records/23324852,CC BY 4.0,CC BY 4.0,NA,"Ai recommendation quality, 6 items, resp 1-5 observed. 400 consumers; AI recommendation quality, carbon literacy, green trust and carbon-neutral purchase intention.","@misc{https://doi.org/10.5281/zenodo.23324852,
+  doi = {10.5281/ZENODO.23324852},
+  url = {https://zenodo.org/doi/10.5281/zenodo.23324852},
+  author = {Ahmad, Iftikhar},
+  title = {Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 ahmad_2026_ai_reliance,NA,10.6084/m9.figshare.35106577.v1,"Ahmad M (2026). Trust, Verification Practices and Security Knowledge When Using AI-Generated Code Among Computing Students and Early-Career Developers [Data set]. figshare. https://doi.org/10.6084/m9.figshare.35106577.v1",https://doi.org/10.6084/m9.figshare.35106577.v1,CC BY 4.0,CC BY 4.0,NA,"AI use and reliance, 5 items, 1-5 (agreement). 342 computing students and early-career developers in Nigeria, Ghana and Niger (AI-generated code).","@misc{https://doi.org/10.6084/m9.figshare.35106577.v1,
   doi = {10.6084/M9.FIGSHARE.35106577.V1},
   url = {https://figshare.com/articles/dataset/Trust_Verification_Practices_and_Security_Knowledge_When_Using_AI-Generated_Code_Among_Computing_Students_and_Earl-Career_Developers/35106577/1},
@@ -617,6 +627,46 @@ ahmad_2026_ai_reliance,NA,10.6084/m9.figshare.35106577.v1,"Ahmad M (2026). Trust
   keywords = {Artificial intelligence not elsewhere classified, Knowledge representation and reasoning},
   title = {Trust, Verification Practices and Security Knowledge When Using AI-Generated Code Among Computing Students and Earl-Career Developers},
   publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+ahmad_2026_carbon_literacy,NA,10.5281/zenodo.23324852,"Ahmad, Iftikhar (2026). Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.23324852",https://zenodo.org/records/23324852,CC BY 4.0,CC BY 4.0,NA,"Carbon literacy, 5 items, resp 1-5 observed. 400 consumers; AI recommendation quality, carbon literacy, green trust and carbon-neutral purchase intention.","@misc{https://doi.org/10.5281/zenodo.23324852,
+  doi = {10.5281/ZENODO.23324852},
+  url = {https://zenodo.org/doi/10.5281/zenodo.23324852},
+  author = {Ahmad, Iftikhar},
+  title = {Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+ahmad_2026_carbon_neutral_purchase_int,NA,10.5281/zenodo.23324852,"Ahmad, Iftikhar (2026). Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.23324852",https://zenodo.org/records/23324852,CC BY 4.0,CC BY 4.0,NA,"Carbon neutral purchase int, 5 items, resp 1-5 observed. 400 consumers; AI recommendation quality, carbon literacy, green trust and carbon-neutral purchase intention.","@misc{https://doi.org/10.5281/zenodo.23324852,
+  doi = {10.5281/ZENODO.23324852},
+  url = {https://zenodo.org/doi/10.5281/zenodo.23324852},
+  author = {Ahmad, Iftikhar},
+  title = {Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+ahmad_2026_ec,NA,10.5281/zenodo.23324852,"Ahmad, Iftikhar (2026). Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.23324852",https://zenodo.org/records/23324852,CC BY 4.0,CC BY 4.0,NA,"Ec, 5 items, resp 1-5 observed. 400 consumers; AI recommendation quality, carbon literacy, green trust and carbon-neutral purchase intention.","@misc{https://doi.org/10.5281/zenodo.23324852,
+  doi = {10.5281/ZENODO.23324852},
+  url = {https://zenodo.org/doi/10.5281/zenodo.23324852},
+  author = {Ahmad, Iftikhar},
+  title = {Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+ahmad_2026_green_trust,NA,10.5281/zenodo.23324852,"Ahmad, Iftikhar (2026). Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.23324852",https://zenodo.org/records/23324852,CC BY 4.0,CC BY 4.0,NA,"Green trust, 5 items, resp 1-5 observed. 400 consumers; AI recommendation quality, carbon literacy, green trust and carbon-neutral purchase intention.","@misc{https://doi.org/10.5281/zenodo.23324852,
+  doi = {10.5281/ZENODO.23324852},
+  url = {https://zenodo.org/doi/10.5281/zenodo.23324852},
+  author = {Ahmad, Iftikhar},
+  title = {Can Cognitive AI Drive Carbon-Neutral Consumption? The Roles of AI Recommendation Quality, Carbon Literacy, Green Trust, and Sustainable Purchase Intention},
+  publisher = {Zenodo},
   year = {2026},
   copyright = {Creative Commons Attribution 4.0 International}
 }
@@ -817,6 +867,16 @@ ajaykumar_2023_experience,10.1371/journal.pone.0294786,NA,"Ajaykumar, G., et al.
 ",
 ajaykumar_2023_nasa_tlx,10.1371/journal.pone.0294786,NA,"Ajaykumar, G., et al. (2023). Curricula for teaching end-users to kinesthetically program collaborative robots. PLOS ONE.",https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0294786,CC BY 4.0,CC BY 4.0,NA,"NASA Task Load Index (NASA-TLX), robot-programming curricula study, 6 items, 1-5, N=27"," @article{Ajaykumar_2023, title={Curricula for teaching end-users to kinesthetically program collaborative robots}, volume={18}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0294786}, DOI={10.1371/journal.pone.0294786}, number={12}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Ajaykumar, Gopika and Hager, Gregory D. and Huang, Chien-Ming}, editor={Adebisi, John}, year={2023}, month=Dec, pages={e0294786} }
 ",
+aji_2020_government_support,NA,10.17632/mdr8pt4rx9.1,Hendy Mustiko Aji (2020). COVID-19 AND E-WALLET USAGE INTENTION: A MULTIGRUP ANALYSIS BETWEEN INDONESIA AND MALAYSIA [Dataset]. Mendeley Data. https://doi.org/10.17632/mdr8pt4rx9.1,https://data.mendeley.com/datasets/mdr8pt4rx9,CC BY 4.0,CC BY 4.0,NA,"Government support, 4 items, resp 1-5 observed. 466 e-wallet users in Indonesia (259) and Malaysia (207) during COVID-19. Covariates: cov_country.","@misc{https://doi.org/10.17632/mdr8pt4rx9.1,
+  doi = {10.17632/MDR8PT4RX9.1},
+  url = {https://data.mendeley.com/datasets/mdr8pt4rx9/1},
+  author = {Aji, Hendy Mustiko},
+  keywords = {Marketing, FOS: Economics and business},
+  title = {COVID-19 AND E-WALLET USAGE INTENTION: A MULTIGRUP ANALYSIS BETWEEN INDONESIA AND MALAYSIA},
+  publisher = {Mendeley},
+  year = {2020}
+}
+",
 aji_2020_halal_brand_loyalty,NA,10.17632/f77pbdkmn6,"Hendy Mustiko Aji (2020). Impact of brand self-expressive value on halal brand personality, brand tribalism and brand loyalty: Case of Islamic hospitals  [Data set]. Mendeley Data. https://doi.org/10.17632/f77pbdkmn6",https://data.mendeley.com/datasets/f77pbdkmn6,CC BY 4.0,CC BY 4.0,NA,"Brand loyalty, 4 items, resp 1-5 observed. 214 Muslim visitors to Islamic hospitals in Yogyakarta; halal brand personality.","@misc{https://doi.org/10.17632/f77pbdkmn6,
   doi = {10.17632/F77PBDKMN6},
   url = {https://data.mendeley.com/datasets/f77pbdkmn6},
@@ -883,6 +943,36 @@ aji_2020_halal_sophistication,NA,10.17632/f77pbdkmn6,"Hendy Mustiko Aji (2020). 
   author = {Aji, Hendy Mustiko},
   keywords = {Brand Personality, Marketing Management},
   title = {Impact of brand self-expressive value on halal brand personality, brand tribalism and brand loyalty: Case of Islamic hospitals},
+  publisher = {Mendeley},
+  year = {2020}
+}
+",
+aji_2020_intention,NA,10.17632/mdr8pt4rx9.1,Hendy Mustiko Aji (2020). COVID-19 AND E-WALLET USAGE INTENTION: A MULTIGRUP ANALYSIS BETWEEN INDONESIA AND MALAYSIA [Dataset]. Mendeley Data. https://doi.org/10.17632/mdr8pt4rx9.1,https://data.mendeley.com/datasets/mdr8pt4rx9,CC BY 4.0,CC BY 4.0,NA,"Intention, 3 items, resp 1-5 observed. 466 e-wallet users in Indonesia (259) and Malaysia (207) during COVID-19. Covariates: cov_country.","@misc{https://doi.org/10.17632/mdr8pt4rx9.1,
+  doi = {10.17632/MDR8PT4RX9.1},
+  url = {https://data.mendeley.com/datasets/mdr8pt4rx9/1},
+  author = {Aji, Hendy Mustiko},
+  keywords = {Marketing, FOS: Economics and business},
+  title = {COVID-19 AND E-WALLET USAGE INTENTION: A MULTIGRUP ANALYSIS BETWEEN INDONESIA AND MALAYSIA},
+  publisher = {Mendeley},
+  year = {2020}
+}
+",
+aji_2020_perceived_risk,NA,10.17632/mdr8pt4rx9.1,Hendy Mustiko Aji (2020). COVID-19 AND E-WALLET USAGE INTENTION: A MULTIGRUP ANALYSIS BETWEEN INDONESIA AND MALAYSIA [Dataset]. Mendeley Data. https://doi.org/10.17632/mdr8pt4rx9.1,https://data.mendeley.com/datasets/mdr8pt4rx9,CC BY 4.0,CC BY 4.0,NA,"Perceived risk, 4 items, resp 1-5 observed. 466 e-wallet users in Indonesia (259) and Malaysia (207) during COVID-19. Covariates: cov_country.","@misc{https://doi.org/10.17632/mdr8pt4rx9.1,
+  doi = {10.17632/MDR8PT4RX9.1},
+  url = {https://data.mendeley.com/datasets/mdr8pt4rx9/1},
+  author = {Aji, Hendy Mustiko},
+  keywords = {Marketing, FOS: Economics and business},
+  title = {COVID-19 AND E-WALLET USAGE INTENTION: A MULTIGRUP ANALYSIS BETWEEN INDONESIA AND MALAYSIA},
+  publisher = {Mendeley},
+  year = {2020}
+}
+",
+aji_2020_perceived_usefulness,NA,10.17632/mdr8pt4rx9.1,Hendy Mustiko Aji (2020). COVID-19 AND E-WALLET USAGE INTENTION: A MULTIGRUP ANALYSIS BETWEEN INDONESIA AND MALAYSIA [Dataset]. Mendeley Data. https://doi.org/10.17632/mdr8pt4rx9.1,https://data.mendeley.com/datasets/mdr8pt4rx9,CC BY 4.0,CC BY 4.0,NA,"Perceived usefulness, 5 items, resp 1-5 observed. 466 e-wallet users in Indonesia (259) and Malaysia (207) during COVID-19. Covariates: cov_country.","@misc{https://doi.org/10.17632/mdr8pt4rx9.1,
+  doi = {10.17632/MDR8PT4RX9.1},
+  url = {https://data.mendeley.com/datasets/mdr8pt4rx9/1},
+  author = {Aji, Hendy Mustiko},
+  keywords = {Marketing, FOS: Economics and business},
+  title = {COVID-19 AND E-WALLET USAGE INTENTION: A MULTIGRUP ANALYSIS BETWEEN INDONESIA AND MALAYSIA},
   publisher = {Mendeley},
   year = {2020}
 }
@@ -1561,6 +1651,14 @@ aljabry_2026_pss4,10.1371/journal.pone.0360433,NA,"Al Jabry LK, Shawwa A, Sarhan
 ",
 aljabry_2026_yfas,10.1371/journal.pone.0360433,NA,"Al Jabry LK, Shawwa A, Sarhan Y, Issa R, Abweh O, Qashqeesh H, et al. (2026) Association between habitual MSG consumption and compulsive eating behaviors in university students: A cross-sectional study. PLoS ONE 21(11): e0360433. https://doi.org/10.1371/journal.pone.0360433",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0360433.s002,CC BY 4.0,CC BY 4.0,NA,"Abbreviated Yale Food Addiction Scale 2.0 adaptation: 11 symptom items, 0 never to 4 four or more times a week, plus 2 yes/no clinical-significance items (distress, impairment). 553 Palestinian university students. Covariates: age, gender, study year, height, weight, prior eating-disorder diagnosis."," @article{Al_Jabry_2026, title={Association between habitual MSG consumption and compulsive eating behaviors in university students: A cross-sectional study}, volume={21}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0360433}, DOI={10.1371/journal.pone.0360433}, number={11}, journal={PLOS One}, publisher={Public Library of Science (PLoS)}, author={Al Jabry, Lina K. and Shawwa, Abdallah and Sarhan, Yomna and Issa, Rola and Abweh, Omar and Qashqeesh, Haneen and Alagha, Hazem}, editor={Yang, Junzheng}, year={2026}, month=Nov, pages={e0360433} }
 ",
+alkandi_2024_business_performance,10.1007/s43621-025-01182-0,10.17632/rx2jyc7ytr,"Alkandi, I. (2024). Nexus Between Environmental Practices and Business Performance: The Mediating Role of Corporate Social Responsibility in Emerging Economy [Data set]. Mendeley Data. https://doi.org/10.17632/rx2jyc7ytr",https://data.mendeley.com/datasets/rx2jyc7ytr,CC BY 4.0,CC BY 4.0,NA,"Business performance (environmental, operational, marketing), 13 items, resp 1-5 observed. 266 managers in Saudi firms, one per firm."," @article{Alkandi_2025, title={Nexus between green practices, green marketing, and business performance: the mediating role of corporate social responsibility in emerging economy}, volume={6}, ISSN={2662-9984}, url={http://dx.doi.org/10.1007/s43621-025-01182-0}, DOI={10.1007/s43621-025-01182-0}, number={1}, journal={Discover Sustainability}, publisher={Springer Science and Business Media LLC}, author={Alkandi, Ibrahim}, year={2025}, month=Apr }
+",
+alkandi_2024_csr,10.1007/s43621-025-01182-0,10.17632/rx2jyc7ytr,"Alkandi, I. (2024). Nexus Between Environmental Practices and Business Performance: The Mediating Role of Corporate Social Responsibility in Emerging Economy [Data set]. Mendeley Data. https://doi.org/10.17632/rx2jyc7ytr",https://data.mendeley.com/datasets/rx2jyc7ytr,CC BY 4.0,CC BY 4.0,NA,"Corporate social responsibility, 4 items, resp 1-5 observed. 266 managers in Saudi firms, one per firm."," @article{Alkandi_2025, title={Nexus between green practices, green marketing, and business performance: the mediating role of corporate social responsibility in emerging economy}, volume={6}, ISSN={2662-9984}, url={http://dx.doi.org/10.1007/s43621-025-01182-0}, DOI={10.1007/s43621-025-01182-0}, number={1}, journal={Discover Sustainability}, publisher={Springer Science and Business Media LLC}, author={Alkandi, Ibrahim}, year={2025}, month=Apr }
+",
+alkandi_2024_green_marketing,10.1007/s43621-025-01182-0,10.17632/rx2jyc7ytr,"Alkandi, I. (2024). Nexus Between Environmental Practices and Business Performance: The Mediating Role of Corporate Social Responsibility in Emerging Economy [Data set]. Mendeley Data. https://doi.org/10.17632/rx2jyc7ytr",https://data.mendeley.com/datasets/rx2jyc7ytr,CC BY 4.0,CC BY 4.0,NA,"Green marketing, 4 items, resp 1-5 observed. 266 managers in Saudi firms, one per firm."," @article{Alkandi_2025, title={Nexus between green practices, green marketing, and business performance: the mediating role of corporate social responsibility in emerging economy}, volume={6}, ISSN={2662-9984}, url={http://dx.doi.org/10.1007/s43621-025-01182-0}, DOI={10.1007/s43621-025-01182-0}, number={1}, journal={Discover Sustainability}, publisher={Springer Science and Business Media LLC}, author={Alkandi, Ibrahim}, year={2025}, month=Apr }
+",
+alkandi_2024_green_practices,10.1007/s43621-025-01182-0,10.17632/rx2jyc7ytr,"Alkandi, I. (2024). Nexus Between Environmental Practices and Business Performance: The Mediating Role of Corporate Social Responsibility in Emerging Economy [Data set]. Mendeley Data. https://doi.org/10.17632/rx2jyc7ytr",https://data.mendeley.com/datasets/rx2jyc7ytr,CC BY 4.0,CC BY 4.0,NA,"Green practices, 5 items, resp 1-5 observed. 266 managers in Saudi firms, one per firm."," @article{Alkandi_2025, title={Nexus between green practices, green marketing, and business performance: the mediating role of corporate social responsibility in emerging economy}, volume={6}, ISSN={2662-9984}, url={http://dx.doi.org/10.1007/s43621-025-01182-0}, DOI={10.1007/s43621-025-01182-0}, number={1}, journal={Discover Sustainability}, publisher={Springer Science and Business Media LLC}, author={Alkandi, Ibrahim}, year={2025}, month=Apr }
+",
 alkhaldi_2023_whoqol_autism,NA,10.5281/zenodo.7852343,"Alkhaldi, S. (2023). Data set Quality of Life Autism [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7852343",https://zenodo.org/records/7852343,CC BY 4.0,CC BY 4.0,NA,"WHOQOL-BREF quality of life, 26 items on a 1-5 scale, respondents in an autism quality-of-life study; itemcov_domain carries the WHOQOL domain. 5,220 responses from 201 respondents on 26 items.","@misc{https://doi.org/10.5281/zenodo.7852343,
   doi = {10.5281/ZENODO.7852343},
   url = {https://zenodo.org/record/7852343},
@@ -2014,6 +2112,46 @@ alwahaibi_2023_organ_donation_knowledge,10.3389/fpubh.2023.1115531,NA,"Alwahaibi
 ",
 alzahrani_2026_arabic_ld,10.3758/s13428-026-03115-9,NA,"Alzahrani, A., Alshumrani, H., Aljuaythin, W., Mahfouz, I., Alsuwaiyan, L., Aljadaan, N., Alghazo, S., Tiaiba, I., & Alanzi, Z. (2026). The Arabic Lexicon Project: Lexical decision data for 10,000 Modern Standard Arabic words. Behavior Research Methods, 58(8). https://doi.org/10.3758/s13428-026-03115-9",https://osf.io/py36e/,CC BY-NC-SA 4.0,CC BY-NC-SA 4.0,NA,"Arabic Lexicon Project: online visual lexical decision on 10,000 Modern Standard Arabic words and 10,000 nonwords, trial level. 647 participants (604 native speakers, 43 learners) took one or more 100-item quizzes; 731,307 trials with accuracy, response time and timestamp."," @article{Alzahrani_2026, title={The Arabic Lexicon Project: Lexical decision data for 10,000 Modern Standard Arabic words}, volume={58}, ISSN={1554-3528}, url={http://dx.doi.org/10.3758/s13428-026-03115-9}, DOI={10.3758/s13428-026-03115-9}, number={8}, journal={Behavior Research Methods}, publisher={Springer Science and Business Media LLC}, author={Alzahrani, Alaa and Alshumrani, Hassan and Aljuaythin, Wafa and Mahfouz, Iman and Alsuwaiyan, Laila and Aljadaan, Noura and Alghazo, Sharif and Tiaiba, Imane and Alanzi, Zaha}, year={2026}, month=July }
 ",
+amanah_2026_brand_trust,NA,10.17632/9c5rnrds69.1,Dita Amanah; B Lena Nuryanti Sastradinata; Aidil  Putra; Eriana Astuty; Dedy Ansari Harahap (2026). Brand Trust as a Mediator on Online Purchase Behavior for Halal Cosmetics [Dataset]. Mendeley Data. https://doi.org/10.17632/9c5rnrds69.1,https://data.mendeley.com/datasets/9c5rnrds69,CC BY 4.0,CC BY 4.0,NA,"Brand trust, 9 items, resp 1-7 observed. 157 Indonesian halal-cosmetics consumers; social media marketing, influencer credibility, brand trust.","@misc{https://doi.org/10.17632/9c5rnrds69.1,
+  doi = {10.17632/9C5RNRDS69.1},
+  url = {https://data.mendeley.com/datasets/9c5rnrds69/1},
+  author = {Amanah, Dita and Sastradinata, B Lena Nuryanti and Putra, Aidil  and Astuty, Eriana and Harahap, Dedy Ansari},
+  keywords = {Digital Marketing},
+  title = {Brand Trust as a Mediator on Online Purchase Behavior for Halal Cosmetics},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+amanah_2026_influencer_credibility,NA,10.17632/9c5rnrds69.1,Dita Amanah; B Lena Nuryanti Sastradinata; Aidil  Putra; Eriana Astuty; Dedy Ansari Harahap (2026). Brand Trust as a Mediator on Online Purchase Behavior for Halal Cosmetics [Dataset]. Mendeley Data. https://doi.org/10.17632/9c5rnrds69.1,https://data.mendeley.com/datasets/9c5rnrds69,CC BY 4.0,CC BY 4.0,NA,"Influencer credibility, 8 items, resp 2-7 observed. 157 Indonesian halal-cosmetics consumers; social media marketing, influencer credibility, brand trust.","@misc{https://doi.org/10.17632/9c5rnrds69.1,
+  doi = {10.17632/9C5RNRDS69.1},
+  url = {https://data.mendeley.com/datasets/9c5rnrds69/1},
+  author = {Amanah, Dita and Sastradinata, B Lena Nuryanti and Putra, Aidil  and Astuty, Eriana and Harahap, Dedy Ansari},
+  keywords = {Digital Marketing},
+  title = {Brand Trust as a Mediator on Online Purchase Behavior for Halal Cosmetics},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+amanah_2026_online_purchase_behavior,NA,10.17632/9c5rnrds69.1,Dita Amanah; B Lena Nuryanti Sastradinata; Aidil  Putra; Eriana Astuty; Dedy Ansari Harahap (2026). Brand Trust as a Mediator on Online Purchase Behavior for Halal Cosmetics [Dataset]. Mendeley Data. https://doi.org/10.17632/9c5rnrds69.1,https://data.mendeley.com/datasets/9c5rnrds69,CC BY 4.0,CC BY 4.0,NA,"Online purchase behavior, 8 items, resp 2-7 observed. 157 Indonesian halal-cosmetics consumers; social media marketing, influencer credibility, brand trust.","@misc{https://doi.org/10.17632/9c5rnrds69.1,
+  doi = {10.17632/9C5RNRDS69.1},
+  url = {https://data.mendeley.com/datasets/9c5rnrds69/1},
+  author = {Amanah, Dita and Sastradinata, B Lena Nuryanti and Putra, Aidil  and Astuty, Eriana and Harahap, Dedy Ansari},
+  keywords = {Digital Marketing},
+  title = {Brand Trust as a Mediator on Online Purchase Behavior for Halal Cosmetics},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+amanah_2026_social_media_marketing,NA,10.17632/9c5rnrds69.1,Dita Amanah; B Lena Nuryanti Sastradinata; Aidil  Putra; Eriana Astuty; Dedy Ansari Harahap (2026). Brand Trust as a Mediator on Online Purchase Behavior for Halal Cosmetics [Dataset]. Mendeley Data. https://doi.org/10.17632/9c5rnrds69.1,https://data.mendeley.com/datasets/9c5rnrds69,CC BY 4.0,CC BY 4.0,NA,"Social media marketing, 8 items, resp 2-7 observed. 157 Indonesian halal-cosmetics consumers; social media marketing, influencer credibility, brand trust.","@misc{https://doi.org/10.17632/9c5rnrds69.1,
+  doi = {10.17632/9C5RNRDS69.1},
+  url = {https://data.mendeley.com/datasets/9c5rnrds69/1},
+  author = {Amanah, Dita and Sastradinata, B Lena Nuryanti and Putra, Aidil  and Astuty, Eriana and Harahap, Dedy Ansari},
+  keywords = {Digital Marketing},
+  title = {Brand Trust as a Mediator on Online Purchase Behavior for Halal Cosmetics},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
 amarilla_2020_barthel,10.7717/peerj.9215,NA,"Amarilla-Donoso FJ, et al (2020). Quality of life after hip fracture: a 12-month prospective study. PeerJ.",https://europepmc.org/article/PMC/PMC7304420,CC BY 4.0,CC BY 4.0,NA,"10-item Barthel Index of ADL, hip fracture patients followed baseline/1-month/6-month/1-year (wave column), Spain (n=224)"," @article{Amarilla_Donoso_2020, title={Quality of life after hip fracture: a 12-month prospective study}, volume={8}, ISSN={2167-8359}, url={http://dx.doi.org/10.7717/peerj.9215}, DOI={10.7717/peerj.9215}, journal={PeerJ}, publisher={PeerJ}, author={Amarilla-Donoso, Francisco Javier and Roncero-Martin, Raul and Lavado-Garcia, Jesus Maria and Toribio-Felipe, Rosaura and Moran-Garcia, Jose Maria and Lopez-Espuela, Fidel}, year={2020}, month=June, pages={e9215} }
 ",
 amarilla_2020_eq5d,10.7717/peerj.9215,NA,"Amarilla-Donoso FJ, et al (2020). Quality of life after hip fracture: a 12-month prospective study. PeerJ.",https://europepmc.org/article/PMC/PMC7304420,CC BY 4.0,CC BY 4.0,NA,"5-item EQ-5D health status questionnaire, hip fracture patients followed baseline/1-month/6-month/1-year (wave column), Spain (n=224)"," @article{Amarilla_Donoso_2020, title={Quality of life after hip fracture: a 12-month prospective study}, volume={8}, ISSN={2167-8359}, url={http://dx.doi.org/10.7717/peerj.9215}, DOI={10.7717/peerj.9215}, journal={PeerJ}, publisher={PeerJ}, author={Amarilla-Donoso, Francisco Javier and Roncero-Martin, Raul and Lavado-Garcia, Jesus Maria and Toribio-Felipe, Rosaura and Moran-Garcia, Jose Maria and Lopez-Espuela, Fidel}, year={2020}, month=June, pages={e9215} }
@@ -2201,6 +2339,54 @@ anindya_2025_purchase_decision,NA,10.17632/cxwg3t62mz.1,Salwa Anindya; Robertus 
   title = {Dataset Support Storytelling Marketing for Sustainable Consumer Engagement: A PLS-SEM Study on Brand Trust and Purchase Decision in the Beauty Industry},
   publisher = {Mendeley Data},
   year = {2025}
+}
+",
+anita_2026_chatbot_guest_satisfaction,NA,10.5281/zenodo.21880507,"Anita, Tiurida Lily (2026). AI Chatbot Service Quality, Guest Trust, and Revisit Intention in Hotel Front Office Operations: The Mediating Role of Guest Satisfaction [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21880507",https://zenodo.org/records/21880507,CC BY 4.0,CC BY 4.0,NA,"Chatbot guest satisfaction, 4 items, resp 1-5 observed. 236 hotel guests; AI chatbot service quality at the front office.","@misc{https://doi.org/10.5281/zenodo.21880507,
+  doi = {10.5281/ZENODO.21880507},
+  url = {https://zenodo.org/doi/10.5281/zenodo.21880507},
+  author = {Anita, Tiurida Lily},
+  keywords = {AI chatbot, AI-enabled service system, hospitality information systems, guest trust, revisit intention},
+  language = {en},
+  title = {AI Chatbot Service Quality, Guest Trust, and Revisit Intention in Hotel Front Office Operations: The Mediating Role of Guest Satisfaction},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+anita_2026_chatbot_guest_trust,NA,10.5281/zenodo.21880507,"Anita, Tiurida Lily (2026). AI Chatbot Service Quality, Guest Trust, and Revisit Intention in Hotel Front Office Operations: The Mediating Role of Guest Satisfaction [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21880507",https://zenodo.org/records/21880507,CC BY 4.0,CC BY 4.0,NA,"Chatbot guest trust, 4 items, resp 1-5 observed. 236 hotel guests; AI chatbot service quality at the front office.","@misc{https://doi.org/10.5281/zenodo.21880507,
+  doi = {10.5281/ZENODO.21880507},
+  url = {https://zenodo.org/doi/10.5281/zenodo.21880507},
+  author = {Anita, Tiurida Lily},
+  keywords = {AI chatbot, AI-enabled service system, hospitality information systems, guest trust, revisit intention},
+  language = {en},
+  title = {AI Chatbot Service Quality, Guest Trust, and Revisit Intention in Hotel Front Office Operations: The Mediating Role of Guest Satisfaction},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+anita_2026_chatbot_revisit_intention,NA,10.5281/zenodo.21880507,"Anita, Tiurida Lily (2026). AI Chatbot Service Quality, Guest Trust, and Revisit Intention in Hotel Front Office Operations: The Mediating Role of Guest Satisfaction [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21880507",https://zenodo.org/records/21880507,CC BY 4.0,CC BY 4.0,NA,"Chatbot revisit intention, 4 items, resp 1-5 observed. 236 hotel guests; AI chatbot service quality at the front office.","@misc{https://doi.org/10.5281/zenodo.21880507,
+  doi = {10.5281/ZENODO.21880507},
+  url = {https://zenodo.org/doi/10.5281/zenodo.21880507},
+  author = {Anita, Tiurida Lily},
+  keywords = {AI chatbot, AI-enabled service system, hospitality information systems, guest trust, revisit intention},
+  language = {en},
+  title = {AI Chatbot Service Quality, Guest Trust, and Revisit Intention in Hotel Front Office Operations: The Mediating Role of Guest Satisfaction},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+anita_2026_chatbot_service_quality,NA,10.5281/zenodo.21880507,"Anita, Tiurida Lily (2026). AI Chatbot Service Quality, Guest Trust, and Revisit Intention in Hotel Front Office Operations: The Mediating Role of Guest Satisfaction [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21880507",https://zenodo.org/records/21880507,CC BY 4.0,CC BY 4.0,NA,"Chatbot service quality, 5 items, resp 1-5 observed. 236 hotel guests; AI chatbot service quality at the front office.","@misc{https://doi.org/10.5281/zenodo.21880507,
+  doi = {10.5281/ZENODO.21880507},
+  url = {https://zenodo.org/doi/10.5281/zenodo.21880507},
+  author = {Anita, Tiurida Lily},
+  keywords = {AI chatbot, AI-enabled service system, hospitality information systems, guest trust, revisit intention},
+  language = {en},
+  title = {AI Chatbot Service Quality, Guest Trust, and Revisit Intention in Hotel Front Office Operations: The Mediating Role of Guest Satisfaction},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
 anita_2026_loyalty,NA,10.5281/zenodo.18657290,"Anita TL, Putra A (2026). QR Code Payments as Phygital Marketing Touchpoints: Gendered Insights into Tourist Satisfaction, Loyalty, and Revisit Intention [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18657290",https://zenodo.org/records/18657290,CC BY 4.0,CC BY 4.0,NA,"Loyalty, 5 items, resp 1-5. 240 Indonesian tourists who paid by QR code.","@misc{https://doi.org/10.5281/zenodo.18657290,
@@ -3125,6 +3311,56 @@ artistic_preferences,NA,NA,Artistic Preferences Scale [dataset and codebook]. ht
   note = {Accessed via http://openpsychometrics.org/_rawdata/},
   year = {n.d.}
 }",
+arum_2025_behavioral_intention,NA,10.5281/zenodo.17622507,"Arum, Nur Febriana (2025). Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17622507",https://zenodo.org/records/17622507,CC BY 4.0,CC BY 4.0,NA,"Behavioral intention, 4 items, resp 1-5 observed. 100 Gen Z and millennial GoPay users in Bekasi, Indonesia; TAM survey.","@misc{https://doi.org/10.5281/zenodo.17622507,
+  doi = {10.5281/ZENODO.17622507},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17622507},
+  author = {Arum, Nur Febriana},
+  title = {Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+arum_2025_perceived_ease_of_use,NA,10.5281/zenodo.17622507,"Arum, Nur Febriana (2025). Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17622507",https://zenodo.org/records/17622507,CC BY 4.0,CC BY 4.0,NA,"Perceived ease of use, 4 items, resp 1-5 observed. 100 Gen Z and millennial GoPay users in Bekasi, Indonesia; TAM survey.","@misc{https://doi.org/10.5281/zenodo.17622507,
+  doi = {10.5281/ZENODO.17622507},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17622507},
+  author = {Arum, Nur Febriana},
+  title = {Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+arum_2025_perceived_usefulness,NA,10.5281/zenodo.17622507,"Arum, Nur Febriana (2025). Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17622507",https://zenodo.org/records/17622507,CC BY 4.0,CC BY 4.0,NA,"Perceived usefulness, 4 items, resp 1-5 observed. 100 Gen Z and millennial GoPay users in Bekasi, Indonesia; TAM survey.","@misc{https://doi.org/10.5281/zenodo.17622507,
+  doi = {10.5281/ZENODO.17622507},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17622507},
+  author = {Arum, Nur Febriana},
+  title = {Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+arum_2025_ps,NA,10.5281/zenodo.17622507,"Arum, Nur Febriana (2025). Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17622507",https://zenodo.org/records/17622507,CC BY 4.0,CC BY 4.0,NA,"Ps, 4 items, resp 1-5 observed. 100 Gen Z and millennial GoPay users in Bekasi, Indonesia; TAM survey.","@misc{https://doi.org/10.5281/zenodo.17622507,
+  doi = {10.5281/ZENODO.17622507},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17622507},
+  author = {Arum, Nur Febriana},
+  title = {Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+arum_2025_pt,NA,10.5281/zenodo.17622507,"Arum, Nur Febriana (2025). Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17622507",https://zenodo.org/records/17622507,CC BY 4.0,CC BY 4.0,NA,"Pt, 4 items, resp 1-5 observed. 100 Gen Z and millennial GoPay users in Bekasi, Indonesia; TAM survey.","@misc{https://doi.org/10.5281/zenodo.17622507,
+  doi = {10.5281/ZENODO.17622507},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17622507},
+  author = {Arum, Nur Febriana},
+  title = {Analisa Faktor Yang Mempengaruhi Minat Penggunaan E-wallet GoPay di Kalangan Gen Z dan Milenial Dengan Pendekatan Technology Acceptance Model (TAM) di Wilayah Kota Bekasi},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 arvanitis_2023_compulsion,NA,10.7910/DVN/EDRJYT,"Arvanitis, A. (2023). Data Set for ""Moral Self-Consistency as the Self-Organization of Moral Identity: A Social-Cognitive Approach"" [Dataset]. Harvard Dataverse.",https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/EDRJYT,CC0 1.0,CC0 1.0,NA,"A four-item compulsion scale about the moral-identity task, 1-5, answered by 410 Prolific respondents. Covariates: cov_gender, cov_age, cov_political_identity, cov_cond_identity, cov_cond_framing.","@misc{https://doi.org/10.7910/dvn/edrjyt,
   doi = {10.7910/DVN/EDRJYT},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/EDRJYT},
@@ -3421,6 +3657,46 @@ atik_2026_psych_resilience,NA,10.5281/zenodo.18601426,"Atik, S. (2026). Climate 
   url = {https://zenodo.org/doi/10.5281/zenodo.18601426},
   author = {Atik, Servet},
   title = {Climate Anxiety and Psychological Resilience Scale},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+atmadja_2026_environmental_awareness,NA,10.5281/zenodo.22692690,"Atmadja, Vannia; Aryanto, Rudy (2026). How Social Media Marketing Drives Green Purchase Intention Difference Between Natural and Convenience Cosmetic Brand (Avoskin vs Somethinc) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22692690",https://zenodo.org/records/22692690,CC BY 4.0,CC BY 4.0,NA,"Environmental awareness, 4 items, resp 1-5 observed. 314 Indonesian consumers of two skincare brands; social media marketing and green purchase intention. Covariates: cov_brand.","@misc{https://doi.org/10.5281/zenodo.22692690,
+  doi = {10.5281/ZENODO.22692690},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22692690},
+  author = {Atmadja, Vannia and Aryanto, Rudy},
+  title = {How Social Media Marketing Drives Green Purchase Intention Difference Between Natural and Convenience Cosmetic Brand (Avoskin vs Somethinc)},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+atmadja_2026_environmental_knowledge,NA,10.5281/zenodo.22692690,"Atmadja, Vannia; Aryanto, Rudy (2026). How Social Media Marketing Drives Green Purchase Intention Difference Between Natural and Convenience Cosmetic Brand (Avoskin vs Somethinc) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22692690",https://zenodo.org/records/22692690,CC BY 4.0,CC BY 4.0,NA,"Environmental knowledge, 4 items, resp 1-5 observed. 314 Indonesian consumers of two skincare brands; social media marketing and green purchase intention. Covariates: cov_brand.","@misc{https://doi.org/10.5281/zenodo.22692690,
+  doi = {10.5281/ZENODO.22692690},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22692690},
+  author = {Atmadja, Vannia and Aryanto, Rudy},
+  title = {How Social Media Marketing Drives Green Purchase Intention Difference Between Natural and Convenience Cosmetic Brand (Avoskin vs Somethinc)},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+atmadja_2026_green_purchase_intention,NA,10.5281/zenodo.22692690,"Atmadja, Vannia; Aryanto, Rudy (2026). How Social Media Marketing Drives Green Purchase Intention Difference Between Natural and Convenience Cosmetic Brand (Avoskin vs Somethinc) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22692690",https://zenodo.org/records/22692690,CC BY 4.0,CC BY 4.0,NA,"Green purchase intention, 6 items, resp 1-5 observed. 314 Indonesian consumers of two skincare brands; social media marketing and green purchase intention. Covariates: cov_brand.","@misc{https://doi.org/10.5281/zenodo.22692690,
+  doi = {10.5281/ZENODO.22692690},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22692690},
+  author = {Atmadja, Vannia and Aryanto, Rudy},
+  title = {How Social Media Marketing Drives Green Purchase Intention Difference Between Natural and Convenience Cosmetic Brand (Avoskin vs Somethinc)},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+atmadja_2026_social_media_marketing,NA,10.5281/zenodo.22692690,"Atmadja, Vannia; Aryanto, Rudy (2026). How Social Media Marketing Drives Green Purchase Intention Difference Between Natural and Convenience Cosmetic Brand (Avoskin vs Somethinc) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22692690",https://zenodo.org/records/22692690,CC BY 4.0,CC BY 4.0,NA,"Social media marketing, 4 items, resp 1-5 observed. 314 Indonesian consumers of two skincare brands; social media marketing and green purchase intention. Covariates: cov_brand.","@misc{https://doi.org/10.5281/zenodo.22692690,
+  doi = {10.5281/ZENODO.22692690},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22692690},
+  author = {Atmadja, Vannia and Aryanto, Rudy},
+  title = {How Social Media Marketing Drives Green Purchase Intention Difference Between Natural and Convenience Cosmetic Brand (Avoskin vs Somethinc)},
   publisher = {Zenodo},
   year = {2026},
   copyright = {Creative Commons Attribution 4.0 International}
@@ -9308,6 +9584,56 @@ chaple_gil_2021_gad7,NA,10.5281/zenodo.5117904,"Chaple-Gil, A. M., Monzón-Pére
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
+charinolita_2025_x1,NA,10.5281/zenodo.15620153,"Charinolita, Sheren; mailangkay, adele (2025). The Influence of Fear or Fraud and Trust on E-Wallet Usage Intentions in Indonesia [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.15620153",https://zenodo.org/records/15620153,CC BY 4.0,CC BY 4.0,NA,"X1, 5 items, resp 1-5 observed. 205 Indonesian e-wallet users; fear of fraud, trust, usage intention (codes not expanded).","@misc{https://doi.org/10.5281/zenodo.15620153,
+  doi = {10.5281/ZENODO.15620153},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15620153},
+  author = {Charinolita, Sheren and mailangkay, adele},
+  title = {The Influence of Fear or Fraud and Trust on  E-Wallet Usage Intentions in Indonesia},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+charinolita_2025_x2,NA,10.5281/zenodo.15620153,"Charinolita, Sheren; mailangkay, adele (2025). The Influence of Fear or Fraud and Trust on E-Wallet Usage Intentions in Indonesia [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.15620153",https://zenodo.org/records/15620153,CC BY 4.0,CC BY 4.0,NA,"X2, 5 items, resp 1-5 observed. 205 Indonesian e-wallet users; fear of fraud, trust, usage intention (codes not expanded).","@misc{https://doi.org/10.5281/zenodo.15620153,
+  doi = {10.5281/ZENODO.15620153},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15620153},
+  author = {Charinolita, Sheren and mailangkay, adele},
+  title = {The Influence of Fear or Fraud and Trust on  E-Wallet Usage Intentions in Indonesia},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+charinolita_2025_x3,NA,10.5281/zenodo.15620153,"Charinolita, Sheren; mailangkay, adele (2025). The Influence of Fear or Fraud and Trust on E-Wallet Usage Intentions in Indonesia [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.15620153",https://zenodo.org/records/15620153,CC BY 4.0,CC BY 4.0,NA,"X3, 3 items, resp 1-5 observed. 205 Indonesian e-wallet users; fear of fraud, trust, usage intention (codes not expanded).","@misc{https://doi.org/10.5281/zenodo.15620153,
+  doi = {10.5281/ZENODO.15620153},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15620153},
+  author = {Charinolita, Sheren and mailangkay, adele},
+  title = {The Influence of Fear or Fraud and Trust on  E-Wallet Usage Intentions in Indonesia},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+charinolita_2025_x5,NA,10.5281/zenodo.15620153,"Charinolita, Sheren; mailangkay, adele (2025). The Influence of Fear or Fraud and Trust on E-Wallet Usage Intentions in Indonesia [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.15620153",https://zenodo.org/records/15620153,CC BY 4.0,CC BY 4.0,NA,"X5, 3 items, resp 1-5 observed. 205 Indonesian e-wallet users; fear of fraud, trust, usage intention (codes not expanded).","@misc{https://doi.org/10.5281/zenodo.15620153,
+  doi = {10.5281/ZENODO.15620153},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15620153},
+  author = {Charinolita, Sheren and mailangkay, adele},
+  title = {The Influence of Fear or Fraud and Trust on  E-Wallet Usage Intentions in Indonesia},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+charinolita_2025_x6,NA,10.5281/zenodo.15620153,"Charinolita, Sheren; mailangkay, adele (2025). The Influence of Fear or Fraud and Trust on E-Wallet Usage Intentions in Indonesia [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.15620153",https://zenodo.org/records/15620153,CC BY 4.0,CC BY 4.0,NA,"X6, 3 items, resp 1-5 observed. 205 Indonesian e-wallet users; fear of fraud, trust, usage intention (codes not expanded).","@misc{https://doi.org/10.5281/zenodo.15620153,
+  doi = {10.5281/ZENODO.15620153},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15620153},
+  author = {Charinolita, Sheren and mailangkay, adele},
+  title = {The Influence of Fear or Fraud and Trust on  E-Wallet Usage Intentions in Indonesia},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 charnila_2026_attitude,10.18488/29.v13i1.4782,10.5281/zenodo.18211257,"Charnila, D., Winjaniatun, S. N., & Rinawati Simanjuntak, E. (2026). The role of women's perceived empowerment in sustaining mobile banking engagement: Evidence from rural Indonesia. https://doi.org/10.18488/29.v13i1.4782 . Data: Charnila D (2026), Zenodo, https://doi.org/10.5281/zenodo.18211257",https://zenodo.org/records/18211257,CC BY 4.0,CC BY 4.0,NA,"Attitude toward technology, 5 items, resp 1-5 observed. 420 rural Indonesian women, theory-of-planned-behaviour constructs for mobile banking (constructs as the paper names them)."," @article{Charnila_2026, title={The role of women’s perceived empowerment in sustaining mobile banking engagement: Evidence from rural Indonesia}, volume={13}, ISSN={2312-6310}, url={http://dx.doi.org/10.18488/29.v13i1.4782}, DOI={10.18488/29.v13i1.4782}, number={1}, journal={The Economics and Finance Letters}, publisher={Conscientia Beam}, author={Charnila, Dwi and Winjaniatun, Siti Novrianti and Simanjuntak, Evi Rinawati}, year={2026}, month=Feb, pages={76–94} }
 ",
 charnila_2026_behavioral_control,10.18488/29.v13i1.4782,10.5281/zenodo.18211257,"Charnila, D., Winjaniatun, S. N., & Rinawati Simanjuntak, E. (2026). The role of women's perceived empowerment in sustaining mobile banking engagement: Evidence from rural Indonesia. https://doi.org/10.18488/29.v13i1.4782 . Data: Charnila D (2026), Zenodo, https://doi.org/10.5281/zenodo.18211257",https://zenodo.org/records/18211257,CC BY 4.0,CC BY 4.0,NA,"Perceived behavioural control, 5 items, resp 1-5 observed. 420 rural Indonesian women, theory-of-planned-behaviour constructs for mobile banking (constructs as the paper names them)."," @article{Charnila_2026, title={The role of women’s perceived empowerment in sustaining mobile banking engagement: Evidence from rural Indonesia}, volume={13}, ISSN={2312-6310}, url={http://dx.doi.org/10.18488/29.v13i1.4782}, DOI={10.18488/29.v13i1.4782}, number={1}, journal={The Economics and Finance Letters}, publisher={Conscientia Beam}, author={Charnila, Dwi and Winjaniatun, Siti Novrianti and Simanjuntak, Evi Rinawati}, year={2026}, month=Feb, pages={76–94} }
@@ -15171,6 +15497,56 @@ elnaem_2021_virtual_osce,10.3352/jeehp.2021.18.6,10.7910/DVN/AWC1IP,"Elnaem, M. 
 ",
 elshafie_2020_edsc,10.7717/peerj.10301,NA,"El Shafie AM, Omar ZAL, Bashir MM, Mahmoud SF, Basma EM, Hussein AE, Mostafa AM, Bahbah WA (2020). Development and validation of Egyptian developmental screening chart for children from birth up to 30 months. PeerJ, 8, e10301. https://doi.org/10.7717/peerj.10301",https://europepmc.org/article/PMC/PMC7666562,CC BY 4.0,CC BY 4.0,NA,"Egyptian Developmental Screening Chart checklist (Arabic adaptation of the Baroda Developmental Screening Test): 54 motor and mental milestones from birth to 30 months, 0 = No, 1 = Yes, by caregiver interview. Egyptian children aged 1-900 days recruited at vaccination centres and well-baby clinics (Arabic administration). N=1503."," @article{El_Shafie_2020, title={Development and validation of Egyptian developmental screening chart for children from birth up to 30 months}, volume={8}, ISSN={2167-8359}, url={http://dx.doi.org/10.7717/peerj.10301}, DOI={10.7717/peerj.10301}, journal={PeerJ}, publisher={PeerJ}, author={El Shafie, Ali M. and Omar, Zein A.L. and Bashir, Mai M. and Mahmoud, Sorour F. and Basma, Elsayedamr M. and Hussein, Ahmed E. and Mostafa, Alaa Mosad and Bahbah, Wael A.}, year={2020}, month=Nov, pages={e10301} }
 ",
+elshanhaby_2026_ai_authenticity,NA,10.17632/ks69yfk5by.1,"Wael  Elshanhaby; amr noueldin; Heba Kamal Elqassaby Atallah; Soliman Atef Rakha; Amany Ahmed Elshemi (2026). Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia [Dataset]. Mendeley Data. https://doi.org/10.17632/ks69yfk5by.1",https://data.mendeley.com/datasets/ks69yfk5by,CC BY 4.0,CC BY 4.0,NA,"Ai authenticity, 3 items, resp 1-7 observed. 600 Saudi residents in a two-arm AI-influencer disclosure experiment. Covariates: cov_gender, cov_age_group, cov_education, cov_employment, cov_income, treat.","@misc{https://doi.org/10.17632/ks69yfk5by.1,
+  doi = {10.17632/KS69YFK5BY.1},
+  url = {https://data.mendeley.com/datasets/ks69yfk5by/1},
+  author = {Elshanhaby, Wael  and noueldin, amr and Kamal Elqassaby Atallah, Heba and Atef Rakha, Soliman and Ahmed Elshemi, Amany},
+  keywords = {Artificial Intelligence, Marketing, Social Media, Advertising, Consumer Behavior, Survey},
+  title = {Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+elshanhaby_2026_brand_trust,NA,10.17632/ks69yfk5by.1,"Wael  Elshanhaby; amr noueldin; Heba Kamal Elqassaby Atallah; Soliman Atef Rakha; Amany Ahmed Elshemi (2026). Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia [Dataset]. Mendeley Data. https://doi.org/10.17632/ks69yfk5by.1",https://data.mendeley.com/datasets/ks69yfk5by,CC BY 4.0,CC BY 4.0,NA,"Brand trust, 4 items, resp 1-7 observed. 600 Saudi residents in a two-arm AI-influencer disclosure experiment. Covariates: cov_gender, cov_age_group, cov_education, cov_employment, cov_income, treat.","@misc{https://doi.org/10.17632/ks69yfk5by.1,
+  doi = {10.17632/KS69YFK5BY.1},
+  url = {https://data.mendeley.com/datasets/ks69yfk5by/1},
+  author = {Elshanhaby, Wael  and noueldin, amr and Kamal Elqassaby Atallah, Heba and Atef Rakha, Soliman and Ahmed Elshemi, Amany},
+  keywords = {Artificial Intelligence, Marketing, Social Media, Advertising, Consumer Behavior, Survey},
+  title = {Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+elshanhaby_2026_manipulation_check,NA,10.17632/ks69yfk5by.1,"Wael  Elshanhaby; amr noueldin; Heba Kamal Elqassaby Atallah; Soliman Atef Rakha; Amany Ahmed Elshemi (2026). Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia [Dataset]. Mendeley Data. https://doi.org/10.17632/ks69yfk5by.1",https://data.mendeley.com/datasets/ks69yfk5by,CC BY 4.0,CC BY 4.0,NA,"Manipulation check, 3 items, resp 1-7 observed. 600 Saudi residents in a two-arm AI-influencer disclosure experiment. Covariates: cov_gender, cov_age_group, cov_education, cov_employment, cov_income, treat.","@misc{https://doi.org/10.17632/ks69yfk5by.1,
+  doi = {10.17632/KS69YFK5BY.1},
+  url = {https://data.mendeley.com/datasets/ks69yfk5by/1},
+  author = {Elshanhaby, Wael  and noueldin, amr and Kamal Elqassaby Atallah, Heba and Atef Rakha, Soliman and Ahmed Elshemi, Amany},
+  keywords = {Artificial Intelligence, Marketing, Social Media, Advertising, Consumer Behavior, Survey},
+  title = {Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+elshanhaby_2026_parasocial_interaction,NA,10.17632/ks69yfk5by.1,"Wael  Elshanhaby; amr noueldin; Heba Kamal Elqassaby Atallah; Soliman Atef Rakha; Amany Ahmed Elshemi (2026). Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia [Dataset]. Mendeley Data. https://doi.org/10.17632/ks69yfk5by.1",https://data.mendeley.com/datasets/ks69yfk5by,CC BY 4.0,CC BY 4.0,NA,"Parasocial interaction, 5 items, resp 1-7 observed. 600 Saudi residents in a two-arm AI-influencer disclosure experiment. Covariates: cov_gender, cov_age_group, cov_education, cov_employment, cov_income, treat.","@misc{https://doi.org/10.17632/ks69yfk5by.1,
+  doi = {10.17632/KS69YFK5BY.1},
+  url = {https://data.mendeley.com/datasets/ks69yfk5by/1},
+  author = {Elshanhaby, Wael  and noueldin, amr and Kamal Elqassaby Atallah, Heba and Atef Rakha, Soliman and Ahmed Elshemi, Amany},
+  keywords = {Artificial Intelligence, Marketing, Social Media, Advertising, Consumer Behavior, Survey},
+  title = {Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+elshanhaby_2026_purchase_intention,NA,10.17632/ks69yfk5by.1,"Wael  Elshanhaby; amr noueldin; Heba Kamal Elqassaby Atallah; Soliman Atef Rakha; Amany Ahmed Elshemi (2026). Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia [Dataset]. Mendeley Data. https://doi.org/10.17632/ks69yfk5by.1",https://data.mendeley.com/datasets/ks69yfk5by,CC BY 4.0,CC BY 4.0,NA,"Purchase intention, 4 items, resp 1-7 observed. 600 Saudi residents in a two-arm AI-influencer disclosure experiment. Covariates: cov_gender, cov_age_group, cov_education, cov_employment, cov_income, treat.","@misc{https://doi.org/10.17632/ks69yfk5by.1,
+  doi = {10.17632/KS69YFK5BY.1},
+  url = {https://data.mendeley.com/datasets/ks69yfk5by/1},
+  author = {Elshanhaby, Wael  and noueldin, amr and Kamal Elqassaby Atallah, Heba and Atef Rakha, Soliman and Ahmed Elshemi, Amany},
+  keywords = {Artificial Intelligence, Marketing, Social Media, Advertising, Consumer Behavior, Survey},
+  title = {Data for: AI Influencer Identity Disclosure, Perceived Authenticity, Parasocial Interaction, Brand Trust and Purchase Intention – A Survey Experiment in Saudi Arabia},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
 elsokkary_2026_pdws,10.1371/journal.pone.0354474,10.5281/zenodo.18882971,Elsokkary EM (2026). Psychometric properties of the Arabic Perceived Digital Well-Being Scale (PDWS) in Saudi young adults. PLOS ONE 21(7): e0354474.,https://doi.org/10.5281/zenodo.18882971,CC BY 4.0,CC BY 4.0,NA,"Perceived Digital Well-Being Scale (PDWS), Arabic, 17 bipolar items (emotional E1-7, social S8-13, cognitive C14-17), 1 = left pole .. 5 = right pole, higher = better digital well-being. 450 Saudi adults aged 18-25 (Riyadh, 2025), randomly split by the author into EFA and CFA subsamples (cov_subsample). Covariates: gender, age, education, marital status, subsample."," @article{Elsokkary_2026, title={Psychometric properties of the Arabic Perceived Digital Well-Being Scale (PDWS) in Saudi young adults}, volume={21}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0354474}, DOI={10.1371/journal.pone.0354474}, number={7}, journal={PLOS One}, publisher={Public Library of Science (PLoS)}, author={Elsokkary, Emadeldin M.}, editor={Mariano, Tailson Evangelista}, year={2026}, month=July, pages={e0354474} }
 ",
 elson_2024_kidscreen52,NA,10.7910/DVN/TKXWRF,"Elson, L., Otieno, B., Matharu, A. K., Rithi, N., Chongwo, E., Mutebi, F., Feldmeier, H., Krücken, J., Fillinger, U., & Abubakar, A. (2024). Replication Data for: Assessing the impact of tungiasis on children's quality of life in two rural communities in Kenya [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/TKXWRF",https://doi.org/10.7910/DVN/TKXWRF,CC BY 4.0,CC BY 4.0,NA,"KIDSCREEN-52, 52 items in ten dimensions, 1-5; N = 397 school pupils aged 8-14 in Kwale and Siaya counties, Kenya (198 with tungiasis); cov_tungiasis, cov_severity, cov_county, cov_sex, cov_age; cluster_id.","@misc{https://doi.org/10.7910/dvn/tkxwrf,
@@ -18556,6 +18932,16 @@ ganbat_2022_pollution_leave_type,10.1371/journal.pone.0263220,NA,"Ganbat A, Erde
 ",
 ganbat_2022_pollution_symptoms,10.1371/journal.pone.0263220,NA,"Ganbat A, Erdenebileg T, Batbold A, et al. (2022) Integrating quantitative and qualitative approaches to assess wintertime illness-related absenteeism and its direct and indirect costs among the private sector in Ulaanbaatar. PLoS ONE.",https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0263220.s004&type=supplementary,CC BY 4.0,CC BY 4.0,NA,"8-item binary (0/1) checklist of symptoms experienced during high air-pollution periods, from a survey of private-sector workers in Ulaanbaatar"," @article{Ganbat_2022, title={Integrating quantitative and qualitative approaches to assess wintertime illness-related absenteeism and its direct and indirect costs among the private sector in Ulaanbaatar}, volume={17}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0263220}, DOI={10.1371/journal.pone.0263220}, number={2}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Ganbat, Mandukhai and Erdenebileg, Nasantogtokh and Batbold, Chuluunbileg and Nergui, Saruultuya and Anderson, Ron and Wigfall, Clarence and Amarsanaa, Narantsetseg and Heikens, Alex and Sarantuya, Moiltmaa and Warburton, David}, editor={Jiménez, Natalia}, year={2022}, month=Feb, pages={e0263220} }
 ",
+ganesh_2023_presor,NA,10.5281/zenodo.8328470,Sunder Raju Ganesh (2023). Corporate Social Responsibility & Students' Perceptions: Evidence from Indian Higher Education Institutions [Data set]. Zenodo. https://doi.org/10.5281/zenodo.8328470,https://zenodo.org/records/8328470,CC BY 4.0,CC BY 4.0,NA,"Perceived role of ethics and social responsibility (PRESOR), 16 items, resp 1-9 observed. 246 students in Indian higher education institutions; the PRESOR (Singhapakdi et al. 1996), nine-point scale.","@misc{https://doi.org/10.5281/zenodo.8328470,
+  doi = {10.5281/ZENODO.8328470},
+  url = {https://zenodo.org/record/8328470},
+  author = {{Sunder Raju Ganesh}},
+  title = {Corporate Social Responsibility &amp; Students' Perceptions: Evidence from Indian Higher Education Institutions},
+  publisher = {Zenodo},
+  year = {2023},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 ganis_kievit_2015_mr,10.5334/jopd.ai,10.6084/m9.figshare.1045385,"Ganis, G., & Kievit, R. A. (2015). A new set of three-dimensional shapes for investigating mental rotation processes: validation data and stimulus set. Journal of Open Psychology Data, 3(1), e3.",https://doi.org/10.6084/m9.figshare.1045385,CC BY 4.0,CC BY 4.0,NA,"Chronometric same/mirror mental rotation with a new set of 3D shapes at 0/50/100/150 degrees, stimulus validation study (Ganis & Kievit 2015): 54 adults, 96 trials each."," @article{Ganis_2015, title={A New Set of Three-Dimensional Shapes for Investigating Mental Rotation Processes: Validation Data and Stimulus Set}, volume={3}, ISSN={2050-9863}, url={http://dx.doi.org/10.5334/jopd.ai}, DOI={10.5334/jopd.ai}, journal={Journal of Open Psychology Data}, publisher={Ubiquity Press, Ltd.}, author={Ganis, Giorgio and Kievit, Rogier}, year={2015}, month=Mar }
 ",
 gao2025_attachment_anxiety,NA,10.6084/m9.figshare.28737626,"Gao, X. (2025). Perceived family support as a double-edged sword: A moderated mediation model of attachment on spiritual well-being among Chinese older adults. figshare.",https://figshare.com/articles/dataset/Perceived_family_support_as_a_double-edged_sword_A_moderated_mediation_model_of_attachment_on_spiritual_well-being_among_Chinese_older_adults/28737626,CC BY 4.0,CC BY 4.0,NA,"Attachment anxiety subscale, 1-7 Likert; N=459, 3 items, Chinese older adults","@misc{https://doi.org/10.6084/m9.figshare.28737626,
@@ -18824,6 +19210,61 @@ gavinchocano_2026_tmms_repair,NA,10.5281/zenodo.23585324,"Gavin-Chocano O, Gonza
   keywords = {Emotional Intelligence, Creativity, Students},
   language = {es},
   title = {Emotional intelligence and creativity: a longitudinal study of pupils in Compulsory Secondary Education},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+gbade_2026_eg,NA,10.5281/zenodo.22007750,"Gbade, Vivian Aku; Mpofu, Raphael Tabani (2026). Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22007750",https://zenodo.org/records/22007750,CC BY 4.0,CC BY 4.0,NA,"Eg, 10 items, resp 1-5 observed. 384 informal-sector SME owners in Ghana; tax literacy and voluntary compliance.","@misc{https://doi.org/10.5281/zenodo.22007750,
+  doi = {10.5281/ZENODO.22007750},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22007750},
+  author = {Gbade, Vivian Aku and Mpofu, Raphael Tabani},
+  language = {en},
+  title = {Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+gbade_2026_fl,NA,10.5281/zenodo.22007750,"Gbade, Vivian Aku; Mpofu, Raphael Tabani (2026). Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22007750",https://zenodo.org/records/22007750,CC BY 4.0,CC BY 4.0,NA,"Fl, 10 items, resp 1-5 observed. 384 informal-sector SME owners in Ghana; tax literacy and voluntary compliance.","@misc{https://doi.org/10.5281/zenodo.22007750,
+  doi = {10.5281/ZENODO.22007750},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22007750},
+  author = {Gbade, Vivian Aku and Mpofu, Raphael Tabani},
+  language = {en},
+  title = {Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+gbade_2026_tax_compliance,NA,10.5281/zenodo.22007750,"Gbade, Vivian Aku; Mpofu, Raphael Tabani (2026). Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22007750",https://zenodo.org/records/22007750,CC BY 4.0,CC BY 4.0,NA,"Tax compliance, 10 items, resp 1-5 observed. 384 informal-sector SME owners in Ghana; tax literacy and voluntary compliance.","@misc{https://doi.org/10.5281/zenodo.22007750,
+  doi = {10.5281/ZENODO.22007750},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22007750},
+  author = {Gbade, Vivian Aku and Mpofu, Raphael Tabani},
+  language = {en},
+  title = {Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+gbade_2026_tax_literacy,NA,10.5281/zenodo.22007750,"Gbade, Vivian Aku; Mpofu, Raphael Tabani (2026). Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22007750",https://zenodo.org/records/22007750,CC BY 4.0,CC BY 4.0,NA,"Tax literacy, 10 items, resp 1-5 observed. 384 informal-sector SME owners in Ghana; tax literacy and voluntary compliance.","@misc{https://doi.org/10.5281/zenodo.22007750,
+  doi = {10.5281/ZENODO.22007750},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22007750},
+  author = {Gbade, Vivian Aku and Mpofu, Raphael Tabani},
+  language = {en},
+  title = {Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+gbade_2026_tig,NA,10.5281/zenodo.22007750,"Gbade, Vivian Aku; Mpofu, Raphael Tabani (2026). Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22007750",https://zenodo.org/records/22007750,CC BY 4.0,CC BY 4.0,NA,"Tig, 10 items, resp 1-5 observed. 384 informal-sector SME owners in Ghana; tax literacy and voluntary compliance.","@misc{https://doi.org/10.5281/zenodo.22007750,
+  doi = {10.5281/ZENODO.22007750},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22007750},
+  author = {Gbade, Vivian Aku and Mpofu, Raphael Tabani},
+  language = {en},
+  title = {Beyond Enforcement-Strengthening Voluntary Tax Compliance among Informal-Sector SMEs in Ghana},
   publisher = {Zenodo},
   year = {2026},
   copyright = {Creative Commons Attribution 4.0 International}
@@ -23021,6 +23462,36 @@ harlianto_2025_cyberloafing,NA,10.5281/zenodo.16890070,"Harlianto, J., & Kiolol,
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
+harlianto_2025_employee_wellbeing,NA,10.5281/zenodo.15112867,"Harlianto, J., Delfiani, W., & Prasetyaningsih, P. W. (2025). Work-Life Balance, Employee Well-Being, and Quiet Quitting [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15112867",https://zenodo.org/records/15112867,CC BY 4.0,CC BY 4.0,NA,"Employee well-being (psychological, social, workplace, subjective), 12 items, resp 1-5 observed. 250 Indonesian employees.","@misc{https://doi.org/10.5281/zenodo.15112867,
+  doi = {10.5281/ZENODO.15112867},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15112867},
+  author = {Harlianto, Jefta and Delfiani, Widya and Prasetyaningsih, Putri Widya},
+  title = {Work-Life Balance, Employee Well-Being, and Quiet Quitting},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+harlianto_2025_icd,NA,10.5281/zenodo.15112867,"Harlianto, J., Delfiani, W., & Prasetyaningsih, P. W. (2025). Work-Life Balance, Employee Well-Being, and Quiet Quitting [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15112867",https://zenodo.org/records/15112867,CC BY 4.0,CC BY 4.0,NA,"ICD (block not named in the deposit), 3 items, resp 1-5 observed. 250 Indonesian employees.","@misc{https://doi.org/10.5281/zenodo.15112867,
+  doi = {10.5281/ZENODO.15112867},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15112867},
+  author = {Harlianto, Jefta and Delfiani, Widya and Prasetyaningsih, Putri Widya},
+  title = {Work-Life Balance, Employee Well-Being, and Quiet Quitting},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+harlianto_2025_icm,NA,10.5281/zenodo.15112867,"Harlianto, J., Delfiani, W., & Prasetyaningsih, P. W. (2025). Work-Life Balance, Employee Well-Being, and Quiet Quitting [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15112867",https://zenodo.org/records/15112867,CC BY 4.0,CC BY 4.0,NA,"ICM (block not named in the deposit), 4 items, resp 1-5 observed. 250 Indonesian employees.","@misc{https://doi.org/10.5281/zenodo.15112867,
+  doi = {10.5281/ZENODO.15112867},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15112867},
+  author = {Harlianto, Jefta and Delfiani, Widya and Prasetyaningsih, Putri Widya},
+  title = {Work-Life Balance, Employee Well-Being, and Quiet Quitting},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 harlianto_2025_job_stress,NA,10.5281/zenodo.16890070,"Harlianto, J., & Kiolol, N. G. P. (2025). Job Stress, Cyberloafing, and Burnout [Data set]. Zenodo. https://doi.org/10.5281/zenodo.16890070",https://zenodo.org/records/16890070,CC BY 4.0,CC BY 4.0,NA,"Job stress, 9 items, 1-5, 185 employed adults in Jakarta, Indonesia; cov_gender, cov_age_band, cov_tenure, cov_education, cov_job_level, cov_job_field, cov_industry, cov_cyberloafing_time.","@misc{https://doi.org/10.5281/zenodo.16890070,
   doi = {10.5281/ZENODO.16890070},
   url = {https://zenodo.org/doi/10.5281/zenodo.16890070},
@@ -23028,6 +23499,26 @@ harlianto_2025_job_stress,NA,10.5281/zenodo.16890070,"Harlianto, J., & Kiolol, N
   keywords = {human resources},
   language = {id},
   title = {Job Stress, Cyberloafing, and Burnout},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+harlianto_2025_quiet_quitting,NA,10.5281/zenodo.15112867,"Harlianto, J., Delfiani, W., & Prasetyaningsih, P. W. (2025). Work-Life Balance, Employee Well-Being, and Quiet Quitting [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15112867",https://zenodo.org/records/15112867,CC BY 4.0,CC BY 4.0,NA,"Quiet quitting, 9 items, resp 1-5 observed. 250 Indonesian employees.","@misc{https://doi.org/10.5281/zenodo.15112867,
+  doi = {10.5281/ZENODO.15112867},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15112867},
+  author = {Harlianto, Jefta and Delfiani, Widya and Prasetyaningsih, Putri Widya},
+  title = {Work-Life Balance, Employee Well-Being, and Quiet Quitting},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+harlianto_2025_work_life_balance,NA,10.5281/zenodo.15112867,"Harlianto, J., Delfiani, W., & Prasetyaningsih, P. W. (2025). Work-Life Balance, Employee Well-Being, and Quiet Quitting [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15112867",https://zenodo.org/records/15112867,CC BY 4.0,CC BY 4.0,NA,"Work-life balance (four directional sub-dimensions), 9 items, resp 1-5 observed. 250 Indonesian employees.","@misc{https://doi.org/10.5281/zenodo.15112867,
+  doi = {10.5281/ZENODO.15112867},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15112867},
+  author = {Harlianto, Jefta and Delfiani, Widya and Prasetyaningsih, Putri Widya},
+  title = {Work-Life Balance, Employee Well-Being, and Quiet Quitting},
   publisher = {Zenodo},
   year = {2025},
   copyright = {Creative Commons Attribution 4.0 International}
@@ -25124,6 +25615,86 @@ huang_2016_neo_neuroticism,10.1371/journal.pone.0157238,NA,"Huang V, Peck K, Mal
 ",
 huang_2016_pdsq_depression,10.7717/peerj.2783,NA,"Huang V, Beshai S, Yu M (2016). The effects of the gender-culture interaction on self-reports of depressive symptoms: cross-cultural study among Egyptians and Canadians. PeerJ 4:e2783. https://doi.org/10.7717/peerj.2783",https://europepmc.org/article/PMC/PMC5147018,CC BY 4.0,CC BY 4.0,NA,"Psychiatric Diagnostic Screening Questionnaire, Major Depressive Disorder subscale, 21 yes/no items. 152 adults in Egypt and Canada (depressed and non-depressed; the paper's 131 eligible plus 21 screened ineligible, cov_eligible). Covariates: depression status, nationality, gender, age, birthplace, marital status, income, education, religion, languages, eligibility."," @article{Huang_2016, title={The effects of the gender-culture interaction on self-reports of depressive symptoms: cross-cultural study among Egyptians and Canadians}, volume={4}, ISSN={2167-8359}, url={http://dx.doi.org/10.7717/peerj.2783}, DOI={10.7717/peerj.2783}, journal={PeerJ}, publisher={PeerJ}, author={Huang, Vivian and Beshai, Shadi and Yu, Mabel}, year={2016}, month=Dec, pages={e2783} }
 ",
+huang_2022_bl_ac,NA,10.17632/wrcyz2rdjn,"Huang, Q. (2022). First-year Students' Blended Learning [Data set]. Mendeley Data. https://doi.org/10.17632/wrcyz2rdjn",https://data.mendeley.com/datasets/wrcyz2rdjn,CC BY 4.0,CC BY 4.0,NA,"Blended learning block 'bl_ac' (unnamed in the deposit), 4 items, resp 1-5 observed. 507 first-year university students (2020-21 cohort) in blended courses; block named only by its code in the deposit.","@misc{https://doi.org/10.17632/wrcyz2rdjn,
+  doi = {10.17632/WRCYZ2RDJN},
+  url = {https://data.mendeley.com/datasets/wrcyz2rdjn},
+  author = {{Qingqing Huang}},
+  title = {First-year Students' Blended Learning},
+  publisher = {Mendeley},
+  year = {2022},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+huang_2022_bl_cp,NA,10.17632/wrcyz2rdjn,"Huang, Q. (2022). First-year Students' Blended Learning [Data set]. Mendeley Data. https://doi.org/10.17632/wrcyz2rdjn",https://data.mendeley.com/datasets/wrcyz2rdjn,CC BY 4.0,CC BY 4.0,NA,"Blended learning block 'bl_cp' (unnamed in the deposit), 6 items, resp 1-5 observed. 507 first-year university students (2020-21 cohort) in blended courses; block named only by its code in the deposit.","@misc{https://doi.org/10.17632/wrcyz2rdjn,
+  doi = {10.17632/WRCYZ2RDJN},
+  url = {https://data.mendeley.com/datasets/wrcyz2rdjn},
+  author = {{Qingqing Huang}},
+  title = {First-year Students' Blended Learning},
+  publisher = {Mendeley},
+  year = {2022},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+huang_2022_bl_md,NA,10.17632/wrcyz2rdjn,"Huang, Q. (2022). First-year Students' Blended Learning [Data set]. Mendeley Data. https://doi.org/10.17632/wrcyz2rdjn",https://data.mendeley.com/datasets/wrcyz2rdjn,CC BY 4.0,CC BY 4.0,NA,"Blended learning block 'bl_md' (unnamed in the deposit), 6 items, resp 1-5 observed. 507 first-year university students (2020-21 cohort) in blended courses; block named only by its code in the deposit.","@misc{https://doi.org/10.17632/wrcyz2rdjn,
+  doi = {10.17632/WRCYZ2RDJN},
+  url = {https://data.mendeley.com/datasets/wrcyz2rdjn},
+  author = {{Qingqing Huang}},
+  title = {First-year Students' Blended Learning},
+  publisher = {Mendeley},
+  year = {2022},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+huang_2022_bl_oa,NA,10.17632/wrcyz2rdjn,"Huang, Q. (2022). First-year Students' Blended Learning [Data set]. Mendeley Data. https://doi.org/10.17632/wrcyz2rdjn",https://data.mendeley.com/datasets/wrcyz2rdjn,CC BY 4.0,CC BY 4.0,NA,"Blended learning block 'bl_oa' (unnamed in the deposit), 4 items, resp 1-5 observed. 507 first-year university students (2020-21 cohort) in blended courses; block named only by its code in the deposit.","@misc{https://doi.org/10.17632/wrcyz2rdjn,
+  doi = {10.17632/WRCYZ2RDJN},
+  url = {https://data.mendeley.com/datasets/wrcyz2rdjn},
+  author = {{Qingqing Huang}},
+  title = {First-year Students' Blended Learning},
+  publisher = {Mendeley},
+  year = {2022},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+huang_2022_bl_pb,NA,10.17632/wrcyz2rdjn,"Huang, Q. (2022). First-year Students' Blended Learning [Data set]. Mendeley Data. https://doi.org/10.17632/wrcyz2rdjn",https://data.mendeley.com/datasets/wrcyz2rdjn,CC BY 4.0,CC BY 4.0,NA,"Blended learning block 'bl_pb' (unnamed in the deposit), 6 items, resp 1-5 observed. 507 first-year university students (2020-21 cohort) in blended courses; block named only by its code in the deposit.","@misc{https://doi.org/10.17632/wrcyz2rdjn,
+  doi = {10.17632/WRCYZ2RDJN},
+  url = {https://data.mendeley.com/datasets/wrcyz2rdjn},
+  author = {{Qingqing Huang}},
+  title = {First-year Students' Blended Learning},
+  publisher = {Mendeley},
+  year = {2022},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+huang_2022_bl_pc,NA,10.17632/wrcyz2rdjn,"Huang, Q. (2022). First-year Students' Blended Learning [Data set]. Mendeley Data. https://doi.org/10.17632/wrcyz2rdjn",https://data.mendeley.com/datasets/wrcyz2rdjn,CC BY 4.0,CC BY 4.0,NA,"Blended learning block 'bl_pc' (unnamed in the deposit), 5 items, resp 1-5 observed. 507 first-year university students (2020-21 cohort) in blended courses; block named only by its code in the deposit.","@misc{https://doi.org/10.17632/wrcyz2rdjn,
+  doi = {10.17632/WRCYZ2RDJN},
+  url = {https://data.mendeley.com/datasets/wrcyz2rdjn},
+  author = {{Qingqing Huang}},
+  title = {First-year Students' Blended Learning},
+  publisher = {Mendeley},
+  year = {2022},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+huang_2022_bl_sdb,NA,10.17632/wrcyz2rdjn,"Huang, Q. (2022). First-year Students' Blended Learning [Data set]. Mendeley Data. https://doi.org/10.17632/wrcyz2rdjn",https://data.mendeley.com/datasets/wrcyz2rdjn,CC BY 4.0,CC BY 4.0,NA,"Blended learning block 'bl_sdb' (unnamed in the deposit), 5 items, resp 1-5 observed. 507 first-year university students (2020-21 cohort) in blended courses; block named only by its code in the deposit.","@misc{https://doi.org/10.17632/wrcyz2rdjn,
+  doi = {10.17632/WRCYZ2RDJN},
+  url = {https://data.mendeley.com/datasets/wrcyz2rdjn},
+  author = {{Qingqing Huang}},
+  title = {First-year Students' Blended Learning},
+  publisher = {Mendeley},
+  year = {2022},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+huang_2022_bl_sec,NA,10.17632/wrcyz2rdjn,"Huang, Q. (2022). First-year Students' Blended Learning [Data set]. Mendeley Data. https://doi.org/10.17632/wrcyz2rdjn",https://data.mendeley.com/datasets/wrcyz2rdjn,CC BY 4.0,CC BY 4.0,NA,"Blended learning block 'bl_sec' (unnamed in the deposit), 5 items, resp 1-5 observed. 507 first-year university students (2020-21 cohort) in blended courses; block named only by its code in the deposit.","@misc{https://doi.org/10.17632/wrcyz2rdjn,
+  doi = {10.17632/WRCYZ2RDJN},
+  url = {https://data.mendeley.com/datasets/wrcyz2rdjn},
+  author = {{Qingqing Huang}},
+  title = {First-year Students' Blended Learning},
+  publisher = {Mendeley},
+  year = {2022},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 huang_2023_b_scale,10.1371/journal.pone.0290452,NA,"Huang, Y., et al. (2023). The healthy context paradox of bullying victimization and academic adjustment among Chinese adolescents: A moderated mediation model. PLOS ONE.",https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0290452,CC BY 4.0,CC BY 4.0,NA,"B-block scale (unlabeled construct), Chinese adolescents, 12 items, 1-5, N=631"," @article{Huang_2023, title={The healthy context paradox of bullying victimization and academic adjustment among Chinese adolescents: A moderated mediation model}, volume={18}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0290452}, DOI={10.1371/journal.pone.0290452}, number={8}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Huang, Yongqi and Gan, Xiong and Jin, Xin and Wei, Zixu and Cao, Youhan and Ke, Hanzhe}, editor={Greco, Gianpiero}, year={2023}, month=Aug, pages={e0290452} }
 ",
 huang_2023_c_scale,10.1371/journal.pone.0290452,NA,"Huang, Y., et al. (2023). The healthy context paradox of bullying victimization and academic adjustment among Chinese adolescents: A moderated mediation model. PLOS ONE.",https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0290452,CC BY 4.0,CC BY 4.0,NA,"C-block scale (unlabeled construct), Chinese adolescents, 30 items, binary, N=631"," @article{Huang_2023, title={The healthy context paradox of bullying victimization and academic adjustment among Chinese adolescents: A moderated mediation model}, volume={18}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0290452}, DOI={10.1371/journal.pone.0290452}, number={8}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Huang, Yongqi and Gan, Xiong and Jin, Xin and Wei, Zixu and Cao, Youhan and Ke, Hanzhe}, editor={Greco, Gianpiero}, year={2023}, month=Aug, pages={e0290452} }
@@ -26183,6 +26754,66 @@ ikhsan_2026_purchase_intention,NA,10.6084/m9.figshare.33948238.v1,Ikhsan R (2026
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
+ikram_2025_access_to_information,NA,10.17632/w5mgykm85c,"Ikram, T. (2025). The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption [Data set]. Mendeley Data. https://doi.org/10.17632/w5mgykm85c",https://data.mendeley.com/datasets/w5mgykm85c,CC BY 4.0,CC BY 4.0,NA,"Access to information (sustainability consciousness), 4 items, resp 2-5 observed. 1,095 consumers in Pakistan.","@misc{https://doi.org/10.17632/w5mgykm85c,
+  doi = {10.17632/W5MGYKM85C},
+  url = {https://data.mendeley.com/datasets/w5mgykm85c},
+  author = {Ikram, Tanveer},
+  keywords = {Sustainable Consumption},
+  title = {The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+ikram_2025_green_consumption_intent,NA,10.17632/w5mgykm85c,"Ikram, T. (2025). The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption [Data set]. Mendeley Data. https://doi.org/10.17632/w5mgykm85c",https://data.mendeley.com/datasets/w5mgykm85c,CC BY 4.0,CC BY 4.0,NA,"Green consumption intention, 3 items, resp 2-5 observed. 1,095 consumers in Pakistan.","@misc{https://doi.org/10.17632/w5mgykm85c,
+  doi = {10.17632/W5MGYKM85C},
+  url = {https://data.mendeley.com/datasets/w5mgykm85c},
+  author = {Ikram, Tanveer},
+  keywords = {Sustainable Consumption},
+  title = {The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+ikram_2025_green_self_identity,NA,10.17632/w5mgykm85c,"Ikram, T. (2025). The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption [Data set]. Mendeley Data. https://doi.org/10.17632/w5mgykm85c",https://data.mendeley.com/datasets/w5mgykm85c,CC BY 4.0,CC BY 4.0,NA,"Green self-identity, 3 items, resp 2-5 observed. 1,095 consumers in Pakistan.","@misc{https://doi.org/10.17632/w5mgykm85c,
+  doi = {10.17632/W5MGYKM85C},
+  url = {https://data.mendeley.com/datasets/w5mgykm85c},
+  author = {Ikram, Tanveer},
+  keywords = {Sustainable Consumption},
+  title = {The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+ikram_2025_labelling_peer_pressure,NA,10.17632/w5mgykm85c,"Ikram, T. (2025). The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption [Data set]. Mendeley Data. https://doi.org/10.17632/w5mgykm85c",https://data.mendeley.com/datasets/w5mgykm85c,CC BY 4.0,CC BY 4.0,NA,"Labelling and peer pressure, 4 items, resp 2-5 observed. 1,095 consumers in Pakistan.","@misc{https://doi.org/10.17632/w5mgykm85c,
+  doi = {10.17632/W5MGYKM85C},
+  url = {https://data.mendeley.com/datasets/w5mgykm85c},
+  author = {Ikram, Tanveer},
+  keywords = {Sustainable Consumption},
+  title = {The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+ikram_2025_sense_of_retribution,NA,10.17632/w5mgykm85c,"Ikram, T. (2025). The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption [Data set]. Mendeley Data. https://doi.org/10.17632/w5mgykm85c",https://data.mendeley.com/datasets/w5mgykm85c,CC BY 4.0,CC BY 4.0,NA,"Sense of retribution (sustainability consciousness), 6 items, resp 2-5 observed. 1,095 consumers in Pakistan.","@misc{https://doi.org/10.17632/w5mgykm85c,
+  doi = {10.17632/W5MGYKM85C},
+  url = {https://data.mendeley.com/datasets/w5mgykm85c},
+  author = {Ikram, Tanveer},
+  keywords = {Sustainable Consumption},
+  title = {The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+ikram_2025_social_influence,NA,10.17632/w5mgykm85c,"Ikram, T. (2025). The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption [Data set]. Mendeley Data. https://doi.org/10.17632/w5mgykm85c",https://data.mendeley.com/datasets/w5mgykm85c,CC BY 4.0,CC BY 4.0,NA,"Social influence, 4 items, resp 2-5 observed. 1,095 consumers in Pakistan.","@misc{https://doi.org/10.17632/w5mgykm85c,
+  doi = {10.17632/W5MGYKM85C},
+  url = {https://data.mendeley.com/datasets/w5mgykm85c},
+  author = {Ikram, Tanveer},
+  keywords = {Sustainable Consumption},
+  title = {The Architecture of Intention: A Moderated Mediation Model of Green Self-Identity and Social Influence in Sustainable Consumption},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
 ilearnathome_regalado_2025,NA,10.5281/zenodo.15116678,"López Regalado, O., Collazos Alarcon, M. A., HEREDIA LLATAS, F. D., Reynosa Navarro, E., SALDAÑA MILLAN, J. M., Callao Alarcón., M., Jannet Alicia, S. A., & Vela Meléndez, L. (2025). I Learn at Home: Pedagogical Use of ICT in Distance Education during the Pandemic in Peru [Data set]. Zenodo.",https://zenodo.org/records/15116678,CC BY 4.0,CC BY 4.0,NA,Pedagogical Use of ICT in Distance Education during the Pandemic in Peru,"@misc{https://doi.org/10.5281/zenodo.15116678,
   doi = {10.5281/ZENODO.15116678},
   url = {https://zenodo.org/doi/10.5281/zenodo.15116678},
@@ -26576,12 +27207,8 @@ imos_2017,NA,NA,"International Mathematical Olympiad (2017). Individual results,
   year = {2017},
   note = {Accessed: 2023-10-01}
 }",
-imps2025_hf,"10.1016/j.appdev.2017.03.003
-
-10.1080/10409289.2025.2578816",NA,"Obradović, J., Sulik, M. J., Finch, J. E., & Tirado-Strayer, N. (2018). Assessing students’ executive functions in the classroom: Validating a scalable group-based procedure. Journal of Applied Developmental Psychology, 55, 4–13. doi:10.1016/j.appdev.2017.03.003
-
-DeJoseph, M. L., Merculief, A., Sulik, M. J., & Obradović, J. (2025). Understanding Learning Variability in Early Childhood: An Equity-Centered Assessment of Cognitive Regulation among Diverse Preschool Children. Early Education and Development, 1–25. https://doi.org/10.1080/10409289.2025.2578816
-",https://itemresponsewarehouse.org/training.html,Permission via Email,CC BY 4.0,NA,Hearts and Flowers,"@article{DeJoseph2025,
+imps2025_hf,10.1080/10409289.2025.2578816,NA,"DeJoseph, M. L., Merculief, A., Sulik, M. J., & Obradović, J. (2025). Understanding Learning Variability in Early Childhood: An Equity-Centered Assessment of Cognitive Regulation among Diverse Preschool Children. Early Education and Development, 1–25. https://doi.org/10.1080/10409289.2025.2578816
+",https://itemresponsewarehouse.org/training.html,CC BY-NC 4.0,CC BY-NC 4.0,NA,Hearts and Flowers,"@article{DeJoseph2025,
   author = {DeJoseph, M. L. and Merculief, A. and Sulik, M. J. and Obradović, J.},
   title = {Understanding Learning Variability in Early Childhood: An Equity-Centered Assessment of Cognitive Regulation among Diverse Preschool Children},
   journal = {Early Education and Development},
@@ -28097,7 +28724,7 @@ jo_2023_via_adoption,NA,10.5061/dryad.jdfn2z3g5,"Jo, H. (2023). Data for: Evalua
   copyright = {Creative Commons Zero v1.0 Universal}
 }
 ",
-johannes_2021_mood,10.1080/15213269.2020.1768122,10.5281/zenodo.22953104,"Johannes, N., Meier, A., Reinecke, L., Ehlert, S., Setiawan, D. N., Walasek, N., Dienlin, T., Buijzen, M., & Veling, H. (2021). The relationship between online vigilance and affective well-being in everyday life: Combining smartphone logging with experience sampling. Media Psychology, 24(5), 581-605.",https://zenodo.org/records/22953104,CC BY 4.0,CC BY 4.0,NA,"Experience sampling, 8 prompts a day between 09:00 and 21:00 for 5 working days, 77 Dutch undergraduate students: seven bipolar mood items after 'At this moment, I feel:' (tired-awake, content-discontent, agitated-calm, full of energy-without energy, unwell-well, relaxed-tense, depressed-happy). 1..7; discontent, without_energy and tense run towards the negative pole."," @article{Johannes_2020, title={The relationship between online vigilance and affective well-being in everyday life: Combining smartphone logging with experience sampling}, volume={24}, ISSN={1532-785X}, url={http://dx.doi.org/10.1080/15213269.2020.1768122}, DOI={10.1080/15213269.2020.1768122}, number={5}, journal={Media Psychology}, publisher={Informa UK Limited}, author={Johannes, Niklas and Meier, Adrian and Reinecke, Leonard and Ehlert, Saara and Setiawan, Dinda Nuranissa and Walasek, Nicole and Dienlin, Tobias and Buijzen, Moniek and Veling, Harm}, year={2020}, month=May, pages={581–605} }
+johannes_2021_mood,10.1080/15213269.2020.1768122,10.5281/zenodo.22953104,"Johannes, N., Meier, A., Reinecke, L., Ehlert, S., Setiawan, D. N., Walasek, N., Dienlin, T., Buijzen, M., & Veling, H. (2021). The relationship between online vigilance and affective well-being in everyday life: Combining smartphone logging with experience sampling. Media Psychology, 24(5), 581-605.",https://zenodo.org/records/22953104,CC BY 4.0,CC BY 4.0,NA,"Experience sampling, 8 prompts a day between 09:00 and 21:00 for 5 working days, 77 Dutch undergraduate students (76 in this table; see Notes): seven bipolar mood items after 'At this moment, I feel:' (tired-awake, content-discontent, agitated-calm, full of energy-without energy, unwell-well, relaxed-tense, depressed-happy). 1..7; discontent, without_energy and tense run towards the negative pole."," @article{Johannes_2020, title={The relationship between online vigilance and affective well-being in everyday life: Combining smartphone logging with experience sampling}, volume={24}, ISSN={1532-785X}, url={http://dx.doi.org/10.1080/15213269.2020.1768122}, DOI={10.1080/15213269.2020.1768122}, number={5}, journal={Media Psychology}, publisher={Informa UK Limited}, author={Johannes, Niklas and Meier, Adrian and Reinecke, Leonard and Ehlert, Saara and Setiawan, Dinda Nuranissa and Walasek, Nicole and Dienlin, Tobias and Buijzen, Moniek and Veling, Harm}, year={2020}, month=May, pages={581–605} }
 ",openESM
 johannisson_2016_ipip_neo,10.7717/peerj.2245,NA,Johannisson (2016). Correlations between personality traits and specific groups of alpha waves in the human EEG. PeerJ.,https://europepmc.org/article/PMC/PMC4957988,CC BY 4.0,CC BY 4.0,NA,"120-item IPIP-NEO personality inventory (1-5 Likert), n=200"," @article{Johannisson_2016, title={Correlations between personality traits and specific groups of alpha waves in the human EEG}, volume={4}, ISSN={2167-8359}, url={http://dx.doi.org/10.7717/peerj.2245}, DOI={10.7717/peerj.2245}, journal={PeerJ}, publisher={PeerJ}, author={Johannisson, Tomas}, year={2016}, month=July, pages={e2245} }
 ",
@@ -31217,6 +31844,56 @@ kumar_2022_subjective_norm,NA,10.17632/b4pgdk4s9z,Rakesh Kumar (2022). Organic F
 kumlander_2018_bdi,10.1371/journal.pone.0207706,NA,"Kumlander, S., Lahtinen, O., Turunen, T., & Salmivalli, C. (2018). Two is more valid than one, but is six even better? The factor structure of the Self-Compassion Scale (SCS). PLOS ONE, 13(12), e0207706. https://doi.org/10.1371/journal.pone.0207706",https://doi.org/10.6084/m9.figshare.7426262,CC BY 4.0,CC BY 4.0,NA,"Revised (Raitasalo) Beck Depression Inventory, 13 items on a 1-5 scale, Finnish sample; first measurement wave only. 14,791 responses from 1,703 respondents on 13 items.","@article{Kumlander_2018, title={Two is more valid than one, but is six even better? The factor structure of the Self-Compassion Scale (SCS)}, volume={13}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0207706}, DOI={10.1371/journal.pone.0207706}, number={12}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Kumlander, Sonja and Lahtinen, Oskari and Turunen, Tiina and Salmivalli, Christina}, editor={Kueh, Yee Cheng}, year={2018}, month=Dec, pages={e0207706} }
 ",
 kumlander_2018_scs,10.1371/journal.pone.0207706,NA,"Kumlander, S., Lahtinen, O., Turunen, T., & Salmivalli, C. (2018). Two is more valid than one, but is six even better? The factor structure of the Self-Compassion Scale (SCS). PLOS ONE, 13(12), e0207706. https://doi.org/10.1371/journal.pone.0207706",https://doi.org/10.6084/m9.figshare.7426262,CC BY 4.0,CC BY 4.0,NA,"Self-Compassion Scale (SCS), 26 items on a 1-5 scale, Finnish sample; first measurement wave only. 29,639 responses from 1,710 respondents on 26 items.","@article{Kumlander_2018, title={Two is more valid than one, but is six even better? The factor structure of the Self-Compassion Scale (SCS)}, volume={13}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0207706}, DOI={10.1371/journal.pone.0207706}, number={12}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Kumlander, Sonja and Lahtinen, Oskari and Turunen, Tiina and Salmivalli, Christina}, editor={Kueh, Yee Cheng}, year={2018}, month=Dec, pages={e0207706} }
+",
+kuo_2025_ai_continued_use,NA,10.17632/hx6m853xks,"Kuo, F.-H., & Chen, T.-C. (2025). Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses [Data set]. Mendeley Data. https://doi.org/10.17632/hx6m853xks",https://data.mendeley.com/datasets/hx6m853xks,CC BY 4.0,CC BY 4.0,NA,"Continued use of AI learning, 4 items, resp 1-5 observed. 301 university students in mainland China using AI tools.","@misc{https://doi.org/10.17632/hx6m853xks,
+  doi = {10.17632/HX6M853XKS},
+  url = {https://data.mendeley.com/datasets/hx6m853xks},
+  author = {fu hsiang, kuo and Chen, Tsung-Chun},
+  keywords = {Social Sciences},
+  title = {Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+kuo_2025_ai_ease_of_use,NA,10.17632/hx6m853xks,"Kuo, F.-H., & Chen, T.-C. (2025). Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses [Data set]. Mendeley Data. https://doi.org/10.17632/hx6m853xks",https://data.mendeley.com/datasets/hx6m853xks,CC BY 4.0,CC BY 4.0,NA,"Perceived ease of use of AI learning systems, 4 items, resp 1-5 observed. 301 university students in mainland China using AI tools.","@misc{https://doi.org/10.17632/hx6m853xks,
+  doi = {10.17632/HX6M853XKS},
+  url = {https://data.mendeley.com/datasets/hx6m853xks},
+  author = {fu hsiang, kuo and Chen, Tsung-Chun},
+  keywords = {Social Sciences},
+  title = {Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+kuo_2025_ai_intention_to_use,NA,10.17632/hx6m853xks,"Kuo, F.-H., & Chen, T.-C. (2025). Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses [Data set]. Mendeley Data. https://doi.org/10.17632/hx6m853xks",https://data.mendeley.com/datasets/hx6m853xks,CC BY 4.0,CC BY 4.0,NA,"Intention to use AI learning systems, 4 items, resp 1-5 observed. 301 university students in mainland China using AI tools.","@misc{https://doi.org/10.17632/hx6m853xks,
+  doi = {10.17632/HX6M853XKS},
+  url = {https://data.mendeley.com/datasets/hx6m853xks},
+  author = {fu hsiang, kuo and Chen, Tsung-Chun},
+  keywords = {Social Sciences},
+  title = {Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+kuo_2025_ai_learning_attitude,NA,10.17632/hx6m853xks,"Kuo, F.-H., & Chen, T.-C. (2025). Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses [Data set]. Mendeley Data. https://doi.org/10.17632/hx6m853xks",https://data.mendeley.com/datasets/hx6m853xks,CC BY 4.0,CC BY 4.0,NA,"Attitude toward AI-based learning, 4 items, resp 1-5 observed. 301 university students in mainland China using AI tools.","@misc{https://doi.org/10.17632/hx6m853xks,
+  doi = {10.17632/HX6M853XKS},
+  url = {https://data.mendeley.com/datasets/hx6m853xks},
+  author = {fu hsiang, kuo and Chen, Tsung-Chun},
+  keywords = {Social Sciences},
+  title = {Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+kuo_2025_ai_perceived_usefulness,NA,10.17632/hx6m853xks,"Kuo, F.-H., & Chen, T.-C. (2025). Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses [Data set]. Mendeley Data. https://doi.org/10.17632/hx6m853xks",https://data.mendeley.com/datasets/hx6m853xks,CC BY 4.0,CC BY 4.0,NA,"Perceived usefulness of AI learning, 4 items, resp 1-5 observed. 301 university students in mainland China using AI tools.","@misc{https://doi.org/10.17632/hx6m853xks,
+  doi = {10.17632/HX6M853XKS},
+  url = {https://data.mendeley.com/datasets/hx6m853xks},
+  author = {fu hsiang, kuo and Chen, Tsung-Chun},
+  keywords = {Social Sciences},
+  title = {Factors Influencing Chinese University Students' Learning Attitudes and Intentions for Continuous Use of Artificial Intelligence Courses},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
 ",
 kurach2026_financial_literacy,NA,10.7910/dvn/8xguzi,"Kurach, R. (2026). Replication Data for: Financial literacy under intrinsic and extrinsic motivation. A survey-experimental research. Harvard Dataverse.",https://doi.org/10.7910/DVN/8XGUZI,CC0 1.0,CC0 1.0,NA,"Financial literacy quiz (3 items, binary correct/incorrect) under intrinsic/extrinsic motivation treatment conditions, N=778","@misc{https://doi.org/10.7910/dvn/8xguzi,
   doi = {10.7910/DVN/8XGUZI},
@@ -37359,6 +38036,16 @@ mbps_vangsness_2019,NA,10.17605/OSF.IO/R7WCX,"Vangsness, L., Voss, N. M., Maddox
 ",
 mcauliffe_2025_thirdpartypunishment,10.1038/s44271-025-00220-x,NA,"McAuliffe, K., Bangayan, S., Callaghan, T. et al. Across six societies children engage in costly third-party punishment of unfair sharing. Commun Psychol 3, 43 (2025).",https://osf.io/6nm2s/files/osfstorage?view_only=83989fdb987d428dabf796df541b7829,CC BY 4.0,CC BY 4.0,NA,third-party punishment of unfair sharing among children," @article{McAuliffe_2025, title={Across six societies children engage in costly third-party punishment of unfair sharing}, volume={3}, ISSN={2731-9121}, url={http://dx.doi.org/10.1038/s44271-025-00220-x}, DOI={10.1038/s44271-025-00220-x}, number={1}, journal={Communications Psychology}, publisher={Springer Science and Business Media LLC}, author={McAuliffe, Katherine and Bangayan, Samantha and Callaghan, Tara and Corbit, John and Dixson, Henry G. W. and Dunham, Yarrow and Finkel, Ann and Otali, Emily and Riddick, Sophie and Tusiime, Patrick and Warneken, Felix}, year={2025}, month=Mar }
 ",
+mccall_2026_anxiety,10.1186/s40359-026-04438-0,10.6084/m9.figshare.31976897.v1,Timothy Mc Call; Gloria Düllberg; Michel Rinderhagen; Jonas Rickermann; Laura Niediek; Kristin Liebner; Maria Leidinger; Carlotta Louisa Westfeld; Jan Kössendrup; Anna Lisa Schmid (2026). Additional file 1 of Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.31976897.v1,https://springernature.figshare.com/articles/dataset/Additional_file_1_of_Determinants_of_climate_anxiety_and_willingness_for_climate-friendly_behavioral_change_in_German_students_a_quantitative_study/31976897,CC BY 4.0,CC BY 4.0,NA,"Anxiety, 10 items, resp 1-8 observed. 528 students at German universities; anxiety, Big Five, nature connectedness, climate anxiety. Covariates: cov_age_group, cov_gender, cov_data_source."," @article{Mc_Call_2026, title={Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study}, volume={14}, ISSN={2050-7283}, url={http://dx.doi.org/10.1186/s40359-026-04438-0}, DOI={10.1186/s40359-026-04438-0}, number={1}, journal={BMC Psychology}, publisher={Springer Science and Business Media LLC}, author={Mc Call, Timothy and Düllberg, Gloria and Rinderhagen, Michel and Rickermann, Jonas and Niediek, Laura and Liebner, Kristin and Leidinger, Maria and Westfeld, Carlotta Louisa and Kössendrup, Jan and Schmid, Anna Lisa}, year={2026}, month=Apr }
+",
+mccall_2026_bfi10,10.1186/s40359-026-04438-0,10.6084/m9.figshare.31976897.v1,Timothy Mc Call; Gloria Düllberg; Michel Rinderhagen; Jonas Rickermann; Laura Niediek; Kristin Liebner; Maria Leidinger; Carlotta Louisa Westfeld; Jan Kössendrup; Anna Lisa Schmid (2026). Additional file 1 of Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.31976897.v1,https://springernature.figshare.com/articles/dataset/Additional_file_1_of_Determinants_of_climate_anxiety_and_willingness_for_climate-friendly_behavioral_change_in_German_students_a_quantitative_study/31976897,CC BY 4.0,CC BY 4.0,NA,"Bfi10, 10 items, resp 1-5 observed. 528 students at German universities; anxiety, Big Five, nature connectedness, climate anxiety. Covariates: cov_age_group, cov_gender, cov_data_source."," @article{Mc_Call_2026, title={Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study}, volume={14}, ISSN={2050-7283}, url={http://dx.doi.org/10.1186/s40359-026-04438-0}, DOI={10.1186/s40359-026-04438-0}, number={1}, journal={BMC Psychology}, publisher={Springer Science and Business Media LLC}, author={Mc Call, Timothy and Düllberg, Gloria and Rinderhagen, Michel and Rickermann, Jonas and Niediek, Laura and Liebner, Kristin and Leidinger, Maria and Westfeld, Carlotta Louisa and Kössendrup, Jan and Schmid, Anna Lisa}, year={2026}, month=Apr }
+",
+mccall_2026_climate_anxiety,10.1186/s40359-026-04438-0,10.6084/m9.figshare.31976897.v1,Timothy Mc Call; Gloria Düllberg; Michel Rinderhagen; Jonas Rickermann; Laura Niediek; Kristin Liebner; Maria Leidinger; Carlotta Louisa Westfeld; Jan Kössendrup; Anna Lisa Schmid (2026). Additional file 1 of Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.31976897.v1,https://springernature.figshare.com/articles/dataset/Additional_file_1_of_Determinants_of_climate_anxiety_and_willingness_for_climate-friendly_behavioral_change_in_German_students_a_quantitative_study/31976897,CC BY 4.0,CC BY 4.0,NA,"Climate anxiety, 13 items, resp 1-7 observed. 528 students at German universities; anxiety, Big Five, nature connectedness, climate anxiety. Covariates: cov_age_group, cov_gender, cov_data_source."," @article{Mc_Call_2026, title={Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study}, volume={14}, ISSN={2050-7283}, url={http://dx.doi.org/10.1186/s40359-026-04438-0}, DOI={10.1186/s40359-026-04438-0}, number={1}, journal={BMC Psychology}, publisher={Springer Science and Business Media LLC}, author={Mc Call, Timothy and Düllberg, Gloria and Rinderhagen, Michel and Rickermann, Jonas and Niediek, Laura and Liebner, Kristin and Leidinger, Maria and Westfeld, Carlotta Louisa and Kössendrup, Jan and Schmid, Anna Lisa}, year={2026}, month=Apr }
+",
+mccall_2026_climate_behav_willingness,10.1186/s40359-026-04438-0,10.6084/m9.figshare.31976897.v1,Timothy Mc Call; Gloria Düllberg; Michel Rinderhagen; Jonas Rickermann; Laura Niediek; Kristin Liebner; Maria Leidinger; Carlotta Louisa Westfeld; Jan Kössendrup; Anna Lisa Schmid (2026). Additional file 1 of Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.31976897.v1,https://springernature.figshare.com/articles/dataset/Additional_file_1_of_Determinants_of_climate_anxiety_and_willingness_for_climate-friendly_behavioral_change_in_German_students_a_quantitative_study/31976897,CC BY 4.0,CC BY 4.0,NA,"Climate behav willingness, 6 items, resp 1-5 observed. 528 students at German universities; anxiety, Big Five, nature connectedness, climate anxiety. Covariates: cov_age_group, cov_gender, cov_data_source."," @article{Mc_Call_2026, title={Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study}, volume={14}, ISSN={2050-7283}, url={http://dx.doi.org/10.1186/s40359-026-04438-0}, DOI={10.1186/s40359-026-04438-0}, number={1}, journal={BMC Psychology}, publisher={Springer Science and Business Media LLC}, author={Mc Call, Timothy and Düllberg, Gloria and Rinderhagen, Michel and Rickermann, Jonas and Niediek, Laura and Liebner, Kristin and Leidinger, Maria and Westfeld, Carlotta Louisa and Kössendrup, Jan and Schmid, Anna Lisa}, year={2026}, month=Apr }
+",
+mccall_2026_connectedness_to_nature,10.1186/s40359-026-04438-0,10.6084/m9.figshare.31976897.v1,Timothy Mc Call; Gloria Düllberg; Michel Rinderhagen; Jonas Rickermann; Laura Niediek; Kristin Liebner; Maria Leidinger; Carlotta Louisa Westfeld; Jan Kössendrup; Anna Lisa Schmid (2026). Additional file 1 of Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.31976897.v1,https://springernature.figshare.com/articles/dataset/Additional_file_1_of_Determinants_of_climate_anxiety_and_willingness_for_climate-friendly_behavioral_change_in_German_students_a_quantitative_study/31976897,CC BY 4.0,CC BY 4.0,NA,"Connectedness to nature, 14 items, resp 1-7 observed. 528 students at German universities; anxiety, Big Five, nature connectedness, climate anxiety. Covariates: cov_age_group, cov_gender, cov_data_source."," @article{Mc_Call_2026, title={Determinants of climate anxiety and willingness for climate-friendly behavioral change in German students: a quantitative study}, volume={14}, ISSN={2050-7283}, url={http://dx.doi.org/10.1186/s40359-026-04438-0}, DOI={10.1186/s40359-026-04438-0}, number={1}, journal={BMC Psychology}, publisher={Springer Science and Business Media LLC}, author={Mc Call, Timothy and Düllberg, Gloria and Rinderhagen, Michel and Rickermann, Jonas and Niediek, Laura and Liebner, Kristin and Leidinger, Maria and Westfeld, Carlotta Louisa and Kössendrup, Jan and Schmid, Anna Lisa}, year={2026}, month=Apr }
+",
 mccarlie_2022_ortho_literacy,10.1371/journal.pone.0273328,NA,"McCarlie VW Jr, Phillips ME, Price BD, Taylor PB, Eckert GJ, Stewart KT (2022) Orthodontic and oral health literacy in adults. PLoS ONE 17(8): e0273328.",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0273328.s001,CC BY 4.0,CC BY 4.0,NA,11-item binary orthodontic-literacy knowledge quiz administered to adult dental-clinic patients," @article{McCarlie_2022, title={Orthodontic and oral health literacy in adults}, volume={17}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0273328}, DOI={10.1371/journal.pone.0273328}, number={8}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={McCarlie, V. Wallace and Phillips, Morgan E. and Price, Barry D. and Taylor, Peyton B. and Eckert, George J. and Stewart, Kelton T.}, editor={Chaubal, Tanay}, year={2022}, month=Aug, pages={e0273328} }
 ",
 mcenaney_2023_aq10,NA,10.6084/m9.figshare.21747236.v2,"McEnaney, E., & Ryan, C. (2023). alexithymia_measurement_emotional vocabulary.xlsx. figshare, v2.",https://figshare.com/articles/dataset/alexithymia_emotional_vocabulary_McEnaney_Ryan_xlsx/21747236,CC BY 4.0,CC BY 4.0,NA,"The 10-item Autism Spectrum Quotient screener (AQ-10), scored 0/1. 366 participants in an online study of alexithymia, emotional vocabulary, verbal IQ and autistic traits. Covariates: age, gender, nationality, country of residence, education, occupation. id is shared across the three tables built from this deposit, so they can be joined.","@misc{https://doi.org/10.6084/m9.figshare.21747236.v2,
@@ -39230,6 +39917,76 @@ moore_2023_who5,NA,10.7910/DVN/GNIOTF,"Moore, J. (2023). Benefit finding and wel
   year = {2023}
 }
 ",
+moraes_2026_genai_attitude,NA,10.17632/769sj5bzxx,"de Oliveira Moraes, R. (2026). Acceptance of Generative Artificial Intelligence Technologies Among Office Employees [Data set]. Mendeley Data. https://doi.org/10.17632/769sj5bzxx",https://data.mendeley.com/datasets/769sj5bzxx,CC BY 4.0,CC BY 4.0,NA,"Attitude toward generative AI, 4 items, resp 1-5 observed. 144 office employees; block names read from the Portuguese code prefixes.","@misc{https://doi.org/10.17632/769sj5bzxx,
+  doi = {10.17632/769SJ5BZXX},
+  url = {https://data.mendeley.com/datasets/769sj5bzxx},
+  author = {de Oliveira Moraes, Renato},
+  keywords = {Database},
+  title = {Acceptance of Generative Artificial Intelligence Technologies Among Office Employees},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+moraes_2026_genai_ease_of_use,NA,10.17632/769sj5bzxx,"de Oliveira Moraes, R. (2026). Acceptance of Generative Artificial Intelligence Technologies Among Office Employees [Data set]. Mendeley Data. https://doi.org/10.17632/769sj5bzxx",https://data.mendeley.com/datasets/769sj5bzxx,CC BY 4.0,CC BY 4.0,NA,"Generative AI perceived ease of use, 5 items, resp 1-5 observed. 144 office employees; block names read from the Portuguese code prefixes.","@misc{https://doi.org/10.17632/769sj5bzxx,
+  doi = {10.17632/769SJ5BZXX},
+  url = {https://data.mendeley.com/datasets/769sj5bzxx},
+  author = {de Oliveira Moraes, Renato},
+  keywords = {Database},
+  title = {Acceptance of Generative Artificial Intelligence Technologies Among Office Employees},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+moraes_2026_genai_intention,NA,10.17632/769sj5bzxx,"de Oliveira Moraes, R. (2026). Acceptance of Generative Artificial Intelligence Technologies Among Office Employees [Data set]. Mendeley Data. https://doi.org/10.17632/769sj5bzxx",https://data.mendeley.com/datasets/769sj5bzxx,CC BY 4.0,CC BY 4.0,NA,"Intention to use generative AI, 5 items, resp 2-5 observed. 144 office employees; block names read from the Portuguese code prefixes.","@misc{https://doi.org/10.17632/769sj5bzxx,
+  doi = {10.17632/769SJ5BZXX},
+  url = {https://data.mendeley.com/datasets/769sj5bzxx},
+  author = {de Oliveira Moraes, Renato},
+  keywords = {Database},
+  title = {Acceptance of Generative Artificial Intelligence Technologies Among Office Employees},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+moraes_2026_genai_quality,NA,10.17632/769sj5bzxx,"de Oliveira Moraes, R. (2026). Acceptance of Generative Artificial Intelligence Technologies Among Office Employees [Data set]. Mendeley Data. https://doi.org/10.17632/769sj5bzxx",https://data.mendeley.com/datasets/769sj5bzxx,CC BY 4.0,CC BY 4.0,NA,"Perceived quality of generative AI, 3 items, resp 1-5 observed. 144 office employees; block names read from the Portuguese code prefixes.","@misc{https://doi.org/10.17632/769sj5bzxx,
+  doi = {10.17632/769SJ5BZXX},
+  url = {https://data.mendeley.com/datasets/769sj5bzxx},
+  author = {de Oliveira Moraes, Renato},
+  keywords = {Database},
+  title = {Acceptance of Generative Artificial Intelligence Technologies Among Office Employees},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+moraes_2026_genai_subjective_norm,NA,10.17632/769sj5bzxx,"de Oliveira Moraes, R. (2026). Acceptance of Generative Artificial Intelligence Technologies Among Office Employees [Data set]. Mendeley Data. https://doi.org/10.17632/769sj5bzxx",https://data.mendeley.com/datasets/769sj5bzxx,CC BY 4.0,CC BY 4.0,NA,"Subjective norm (generative AI use), 4 items, resp 1-5 observed. 144 office employees; block names read from the Portuguese code prefixes.","@misc{https://doi.org/10.17632/769sj5bzxx,
+  doi = {10.17632/769SJ5BZXX},
+  url = {https://data.mendeley.com/datasets/769sj5bzxx},
+  author = {de Oliveira Moraes, Renato},
+  keywords = {Database},
+  title = {Acceptance of Generative Artificial Intelligence Technologies Among Office Employees},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+moraes_2026_genai_trust,NA,10.17632/769sj5bzxx,"de Oliveira Moraes, R. (2026). Acceptance of Generative Artificial Intelligence Technologies Among Office Employees [Data set]. Mendeley Data. https://doi.org/10.17632/769sj5bzxx",https://data.mendeley.com/datasets/769sj5bzxx,CC BY 4.0,CC BY 4.0,NA,"Trust in generative AI, 4 items, resp 1-5 observed. 144 office employees; block names read from the Portuguese code prefixes.","@misc{https://doi.org/10.17632/769sj5bzxx,
+  doi = {10.17632/769SJ5BZXX},
+  url = {https://data.mendeley.com/datasets/769sj5bzxx},
+  author = {de Oliveira Moraes, Renato},
+  keywords = {Database},
+  title = {Acceptance of Generative Artificial Intelligence Technologies Among Office Employees},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+moraes_2026_genai_usefulness,NA,10.17632/769sj5bzxx,"de Oliveira Moraes, R. (2026). Acceptance of Generative Artificial Intelligence Technologies Among Office Employees [Data set]. Mendeley Data. https://doi.org/10.17632/769sj5bzxx",https://data.mendeley.com/datasets/769sj5bzxx,CC BY 4.0,CC BY 4.0,NA,"Generative AI perceived usefulness, 4 items, resp 1-5 observed. 144 office employees; block names read from the Portuguese code prefixes.","@misc{https://doi.org/10.17632/769sj5bzxx,
+  doi = {10.17632/769SJ5BZXX},
+  url = {https://data.mendeley.com/datasets/769sj5bzxx},
+  author = {de Oliveira Moraes, Renato},
+  keywords = {Database},
+  title = {Acceptance of Generative Artificial Intelligence Technologies Among Office Employees},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
 moral_absolutism_goyal_2025_dt,10.1037/pspa0000464,NA,"Goyal, N., De Gregori, L., Savani, K., & Liu, Y. (2025, July 9). Political Ideology and Moral Relativism Dataset Uploads. Retrieved from osf.io/qehna",https://osf.io/qehna/files/osfstorage,Permission via Email,CC BY-NC 4.0,NA,Deontological vs. Utilitarian Reasoning," @article{Goyal_2025, title={Moral absolutism drives support for bans: Unpacking ideological differences in the moral philosophies of conservatives and liberals.}, volume={129}, ISSN={0022-3514}, url={http://dx.doi.org/10.1037/pspa0000464}, DOI={10.1037/pspa0000464}, number={5}, journal={Journal of Personality and Social Psychology}, publisher={American Psychological Association (APA)}, author={Goyal, Namrata and De Gregori, Lorenzo and Liu, Yuqi and Savani, Krishna}, year={2025}, month=Nov, pages={788–815} }
 ",
 moral_absolutism_goyal_2025_immorality,10.1037/pspa0000464,NA,"Goyal, N., De Gregori, L., Savani, K., & Liu, Y. (2025, July 9). Political Ideology and Moral Relativism Dataset Uploads. Retrieved from osf.io/qehna",https://osf.io/qehna/files/osfstorage,Permission via Email,CC BY-NC 4.0,NA,"Perceived immorality of 11 issues (abortion, death penalty, euthanasia, hunting, marijuana, homosexuality, gun ownership, bribes, pesticide-contaminated food, refusing charity, old-age homes), 1-7 not at all to extremely immoral; Study 5 of Goyal et al. (2025). 200 respondents."," @article{Goyal_2025, title={Moral absolutism drives support for bans: Unpacking ideological differences in the moral philosophies of conservatives and liberals.}, volume={129}, ISSN={0022-3514}, url={http://dx.doi.org/10.1037/pspa0000464}, DOI={10.1037/pspa0000464}, number={5}, journal={Journal of Personality and Social Psychology}, publisher={American Psychological Association (APA)}, author={Goyal, Namrata and De Gregori, Lorenzo and Liu, Yuqi and Savani, Krishna}, year={2025}, month=Nov, pages={788–815} }
@@ -40654,6 +41411,56 @@ nguyen_2024_swemwbs,NA,10.5281/zenodo.13859254,"Nguyen, M.-H., Sari, N. P. W. P.
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
+nguyen_2025_con,NA,10.17632/5kv7wck78z.1,Duy Nguyen (2025). Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products [Dataset]. Mendeley Data. https://doi.org/10.17632/5kv7wck78z.1,https://data.mendeley.com/datasets/5kv7wck78z,CC BY 4.0,CC BY 4.0,NA,"Con, 3 items, resp 1-5 observed. 387 students in the Mekong Delta, Viet Nam; green purchase intention toward soft drinks. Covariates: cov_birth_year.","@misc{https://doi.org/10.17632/5kv7wck78z.1,
+  doi = {10.17632/5KV7WCK78Z.1},
+  url = {https://data.mendeley.com/datasets/5kv7wck78z/1},
+  author = {Nguyen, Duy},
+  keywords = {Consumer Intention, Green Marketing, Soft Drinks, Environmental Knowledge},
+  title = {Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+nguyen_2025_green_purchase_intention,NA,10.17632/5kv7wck78z.1,Duy Nguyen (2025). Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products [Dataset]. Mendeley Data. https://doi.org/10.17632/5kv7wck78z.1,https://data.mendeley.com/datasets/5kv7wck78z,CC BY 4.0,CC BY 4.0,NA,"Green purchase intention, 6 items, resp 1-5 observed. 387 students in the Mekong Delta, Viet Nam; green purchase intention toward soft drinks. Covariates: cov_birth_year.","@misc{https://doi.org/10.17632/5kv7wck78z.1,
+  doi = {10.17632/5KV7WCK78Z.1},
+  url = {https://data.mendeley.com/datasets/5kv7wck78z/1},
+  author = {Nguyen, Duy},
+  keywords = {Consumer Intention, Green Marketing, Soft Drinks, Environmental Knowledge},
+  title = {Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+nguyen_2025_ima,NA,10.17632/5kv7wck78z.1,Duy Nguyen (2025). Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products [Dataset]. Mendeley Data. https://doi.org/10.17632/5kv7wck78z.1,https://data.mendeley.com/datasets/5kv7wck78z,CC BY 4.0,CC BY 4.0,NA,"Ima, 5 items, resp 1-5 observed. 387 students in the Mekong Delta, Viet Nam; green purchase intention toward soft drinks. Covariates: cov_birth_year.","@misc{https://doi.org/10.17632/5kv7wck78z.1,
+  doi = {10.17632/5KV7WCK78Z.1},
+  url = {https://data.mendeley.com/datasets/5kv7wck78z/1},
+  author = {Nguyen, Duy},
+  keywords = {Consumer Intention, Green Marketing, Soft Drinks, Environmental Knowledge},
+  title = {Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+nguyen_2025_knowledge,NA,10.17632/5kv7wck78z.1,Duy Nguyen (2025). Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products [Dataset]. Mendeley Data. https://doi.org/10.17632/5kv7wck78z.1,https://data.mendeley.com/datasets/5kv7wck78z,CC BY 4.0,CC BY 4.0,NA,"Knowledge, 4 items, resp 1-5 observed. 387 students in the Mekong Delta, Viet Nam; green purchase intention toward soft drinks. Covariates: cov_birth_year.","@misc{https://doi.org/10.17632/5kv7wck78z.1,
+  doi = {10.17632/5KV7WCK78Z.1},
+  url = {https://data.mendeley.com/datasets/5kv7wck78z/1},
+  author = {Nguyen, Duy},
+  keywords = {Consumer Intention, Green Marketing, Soft Drinks, Environmental Knowledge},
+  title = {Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+nguyen_2025_mar,NA,10.17632/5kv7wck78z.1,Duy Nguyen (2025). Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products [Dataset]. Mendeley Data. https://doi.org/10.17632/5kv7wck78z.1,https://data.mendeley.com/datasets/5kv7wck78z,CC BY 4.0,CC BY 4.0,NA,"Mar, 5 items, resp 1-5 observed. 387 students in the Mekong Delta, Viet Nam; green purchase intention toward soft drinks. Covariates: cov_birth_year.","@misc{https://doi.org/10.17632/5kv7wck78z.1,
+  doi = {10.17632/5KV7WCK78Z.1},
+  url = {https://data.mendeley.com/datasets/5kv7wck78z/1},
+  author = {Nguyen, Duy},
+  keywords = {Consumer Intention, Green Marketing, Soft Drinks, Environmental Knowledge},
+  title = {Exploring factors influencing the green purchase intention of Vietnamese students toward soft drink products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
 nguyen_2026_ai_supported_learning,NA,10.17632/zvdf6893rk.1,"Nguyen, X. (2026). Data on teacher responsibility, generative AI-supported learning effectiveness, fellow student collaboration and student psychological well-being in higher education. Mendeley Data.",https://data.mendeley.com/datasets/zvdf6893rk/1,CC BY 4.0,CC BY 4.0,NA,"4 generative-AI-supported learning effectiveness items, 1-5, same respondents.","@misc{https://doi.org/10.17632/zvdf6893rk.1,
   doi = {10.17632/ZVDF6893RK.1},
   url = {https://data.mendeley.com/datasets/zvdf6893rk/1},
@@ -41445,6 +42252,26 @@ ntt_2026_bank_perceived_value,NA,10.5281/zenodo.18548006,"NTT, Nga; Nguyen, Uyen
   publisher = {Zenodo},
   year = {2026},
   copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+nugroho_2026_microplastic_content,NA,10.17632/jz76m3mbbh,"Nugroho, R. S. (2026). The Influence of Microplastic Content on Sustainable Consumption Behavior [Data set]. Mendeley Data. https://doi.org/10.17632/jz76m3mbbh",https://data.mendeley.com/datasets/jz76m3mbbh,CC BY 4.0,CC BY 4.0,NA,"Microplastic awareness and concern, 6 items, resp 1-5 observed. 107 Gen Z respondents in Surabaya, Indonesia.","@misc{https://doi.org/10.17632/jz76m3mbbh,
+  doi = {10.17632/JZ76M3MBBH},
+  url = {https://data.mendeley.com/datasets/jz76m3mbbh},
+  author = {Nugroho, Rio Satria},
+  keywords = {Statistics, FOS: Mathematics, Social Media, Survey},
+  title = {The Influence of Microplastic Content on Sustainable Consumption Behavior},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+nugroho_2026_sustainable_consumption,NA,10.17632/jz76m3mbbh,"Nugroho, R. S. (2026). The Influence of Microplastic Content on Sustainable Consumption Behavior [Data set]. Mendeley Data. https://doi.org/10.17632/jz76m3mbbh",https://data.mendeley.com/datasets/jz76m3mbbh,CC BY 4.0,CC BY 4.0,NA,"Sustainable consumption behavior, 6 items, resp 1-5 observed. 107 Gen Z respondents in Surabaya, Indonesia.","@misc{https://doi.org/10.17632/jz76m3mbbh,
+  doi = {10.17632/JZ76M3MBBH},
+  url = {https://data.mendeley.com/datasets/jz76m3mbbh},
+  author = {Nugroho, Rio Satria},
+  keywords = {Statistics, FOS: Mathematics, Social Media, Survey},
+  title = {The Influence of Microplastic Content on Sustainable Consumption Behavior},
+  publisher = {Mendeley Data},
+  year = {2026}
 }
 ",
 number_pattern_game,NA,10.7910/DVN/A8ZWLF,"Bigelow, E., & Piantadosi, S. T. (2016). A large dataset of generalization patterns in the number game. Journal of Open Psychology Data, 4(1), e4-e4.
@@ -46173,6 +47000,16 @@ purnama_2023_threat,10.12688/f1000research.125318.2,10.5061/dryad.jdfn2z3f0,"Pur
 ",
 puro_2025_prompta_writing,10.1371/journal.pone.0337342,NA,"Puro, V., et al. (2025). PROMPTa - A multifaceted assessment approach to develop writing skills. PLOS ONE.",https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0337342,CC BY 4.0,CC BY 4.0,NA,"Timed writing-task rubric scores across 3 rounds + pre/post test, 11 items, N=46"," @article{Puro_2025, title={PROMPTa—A multifaceted assessment approach to develop writing skills}, volume={20}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0337342}, DOI={10.1371/journal.pone.0337342}, number={12}, journal={PLOS One}, publisher={Public Library of Science (PLoS)}, author={Puro, Vezolu and Nittala, Noel Anurag Prashanth and A, Hariharasudan}, editor={Wong, Wei Lun}, year={2025}, month=Dec, pages={e0337342} }
 ",
+putra_2022_computational_thinking,NA,10.17632/mczmw36h3r,"Putra, Z. H. (2022). Data Gender in Computational Thinking [Data set]. Mendeley Data. https://doi.org/10.17632/mczmw36h3r",https://data.mendeley.com/datasets/mczmw36h3r,CC BY 4.0,CC BY 4.0,NA,"Computational thinking, 22 items, resp 0-1 observed. 120 fifth-grade students in Indonesia; 22 tasks scored 0/1 (decomposition, algorithm, pattern recognition, abstraction).","@misc{https://doi.org/10.17632/mczmw36h3r,
+  doi = {10.17632/MCZMW36H3R},
+  url = {https://data.mendeley.com/datasets/mczmw36h3r},
+  author = {{Zetra Hainul Putra}},
+  title = {Data Gender in Computational Thinking},
+  publisher = {Mendeley},
+  year = {2022},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 putro_2024_creativity,10.1016/j.heliyon.2024.e25479,10.17632/kcvpw2pxh6.1,"Putro, A. K., & Takahashi, Y. (2024). Entrepreneurs' creativity, information technology adoption, and continuance intention: Mediation effects of perceived usefulness and ease of use and the moderation effect of entrepreneurial orientation. Heliyon, 10(4), e25479.",https://doi.org/10.17632/kcvpw2pxh6.1,CC BY 4.0,CC BY 4.0,NA,"Entrepreneurial creativity (8 items, 1-7; Hills et al. / Puhakka), Indonesian, from 265 entrepreneurs registered at Yogyakarta tax offices"," @article{Putro_2024, title={Entrepreneurs’ creativity, information technology adoption, and continuance intention: Mediation effects of perceived usefulness and ease of use and the moderation effect of entrepreneurial orientation}, volume={10}, ISSN={2405-8440}, url={http://dx.doi.org/10.1016/j.heliyon.2024.e25479}, DOI={10.1016/j.heliyon.2024.e25479}, number={3}, journal={Heliyon}, publisher={Elsevier BV}, author={Putro, Adin Kusumo and Takahashi, Yoshi}, year={2024}, month=Feb, pages={e25479} }
 ",
 putro_2024_eo,10.1016/j.heliyon.2024.e25479,10.17632/kcvpw2pxh6.1,"Putro, A. K., & Takahashi, Y. (2024). Entrepreneurs' creativity, information technology adoption, and continuance intention: Mediation effects of perceived usefulness and ease of use and the moderation effect of entrepreneurial orientation. Heliyon, 10(4), e25479.",https://doi.org/10.17632/kcvpw2pxh6.1,CC BY 4.0,CC BY 4.0,NA,"Entrepreneurial orientation (8 items adapted from Miller, 1-7), Indonesian, from 265 entrepreneurs registered at Yogyakarta tax offices","@article{Putro2024,
@@ -46471,6 +47308,50 @@ rahm_2017_shs,10.1371/journal.pone.0171288,NA,"Rahm T, Heise E, Schuldt M (2017)
 rahm_2017_spane,10.1371/journal.pone.0171288,NA,"Rahm T, Heise E, Schuldt M (2017). Measuring the frequency of emotions-validation of the Scale of Positive and Negative Experience (SPANE) in Germany. PLOS ONE, 12(2), e0171288. https://doi.org/10.1371/journal.pone.0171288",https://doi.org/10.1371/journal.pone.0171288.s001,CC BY 4.0,CC BY 4.0,NA,"Scale of Positive and Negative Experience (SPANE, 12 items, the paper's focal instrument, German validation), baseline + 1-month follow-up wave, N=498"," @article{Rahm_2017, title={Measuring the frequency of emotions—validation of the Scale of Positive and Negative Experience (SPANE) in Germany}, volume={12}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0171288}, DOI={10.1371/journal.pone.0171288}, number={2}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Rahm, Tobias and Heise, Elke and Schuldt, Mirijam}, editor={Cipresso, Pietro}, year={2017}, month=Feb, pages={e0171288} }
 ",
 rahm_2017_swls,10.1371/journal.pone.0171288,NA,"Rahm T, Heise E, Schuldt M (2017). Measuring the frequency of emotions-validation of the Scale of Positive and Negative Experience (SPANE) in Germany. PLOS ONE, 12(2), e0171288. https://doi.org/10.1371/journal.pone.0171288",https://doi.org/10.1371/journal.pone.0171288.s001,CC BY 4.0,CC BY 4.0,NA,"Satisfaction With Life Scale (5 items), German sample, N=498"," @article{Rahm_2017, title={Measuring the frequency of emotions—validation of the Scale of Positive and Negative Experience (SPANE) in Germany}, volume={12}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0171288}, DOI={10.1371/journal.pone.0171288}, number={2}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Rahm, Tobias and Heise, Elke and Schuldt, Mirijam}, editor={Cipresso, Pietro}, year={2017}, month=Feb, pages={e0171288} }
+",
+rahmah_2026_brand_experience,NA,10.6084/m9.figshare.33071000.v1,Nurhalidza Fauziah Rahmah (2026). Data Responden Penelitian - Analisis Pengaruh Brand Experience Terhadap Brand Loyalty Melalui Brand Trust dan Brand Love Studi Pada Gen Z Pengguna Produk Skincare Wardah di Jabodetabek [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.33071000.v1,https://doi.org/10.6084/m9.figshare.33071000.v1,CC BY 4.0,CC BY 4.0,NA,"Brand experience, 11 items, resp 1-5 observed. 230 Gen Z Wardah skincare users in Jabodetabek, Indonesia; brand experience to loyalty. Covariates: cov_age_group, cov_gender, cov_occupation, cov_monthly_expenses.","@misc{https://doi.org/10.6084/m9.figshare.33071000.v1,
+  doi = {10.6084/M9.FIGSHARE.33071000.V1},
+  url = {https://figshare.com/articles/dataset/Data_Responden_Penelitian_-_Analisis_Pengaruh_Brand_Experience_Terhadap_Brand_Loyalty_Melalui_Brand_Trust_dan_Brand_Love_Studi_Pada_Gen_Z_Pengguna_Produk_Skincare_Wardah_di_Jabodetabek/33071000/1},
+  author = {Rahmah, Nurhalidza Fauziah},
+  keywords = {Marketing management (incl. strategy and customer relations)},
+  title = {Data Responden Penelitian - Analisis Pengaruh Brand Experience Terhadap Brand Loyalty Melalui Brand Trust dan Brand Love Studi Pada Gen Z Pengguna Produk Skincare Wardah di Jabodetabek},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+rahmah_2026_brand_love,NA,10.6084/m9.figshare.33071000.v1,Nurhalidza Fauziah Rahmah (2026). Data Responden Penelitian - Analisis Pengaruh Brand Experience Terhadap Brand Loyalty Melalui Brand Trust dan Brand Love Studi Pada Gen Z Pengguna Produk Skincare Wardah di Jabodetabek [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.33071000.v1,https://doi.org/10.6084/m9.figshare.33071000.v1,CC BY 4.0,CC BY 4.0,NA,"Brand love, 4 items, resp 1-5 observed. 230 Gen Z Wardah skincare users in Jabodetabek, Indonesia; brand experience to loyalty. Covariates: cov_age_group, cov_gender, cov_occupation, cov_monthly_expenses.","@misc{https://doi.org/10.6084/m9.figshare.33071000.v1,
+  doi = {10.6084/M9.FIGSHARE.33071000.V1},
+  url = {https://figshare.com/articles/dataset/Data_Responden_Penelitian_-_Analisis_Pengaruh_Brand_Experience_Terhadap_Brand_Loyalty_Melalui_Brand_Trust_dan_Brand_Love_Studi_Pada_Gen_Z_Pengguna_Produk_Skincare_Wardah_di_Jabodetabek/33071000/1},
+  author = {Rahmah, Nurhalidza Fauziah},
+  keywords = {Marketing management (incl. strategy and customer relations)},
+  title = {Data Responden Penelitian - Analisis Pengaruh Brand Experience Terhadap Brand Loyalty Melalui Brand Trust dan Brand Love Studi Pada Gen Z Pengguna Produk Skincare Wardah di Jabodetabek},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+rahmah_2026_brand_loyalty,NA,10.6084/m9.figshare.33071000.v1,Nurhalidza Fauziah Rahmah (2026). Data Responden Penelitian - Analisis Pengaruh Brand Experience Terhadap Brand Loyalty Melalui Brand Trust dan Brand Love Studi Pada Gen Z Pengguna Produk Skincare Wardah di Jabodetabek [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.33071000.v1,https://doi.org/10.6084/m9.figshare.33071000.v1,CC BY 4.0,CC BY 4.0,NA,"Brand loyalty, 4 items, resp 1-5 observed. 230 Gen Z Wardah skincare users in Jabodetabek, Indonesia; brand experience to loyalty. Covariates: cov_age_group, cov_gender, cov_occupation, cov_monthly_expenses.","@misc{https://doi.org/10.6084/m9.figshare.33071000.v1,
+  doi = {10.6084/M9.FIGSHARE.33071000.V1},
+  url = {https://figshare.com/articles/dataset/Data_Responden_Penelitian_-_Analisis_Pengaruh_Brand_Experience_Terhadap_Brand_Loyalty_Melalui_Brand_Trust_dan_Brand_Love_Studi_Pada_Gen_Z_Pengguna_Produk_Skincare_Wardah_di_Jabodetabek/33071000/1},
+  author = {Rahmah, Nurhalidza Fauziah},
+  keywords = {Marketing management (incl. strategy and customer relations)},
+  title = {Data Responden Penelitian - Analisis Pengaruh Brand Experience Terhadap Brand Loyalty Melalui Brand Trust dan Brand Love Studi Pada Gen Z Pengguna Produk Skincare Wardah di Jabodetabek},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+rahmah_2026_brand_trust,NA,10.6084/m9.figshare.33071000.v1,Nurhalidza Fauziah Rahmah (2026). Data Responden Penelitian - Analisis Pengaruh Brand Experience Terhadap Brand Loyalty Melalui Brand Trust dan Brand Love Studi Pada Gen Z Pengguna Produk Skincare Wardah di Jabodetabek [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.33071000.v1,https://doi.org/10.6084/m9.figshare.33071000.v1,CC BY 4.0,CC BY 4.0,NA,"Brand trust, 4 items, resp 1-5 observed. 230 Gen Z Wardah skincare users in Jabodetabek, Indonesia; brand experience to loyalty. Covariates: cov_age_group, cov_gender, cov_occupation, cov_monthly_expenses.","@misc{https://doi.org/10.6084/m9.figshare.33071000.v1,
+  doi = {10.6084/M9.FIGSHARE.33071000.V1},
+  url = {https://figshare.com/articles/dataset/Data_Responden_Penelitian_-_Analisis_Pengaruh_Brand_Experience_Terhadap_Brand_Loyalty_Melalui_Brand_Trust_dan_Brand_Love_Studi_Pada_Gen_Z_Pengguna_Produk_Skincare_Wardah_di_Jabodetabek/33071000/1},
+  author = {Rahmah, Nurhalidza Fauziah},
+  keywords = {Marketing management (incl. strategy and customer relations)},
+  title = {Data Responden Penelitian - Analisis Pengaruh Brand Experience Terhadap Brand Loyalty Melalui Brand Trust dan Brand Love Studi Pada Gen Z Pengguna Produk Skincare Wardah di Jabodetabek},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
 ",
 rahman_2022_phq9,10.1371/journal.pone.0269634,NA,"Rahman MA, Dhira TA, Sarker AR, Mehareen J (2022). Validity and reliability of the Patient Health Questionnaire scale (PHQ-9) among university students of Bangladesh. PLOS ONE, 17(6), e0269634. https://doi.org/10.1371/journal.pone.0269634",https://doi.org/10.1371/journal.pone.0269634.s006,CC BY 4.0,CC BY 4.0,NA,"PHQ-9 (9 items), Bangladeshi university students during COVID-19, N=677"," @article{Rahman_2022, title={Validity and reliability of the Patient Health Questionnaire scale (PHQ-9) among university students of Bangladesh}, volume={17}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0269634}, DOI={10.1371/journal.pone.0269634}, number={6}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Rahman, Mahir A. and Dhira, Tahia Anan and Sarker, Abdur Razzaque and Mehareen, Jeenat}, editor={Magalhaes, Pedro Vieira da Silva}, year={2022}, month=June, pages={e0269634} }
 ",
@@ -46832,6 +47713,27 @@ RDatasets_gssabortion,NA,NA,n/a,https://vincentarelbundock.github.io/Rdatasets/,
 }",
 realpic_souza2021,10.3758/s13428-020-01523-z,NA,"Souza, C., Garrido, M.V., Saraiva, M. et al. RealPic: Picture norms of real-world common items. Behav Res 53, 1746–1761 (2021). https://doi.org/10.3758/s13428-020-01523-z",https://osf.io/qn35s/?view_only=9c209e9236b94b2cb74f77f47e7ff390,Permission via Email,CC BY 4.0,NA,Picture norms of common items,"@article{Souza_2021, title={RealPic: Picture norms of real-world common items}, volume={53}, ISSN={1554-3528}, url={http://dx.doi.org/10.3758/s13428-020-01523-z}, DOI={10.3758/s13428-020-01523-z}, number={4}, journal={Behavior Research Methods}, publisher={Springer Science and Business Media LLC}, author={Souza, Cristiane and Garrido, Margarida V. and Saraiva, Magda and Carmo, Joana C.}, year={2021}, month=feb, pages={1746–1761} }
 ",
+rebolledo_2026_csr_perception,NA,NA,"Rebolledo-Aburto, G., Severino-Gonzalez, P., Dote-Pardo, J., Saavedra-Espinosa, P., Jara-Moraga, M., Munoz-Romero, B., & Espinosa-Jaramillo, M. T. (2026). Corporate Social Responsibility and Purchase Intention in the Fashion Industry: Dataset and Materials (Chilean University Consumers). OSF. https://osf.io/ezbv2/",https://osf.io/ezbv2/,CC BY 4.0,CC BY 4.0,NA,"CSR perception (economic, legal, ethical, philanthropic), 16 items, resp 1-6 observed. 455 Chilean university students; six-point agreement scale.","@dataset{Rebolledo-Aburto2026,
+  author = {Rebolledo-Aburto, G. and Severino-Gonzalez, P. and Dote-Pardo, J. and Saavedra-Espinosa, P. and Jara-Moraga, M. and Munoz-Romero, B. and Espinosa-Jaramillo, M. T.},
+  year = {2026},
+  title = {Corporate Social Responsibility and Purchase Intention in the Fashion Industry: Dataset and Materials (Chilean University Consumers)},
+  publisher = {OSF},
+  url = {https://osf.io/ezbv2/}
+}",
+rebolledo_2026_purchase_intention,NA,NA,"Rebolledo-Aburto, G., Severino-Gonzalez, P., Dote-Pardo, J., Saavedra-Espinosa, P., Jara-Moraga, M., Munoz-Romero, B., & Espinosa-Jaramillo, M. T. (2026). Corporate Social Responsibility and Purchase Intention in the Fashion Industry: Dataset and Materials (Chilean University Consumers). OSF. https://osf.io/ezbv2/",https://osf.io/ezbv2/,CC BY 4.0,CC BY 4.0,NA,"Purchase intention, 5 items, resp 1-6 observed. 455 Chilean university students; six-point agreement scale.","@dataset{Rebolledo-Aburto2026,
+  author = {Rebolledo-Aburto, G. and Severino-Gonzalez, P. and Dote-Pardo, J. and Saavedra-Espinosa, P. and Jara-Moraga, M. and Munoz-Romero, B. and Espinosa-Jaramillo, M. T.},
+  year = {2026},
+  title = {Corporate Social Responsibility and Purchase Intention in the Fashion Industry: Dataset and Materials (Chilean University Consumers)},
+  publisher = {OSF},
+  url = {https://osf.io/ezbv2/}
+}",
+rebolledo_2026_purchase_preference,NA,NA,"Rebolledo-Aburto, G., Severino-Gonzalez, P., Dote-Pardo, J., Saavedra-Espinosa, P., Jara-Moraga, M., Munoz-Romero, B., & Espinosa-Jaramillo, M. T. (2026). Corporate Social Responsibility and Purchase Intention in the Fashion Industry: Dataset and Materials (Chilean University Consumers). OSF. https://osf.io/ezbv2/",https://osf.io/ezbv2/,CC BY 4.0,CC BY 4.0,NA,"Purchase preference, 5 items, resp 1-6 observed. 455 Chilean university students; six-point agreement scale.","@dataset{Rebolledo-Aburto2026,
+  author = {Rebolledo-Aburto, G. and Severino-Gonzalez, P. and Dote-Pardo, J. and Saavedra-Espinosa, P. and Jara-Moraga, M. and Munoz-Romero, B. and Espinosa-Jaramillo, M. T.},
+  year = {2026},
+  title = {Corporate Social Responsibility and Purchase Intention in the Fashion Industry: Dataset and Materials (Chilean University Consumers)},
+  publisher = {OSF},
+  url = {https://osf.io/ezbv2/}
+}",
 redline_2026_prosbq,NA,10.7910/DVN/4E3UDL,"Redline, R., Jones, A., & Almonroeder, T. G. (2026). Development and initial validation of a brief 2-item measure of belief in one's professional self [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/4E3UDL",https://doi.org/10.7910/DVN/4E3UDL,CC0 1.0,CC0 1.0,NA,"10-item Professional Self-Belief questionnaire (ProSBq), 1-6. 634 respondents x 10 items = 6340 responses.","@misc{https://doi.org/10.7910/dvn/4e3udl,
   doi = {10.7910/DVN/4E3UDL},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/4E3UDL},
@@ -48912,6 +49814,46 @@ sahin_2026_pmas,10.1080/10447318.2026.2719186,NA,"Sahin, M., Gultekin, M. H., Er
 ",
 sahin_2026_social_desirability,10.1080/10447318.2026.2719186,NA,"Sahin, M., Gultekin, M. H., Erdogdu, F., & Cesur, S. (2026). Psychometric Evaluation of the Turkish Version of the Perceived Moral Agency Scale for Artificial Intelligence. International Journal of Human-Computer Interaction. https://doi.org/10.1080/10447318.2026.2719186",https://zenodo.org/records/21236702,CC BY 4.0,CC BY 4.0,NA,Social desirability scale (13 binary items) completed by 193 Turkish adults in the Turkish PMAS-AI validation study.," @article{Sahin_2026, title={Psychometric Evaluation of the Turkish Version of the Perceived Moral Agency Scale for Artificial Intelligence}, ISSN={1532-7590}, url={http://dx.doi.org/10.1080/10447318.2026.2719186}, DOI={10.1080/10447318.2026.2719186}, journal={International Journal of Human–Computer Interaction}, publisher={Informa UK Limited}, author={Sahin, Melike and Gültekin, Muhammed Huzeyfe and Erdogdu, Furkan and Cesur, Sevim}, year={2026}, month=Aug, pages={1–26} }
 ",
+sahu_2026_co_creation,NA,10.17632/y8mv9m2myr.1,Kailash Kumar Sahu (2026). Understanding the relationship of CSR on Customer Loyalty via Co-creation and Service Quality [Dataset]. Mendeley Data. https://doi.org/10.17632/y8mv9m2myr.1,https://data.mendeley.com/datasets/y8mv9m2myr,CC BY 4.0,CC BY 4.0,NA,"Co creation, 4 items, resp 1-5 observed. 564 luxury-hotel guests in India; CSR, co-creation, service quality and loyalty.","@misc{https://doi.org/10.17632/y8mv9m2myr.1,
+  doi = {10.17632/Y8MV9M2MYR.1},
+  url = {https://data.mendeley.com/datasets/y8mv9m2myr/1},
+  author = {Sahu, Kailash Kumar},
+  keywords = {Structural Equation Modeling, Corporate Social Responsibility, Customer Loyalty},
+  title = {Understanding the relationship of CSR on Customer Loyalty via Co-creation and Service Quality},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+sahu_2026_csr_perception,NA,10.17632/y8mv9m2myr.1,Kailash Kumar Sahu (2026). Understanding the relationship of CSR on Customer Loyalty via Co-creation and Service Quality [Dataset]. Mendeley Data. https://doi.org/10.17632/y8mv9m2myr.1,https://data.mendeley.com/datasets/y8mv9m2myr,CC BY 4.0,CC BY 4.0,NA,"Csr perception, 7 items, resp 1-5 observed. 564 luxury-hotel guests in India; CSR, co-creation, service quality and loyalty.","@misc{https://doi.org/10.17632/y8mv9m2myr.1,
+  doi = {10.17632/Y8MV9M2MYR.1},
+  url = {https://data.mendeley.com/datasets/y8mv9m2myr/1},
+  author = {Sahu, Kailash Kumar},
+  keywords = {Structural Equation Modeling, Corporate Social Responsibility, Customer Loyalty},
+  title = {Understanding the relationship of CSR on Customer Loyalty via Co-creation and Service Quality},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+sahu_2026_customer_loyalty,NA,10.17632/y8mv9m2myr.1,Kailash Kumar Sahu (2026). Understanding the relationship of CSR on Customer Loyalty via Co-creation and Service Quality [Dataset]. Mendeley Data. https://doi.org/10.17632/y8mv9m2myr.1,https://data.mendeley.com/datasets/y8mv9m2myr,CC BY 4.0,CC BY 4.0,NA,"Customer loyalty, 4 items, resp 1-5 observed. 564 luxury-hotel guests in India; CSR, co-creation, service quality and loyalty.","@misc{https://doi.org/10.17632/y8mv9m2myr.1,
+  doi = {10.17632/Y8MV9M2MYR.1},
+  url = {https://data.mendeley.com/datasets/y8mv9m2myr/1},
+  author = {Sahu, Kailash Kumar},
+  keywords = {Structural Equation Modeling, Corporate Social Responsibility, Customer Loyalty},
+  title = {Understanding the relationship of CSR on Customer Loyalty via Co-creation and Service Quality},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+sahu_2026_service_quality,NA,10.17632/y8mv9m2myr.1,Kailash Kumar Sahu (2026). Understanding the relationship of CSR on Customer Loyalty via Co-creation and Service Quality [Dataset]. Mendeley Data. https://doi.org/10.17632/y8mv9m2myr.1,https://data.mendeley.com/datasets/y8mv9m2myr,CC BY 4.0,CC BY 4.0,NA,"Service quality, 5 items, resp 1-5 observed. 564 luxury-hotel guests in India; CSR, co-creation, service quality and loyalty.","@misc{https://doi.org/10.17632/y8mv9m2myr.1,
+  doi = {10.17632/Y8MV9M2MYR.1},
+  url = {https://data.mendeley.com/datasets/y8mv9m2myr/1},
+  author = {Sahu, Kailash Kumar},
+  keywords = {Structural Equation Modeling, Corporate Social Responsibility, Customer Loyalty},
+  title = {Understanding the relationship of CSR on Customer Loyalty via Co-creation and Service Quality},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
 sairitupa_2026_ysis,10.3390/healthcare14080973,10.5281/zenodo.22700294,"Lucchini-Paredes JJ, Flores-Paredes A, Pilco-Pezo J, Peralta-Eugenio G, Sairitupa-Sanchez LZ, Morales-Garcia SB, Rivera-Lozada O, Soto-Casquero P, Morales-Garcia WC (2026). Translation and Validation of a Youth Self-Rated Insomnia Scale (YSIS) for Peruvian Adolescents. Healthcare 14(8):973. https://doi.org/10.3390/healthcare14080973. Data: https://doi.org/10.5281/zenodo.22700294",https://zenodo.org/records/22700294,CC BY 4.0,CC BY 4.0,NA,"Youth Self-Rated Insomnia Scale (YSIS), 8 items, 1-5. 300 Peruvian adolescents aged 13-17 (validation of the Spanish YSIS; Healthcare 2026)."," @article{Lucchini_Paredes_2026, title={Translation and Validation of a Youth Self-Rated Insomnia Scale (YSIS) for Peruvian Adolescents}, volume={14}, ISSN={2227-9032}, url={http://dx.doi.org/10.3390/healthcare14080973}, DOI={10.3390/healthcare14080973}, number={8}, journal={Healthcare}, publisher={MDPI AG}, author={Lucchini-Paredes, Jessica J. and Flores-Paredes, Alcides and Pilco-Pezo, Josue and Peralta-Eugenio, Gutember and Sairitupa-Sanchez, Liset Z. and Morales-García, Sandra B. and Rivera-Lozada, Oriana and Soto-Casquero, Patricia and Morales-García, Wilter C.}, year={2026}, month=Apr, pages={973} }
 ",
 sakai_2026_brand_attachment,NA,10.17632/d7sdn42v4m,"Hiroaki Sakai (2026). Final analytic dataset for perceived value, brand attachment, and brand loyalty intentions across product-category groups [Data set]. Mendeley Data. https://doi.org/10.17632/d7sdn42v4m",https://data.mendeley.com/datasets/d7sdn42v4m,CC BY 4.0,CC BY 4.0,NA,"Brand attachment, 6 items, resp 1-7 observed. 2,092 Japanese consumers attached to a brand (online panel, 2021).","@misc{https://doi.org/10.17632/d7sdn42v4m,
@@ -48994,6 +49936,16 @@ saky_2025_trust,NA,10.5281/zenodo.18034255,"Saky, Darrell (2025). The Influence 
   publisher = {Zenodo},
   year = {2025},
   copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+saleem_2021_gad7,NA,10.17632/djd7xvw6d5.1,Sarosh Saleem; Saadia Shahzad (2021). Reopening of Universities for on-campus teaching in COVID- 19 Pandemic: Status of Generalized Anxiety in medical students [Dataset]. Mendeley Data. https://doi.org/10.17632/djd7xvw6d5.1,https://data.mendeley.com/datasets/djd7xvw6d5,CC BY 4.0,CC BY 4.0,NA,"Gad7, 7 items, resp 0-3 observed. 552 Pakistani medical and dental students before campuses reopened (Sept 2020). Covariates: cov_age, cov_gender, cov_institution_type, cov_year_of_study, cov_residence.","@misc{https://doi.org/10.17632/djd7xvw6d5.1,
+  doi = {10.17632/DJD7XVW6D5.1},
+  url = {https://data.mendeley.com/datasets/djd7xvw6d5/1},
+  author = {Saleem, Sarosh},
+  keywords = {Education, Anxiety, Medical Student, College Student, COVID-19},
+  title = {Reopening of Universities for on-campus teaching in COVID- 19 Pandemic: Status of Generalized Anxiety in medical students},
+  publisher = {Mendeley},
+  year = {2021}
 }
 ",
 salih_2022_ciass,10.1371/journal.pone.0262744,10.17632/gvrk8njd76.1,"Salih MH, Wettergren L, Lindgren H, Erlandsson K, Mekonen H, Derseh L (2022). Translation and psychometric evaluation of chronic illness anticipated stigma scale (CIASS) among patients in Ethiopia. PLOS ONE 17(1): e0262744.",https://doi.org/10.1371/journal.pone.0262744.s002,CC BY 4.0,CC BY 4.0,NA,"Chronic Illness Anticipated Stigma Scale (CIASS), Amharic, 12 items (friends/family, work, healthcare workers), 1 very unlikely .. 5 very likely. 173 adults with a chronic illness at three referral hospitals in Amhara region, Ethiopia, interviewed in Amharic. Covariate: primary chronic diagnosis."," @article{Salih_2022, title={Translation and psychometric evaluation of chronic illness anticipated stigma scale (CIASS) among patients in Ethiopia}, volume={17}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0262744}, DOI={10.1371/journal.pone.0262744}, number={1}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Salih, Mohammed Hassen and Wettergren, Lena and Lindgren, Helena and Erlandsson, Kerstin and Mekonen, Hussen and Derseh, Lemma}, editor={Tu, Wen-Jun}, year={2022}, month=Jan, pages={e0262744} }
@@ -49260,12 +50212,62 @@ saputra_2025_dm_learning_agility,NA,10.6084/m9.figshare.28625300.v1,Nopriadi Sap
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
+saputra_2025_ewa,NA,10.5281/zenodo.17614107,"Saputra, Dony (2025). DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17614107",https://zenodo.org/records/17614107,CC BY 4.0,CC BY 4.0,NA,"Ewa, 6 items, resp 1-5 observed. 250 Indonesian e-wallet users; trust, user experience, security and loyalty.","@misc{https://doi.org/10.5281/zenodo.17614107,
+  doi = {10.5281/ZENODO.17614107},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17614107},
+  author = {Saputra, Dony},
+  title = {DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 saputra_2025_fomo_consumer,NA,10.5281/zenodo.15363490,"Saputra, N. (2025). Dataset of Fear of Missing Out and the Digital Consumer Experience: Gender-Specific Analysis of Digital Moment of Truth [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.15363490",https://zenodo.org/records/15363490,CC BY 4.0,CC BY 4.0,NA,"Fourteen purchase-journey statements on fear of missing out and the digital consumer experience (stock scarcity, social posting, peer parity, information search, comparison, evaluation, trial, after-sales, word of mouth, recommendation) rated 1-5 by 100 Indonesian Nike consumers, 2024-2025.","@misc{https://doi.org/10.5281/zenodo.15363490,
   doi = {10.5281/ZENODO.15363490},
   url = {https://zenodo.org/doi/10.5281/zenodo.15363490},
   author = {Saputra, Nopriadi},
   keywords = {digital consumer behavior, FOMO, Moment of Truth, Social Media, Nike},
   title = {Dataset of Fear of Missing Out and the Digital Consumer Experience:  Gender-Specific Analysis of Digital Moment of Truth},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+saputra_2025_ss,NA,10.5281/zenodo.17614107,"Saputra, Dony (2025). DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17614107",https://zenodo.org/records/17614107,CC BY 4.0,CC BY 4.0,NA,"Ss, 5 items, resp 1-5 observed. 250 Indonesian e-wallet users; trust, user experience, security and loyalty.","@misc{https://doi.org/10.5281/zenodo.17614107,
+  doi = {10.5281/ZENODO.17614107},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17614107},
+  author = {Saputra, Dony},
+  title = {DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+saputra_2025_trust,NA,10.5281/zenodo.17614107,"Saputra, Dony (2025). DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17614107",https://zenodo.org/records/17614107,CC BY 4.0,CC BY 4.0,NA,"Trust, 5 items, resp 1-5 observed. 250 Indonesian e-wallet users; trust, user experience, security and loyalty.","@misc{https://doi.org/10.5281/zenodo.17614107,
+  doi = {10.5281/ZENODO.17614107},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17614107},
+  author = {Saputra, Dony},
+  title = {DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+saputra_2025_uid,NA,10.5281/zenodo.17614107,"Saputra, Dony (2025). DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17614107",https://zenodo.org/records/17614107,CC BY 4.0,CC BY 4.0,NA,"Uid, 5 items, resp 1-5 observed. 250 Indonesian e-wallet users; trust, user experience, security and loyalty.","@misc{https://doi.org/10.5281/zenodo.17614107,
+  doi = {10.5281/ZENODO.17614107},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17614107},
+  author = {Saputra, Dony},
+  title = {DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+saputra_2025_user_experience,NA,10.5281/zenodo.17614107,"Saputra, Dony (2025). DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17614107",https://zenodo.org/records/17614107,CC BY 4.0,CC BY 4.0,NA,"User experience, 4 items, resp 1-5 observed. 250 Indonesian e-wallet users; trust, user experience, security and loyalty.","@misc{https://doi.org/10.5281/zenodo.17614107,
+  doi = {10.5281/ZENODO.17614107},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17614107},
+  author = {Saputra, Dony},
+  title = {DataSet When Trust is Not Enough: The Paradox of User Experience and Security in Building E-Wallet Loyalty},
   publisher = {Zenodo},
   year = {2025},
   copyright = {Creative Commons Attribution 4.0 International}
@@ -49339,6 +50341,50 @@ saputra_2026_sustainable_growth,NA,10.6084/m9.figshare.34691808.v1,"Saputra, N. 
   author = {Saputra, Nopriadi},
   keywords = {Behavioural economics, Business process management, Technology management},
   title = {Dataset of Assessing the Role of Robotic Process Automation in Building Resilience in Supply Chains and Sustainable Growth},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+saragih_2026_corporate_image,NA,10.6084/m9.figshare.33181508.v1,"Saragih, R. I., Raditya, K. R. R., & Sebayang, T. E. (2026). Dataset for: The Impact Of Corporate Social Responsibility, Corporate Image, and Technological Innovation on Corporate Reputation [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33181508.v1",https://figshare.com/articles/dataset/33181508,CC BY 4.0,CC BY 4.0,NA,"Corporate image, 4 items, resp 1-5 observed. 185 consumers in Greater Jakarta rating an electric vehicle brand (anonymised as XYZ).","@misc{https://doi.org/10.6084/m9.figshare.33181508.v1,
+  doi = {10.6084/M9.FIGSHARE.33181508.V1},
+  url = {https://figshare.com/articles/dataset/_b_Dataset_for_b_The_Impact_Of_Corporate_Social_Responsibility_Corporate_Image_and_Technological_Innovation_on_Corporate_Reputation_a_Study_of_Domestic_Market_Perceptions_Regarding_the_Expansion_of_the_Multinational_Brand_XYZ_in_the_Greater/33181508/1},
+  author = {saragih, Raffah izzat and Risyad Raditya, Kemas Raffi and Sebayang, Toto Edrinal},
+  keywords = {Consumer behaviour, Marketing management (incl. strategy and customer relations), International business},
+  title = {<b>Dataset for:</b> The Impact Of Corporate Social Responsibility, Corporate Image, and Technological Innovation on Corporate Reputation: a Study of Domestic Market Perceptions Regarding the Expansion of the Multinational Brand XYZ in the Greater Jakarta Area},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+saragih_2026_corporate_reputation,NA,10.6084/m9.figshare.33181508.v1,"Saragih, R. I., Raditya, K. R. R., & Sebayang, T. E. (2026). Dataset for: The Impact Of Corporate Social Responsibility, Corporate Image, and Technological Innovation on Corporate Reputation [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33181508.v1",https://figshare.com/articles/dataset/33181508,CC BY 4.0,CC BY 4.0,NA,"Corporate reputation, 4 items, resp 1-5 observed. 185 consumers in Greater Jakarta rating an electric vehicle brand (anonymised as XYZ).","@misc{https://doi.org/10.6084/m9.figshare.33181508.v1,
+  doi = {10.6084/M9.FIGSHARE.33181508.V1},
+  url = {https://figshare.com/articles/dataset/_b_Dataset_for_b_The_Impact_Of_Corporate_Social_Responsibility_Corporate_Image_and_Technological_Innovation_on_Corporate_Reputation_a_Study_of_Domestic_Market_Perceptions_Regarding_the_Expansion_of_the_Multinational_Brand_XYZ_in_the_Greater/33181508/1},
+  author = {saragih, Raffah izzat and Risyad Raditya, Kemas Raffi and Sebayang, Toto Edrinal},
+  keywords = {Consumer behaviour, Marketing management (incl. strategy and customer relations), International business},
+  title = {<b>Dataset for:</b> The Impact Of Corporate Social Responsibility, Corporate Image, and Technological Innovation on Corporate Reputation: a Study of Domestic Market Perceptions Regarding the Expansion of the Multinational Brand XYZ in the Greater Jakarta Area},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+saragih_2026_csr,NA,10.6084/m9.figshare.33181508.v1,"Saragih, R. I., Raditya, K. R. R., & Sebayang, T. E. (2026). Dataset for: The Impact Of Corporate Social Responsibility, Corporate Image, and Technological Innovation on Corporate Reputation [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33181508.v1",https://figshare.com/articles/dataset/33181508,CC BY 4.0,CC BY 4.0,NA,"Perceived corporate social responsibility, 4 items, resp 1-5 observed. 185 consumers in Greater Jakarta rating an electric vehicle brand (anonymised as XYZ).","@misc{https://doi.org/10.6084/m9.figshare.33181508.v1,
+  doi = {10.6084/M9.FIGSHARE.33181508.V1},
+  url = {https://figshare.com/articles/dataset/_b_Dataset_for_b_The_Impact_Of_Corporate_Social_Responsibility_Corporate_Image_and_Technological_Innovation_on_Corporate_Reputation_a_Study_of_Domestic_Market_Perceptions_Regarding_the_Expansion_of_the_Multinational_Brand_XYZ_in_the_Greater/33181508/1},
+  author = {saragih, Raffah izzat and Risyad Raditya, Kemas Raffi and Sebayang, Toto Edrinal},
+  keywords = {Consumer behaviour, Marketing management (incl. strategy and customer relations), International business},
+  title = {<b>Dataset for:</b> The Impact Of Corporate Social Responsibility, Corporate Image, and Technological Innovation on Corporate Reputation: a Study of Domestic Market Perceptions Regarding the Expansion of the Multinational Brand XYZ in the Greater Jakarta Area},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+saragih_2026_tech_innovation,NA,10.6084/m9.figshare.33181508.v1,"Saragih, R. I., Raditya, K. R. R., & Sebayang, T. E. (2026). Dataset for: The Impact Of Corporate Social Responsibility, Corporate Image, and Technological Innovation on Corporate Reputation [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33181508.v1",https://figshare.com/articles/dataset/33181508,CC BY 4.0,CC BY 4.0,NA,"Technological innovation, 4 items, resp 1-5 observed. 185 consumers in Greater Jakarta rating an electric vehicle brand (anonymised as XYZ).","@misc{https://doi.org/10.6084/m9.figshare.33181508.v1,
+  doi = {10.6084/M9.FIGSHARE.33181508.V1},
+  url = {https://figshare.com/articles/dataset/_b_Dataset_for_b_The_Impact_Of_Corporate_Social_Responsibility_Corporate_Image_and_Technological_Innovation_on_Corporate_Reputation_a_Study_of_Domestic_Market_Perceptions_Regarding_the_Expansion_of_the_Multinational_Brand_XYZ_in_the_Greater/33181508/1},
+  author = {saragih, Raffah izzat and Risyad Raditya, Kemas Raffi and Sebayang, Toto Edrinal},
+  keywords = {Consumer behaviour, Marketing management (incl. strategy and customer relations), International business},
+  title = {<b>Dataset for:</b> The Impact Of Corporate Social Responsibility, Corporate Image, and Technological Innovation on Corporate Reputation: a Study of Domestic Market Perceptions Regarding the Expansion of the Multinational Brand XYZ in the Greater Jakarta Area},
   publisher = {figshare},
   year = {2026},
   copyright = {Creative Commons Attribution 4.0 International}
@@ -56018,6 +57064,16 @@ temesgen_2025_elephant_conserv_attitude,10.7717/peerj.19428,NA,"Temesgen F, Wark
 ",
 temesgen_2025_elephant_park_attitude,10.7717/peerj.19428,NA,"Temesgen F, Warkineh B (2025). Human-elephant conflicts and attitude of the local communities toward African elephant (Loxodonta africana) conservation in Kafta Sheraro National Park, Tigray region, Ethiopia. PeerJ.",https://europepmc.org/article/PMC/PMC12103844,CC BY 4.0,CC BY 4.0,NA,"7-item attitude scale (5-point Likert) toward Kafta Sheraro National Park conservation, household survey n=395, Tigray, Ethiopia"," @article{Temesgen_2025, title={Human-elephant conflicts and attitude of the local communities toward African elephant (<i>Loxodonta africana</i>) conservation in Kafta Sheraro National Park, Tigray region, Ethiopia}, volume={13}, ISSN={2167-8359}, url={http://dx.doi.org/10.7717/peerj.19428}, DOI={10.7717/peerj.19428}, journal={PeerJ}, publisher={PeerJ}, author={Temesgen, Fitsum and warkineh, Bikila}, year={2025}, month=May, pages={e19428} }
 ",
+temple_2019_cfc14,NA,10.7910/DVN/NR9A7M,"Temple, L. (2019). Health & Wellbeing Study (CFC-14 subset) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/NR9A7M",https://doi.org/10.7910/DVN/NR9A7M,CC0 1.0,CC0 1.0,NA,"Consideration of future consequences (CFC-14), 14 items, resp 1-7 observed. 121 adults in Australia; the 14-item Consideration of Future Consequences scale, items as deposited (no reversal).","@misc{https://doi.org/10.7910/dvn/nr9a7m,
+  doi = {10.7910/DVN/NR9A7M},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/NR9A7M},
+  author = {Temple, Liz},
+  keywords = {Social Sciences},
+  title = {Health &amp; Wellbeing Study (CFC-14 subset)},
+  publisher = {Harvard Dataverse},
+  year = {2019}
+}
+",
 tenan_2024_emcb,NA,10.17632/ckdcw8vys4,Bruno Tenan; Kavita Miadaira  Hamza; Jose Mauro da Costa Hernandez (2024). The nudge influence on choosing sustainable options in online shopping  [Data set]. Mendeley Data. https://doi.org/10.17632/ckdcw8vys4,https://data.mendeley.com/datasets/ckdcw8vys4,CC BY 4.0,CC BY 4.0,NA,"Emcb, 10 items, resp 1-7 observed. 1,398 Brazilian online shoppers in a nudge experiment; ecologically conscious consumer behaviour.","@misc{https://doi.org/10.17632/ckdcw8vys4,
   doi = {10.17632/CKDCW8VYS4},
   url = {https://data.mendeley.com/datasets/ckdcw8vys4},
@@ -56178,6 +57234,61 @@ test_taking_much_2025_mr,10.17605/OSF.IO/9J6HM,NA,"Much, S., Mutak, A., Pohl, S.
 }
 ",
 test_taking_patterns_over_time,10.1016/j.intell.2013.04.005,NA,"Must, O., & Must, A. (2014). Data from “Changes in test-taking patterns over time” concerning the Flynn Effect in Estonia. Journal of Open Psychology Data, 2(1).",https://openpsychologydata.metajnl.com/articles/10.5334/jopd.ab,CC0 1.0,CC0 1.0,NA,"Data collected from Estonian ""National Intelligence Tests"" at two time points (1933/36, 2006)","@article{Must_2013, title={Changes in test-taking patterns over time}, volume={41}, ISSN={0160-2896}, url={http://dx.doi.org/10.1016/j.intell.2013.04.005}, DOI={10.1016/j.intell.2013.04.005}, number={6}, journal={Intelligence}, publisher={Elsevier BV}, author={Must, Olev and Must, Aasa}, year={2013}, month=nov, pages={780–790} }
+",
+thai_2021_government_support,NA,10.6084/m9.figshare.15167982.v1,Thai Siew Bee (2021). Database For E-Wallet Adoption in Malaysia [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.15167982.v1,https://doi.org/10.6084/m9.figshare.15167982.v1,CC0 1.0,CC0 1.0,NA,"Government support, 4 items, resp 1-5 observed. 100 Malaysian e-wallet users; TAM, risk, social influence and government support.","@misc{https://doi.org/10.6084/m9.figshare.15167982.v1,
+  doi = {10.6084/M9.FIGSHARE.15167982.V1},
+  url = {https://figshare.com/articles/dataset/Database_For_E-Wallet_Adoption_in_Malaysia/15167982/1},
+  author = {Siew Bee, Thai},
+  keywords = {140207 Financial Economics, FOS: Economics and business},
+  title = {Database For E-Wallet Adoption in Malaysia},
+  publisher = {figshare},
+  year = {2021},
+  copyright = {Creative Commons Zero v1.0 Universal}
+}
+",
+thai_2021_perceived_ease_of_use,NA,10.6084/m9.figshare.15167982.v1,Thai Siew Bee (2021). Database For E-Wallet Adoption in Malaysia [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.15167982.v1,https://doi.org/10.6084/m9.figshare.15167982.v1,CC0 1.0,CC0 1.0,NA,"Perceived ease of use, 5 items, resp 2-5 observed. 100 Malaysian e-wallet users; TAM, risk, social influence and government support.","@misc{https://doi.org/10.6084/m9.figshare.15167982.v1,
+  doi = {10.6084/M9.FIGSHARE.15167982.V1},
+  url = {https://figshare.com/articles/dataset/Database_For_E-Wallet_Adoption_in_Malaysia/15167982/1},
+  author = {Siew Bee, Thai},
+  keywords = {140207 Financial Economics, FOS: Economics and business},
+  title = {Database For E-Wallet Adoption in Malaysia},
+  publisher = {figshare},
+  year = {2021},
+  copyright = {Creative Commons Zero v1.0 Universal}
+}
+",
+thai_2021_perceived_risk,NA,10.6084/m9.figshare.15167982.v1,Thai Siew Bee (2021). Database For E-Wallet Adoption in Malaysia [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.15167982.v1,https://doi.org/10.6084/m9.figshare.15167982.v1,CC0 1.0,CC0 1.0,NA,"Perceived risk, 5 items, resp 1-5 observed. 100 Malaysian e-wallet users; TAM, risk, social influence and government support.","@misc{https://doi.org/10.6084/m9.figshare.15167982.v1,
+  doi = {10.6084/M9.FIGSHARE.15167982.V1},
+  url = {https://figshare.com/articles/dataset/Database_For_E-Wallet_Adoption_in_Malaysia/15167982/1},
+  author = {Siew Bee, Thai},
+  keywords = {140207 Financial Economics, FOS: Economics and business},
+  title = {Database For E-Wallet Adoption in Malaysia},
+  publisher = {figshare},
+  year = {2021},
+  copyright = {Creative Commons Zero v1.0 Universal}
+}
+",
+thai_2021_perceived_usefulness,NA,10.6084/m9.figshare.15167982.v1,Thai Siew Bee (2021). Database For E-Wallet Adoption in Malaysia [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.15167982.v1,https://doi.org/10.6084/m9.figshare.15167982.v1,CC0 1.0,CC0 1.0,NA,"Perceived usefulness, 4 items, resp 1-5 observed. 100 Malaysian e-wallet users; TAM, risk, social influence and government support.","@misc{https://doi.org/10.6084/m9.figshare.15167982.v1,
+  doi = {10.6084/M9.FIGSHARE.15167982.V1},
+  url = {https://figshare.com/articles/dataset/Database_For_E-Wallet_Adoption_in_Malaysia/15167982/1},
+  author = {Siew Bee, Thai},
+  keywords = {140207 Financial Economics, FOS: Economics and business},
+  title = {Database For E-Wallet Adoption in Malaysia},
+  publisher = {figshare},
+  year = {2021},
+  copyright = {Creative Commons Zero v1.0 Universal}
+}
+",
+thai_2021_social_influence,NA,10.6084/m9.figshare.15167982.v1,Thai Siew Bee (2021). Database For E-Wallet Adoption in Malaysia [Dataset]. figshare. https://doi.org/10.6084/m9.figshare.15167982.v1,https://doi.org/10.6084/m9.figshare.15167982.v1,CC0 1.0,CC0 1.0,NA,"Social influence, 4 items, resp 2-5 observed. 100 Malaysian e-wallet users; TAM, risk, social influence and government support.","@misc{https://doi.org/10.6084/m9.figshare.15167982.v1,
+  doi = {10.6084/M9.FIGSHARE.15167982.V1},
+  url = {https://figshare.com/articles/dataset/Database_For_E-Wallet_Adoption_in_Malaysia/15167982/1},
+  author = {Siew Bee, Thai},
+  keywords = {140207 Financial Economics, FOS: Economics and business},
+  title = {Database For E-Wallet Adoption in Malaysia},
+  publisher = {figshare},
+  year = {2021},
+  copyright = {Creative Commons Zero v1.0 Universal}
+}
 ",
 thanh_2025_attitude,10.1371/journal.pone.0320053,NA,"Thanh NH, Cong BT (2025) Unleashing the green potential: Unraveling the power of environmental concerns in driving employees' green behavior. PLoS One 20(3): e0320053.",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0320053.s002,CC BY 4.0,CC BY 4.0,NA,5-item Attitude subscale (1-5 Likert) from a survey of employee green behavior driven by environmental concerns," @article{Thanh_2025, title={Unleashing the green potential: Unraveling the power of environmental concerns in driving employees’ green behavior}, volume={20}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0320053}, DOI={10.1371/journal.pone.0320053}, number={3}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Thanh, Nhon Hoang and Cong, Bac Truong}, editor={Hazaea, Saddam A.}, year={2025}, month=Mar, pages={e0320053} }
 ",
@@ -57160,6 +58271,46 @@ tran_2023_gi_symptoms,10.1371/journal.pone.0289123,NA,"Tran TTT, Luu MN, Tran LL
 tran_2023_phq9,10.1371/journal.pone.0289123,NA,"Tran TTT, Luu MN, Tran LL, Nguyen D, Quach DT, Hiyama T (2023). Association of mental health conditions and functional gastrointestinal disorders among Vietnamese new-entry medical students. PLOS ONE, 18(7), e0289123. https://doi.org/10.1371/journal.pone.0289123",https://doi.org/10.1371/journal.pone.0289123.s002,CC BY 4.0,CC BY 4.0,NA,"PHQ-9 (9 items), Vietnamese new-entry medical students, N=400"," @article{Tran_2023, title={Association of mental health conditions and functional gastrointestinal disorders among Vietnamese new-entry medical students}, volume={18}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0289123}, DOI={10.1371/journal.pone.0289123}, number={7}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Tran, Tam Thao Tuyet and Luu, Mai Ngoc and Tran, Linh Le and Nguyen, Duy and Quach, Duc Trong and Hiyama, Toru}, editor={Mahadeva, Sanjiv}, year={2023}, month=July, pages={e0289123} }
 ",
 tran_2026_ai_advisory_transparency,10.1371/journal.pone.0353922,NA,"Tran MT, Paseková M (2026) Digital financial literacy and trust in hybrid AI advisory: Explaining perceived private wealth management capability among digitally engaged retail investors in an emerging market. PLoS ONE 21(10): e0353922. https://doi.org/10.1371/journal.pone.0353922",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0353922.s001,CC BY 4.0,CC BY 4.0,NA,"Perceived AI advisory transparency, 3 items, 1 strongly disagree to 5 strongly agree. 249 retail investors. Covariates: gender, age group, education, income, investment experience, risk tolerance."," @article{Tran_2026, title={Digital financial literacy and trust in hybrid AI advisory: Explaining perceived private wealth management capability among digitally engaged retail investors in an emerging market}, volume={21}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0353922}, DOI={10.1371/journal.pone.0353922}, number={10}, journal={PLOS One}, publisher={Public Library of Science (PLoS)}, author={Tran, Minh Tu and Paseková, Marie}, editor={Mohy Ul Din, Sajid}, year={2026}, month=Oct, pages={e0353922} }
+",
+tran_2026_bl_context,NA,10.17632/289trw52t9,"Tran, X. Q. (2026). Evaluating teaching quality in blended learning environments [Data set]. Mendeley Data. https://doi.org/10.17632/289trw52t9",https://data.mendeley.com/datasets/289trw52t9,CC BY 4.0,CC BY 4.0,NA,"Blended learning quality: context, 14 items, resp 1-5 observed. 472 lecturers and students in Vietnam; CIPP-model indicators of blended-learning teaching quality.","@misc{https://doi.org/10.17632/289trw52t9,
+  doi = {10.17632/289TRW52T9},
+  url = {https://data.mendeley.com/datasets/289trw52t9},
+  author = {TRAN, Xuan Quang},
+  keywords = {Education, Blended Learning},
+  title = {Evaluating teaching quality in blended learning environments},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+tran_2026_bl_input,NA,10.17632/289trw52t9,"Tran, X. Q. (2026). Evaluating teaching quality in blended learning environments [Data set]. Mendeley Data. https://doi.org/10.17632/289trw52t9",https://data.mendeley.com/datasets/289trw52t9,CC BY 4.0,CC BY 4.0,NA,"Blended learning quality: input, 19 items, resp 1-5 observed. 472 lecturers and students in Vietnam; CIPP-model indicators of blended-learning teaching quality.","@misc{https://doi.org/10.17632/289trw52t9,
+  doi = {10.17632/289TRW52T9},
+  url = {https://data.mendeley.com/datasets/289trw52t9},
+  author = {TRAN, Xuan Quang},
+  keywords = {Education, Blended Learning},
+  title = {Evaluating teaching quality in blended learning environments},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+tran_2026_bl_process,NA,10.17632/289trw52t9,"Tran, X. Q. (2026). Evaluating teaching quality in blended learning environments [Data set]. Mendeley Data. https://doi.org/10.17632/289trw52t9",https://data.mendeley.com/datasets/289trw52t9,CC BY 4.0,CC BY 4.0,NA,"Blended learning quality: process, 16 items, resp 1-5 observed. 472 lecturers and students in Vietnam; CIPP-model indicators of blended-learning teaching quality.","@misc{https://doi.org/10.17632/289trw52t9,
+  doi = {10.17632/289TRW52T9},
+  url = {https://data.mendeley.com/datasets/289trw52t9},
+  author = {TRAN, Xuan Quang},
+  keywords = {Education, Blended Learning},
+  title = {Evaluating teaching quality in blended learning environments},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+tran_2026_bl_product,NA,10.17632/289trw52t9,"Tran, X. Q. (2026). Evaluating teaching quality in blended learning environments [Data set]. Mendeley Data. https://doi.org/10.17632/289trw52t9",https://data.mendeley.com/datasets/289trw52t9,CC BY 4.0,CC BY 4.0,NA,"Blended learning quality: product, 13 items, resp 1-5 observed. 472 lecturers and students in Vietnam; CIPP-model indicators of blended-learning teaching quality.","@misc{https://doi.org/10.17632/289trw52t9,
+  doi = {10.17632/289TRW52T9},
+  url = {https://data.mendeley.com/datasets/289trw52t9},
+  author = {TRAN, Xuan Quang},
+  keywords = {Education, Blended Learning},
+  title = {Evaluating teaching quality in blended learning environments},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
 ",
 tran_2026_cyber_risk_self_protection,10.1371/journal.pone.0353922,NA,"Tran MT, Paseková M (2026) Digital financial literacy and trust in hybrid AI advisory: Explaining perceived private wealth management capability among digitally engaged retail investors in an emerging market. PLoS ONE 21(10): e0353922. https://doi.org/10.1371/journal.pone.0353922",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0353922.s001,CC BY 4.0,CC BY 4.0,NA,"Cyber-risk self-protection, 3 items, 1 strongly disagree to 5 strongly agree. 249 retail investors. Covariates: gender, age group, education, income, investment experience, risk tolerance."," @article{Tran_2026, title={Digital financial literacy and trust in hybrid AI advisory: Explaining perceived private wealth management capability among digitally engaged retail investors in an emerging market}, volume={21}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0353922}, DOI={10.1371/journal.pone.0353922}, number={10}, journal={PLOS One}, publisher={Public Library of Science (PLoS)}, author={Tran, Minh Tu and Paseková, Marie}, editor={Mohy Ul Din, Sajid}, year={2026}, month=Oct, pages={e0353922} }
 ",
