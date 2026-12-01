@@ -11,8 +11,8 @@ worktree `~/irw-wt/sweep-1130/automated_finding/irw_output/` and `itemtext_outpu
 - [ ] Work `leads/repos_leads_2026-11-30.csv` (156 unworked: 95 recoverable_format, 29 worth_retrying, 9
   aggregate_continuous, 23 pii_suspected).
 - [ ] Code-named, no source found: harlianto_2025_icm/_icd, huang_2022_bl_* x8.
-- [ ] Covariate labels: temple_2019_cfc14 HARVESTED 2026-11-30 (log in ~/.cache/irw/covariate_labels/logs); after
-  publication and the next weekly pipeline run, `build.py`, `audit_gaps.py --write`, PR.
+- [x] Covariate labels: temple_2019_cfc14 built 2026-12-01 (7 covariates, 28 label rows; education codes 5 and 8 both
+  'Postgraduate degree' in the deposit's own SPSS labels).
 
 ## Leads 2026-11-28 (the 2026-11-27 sweep's 163 leads) — 308 tables live on shard 11 (published 2026-11-29)
 
