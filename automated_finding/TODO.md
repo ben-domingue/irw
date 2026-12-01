@@ -7,8 +7,8 @@ worktree `~/irw-wt/sweep-1130/automated_finding/irw_output/` and `itemtext_outpu
 - [x] **Uploaded 2026-11-30 by Claude (Ben's go-ahead in-session):** 51 response tables to the item_response_warehouse_11
   draft (475 -> 526), 51/51 row-count verified; 10 item text tables to the irw_text_4 draft (300 -> 310), 10/10 verified;
   stamped. Ben publishes both drafts.
-- [ ] Issues-page entries owed (itemtext_issues.qmd): nugroho_2026 x2, saragih_2026 x4 -- IRW translation.
-- [ ] Work `leads/repos_leads_2026-11-30.csv` (156 unworked: 95 recoverable_format, 29 worth_retrying, 9
+- [x] Issues-page entries: datapages/irw#477 merged 2026-12-01 (nugroho_2026 x2, saragih_2026 x4 -- IRW translation).
+- [ ] HELD by Ben 2026-11-30 -- do not work until he says so: `leads/repos_leads_2026-11-30.csv` (156 unworked: 95 recoverable_format, 29 worth_retrying, 9
   aggregate_continuous, 23 pii_suspected).
 - [ ] Code-named, no source found: harlianto_2025_icm/_icd, huang_2022_bl_* x8.
 - [x] Covariate labels: temple_2019_cfc14 built 2026-12-01 (7 covariates, 28 label rows; education codes 5 and 8 both
