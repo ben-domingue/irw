@@ -1,5 +1,16 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-11-30 — 51 tables + 10 item text tables staged, not uploaded
+
+Full write-up in `BATCH_LOG.md` (2026-11-30). Branch `ben-domingue/repos-sweep-2026-11-30`; staged files in the
+worktree `~/irw-wt/sweep-1130/automated_finding/irw_output/` and `itemtext_output/`.
+- [ ] Upload: 51 response tables (127,029 responses) to the newest shard draft, then 10 item text tables to irw_text.
+  Stamp itemtext_provenance / mapping_verification after the row-count verify.
+- [ ] Issues-page entries owed (itemtext_issues.qmd): nugroho_2026 x2, saragih_2026 x4 -- IRW translation.
+- [ ] Work `leads/repos_leads_2026-11-30.csv` (156 unworked: 95 recoverable_format, 29 worth_retrying, 9
+  aggregate_continuous, 23 pii_suspected).
+- [ ] Code-named, no source found: harlianto_2025_icm/_icd, huang_2022_bl_* x8.
+
 ## Leads 2026-11-28 (the 2026-11-27 sweep's 163 leads) — 308 tables live on shard 11 (published 2026-11-29)
 
 Full write-up in `BATCH_LOG.md` (2026-11-28). Branch `ben-domingue/repos-leads-2026-11-28`.
