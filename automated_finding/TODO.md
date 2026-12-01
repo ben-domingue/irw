@@ -1,11 +1,12 @@
 # IRW Automated Finding — TODO
 
-## Repos sweep 2026-11-30 — 51 tables + 10 item text tables staged, not uploaded
+## Repos sweep 2026-11-30 — 51 tables + 10 item text tables on the shard 11 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-11-30). Branch `ben-domingue/repos-sweep-2026-11-30`; staged files in the
 worktree `~/irw-wt/sweep-1130/automated_finding/irw_output/` and `itemtext_output/`.
-- [ ] Upload: 51 response tables (127,029 responses) to the newest shard draft, then 10 item text tables to irw_text.
-  Stamp itemtext_provenance / mapping_verification after the row-count verify.
+- [x] **Uploaded 2026-11-30 by Claude (Ben's go-ahead in-session):** 51 response tables to the item_response_warehouse_11
+  draft (475 -> 526), 51/51 row-count verified; 10 item text tables to the irw_text_4 draft (300 -> 310), 10/10 verified;
+  stamped. Ben publishes both drafts.
 - [ ] Issues-page entries owed (itemtext_issues.qmd): nugroho_2026 x2, saragih_2026 x4 -- IRW translation.
 - [ ] Work `leads/repos_leads_2026-11-30.csv` (156 unworked: 95 recoverable_format, 29 worth_retrying, 9
   aggregate_continuous, 23 pii_suspected).

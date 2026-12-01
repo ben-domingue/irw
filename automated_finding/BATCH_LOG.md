@@ -28683,3 +28683,7 @@ live tables only, so the labels are built after publication (TODO).
 Staged: 51 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 51 tags/tags_auto.csv rows, 51
 itemtext_provenance rows, 10 mapping_verification rows, 6 register rows, 135 search_terms_log rows. Response tables in
 `automated_finding/irw_output/` (51), item text in `automated_finding/itemtext_output/` (10), both in the worktree.
+
+**Uploaded 2026-11-30** by Claude (Ben's go-ahead in-session): 51 response tables to the item_response_warehouse_11
+draft (475 -> 526 tables), 51/51 row-count verified by `red_up`; then 10 item text tables to the irw_text_4 draft (300 ->
+310), 10/10 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
