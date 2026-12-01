@@ -14890,6 +14890,34 @@ tekin_2025_trust,cov_settlement_type,4,Köy
 tekin_2025_trust,cov_unit_tenure,1,1-4 Yıl
 tekin_2025_trust,cov_unit_tenure,2,5-8 Yıl
 tekin_2025_trust,cov_unit_tenure,3,9 üstü
+temple_2019_cfc14,cov_born_australia,1,Yes
+temple_2019_cfc14,cov_born_australia,2,No
+temple_2019_cfc14,cov_education,2,Year 8 or below
+temple_2019_cfc14,cov_education,3,Year 9 to 11
+temple_2019_cfc14,cov_education,4,Year 12 or equivalent
+temple_2019_cfc14,cov_education,5,Postgraduate degree
+temple_2019_cfc14,cov_education,6,"Vocational qualification (e.g., TAFE)"
+temple_2019_cfc14,cov_education,7,University degree
+temple_2019_cfc14,cov_education,8,Postgraduate degree
+temple_2019_cfc14,cov_employment,1,Student
+temple_2019_cfc14,cov_employment,2,Employed casually
+temple_2019_cfc14,cov_employment,3,Employed part-time
+temple_2019_cfc14,cov_employment,4,Employed full-time
+temple_2019_cfc14,cov_income,1,"Less than $25,000"
+temple_2019_cfc14,cov_income,2,"$26,000 - $50,000"
+temple_2019_cfc14,cov_income,3,"$51,000 - $75,000"
+temple_2019_cfc14,cov_income,4,"$76,000 - $100,000"
+temple_2019_cfc14,cov_income,5,"$101,000 - $125,000"
+temple_2019_cfc14,cov_income,6,"$126,000 - $150,000"
+temple_2019_cfc14,cov_income,7,"More than $150,000"
+temple_2019_cfc14,cov_relationship_status,1,"Single, never married"
+temple_2019_cfc14,cov_relationship_status,2,"Non-cohabiting relationship (e.g., dating)"
+temple_2019_cfc14,cov_relationship_status,3,Married/ De facto
+temple_2019_cfc14,cov_relationship_status,4,Separated
+temple_2019_cfc14,cov_relationship_status,5,Divorced
+temple_2019_cfc14,cov_relationship_status,6,Widowed
+temple_2019_cfc14,cov_sex,1,Male
+temple_2019_cfc14,cov_sex,2,Female
 tenan_2024_emcb,cov_condition,1,Control
 tenan_2024_emcb,cov_condition,2,Default Nudge
 tenan_2024_emcb,cov_condition,3,Social Norms Nudge
