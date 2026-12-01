@@ -28677,7 +28677,8 @@ SARAGIH-2026-XYZ (ship). **Held:** rebolledo_2026 (CSR items are Maignan 2001; M
 item fused with its instructions). Every other table's provenance row says where its text is. Owed: itemtext_issues.qmd
 entries for nugroho_2026 x2 and saragih_2026 x4 (IRW translation; public_note in each provenance row).
 
-**Covariate labels:** temple_2019_cfc14 reads a .sav with value labels; harvested in this PR.
+**Covariate labels:** temple_2019_cfc14 reads a .sav with value labels; harvested (`--commit HEAD`); `build.py` keeps
+live tables only, so the labels are built after publication (TODO).
 
 Staged: 51 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 51 tags/tags_auto.csv rows, 51
 itemtext_provenance rows, 10 mapping_verification rows, 6 register rows, 135 search_terms_log rows. Response tables in
