@@ -967,6 +967,11 @@ ehealth_rioux_2025_triplep,longitudinal,rule:meta:longitudinal
 elhai_2025_social_phobia,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 elkjaer_2024_policy_support,rct,rule:var:treat
 Ellipse_Corssley_2024,rater_mediated,rule:var:rater
+elshanhaby_2026_ai_authenticity,rct,rule:var:treat
+elshanhaby_2026_brand_trust,rct,rule:var:treat
+elshanhaby_2026_manipulation_check,rct,rule:var:treat
+elshanhaby_2026_parasocial_interaction,rct,rule:var:treat
+elshanhaby_2026_purchase_intention,rct,rule:var:treat
 elsokkary_2026_pdws,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 elson_2024_kidscreen52,clustered,rule:var:cluster_id
 elson_2024_tmdlqi,clustered,rule:var:cluster_id
@@ -1924,6 +1929,7 @@ hannachi_2025_eco_anxiety_cas,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 hannachi_2025_eco_anxiety_cope,brief_cope,name
 hannachi_2025_eco_anxiety_heas,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 hao_2025_foreign_language_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+harlianto_2025_employee_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 haro_2024_emotional_ld,lexical_decision,curated:lexical_decision #1428
 haro_2024_emotional_ld,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 haro_2024_emotional_ld,response_time,rule:var:rt
@@ -2647,6 +2653,8 @@ mazor_2021_tilt,psychophysics,curated:confidence_db #3686
 mazor_2021_tilt,response_time,rule:var:rt
 mazor_2021_tilt,trials,curated:confidence_db #3686
 mcauliffe_2025_thirdpartypunishment,longitudinal,rule:meta:longitudinal
+mccall_2026_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+mccall_2026_climate_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 mcenaney_2023_wordsum,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 mclean_2022_dass21,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 mclean_2022_dass21,dass21,name
@@ -3528,6 +3536,7 @@ sadish_2021_covid_symptoms,longitudinal,rule:meta:longitudinal
 sadish_2021_numeracy,clustered,rule:var:cluster_id
 sadism_west_2026_srp,dark_triad,rule:cname:dark triad|machiavell|narciss|psychopath
 sahin_2026_life_satisfaction,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+saleem_2021_gad7,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 salih_2022_whoqol_bref,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 samaranayake_2026_math_task_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 samaranayake_2026_math_test_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b

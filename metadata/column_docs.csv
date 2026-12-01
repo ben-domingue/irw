@@ -665,6 +665,9 @@ ahmad_2020_pharmacy_satisfaction,cov_visit_frequency,standard_family,renamed,fre
 ahmad_2020_pharmacy_satisfaction,id,standard,built,,data/ahmad_2020_pharmacy_satisfaction.py,125,exact,true
 ahmad_2020_pharmacy_satisfaction,item,standard,built,,data/ahmad_2020_pharmacy_satisfaction.py,148,exact,true
 ahmad_2020_pharmacy_satisfaction,resp,standard,built,,data/ahmad_2020_pharmacy_satisfaction.py,148,exact,true
+ahmad_2026_ai_recommendation_quality,id,standard,built,id_col,data/ahmad_2026_carbon_neutral.py,117,index,true
+ahmad_2026_ai_recommendation_quality,item,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
+ahmad_2026_ai_recommendation_quality,resp,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
 ahmad_2026_ai_reliance,cov_ai_use_freq,standard_family,renamed,B10,data/ahmad_2026_ai_code_trust.py,40,index,true
 ahmad_2026_ai_reliance,cov_b05,standard_family,renamed,B05,data/ahmad_2026_ai_code_trust.py,36,index,true
 ahmad_2026_ai_reliance,cov_b06_months,standard_family,renamed,B06,data/ahmad_2026_ai_code_trust.py,37,index,true
@@ -678,6 +681,18 @@ ahmad_2026_ai_reliance,cov_status,standard_family,renamed,B01,data/ahmad_2026_ai
 ahmad_2026_ai_reliance,id,standard,built,,data/ahmad_2026_ai_code_trust.py,111,index,true
 ahmad_2026_ai_reliance,item,standard,built,,data/ahmad_2026_ai_code_trust.py,65,index,true
 ahmad_2026_ai_reliance,resp,standard,built,,data/ahmad_2026_ai_code_trust.py,135,index,true
+ahmad_2026_carbon_literacy,id,standard,built,id_col,data/ahmad_2026_carbon_neutral.py,117,index,true
+ahmad_2026_carbon_literacy,item,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
+ahmad_2026_carbon_literacy,resp,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
+ahmad_2026_carbon_neutral_purchase_int,id,standard,built,id_col,data/ahmad_2026_carbon_neutral.py,117,index,true
+ahmad_2026_carbon_neutral_purchase_int,item,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
+ahmad_2026_carbon_neutral_purchase_int,resp,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
+ahmad_2026_ec,id,standard,built,id_col,data/ahmad_2026_carbon_neutral.py,117,index,true
+ahmad_2026_ec,item,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
+ahmad_2026_ec,resp,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
+ahmad_2026_green_trust,id,standard,built,id_col,data/ahmad_2026_carbon_neutral.py,117,index,true
+ahmad_2026_green_trust,item,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
+ahmad_2026_green_trust,resp,standard,built,,data/ahmad_2026_carbon_neutral.py,159,index,true
 ahmad_2026_secure_coding_knowledge,cov_ai_use_freq,standard_family,renamed,B10,data/ahmad_2026_ai_code_trust.py,40,index,true
 ahmad_2026_secure_coding_knowledge,cov_b05,standard_family,renamed,B05,data/ahmad_2026_ai_code_trust.py,36,index,true
 ahmad_2026_secure_coding_knowledge,cov_b06_months,standard_family,renamed,B06,data/ahmad_2026_ai_code_trust.py,37,index,true
@@ -857,6 +872,10 @@ ajaykumar_2023_nasa_tlx,cov_condition,standard_family,renamed,Condition,data/aja
 ajaykumar_2023_nasa_tlx,id,standard,renamed,UserID,data/ajaykumar_2023_robot_curricula.py,43,index,true
 ajaykumar_2023_nasa_tlx,item,standard,built,,data/ajaykumar_2023_robot_curricula.py,45,index,true
 ajaykumar_2023_nasa_tlx,resp,standard,built,,data/ajaykumar_2023_robot_curricula.py,45,index,true
+aji_2020_government_support,cov_country,standard_family,renamed,AsalNegara,data/aji_2020_ewallet_covid.py,41,index,true
+aji_2020_government_support,id,standard,built,id_col,data/aji_2020_ewallet_covid.py,123,index,true
+aji_2020_government_support,item,standard,built,,data/aji_2020_ewallet_covid.py,46,index,true
+aji_2020_government_support,resp,standard,built,,data/aji_2020_ewallet_covid.py,165,index,true
 aji_2020_halal_brand_loyalty,id,standard,built,id_col,data/aji_2020_halal_hospital.py,118,index,true
 aji_2020_halal_brand_loyalty,item,standard,built,,data/aji_2020_halal_hospital.py,144,index,true
 aji_2020_halal_brand_loyalty,resp,standard,built,,data/aji_2020_halal_hospital.py,144,index,true
@@ -878,6 +897,18 @@ aji_2020_halal_self_expressive_value,resp,standard,built,,data/aji_2020_halal_ho
 aji_2020_halal_sophistication,id,standard,built,id_col,data/aji_2020_halal_hospital.py,118,index,true
 aji_2020_halal_sophistication,item,standard,built,,data/aji_2020_halal_hospital.py,144,index,true
 aji_2020_halal_sophistication,resp,standard,built,,data/aji_2020_halal_hospital.py,144,index,true
+aji_2020_intention,cov_country,standard_family,renamed,AsalNegara,data/aji_2020_ewallet_covid.py,41,index,true
+aji_2020_intention,id,standard,built,id_col,data/aji_2020_ewallet_covid.py,123,index,true
+aji_2020_intention,item,standard,built,,data/aji_2020_ewallet_covid.py,46,index,true
+aji_2020_intention,resp,standard,built,,data/aji_2020_ewallet_covid.py,165,index,true
+aji_2020_perceived_risk,cov_country,standard_family,renamed,AsalNegara,data/aji_2020_ewallet_covid.py,41,index,true
+aji_2020_perceived_risk,id,standard,built,id_col,data/aji_2020_ewallet_covid.py,123,index,true
+aji_2020_perceived_risk,item,standard,built,,data/aji_2020_ewallet_covid.py,46,index,true
+aji_2020_perceived_risk,resp,standard,built,,data/aji_2020_ewallet_covid.py,165,index,true
+aji_2020_perceived_usefulness,cov_country,standard_family,renamed,AsalNegara,data/aji_2020_ewallet_covid.py,41,index,true
+aji_2020_perceived_usefulness,id,standard,built,id_col,data/aji_2020_ewallet_covid.py,123,index,true
+aji_2020_perceived_usefulness,item,standard,built,,data/aji_2020_ewallet_covid.py,46,index,true
+aji_2020_perceived_usefulness,resp,standard,built,,data/aji_2020_ewallet_covid.py,165,index,true
 ajlan_2025_stemcell_knowledge,cov_age_bracket,standard_family,renamed,Q1_Age,data/ajlan_2025_stemcell_knowledge.py,43,exact,true
 ajlan_2025_stemcell_knowledge,cov_gender,standard_family,renamed,Q2_Gender,data/ajlan_2025_stemcell_knowledge.py,44,exact,true
 ajlan_2025_stemcell_knowledge,cov_nationality,standard_family,renamed,Q3_Nationality,data/ajlan_2025_stemcell_knowledge.py,45,exact,true
@@ -1549,6 +1580,38 @@ aljabry_2026_yfas,cov_year,standard_family,built,,data/aljabry_2026_msg_eating.p
 aljabry_2026_yfas,id,standard,built,,data/aljabry_2026_msg_eating.py,101,index,true
 aljabry_2026_yfas,item,standard,built,,data/aljabry_2026_msg_eating.py,195,index,true
 aljabry_2026_yfas,resp,standard,built,,data/aljabry_2026_msg_eating.py,195,index,true
+alkandi_2024_business_performance,cov_experience,standard_family,renamed,Experience,data/alkandi_2024_green_practices.py,50,index,true
+alkandi_2024_business_performance,cov_firm_age,standard_family,renamed,Firm Age (years),data/alkandi_2024_green_practices.py,49,index,true
+alkandi_2024_business_performance,cov_firm_employees,standard_family,renamed,Number of Employees,data/alkandi_2024_green_practices.py,49,index,true
+alkandi_2024_business_performance,cov_industry_sector,standard_family,renamed,Industry Sector,data/alkandi_2024_green_practices.py,50,index,true
+alkandi_2024_business_performance,cov_job_position,standard_family,renamed,Job position,data/alkandi_2024_green_practices.py,50,index,true
+alkandi_2024_business_performance,id,standard,built,,data/alkandi_2024_green_practices.py,89,index,true
+alkandi_2024_business_performance,item,standard,built,,data/alkandi_2024_green_practices.py,83,index,true
+alkandi_2024_business_performance,resp,standard,built,,data/alkandi_2024_green_practices.py,109,index,true
+alkandi_2024_csr,cov_experience,standard_family,renamed,Experience,data/alkandi_2024_green_practices.py,50,index,true
+alkandi_2024_csr,cov_firm_age,standard_family,renamed,Firm Age (years),data/alkandi_2024_green_practices.py,49,index,true
+alkandi_2024_csr,cov_firm_employees,standard_family,renamed,Number of Employees,data/alkandi_2024_green_practices.py,49,index,true
+alkandi_2024_csr,cov_industry_sector,standard_family,renamed,Industry Sector,data/alkandi_2024_green_practices.py,50,index,true
+alkandi_2024_csr,cov_job_position,standard_family,renamed,Job position,data/alkandi_2024_green_practices.py,50,index,true
+alkandi_2024_csr,id,standard,built,,data/alkandi_2024_green_practices.py,89,index,true
+alkandi_2024_csr,item,standard,built,,data/alkandi_2024_green_practices.py,83,index,true
+alkandi_2024_csr,resp,standard,built,,data/alkandi_2024_green_practices.py,109,index,true
+alkandi_2024_green_marketing,cov_experience,standard_family,renamed,Experience,data/alkandi_2024_green_practices.py,50,index,true
+alkandi_2024_green_marketing,cov_firm_age,standard_family,renamed,Firm Age (years),data/alkandi_2024_green_practices.py,49,index,true
+alkandi_2024_green_marketing,cov_firm_employees,standard_family,renamed,Number of Employees,data/alkandi_2024_green_practices.py,49,index,true
+alkandi_2024_green_marketing,cov_industry_sector,standard_family,renamed,Industry Sector,data/alkandi_2024_green_practices.py,50,index,true
+alkandi_2024_green_marketing,cov_job_position,standard_family,renamed,Job position,data/alkandi_2024_green_practices.py,50,index,true
+alkandi_2024_green_marketing,id,standard,built,,data/alkandi_2024_green_practices.py,89,index,true
+alkandi_2024_green_marketing,item,standard,built,,data/alkandi_2024_green_practices.py,83,index,true
+alkandi_2024_green_marketing,resp,standard,built,,data/alkandi_2024_green_practices.py,109,index,true
+alkandi_2024_green_practices,cov_experience,standard_family,renamed,Experience,data/alkandi_2024_green_practices.py,50,exact,true
+alkandi_2024_green_practices,cov_firm_age,standard_family,renamed,Firm Age (years),data/alkandi_2024_green_practices.py,49,exact,true
+alkandi_2024_green_practices,cov_firm_employees,standard_family,renamed,Number of Employees,data/alkandi_2024_green_practices.py,49,exact,true
+alkandi_2024_green_practices,cov_industry_sector,standard_family,renamed,Industry Sector,data/alkandi_2024_green_practices.py,50,exact,true
+alkandi_2024_green_practices,cov_job_position,standard_family,renamed,Job position,data/alkandi_2024_green_practices.py,50,exact,true
+alkandi_2024_green_practices,id,standard,built,,data/alkandi_2024_green_practices.py,89,exact,true
+alkandi_2024_green_practices,item,standard,built,,data/alkandi_2024_green_practices.py,83,exact,true
+alkandi_2024_green_practices,resp,standard,built,,data/alkandi_2024_green_practices.py,109,exact,true
 alkhaldi_2023_whoqol_autism,cov_age,standard_family,renamed,Age,data/alkhaldi_2023_whoqol_autism.py,37,exact,true
 alkhaldi_2023_whoqol_autism,cov_currently_sick,standard_family,renamed,Sick,data/alkhaldi_2023_whoqol_autism.py,39,exact,true
 alkhaldi_2023_whoqol_autism,cov_education,standard_family,renamed,Educational,data/alkhaldi_2023_whoqol_autism.py,38,exact,true
@@ -2089,6 +2152,18 @@ alzahrani_2026_arabic_ld,trial_device,standard_family,built,,data/alzahrani_2026
 alzahrani_2026_arabic_ld,trial_number,standard_family,built,,data/alzahrani_2026_arabic_ld.py,74,exact,false
 alzahrani_2026_arabic_ld,trial_quiz,standard_family,built,,data/alzahrani_2026_arabic_ld.py,76,exact,false
 alzahrani_2026_arabic_ld,trial_session,standard_family,built,,data/alzahrani_2026_arabic_ld.py,75,exact,false
+amanah_2026_brand_trust,id,standard,built,id_col,data/amanah_2026_halal_cosmetics.py,122,index,true
+amanah_2026_brand_trust,item,standard,built,,data/amanah_2026_halal_cosmetics.py,164,index,true
+amanah_2026_brand_trust,resp,standard,built,,data/amanah_2026_halal_cosmetics.py,164,index,true
+amanah_2026_influencer_credibility,id,standard,built,id_col,data/amanah_2026_halal_cosmetics.py,122,index,true
+amanah_2026_influencer_credibility,item,standard,built,,data/amanah_2026_halal_cosmetics.py,164,index,true
+amanah_2026_influencer_credibility,resp,standard,built,,data/amanah_2026_halal_cosmetics.py,164,index,true
+amanah_2026_online_purchase_behavior,id,standard,built,id_col,data/amanah_2026_halal_cosmetics.py,122,index,true
+amanah_2026_online_purchase_behavior,item,standard,built,,data/amanah_2026_halal_cosmetics.py,164,index,true
+amanah_2026_online_purchase_behavior,resp,standard,built,,data/amanah_2026_halal_cosmetics.py,164,index,true
+amanah_2026_social_media_marketing,id,standard,built,id_col,data/amanah_2026_halal_cosmetics.py,122,index,true
+amanah_2026_social_media_marketing,item,standard,built,,data/amanah_2026_halal_cosmetics.py,164,index,true
+amanah_2026_social_media_marketing,resp,standard,built,,data/amanah_2026_halal_cosmetics.py,164,index,true
 amarilla_2020_barthel,cov_age,standard_family,renamed,AGE,data/amarilla_2020_hip_fracture.py,40,index,true
 amarilla_2020_barthel,cov_education,standard_family,renamed,education_level,data/amarilla_2020_hip_fracture.py,42,index,true
 amarilla_2020_barthel,cov_income,standard_family,renamed,INCOME_MONTHLY,data/amarilla_2020_hip_fracture.py,44,index,true
@@ -2807,6 +2882,18 @@ anh_2026_finwellbeing,resp,standard,built,,data/anh_2026_finwellbeing.py,60,exac
 anindya_2025_purchase_decision,id,standard,built,id_col,data/anindya_2025_purchase_decision.py,117,exact,true
 anindya_2025_purchase_decision,item,standard,built,,data/anindya_2025_purchase_decision.py,41,exact,true
 anindya_2025_purchase_decision,resp,standard,built,,data/anindya_2025_purchase_decision.py,159,exact,true
+anita_2026_chatbot_guest_satisfaction,id,standard,built,id_col,data/anita_2026_hotel_chatbot.py,116,index,true
+anita_2026_chatbot_guest_satisfaction,item,standard,built,,data/anita_2026_hotel_chatbot.py,158,index,true
+anita_2026_chatbot_guest_satisfaction,resp,standard,built,,data/anita_2026_hotel_chatbot.py,158,index,true
+anita_2026_chatbot_guest_trust,id,standard,built,id_col,data/anita_2026_hotel_chatbot.py,116,index,true
+anita_2026_chatbot_guest_trust,item,standard,built,,data/anita_2026_hotel_chatbot.py,158,index,true
+anita_2026_chatbot_guest_trust,resp,standard,built,,data/anita_2026_hotel_chatbot.py,158,index,true
+anita_2026_chatbot_revisit_intention,id,standard,built,id_col,data/anita_2026_hotel_chatbot.py,116,index,true
+anita_2026_chatbot_revisit_intention,item,standard,built,,data/anita_2026_hotel_chatbot.py,158,index,true
+anita_2026_chatbot_revisit_intention,resp,standard,built,,data/anita_2026_hotel_chatbot.py,158,index,true
+anita_2026_chatbot_service_quality,id,standard,built,id_col,data/anita_2026_hotel_chatbot.py,116,index,true
+anita_2026_chatbot_service_quality,item,standard,built,,data/anita_2026_hotel_chatbot.py,158,index,true
+anita_2026_chatbot_service_quality,resp,standard,built,,data/anita_2026_hotel_chatbot.py,158,index,true
 anita_2026_loyalty,id,standard,built,,data/anita_2026_qr_payments.py,47,index,true
 anita_2026_loyalty,item,standard,built,,data/anita_2026_qr_payments.py,58,index,true
 anita_2026_loyalty,resp,standard,built,,data/anita_2026_qr_payments.py,58,index,true
@@ -3481,6 +3568,21 @@ artistic_preferences,id,standard,built,,data/artistic_preferences.R,35,exact,tru
 artistic_preferences,item,standard,renamed,item_id,data/artistic_preferences.R,73,exact,true
 artistic_preferences,resp,standard,built,,data/artistic_preferences.R,58,exact,true
 artistic_preferences,rt,standard,built,,data/artistic_preferences.R,44,exact,true
+arum_2025_behavioral_intention,id,standard,built,id_col,data/arum_2025_gopay_tam.py,117,index,true
+arum_2025_behavioral_intention,item,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
+arum_2025_behavioral_intention,resp,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
+arum_2025_perceived_ease_of_use,id,standard,built,id_col,data/arum_2025_gopay_tam.py,117,index,true
+arum_2025_perceived_ease_of_use,item,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
+arum_2025_perceived_ease_of_use,resp,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
+arum_2025_perceived_usefulness,id,standard,built,id_col,data/arum_2025_gopay_tam.py,117,index,true
+arum_2025_perceived_usefulness,item,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
+arum_2025_perceived_usefulness,resp,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
+arum_2025_ps,id,standard,built,id_col,data/arum_2025_gopay_tam.py,117,index,true
+arum_2025_ps,item,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
+arum_2025_ps,resp,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
+arum_2025_pt,id,standard,built,id_col,data/arum_2025_gopay_tam.py,117,index,true
+arum_2025_pt,item,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
+arum_2025_pt,resp,standard,built,,data/arum_2025_gopay_tam.py,159,index,true
 arvanitis_2023_compulsion,cov_age,standard_family,renamed,AGE,data/arvanitis_2023_moral_identity.py,75,index,true
 arvanitis_2023_compulsion,cov_cond_framing,standard_family,renamed,Framing,data/arvanitis_2023_moral_identity.py,77,index,true
 arvanitis_2023_compulsion,cov_cond_identity,standard_family,renamed,Identity,data/arvanitis_2023_moral_identity.py,77,index,true
@@ -3777,6 +3879,22 @@ atik_2026_psych_resilience,cov_sample,standard_family,built,,data/atik_2026_clim
 atik_2026_psych_resilience,id,standard,built,,data/atik_2026_climate_anxiety.py,89,index,true
 atik_2026_psych_resilience,item,standard,built,,data/atik_2026_climate_anxiety.py,13,index,true
 atik_2026_psych_resilience,resp,standard,built,,data/atik_2026_climate_anxiety.py,102,index,true
+atmadja_2026_environmental_awareness,cov_brand,standard_family,built,,data/atmadja_2026_green_cosmetics.py,48,index,false
+atmadja_2026_environmental_awareness,id,standard,built,id_col,data/atmadja_2026_green_cosmetics.py,134,index,true
+atmadja_2026_environmental_awareness,item,standard,built,,data/atmadja_2026_green_cosmetics.py,176,index,true
+atmadja_2026_environmental_awareness,resp,standard,built,,data/atmadja_2026_green_cosmetics.py,176,index,true
+atmadja_2026_environmental_knowledge,cov_brand,standard_family,built,,data/atmadja_2026_green_cosmetics.py,48,index,false
+atmadja_2026_environmental_knowledge,id,standard,built,id_col,data/atmadja_2026_green_cosmetics.py,134,index,true
+atmadja_2026_environmental_knowledge,item,standard,built,,data/atmadja_2026_green_cosmetics.py,176,index,true
+atmadja_2026_environmental_knowledge,resp,standard,built,,data/atmadja_2026_green_cosmetics.py,176,index,true
+atmadja_2026_green_purchase_intention,cov_brand,standard_family,built,,data/atmadja_2026_green_cosmetics.py,48,index,false
+atmadja_2026_green_purchase_intention,id,standard,built,id_col,data/atmadja_2026_green_cosmetics.py,134,index,true
+atmadja_2026_green_purchase_intention,item,standard,built,,data/atmadja_2026_green_cosmetics.py,176,index,true
+atmadja_2026_green_purchase_intention,resp,standard,built,,data/atmadja_2026_green_cosmetics.py,176,index,true
+atmadja_2026_social_media_marketing,cov_brand,standard_family,built,,data/atmadja_2026_green_cosmetics.py,48,index,false
+atmadja_2026_social_media_marketing,id,standard,built,id_col,data/atmadja_2026_green_cosmetics.py,134,index,true
+atmadja_2026_social_media_marketing,item,standard,built,,data/atmadja_2026_green_cosmetics.py,176,index,true
+atmadja_2026_social_media_marketing,resp,standard,built,,data/atmadja_2026_green_cosmetics.py,176,index,true
 atmadjaja_2026_cultural_intelligence,id,standard,renamed,No.,data/atmadjaja_2026_cultural_intelligence.py,49,exact,true
 atmadjaja_2026_cultural_intelligence,item,standard,built,,data/atmadjaja_2026_cultural_intelligence.py,50,exact,true
 atmadjaja_2026_cultural_intelligence,resp,standard,built,,data/atmadjaja_2026_cultural_intelligence.py,50,exact,true
@@ -10143,6 +10261,21 @@ chaple_gil_2021_gad7,cov_year_of_study,standard_family,renamed,Curso,data/chaple
 chaple_gil_2021_gad7,id,standard,renamed,index,data/chaple_gil_2021_gad7.py,103,exact,true
 chaple_gil_2021_gad7,item,standard,built,,data/chaple_gil_2021_gad7.py,121,exact,true
 chaple_gil_2021_gad7,resp,standard,built,,data/chaple_gil_2021_gad7.py,133,exact,true
+charinolita_2025_x1,id,standard,built,id_col,data/charinolita_2025_ewallet_fraud.py,120,index,true
+charinolita_2025_x1,item,standard,built,,data/charinolita_2025_ewallet_fraud.py,46,index,true
+charinolita_2025_x1,resp,standard,built,,data/charinolita_2025_ewallet_fraud.py,162,index,true
+charinolita_2025_x2,id,standard,built,id_col,data/charinolita_2025_ewallet_fraud.py,120,index,true
+charinolita_2025_x2,item,standard,built,,data/charinolita_2025_ewallet_fraud.py,46,index,true
+charinolita_2025_x2,resp,standard,built,,data/charinolita_2025_ewallet_fraud.py,162,index,true
+charinolita_2025_x3,id,standard,built,id_col,data/charinolita_2025_ewallet_fraud.py,120,index,true
+charinolita_2025_x3,item,standard,built,,data/charinolita_2025_ewallet_fraud.py,46,index,true
+charinolita_2025_x3,resp,standard,built,,data/charinolita_2025_ewallet_fraud.py,162,index,true
+charinolita_2025_x5,id,standard,built,id_col,data/charinolita_2025_ewallet_fraud.py,120,index,true
+charinolita_2025_x5,item,standard,built,,data/charinolita_2025_ewallet_fraud.py,46,index,true
+charinolita_2025_x5,resp,standard,built,,data/charinolita_2025_ewallet_fraud.py,162,index,true
+charinolita_2025_x6,id,standard,built,id_col,data/charinolita_2025_ewallet_fraud.py,120,index,true
+charinolita_2025_x6,item,standard,built,,data/charinolita_2025_ewallet_fraud.py,46,index,true
+charinolita_2025_x6,resp,standard,built,,data/charinolita_2025_ewallet_fraud.py,162,index,true
 charnila_2026_attitude,id,standard,built,,data/charnila_2026_mobile_banking_women.py,84,index,true
 charnila_2026_attitude,item,standard,built,,data/charnila_2026_mobile_banking_women.py,100,index,true
 charnila_2026_attitude,resp,standard,built,,data/charnila_2026_mobile_banking_women.py,110,index,true
@@ -18546,6 +18679,51 @@ elshafie_2020_edsc,cov_sex,standard_family,renamed,Sex,data/elshafie_2020_edsc.p
 elshafie_2020_edsc,id,standard,renamed,Serial_Number_Overall,data/elshafie_2020_edsc.py,118,exact,true
 elshafie_2020_edsc,item,standard,built,,data/elshafie_2020_edsc.py,125,exact,true
 elshafie_2020_edsc,resp,standard,built,,data/elshafie_2020_edsc.py,126,exact,true
+elshanhaby_2026_ai_authenticity,cov_age_group,standard_family,renamed,D2_Age,data/elshanhaby_2026_ai_influencer.py,45,index,true
+elshanhaby_2026_ai_authenticity,cov_education,standard_family,renamed,D3_Education,data/elshanhaby_2026_ai_influencer.py,46,index,true
+elshanhaby_2026_ai_authenticity,cov_employment,standard_family,renamed,D4_Employment,data/elshanhaby_2026_ai_influencer.py,47,index,true
+elshanhaby_2026_ai_authenticity,cov_gender,standard_family,renamed,D1_Gender,data/elshanhaby_2026_ai_influencer.py,44,index,true
+elshanhaby_2026_ai_authenticity,cov_income,standard_family,renamed,D5_Income,data/elshanhaby_2026_ai_influencer.py,48,index,true
+elshanhaby_2026_ai_authenticity,id,standard,built,id_col,data/elshanhaby_2026_ai_influencer.py,144,index,true
+elshanhaby_2026_ai_authenticity,item,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_ai_authenticity,resp,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_ai_authenticity,treat,standard,built,,data/elshanhaby_2026_ai_influencer.py,72,index,true
+elshanhaby_2026_brand_trust,cov_age_group,standard_family,renamed,D2_Age,data/elshanhaby_2026_ai_influencer.py,45,index,true
+elshanhaby_2026_brand_trust,cov_education,standard_family,renamed,D3_Education,data/elshanhaby_2026_ai_influencer.py,46,index,true
+elshanhaby_2026_brand_trust,cov_employment,standard_family,renamed,D4_Employment,data/elshanhaby_2026_ai_influencer.py,47,index,true
+elshanhaby_2026_brand_trust,cov_gender,standard_family,renamed,D1_Gender,data/elshanhaby_2026_ai_influencer.py,44,index,true
+elshanhaby_2026_brand_trust,cov_income,standard_family,renamed,D5_Income,data/elshanhaby_2026_ai_influencer.py,48,index,true
+elshanhaby_2026_brand_trust,id,standard,built,id_col,data/elshanhaby_2026_ai_influencer.py,144,index,true
+elshanhaby_2026_brand_trust,item,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_brand_trust,resp,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_brand_trust,treat,standard,built,,data/elshanhaby_2026_ai_influencer.py,72,index,true
+elshanhaby_2026_manipulation_check,cov_age_group,standard_family,renamed,D2_Age,data/elshanhaby_2026_ai_influencer.py,45,index,true
+elshanhaby_2026_manipulation_check,cov_education,standard_family,renamed,D3_Education,data/elshanhaby_2026_ai_influencer.py,46,index,true
+elshanhaby_2026_manipulation_check,cov_employment,standard_family,renamed,D4_Employment,data/elshanhaby_2026_ai_influencer.py,47,index,true
+elshanhaby_2026_manipulation_check,cov_gender,standard_family,renamed,D1_Gender,data/elshanhaby_2026_ai_influencer.py,44,index,true
+elshanhaby_2026_manipulation_check,cov_income,standard_family,renamed,D5_Income,data/elshanhaby_2026_ai_influencer.py,48,index,true
+elshanhaby_2026_manipulation_check,id,standard,built,id_col,data/elshanhaby_2026_ai_influencer.py,144,index,true
+elshanhaby_2026_manipulation_check,item,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_manipulation_check,resp,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_manipulation_check,treat,standard,built,,data/elshanhaby_2026_ai_influencer.py,72,index,true
+elshanhaby_2026_parasocial_interaction,cov_age_group,standard_family,renamed,D2_Age,data/elshanhaby_2026_ai_influencer.py,45,index,true
+elshanhaby_2026_parasocial_interaction,cov_education,standard_family,renamed,D3_Education,data/elshanhaby_2026_ai_influencer.py,46,index,true
+elshanhaby_2026_parasocial_interaction,cov_employment,standard_family,renamed,D4_Employment,data/elshanhaby_2026_ai_influencer.py,47,index,true
+elshanhaby_2026_parasocial_interaction,cov_gender,standard_family,renamed,D1_Gender,data/elshanhaby_2026_ai_influencer.py,44,index,true
+elshanhaby_2026_parasocial_interaction,cov_income,standard_family,renamed,D5_Income,data/elshanhaby_2026_ai_influencer.py,48,index,true
+elshanhaby_2026_parasocial_interaction,id,standard,built,id_col,data/elshanhaby_2026_ai_influencer.py,144,index,true
+elshanhaby_2026_parasocial_interaction,item,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_parasocial_interaction,resp,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_parasocial_interaction,treat,standard,built,,data/elshanhaby_2026_ai_influencer.py,72,index,true
+elshanhaby_2026_purchase_intention,cov_age_group,standard_family,renamed,D2_Age,data/elshanhaby_2026_ai_influencer.py,45,index,true
+elshanhaby_2026_purchase_intention,cov_education,standard_family,renamed,D3_Education,data/elshanhaby_2026_ai_influencer.py,46,index,true
+elshanhaby_2026_purchase_intention,cov_employment,standard_family,renamed,D4_Employment,data/elshanhaby_2026_ai_influencer.py,47,index,true
+elshanhaby_2026_purchase_intention,cov_gender,standard_family,renamed,D1_Gender,data/elshanhaby_2026_ai_influencer.py,44,index,true
+elshanhaby_2026_purchase_intention,cov_income,standard_family,renamed,D5_Income,data/elshanhaby_2026_ai_influencer.py,48,index,true
+elshanhaby_2026_purchase_intention,id,standard,built,id_col,data/elshanhaby_2026_ai_influencer.py,144,index,true
+elshanhaby_2026_purchase_intention,item,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_purchase_intention,resp,standard,built,,data/elshanhaby_2026_ai_influencer.py,186,index,true
+elshanhaby_2026_purchase_intention,treat,standard,built,,data/elshanhaby_2026_ai_influencer.py,72,index,true
 elsokkary_2026_pdws,cov_age,standard_family,renamed,Age,data/elsokkary_2026_pdws.py,48,exact,true
 elsokkary_2026_pdws,cov_education,standard_family,renamed,Education,data/elsokkary_2026_pdws.py,48,exact,true
 elsokkary_2026_pdws,cov_gender,standard_family,renamed,Gender,data/elsokkary_2026_pdws.py,48,exact,true
@@ -22493,6 +22671,14 @@ ganbat_2022_pollution_leave_type,resp,standard,built,,data/ganbat_2022_air_pollu
 ganbat_2022_pollution_symptoms,id,standard,renamed,ID,data/ganbat_2022_air_pollution.py,53,index,true
 ganbat_2022_pollution_symptoms,item,standard,built,,data/ganbat_2022_air_pollution.py,59,index,true
 ganbat_2022_pollution_symptoms,resp,standard,built,,data/ganbat_2022_air_pollution.py,59,index,true
+ganesh_2023_presor,cov_academic_degree,standard_family,renamed,Academic Degree,data/ganesh_2023_presor.py,41,exact,true
+ganesh_2023_presor,cov_age_group,standard_family,renamed,Age,data/ganesh_2023_presor.py,40,exact,true
+ganesh_2023_presor,cov_civil_status,standard_family,renamed,Civil Status,data/ganesh_2023_presor.py,40,exact,true
+ganesh_2023_presor,cov_employment_status,standard_family,renamed,Employment Status,data/ganesh_2023_presor.py,41,exact,true
+ganesh_2023_presor,cov_gender,standard_family,renamed,Gender,data/ganesh_2023_presor.py,40,exact,true
+ganesh_2023_presor,id,standard,built,,data/ganesh_2023_presor.py,87,exact,true
+ganesh_2023_presor,item,standard,built,,data/ganesh_2023_presor.py,81,exact,true
+ganesh_2023_presor,resp,standard,built,,data/ganesh_2023_presor.py,107,exact,true
 ganis_kievit_2015_mr,cov_age,standard_family,built,,data/more_rotation/more_rotation.R,83,index,false
 ganis_kievit_2015_mr,cov_female,standard_family,built,,data/more_rotation/more_rotation.R,84,index,false
 ganis_kievit_2015_mr,id,standard,built,,data/more_rotation/more_rotation.R,45,index,true
@@ -22739,6 +22925,21 @@ gavinchocano_2026_tmms_clarity,resp,standard,built,,data/gavinchocano_2026_tmms2
 gavinchocano_2026_tmms_repair,id,standard,built,,data/gavinchocano_2026_tmms24.py,61,index,true
 gavinchocano_2026_tmms_repair,item,standard,built,,data/gavinchocano_2026_tmms24.py,65,index,true
 gavinchocano_2026_tmms_repair,resp,standard,built,,data/gavinchocano_2026_tmms24.py,66,index,true
+gbade_2026_eg,id,standard,built,id_col,data/gbade_2026_tax_compliance.py,118,index,true
+gbade_2026_eg,item,standard,built,,data/gbade_2026_tax_compliance.py,160,index,true
+gbade_2026_eg,resp,standard,built,,data/gbade_2026_tax_compliance.py,160,index,true
+gbade_2026_fl,id,standard,built,id_col,data/gbade_2026_tax_compliance.py,118,index,true
+gbade_2026_fl,item,standard,built,,data/gbade_2026_tax_compliance.py,160,index,true
+gbade_2026_fl,resp,standard,built,,data/gbade_2026_tax_compliance.py,160,index,true
+gbade_2026_tax_compliance,id,standard,built,id_col,data/gbade_2026_tax_compliance.py,118,exact,true
+gbade_2026_tax_compliance,item,standard,built,,data/gbade_2026_tax_compliance.py,160,exact,true
+gbade_2026_tax_compliance,resp,standard,built,,data/gbade_2026_tax_compliance.py,160,exact,true
+gbade_2026_tax_literacy,id,standard,built,id_col,data/gbade_2026_tax_compliance.py,118,index,true
+gbade_2026_tax_literacy,item,standard,built,,data/gbade_2026_tax_compliance.py,160,index,true
+gbade_2026_tax_literacy,resp,standard,built,,data/gbade_2026_tax_compliance.py,160,index,true
+gbade_2026_tig,id,standard,built,id_col,data/gbade_2026_tax_compliance.py,118,index,true
+gbade_2026_tig,item,standard,built,,data/gbade_2026_tax_compliance.py,160,index,true
+gbade_2026_tig,resp,standard,built,,data/gbade_2026_tax_compliance.py,160,index,true
 GBJW_fadplus_goto2021,cov_age,standard_family,,,,,none,false
 GBJW_fadplus_goto2021,cov_gender,standard_family,,,,,none,false
 GBJW_fadplus_goto2021,id,standard,,,,,none,true
@@ -27372,6 +27573,15 @@ harlianto_2025_cyberloafing,cov_tenure,standard_family,renamed,Lama Bekerja,data
 harlianto_2025_cyberloafing,id,standard,renamed,No.,data/harlianto_2025_cyberloafing.py,77,exact,true
 harlianto_2025_cyberloafing,item,standard,built,,data/harlianto_2025_cyberloafing.py,82,exact,true
 harlianto_2025_cyberloafing,resp,standard,built,,data/harlianto_2025_cyberloafing.py,82,exact,true
+harlianto_2025_employee_wellbeing,id,standard,built,,data/harlianto_2025_quiet_quitting.py,80,index,true
+harlianto_2025_employee_wellbeing,item,standard,built,,data/harlianto_2025_quiet_quitting.py,74,index,true
+harlianto_2025_employee_wellbeing,resp,standard,built,,data/harlianto_2025_quiet_quitting.py,100,index,true
+harlianto_2025_icd,id,standard,built,,data/harlianto_2025_quiet_quitting.py,80,index,true
+harlianto_2025_icd,item,standard,built,,data/harlianto_2025_quiet_quitting.py,74,index,true
+harlianto_2025_icd,resp,standard,built,,data/harlianto_2025_quiet_quitting.py,100,index,true
+harlianto_2025_icm,id,standard,built,,data/harlianto_2025_quiet_quitting.py,80,index,true
+harlianto_2025_icm,item,standard,built,,data/harlianto_2025_quiet_quitting.py,74,index,true
+harlianto_2025_icm,resp,standard,built,,data/harlianto_2025_quiet_quitting.py,100,index,true
 harlianto_2025_job_stress,cov_age_band,standard_family,renamed,Umur,data/harlianto_2025_cyberloafing.py,44,index,true
 harlianto_2025_job_stress,cov_cyberloafing_time,standard_family,built,,data/harlianto_2025_cyberloafing.py,50,index,false
 harlianto_2025_job_stress,cov_education,standard_family,renamed,Pendidikan terakhir,data/harlianto_2025_cyberloafing.py,45,index,true
@@ -27383,6 +27593,12 @@ harlianto_2025_job_stress,cov_tenure,standard_family,renamed,Lama Bekerja,data/h
 harlianto_2025_job_stress,id,standard,renamed,No.,data/harlianto_2025_cyberloafing.py,77,index,true
 harlianto_2025_job_stress,item,standard,built,,data/harlianto_2025_cyberloafing.py,82,index,true
 harlianto_2025_job_stress,resp,standard,built,,data/harlianto_2025_cyberloafing.py,82,index,true
+harlianto_2025_quiet_quitting,id,standard,built,,data/harlianto_2025_quiet_quitting.py,80,exact,true
+harlianto_2025_quiet_quitting,item,standard,built,,data/harlianto_2025_quiet_quitting.py,74,exact,true
+harlianto_2025_quiet_quitting,resp,standard,built,,data/harlianto_2025_quiet_quitting.py,100,exact,true
+harlianto_2025_work_life_balance,id,standard,built,,data/harlianto_2025_quiet_quitting.py,80,index,true
+harlianto_2025_work_life_balance,item,standard,built,,data/harlianto_2025_quiet_quitting.py,74,index,true
+harlianto_2025_work_life_balance,resp,standard,built,,data/harlianto_2025_quiet_quitting.py,100,index,true
 haro_2024_emotional_ld,cov_age,standard_family,built,,data/haro_2024_emotional_ld.py,59,exact,false
 haro_2024_emotional_ld,cov_gender,standard_family,built,,data/haro_2024_emotional_ld.py,60,exact,false
 haro_2024_emotional_ld,cov_operas_ag,standard_family,built,,data/haro_2024_emotional_ld.py,59,exact,false
@@ -29335,6 +29551,102 @@ huang_2016_pdsq_depression,cov_religion,standard_family,renamed,Pre_Dem_Religion
 huang_2016_pdsq_depression,id,standard,built,,data/huang_2016_depression_egypt_canada.py,104,index,true
 huang_2016_pdsq_depression,item,standard,built,,data/huang_2016_depression_egypt_canada.py,128,index,true
 huang_2016_pdsq_depression,resp,standard,built,,data/huang_2016_depression_egypt_canada.py,128,index,true
+huang_2022_bl_ac,cov_age_group,standard_family,renamed,age,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_ac,cov_birthplace,standard_family,renamed,birth,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_ac,cov_blend_intensity,standard_family,renamed,Blendintensity,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_ac,cov_family_support,standard_family,renamed,familysupport,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_ac,cov_gender,standard_family,renamed,gender,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_ac,cov_gpa_band,standard_family,renamed,GPA,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_ac,cov_parttime_support,standard_family,renamed,ptsupport,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_ac,cov_prior_blended_courses,standard_family,renamed,priorBL,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_ac,cov_prior_online_courses,standard_family,renamed,priorOL,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_ac,id,standard,built,,data/huang_2022_blended_learning.py,80,index,true
+huang_2022_bl_ac,item,standard,built,,data/huang_2022_blended_learning.py,74,index,true
+huang_2022_bl_ac,resp,standard,built,,data/huang_2022_blended_learning.py,100,index,true
+huang_2022_bl_cp,cov_age_group,standard_family,renamed,age,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_cp,cov_birthplace,standard_family,renamed,birth,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_cp,cov_blend_intensity,standard_family,renamed,Blendintensity,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_cp,cov_family_support,standard_family,renamed,familysupport,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_cp,cov_gender,standard_family,renamed,gender,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_cp,cov_gpa_band,standard_family,renamed,GPA,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_cp,cov_parttime_support,standard_family,renamed,ptsupport,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_cp,cov_prior_blended_courses,standard_family,renamed,priorBL,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_cp,cov_prior_online_courses,standard_family,renamed,priorOL,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_cp,id,standard,built,,data/huang_2022_blended_learning.py,80,index,true
+huang_2022_bl_cp,item,standard,built,,data/huang_2022_blended_learning.py,74,index,true
+huang_2022_bl_cp,resp,standard,built,,data/huang_2022_blended_learning.py,100,index,true
+huang_2022_bl_md,cov_age_group,standard_family,renamed,age,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_md,cov_birthplace,standard_family,renamed,birth,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_md,cov_blend_intensity,standard_family,renamed,Blendintensity,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_md,cov_family_support,standard_family,renamed,familysupport,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_md,cov_gender,standard_family,renamed,gender,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_md,cov_gpa_band,standard_family,renamed,GPA,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_md,cov_parttime_support,standard_family,renamed,ptsupport,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_md,cov_prior_blended_courses,standard_family,renamed,priorBL,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_md,cov_prior_online_courses,standard_family,renamed,priorOL,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_md,id,standard,built,,data/huang_2022_blended_learning.py,80,index,true
+huang_2022_bl_md,item,standard,built,,data/huang_2022_blended_learning.py,74,index,true
+huang_2022_bl_md,resp,standard,built,,data/huang_2022_blended_learning.py,100,index,true
+huang_2022_bl_oa,cov_age_group,standard_family,renamed,age,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_oa,cov_birthplace,standard_family,renamed,birth,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_oa,cov_blend_intensity,standard_family,renamed,Blendintensity,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_oa,cov_family_support,standard_family,renamed,familysupport,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_oa,cov_gender,standard_family,renamed,gender,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_oa,cov_gpa_band,standard_family,renamed,GPA,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_oa,cov_parttime_support,standard_family,renamed,ptsupport,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_oa,cov_prior_blended_courses,standard_family,renamed,priorBL,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_oa,cov_prior_online_courses,standard_family,renamed,priorOL,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_oa,id,standard,built,,data/huang_2022_blended_learning.py,80,index,true
+huang_2022_bl_oa,item,standard,built,,data/huang_2022_blended_learning.py,74,index,true
+huang_2022_bl_oa,resp,standard,built,,data/huang_2022_blended_learning.py,100,index,true
+huang_2022_bl_pb,cov_age_group,standard_family,renamed,age,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_pb,cov_birthplace,standard_family,renamed,birth,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_pb,cov_blend_intensity,standard_family,renamed,Blendintensity,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_pb,cov_family_support,standard_family,renamed,familysupport,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_pb,cov_gender,standard_family,renamed,gender,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_pb,cov_gpa_band,standard_family,renamed,GPA,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_pb,cov_parttime_support,standard_family,renamed,ptsupport,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_pb,cov_prior_blended_courses,standard_family,renamed,priorBL,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_pb,cov_prior_online_courses,standard_family,renamed,priorOL,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_pb,id,standard,built,,data/huang_2022_blended_learning.py,80,index,true
+huang_2022_bl_pb,item,standard,built,,data/huang_2022_blended_learning.py,74,index,true
+huang_2022_bl_pb,resp,standard,built,,data/huang_2022_blended_learning.py,100,index,true
+huang_2022_bl_pc,cov_age_group,standard_family,renamed,age,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_pc,cov_birthplace,standard_family,renamed,birth,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_pc,cov_blend_intensity,standard_family,renamed,Blendintensity,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_pc,cov_family_support,standard_family,renamed,familysupport,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_pc,cov_gender,standard_family,renamed,gender,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_pc,cov_gpa_band,standard_family,renamed,GPA,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_pc,cov_parttime_support,standard_family,renamed,ptsupport,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_pc,cov_prior_blended_courses,standard_family,renamed,priorBL,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_pc,cov_prior_online_courses,standard_family,renamed,priorOL,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_pc,id,standard,built,,data/huang_2022_blended_learning.py,80,index,true
+huang_2022_bl_pc,item,standard,built,,data/huang_2022_blended_learning.py,74,index,true
+huang_2022_bl_pc,resp,standard,built,,data/huang_2022_blended_learning.py,100,index,true
+huang_2022_bl_sdb,cov_age_group,standard_family,renamed,age,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_sdb,cov_birthplace,standard_family,renamed,birth,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_sdb,cov_blend_intensity,standard_family,renamed,Blendintensity,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_sdb,cov_family_support,standard_family,renamed,familysupport,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_sdb,cov_gender,standard_family,renamed,gender,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_sdb,cov_gpa_band,standard_family,renamed,GPA,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_sdb,cov_parttime_support,standard_family,renamed,ptsupport,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_sdb,cov_prior_blended_courses,standard_family,renamed,priorBL,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_sdb,cov_prior_online_courses,standard_family,renamed,priorOL,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_sdb,id,standard,built,,data/huang_2022_blended_learning.py,80,index,true
+huang_2022_bl_sdb,item,standard,built,,data/huang_2022_blended_learning.py,74,index,true
+huang_2022_bl_sdb,resp,standard,built,,data/huang_2022_blended_learning.py,100,index,true
+huang_2022_bl_sec,cov_age_group,standard_family,renamed,age,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_sec,cov_birthplace,standard_family,renamed,birth,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_sec,cov_blend_intensity,standard_family,renamed,Blendintensity,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_sec,cov_family_support,standard_family,renamed,familysupport,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_sec,cov_gender,standard_family,renamed,gender,data/huang_2022_blended_learning.py,45,index,true
+huang_2022_bl_sec,cov_gpa_band,standard_family,renamed,GPA,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_sec,cov_parttime_support,standard_family,renamed,ptsupport,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_sec,cov_prior_blended_courses,standard_family,renamed,priorBL,data/huang_2022_blended_learning.py,47,index,true
+huang_2022_bl_sec,cov_prior_online_courses,standard_family,renamed,priorOL,data/huang_2022_blended_learning.py,46,index,true
+huang_2022_bl_sec,id,standard,built,,data/huang_2022_blended_learning.py,80,index,true
+huang_2022_bl_sec,item,standard,built,,data/huang_2022_blended_learning.py,74,index,true
+huang_2022_bl_sec,resp,standard,built,,data/huang_2022_blended_learning.py,100,index,true
 huang_2023_b_scale,cov_age,standard_family,renamed,age,data/huang_2023_bullying_victimization.py,26,index,true
 huang_2023_b_scale,cov_gender,standard_family,renamed,gander,data/huang_2023_bullying_victimization.py,26,index,true
 huang_2023_b_scale,id,standard,renamed,XH,data/huang_2023_bullying_victimization.py,40,index,true
@@ -30290,6 +30602,72 @@ ikhsan_2026_purchase_intention,cov_content_quantity,standard_family,renamed,QUAN
 ikhsan_2026_purchase_intention,id,standard,built,,data/ikhsan_2026_influencer_beauty.py,72,index,true
 ikhsan_2026_purchase_intention,item,standard,built,,data/ikhsan_2026_influencer_beauty.py,84,index,true
 ikhsan_2026_purchase_intention,resp,standard,built,,data/ikhsan_2026_influencer_beauty.py,96,index,true
+ikram_2025_access_to_information,cov_education,standard_family,renamed,EDU LEVEL,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_access_to_information,cov_employment,standard_family,renamed,EMPLOYMENT STATUS,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_access_to_information,cov_environmental_awareness,standard_family,renamed,ENVIRONMENTAL AWARENESS,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_access_to_information,cov_gender,standard_family,renamed,GENDER,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_access_to_information,cov_generation,standard_family,renamed,GENERATION,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_access_to_information,cov_income,standard_family,renamed,MONTHLY INCOME,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_access_to_information,cov_marital_status,standard_family,renamed,MARITAL STATUS,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_access_to_information,cov_urban_rural,standard_family,renamed,URBAN/RURAL,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_access_to_information,id,standard,built,,data/ikram_2025_green_consumption.py,73,index,true
+ikram_2025_access_to_information,item,standard,built,,data/ikram_2025_green_consumption.py,67,index,true
+ikram_2025_access_to_information,resp,standard,built,,data/ikram_2025_green_consumption.py,93,index,true
+ikram_2025_green_consumption_intent,cov_education,standard_family,renamed,EDU LEVEL,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_green_consumption_intent,cov_employment,standard_family,renamed,EMPLOYMENT STATUS,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_green_consumption_intent,cov_environmental_awareness,standard_family,renamed,ENVIRONMENTAL AWARENESS,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_green_consumption_intent,cov_gender,standard_family,renamed,GENDER,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_green_consumption_intent,cov_generation,standard_family,renamed,GENERATION,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_green_consumption_intent,cov_income,standard_family,renamed,MONTHLY INCOME,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_green_consumption_intent,cov_marital_status,standard_family,renamed,MARITAL STATUS,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_green_consumption_intent,cov_urban_rural,standard_family,renamed,URBAN/RURAL,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_green_consumption_intent,id,standard,built,,data/ikram_2025_green_consumption.py,73,index,true
+ikram_2025_green_consumption_intent,item,standard,built,,data/ikram_2025_green_consumption.py,67,index,true
+ikram_2025_green_consumption_intent,resp,standard,built,,data/ikram_2025_green_consumption.py,93,index,true
+ikram_2025_green_self_identity,cov_education,standard_family,renamed,EDU LEVEL,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_green_self_identity,cov_employment,standard_family,renamed,EMPLOYMENT STATUS,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_green_self_identity,cov_environmental_awareness,standard_family,renamed,ENVIRONMENTAL AWARENESS,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_green_self_identity,cov_gender,standard_family,renamed,GENDER,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_green_self_identity,cov_generation,standard_family,renamed,GENERATION,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_green_self_identity,cov_income,standard_family,renamed,MONTHLY INCOME,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_green_self_identity,cov_marital_status,standard_family,renamed,MARITAL STATUS,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_green_self_identity,cov_urban_rural,standard_family,renamed,URBAN/RURAL,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_green_self_identity,id,standard,built,,data/ikram_2025_green_consumption.py,73,index,true
+ikram_2025_green_self_identity,item,standard,built,,data/ikram_2025_green_consumption.py,67,index,true
+ikram_2025_green_self_identity,resp,standard,built,,data/ikram_2025_green_consumption.py,93,index,true
+ikram_2025_labelling_peer_pressure,cov_education,standard_family,renamed,EDU LEVEL,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_labelling_peer_pressure,cov_employment,standard_family,renamed,EMPLOYMENT STATUS,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_labelling_peer_pressure,cov_environmental_awareness,standard_family,renamed,ENVIRONMENTAL AWARENESS,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_labelling_peer_pressure,cov_gender,standard_family,renamed,GENDER,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_labelling_peer_pressure,cov_generation,standard_family,renamed,GENERATION,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_labelling_peer_pressure,cov_income,standard_family,renamed,MONTHLY INCOME,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_labelling_peer_pressure,cov_marital_status,standard_family,renamed,MARITAL STATUS,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_labelling_peer_pressure,cov_urban_rural,standard_family,renamed,URBAN/RURAL,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_labelling_peer_pressure,id,standard,built,,data/ikram_2025_green_consumption.py,73,index,true
+ikram_2025_labelling_peer_pressure,item,standard,built,,data/ikram_2025_green_consumption.py,67,index,true
+ikram_2025_labelling_peer_pressure,resp,standard,built,,data/ikram_2025_green_consumption.py,93,index,true
+ikram_2025_sense_of_retribution,cov_education,standard_family,renamed,EDU LEVEL,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_sense_of_retribution,cov_employment,standard_family,renamed,EMPLOYMENT STATUS,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_sense_of_retribution,cov_environmental_awareness,standard_family,renamed,ENVIRONMENTAL AWARENESS,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_sense_of_retribution,cov_gender,standard_family,renamed,GENDER,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_sense_of_retribution,cov_generation,standard_family,renamed,GENERATION,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_sense_of_retribution,cov_income,standard_family,renamed,MONTHLY INCOME,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_sense_of_retribution,cov_marital_status,standard_family,renamed,MARITAL STATUS,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_sense_of_retribution,cov_urban_rural,standard_family,renamed,URBAN/RURAL,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_sense_of_retribution,id,standard,built,,data/ikram_2025_green_consumption.py,73,index,true
+ikram_2025_sense_of_retribution,item,standard,built,,data/ikram_2025_green_consumption.py,67,index,true
+ikram_2025_sense_of_retribution,resp,standard,built,,data/ikram_2025_green_consumption.py,93,index,true
+ikram_2025_social_influence,cov_education,standard_family,renamed,EDU LEVEL,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_social_influence,cov_employment,standard_family,renamed,EMPLOYMENT STATUS,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_social_influence,cov_environmental_awareness,standard_family,renamed,ENVIRONMENTAL AWARENESS,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_social_influence,cov_gender,standard_family,renamed,GENDER,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_social_influence,cov_generation,standard_family,renamed,GENERATION,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_social_influence,cov_income,standard_family,renamed,MONTHLY INCOME,data/ikram_2025_green_consumption.py,39,index,true
+ikram_2025_social_influence,cov_marital_status,standard_family,renamed,MARITAL STATUS,data/ikram_2025_green_consumption.py,38,index,true
+ikram_2025_social_influence,cov_urban_rural,standard_family,renamed,URBAN/RURAL,data/ikram_2025_green_consumption.py,40,index,true
+ikram_2025_social_influence,id,standard,built,,data/ikram_2025_green_consumption.py,73,index,true
+ikram_2025_social_influence,item,standard,built,,data/ikram_2025_green_consumption.py,67,index,true
+ikram_2025_social_influence,resp,standard,built,,data/ikram_2025_green_consumption.py,93,index,true
 ilearnathome_regalado_2025,cov_age,standard_family,renamed,Age,data/ilearnathome_regalado_2025.R,12,exact,true
 ilearnathome_regalado_2025,cov_education,standard_family,built,,data/ilearnathome_regalado_2025.R,11,exact,false
 ilearnathome_regalado_2025,cov_educators,standard_family,renamed,Educators,data/ilearnathome_regalado_2025.R,10,exact,true
@@ -30641,17 +31019,17 @@ imos_2017,item,standard,built,,data/imos_2018.r,25,index,true
 imos_2017,resp,standard,built,,data/imos_2018.r,25,index,true
 imps2025_hf,block,,built,,data/imps2025_hf.R,20,exact,false
 imps2025_hf,cohort,,built,,data/imps2025_hf.R,20,exact,false
-imps2025_hf,cov_age,standard_family,built,,data/imps2025_hf.R,37,exact,false
-imps2025_hf,cov_female,standard_family,built,,data/imps2025_hf.R,37,exact,false
-imps2025_hf,cov_grade,standard_family,built,,data/imps2025_hf.R,37,exact,false
-imps2025_hf,id,standard,built,,data/imps2025_hf.R,21,exact,true
+imps2025_hf,cov_age,standard_family,built,,data/imps2025_hf.R,35,exact,false
+imps2025_hf,cov_female,standard_family,built,,data/imps2025_hf.R,35,exact,false
+imps2025_hf,cov_grade,standard_family,built,,data/imps2025_hf.R,35,exact,false
+imps2025_hf,id,standard,built,,data/imps2025_hf.R,20,exact,true
 imps2025_hf,item,standard,,,,,exact,true
 imps2025_hf,resp,standard,,,,,exact,true
 imps2025_hf,resp_side,,built,,data/imps2025_hf.R,20,exact,false
 imps2025_hf,rt,standard,built,,data/imps2025_hf.R,20,exact,true
 imps2025_hf,stim_shape,,built,,data/imps2025_hf.R,20,exact,false
 imps2025_hf,stim_side,,built,,data/imps2025_hf.R,20,exact,false
-imps2025_hf,test,,built,,data/imps2025_hf.R,7,exact,false
+imps2025_hf,test,,built,,data/imps2025_hf.R,32,exact,false
 imps2025_hf,time,,built,,data/imps2025_hf.R,20,exact,false
 imps2025_hf,time_limit,,built,,data/imps2025_hf.R,20,exact,false
 imps2025_hf,trial_num,standard_family,built,,data/imps2025_hf.R,20,exact,false
@@ -35446,6 +35824,56 @@ kumlander_2018_scs,cov_student_type,standard_family,renamed,stype,data/kumlander
 kumlander_2018_scs,id,standard,built,,data/kumlander_2018_self_compassion.py,20,index,true
 kumlander_2018_scs,item,standard,built,,data/kumlander_2018_self_compassion.py,115,index,true
 kumlander_2018_scs,resp,standard,built,,data/kumlander_2018_self_compassion.py,30,index,true
+kuo_2025_ai_continued_use,cov_age_group,standard_family,renamed,2. What is your age?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_continued_use,cov_ai_use_frequency,standard_family,renamed,7. How often do you use AI?,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_continued_use,cov_ai_use_reason,standard_family,renamed,6. What are the main reasons for using artificial intelligence?,data/kuo_2025_ai_courses.py,42,index,true
+kuo_2025_ai_continued_use,cov_completion_time_s,standard_family,renamed,Time spent,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_continued_use,cov_department,standard_family,renamed,4. What is your department?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_continued_use,cov_gender,standard_family,renamed,1. What is your gender?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_continued_use,cov_study_stage,standard_family,renamed,3. What is your stage of study?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_continued_use,id,standard,built,,data/kuo_2025_ai_courses.py,87,index,true
+kuo_2025_ai_continued_use,item,standard,built,,data/kuo_2025_ai_courses.py,81,index,true
+kuo_2025_ai_continued_use,resp,standard,built,,data/kuo_2025_ai_courses.py,107,index,true
+kuo_2025_ai_ease_of_use,cov_age_group,standard_family,renamed,2. What is your age?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_ease_of_use,cov_ai_use_frequency,standard_family,renamed,7. How often do you use AI?,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_ease_of_use,cov_ai_use_reason,standard_family,renamed,6. What are the main reasons for using artificial intelligence?,data/kuo_2025_ai_courses.py,42,index,true
+kuo_2025_ai_ease_of_use,cov_completion_time_s,standard_family,renamed,Time spent,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_ease_of_use,cov_department,standard_family,renamed,4. What is your department?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_ease_of_use,cov_gender,standard_family,renamed,1. What is your gender?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_ease_of_use,cov_study_stage,standard_family,renamed,3. What is your stage of study?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_ease_of_use,id,standard,built,,data/kuo_2025_ai_courses.py,87,index,true
+kuo_2025_ai_ease_of_use,item,standard,built,,data/kuo_2025_ai_courses.py,81,index,true
+kuo_2025_ai_ease_of_use,resp,standard,built,,data/kuo_2025_ai_courses.py,107,index,true
+kuo_2025_ai_intention_to_use,cov_age_group,standard_family,renamed,2. What is your age?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_intention_to_use,cov_ai_use_frequency,standard_family,renamed,7. How often do you use AI?,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_intention_to_use,cov_ai_use_reason,standard_family,renamed,6. What are the main reasons for using artificial intelligence?,data/kuo_2025_ai_courses.py,42,index,true
+kuo_2025_ai_intention_to_use,cov_completion_time_s,standard_family,renamed,Time spent,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_intention_to_use,cov_department,standard_family,renamed,4. What is your department?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_intention_to_use,cov_gender,standard_family,renamed,1. What is your gender?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_intention_to_use,cov_study_stage,standard_family,renamed,3. What is your stage of study?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_intention_to_use,id,standard,built,,data/kuo_2025_ai_courses.py,87,index,true
+kuo_2025_ai_intention_to_use,item,standard,built,,data/kuo_2025_ai_courses.py,81,index,true
+kuo_2025_ai_intention_to_use,resp,standard,built,,data/kuo_2025_ai_courses.py,107,index,true
+kuo_2025_ai_learning_attitude,cov_age_group,standard_family,renamed,2. What is your age?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_learning_attitude,cov_ai_use_frequency,standard_family,renamed,7. How often do you use AI?,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_learning_attitude,cov_ai_use_reason,standard_family,renamed,6. What are the main reasons for using artificial intelligence?,data/kuo_2025_ai_courses.py,42,index,true
+kuo_2025_ai_learning_attitude,cov_completion_time_s,standard_family,renamed,Time spent,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_learning_attitude,cov_department,standard_family,renamed,4. What is your department?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_learning_attitude,cov_gender,standard_family,renamed,1. What is your gender?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_learning_attitude,cov_study_stage,standard_family,renamed,3. What is your stage of study?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_learning_attitude,id,standard,built,,data/kuo_2025_ai_courses.py,87,index,true
+kuo_2025_ai_learning_attitude,item,standard,built,,data/kuo_2025_ai_courses.py,81,index,true
+kuo_2025_ai_learning_attitude,resp,standard,built,,data/kuo_2025_ai_courses.py,107,index,true
+kuo_2025_ai_perceived_usefulness,cov_age_group,standard_family,renamed,2. What is your age?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_perceived_usefulness,cov_ai_use_frequency,standard_family,renamed,7. How often do you use AI?,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_perceived_usefulness,cov_ai_use_reason,standard_family,renamed,6. What are the main reasons for using artificial intelligence?,data/kuo_2025_ai_courses.py,42,index,true
+kuo_2025_ai_perceived_usefulness,cov_completion_time_s,standard_family,renamed,Time spent,data/kuo_2025_ai_courses.py,43,index,true
+kuo_2025_ai_perceived_usefulness,cov_department,standard_family,renamed,4. What is your department?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_perceived_usefulness,cov_gender,standard_family,renamed,1. What is your gender?,data/kuo_2025_ai_courses.py,40,index,true
+kuo_2025_ai_perceived_usefulness,cov_study_stage,standard_family,renamed,3. What is your stage of study?,data/kuo_2025_ai_courses.py,41,index,true
+kuo_2025_ai_perceived_usefulness,id,standard,built,,data/kuo_2025_ai_courses.py,87,index,true
+kuo_2025_ai_perceived_usefulness,item,standard,built,,data/kuo_2025_ai_courses.py,81,index,true
+kuo_2025_ai_perceived_usefulness,resp,standard,built,,data/kuo_2025_ai_courses.py,107,index,true
 kurach2026_financial_literacy,cov_gender,standard_family,renamed,gender,data/kurach2026_financial_literacy.py,34,exact,true
 kurach2026_financial_literacy,cov_total_time,standard_family,renamed,total_time,data/kurach2026_financial_literacy.py,36,exact,true
 kurach2026_financial_literacy,cov_treatment,standard_family,renamed,treatment,data/kurach2026_financial_literacy.py,35,exact,true
@@ -42337,6 +42765,36 @@ mcauliffe_2025_thirdpartypunishment,id,standard,built,new.id,data/mcauliffe_2025
 mcauliffe_2025_thirdpartypunishment,item,standard,built,,data/mcauliffe_2025_thirdpartypunishment.py,26,exact,true
 mcauliffe_2025_thirdpartypunishment,resp,standard,built,,data/mcauliffe_2025_thirdpartypunishment.py,27,exact,true
 mcauliffe_2025_thirdpartypunishment,wave,standard,built,,data/mcauliffe_2025_thirdpartypunishment.py,29,exact,true
+mccall_2026_anxiety,cov_age_group,standard_family,renamed,Age,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_anxiety,cov_data_source,standard_family,renamed,DatensatzUrsprung,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_anxiety,cov_gender,standard_family,renamed,Gender,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_anxiety,id,standard,built,id_col,data/mccall_2026_climate_anxiety_students.py,254,index,true
+mccall_2026_anxiety,item,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
+mccall_2026_anxiety,resp,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
+mccall_2026_bfi10,cov_age_group,standard_family,renamed,Age,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_bfi10,cov_data_source,standard_family,renamed,DatensatzUrsprung,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_bfi10,cov_gender,standard_family,renamed,Gender,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_bfi10,id,standard,built,id_col,data/mccall_2026_climate_anxiety_students.py,254,index,true
+mccall_2026_bfi10,item,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
+mccall_2026_bfi10,resp,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
+mccall_2026_climate_anxiety,cov_age_group,standard_family,renamed,Age,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_climate_anxiety,cov_data_source,standard_family,renamed,DatensatzUrsprung,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_climate_anxiety,cov_gender,standard_family,renamed,Gender,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_climate_anxiety,id,standard,built,id_col,data/mccall_2026_climate_anxiety_students.py,254,index,true
+mccall_2026_climate_anxiety,item,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
+mccall_2026_climate_anxiety,resp,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
+mccall_2026_climate_behav_willingness,cov_age_group,standard_family,renamed,Age,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_climate_behav_willingness,cov_data_source,standard_family,renamed,DatensatzUrsprung,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_climate_behav_willingness,cov_gender,standard_family,renamed,Gender,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_climate_behav_willingness,id,standard,built,id_col,data/mccall_2026_climate_anxiety_students.py,254,index,true
+mccall_2026_climate_behav_willingness,item,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
+mccall_2026_climate_behav_willingness,resp,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
+mccall_2026_connectedness_to_nature,cov_age_group,standard_family,renamed,Age,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_connectedness_to_nature,cov_data_source,standard_family,renamed,DatensatzUrsprung,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_connectedness_to_nature,cov_gender,standard_family,renamed,Gender,data/mccall_2026_climate_anxiety_students.py,71,index,true
+mccall_2026_connectedness_to_nature,id,standard,built,id_col,data/mccall_2026_climate_anxiety_students.py,254,index,true
+mccall_2026_connectedness_to_nature,item,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
+mccall_2026_connectedness_to_nature,resp,standard,built,,data/mccall_2026_climate_anxiety_students.py,296,index,true
 mccarlie_2022_ortho_literacy,id,standard,built,,data/mccarlie_2022_ortho_literacy.py,27,exact,true
 mccarlie_2022_ortho_literacy,item,standard,built,,data/mccarlie_2022_ortho_literacy.py,50,exact,true
 mccarlie_2022_ortho_literacy,resp,standard,built,,data/mccarlie_2022_ortho_literacy.py,50,exact,true
@@ -44994,6 +45452,27 @@ moore_2023_who5,id,standard,built,,data/moore_2023_benefit_finding.py,90,index,t
 moore_2023_who5,item,standard,built,,data/moore_2023_benefit_finding.py,108,index,true
 moore_2023_who5,resp,standard,built,,data/moore_2023_benefit_finding.py,111,index,true
 moore_2023_who5,wave,standard,built,,data/moore_2023_benefit_finding.py,111,index,true
+moraes_2026_genai_attitude,id,standard,built,,data/moraes_2026_genai_acceptance.py,72,index,true
+moraes_2026_genai_attitude,item,standard,built,,data/moraes_2026_genai_acceptance.py,66,index,true
+moraes_2026_genai_attitude,resp,standard,built,,data/moraes_2026_genai_acceptance.py,92,index,true
+moraes_2026_genai_ease_of_use,id,standard,built,,data/moraes_2026_genai_acceptance.py,72,index,true
+moraes_2026_genai_ease_of_use,item,standard,built,,data/moraes_2026_genai_acceptance.py,66,index,true
+moraes_2026_genai_ease_of_use,resp,standard,built,,data/moraes_2026_genai_acceptance.py,92,index,true
+moraes_2026_genai_intention,id,standard,built,,data/moraes_2026_genai_acceptance.py,72,index,true
+moraes_2026_genai_intention,item,standard,built,,data/moraes_2026_genai_acceptance.py,66,index,true
+moraes_2026_genai_intention,resp,standard,built,,data/moraes_2026_genai_acceptance.py,92,index,true
+moraes_2026_genai_quality,id,standard,built,,data/moraes_2026_genai_acceptance.py,72,index,true
+moraes_2026_genai_quality,item,standard,built,,data/moraes_2026_genai_acceptance.py,66,index,true
+moraes_2026_genai_quality,resp,standard,built,,data/moraes_2026_genai_acceptance.py,92,index,true
+moraes_2026_genai_subjective_norm,id,standard,built,,data/moraes_2026_genai_acceptance.py,72,index,true
+moraes_2026_genai_subjective_norm,item,standard,built,,data/moraes_2026_genai_acceptance.py,66,index,true
+moraes_2026_genai_subjective_norm,resp,standard,built,,data/moraes_2026_genai_acceptance.py,92,index,true
+moraes_2026_genai_trust,id,standard,built,,data/moraes_2026_genai_acceptance.py,72,index,true
+moraes_2026_genai_trust,item,standard,built,,data/moraes_2026_genai_acceptance.py,66,index,true
+moraes_2026_genai_trust,resp,standard,built,,data/moraes_2026_genai_acceptance.py,92,index,true
+moraes_2026_genai_usefulness,id,standard,built,,data/moraes_2026_genai_acceptance.py,72,index,true
+moraes_2026_genai_usefulness,item,standard,built,,data/moraes_2026_genai_acceptance.py,66,index,true
+moraes_2026_genai_usefulness,resp,standard,built,,data/moraes_2026_genai_acceptance.py,92,index,true
 moral_absolutism_goyal_2025_dt,cov_age,standard_family,built,,data/moral_absolutism_goyal_2025.py,84,prefix,false
 moral_absolutism_goyal_2025_dt,cov_completion_time_s,standard_family,built,,data/moral_absolutism_goyal_2025.py,56,prefix,false
 moral_absolutism_goyal_2025_dt,cov_gender,standard_family,built,,data/moral_absolutism_goyal_2025.py,59,prefix,false
@@ -47454,6 +47933,26 @@ nguyen_2024_swemwbs,cov_marital,standard_family,renamed,marital,data/nguyen_2024
 nguyen_2024_swemwbs,id,standard,built,,data/nguyen_2024_health_literacy.py,84,index,true
 nguyen_2024_swemwbs,item,standard,built,,data/nguyen_2024_health_literacy.py,96,index,true
 nguyen_2024_swemwbs,resp,standard,built,,data/nguyen_2024_health_literacy.py,113,index,true
+nguyen_2025_con,cov_birth_year,standard_family,renamed,Q1_BIRTHYEAR,data/nguyen_2025_green_soft_drinks.py,45,index,true
+nguyen_2025_con,id,standard,built,id_col,data/nguyen_2025_green_soft_drinks.py,122,index,true
+nguyen_2025_con,item,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
+nguyen_2025_con,resp,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
+nguyen_2025_green_purchase_intention,cov_birth_year,standard_family,renamed,Q1_BIRTHYEAR,data/nguyen_2025_green_soft_drinks.py,45,index,true
+nguyen_2025_green_purchase_intention,id,standard,built,id_col,data/nguyen_2025_green_soft_drinks.py,122,index,true
+nguyen_2025_green_purchase_intention,item,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
+nguyen_2025_green_purchase_intention,resp,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
+nguyen_2025_ima,cov_birth_year,standard_family,renamed,Q1_BIRTHYEAR,data/nguyen_2025_green_soft_drinks.py,45,index,true
+nguyen_2025_ima,id,standard,built,id_col,data/nguyen_2025_green_soft_drinks.py,122,index,true
+nguyen_2025_ima,item,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
+nguyen_2025_ima,resp,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
+nguyen_2025_knowledge,cov_birth_year,standard_family,renamed,Q1_BIRTHYEAR,data/nguyen_2025_green_soft_drinks.py,45,index,true
+nguyen_2025_knowledge,id,standard,built,id_col,data/nguyen_2025_green_soft_drinks.py,122,index,true
+nguyen_2025_knowledge,item,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
+nguyen_2025_knowledge,resp,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
+nguyen_2025_mar,cov_birth_year,standard_family,renamed,Q1_BIRTHYEAR,data/nguyen_2025_green_soft_drinks.py,45,index,true
+nguyen_2025_mar,id,standard,built,id_col,data/nguyen_2025_green_soft_drinks.py,122,index,true
+nguyen_2025_mar,item,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
+nguyen_2025_mar,resp,standard,built,,data/nguyen_2025_green_soft_drinks.py,164,index,true
 nguyen_2026_ai_supported_learning,cov_academic_year,standard_family,renamed,truong hocAcademic year,data/nguyen_2026.py,68,prefix,true
 nguyen_2026_ai_supported_learning,cov_ai_use_duration,standard_family,renamed,Duration of regular AI use,data/nguyen_2026.py,68,prefix,true
 nguyen_2026_ai_supported_learning,cov_gender,standard_family,renamed,Gender,data/nguyen_2026.py,68,prefix,true
@@ -48146,6 +48645,20 @@ ntt_2026_bank_customer_generated_comm,resp,standard,built,,data/ntt_2026_vietnam
 ntt_2026_bank_perceived_value,id,standard,built,id_col,data/ntt_2026_vietnam_bank_loyalty.py,110,index,true
 ntt_2026_bank_perceived_value,item,standard,built,,data/ntt_2026_vietnam_bank_loyalty.py,136,index,true
 ntt_2026_bank_perceived_value,resp,standard,built,,data/ntt_2026_vietnam_bank_loyalty.py,136,index,true
+nugroho_2026_microplastic_content,cov_age_group,standard_family,renamed,Usia (per 2026),data/nugroho_2026_microplastics.py,38,index,true
+nugroho_2026_microplastic_content,cov_gender,standard_family,renamed,Jenis Kelamin,data/nugroho_2026_microplastics.py,38,index,true
+nugroho_2026_microplastic_content,cov_social_media_hours_week,standard_family,renamed,Berapa lama Anda mengakses media sosial per minggu,data/nugroho_2026_microplastics.py,40,index,true
+nugroho_2026_microplastic_content,cov_social_media_platforms,standard_family,renamed,Platform Media Sosial yang Sering Digunakan,data/nugroho_2026_microplastics.py,39,index,true
+nugroho_2026_microplastic_content,id,standard,built,,data/nugroho_2026_microplastics.py,88,index,true
+nugroho_2026_microplastic_content,item,standard,built,,data/nugroho_2026_microplastics.py,82,index,true
+nugroho_2026_microplastic_content,resp,standard,built,,data/nugroho_2026_microplastics.py,108,index,true
+nugroho_2026_sustainable_consumption,cov_age_group,standard_family,renamed,Usia (per 2026),data/nugroho_2026_microplastics.py,38,index,true
+nugroho_2026_sustainable_consumption,cov_gender,standard_family,renamed,Jenis Kelamin,data/nugroho_2026_microplastics.py,38,index,true
+nugroho_2026_sustainable_consumption,cov_social_media_hours_week,standard_family,renamed,Berapa lama Anda mengakses media sosial per minggu,data/nugroho_2026_microplastics.py,40,index,true
+nugroho_2026_sustainable_consumption,cov_social_media_platforms,standard_family,renamed,Platform Media Sosial yang Sering Digunakan,data/nugroho_2026_microplastics.py,39,index,true
+nugroho_2026_sustainable_consumption,id,standard,built,,data/nugroho_2026_microplastics.py,88,index,true
+nugroho_2026_sustainable_consumption,item,standard,built,,data/nugroho_2026_microplastics.py,82,index,true
+nugroho_2026_sustainable_consumption,resp,standard,built,,data/nugroho_2026_microplastics.py,108,index,true
 number_pattern_game,id,standard,built,,data/number_pattern_game.R,14,exact,true
 number_pattern_game,item,standard,built,,data/number_pattern_game.R,16,exact,true
 number_pattern_game,itemcov_set,standard_family,built,,data/number_pattern_game.R,15,exact,false
@@ -53462,6 +53975,10 @@ purnama_2023_threat,resp,standard,built,,data/purnama_2023_dengue.py,87,index,tr
 puro_2025_prompta_writing,id,standard,renamed,Student name,data/puro_2025_prompta_writing.py,38,exact,true
 puro_2025_prompta_writing,item,standard,built,,data/puro_2025_prompta_writing.py,41,exact,true
 puro_2025_prompta_writing,resp,standard,built,,data/puro_2025_prompta_writing.py,41,exact,true
+putra_2022_computational_thinking,cov_gender,standard_family,renamed,Gender,data/putra_2022_computational_thinking.py,35,exact,true
+putra_2022_computational_thinking,id,standard,built,,data/putra_2022_computational_thinking.py,78,exact,true
+putra_2022_computational_thinking,item,standard,built,,data/putra_2022_computational_thinking.py,72,exact,true
+putra_2022_computational_thinking,resp,standard,built,,data/putra_2022_computational_thinking.py,98,exact,true
 putro_2024_creativity,cov_age,standard_family,renamed,AGE,data/putro_2024_it_adoption.py,56,index,true
 putro_2024_creativity,cov_city,standard_family,renamed,CITY,data/putro_2024_it_adoption.py,57,index,true
 putro_2024_creativity,cov_education,standard_family,renamed,EDUC,data/putro_2024_it_adoption.py,56,index,true
@@ -53870,6 +54387,34 @@ rahm_2017_swls,cov_gender,standard_family,renamed,gender,data/rahm_2017_spane_ba
 rahm_2017_swls,id,standard,built,,data/rahm_2017_spane_battery.py,29,index,true
 rahm_2017_swls,item,standard,built,,data/rahm_2017_spane_battery.py,69,index,true
 rahm_2017_swls,resp,standard,built,,data/rahm_2017_spane_battery.py,70,index,true
+rahmah_2026_brand_experience,cov_age_group,standard_family,renamed,Usia,data/rahmah_2026_wardah_skincare.py,69,index,true
+rahmah_2026_brand_experience,cov_gender,standard_family,renamed,Jenis Kelamin,data/rahmah_2026_wardah_skincare.py,70,index,true
+rahmah_2026_brand_experience,cov_monthly_expenses,standard_family,renamed,Pengeluaran Perbulan,data/rahmah_2026_wardah_skincare.py,72,index,true
+rahmah_2026_brand_experience,cov_occupation,standard_family,renamed,Profesi,data/rahmah_2026_wardah_skincare.py,71,index,true
+rahmah_2026_brand_experience,id,standard,built,id_col,data/rahmah_2026_wardah_skincare.py,179,index,true
+rahmah_2026_brand_experience,item,standard,built,,data/rahmah_2026_wardah_skincare.py,221,index,true
+rahmah_2026_brand_experience,resp,standard,built,,data/rahmah_2026_wardah_skincare.py,221,index,true
+rahmah_2026_brand_love,cov_age_group,standard_family,renamed,Usia,data/rahmah_2026_wardah_skincare.py,69,index,true
+rahmah_2026_brand_love,cov_gender,standard_family,renamed,Jenis Kelamin,data/rahmah_2026_wardah_skincare.py,70,index,true
+rahmah_2026_brand_love,cov_monthly_expenses,standard_family,renamed,Pengeluaran Perbulan,data/rahmah_2026_wardah_skincare.py,72,index,true
+rahmah_2026_brand_love,cov_occupation,standard_family,renamed,Profesi,data/rahmah_2026_wardah_skincare.py,71,index,true
+rahmah_2026_brand_love,id,standard,built,id_col,data/rahmah_2026_wardah_skincare.py,179,index,true
+rahmah_2026_brand_love,item,standard,built,,data/rahmah_2026_wardah_skincare.py,221,index,true
+rahmah_2026_brand_love,resp,standard,built,,data/rahmah_2026_wardah_skincare.py,221,index,true
+rahmah_2026_brand_loyalty,cov_age_group,standard_family,renamed,Usia,data/rahmah_2026_wardah_skincare.py,69,index,true
+rahmah_2026_brand_loyalty,cov_gender,standard_family,renamed,Jenis Kelamin,data/rahmah_2026_wardah_skincare.py,70,index,true
+rahmah_2026_brand_loyalty,cov_monthly_expenses,standard_family,renamed,Pengeluaran Perbulan,data/rahmah_2026_wardah_skincare.py,72,index,true
+rahmah_2026_brand_loyalty,cov_occupation,standard_family,renamed,Profesi,data/rahmah_2026_wardah_skincare.py,71,index,true
+rahmah_2026_brand_loyalty,id,standard,built,id_col,data/rahmah_2026_wardah_skincare.py,179,index,true
+rahmah_2026_brand_loyalty,item,standard,built,,data/rahmah_2026_wardah_skincare.py,221,index,true
+rahmah_2026_brand_loyalty,resp,standard,built,,data/rahmah_2026_wardah_skincare.py,221,index,true
+rahmah_2026_brand_trust,cov_age_group,standard_family,renamed,Usia,data/rahmah_2026_wardah_skincare.py,69,index,true
+rahmah_2026_brand_trust,cov_gender,standard_family,renamed,Jenis Kelamin,data/rahmah_2026_wardah_skincare.py,70,index,true
+rahmah_2026_brand_trust,cov_monthly_expenses,standard_family,renamed,Pengeluaran Perbulan,data/rahmah_2026_wardah_skincare.py,72,index,true
+rahmah_2026_brand_trust,cov_occupation,standard_family,renamed,Profesi,data/rahmah_2026_wardah_skincare.py,71,index,true
+rahmah_2026_brand_trust,id,standard,built,id_col,data/rahmah_2026_wardah_skincare.py,179,index,true
+rahmah_2026_brand_trust,item,standard,built,,data/rahmah_2026_wardah_skincare.py,221,index,true
+rahmah_2026_brand_trust,resp,standard,built,,data/rahmah_2026_wardah_skincare.py,221,index,true
 rahman_2022_phq9,cov_age,standard_family,renamed,Age,data/rahman_2022_phq9.py,32,exact,true
 rahman_2022_phq9,cov_education,standard_family,renamed,Education,data/rahman_2022_phq9.py,32,exact,true
 rahman_2022_phq9,cov_gender,standard_family,renamed,Gender,data/rahman_2022_phq9.py,32,exact,true
@@ -54134,6 +54679,15 @@ rdatasets_gssabortion,cov_year,standard_family,,,,,index,false
 rdatasets_gssabortion,id,standard,built,,data/Rdatasets.R,20,index,true
 rdatasets_gssabortion,item,standard,built,,data/Rdatasets.R,24,index,true
 rdatasets_gssabortion,resp,standard,built,,data/Rdatasets.R,24,index,true
+rebolledo_2026_csr_perception,id,standard,built,,data/rebolledo_2026_csr_fashion.py,76,index,true
+rebolledo_2026_csr_perception,item,standard,built,,data/rebolledo_2026_csr_fashion.py,70,index,true
+rebolledo_2026_csr_perception,resp,standard,built,,data/rebolledo_2026_csr_fashion.py,96,index,true
+rebolledo_2026_purchase_intention,id,standard,built,,data/rebolledo_2026_csr_fashion.py,76,index,true
+rebolledo_2026_purchase_intention,item,standard,built,,data/rebolledo_2026_csr_fashion.py,70,index,true
+rebolledo_2026_purchase_intention,resp,standard,built,,data/rebolledo_2026_csr_fashion.py,96,index,true
+rebolledo_2026_purchase_preference,id,standard,built,,data/rebolledo_2026_csr_fashion.py,76,index,true
+rebolledo_2026_purchase_preference,item,standard,built,,data/rebolledo_2026_csr_fashion.py,70,index,true
+rebolledo_2026_purchase_preference,resp,standard,built,,data/rebolledo_2026_csr_fashion.py,96,index,true
 redline_2026_prosbq,id,standard,built,,data/redline_2026_prosbq.py,56,exact,true
 redline_2026_prosbq,item,standard,built,,data/redline_2026_prosbq.py,1,exact,true
 redline_2026_prosbq,itemcov_facet,standard_family,built,item,data/redline_2026_prosbq.py,67,exact,true
@@ -56638,6 +57192,18 @@ sahin_2026_social_desirability,cov_study,standard_family,built,,data/sahin_2026_
 sahin_2026_social_desirability,id,standard,built,,data/sahin_2026_pmas_ai.py,163,index,true
 sahin_2026_social_desirability,item,standard,built,,data/sahin_2026_pmas_ai.py,164,index,true
 sahin_2026_social_desirability,resp,standard,built,,data/sahin_2026_pmas_ai.py,164,index,true
+sahu_2026_co_creation,id,standard,built,id_col,data/sahu_2026_csr_loyalty.py,115,index,true
+sahu_2026_co_creation,item,standard,built,,data/sahu_2026_csr_loyalty.py,157,index,true
+sahu_2026_co_creation,resp,standard,built,,data/sahu_2026_csr_loyalty.py,157,index,true
+sahu_2026_csr_perception,id,standard,built,id_col,data/sahu_2026_csr_loyalty.py,115,index,true
+sahu_2026_csr_perception,item,standard,built,,data/sahu_2026_csr_loyalty.py,157,index,true
+sahu_2026_csr_perception,resp,standard,built,,data/sahu_2026_csr_loyalty.py,157,index,true
+sahu_2026_customer_loyalty,id,standard,built,id_col,data/sahu_2026_csr_loyalty.py,115,index,true
+sahu_2026_customer_loyalty,item,standard,built,,data/sahu_2026_csr_loyalty.py,157,index,true
+sahu_2026_customer_loyalty,resp,standard,built,,data/sahu_2026_csr_loyalty.py,157,index,true
+sahu_2026_service_quality,id,standard,built,id_col,data/sahu_2026_csr_loyalty.py,115,index,true
+sahu_2026_service_quality,item,standard,built,,data/sahu_2026_csr_loyalty.py,157,index,true
+sahu_2026_service_quality,resp,standard,built,,data/sahu_2026_csr_loyalty.py,157,index,true
 sairitupa_2026_ysis,cov_age,standard_family,renamed,age,data/sairitupa_2026_ysis.py,29,exact,true
 sairitupa_2026_ysis,cov_school_grade,standard_family,renamed,school_grade,data/sairitupa_2026_ysis.py,29,exact,true
 sairitupa_2026_ysis,cov_sex,standard_family,renamed,sex,data/sairitupa_2026_ysis.py,29,exact,true
@@ -56682,6 +57248,14 @@ saky_2025_purchase_decision,resp,standard,built,,data/saky_2025_online_reviews.p
 saky_2025_trust,id,standard,built,id_col,data/saky_2025_online_reviews.py,98,index,true
 saky_2025_trust,item,standard,built,,data/saky_2025_online_reviews.py,124,index,true
 saky_2025_trust,resp,standard,built,,data/saky_2025_online_reviews.py,124,index,true
+saleem_2021_gad7,cov_age,standard_family,renamed,Your age (in Years),data/saleem_2021_gad7_reopening.py,61,index,true
+saleem_2021_gad7,cov_gender,standard_family,renamed,Gender,data/saleem_2021_gad7_reopening.py,62,index,true
+saleem_2021_gad7,cov_institution_type,standard_family,renamed,Your College/University is,data/saleem_2021_gad7_reopening.py,63,index,true
+saleem_2021_gad7,cov_residence,standard_family,renamed,You are a,data/saleem_2021_gad7_reopening.py,65,index,true
+saleem_2021_gad7,cov_year_of_study,standard_family,renamed,Year of Study,data/saleem_2021_gad7_reopening.py,64,index,true
+saleem_2021_gad7,id,standard,built,id_col,data/saleem_2021_gad7_reopening.py,181,index,true
+saleem_2021_gad7,item,standard,built,,data/saleem_2021_gad7_reopening.py,84,index,true
+saleem_2021_gad7,resp,standard,built,,data/saleem_2021_gad7_reopening.py,223,index,true
 salih_2022_ciass,cov_diagnosis,standard_family,built,N201Medicaldx,data/salih_2022_ciass.py,67,exact,true
 salih_2022_ciass,id,standard,built,UniqueKey,data/salih_2022_ciass.py,66,exact,true
 salih_2022_ciass,item,standard,built,,data/salih_2022_ciass.py,74,exact,true
@@ -57017,6 +57591,9 @@ saputra_2025_dm_learning_agility,cov_age,standard_family,renamed,USIA,data/saput
 saputra_2025_dm_learning_agility,id,standard,built,id_col,data/saputra_2025_digital_mastery_iwb.py,134,index,true
 saputra_2025_dm_learning_agility,item,standard,built,,data/saputra_2025_digital_mastery_iwb.py,160,index,true
 saputra_2025_dm_learning_agility,resp,standard,built,,data/saputra_2025_digital_mastery_iwb.py,160,index,true
+saputra_2025_ewa,id,standard,built,id_col,data/saputra_2025_ewallet_loyalty.py,119,index,true
+saputra_2025_ewa,item,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
+saputra_2025_ewa,resp,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
 saputra_2025_fomo_consumer,cov_birth_year,standard_family,renamed,PR03,data/saputra_2025_fomo_consumer.py,49,exact,true
 saputra_2025_fomo_consumer,cov_education,standard_family,renamed,PR04,data/saputra_2025_fomo_consumer.py,50,exact,true
 saputra_2025_fomo_consumer,cov_gender,standard_family,renamed,FM01,data/saputra_2025_fomo_consumer.py,47,exact,true
@@ -57024,6 +57601,18 @@ saputra_2025_fomo_consumer,cov_purchase_frequency,standard_family,renamed,PR02,d
 saputra_2025_fomo_consumer,id,standard,built,,data/saputra_2025_fomo_consumer.py,69,exact,true
 saputra_2025_fomo_consumer,item,standard,built,,data/saputra_2025_fomo_consumer.py,80,exact,true
 saputra_2025_fomo_consumer,resp,standard,built,,data/saputra_2025_fomo_consumer.py,92,exact,true
+saputra_2025_ss,id,standard,built,id_col,data/saputra_2025_ewallet_loyalty.py,119,index,true
+saputra_2025_ss,item,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
+saputra_2025_ss,resp,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
+saputra_2025_trust,id,standard,built,id_col,data/saputra_2025_ewallet_loyalty.py,119,index,true
+saputra_2025_trust,item,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
+saputra_2025_trust,resp,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
+saputra_2025_uid,id,standard,built,id_col,data/saputra_2025_ewallet_loyalty.py,119,index,true
+saputra_2025_uid,item,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
+saputra_2025_uid,resp,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
+saputra_2025_user_experience,id,standard,built,id_col,data/saputra_2025_ewallet_loyalty.py,119,index,true
+saputra_2025_user_experience,item,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
+saputra_2025_user_experience,resp,standard,built,,data/saputra_2025_ewallet_loyalty.py,161,index,true
 saputra_2026_brand_experience,id,standard,built,,data/saputra_2026_luxury_brand.py,62,index,true
 saputra_2026_brand_experience,item,standard,built,,data/saputra_2026_luxury_brand.py,73,index,true
 saputra_2026_brand_experience,resp,standard,built,,data/saputra_2026_luxury_brand.py,73,index,true
@@ -57048,6 +57637,26 @@ saputra_2026_sustainable_growth,cov_age,standard_family,renamed,Age,data/saputra
 saputra_2026_sustainable_growth,id,standard,built,,data/saputra_2026_rpa_supply_chain.py,49,index,true
 saputra_2026_sustainable_growth,item,standard,built,,data/saputra_2026_rpa_supply_chain.py,57,index,true
 saputra_2026_sustainable_growth,resp,standard,built,,data/saputra_2026_rpa_supply_chain.py,57,index,true
+saragih_2026_corporate_image,cov_gender,standard_family,renamed,Jenis Kelamin,data/saragih_2026_ev_reputation.py,40,index,true
+saragih_2026_corporate_image,cov_occupation,standard_family,renamed,Pekerjaan,data/saragih_2026_ev_reputation.py,40,index,true
+saragih_2026_corporate_image,id,standard,built,,data/saragih_2026_ev_reputation.py,83,index,true
+saragih_2026_corporate_image,item,standard,built,,data/saragih_2026_ev_reputation.py,77,index,true
+saragih_2026_corporate_image,resp,standard,built,,data/saragih_2026_ev_reputation.py,103,index,true
+saragih_2026_corporate_reputation,cov_gender,standard_family,renamed,Jenis Kelamin,data/saragih_2026_ev_reputation.py,40,index,true
+saragih_2026_corporate_reputation,cov_occupation,standard_family,renamed,Pekerjaan,data/saragih_2026_ev_reputation.py,40,index,true
+saragih_2026_corporate_reputation,id,standard,built,,data/saragih_2026_ev_reputation.py,83,index,true
+saragih_2026_corporate_reputation,item,standard,built,,data/saragih_2026_ev_reputation.py,77,index,true
+saragih_2026_corporate_reputation,resp,standard,built,,data/saragih_2026_ev_reputation.py,103,index,true
+saragih_2026_csr,cov_gender,standard_family,renamed,Jenis Kelamin,data/saragih_2026_ev_reputation.py,40,index,true
+saragih_2026_csr,cov_occupation,standard_family,renamed,Pekerjaan,data/saragih_2026_ev_reputation.py,40,index,true
+saragih_2026_csr,id,standard,built,,data/saragih_2026_ev_reputation.py,83,index,true
+saragih_2026_csr,item,standard,built,,data/saragih_2026_ev_reputation.py,77,index,true
+saragih_2026_csr,resp,standard,built,,data/saragih_2026_ev_reputation.py,103,index,true
+saragih_2026_tech_innovation,cov_gender,standard_family,renamed,Jenis Kelamin,data/saragih_2026_ev_reputation.py,40,index,true
+saragih_2026_tech_innovation,cov_occupation,standard_family,renamed,Pekerjaan,data/saragih_2026_ev_reputation.py,40,index,true
+saragih_2026_tech_innovation,id,standard,built,,data/saragih_2026_ev_reputation.py,83,index,true
+saragih_2026_tech_innovation,item,standard,built,,data/saragih_2026_ev_reputation.py,77,index,true
+saragih_2026_tech_innovation,resp,standard,built,,data/saragih_2026_ev_reputation.py,103,index,true
 sari_2026_big_data_use,id,standard,built,id_col,data/sari_2026_remote_work_iwb.py,100,index,true
 sari_2026_big_data_use,item,standard,built,,data/sari_2026_remote_work_iwb.py,126,index,true
 sari_2026_big_data_use,resp,standard,built,,data/sari_2026_remote_work_iwb.py,126,index,true
@@ -64587,6 +65196,16 @@ temesgen_2025_elephant_conserv_attitude,resp,standard,built,,data/temesgen_2025_
 temesgen_2025_elephant_park_attitude,id,standard,built,,data/temesgen_2025_elephant_conflict.py,47,index,true
 temesgen_2025_elephant_park_attitude,item,standard,built,,data/temesgen_2025_elephant_conflict.py,56,index,true
 temesgen_2025_elephant_park_attitude,resp,standard,built,,data/temesgen_2025_elephant_conflict.py,56,index,true
+temple_2019_cfc14,cov_age,standard_family,renamed,Age,data/temple_2019_cfc14.py,36,exact,true
+temple_2019_cfc14,cov_born_australia,standard_family,renamed,BornAust,data/temple_2019_cfc14.py,37,exact,true
+temple_2019_cfc14,cov_education,standard_family,renamed,Education,data/temple_2019_cfc14.py,37,exact,true
+temple_2019_cfc14,cov_employment,standard_family,renamed,Employment,data/temple_2019_cfc14.py,37,exact,true
+temple_2019_cfc14,cov_income,standard_family,renamed,Income,data/temple_2019_cfc14.py,36,exact,true
+temple_2019_cfc14,cov_relationship_status,standard_family,renamed,RelationshipStatus,data/temple_2019_cfc14.py,36,exact,true
+temple_2019_cfc14,cov_sex,standard_family,renamed,Sex,data/temple_2019_cfc14.py,36,exact,true
+temple_2019_cfc14,id,standard,built,,data/temple_2019_cfc14.py,75,exact,true
+temple_2019_cfc14,item,standard,built,,data/temple_2019_cfc14.py,69,exact,true
+temple_2019_cfc14,resp,standard,built,,data/temple_2019_cfc14.py,95,exact,true
 tenan_2024_emcb,cov_age,standard_family,renamed,age,data/tenan_2024_nudge_emcb.py,47,index,true
 tenan_2024_emcb,cov_condition,standard_family,renamed,condition,data/tenan_2024_nudge_emcb.py,47,index,true
 tenan_2024_emcb,id,standard,renamed,id_col,data/tenan_2024_nudge_emcb.py,66,index,true
@@ -64762,6 +65381,21 @@ test_taking_patterns_over_time,id,standard,built,,data/test_taking_patterns_over
 test_taking_patterns_over_time,item,standard,built,,data/test_taking_patterns_over_time.R,37,exact,true
 test_taking_patterns_over_time,resp,standard,built,,data/test_taking_patterns_over_time.R,31,exact,true
 test_taking_patterns_over_time,subtest,,built,,data/test_taking_patterns_over_time.R,37,exact,false
+thai_2021_government_support,id,standard,built,id_col,data/thai_2021_ewallet_malaysia.py,182,index,true
+thai_2021_government_support,item,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
+thai_2021_government_support,resp,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
+thai_2021_perceived_ease_of_use,id,standard,built,id_col,data/thai_2021_ewallet_malaysia.py,182,index,true
+thai_2021_perceived_ease_of_use,item,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
+thai_2021_perceived_ease_of_use,resp,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
+thai_2021_perceived_risk,id,standard,built,id_col,data/thai_2021_ewallet_malaysia.py,182,index,true
+thai_2021_perceived_risk,item,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
+thai_2021_perceived_risk,resp,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
+thai_2021_perceived_usefulness,id,standard,built,id_col,data/thai_2021_ewallet_malaysia.py,182,index,true
+thai_2021_perceived_usefulness,item,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
+thai_2021_perceived_usefulness,resp,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
+thai_2021_social_influence,id,standard,built,id_col,data/thai_2021_ewallet_malaysia.py,182,index,true
+thai_2021_social_influence,item,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
+thai_2021_social_influence,resp,standard,built,,data/thai_2021_ewallet_malaysia.py,224,index,true
 thanh_2025_attitude,id,standard,renamed,ID,data/thanh_2025_green_behavior.py,66,index,true
 thanh_2025_attitude,item,standard,built,,data/thanh_2025_green_behavior.py,51,index,true
 thanh_2025_attitude,resp,standard,built,,data/thanh_2025_green_behavior.py,51,index,true
@@ -65898,6 +66532,42 @@ tran_2026_ai_advisory_transparency,cov_risk_tolerance,standard_family,renamed,RI
 tran_2026_ai_advisory_transparency,id,standard,built,Respondent_ID,data/tran_2026_digital_wealth.py,127,index,true
 tran_2026_ai_advisory_transparency,item,standard,built,,data/tran_2026_digital_wealth.py,142,index,true
 tran_2026_ai_advisory_transparency,resp,standard,built,,data/tran_2026_digital_wealth.py,142,index,true
+tran_2026_bl_context,cov_faculty,standard_family,renamed,Falculty,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_context,cov_gender,standard_family,renamed,Gender,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_context,cov_major,standard_family,renamed,Major,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_context,cov_role,standard_family,renamed,Role,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_context,cov_teaching_experience,standard_family,renamed,Teach_exp,data/tran_2026_blended_teaching.py,38,index,true
+tran_2026_bl_context,cov_year_of_study,standard_family,renamed,Year of study,data/tran_2026_blended_teaching.py,38,index,true
+tran_2026_bl_context,id,standard,built,,data/tran_2026_blended_teaching.py,81,index,true
+tran_2026_bl_context,item,standard,built,,data/tran_2026_blended_teaching.py,75,index,true
+tran_2026_bl_context,resp,standard,built,,data/tran_2026_blended_teaching.py,101,index,true
+tran_2026_bl_input,cov_faculty,standard_family,renamed,Falculty,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_input,cov_gender,standard_family,renamed,Gender,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_input,cov_major,standard_family,renamed,Major,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_input,cov_role,standard_family,renamed,Role,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_input,cov_teaching_experience,standard_family,renamed,Teach_exp,data/tran_2026_blended_teaching.py,38,index,true
+tran_2026_bl_input,cov_year_of_study,standard_family,renamed,Year of study,data/tran_2026_blended_teaching.py,38,index,true
+tran_2026_bl_input,id,standard,built,,data/tran_2026_blended_teaching.py,81,index,true
+tran_2026_bl_input,item,standard,built,,data/tran_2026_blended_teaching.py,75,index,true
+tran_2026_bl_input,resp,standard,built,,data/tran_2026_blended_teaching.py,101,index,true
+tran_2026_bl_process,cov_faculty,standard_family,renamed,Falculty,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_process,cov_gender,standard_family,renamed,Gender,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_process,cov_major,standard_family,renamed,Major,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_process,cov_role,standard_family,renamed,Role,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_process,cov_teaching_experience,standard_family,renamed,Teach_exp,data/tran_2026_blended_teaching.py,38,index,true
+tran_2026_bl_process,cov_year_of_study,standard_family,renamed,Year of study,data/tran_2026_blended_teaching.py,38,index,true
+tran_2026_bl_process,id,standard,built,,data/tran_2026_blended_teaching.py,81,index,true
+tran_2026_bl_process,item,standard,built,,data/tran_2026_blended_teaching.py,75,index,true
+tran_2026_bl_process,resp,standard,built,,data/tran_2026_blended_teaching.py,101,index,true
+tran_2026_bl_product,cov_faculty,standard_family,renamed,Falculty,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_product,cov_gender,standard_family,renamed,Gender,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_product,cov_major,standard_family,renamed,Major,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_product,cov_role,standard_family,renamed,Role,data/tran_2026_blended_teaching.py,37,index,true
+tran_2026_bl_product,cov_teaching_experience,standard_family,renamed,Teach_exp,data/tran_2026_blended_teaching.py,38,index,true
+tran_2026_bl_product,cov_year_of_study,standard_family,renamed,Year of study,data/tran_2026_blended_teaching.py,38,index,true
+tran_2026_bl_product,id,standard,built,,data/tran_2026_blended_teaching.py,81,index,true
+tran_2026_bl_product,item,standard,built,,data/tran_2026_blended_teaching.py,75,index,true
+tran_2026_bl_product,resp,standard,built,,data/tran_2026_blended_teaching.py,101,index,true
 tran_2026_cyber_risk_self_protection,cov_age_group,standard_family,renamed,AGE,data/tran_2026_digital_wealth.py,95,index,true
 tran_2026_cyber_risk_self_protection,cov_education,standard_family,renamed,EDU,data/tran_2026_digital_wealth.py,95,index,true
 tran_2026_cyber_risk_self_protection,cov_gender,standard_family,renamed,GEN,data/tran_2026_digital_wealth.py,95,index,true

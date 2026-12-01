@@ -1740,6 +1740,8 @@ nordhoff_2021_motive,"Motives for using a partially automated car (Nordhoff et a
 nordhoff_2021_safety,"Perceived safety items, online questionnaire on SAE Level 2 partially automated cars (Nordhoff et al., 2021)",8.66666666666667,41.1666666666667,10.2,0.625714285714285,English,standard_omission
 nordhoff_2021_trust,"Trust in partially automated cars scale (Nordhoff et al., 2021)",13.9166666666667,75.6666666666667,10.2,8.06166666666667,English,standard_omission
 NSR-FC_Youhasan_2021,Nursing Students' Readiness for Flipped Classroom (NSR-FC),11.6857142857143,72.3428571428571,7.4,9.08181818181818,English,standard_omission
+nugroho_2026_microplastic_content,Microplastic content and sustainable consumption questionnaire (Nugroho 2026),11.1666666666667,70.6666666666667,2,9.49961538461539,id,table
+nugroho_2026_sustainable_consumption,Microplastic content and sustainable consumption questionnaire (Nugroho 2026),10.5,61,2,8.31277777777778,id,table
 number_pattern_game,The Number Game,15.4941176470588,108.611764705882,2.5,6.46617647058824,English,standard_omission
 nurmalita_2026_financial_literacy,"Literasi Keuangan (financial literacy), 4 study-authored items, Nurmalita & Seillah 2026",12.5,74.5,11.8,9.98977272727273,Indonesian,table
 nurmalita_2026_financial_stability,"Stabilitas Keuangan (financial stability), 4 study-authored items, Nurmalita & Seillah 2026",10.25,49,11.8,3.14772727272727,Indonesian,table
@@ -2074,6 +2076,10 @@ sakal_2026_ai_resistance,"AI Workplace Resistance Scale, 27 items (IRS / ORS / A
 saleem_2021_gad7,"Generalized Anxiety Disorder 7-item scale (GAD-7), Spitzer et al. 2006, framed on the re-opening of college",5.85714285714286,38.5714285714286,15.25,14.1114285714286,English,standard_omission
 salleh_2023_aim_iam_fim,"AIM-IAM-FIM questionnaire (Malay Version): Acceptability of Intervention Measure (AIM), Intervention Appropriateness Measure (IAM), Feasibility of Intervention Measure (FIM)",5,32.3333333333333,11.4,8.97666666666667,Malay,table
 sapa_personality,SAPA-Project 696-item temperament item set (IPIP-based scales and the EPQ-R),5.31752873563218,30.132183908046,17.3333333333333,NA,unknown,unestablished
+saragih_2026_corporate_image,Corporate reputation questionnaire for electric vehicle brand XYZ (Saragih 2026),17.25,94.5,2,10.3959103641457,id,table
+saragih_2026_corporate_reputation,Corporate reputation questionnaire for electric vehicle brand XYZ (Saragih 2026),19,109,2,12.5610606060606,id,table
+saragih_2026_csr,Corporate reputation questionnaire for electric vehicle brand XYZ (Saragih 2026),18.5,110.5,2,12.08,id,table
+saragih_2026_tech_innovation,Corporate reputation questionnaire for electric vehicle brand XYZ (Saragih 2026),18,114.75,2,14.823487394958,id,table
 sariyska_2019_food_frequency,"Food-frequency questions (study-authored), Sariyska, Markett, Lachmann & Montag 2019",1.5,8.1,8.85714285714286,2.89,English,standard_omission
 sas_deters_2022,Schizotypal Ambivalence Scale (SAS),13.6842105263158,73.0526315789474,4.5,NA,unknown,unestablished
 SBD_Smith_2020,Managing Bipolar Disorder Scale (Original Battery); published as the Bipolar Self-Efficacy Scale (BPSES),8.90909090909091,59.7272727272727,11.9090909090909,11.2233333333333,English,standard_omission
@@ -2589,6 +2595,10 @@ tothe_2021_study_motivation,"Questionnaire on factors in Vietnamese students' mo
 tothe_2021_study_satisfaction,"Questionnaire on factors in Vietnamese students' motivation and satisfaction under COVID-19, To-The, Khuc-Van, Hoang-Duc et al. 2021",6,45.1111111111111,2.6,12.605,English,standard_omission
 tran_2023_gad7,"Generalized Anxiety Disorder 7-item scale (GAD-7), Vietnamese version",1,2,15.25,-3.4,Vietnamese,table
 tran_2023_phq9,Patient Health Questionnaire-9 (PHQ-9),1,2,15.25,-3.4,Vietnamese,table
+tran_2026_bl_context,Blended learning teaching quality indicators (Tran 2026),18.1428571428571,130.642857142857,10.2,14.3516666666667,English,standard_omission
+tran_2026_bl_input,Blended learning teaching quality indicators (Tran 2026),13.8947368421053,103.157894736842,10.2,11.7842857142857,English,standard_omission
+tran_2026_bl_process,Blended learning teaching quality indicators (Tran 2026),15.375,109.1875,10.2,11.9108928571429,English,standard_omission
+tran_2026_bl_product,Blended learning teaching quality indicators (Tran 2026),14.5384615384615,106,10.2,11.0966666666667,English,standard_omission
 trivia_fastrich_2017,"Trivia question database (Fastrich, Kerr, Castel, & Murayama, 2018)",10.4344262295082,57.9918032786885,8,5.93880952380952,English,standard_omission
 trusz_2022_iieq_parent,"Interpersonal and Intrapersonal Expectancies Questionnaire (IIEQ), Trusz 2022",12.0714285714286,65.3571428571429,15.5,NA,Polish,table
 trusz_2022_iieq_self,"Interpersonal and Intrapersonal Expectancies Questionnaire (IIEQ), Trusz 2022",19.5714285714286,105.857142857143,15.5,NA,Polish,table
