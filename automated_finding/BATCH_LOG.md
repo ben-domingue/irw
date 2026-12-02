@@ -28687,3 +28687,23 @@ itemtext_provenance rows, 10 mapping_verification rows, 6 register rows, 135 sea
 **Uploaded 2026-11-30** by Claude (Ben's go-ahead in-session): 51 response tables to the item_response_warehouse_11
 draft (475 -> 526 tables), 51/51 row-count verified by `red_up`; then 10 item text tables to the irw_text_4 draft (300 ->
 310), 10/10 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
+
+## 2026-12-02 — repos sweep (mode 3): 15 new topics x 9 languages, discovery + triage only; 12 good rows, 0 tables built
+
+Ben, in-session: "please run an automated search". Reserved-source guard: `selftest` ok, every triaged URL/DOI
+`check-stdin` clear. Worktree `~/irw-wt/sweep-1202`, branch `ben-domingue/repos-sweep-2026-12-02`.
+
+**Terms** (135; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously logged):
+telemedicine acceptance, ecotourism, place attachment, entrepreneurial orientation, influencer marketing, financial
+inclusion, investment intention, school leadership, teacher competence, inclusive education attitudes, disaster
+preparedness, waste sorting, speaking anxiety, work discipline, toxic leadership. DataCite timed out on 8 queries and
+Mendeley on 3; all 11 re-run clean, no new candidates. figshare refused 备灾 twice (422), so that one term is NOT
+searched on figshare. **1,045 candidates**; after the seen ledger, **544 triaged** with `--retriage`: 276
+no_usable_file, 146 human_assistance, 37 not_item_response, 30 download_failed (17 Dataverse, 10 figshare, 2 Dryad,
+1 Mendeley; not in the seen ledger, so retryable), 23 below_min_n, 14 pii_suspected, 12 good, 4 license_restricted,
+1 file_too_large (`oversized_candidates.csv`), 1 error. Step 2b: 76 recoverable_format, 28 worth_retrying, 28
+human_review (archived to `human_review/human_review_mendeley_2026-12-02.csv`), 11 not_item_response, 3
+aggregate_continuous; 0 conjoints; refined flags recorded in `repo_triage_seen_keys.csv`.
+
+Leads: `leads/repos_leads_2026-12-02.csv`, 133 rows, all unworked (12 good, 107 from Step 2b, 14 pii_suspected). No
+deposit has been opened by hand yet. None of the 12 good deposits is cited by a `data/` script, biblio or earlier leads.

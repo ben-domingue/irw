@@ -1,5 +1,12 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-02 — discovery and triage done, nothing built
+
+Full write-up in `BATCH_LOG.md` (2026-12-02). Branch `ben-domingue/repos-sweep-2026-12-02`.
+- [ ] `leads/repos_leads_2026-12-02.csv`: 133 unworked (12 good, 76 recoverable_format, 28 worth_retrying, 3
+  aggregate_continuous, 14 pii_suspected). Building the good rows waits on Ben.
+- [ ] figshare never answered for 备灾 (422); re-run that one term there.
+
 ## Repos sweep 2026-11-30 — 51 tables + 10 item text tables on the shard 11 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-11-30). Branch `ben-domingue/repos-sweep-2026-11-30`; staged files in the
