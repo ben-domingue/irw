@@ -1,11 +1,12 @@
 # IRW Automated Finding — TODO
 
-## Repos sweep 2026-12-02 — 46 tables + 27 item text tables staged, awaiting upload
+## Repos sweep 2026-12-02 — 46 tables + 27 item text tables on the shard 11 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-12-02). Branch `ben-domingue/repos-sweep-2026-12-02`; staged files in the
 worktree `~/irw-wt/sweep-1202/automated_finding/irw_output/` (46) and `itemtext_output/` (27).
-- [ ] Upload: 46 response tables to the newest shard draft, then 27 item text tables to the irw_text draft (response
-  tables first); stamp `uploaded` in itemtext_provenance.csv and mapping_verification.csv after.
+- [x] **Uploaded 2026-12-04 by Claude (Ben's go-ahead in-session):** 46 response tables to the
+  item_response_warehouse_11 draft (526 -> 572), 46/46 row-count verified; 27 item text tables to the irw_text_4 draft
+  (310 -> 337), 27/27 verified; stamped. Ben publishes both drafts.
 - [ ] Issues-page entries after upload: tania_2025_* x8 and rumangkit_2025_* x4 (English is IRW's translation).
 - [ ] `leads/repos_leads_2026-12-02.csv`: 121 unworked (76 recoverable_format, 28 worth_retrying, 3
   aggregate_continuous, 14 pii_suspected); the 12 good rows are done (8 shipped, 4 rejected).

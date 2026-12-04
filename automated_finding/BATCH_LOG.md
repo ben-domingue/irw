@@ -28752,3 +28752,7 @@ only). Owed after upload: itemtext_issues.qmd entries for tania_2025 x8 and ruma
 Staged: 46 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 46 tags/tags_auto.csv rows, 46
 itemtext_provenance rows, 27 mapping_verification rows, 4 register rows. Response tables in
 `automated_finding/irw_output/` (46), item text in `automated_finding/itemtext_output/` (27), both in the worktree.
+
+**Uploaded 2026-12-04** by Claude (Ben's go-ahead in-session): 46 response tables to the item_response_warehouse_11
+draft (526 -> 572 tables), 46/46 row-count verified by `red_up`; then 27 item text tables to the irw_text_4 draft (310 ->
+337), 27/27 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
