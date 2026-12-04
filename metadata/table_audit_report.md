@@ -1,4 +1,4 @@
-# IRW table-name consistency audit -- 2026-12-01
+# IRW table-name consistency audit -- 2026-12-03
 
 Ground truth: `irw::irw_list_tables(source = c("core","comp","nom","sim"))`. 
 Dictionary sheets plus automated_finding/dictionary_auto*.csv included (Public rows only).
