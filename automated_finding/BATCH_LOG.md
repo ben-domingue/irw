@@ -7,6 +7,97 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-02 — Repos monthly discovery+triage (mode 3, scheduled, full sweep)
+
+Scheduled monthly run, from a fresh checkout at `0802782` (`itemtext: refresh
+live_tables.csv for 2026-12-01 (#3831)`). Sandbox started bare — `requests`/`pandas`/
+`openpyxl`/`pyreadstat`/`pyreadr`/`xlrd` all had to be installed before anything could
+run (same `pip3` mismatch as 2026-11-25: `pip3` resolved to a stray Python 3.13,
+distinct from the `python3` 3.11 the pipeline runs under — fixed with `python3 -m pip
+install --user --break-system-packages ...` into the right interpreter).
+`reserved.py selftest`: ok. All 5 lead URLs/DOIs cleared `check-stdin`, and
+`reserved.py check-diff origin/main` was clean before pushing.
+
+**Discovery:** `irw_discover_monthly.py --mode full --sources osf dataverse zenodo
+dryad figshare datacite` (scholars_portal and surf stay dropped per the 2026-10-29
+decision), 125 `TERM_LIST` terms since each term's last run at this source set.
+**838 candidates found → `runs/monthly_candidates_full_2026-12-02.csv`**. All 125
+terms logged to `search_terms_log.csv`.
+
+**Coverage warnings (read before trusting "0 new" from these sources next time):**
+- `dryad`: searched only 52/125 terms — the rest hit `403 Client Error: Forbidden`
+  directly from `datadryad.org` (not the proxy), same intermittent/rate-limit shape
+  flagged 2026-11-25. Watermarks for the missed terms did not advance.
+- `datacite`: missed 12/125 terms, all `HTTPSConnectionPool ... Read timed out`
+  (30s) — isolated timeouts, not a block.
+- `zenodo`: missed 1/125 term (`go/no-go`) — isolated.
+
+**Triage:** `irw_batch_updated.py --limit 150 --retriage --resume --backlog
+repo_triage_backlog.csv`. `preflight_deps()` passed after the install above.
+Backlog `repo_triage_backlog.csv` had **54 rows triaged first** (this run's own
+835 excl. dupes + backlog carryover were then capped at 150 total); 14,056
+candidates were already-seen and excluded outright. The 150-row cap was hit
+(150/150). 62 `download_failed`/`error` rows were left out of
+`repo_triage_seen_keys.csv` for retry. **Backlog `repo_triage_backlog.csv`: 154
+row(s) still owed (99 past the cap, 55 to retry)** after this run's rewrite, with 7
+rows dropped after 3 failed attempts:
+`figshare 10.6084/m9.figshare.34701132`, `zenodo 10.5281/zenodo.23469060`,
+`dataverse 10.7910/dvn/v0vuv2`, `datacite 10.5061/dryad.dv41ns2db`,
+`datacite 10.5061/dryad.7h44j1007`, `dataverse 10.7910/dvn/f66sln`,
+`dataverse 10.7910/dvn/dn1rpw`.
+
+Flag breakdown (150 triaged):
+
+| flag | n |
+|---|---|
+| good | 1 |
+| human_assistance | 8 |
+| no_usable_file | 76 |
+| download_failed | 59 |
+| not_item_response | 1 |
+| below_min_n | 1 |
+| license_restricted | 1 |
+| error | 3 |
+
+`download_failed` by source: figshare 33, dataverse 9, datacite 8, surf 4, dryad 3,
+zenodo 1, osf 1.
+
+Step 2b retriage of the 8 `human_assistance` rows (`[step 2b] 8 refined flag(s)
+recorded in repo_triage_seen_keys.csv`):
+
+| refined_flag | n |
+|---|---|
+| worth_retrying | 3 |
+| human_review | 4 |
+| recoverable_format | 1 |
+| conj | 0 |
+| not_item_response | 0 |
+| wrong_file_selected | 0 |
+| aggregate_continuous | 0 |
+
+`[human_review] archived 4 row(s)` → `human_review/human_review_zenodo_2026-12-03.csv`.
+
+**The one `good` row** (cc-by, Zenodo):
+- "Replication Data and Code for: Navigating Tech-Phobia in the Digital Age: How
+  Multimodal Media Framing and User Trust Shape Humanoid Robot Avoidance" —
+  https://zenodo.org/records/24672002 — cc-by — 350 participants, 15 items. Three
+  QC notes to glance at (resp_direction*, imputed_values*, multi_scale*). No
+  fit/licence judgement beyond what the script computed was made on this row.
+
+**Leads:** `leads/repos_leads_2026-12-02_monthly.csv` — 5 rows (1 `good`, 1
+`recoverable_format`, 3 `worth_retrying`; 0 `wrong_file_selected`, 0
+`aggregate_continuous`), all `unworked`. The 3 `worth_retrying` rows are all
+text-coded-Likert files the auto-triager couldn't numerically map (Blue-Green
+Resilience Framework DVN/ZOILC3; RIMAN RESEARCH DVN/OUIXI1; LONELY-EU SIL
+zenodo.24583537). The `recoverable_format` row (Speed-accuracy trade-off / wild
+rodent personality, DVN/W80AP7) triages as good once re-read with `header=1`, 3
+items × 1115 respondents — but its item columns are named `0.1`, `0.2`, `1.1`, so a
+human needs to confirm they're items and not binary covariates before building.
+
+Scope: discovery + triage only, per this run's instructions — no `data/` script
+written, no upload, no Google Sheet edit, no merge, no follow-up check-in
+scheduled.
+
 ## 2026-11-29 — item text for the 2026-11-27 sweep and 2026-11-28 leads: 50 of 112 candidate tables built
 
 Ben, in-session: "get item text for everything that is available". Candidates: every published table from the two
