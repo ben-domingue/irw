@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T01:38:57+0000",
+  "generated": "2026-12-03T16:25:33+0000",
   "source": "metadata/11_status.R -- local pipeline CSVs, no Redivis calls",
   "n_tables": 10344,
   "coverage": {
