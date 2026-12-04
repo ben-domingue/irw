@@ -1,10 +1,14 @@
 # IRW Automated Finding — TODO
 
-## Repos sweep 2026-12-02 — discovery and triage done, nothing built
+## Repos sweep 2026-12-02 — 46 tables + 27 item text tables staged, awaiting upload
 
-Full write-up in `BATCH_LOG.md` (2026-12-02). Branch `ben-domingue/repos-sweep-2026-12-02`.
-- [ ] `leads/repos_leads_2026-12-02.csv`: 133 unworked (12 good, 76 recoverable_format, 28 worth_retrying, 3
-  aggregate_continuous, 14 pii_suspected). Building the good rows waits on Ben.
+Full write-up in `BATCH_LOG.md` (2026-12-02). Branch `ben-domingue/repos-sweep-2026-12-02`; staged files in the
+worktree `~/irw-wt/sweep-1202/automated_finding/irw_output/` (46) and `itemtext_output/` (27).
+- [ ] Upload: 46 response tables to the newest shard draft, then 27 item text tables to the irw_text draft (response
+  tables first); stamp `uploaded` in itemtext_provenance.csv and mapping_verification.csv after.
+- [ ] Issues-page entries after upload: tania_2025_* x8 and rumangkit_2025_* x4 (English is IRW's translation).
+- [ ] `leads/repos_leads_2026-12-02.csv`: 121 unworked (76 recoverable_format, 28 worth_retrying, 3
+  aggregate_continuous, 14 pii_suspected); the 12 good rows are done (8 shipped, 4 rejected).
 - [ ] figshare never answered for 备灾 (422); re-run that one term there.
 
 ## Repos sweep 2026-11-30 — 51 tables + 10 item text tables on the shard 11 / irw_text_4 drafts
