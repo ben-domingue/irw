@@ -2049,6 +2049,10 @@ roy_2024_sas_sv,Smartphone Addiction Scale - Short Version (SAS-SV),13,71.3,11.8
 rr98_accuracy,"Ratcliff & Rouder (1998, Experiment 1) brightness discrimination task, accuracy-instruction blocks",8.3030303030303,55.7878787878788,81,6.705,English,standard_omission
 ruiz_parra_2023_rfq8,"Reflective Functioning Questionnaire (RFQ-8), Spanish version",9.625,47.75,5.85714285714286,4.22357142857143,Spanish,table
 ruizjimenez_2026_health_eval,"Assessment of the current state of public healthcare (P6), FEDER UPO-1381076 survey on deservingness criteria in public services (Ruiz Jimenez et al., 2023 fieldwork)",9.83333333333333,72.0833333333333,5,12.9888636363636,Spanish,table
+rumangkit_2025_ai_influencer_traits,AI influencer and impulsive buying questionnaire (Rumangkit 2025),7.875,52,2,8.73257575757576,id,table
+rumangkit_2025_impulsive_buying,AI influencer and impulsive buying questionnaire (Rumangkit 2025),15,80.25,2,7.39858974358975,id,table
+rumangkit_2025_perceived_value,AI influencer and impulsive buying questionnaire (Rumangkit 2025),11.5,78,2,10.5401282051282,id,table
+rumangkit_2025_positive_emotional_appeal,AI influencer and impulsive buying questionnaire (Rumangkit 2025),8,48.6666666666667,2,7.75888888888889,id,table
 RvKDCS_Romiacg_Miroshnik_2020_CBI,"Creative Behavior Inventory (CBI), 11-item Russian version",5.81818181818182,31.8181818181818,18.25,3.67,Russian,table
 rvobgvmaas_lsf_lehing_2024,"Maternal Antenatal Attachment Scale (MAAS; Condon 1993), German version (Mütterliche Antenatale Bindungsskala, MABS; Wittich, Hansche, Knappe & Martini 2009)",18.4736842105263,91.6842105263158,21.9789473684211,6.93545454545454,German,table
 ryvkina_2023_s1_activity_affect,EMOTIONS ESM: affect after the last activity (partly after the PANAS/PANAS-X),1,7.33333333333333,21,14.3,German,table
@@ -2071,6 +2075,14 @@ sabers_vesper2023,Strike Attitude and Behavioral Reactions Scale (SABeRS),6.3333
 SABFI2_Gallardo_Pujol_2018_LOT,Life Orientation Test-Revised (LOT-R),1,2,10.2,-3.4,Spanish,table
 SABFI2_Gallardo_Pujol_2018_Micro,"Micro-macro environment in life space (EV-macro; Salgado, González-Suhr & Oceja, 2013), International Situations Project version",2.83333333333333,12.6666666666667,6.5,-1.05166666666666,Spanish,table
 sabrina_2026_gad7,Generalized Anxiety Disorder 7-item scale (GAD-7),6.57142857142857,38.5714285714286,15.25,6.705,English,standard_omission
+safarina_2026_choice_behaviour,"Islamic investment consumption values questionnaire (Safarina, Mariyanti & Amran 2026)",10.5,73.5,2,12.5877272727273,id,table
+safarina_2026_conditional_value,"Islamic investment consumption values questionnaire (Safarina, Mariyanti & Amran 2026)",13,86.75,2,14.3791558441558,id,table
+safarina_2026_emotional_value,"Islamic investment consumption values questionnaire (Safarina, Mariyanti & Amran 2026)",12.25,80.75,2,10.6629220779221,id,table
+safarina_2026_epistemic_value,"Islamic investment consumption values questionnaire (Safarina, Mariyanti & Amran 2026)",12.5,83.75,2,11.2646153846154,id,table
+safarina_2026_financial_inclusion,"Islamic investment consumption values questionnaire (Safarina, Mariyanti & Amran 2026)",14.8571428571429,92.4285714285714,2,12.5576470588235,id,table
+safarina_2026_functional_value,"Islamic investment consumption values questionnaire (Safarina, Mariyanti & Amran 2026)",10,79,2,16.3875,id,table
+safarina_2026_islamic_fin_literacy,"Islamic investment consumption values questionnaire (Safarina, Mariyanti & Amran 2026)",10.5,68.5,2,11.715,id,table
+safarina_2026_social_value,"Islamic investment consumption values questionnaire (Safarina, Mariyanti & Amran 2026)",12.25,78.25,2,12.5214285714286,id,table
 safiye_2023_rfq,Reflective Functioning Questionnaire (RFQ-8),1,2,16.1428571428571,-3.4,Serbian,table
 sakal_2026_ai_resistance,"AI Workplace Resistance Scale, 27 items (IRS / ORS / APB)",10.6666666666667,66.4444444444444,2,9.655,Turkish,table
 saleem_2021_gad7,"Generalized Anxiety Disorder 7-item scale (GAD-7), Spitzer et al. 2006, framed on the re-opening of college",5.85714285714286,38.5714285714286,15.25,14.1114285714286,English,standard_omission
@@ -2518,6 +2530,13 @@ talaifar_2025_study2_thermometer,Feeling thermometer toward conservatives and li
 tammilehto_2022_emotion_regulation,"Emotion regulation strategies, one item each (after Heiy & Cheavens, 2014)",1,NA,9.5,-3.4,Finnish,table
 tammilehto_2022_state_attachment,"State Adult Attachment Measure (SAAM), 6 items",1,NA,15.5,-3.4,Finnish,table
 tan_2026_stem_technology_integration,"Science Teacher’s Belief, Attitude, and Practice of Technology Integration in STEM Education",12.2666666666667,73.8666666666667,2,9.14,English,standard_omission
+tang_2026_conservation_expectancy,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",15.2857142857143,99.2857142857143,2,13.5568421052632,English,standard_omission
+tang_2026_conservation_valence,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",14.1428571428571,99.2857142857143,2,13.45,English,standard_omission
+tang_2026_constructive_authenticity,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",17.1428571428571,115.571428571429,2,13.3718181818182,English,standard_omission
+tang_2026_objective_authenticity,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",18.2857142857143,132.857142857143,2,17.0066666666667,English,standard_omission
+tang_2026_place_affect,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",11.5714285714286,57.7142857142857,2,4.96444444444445,English,standard_omission
+tang_2026_place_dependence,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",15.2857142857143,97.5714285714286,2,9.44923076923077,English,standard_omission
+tang_2026_place_identity,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",12.1428571428571,72.5714285714286,2,8.54153846153846,English,standard_omission
 tangarife_2026_ai_benefits,Beneficios percibidos de la IA,11,72,19.6,11.2272727272727,Spanish,table
 tangarife_2026_ai_reservations,Retos y cuestiones éticas,12.75,81.75,19.6,11.1835714285714,Spanish,table
 tangarife_2026_ai_use,Uso actual de IA,9.5,65.8333333333333,19.6,13.2522222222222,Spanish,table
@@ -2525,6 +2544,14 @@ tangarife_2026_ease_of_use,Facilidad de uso percibida,13.6666666666667,69.666666
 tangarife_2026_research_barriers,Barreras investigativas,11,63.5,19.6,6.53277777777778,Spanish,table
 tangarife_2026_social_influence,Influencia social,12.4285714285714,73.7142857142857,19.6,9.825,Spanish,table
 tangarife_2026_use_intention,Intención de uso,13.2,77.8,19.6,10.7133333333333,Spanish,table
+tania_2025_digital_literacy,Digital literacy and intention to use investment applications questionnaire (Tania & Tjhin 2025),10.5,78.5,2,15.0533333333333,id,table
+tania_2025_financial_attitude,Digital literacy and intention to use investment applications questionnaire (Tania & Tjhin 2025),10.1666666666667,62.1666666666667,2,10.3534615384615,id,table
+tania_2025_financial_literacy,Digital literacy and intention to use investment applications questionnaire (Tania & Tjhin 2025),7.5,43.75,2,8.18,id,table
+tania_2025_fintech_self_efficacy,Digital literacy and intention to use investment applications questionnaire (Tania & Tjhin 2025),9.6,55.4,2,10.35,id,table
+tania_2025_innovativeness,Digital literacy and intention to use investment applications questionnaire (Tania & Tjhin 2025),10,66.5,2,15.5861111111111,id,table
+tania_2025_intention_to_use,Digital literacy and intention to use investment applications questionnaire (Tania & Tjhin 2025),9.6,58.8,2,10.1545454545455,id,table
+tania_2025_privacy,Digital literacy and intention to use investment applications questionnaire (Tania & Tjhin 2025),15,102.666666666667,2,14.64,id,table
+tania_2025_social_media_literacy,Digital literacy and intention to use investment applications questionnaire (Tania & Tjhin 2025),12.5,90.25,2,13.30125,id,table
 taylorabdulai_2025_incentives,COVID-19 vaccine acceptability questionnaire (Taylor-Abdulai et al. 2025; adapted from a WHO questionnaire): What will make you accept COVID-19 vaccine,3.57142857142857,27.1428571428571,2.5,14.68,English,standard_omission
 tears,"Observer rating task, Portsmouth Dynamic Spontaneous Tears Database (PDSTD; Küster, Baker & Krumhuber 2022, Behavior Research Methods)",8.86632124352332,51.7098445595855,2.06217616580311,6.93636363636364,English,standard_omission
 teicher_2015_mace_distress_helpless,"Maltreatment and Abuse Chronology of Exposure Scale, experimental version (MACE-X) -- helplessness follow-up",12.2285714285714,73.6571428571429,5,6.93636363636364,English,standard_omission
