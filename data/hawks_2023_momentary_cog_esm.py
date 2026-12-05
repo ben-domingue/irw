@@ -14,8 +14,9 @@ Paper: Hawks, Z. W., Strong, R., Jung, L., Beck, E. D., Passell, E. J.,
     longitudinal data. Biological Psychiatry: Cognitive Neuroscience and
     Neuroimaging, 8(8), 841-851. doi:10.1016/j.bpsc.2022.12.002
 Data: 0003_hawks_ts.tsv
-License: CC BY-NC 4.0 (the openESM copy's label, carried; the original deposit
-    is MIT)
+License: MIT. openESM labelled its copy CC BY-NC 4.0 until metadata release
+    2.0.1 (2026-12-01), which corrected it to MIT; the Zenodo record
+    (10.5281/zenodo.17347390) now says MIT too.
 Item text: not shipped (see coding notes)
 
 122 people (adults); 3x/day fixed time windows.
@@ -63,9 +64,11 @@ Coding notes
   d-prime, proportion correct), a social-functioning composite, a derived
   sleep duration, and test position.
 * None.
-* openESM labels the copy CC BY-NC 4.0; the original repository is MIT. CC
-  BY-NC 4.0 is carried (the stricter label, ruled 2026-10-04 and on #3421);
-  the MIT original is in the dictionary notes.
+* MIT. openESM first labelled the copy CC BY-NC 4.0 against the original
+  repository's MIT, and IRW carried CC BY-NC (the stricter label, ruled
+  2026-10-04). openESM corrected the label to MIT in metadata 2.0.1
+  (2026-12-01), and Zenodo 17347390 now says MIT, so copy and original agree
+  (#3421).
 * Checked against Crossref (10.1016/j.bpsc.2022.12.002): 2023 print issue,
   8(8), 841-851, ten authors; online 2022-12-14.
 
@@ -115,9 +118,15 @@ ITEMDIR = os.path.join(AF, "itemtext_output")
 CACHE = Path.home() / ".cache" / "irw" / "openesm"
 HEADERS = {"User-Agent": "IRW-openESM-ingest/1.0"}
 
+# Sample floor (datastandard.md, #3421): 100 people, or for ESM tables 30
+# people and a median of 20 responses per person per item, pooled over the
+# table's person x item grid (zero where a person skipped an item).
+MIN_IDS, ESM_MIN_IDS, ESM_MIN_MEDIAN = 100, 30, 20
+
 REC = 17347390
 FILENAME = '0003_hawks_ts.tsv'
 N_ROWS, N_IDS = 3109, 122
+EXCLUDE_IDS = []        # dropped; why is in the coding notes
 ORDER = {'beep_min': 1, 'beeps_per_day': 4, 'by': 'day_beep', 'day_min': 0}
 DATE = None
 ITEMTEXT = {'language': 'TODO', 'ship': False}
@@ -481,6 +490,10 @@ def main():
     os.makedirs(ITEMDIR, exist_ok=True)
     df = load()
     assert len(df) == N_ROWS and df["id"].nunique() == N_IDS, df.shape
+    if EXCLUDE_IDS:
+        gone = df["id"].astype(str).isin(EXCLUDE_IDS)
+        assert df.loc[gone, "id"].nunique() == len(EXCLUDE_IDS), "an EXCLUDE_IDS id is absent"
+        df = df.loc[~gone].copy()
     df = add_wave_date(df)
     keep = ["id", "wave"] + (["date"] if DATE else [])
     for table in TABLES:
@@ -503,6 +516,11 @@ def main():
         assert not long.duplicated(["id", "item", "wave"]).any()
         if DATE:
             assert (long.groupby("id")["date"].diff().dropna() >= 0).all()
+        counts = long.groupby(["id", "item"]).size().unstack(fill_value=0)
+        n, med = len(counts), counts.stack().median()
+        assert n >= MIN_IDS or (n >= ESM_MIN_IDS and med >= ESM_MIN_MEDIAN), (
+            table["name"], f"{n} people, median {med:g} responses per person "
+            "per item: under the sample floor")
         bad = [c for c in run_qc(long) if c.status == "fail"]
         assert not bad, (table["name"], [(c.name, c.detail) for c in bad])
         path = os.path.join(OUTDIR, f"{table['name']}.csv")

@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-01T01:38:57+0000",
+  "generated": "2026-12-04T22:17:24+0000",
   "source": "metadata/11_status.R -- local pipeline CSVs, no Redivis calls",
-  "n_tables": 10344,
+  "n_tables": 10390,
   "coverage": {
     "tags": {
-      "n": 10272,
+      "n": 10318,
       "pct": 99.3
     },
     "tags_by_column": {
       "age range": {
         "class": "derived",
-        "n": 8385,
+        "n": 8431,
         "pct": 81.1
       },
       "child age (for child-focused studies)": {
         "class": "derived",
         "n": 1015,
-        "pct": 66,
-        "denominator": 1537,
+        "pct": 65.1,
+        "denominator": 1558,
         "of": "tables whose `age range` is Child (<18y) or Mixed",
         "pct_of_all_tables": 9.8
       },
@@ -32,7 +32,7 @@
           "registry": "tags/decisions/value_definitions.csv"
         },
         "coverage_footnote": {
-          "n": 9641,
+          "n": 9687,
           "pct": 93.2
         }
       },
@@ -47,13 +47,13 @@
           "registry": "tags/decisions/value_definitions.csv"
         },
         "coverage_footnote": {
-          "n": 7886,
-          "pct": 76.2
+          "n": 7932,
+          "pct": 76.3
         }
       },
       "measurement tool": {
         "class": "tagger",
-        "n": 10231,
+        "n": 10277,
         "pct": 98.9,
         "accuracy": {
           "exact_pct": 86.8,
@@ -65,7 +65,7 @@
       },
       "item format": {
         "class": "tagger",
-        "n": 10060,
+        "n": 10106,
         "pct": 97.3,
         "accuracy": {
           "exact_pct": 90.9,
@@ -77,7 +77,7 @@
       },
       "primary language(s)": {
         "class": "tagger",
-        "n": 9538,
+        "n": 9578,
         "pct": 92.2,
         "accuracy": {
           "exact_pct": 90.9,
@@ -91,8 +91,8 @@
       },
       "construct name": {
         "class": "description",
-        "n": 8091,
-        "pct": 78.2,
+        "n": 8137,
+        "pct": 78.3,
         "note": "free text, not a controlled vocabulary -- a fill rate, not a coverage target (#1837)"
       }
     },
@@ -115,8 +115,8 @@
       }
     },
     "itemtext": {
-      "n": 2835,
-      "pct": 27.4
+      "n": 2862,
+      "pct": 27.5
     }
   },
   "tags_by_shard": {
@@ -131,8 +131,8 @@
       "pct": 98.5
     },
     "item_response_warehouse_11": {
-      "n_tables": 526,
-      "tagged": 525,
+      "n_tables": 572,
+      "tagged": 571,
       "pct": 99.8
     },
     "item_response_warehouse_2": {

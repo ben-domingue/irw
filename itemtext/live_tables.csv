@@ -1,4 +1,4 @@
-# item-text tables in the Redivis shards as of 2026-12-01
+# item-text tables in the Redivis shards as of 2026-12-04
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
 table,shard,status
@@ -2062,6 +2062,10 @@ roy_2024_sas_sv,irw_text_3,published
 rr98_accuracy,irw_text_2,published
 ruiz_parra_2023_rfq8,irw_text_2,published
 ruizjimenez_2026_health_eval,irw_text_4,published
+rumangkit_2025_ai_influencer_traits,irw_text_4,published
+rumangkit_2025_impulsive_buying,irw_text_4,published
+rumangkit_2025_perceived_value,irw_text_4,published
+rumangkit_2025_positive_emotional_appeal,irw_text_4,published
 rvobgvmaas_lsf_lehing_2024,irw_text_3,published
 ryvkina_2023_s1_activity_affect,irw_text_3,published
 ryvkina_2023_s1_activity_experience,irw_text_3,published
@@ -2081,6 +2085,14 @@ rzeszutek_2020_wwii_patgrandfather,irw_text_2,published
 rzeszutek_2020_wwii_patgrandmother,irw_text_2,published
 sabers_vesper2023,irw_text_2,published
 sabrina_2026_gad7,irw_text_4,published
+safarina_2026_choice_behaviour,irw_text_4,published
+safarina_2026_conditional_value,irw_text_4,published
+safarina_2026_emotional_value,irw_text_4,published
+safarina_2026_epistemic_value,irw_text_4,published
+safarina_2026_financial_inclusion,irw_text_4,published
+safarina_2026_functional_value,irw_text_4,published
+safarina_2026_islamic_fin_literacy,irw_text_4,published
+safarina_2026_social_value,irw_text_4,published
 safiye_2023_rfq,irw_text_2,published
 sakal_2026_ai_resistance,irw_text_3,published
 saleem_2021_gad7,irw_text_4,published
@@ -2525,6 +2537,13 @@ talaifar_2025_study2_thermometer,irw_text_2,published
 tammilehto_2022_emotion_regulation,irw_text_3,published
 tammilehto_2022_state_attachment,irw_text_3,published
 tan_2026_stem_technology_integration,irw_text_2,published
+tang_2026_conservation_expectancy,irw_text_4,published
+tang_2026_conservation_valence,irw_text_4,published
+tang_2026_constructive_authenticity,irw_text_4,published
+tang_2026_objective_authenticity,irw_text_4,published
+tang_2026_place_affect,irw_text_4,published
+tang_2026_place_dependence,irw_text_4,published
+tang_2026_place_identity,irw_text_4,published
 tangarife_2026_ai_benefits,irw_text_3,published
 tangarife_2026_ai_reservations,irw_text_3,published
 tangarife_2026_ai_use,irw_text_3,published
@@ -2532,6 +2551,14 @@ tangarife_2026_ease_of_use,irw_text_3,published
 tangarife_2026_research_barriers,irw_text_3,published
 tangarife_2026_social_influence,irw_text_3,published
 tangarife_2026_use_intention,irw_text_3,published
+tania_2025_digital_literacy,irw_text_4,published
+tania_2025_financial_attitude,irw_text_4,published
+tania_2025_financial_literacy,irw_text_4,published
+tania_2025_fintech_self_efficacy,irw_text_4,published
+tania_2025_innovativeness,irw_text_4,published
+tania_2025_intention_to_use,irw_text_4,published
+tania_2025_privacy,irw_text_4,published
+tania_2025_social_media_literacy,irw_text_4,published
 taylorabdulai_2025_incentives,irw_text_2,published
 tears,irw_text_2,published
 teicher_2015_mace_distress_helpless,irw_text_2,published

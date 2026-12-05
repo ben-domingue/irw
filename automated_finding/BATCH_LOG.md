@@ -7,6 +7,97 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-02 — Repos monthly discovery+triage (mode 3, scheduled, full sweep)
+
+Scheduled monthly run, from a fresh checkout at `0802782` (`itemtext: refresh
+live_tables.csv for 2026-12-01 (#3831)`). Sandbox started bare — `requests`/`pandas`/
+`openpyxl`/`pyreadstat`/`pyreadr`/`xlrd` all had to be installed before anything could
+run (same `pip3` mismatch as 2026-11-25: `pip3` resolved to a stray Python 3.13,
+distinct from the `python3` 3.11 the pipeline runs under — fixed with `python3 -m pip
+install --user --break-system-packages ...` into the right interpreter).
+`reserved.py selftest`: ok. All 5 lead URLs/DOIs cleared `check-stdin`, and
+`reserved.py check-diff origin/main` was clean before pushing.
+
+**Discovery:** `irw_discover_monthly.py --mode full --sources osf dataverse zenodo
+dryad figshare datacite` (scholars_portal and surf stay dropped per the 2026-10-29
+decision), 125 `TERM_LIST` terms since each term's last run at this source set.
+**838 candidates found → `runs/monthly_candidates_full_2026-12-02.csv`**. All 125
+terms logged to `search_terms_log.csv`.
+
+**Coverage warnings (read before trusting "0 new" from these sources next time):**
+- `dryad`: searched only 52/125 terms — the rest hit `403 Client Error: Forbidden`
+  directly from `datadryad.org` (not the proxy), same intermittent/rate-limit shape
+  flagged 2026-11-25. Watermarks for the missed terms did not advance.
+- `datacite`: missed 12/125 terms, all `HTTPSConnectionPool ... Read timed out`
+  (30s) — isolated timeouts, not a block.
+- `zenodo`: missed 1/125 term (`go/no-go`) — isolated.
+
+**Triage:** `irw_batch_updated.py --limit 150 --retriage --resume --backlog
+repo_triage_backlog.csv`. `preflight_deps()` passed after the install above.
+Backlog `repo_triage_backlog.csv` had **54 rows triaged first** (this run's own
+835 excl. dupes + backlog carryover were then capped at 150 total); 14,056
+candidates were already-seen and excluded outright. The 150-row cap was hit
+(150/150). 62 `download_failed`/`error` rows were left out of
+`repo_triage_seen_keys.csv` for retry. **Backlog `repo_triage_backlog.csv`: 154
+row(s) still owed (99 past the cap, 55 to retry)** after this run's rewrite, with 7
+rows dropped after 3 failed attempts:
+`figshare 10.6084/m9.figshare.34701132`, `zenodo 10.5281/zenodo.23469060`,
+`dataverse 10.7910/dvn/v0vuv2`, `datacite 10.5061/dryad.dv41ns2db`,
+`datacite 10.5061/dryad.7h44j1007`, `dataverse 10.7910/dvn/f66sln`,
+`dataverse 10.7910/dvn/dn1rpw`.
+
+Flag breakdown (150 triaged):
+
+| flag | n |
+|---|---|
+| good | 1 |
+| human_assistance | 8 |
+| no_usable_file | 76 |
+| download_failed | 59 |
+| not_item_response | 1 |
+| below_min_n | 1 |
+| license_restricted | 1 |
+| error | 3 |
+
+`download_failed` by source: figshare 33, dataverse 9, datacite 8, surf 4, dryad 3,
+zenodo 1, osf 1.
+
+Step 2b retriage of the 8 `human_assistance` rows (`[step 2b] 8 refined flag(s)
+recorded in repo_triage_seen_keys.csv`):
+
+| refined_flag | n |
+|---|---|
+| worth_retrying | 3 |
+| human_review | 4 |
+| recoverable_format | 1 |
+| conj | 0 |
+| not_item_response | 0 |
+| wrong_file_selected | 0 |
+| aggregate_continuous | 0 |
+
+`[human_review] archived 4 row(s)` → `human_review/human_review_zenodo_2026-12-03.csv`.
+
+**The one `good` row** (cc-by, Zenodo):
+- "Replication Data and Code for: Navigating Tech-Phobia in the Digital Age: How
+  Multimodal Media Framing and User Trust Shape Humanoid Robot Avoidance" —
+  https://zenodo.org/records/24672002 — cc-by — 350 participants, 15 items. Three
+  QC notes to glance at (resp_direction*, imputed_values*, multi_scale*). No
+  fit/licence judgement beyond what the script computed was made on this row.
+
+**Leads:** `leads/repos_leads_2026-12-02_monthly.csv` — 5 rows (1 `good`, 1
+`recoverable_format`, 3 `worth_retrying`; 0 `wrong_file_selected`, 0
+`aggregate_continuous`), all `unworked`. The 3 `worth_retrying` rows are all
+text-coded-Likert files the auto-triager couldn't numerically map (Blue-Green
+Resilience Framework DVN/ZOILC3; RIMAN RESEARCH DVN/OUIXI1; LONELY-EU SIL
+zenodo.24583537). The `recoverable_format` row (Speed-accuracy trade-off / wild
+rodent personality, DVN/W80AP7) triages as good once re-read with `header=1`, 3
+items × 1115 respondents — but its item columns are named `0.1`, `0.2`, `1.1`, so a
+human needs to confirm they're items and not binary covariates before building.
+
+Scope: discovery + triage only, per this run's instructions — no `data/` script
+written, no upload, no Google Sheet edit, no merge, no follow-up check-in
+scheduled.
+
 ## 2026-11-29 — item text for the 2026-11-27 sweep and 2026-11-28 leads: 50 of 112 candidate tables built
 
 Ben, in-session: "get item text for everything that is available". Candidates: every published table from the two
@@ -28687,3 +28778,72 @@ itemtext_provenance rows, 10 mapping_verification rows, 6 register rows, 135 sea
 **Uploaded 2026-11-30** by Claude (Ben's go-ahead in-session): 51 response tables to the item_response_warehouse_11
 draft (475 -> 526 tables), 51/51 row-count verified by `red_up`; then 10 item text tables to the irw_text_4 draft (300 ->
 310), 10/10 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
+
+## 2026-12-02 — repos sweep (mode 3): 15 new topics x 9 languages, 46 tables, 119,839 responses from 8 deposits; 27 item text tables
+
+Ben, in-session: "please run an automated search". Reserved-source guard: `selftest` ok, every triaged URL/DOI
+`check-stdin` clear. Worktree `~/irw-wt/sweep-1202`, branch `ben-domingue/repos-sweep-2026-12-02`.
+
+**Terms** (135; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously logged):
+telemedicine acceptance, ecotourism, place attachment, entrepreneurial orientation, influencer marketing, financial
+inclusion, investment intention, school leadership, teacher competence, inclusive education attitudes, disaster
+preparedness, waste sorting, speaking anxiety, work discipline, toxic leadership. DataCite timed out on 8 queries and
+Mendeley on 3; all 11 re-run clean, no new candidates. figshare refused 备灾 twice (422), so that one term is NOT
+searched on figshare. **1,045 candidates**; after the seen ledger, **544 triaged** with `--retriage`: 276
+no_usable_file, 146 human_assistance, 37 not_item_response, 30 download_failed (17 Dataverse, 10 figshare, 2 Dryad,
+1 Mendeley; not in the seen ledger, so retryable), 23 below_min_n, 14 pii_suspected, 12 good, 4 license_restricted,
+1 file_too_large (`oversized_candidates.csv`), 1 error. Step 2b: 76 recoverable_format, 28 worth_retrying, 28
+human_review (archived to `human_review/human_review_mendeley_2026-12-02.csv`), 11 not_item_response, 3
+aggregate_continuous; 0 conjoints; refined flags recorded in `repo_triage_seen_keys.csv`.
+
+Leads: `leads/repos_leads_2026-12-02.csv`, 133 rows, all unworked (12 good, 107 from Step 2b, 14 pii_suspected). No
+deposit has been opened by hand yet. None of the 12 good deposits is cited by a `data/` script, biblio or earlier leads.
+
+**Build (2026-12-04, Ben: "yes" to building the good rows):** the 12 good rows taken to a decision; 8 deposits shipped,
+46 tables, 119,839 responses. All `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0
+errors / 0 warnings; every script balances its source columns and pins its whole-row duplicate and straightliner counts.
+Scripts written from one template (`data/<stem>.py`, each self-contained).
+
+- tang_2026 x7 (Mendeley 4vrmr6d86g; 459 Nanling tourists/residents; the deposit's 411-row "valid" file is a subset
+  of the 459 shipped; OAC/CAC/PD/PAF/PI/VAL/EXP, 7 items each, 1-7; covariate labels parsed from the headers).
+- nguyen_2024 x6 (Mendeley nfbk9yp92y; Hanoi residents; PA items blocked by content). **15 pairs of rows repeat all
+  43 answers**, each pair sharing interview date and district with different entry times: one paper form entered twice.
+  Later entry dropped where the pair agrees on age/gender/education (10), both dropped where it does not (5); 911 ship.
+- tania_2025 x8 (Mendeley 273p5pc7hd; 426 Gen Z, Jakarta, 1-4). Codes and blocks from the paper, Tania & Tjhin, JATIT
+  103(7) Table 1 (35 indicators in questionnaire order); the Mendeley record spells the first author "Tan".
+- kuswinardi_2025 x4 (Zenodo 18059883; 220 incubated-startup founders; blocks from the deposit's APPENDIX.docx). 17
+  straightliners kept; four pairs of them share every (coarse) covariate, pinned.
+- rezandrea_2026 x3 (Zenodo 20764533; 165 natural-resource entrepreneurs; codes only, blocks by prefix: RT/INV/PRC as
+  one EO table, SOP/ECP/ENVP as sustainable practices, PERF). Business trading names and the region column dropped.
+- safarina_2026 x8 (Zenodo 24357653; codebook + README). R414/R418 dropped (README: R413's repeat submissions);
+  R229/R279 agree on all 35 items but near-uniformly (31 fours) with different demographics, both kept; the README's 22
+  straightliners kept.
+- rumangkit_2025 x4 (Zenodo 14728929; 163 adults; Indonesian stems, blocks read from the stems, codes by position).
+- talan_2025 x6 (figshare 30971317; codes only; SM, RC, IS keep their codes, constructs unnamed). Licence from the
+  DataCite record (cc-by-4.0); the figshare API's license field is empty. D1-D6 demographics carry no value labels and
+  are not carried.
+
+**Rejected:** Mendeley 32tf2gfr44 (Chen, micro-renewal tourism, N = 586): 218 rows repeat the 32 item answers of the
+row 353 positions earlier, with different demographics; not built. Zenodo 18746507 (electronic payment, N = 100):
+respondents 73 and 74 are consecutive identical submissions, N = 99 after the repeat is dropped. Mendeley wzzjzkstyz
+(waste sorting): factual yes/no/don't-know questions on local services in mixed formats, no scale. Zenodo 10962714
+(grizzly bears): camera-trap image detections.
+
+**Item text:** 27 tables built by `itemtext_verification/make_itemtext_repos_2026-12-02.py` after the response tables
+were final: tang_2026 x7 (the depositor's English headers; no anchors), safarina_2026 x8 (codebook Indonesian + the
+depositors' English), tania_2025 x8 and rumangkit_2025 x4 (Indonesian stems; English is IRW's translation). All
+`data_labels` + `study_materials`, NOT_NEEDED rows in `itemtext/mapping_verification.csv`; gates (`normalize_nulls.R`,
+`validate_items.R --resp-csv`, `audit_batch.R --resp-dir`, `irw-validate`) all PASS, no anomalies. Rights: one
+distinctive stem per deposit searched verbatim, no hits; register rows TANG-2026-NANLING, TANIA-2025-INVAPP,
+SAFARINA-2026-ISLINV, RUMANGKIT-2025-AIINF (ship). **Not built:** nguyen_2024 (PA1-20 assemble Williams & Vaske 2003 --
+public domain -- with social-bonding and affect items from other published place-attachment scales whose terms were
+not established), kuswinardi_2025 (wording in APPENDIX.docx; GSE + Rotter-style locus items), rezandrea, talan (codes
+only). Owed after upload: itemtext_issues.qmd entries for tania_2025 x8 and rumangkit_2025 x4 (IRW translation).
+
+Staged: 46 dictionary_auto + codebook_at_ingest + script_at_ingest rows, 46 tags/tags_auto.csv rows, 46
+itemtext_provenance rows, 27 mapping_verification rows, 4 register rows. Response tables in
+`automated_finding/irw_output/` (46), item text in `automated_finding/itemtext_output/` (27), both in the worktree.
+
+**Uploaded 2026-12-04** by Claude (Ben's go-ahead in-session): 46 response tables to the item_response_warehouse_11
+draft (526 -> 572 tables), 46/46 row-count verified by `red_up`; then 27 item text tables to the irw_text_4 draft (310 ->
+337), 27/27 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.

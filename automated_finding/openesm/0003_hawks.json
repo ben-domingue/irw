@@ -3,7 +3,7 @@
  "openesm": {
   "first_author": "Hawks",
   "year": 2023,
-  "licence": "CC BY-NC 4.0",
+  "licence": "MIT",
   "zenodo_concept_doi": "10.5281/zenodo.17347389",
   "zenodo_record": 17347390,
   "zenodo_version_doi": "10.5281/zenodo.17347390",
@@ -21,7 +21,8 @@
   "value": "MIT",
   "how": "LICENSE in github.com/zwihawks/PredictingMomentaryCog (MIT, (c) 2022 BaCH Tech Lab, McLean Hospital)"
  },
- "licence": "CC BY-NC 4.0",
+ "licence": "MIT",
+ "licence_note": "openESM labelled its copy CC BY-NC 4.0 until metadata release 2.0.1 (2026-12-01), which corrected it to MIT; the Zenodo record (10.5281/zenodo.17347390) now says MIT too.",
  "reference": "Hawks, Z. W., Strong, R., Jung, L., Beck, E. D., Passell, E. J., Grinspoon, E., Singh, S., Frumkin, M. R., Sliwinski, M., & Germine, L. T. (2023). Accurate prediction of momentary cognition from intensive longitudinal data. Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 8(8), 841-851.",
  "script": "hawks_2023_momentary_cog_esm",
  "input": {
@@ -819,7 +820,7 @@
   },
   {
    "what": "Licence: openESM 'CC BY-NC 4.0'; original deposit 'TODO' (not OSF or Zenodo; read https://github.com/zwihawks/PredictingMomentaryCog). IRW carries openESM's label when it is stricter (ruled 2026-10-04); if the two differ, the difference goes in the notes and in the report to openESM.",
-   "resolution": "openESM labels the copy CC BY-NC 4.0; the original repository is MIT. CC BY-NC 4.0 is carried (the stricter label, ruled 2026-10-04 and on #3421); the MIT original is in the dictionary notes."
+   "resolution": "MIT. openESM first labelled the copy CC BY-NC 4.0 against the original repository's MIT, and IRW carried CC BY-NC (the stricter label, ruled 2026-10-04). openESM corrected the label to MIT in metadata 2.0.1 (2026-12-01), and Zenodo 17347390 now says MIT, so copy and original agree (#3421)."
   },
   {
    "what": "`reference` is drafted from openESM's BibTeX. Check it against the paper's DOI: the year (online vs print), page range and author list are where it goes wrong.",

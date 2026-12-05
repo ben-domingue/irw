@@ -32095,6 +32095,46 @@ kushnir2017_tsrq,NA,10.7910/DVN/8LBLYS,"Kushnir, V. (2017). Data Set for Unassis
   year = {2017}
 }
 ",
+kuswinardi_2025_business_coaching,NA,10.5281/zenodo.18059883,"Kuswinardi, J. W. (2025). The Impact of Business Coaching on Founder Confidence and Entrepreneurial Orientation in University Incubated Startups [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18059883",https://zenodo.org/records/18059883,CC BY 4.0,CC BY 4.0,NA,"Business coaching (role, session focus, result, satisfaction), 10 items, resp 1-5 observed. 220 founders of startups in Indonesian university business incubators.","@misc{https://doi.org/10.5281/zenodo.18059883,
+  doi = {10.5281/ZENODO.18059883},
+  url = {https://zenodo.org/doi/10.5281/zenodo.18059883},
+  author = {Jacobus Wiwin Kuswinardi, },
+  title = {The Impact of Business Coaching on Founder Confidence and Entrepreneurial Orientation in University Incubated Startups},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+kuswinardi_2025_entrepreneurial_orient,NA,10.5281/zenodo.18059883,"Kuswinardi, J. W. (2025). The Impact of Business Coaching on Founder Confidence and Entrepreneurial Orientation in University Incubated Startups [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18059883",https://zenodo.org/records/18059883,CC BY 4.0,CC BY 4.0,NA,"Entrepreneurial orientation, 9 items, resp 1-5 observed. 220 founders of startups in Indonesian university business incubators.","@misc{https://doi.org/10.5281/zenodo.18059883,
+  doi = {10.5281/ZENODO.18059883},
+  url = {https://zenodo.org/doi/10.5281/zenodo.18059883},
+  author = {Jacobus Wiwin Kuswinardi, },
+  title = {The Impact of Business Coaching on Founder Confidence and Entrepreneurial Orientation in University Incubated Startups},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+kuswinardi_2025_locus_of_control,NA,10.5281/zenodo.18059883,"Kuswinardi, J. W. (2025). The Impact of Business Coaching on Founder Confidence and Entrepreneurial Orientation in University Incubated Startups [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18059883",https://zenodo.org/records/18059883,CC BY 4.0,CC BY 4.0,NA,"Locus of control (internal and external, 2 items each), 4 items, resp 1-5 observed. 220 founders of startups in Indonesian university business incubators.","@misc{https://doi.org/10.5281/zenodo.18059883,
+  doi = {10.5281/ZENODO.18059883},
+  url = {https://zenodo.org/doi/10.5281/zenodo.18059883},
+  author = {Jacobus Wiwin Kuswinardi, },
+  title = {The Impact of Business Coaching on Founder Confidence and Entrepreneurial Orientation in University Incubated Startups},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+kuswinardi_2025_self_efficacy,NA,10.5281/zenodo.18059883,"Kuswinardi, J. W. (2025). The Impact of Business Coaching on Founder Confidence and Entrepreneurial Orientation in University Incubated Startups [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18059883",https://zenodo.org/records/18059883,CC BY 4.0,CC BY 4.0,NA,"General self-efficacy, 4 items, resp 1-5 observed. 220 founders of startups in Indonesian university business incubators.","@misc{https://doi.org/10.5281/zenodo.18059883,
+  doi = {10.5281/ZENODO.18059883},
+  url = {https://zenodo.org/doi/10.5281/zenodo.18059883},
+  author = {Jacobus Wiwin Kuswinardi, },
+  title = {The Impact of Business Coaching on Founder Confidence and Entrepreneurial Orientation in University Incubated Startups},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 kuyu_2026_compulsive_buying,NA,10.5281/zenodo.24394750,"Kuyu SI, Armutcu V (2026). From Perfectionism to Compulsive Buying: The Influence of Social Appearance Anxiety and Self-Esteem [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24394750",https://zenodo.org/records/24394750,CC BY 4.0,CC BY 4.0,NA,"Compulsive buying (CBS), 12 items, 1-5 observed. 346 adults in Turkey (perfectionism, appearance anxiety, self-esteem and compulsive buying survey).","@misc{https://doi.org/10.5281/zenodo.24394750,
   doi = {10.5281/ZENODO.24394750},
   url = {https://zenodo.org/doi/10.5281/zenodo.24394750},
@@ -41391,6 +41431,66 @@ nguyen_2024_helia,NA,10.5281/zenodo.13859254,"Nguyen, M.-H., Sari, N. P. W. P., 
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
+nguyen_2024_intention_to_leave,NA,10.17632/nfbk9yp92y,"Nguyen Quynh, H. (2024). Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention [Data set]. Mendeley Data. https://doi.org/10.17632/nfbk9yp92y",https://data.mendeley.com/datasets/nfbk9yp92y,CC BY 4.0,CC BY 4.0,NA,"Intention to leave the place, 4 items, resp 1-7 observed. 911 residents of Hanoi and nearby provinces, local-born and migrant, interviewed May-June 2022.","@misc{https://doi.org/10.17632/nfbk9yp92y,
+  doi = {10.17632/NFBK9YP92Y},
+  url = {https://data.mendeley.com/datasets/nfbk9yp92y},
+  author = {Nguyen Quynh, Hoa},
+  keywords = {Sustainable Development, Urbanization, Place Attachment Impact},
+  title = {Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention},
+  publisher = {Mendeley Data},
+  year = {2024}
+}
+",
+nguyen_2024_place_attachment,NA,10.17632/nfbk9yp92y,"Nguyen Quynh, H. (2024). Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention [Data set]. Mendeley Data. https://doi.org/10.17632/nfbk9yp92y",https://data.mendeley.com/datasets/nfbk9yp92y,CC BY 4.0,CC BY 4.0,NA,"Place attachment, 20 items, resp 1-7 observed. 911 residents of Hanoi and nearby provinces, local-born and migrant, interviewed May-June 2022.","@misc{https://doi.org/10.17632/nfbk9yp92y,
+  doi = {10.17632/NFBK9YP92Y},
+  url = {https://data.mendeley.com/datasets/nfbk9yp92y},
+  author = {Nguyen Quynh, Hoa},
+  keywords = {Sustainable Development, Urbanization, Place Attachment Impact},
+  title = {Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention},
+  publisher = {Mendeley Data},
+  year = {2024}
+}
+",
+nguyen_2024_place_experience,NA,10.17632/nfbk9yp92y,"Nguyen Quynh, H. (2024). Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention [Data set]. Mendeley Data. https://doi.org/10.17632/nfbk9yp92y",https://data.mendeley.com/datasets/nfbk9yp92y,CC BY 4.0,CC BY 4.0,NA,"Memorable place experiences, 7 items, resp 1-7 observed. 911 residents of Hanoi and nearby provinces, local-born and migrant, interviewed May-June 2022.","@misc{https://doi.org/10.17632/nfbk9yp92y,
+  doi = {10.17632/NFBK9YP92Y},
+  url = {https://data.mendeley.com/datasets/nfbk9yp92y},
+  author = {Nguyen Quynh, Hoa},
+  keywords = {Sustainable Development, Urbanization, Place Attachment Impact},
+  title = {Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention},
+  publisher = {Mendeley Data},
+  year = {2024}
+}
+",
+nguyen_2024_place_future_expectation,NA,10.17632/nfbk9yp92y,"Nguyen Quynh, H. (2024). Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention [Data set]. Mendeley Data. https://doi.org/10.17632/nfbk9yp92y",https://data.mendeley.com/datasets/nfbk9yp92y,CC BY 4.0,CC BY 4.0,NA,"Future expectations of the place, 5 items, resp 1-7 observed. 911 residents of Hanoi and nearby provinces, local-born and migrant, interviewed May-June 2022.","@misc{https://doi.org/10.17632/nfbk9yp92y,
+  doi = {10.17632/NFBK9YP92Y},
+  url = {https://data.mendeley.com/datasets/nfbk9yp92y},
+  author = {Nguyen Quynh, Hoa},
+  keywords = {Sustainable Development, Urbanization, Place Attachment Impact},
+  title = {Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention},
+  publisher = {Mendeley Data},
+  year = {2024}
+}
+",
+nguyen_2024_place_satisfaction,NA,10.17632/nfbk9yp92y,"Nguyen Quynh, H. (2024). Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention [Data set]. Mendeley Data. https://doi.org/10.17632/nfbk9yp92y",https://data.mendeley.com/datasets/nfbk9yp92y,CC BY 4.0,CC BY 4.0,NA,"Satisfaction with life in the place, 4 items, resp 1-7 observed. 911 residents of Hanoi and nearby provinces, local-born and migrant, interviewed May-June 2022.","@misc{https://doi.org/10.17632/nfbk9yp92y,
+  doi = {10.17632/NFBK9YP92Y},
+  url = {https://data.mendeley.com/datasets/nfbk9yp92y},
+  author = {Nguyen Quynh, Hoa},
+  keywords = {Sustainable Development, Urbanization, Place Attachment Impact},
+  title = {Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention},
+  publisher = {Mendeley Data},
+  year = {2024}
+}
+",
+nguyen_2024_place_voice,NA,10.17632/nfbk9yp92y,"Nguyen Quynh, H. (2024). Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention [Data set]. Mendeley Data. https://doi.org/10.17632/nfbk9yp92y",https://data.mendeley.com/datasets/nfbk9yp92y,CC BY 4.0,CC BY 4.0,NA,"Voice behaviour for the place, 3 items, resp 1-7 observed. 911 residents of Hanoi and nearby provinces, local-born and migrant, interviewed May-June 2022.","@misc{https://doi.org/10.17632/nfbk9yp92y,
+  doi = {10.17632/NFBK9YP92Y},
+  url = {https://data.mendeley.com/datasets/nfbk9yp92y},
+  author = {Nguyen Quynh, Hoa},
+  keywords = {Sustainable Development, Urbanization, Place Attachment Impact},
+  title = {Hanoi residents: Locals_Migrants and expectation, place attachment, behavioural intention},
+  publisher = {Mendeley Data},
+  year = {2024}
+}
+",
 nguyen_2024_sleep_hygiene,NA,10.5281/zenodo.13859254,"Nguyen, M.-H., Sari, N. P. W. P., Mazenda, A., Ogbekene, I., Katiyatiya, C. L. F., La, V.-P., & Vuong, Q.-H. (2024). Promoting healthy eating in Iran: The roles of information-seeking ability and e-health literacy in the digital age (BMF CP 96).",https://zenodo.org/records/13859254,CC BY 4.0,CC BY 4.0,NA,"Three sleep-hygiene behaviour items on a 1-5 none-of-the-time-to-all-of-the-time scale, administered to 9,775 adults in Qazvin province, Iran, January-April 2022.","@misc{https://doi.org/10.5281/zenodo.13859254,
   doi = {10.5281/ZENODO.13859254},
   url = {https://zenodo.org/doi/10.5281/zenodo.13859254},
@@ -47937,6 +48037,36 @@ rexandgalais_2022_ipo_fr,NA,10.17632/tv6w6yyfy8.1,"Rexand-Galais F, Pithon L (20
 ",
 reyes_2022_eheals,10.1371/journal.pone.0266802,NA,"Reyes M, Vance-Chalcraft H (2022) Understanding undergraduate students' eHealth usage and views of the patient-provider relationship. PLoS ONE.",https://doi.org/10.1371/journal.pone.0266802.s006,CC BY 4.0,CC BY 4.0,NA,"8-item eHealth Literacy Scale (eHEALS, 1-5 scale), from a survey of N=528 undergraduate students on eHealth usage and patient-provider relationships."," @article{Reyes_2022, title={Understanding undergraduate students’ eHealth usage and views of the patient-provider relationship}, volume={17}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0266802}, DOI={10.1371/journal.pone.0266802}, number={4}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Reyes, Michelle Anne and Vance-Chalcraft, Heather D.}, editor={Menezes, Ritesh G.}, year={2022}, month=Apr, pages={e0266802} }
 ",
+rezandrea_2026_business_performance,NA,10.5281/zenodo.20764533,Rezandrea. (2026). Entrepreneurial Orientation and Sustainable Business Practices among Natural Resource Sector Entrepreneurs [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20764533,https://zenodo.org/records/20764533,CC BY 4.0,CC BY 4.0,NA,"Business performance, 4 items, resp 1-5 observed. 165 Indonesian agriculture, livestock and fisheries entrepreneurs (April 2026).","@misc{https://doi.org/10.5281/zenodo.20764533,
+  doi = {10.5281/ZENODO.20764533},
+  url = {https://zenodo.org/doi/10.5281/zenodo.20764533},
+  author = {Rezandrea, },
+  title = {Entrepreneurial Orientation and Sustainable Business Practices among Natural Resource Sector Entrepreneurs},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+rezandrea_2026_entrepreneurial_orient,NA,10.5281/zenodo.20764533,Rezandrea. (2026). Entrepreneurial Orientation and Sustainable Business Practices among Natural Resource Sector Entrepreneurs [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20764533,https://zenodo.org/records/20764533,CC BY 4.0,CC BY 4.0,NA,"Entrepreneurial orientation (risk taking, innovativeness, proactiveness), 10 items, resp 1-5 observed. 165 Indonesian agriculture, livestock and fisheries entrepreneurs (April 2026).","@misc{https://doi.org/10.5281/zenodo.20764533,
+  doi = {10.5281/ZENODO.20764533},
+  url = {https://zenodo.org/doi/10.5281/zenodo.20764533},
+  author = {Rezandrea, },
+  title = {Entrepreneurial Orientation and Sustainable Business Practices among Natural Resource Sector Entrepreneurs},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+rezandrea_2026_sustainable_practices,NA,10.5281/zenodo.20764533,Rezandrea. (2026). Entrepreneurial Orientation and Sustainable Business Practices among Natural Resource Sector Entrepreneurs [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20764533,https://zenodo.org/records/20764533,CC BY 4.0,CC BY 4.0,NA,"Sustainable business practices (SOP, ECP, ENVP blocks), 8 items, resp 1-5 observed. 165 Indonesian agriculture, livestock and fisheries entrepreneurs (April 2026).","@misc{https://doi.org/10.5281/zenodo.20764533,
+  doi = {10.5281/ZENODO.20764533},
+  url = {https://zenodo.org/doi/10.5281/zenodo.20764533},
+  author = {Rezandrea, },
+  title = {Entrepreneurial Orientation and Sustainable Business Practices among Natural Resource Sector Entrepreneurs},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 rfq8_wozniakprus_2022,10.1080/00223891.2021.2014505,NA,"Woźniak-Prus, M., Gambin, M., Cudo, A., & Sharp, C. (2022). Investigation of the factor structure of the Reflective Functioning Questionnaire (RFQ-8): One or two dimensions? Journal of Personality Assessment, 104(6), 736–746. https://doi.org/10.1080/00223891.2021.2014505",https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/BMCC4C,CC0 1.0,CC0 1.0,NA,Data from the study aimed at verifying the factor structure and assessing the psychometric properties of the Polish adaptation of the short version of the Reflective Functioning Questionnaire (RFQ-8).," @article{Wo_niak_Prus_2022, title={Investigation of the Factor Structure of the Reflective Functioning Questionnaire (RFQ-8): One or Two Dimensions?}, volume={104}, ISSN={1532-7752}, url={http://dx.doi.org/10.1080/00223891.2021.2014505}, DOI={10.1080/00223891.2021.2014505}, number={6}, journal={Journal of Personality Assessment}, publisher={Informa UK Limited}, author={Woźniak-Prus, Małgorzata and Gambin, Małgorzata and Cudo, Andrzej and Sharp, Carla}, year={2022}, month=jan, pages={736–746} }
 ",
 rfq_wozniakprus_2021,NA,10.7910/DVN/BMCC4C,"Woźniak-Prus, Małgorzata, 2021, ""Factor structure and psychometric properties of the RFQ-8 in a Polish sample"", https://doi.org/10.7910/DVN/BMCC4C, Harvard Dataverse, V1",https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/BMCC4C,CC0 1.0,CC0 1.0,NA,Factor structure and psychometric properties of the RFQ-8 in a Polish sample,"@misc{https://doi.org/10.7910/dvn/bmcc4c,
@@ -49079,6 +49209,16 @@ rumangkit_2024_india_usefulness,NA,10.5281/zenodo.13999830,"Rumangkit, Stefanus 
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
+rumangkit_2025_ai_influencer_traits,NA,10.5281/zenodo.14728929,"Rumangkit, S. (2025). Dataset Questionnaire AI Influencer Characteristics, Impulsive Buying, Perceived Value, and Positive Emotional Appeal [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14728929",https://zenodo.org/records/14728929,CC BY 4.0,CC BY 4.0,NA,"AI influencer characteristics (attractiveness, trustworthiness, expertise), 8 items, resp 1-5 observed. 163 Indonesian adults (online survey, June 2024).","@misc{https://doi.org/10.5281/zenodo.14728929,
+  doi = {10.5281/ZENODO.14728929},
+  url = {https://zenodo.org/doi/10.5281/zenodo.14728929},
+  author = {Rumangkit, Stefanus},
+  title = {Dataset Questionnaire AI Influencer Characteristics, Impulsive Buying, Perceived Value, and Positive Emotional Appeal},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 rumangkit_2025_attitude,NA,10.5281/zenodo.15511693,"Rumangkit, S. (2025). Dataset Questionnaire: The determinants of Indonesian students' intention and commitment to entrepreneurship [Dataset]. Zenodo.",https://zenodo.org/records/15511693,CC BY 4.0,CC BY 4.0,NA,"4 attitude items, 1-5, 344 Indonesian students. Item text not shipped: the workbook holds bare construct codes and no label level.","@misc{https://doi.org/10.5281/zenodo.15511693,
   doi = {10.5281/ZENODO.15511693},
   url = {https://zenodo.org/doi/10.5281/zenodo.15511693},
@@ -49219,6 +49359,16 @@ rumangkit_2025_gamification,NA,10.5281/zenodo.17628395,"Rumangkit, S. (2025). 24
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
+rumangkit_2025_impulsive_buying,NA,10.5281/zenodo.14728929,"Rumangkit, S. (2025). Dataset Questionnaire AI Influencer Characteristics, Impulsive Buying, Perceived Value, and Positive Emotional Appeal [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14728929",https://zenodo.org/records/14728929,CC BY 4.0,CC BY 4.0,NA,"Impulsive buying, 4 items, resp 1-5 observed. 163 Indonesian adults (online survey, June 2024).","@misc{https://doi.org/10.5281/zenodo.14728929,
+  doi = {10.5281/ZENODO.14728929},
+  url = {https://zenodo.org/doi/10.5281/zenodo.14728929},
+  author = {Rumangkit, Stefanus},
+  title = {Dataset Questionnaire AI Influencer Characteristics, Impulsive Buying, Perceived Value, and Positive Emotional Appeal},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 rumangkit_2025_intention,NA,10.5281/zenodo.15511693,"Rumangkit, S. (2025). Dataset Questionnaire: The determinants of Indonesian students' intention and commitment to entrepreneurship [Dataset]. Zenodo.",https://zenodo.org/records/15511693,CC BY 4.0,CC BY 4.0,NA,"8 intention items, 1-5, 344 Indonesian students. Item text not shipped: the workbook holds bare construct codes and no label level.","@misc{https://doi.org/10.5281/zenodo.15511693,
   doi = {10.5281/ZENODO.15511693},
   url = {https://zenodo.org/doi/10.5281/zenodo.15511693},
@@ -49244,6 +49394,26 @@ rumangkit_2025_perceived_control,NA,10.5281/zenodo.15511693,"Rumangkit, S. (2025
   url = {https://zenodo.org/doi/10.5281/zenodo.15511693},
   author = {Rumangkit, Stefanus},
   title = {Dataset Questionnaire The determinants of Indonesian students' intention and commitment to entrepreneurship: A multilevel study},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+rumangkit_2025_perceived_value,NA,10.5281/zenodo.14728929,"Rumangkit, S. (2025). Dataset Questionnaire AI Influencer Characteristics, Impulsive Buying, Perceived Value, and Positive Emotional Appeal [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14728929",https://zenodo.org/records/14728929,CC BY 4.0,CC BY 4.0,NA,"Perceived value of AI-influencer-promoted products, 4 items, resp 1-5 observed. 163 Indonesian adults (online survey, June 2024).","@misc{https://doi.org/10.5281/zenodo.14728929,
+  doi = {10.5281/ZENODO.14728929},
+  url = {https://zenodo.org/doi/10.5281/zenodo.14728929},
+  author = {Rumangkit, Stefanus},
+  title = {Dataset Questionnaire AI Influencer Characteristics, Impulsive Buying, Perceived Value, and Positive Emotional Appeal},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+rumangkit_2025_positive_emotional_appeal,NA,10.5281/zenodo.14728929,"Rumangkit, S. (2025). Dataset Questionnaire AI Influencer Characteristics, Impulsive Buying, Perceived Value, and Positive Emotional Appeal [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14728929",https://zenodo.org/records/14728929,CC BY 4.0,CC BY 4.0,NA,"Positive emotional appeal of AI influencers, 6 items, resp 1-5 observed. 163 Indonesian adults (online survey, June 2024).","@misc{https://doi.org/10.5281/zenodo.14728929,
+  doi = {10.5281/ZENODO.14728929},
+  url = {https://zenodo.org/doi/10.5281/zenodo.14728929},
+  author = {Rumangkit, Stefanus},
+  title = {Dataset Questionnaire AI Influencer Characteristics, Impulsive Buying, Perceived Value, and Positive Emotional Appeal},
   publisher = {Zenodo},
   year = {2025},
   copyright = {Creative Commons Attribution 4.0 International}
@@ -49784,6 +49954,94 @@ sadiyah_2026_financial_self_efficacy,NA,10.6084/m9.figshare.32016954,"Sa'diyah, 
   keywords = {Household finance and financial literacy, Finance, Banking, finance and investment not elsewhere classified, Applied and developmental psychology not elsewhere classified},
   title = {Survey Data on Financial Knowledge, Financial Self-Efficacy, Financial Attitude, and Financial Behavior among a Sample of Generation Z in Indonesia},
   publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+safarina_2026_choice_behaviour,NA,10.5281/zenodo.24357653,"Safarina, D., Mariyanti, T., & Amran, E. (2026). Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24357653",https://zenodo.org/records/24357653,CC BY 4.0,CC BY 4.0,NA,"Islamic investment choice behaviour, 4 items, resp 1-5 observed. 422 potential and actual Islamic investment investors in five Indonesian cities (online, August 2025).","@misc{https://doi.org/10.5281/zenodo.24357653,
+  doi = {10.5281/ZENODO.24357653},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24357653},
+  author = {Safarina, Dwi},
+  language = {id},
+  title = {Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+safarina_2026_conditional_value,NA,10.5281/zenodo.24357653,"Safarina, D., Mariyanti, T., & Amran, E. (2026). Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24357653",https://zenodo.org/records/24357653,CC BY 4.0,CC BY 4.0,NA,"Conditional value of Islamic investment, 4 items, resp 1-5 observed. 422 potential and actual Islamic investment investors in five Indonesian cities (online, August 2025).","@misc{https://doi.org/10.5281/zenodo.24357653,
+  doi = {10.5281/ZENODO.24357653},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24357653},
+  author = {Safarina, Dwi},
+  language = {id},
+  title = {Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+safarina_2026_emotional_value,NA,10.5281/zenodo.24357653,"Safarina, D., Mariyanti, T., & Amran, E. (2026). Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24357653",https://zenodo.org/records/24357653,CC BY 4.0,CC BY 4.0,NA,"Emotional value of Islamic investment, 4 items, resp 1-5 observed. 422 potential and actual Islamic investment investors in five Indonesian cities (online, August 2025).","@misc{https://doi.org/10.5281/zenodo.24357653,
+  doi = {10.5281/ZENODO.24357653},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24357653},
+  author = {Safarina, Dwi},
+  language = {id},
+  title = {Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+safarina_2026_epistemic_value,NA,10.5281/zenodo.24357653,"Safarina, D., Mariyanti, T., & Amran, E. (2026). Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24357653",https://zenodo.org/records/24357653,CC BY 4.0,CC BY 4.0,NA,"Epistemic value of Islamic investment, 4 items, resp 1-5 observed. 422 potential and actual Islamic investment investors in five Indonesian cities (online, August 2025).","@misc{https://doi.org/10.5281/zenodo.24357653,
+  doi = {10.5281/ZENODO.24357653},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24357653},
+  author = {Safarina, Dwi},
+  language = {id},
+  title = {Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+safarina_2026_financial_inclusion,NA,10.5281/zenodo.24357653,"Safarina, D., Mariyanti, T., & Amran, E. (2026). Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24357653",https://zenodo.org/records/24357653,CC BY 4.0,CC BY 4.0,NA,"Financial inclusion (Islamic banking), 7 items, resp 1-5 observed. 422 potential and actual Islamic investment investors in five Indonesian cities (online, August 2025).","@misc{https://doi.org/10.5281/zenodo.24357653,
+  doi = {10.5281/ZENODO.24357653},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24357653},
+  author = {Safarina, Dwi},
+  language = {id},
+  title = {Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+safarina_2026_functional_value,NA,10.5281/zenodo.24357653,"Safarina, D., Mariyanti, T., & Amran, E. (2026). Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24357653",https://zenodo.org/records/24357653,CC BY 4.0,CC BY 4.0,NA,"Functional value of Islamic investment, 4 items, resp 1-5 observed. 422 potential and actual Islamic investment investors in five Indonesian cities (online, August 2025).","@misc{https://doi.org/10.5281/zenodo.24357653,
+  doi = {10.5281/ZENODO.24357653},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24357653},
+  author = {Safarina, Dwi},
+  language = {id},
+  title = {Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+safarina_2026_islamic_fin_literacy,NA,10.5281/zenodo.24357653,"Safarina, D., Mariyanti, T., & Amran, E. (2026). Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24357653",https://zenodo.org/records/24357653,CC BY 4.0,CC BY 4.0,NA,"Islamic financial literacy (self-rated), 4 items, resp 1-5 observed. 422 potential and actual Islamic investment investors in five Indonesian cities (online, August 2025).","@misc{https://doi.org/10.5281/zenodo.24357653,
+  doi = {10.5281/ZENODO.24357653},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24357653},
+  author = {Safarina, Dwi},
+  language = {id},
+  title = {Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+safarina_2026_social_value,NA,10.5281/zenodo.24357653,"Safarina, D., Mariyanti, T., & Amran, E. (2026). Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24357653",https://zenodo.org/records/24357653,CC BY 4.0,CC BY 4.0,NA,"Social value of Islamic investment, 4 items, resp 1-5 observed. 422 potential and actual Islamic investment investors in five Indonesian cities (online, August 2025).","@misc{https://doi.org/10.5281/zenodo.24357653,
+  doi = {10.5281/ZENODO.24357653},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24357653},
+  author = {Safarina, Dwi},
+  language = {id},
+  title = {Dataset for Islamic Investment Choice Behaviour Based on Consumption Values and Financial Inclusion},
+  publisher = {Zenodo},
   year = {2026},
   copyright = {Creative Commons Attribution 4.0 International}
 }
@@ -56600,6 +56858,72 @@ talaifar_2025_study2_plp,10.1037/pspp0000548,NA,"Talaifar, S., Jordan, D., Gosli
 ",
 talaifar_2025_study2_thermometer,10.1037/pspp0000549,NA,"Talaifar, S., Jordan, D., Gosling, S. D., & Harari, G. M. (2025). Lifestyle polarization on a college campus: Do liberals and conservatives behave differently in everyday life?Journal of Personality and Social Psychology, 129(1), 152–180.",https://osf.io/rf9k8/files/osfstorage,CC BY-SA 4.0,CC BY-SA 4.0,NA,Affective polarization (feeling thermometer toward liberals and conservatives)," @article{Panasiuk_2025, title={Methods reflect values: Evaluating the shortcomings of the average for measuring population well-being.}, volume={128}, ISSN={0022-3514}, url={http://dx.doi.org/10.1037/pspp0000549}, DOI={10.1037/pspp0000549}, number={6}, journal={Journal of Personality and Social Psychology}, publisher={American Psychological Association (APA)}, author={Panasiuk, Sofia L. and McCanny, Anthony and Cheung, Felix}, year={2025}, month=June, pages={1355–1370} }
 ",
+talan_2025_digital_literacy,NA,10.6084/m9.figshare.30971317.v1,Talan. (2025). Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset) [Data set]. figshare. https://doi.org/10.6084/m9.figshare.30971317.v1,https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317,CC BY 4.0,CC BY 4.0,NA,"Digital literacy, 8 items, resp 1-5 observed. 295 respondents in a Himalayan region.","@misc{https://doi.org/10.6084/m9.figshare.30971317.v1,
+  doi = {10.6084/M9.FIGSHARE.30971317.V1},
+  url = {https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317/1},
+  author = {Talan, },
+  keywords = {Behavioural economics, Communication technology and digital media studies},
+  title = {Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset)},
+  publisher = {figshare},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+talan_2025_disaster_preparedness,NA,10.6084/m9.figshare.30971317.v1,Talan. (2025). Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset) [Data set]. figshare. https://doi.org/10.6084/m9.figshare.30971317.v1,https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317,CC BY 4.0,CC BY 4.0,NA,"Disaster preparedness, 12 items, resp 1-5 observed. 295 respondents in a Himalayan region.","@misc{https://doi.org/10.6084/m9.figshare.30971317.v1,
+  doi = {10.6084/M9.FIGSHARE.30971317.V1},
+  url = {https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317/1},
+  author = {Talan, },
+  keywords = {Behavioural economics, Communication technology and digital media studies},
+  title = {Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset)},
+  publisher = {figshare},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+talan_2025_economic_empowerment,NA,10.6084/m9.figshare.30971317.v1,Talan. (2025). Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset) [Data set]. figshare. https://doi.org/10.6084/m9.figshare.30971317.v1,https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317,CC BY 4.0,CC BY 4.0,NA,"Economic empowerment, 10 items, resp 1-5 observed. 295 respondents in a Himalayan region.","@misc{https://doi.org/10.6084/m9.figshare.30971317.v1,
+  doi = {10.6084/M9.FIGSHARE.30971317.V1},
+  url = {https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317/1},
+  author = {Talan, },
+  keywords = {Behavioural economics, Communication technology and digital media studies},
+  title = {Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset)},
+  publisher = {figshare},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+talan_2025_is,NA,10.6084/m9.figshare.30971317.v1,Talan. (2025). Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset) [Data set]. figshare. https://doi.org/10.6084/m9.figshare.30971317.v1,https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317,CC BY 4.0,CC BY 4.0,NA,"IS block (construct not named in the deposit), 6 items, resp 1-5 observed. 295 respondents in a Himalayan region.","@misc{https://doi.org/10.6084/m9.figshare.30971317.v1,
+  doi = {10.6084/M9.FIGSHARE.30971317.V1},
+  url = {https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317/1},
+  author = {Talan, },
+  keywords = {Behavioural economics, Communication technology and digital media studies},
+  title = {Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset)},
+  publisher = {figshare},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+talan_2025_rc,NA,10.6084/m9.figshare.30971317.v1,Talan. (2025). Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset) [Data set]. figshare. https://doi.org/10.6084/m9.figshare.30971317.v1,https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317,CC BY 4.0,CC BY 4.0,NA,"RC block (construct not named in the deposit), 8 items, resp 1-5 observed. 295 respondents in a Himalayan region.","@misc{https://doi.org/10.6084/m9.figshare.30971317.v1,
+  doi = {10.6084/M9.FIGSHARE.30971317.V1},
+  url = {https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317/1},
+  author = {Talan, },
+  keywords = {Behavioural economics, Communication technology and digital media studies},
+  title = {Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset)},
+  publisher = {figshare},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+talan_2025_sm,NA,10.6084/m9.figshare.30971317.v1,Talan. (2025). Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset) [Data set]. figshare. https://doi.org/10.6084/m9.figshare.30971317.v1,https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317,CC BY 4.0,CC BY 4.0,NA,"SM block (construct not named in the deposit), 8 items, resp 1-5 observed. 295 respondents in a Himalayan region.","@misc{https://doi.org/10.6084/m9.figshare.30971317.v1,
+  doi = {10.6084/M9.FIGSHARE.30971317.V1},
+  url = {https://figshare.com/articles/dataset/Digital_Competencies_as_Drivers_of_Economic_Empowerment_and_Disaster_Preparedness_Dataset_/30971317/1},
+  author = {Talan, },
+  keywords = {Behavioural economics, Communication technology and digital media studies},
+  title = {Digital Competencies as Drivers of Economic Empowerment and Disaster Preparedness (Dataset)},
+  publisher = {figshare},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 talarowska_dublicka_2026_banps,10.1371/journal.pone.0358449,10.17605/OSF.IO/7UQE9,"Talarowska-Dublicka M, Gapinska A, Finogenow M (2026) Relationships between primal emotional systems and the sense of loneliness: The mediating role of early maladaptive schemas. PLoS ONE 21(9): e0358449. https://doi.org/10.1371/journal.pone.0358449",https://doi.org/10.17605/OSF.IO/7UQE9,CC BY 4.0,CC BY 4.0,NA,"Brief Affective Neuroscience Personality Scales, 33 items 1-5, as answered (the deposit's reversed copies not used). 323 Polish adults recruited online, 2023-24. Covariate: age."," @article{Talarowska_Dublicka_2026, title={Relationships between primal emotional systems and the sense of loneliness: The mediating role of early maladaptive schemas}, volume={21}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0358449}, DOI={10.1371/journal.pone.0358449}, number={9}, journal={PLOS One}, publisher={Public Library of Science (PLoS)}, author={Talarowska-Dublicka, Monika and Gapińska, Aleksandra and Finogenow, Maria}, editor={De Pascalis, Vilfredo}, year={2026}, month=Sept, pages={e0358449} }
 ",
 talarowska_dublicka_2026_ucla,10.1371/journal.pone.0358449,10.17605/OSF.IO/7UQE9,"Talarowska-Dublicka M, Gapinska A, Finogenow M (2026) Relationships between primal emotional systems and the sense of loneliness: The mediating role of early maladaptive schemas. PLoS ONE 21(9): e0358449. https://doi.org/10.1371/journal.pone.0358449",https://doi.org/10.17605/OSF.IO/7UQE9,CC BY 4.0,CC BY 4.0,NA,"Revised UCLA Loneliness Scale, 20 items 1-4, as answered (the deposit's reversed copies not used). 323 Polish adults recruited online, 2023-24. Covariate: age."," @article{Talarowska_Dublicka_2026, title={Relationships between primal emotional systems and the sense of loneliness: The mediating role of early maladaptive schemas}, volume={21}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0358449}, DOI={10.1371/journal.pone.0358449}, number={9}, journal={PLOS One}, publisher={Public Library of Science (PLoS)}, author={Talarowska-Dublicka, Monika and Gapińska, Aleksandra and Finogenow, Maria}, editor={De Pascalis, Vilfredo}, year={2026}, month=Sept, pages={e0358449} }
@@ -56717,6 +57041,76 @@ tang_2024_self_efficacy,10.1038/s41598-024-63589-5,NA,"Tang, L., Xiang, X., & Li
 ",
 tang_2024_swls,10.1038/s41598-024-63589-5,NA,"Tang, L., Xiang, X., & Liu, Y. (2024). Family migration and well-being of Chinese migrant workers' children. Scientific Reports, 14, 12862.",https://europepmc.org/article/PMC/PMC11150384,CC BY 4.0,CC BY 4.0,NA,"1,682 Chinese vocational-school students (aged 15-21) from migrant, left-behind and non-migrant families; 5-item Satisfaction With Life Scale (Diener), 1-5 agreement.","@article{Tang_2024, title={Family migration and well-being of Chinese migrant workers’ children}, volume={14}, ISSN={2045-2322}, url={http://dx.doi.org/10.1038/s41598-024-63589-5}, DOI={10.1038/s41598-024-63589-5}, number={1}, journal={Scientific Reports}, publisher={Springer Science and Business Media LLC}, author={Tang, Ling and Xiang, Xin and Liu, Yang}, year={2024}, month=June }
 ",
+tang_2026_conservation_expectancy,NA,10.17632/4vrmr6d86g,"Tang, H. J. (2026). Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor [Data set]. Mendeley Data. https://doi.org/10.17632/4vrmr6d86g",https://data.mendeley.com/datasets/4vrmr6d86g,CC BY 4.0,CC BY 4.0,NA,"Expectancy of cultural heritage conservation, 7 items, resp 1-7 observed. 459 tourists and residents of the Nanling ethnic heritage corridor, China (July 2026).","@misc{https://doi.org/10.17632/4vrmr6d86g,
+  doi = {10.17632/4VRMR6D86G},
+  url = {https://data.mendeley.com/datasets/4vrmr6d86g},
+  author = {Tang, HJ},
+  keywords = {Tourist Authentication},
+  title = {Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+tang_2026_conservation_valence,NA,10.17632/4vrmr6d86g,"Tang, H. J. (2026). Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor [Data set]. Mendeley Data. https://doi.org/10.17632/4vrmr6d86g",https://data.mendeley.com/datasets/4vrmr6d86g,CC BY 4.0,CC BY 4.0,NA,"Valence of cultural heritage conservation, 7 items, resp 1-7 observed. 459 tourists and residents of the Nanling ethnic heritage corridor, China (July 2026).","@misc{https://doi.org/10.17632/4vrmr6d86g,
+  doi = {10.17632/4VRMR6D86G},
+  url = {https://data.mendeley.com/datasets/4vrmr6d86g},
+  author = {Tang, HJ},
+  keywords = {Tourist Authentication},
+  title = {Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+tang_2026_constructive_authenticity,NA,10.17632/4vrmr6d86g,"Tang, H. J. (2026). Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor [Data set]. Mendeley Data. https://doi.org/10.17632/4vrmr6d86g",https://data.mendeley.com/datasets/4vrmr6d86g,CC BY 4.0,CC BY 4.0,NA,"Constructive authenticity of local culture, 7 items, resp 1-7 observed. 459 tourists and residents of the Nanling ethnic heritage corridor, China (July 2026).","@misc{https://doi.org/10.17632/4vrmr6d86g,
+  doi = {10.17632/4VRMR6D86G},
+  url = {https://data.mendeley.com/datasets/4vrmr6d86g},
+  author = {Tang, HJ},
+  keywords = {Tourist Authentication},
+  title = {Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+tang_2026_objective_authenticity,NA,10.17632/4vrmr6d86g,"Tang, H. J. (2026). Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor [Data set]. Mendeley Data. https://doi.org/10.17632/4vrmr6d86g",https://data.mendeley.com/datasets/4vrmr6d86g,CC BY 4.0,CC BY 4.0,NA,"Objective (object-related) authenticity of local heritage, 7 items, resp 1-7 observed. 459 tourists and residents of the Nanling ethnic heritage corridor, China (July 2026).","@misc{https://doi.org/10.17632/4vrmr6d86g,
+  doi = {10.17632/4VRMR6D86G},
+  url = {https://data.mendeley.com/datasets/4vrmr6d86g},
+  author = {Tang, HJ},
+  keywords = {Tourist Authentication},
+  title = {Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+tang_2026_place_affect,NA,10.17632/4vrmr6d86g,"Tang, H. J. (2026). Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor [Data set]. Mendeley Data. https://doi.org/10.17632/4vrmr6d86g",https://data.mendeley.com/datasets/4vrmr6d86g,CC BY 4.0,CC BY 4.0,NA,"Place affect, 7 items, resp 1-7 observed. 459 tourists and residents of the Nanling ethnic heritage corridor, China (July 2026).","@misc{https://doi.org/10.17632/4vrmr6d86g,
+  doi = {10.17632/4VRMR6D86G},
+  url = {https://data.mendeley.com/datasets/4vrmr6d86g},
+  author = {Tang, HJ},
+  keywords = {Tourist Authentication},
+  title = {Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+tang_2026_place_dependence,NA,10.17632/4vrmr6d86g,"Tang, H. J. (2026). Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor [Data set]. Mendeley Data. https://doi.org/10.17632/4vrmr6d86g",https://data.mendeley.com/datasets/4vrmr6d86g,CC BY 4.0,CC BY 4.0,NA,"Place dependence, 7 items, resp 1-7 observed. 459 tourists and residents of the Nanling ethnic heritage corridor, China (July 2026).","@misc{https://doi.org/10.17632/4vrmr6d86g,
+  doi = {10.17632/4VRMR6D86G},
+  url = {https://data.mendeley.com/datasets/4vrmr6d86g},
+  author = {Tang, HJ},
+  keywords = {Tourist Authentication},
+  title = {Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+tang_2026_place_identity,NA,10.17632/4vrmr6d86g,"Tang, H. J. (2026). Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor [Data set]. Mendeley Data. https://doi.org/10.17632/4vrmr6d86g",https://data.mendeley.com/datasets/4vrmr6d86g,CC BY 4.0,CC BY 4.0,NA,"Place identity, 7 items, resp 1-7 observed. 459 tourists and residents of the Nanling ethnic heritage corridor, China (July 2026).","@misc{https://doi.org/10.17632/4vrmr6d86g,
+  doi = {10.17632/4VRMR6D86G},
+  url = {https://data.mendeley.com/datasets/4vrmr6d86g},
+  author = {Tang, HJ},
+  keywords = {Tourist Authentication},
+  title = {Authenticity that must be internalized: Object-related authenticity, place attachment and conservation expectancy in an ethnic heritage corridor},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
 tangarife_2026_ai_benefits,NA,10.6084/m9.figshare.33106967.v2,"Tangarife, V., Osorio-Andrade, C., & Lopez Herrera, P. A. (2026). Determinantes de la adopcion de inteligencia artificial generativa en la investigacion academica: Un modelo de ecuaciones estructurales desde universidades colombianas [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33106967.v2",https://figshare.com/articles/dataset/33106967,CC BY 4.0,CC BY 4.0,NA,"Perceived benefits of generative AI for research, 3 items, 1-5 (strongly disagree-strongly agree), 167 researcher-teachers at three Colombian universities (Valle del Cauca), 2026; cov_institution, cov_age_band, cov_gender, cov_education, cov_field, cov_appointment.","@misc{https://doi.org/10.6084/m9.figshare.33106967.v2,
   doi = {10.6084/M9.FIGSHARE.33106967.V2},
   url = {https://figshare.com/articles/dataset/Determinantes_de_la_adopci_n_de_inteligencia_artificial_generativa_en_la_investigaci_n_acad_mica_base_de_datos_167_profesores_investigadores_suroccidente_colombiano_/33106967/2},
@@ -56792,6 +57186,86 @@ tangarife_2026_use_intention,NA,10.6084/m9.figshare.33106967.v2,"Tangarife, V., 
   publisher = {figshare},
   year = {2026},
   copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+tania_2025_digital_literacy,NA,10.17632/273p5pc7hd,"Tania, J., & Tjhin, V. U. (2025). The influence of digital literacy on intention to use investment applications in Generation Z: A case study on financial products. Journal of Theoretical and Applied Information Technology, 103(7). Data: Mendeley Data, https://doi.org/10.17632/273p5pc7hd",https://data.mendeley.com/datasets/273p5pc7hd,CC BY 4.0,CC BY 4.0,NA,"Digital literacy, 4 items, resp 1-4 observed. 426 Generation Z respondents (15-27) in Jakarta, online survey October 2024.","@misc{https://doi.org/10.17632/273p5pc7hd,
+  doi = {10.17632/273P5PC7HD},
+  url = {https://data.mendeley.com/datasets/273p5pc7hd},
+  author = {Tan, Jhony and Tjhin, Viany Utami},
+  keywords = {Social Sciences, Information Systems Management, Financial Investment, Digital Literacy, Consumer Intention, Digital Finance},
+  title = {Dataset on the Influence Of Digital Literacy On Intention to Use Investment Applications in Generation Z: A Case Study on Financial Products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+tania_2025_financial_attitude,NA,10.17632/273p5pc7hd,"Tania, J., & Tjhin, V. U. (2025). The influence of digital literacy on intention to use investment applications in Generation Z: A case study on financial products. Journal of Theoretical and Applied Information Technology, 103(7). Data: Mendeley Data, https://doi.org/10.17632/273p5pc7hd",https://data.mendeley.com/datasets/273p5pc7hd,CC BY 4.0,CC BY 4.0,NA,"Financial attitude, 6 items, resp 1-4 observed. 426 Generation Z respondents (15-27) in Jakarta, online survey October 2024.","@misc{https://doi.org/10.17632/273p5pc7hd,
+  doi = {10.17632/273P5PC7HD},
+  url = {https://data.mendeley.com/datasets/273p5pc7hd},
+  author = {Tan, Jhony and Tjhin, Viany Utami},
+  keywords = {Social Sciences, Information Systems Management, Financial Investment, Digital Literacy, Consumer Intention, Digital Finance},
+  title = {Dataset on the Influence Of Digital Literacy On Intention to Use Investment Applications in Generation Z: A Case Study on Financial Products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+tania_2025_financial_literacy,NA,10.17632/273p5pc7hd,"Tania, J., & Tjhin, V. U. (2025). The influence of digital literacy on intention to use investment applications in Generation Z: A case study on financial products. Journal of Theoretical and Applied Information Technology, 103(7). Data: Mendeley Data, https://doi.org/10.17632/273p5pc7hd",https://data.mendeley.com/datasets/273p5pc7hd,CC BY 4.0,CC BY 4.0,NA,"Financial literacy (self-rated), 4 items, resp 1-4 observed. 426 Generation Z respondents (15-27) in Jakarta, online survey October 2024.","@misc{https://doi.org/10.17632/273p5pc7hd,
+  doi = {10.17632/273P5PC7HD},
+  url = {https://data.mendeley.com/datasets/273p5pc7hd},
+  author = {Tan, Jhony and Tjhin, Viany Utami},
+  keywords = {Social Sciences, Information Systems Management, Financial Investment, Digital Literacy, Consumer Intention, Digital Finance},
+  title = {Dataset on the Influence Of Digital Literacy On Intention to Use Investment Applications in Generation Z: A Case Study on Financial Products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+tania_2025_fintech_self_efficacy,NA,10.17632/273p5pc7hd,"Tania, J., & Tjhin, V. U. (2025). The influence of digital literacy on intention to use investment applications in Generation Z: A case study on financial products. Journal of Theoretical and Applied Information Technology, 103(7). Data: Mendeley Data, https://doi.org/10.17632/273p5pc7hd",https://data.mendeley.com/datasets/273p5pc7hd,CC BY 4.0,CC BY 4.0,NA,"Fintech self-efficacy, 5 items, resp 1-4 observed. 426 Generation Z respondents (15-27) in Jakarta, online survey October 2024.","@misc{https://doi.org/10.17632/273p5pc7hd,
+  doi = {10.17632/273P5PC7HD},
+  url = {https://data.mendeley.com/datasets/273p5pc7hd},
+  author = {Tan, Jhony and Tjhin, Viany Utami},
+  keywords = {Social Sciences, Information Systems Management, Financial Investment, Digital Literacy, Consumer Intention, Digital Finance},
+  title = {Dataset on the Influence Of Digital Literacy On Intention to Use Investment Applications in Generation Z: A Case Study on Financial Products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+tania_2025_innovativeness,NA,10.17632/273p5pc7hd,"Tania, J., & Tjhin, V. U. (2025). The influence of digital literacy on intention to use investment applications in Generation Z: A case study on financial products. Journal of Theoretical and Applied Information Technology, 103(7). Data: Mendeley Data, https://doi.org/10.17632/273p5pc7hd",https://data.mendeley.com/datasets/273p5pc7hd,CC BY 4.0,CC BY 4.0,NA,"Personal innovativeness with investment technology, 4 items, resp 1-4 observed. 426 Generation Z respondents (15-27) in Jakarta, online survey October 2024.","@misc{https://doi.org/10.17632/273p5pc7hd,
+  doi = {10.17632/273P5PC7HD},
+  url = {https://data.mendeley.com/datasets/273p5pc7hd},
+  author = {Tan, Jhony and Tjhin, Viany Utami},
+  keywords = {Social Sciences, Information Systems Management, Financial Investment, Digital Literacy, Consumer Intention, Digital Finance},
+  title = {Dataset on the Influence Of Digital Literacy On Intention to Use Investment Applications in Generation Z: A Case Study on Financial Products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+tania_2025_intention_to_use,NA,10.17632/273p5pc7hd,"Tania, J., & Tjhin, V. U. (2025). The influence of digital literacy on intention to use investment applications in Generation Z: A case study on financial products. Journal of Theoretical and Applied Information Technology, 103(7). Data: Mendeley Data, https://doi.org/10.17632/273p5pc7hd",https://data.mendeley.com/datasets/273p5pc7hd,CC BY 4.0,CC BY 4.0,NA,"Intention to use investment applications, 5 items, resp 1-4 observed. 426 Generation Z respondents (15-27) in Jakarta, online survey October 2024.","@misc{https://doi.org/10.17632/273p5pc7hd,
+  doi = {10.17632/273P5PC7HD},
+  url = {https://data.mendeley.com/datasets/273p5pc7hd},
+  author = {Tan, Jhony and Tjhin, Viany Utami},
+  keywords = {Social Sciences, Information Systems Management, Financial Investment, Digital Literacy, Consumer Intention, Digital Finance},
+  title = {Dataset on the Influence Of Digital Literacy On Intention to Use Investment Applications in Generation Z: A Case Study on Financial Products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+tania_2025_privacy,NA,10.17632/273p5pc7hd,"Tania, J., & Tjhin, V. U. (2025). The influence of digital literacy on intention to use investment applications in Generation Z: A case study on financial products. Journal of Theoretical and Applied Information Technology, 103(7). Data: Mendeley Data, https://doi.org/10.17632/273p5pc7hd",https://data.mendeley.com/datasets/273p5pc7hd,CC BY 4.0,CC BY 4.0,NA,"Privacy and security trust in investment platforms, 3 items, resp 1-4 observed. 426 Generation Z respondents (15-27) in Jakarta, online survey October 2024.","@misc{https://doi.org/10.17632/273p5pc7hd,
+  doi = {10.17632/273P5PC7HD},
+  url = {https://data.mendeley.com/datasets/273p5pc7hd},
+  author = {Tan, Jhony and Tjhin, Viany Utami},
+  keywords = {Social Sciences, Information Systems Management, Financial Investment, Digital Literacy, Consumer Intention, Digital Finance},
+  title = {Dataset on the Influence Of Digital Literacy On Intention to Use Investment Applications in Generation Z: A Case Study on Financial Products},
+  publisher = {Mendeley Data},
+  year = {2025}
+}
+",
+tania_2025_social_media_literacy,NA,10.17632/273p5pc7hd,"Tania, J., & Tjhin, V. U. (2025). The influence of digital literacy on intention to use investment applications in Generation Z: A case study on financial products. Journal of Theoretical and Applied Information Technology, 103(7). Data: Mendeley Data, https://doi.org/10.17632/273p5pc7hd",https://data.mendeley.com/datasets/273p5pc7hd,CC BY 4.0,CC BY 4.0,NA,"Social media literacy (investment information), 4 items, resp 1-4 observed. 426 Generation Z respondents (15-27) in Jakarta, online survey October 2024.","@misc{https://doi.org/10.17632/273p5pc7hd,
+  doi = {10.17632/273P5PC7HD},
+  url = {https://data.mendeley.com/datasets/273p5pc7hd},
+  author = {Tan, Jhony and Tjhin, Viany Utami},
+  keywords = {Social Sciences, Information Systems Management, Financial Investment, Digital Literacy, Consumer Intention, Digital Finance},
+  title = {Dataset on the Influence Of Digital Literacy On Intention to Use Investment Applications in Generation Z: A Case Study on Financial Products},
+  publisher = {Mendeley Data},
+  year = {2025}
 }
 ",
 tantia_2024_ats_course,NA,10.17632/bxd8g5p4rb,"Tantia, V., Kareem, J., & Balakrishnan, V. B. (2024). Dataset of attitude towards statistics. Mendeley Data.",https://data.mendeley.com/datasets/bxd8g5p4rb,CC BY 4.0,CC BY 4.0,NA,"Attitudes Toward Statistics (ATS, Wise 1985), Attitude toward Course subscale, 9 items on 1-5, from 474 Indian postgraduate students.","@misc{https://doi.org/10.17632/bxd8g5p4rb,

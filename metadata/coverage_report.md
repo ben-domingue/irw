@@ -1,23 +1,23 @@
-# Coverage audit -- 2026-12-01
+# Coverage audit -- 2026-12-04
 
-Denominator: **13090 live tables** (13052 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
+Denominator: **13136 live tables** (13098 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
 
 ## Per dimension (active tables)
 
 | dimension | applicable | covered | missing | pct |
 |---|---|---|---|---|
-| metadata_row | 13052 | 13052 | 0 | 100 |
-| biblio_row | 13052 | 13052 | 0 | 100 |
-| citation | 13052 | 13052 | 0 | 100 |
-| licence | 13052 | 13052 | 0 | 100 |
-| page | 13052 | 13052 | 0 | 100 |
-| tag_row | 10502 | 10374 | 128 | 98.8 |
-| script | 13052 | 12847 | 205 | 98.4 |
-| codebook_link | 8121 | 6437 | 1684 | 79.3 |
-| column_docs | 10306 | 8213 | 2093 | 79.7 |
-| data_note (info) | 13036 | 2103 | 10933 | 16.1 |
-| has_construct_name | 10502 | 10374 | 128 | 98.8 |
-| itemtext_shipped | 13052 | 2819 | 10233 | 21.6 |
+| metadata_row | 13098 | 13098 | 0 | 100 |
+| biblio_row | 13098 | 13098 | 0 | 100 |
+| citation | 13098 | 13098 | 0 | 100 |
+| licence | 13098 | 13098 | 0 | 100 |
+| page | 13098 | 13098 | 0 | 100 |
+| tag_row | 10548 | 10420 | 128 | 98.8 |
+| script | 13098 | 12893 | 205 | 98.4 |
+| codebook_link | 8141 | 6457 | 1684 | 79.3 |
+| column_docs | 10352 | 8259 | 2093 | 79.8 |
+| data_note (info) | 13082 | 2103 | 10979 | 16.1 |
+| has_construct_name | 10548 | 10420 | 128 | 98.8 |
+| itemtext_shipped | 13098 | 2846 | 10252 | 21.7 |
 
 ## Item-text status
 
@@ -27,8 +27,8 @@ column_docs is all-or-nothing per table; the mean share of a table's columns doc
 
 | itemtext_status | n |
 |---|---|
-| unassessed | 9076 |
-| shipped | 2819 |
+| unassessed | 9095 |
+| shipped | 2846 |
 | withdrawn | 421 |
 | excluded | 402 |
 | blocked | 313 |
@@ -41,7 +41,7 @@ column_docs is all-or-nothing per table; the mean share of a table's columns doc
 |---|---|---|---|---|---|---|
 | comp | 127 | 0 | 0 | 0 | 0 | 6 |
 | conj | 1292 | 0 | 0 | 0 | 0 | 0 |
-| core | 10306 | 0 | 0 | 0 | 72 | 167 |
+| core | 10352 | 0 | 0 | 0 | 72 | 167 |
 | nom | 196 | 0 | 0 | 0 | 56 | 32 |
 | rank | 1115 | 0 | 0 | 0 | 0 | 0 |
 | sim | 16 | 0 | 0 | 0 | 0 | 0 |
@@ -52,7 +52,7 @@ column_docs is all-or-nothing per table; the mean share of a table's columns doc
 |---|---|---|---|---|
 | item_response_warehouse | 970 | 0 | 0 | 493 |
 | item_response_warehouse_10 | 1000 | 0 | 15 | 66 |
-| item_response_warehouse_11 | 526 | 0 | 1 | 97 |
+| item_response_warehouse_11 | 572 | 0 | 1 | 124 |
 | item_response_warehouse_2 | 969 | 0 | 0 | 323 |
 | item_response_warehouse_3 | 955 | 0 | 0 | 465 |
 | item_response_warehouse_4 | 976 | 0 | 0 | 456 |

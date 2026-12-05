@@ -1,5 +1,44 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-02 — 46 tables + 27 item text tables live; only the 121 unworked leads remain
+
+Full write-up in `BATCH_LOG.md` (2026-12-02). Branch `ben-domingue/repos-sweep-2026-12-02`; staged files in the
+worktree `~/irw-wt/sweep-1202/automated_finding/irw_output/` (46) and `itemtext_output/` (27).
+- [x] **Uploaded 2026-12-04 by Claude (Ben's go-ahead in-session):** 46 response tables to the
+  item_response_warehouse_11 draft (526 -> 572), 46/46 row-count verified; 27 item text tables to the irw_text_4 draft
+  (310 -> 337), 27/27 verified; stamped. Both drafts published by Ben 2026-12-04.
+- [x] Issues-page entries: tania_2025_* x8 and rumangkit_2025_* x4 (IRW translation; tania code order), datapages/irw#478.
+- [ ] `leads/repos_leads_2026-12-02.csv`: 121 unworked (76 recoverable_format, 28 worth_retrying, 3
+  aggregate_continuous, 14 pii_suspected); the 12 good rows are done (8 shipped, 4 rejected).
+- [ ] figshare never answered for 备灾 (422); re-run that one term there.
+
+## Repos monthly discovery+triage 2026-12-02 (mode 3, scheduled, full sweep)
+
+Full write-up in `BATCH_LOG.md` (2026-12-02). Discovery + triage only; no `data/`
+scripts written this run.
+
+- [ ] **`dryad` searched only 52/125 terms** this run (403 directly from
+  `datadryad.org`, not the proxy) — the same intermittent/rate-limit shape flagged
+  2026-11-25 and still unresolved a week later; now two runs in a row with most of
+  dryad dark. Worth checking whether a slower per-query pace or a different
+  pagination avoids it, since "wait for it to recover" hasn't worked so far.
+- [ ] **`datacite` missed 12/125 terms** (read-timeouts) and `zenodo` missed 1/125
+  (`go/no-go`) — isolated this run, watermarks for the missed terms did not
+  advance, so a later run re-covers them automatically.
+- [ ] **This run's 150-triage cap was mostly consumed by backlog again**: 54
+  backlog rows triaged first, and `repo_triage_backlog.csv` still owes 154 rows (99
+  past the cap, 55 to retry) after the rewrite — most of this month's 838 new
+  candidates have not been triaged yet. 7 rows were dropped after 3 failed
+  attempts (see BATCH_LOG). Expect another backlog-heavy pass before this month's
+  new finds surface as `good`/`human_assistance`.
+- [ ] **5 leads in `leads/repos_leads_2026-12-02_monthly.csv`, all `unworked`**: 1 `good`
+  (Zenodo tech-phobia/robot-avoidance deposit, cc-by, 350 participants, 15 items),
+  1 `recoverable_format` (DVN/W80AP7, triages as good once re-read with `header=1`
+  but item columns are named `0.1`/`0.2`/`1.1` — confirm they're items, not binary
+  covariates, before building), 3 `worth_retrying` (all text-coded Likert files
+  needing a human-confirmed category recode: DVN/ZOILC3, DVN/OUIXI1,
+  zenodo.24583537).
+
 ## Repos sweep 2026-11-30 — 51 tables + 10 item text tables on the shard 11 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-11-30). Branch `ben-domingue/repos-sweep-2026-11-30`; staged files in the
