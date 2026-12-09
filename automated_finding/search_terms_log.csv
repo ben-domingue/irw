@@ -14031,3 +14031,4 @@ date,query,output_file,notes
 2026-12-09,computerized adaptive testing,runs/monthly_candidates_full_2026-12-09.csv,"monthly automated run; 2 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-11-02"
 2026-12-09,youth development,runs/monthly_candidates_full_2026-12-09.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-12-02"
 2026-12-09,employability skills,runs/monthly_candidates_full_2026-12-09.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-09,[full] 125 terms x journals=plosone,runs/plos_monthly_candidates_full_2026-12-09.csv,"plos monthly-script automated run; mode=full; 0 candidates triaged; 125/125 terms visited (0 hit per-term cap 1, 0 out of attempts)"
