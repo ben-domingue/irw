@@ -28970,3 +28970,9 @@ chen_2025_mig_elderly_landscape_q2); each header says so.
 **Item text:** none built; cheap-later list in TODO.md. Staged: 220 dictionary_auto + codebook_at_ingest + tags_auto +
 itemtext_provenance rows, 216 script_at_ingest rows (4 single-script tables need none); lead statuses and notes
 updated in place in both leads files.
+
+**Uploaded 2026-12-09** by Claude (Ben: "please do those uploads"), both lanes, 472/472 row-count verified by
+`red_up`, no retries. Lane 1's 252 and 173 of lane 2's tables (23 whole deposits) went to the
+item_response_warehouse_11 draft (575 -> 1000, at the cap). The other 47 (15 deposits) went to the new
+item_response_warehouse_12 draft. Ben seeded shard 12 with tan_2026_rsebis, which red_up replaced in place.
+`itemtext_provenance.csv` stamped `uploaded=2026-12-09` for all 472. Ben publishes.
