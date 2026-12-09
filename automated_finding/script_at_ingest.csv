@@ -917,6 +917,7 @@ huang_2026_ai_host_trust,core,data/huang_2026_ai_host_livestream.py,2026-11-23
 huang_2026_athletestress5,cov,data/covariance/pmc_article_tables_y.py,2026-11-18
 huang_2026_familycommunication10,cov,data/covariance/pmc_article_tables_o.py,2026-11-17
 huang_2026_redmusic8,cov,data/covariance/pmc_article_tables_au.py,2026-11-19
+huertachavez_2025_anew_mexican,core,data/huertachavez_2025_anew_mexican.py,2026-12-08
 hung_2026_downward_comparison,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hung_2026_psmu,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hung_2026_shyness,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
@@ -2236,6 +2237,7 @@ tsukahara_2020_lettersets,core,data/tsukahara_2020_reasoning/tsukahara_2020_reas
 tsukahara_2020_numberseries,core,data/tsukahara_2020_reasoning/tsukahara_2020_reasoning.R,2026-11-27
 tsukahara_2020_rapm,core,data/tsukahara_2020_reasoning/tsukahara_2020_reasoning.R,2026-11-27
 tucker_1958_ability9,cov,data/covariance/pilot_rpackages.R,2026-11-17
+tucker_2018_twosemald,core,data/tucker_2018_twosemald.R,2026-12-08
 tucker_2019_mald,core,data/tucker_2019_mald.py,2026-11-27
 tzang_2021_adhdparent9,cov,data/covariance/pmc_article_tables_aq.py,2026-11-19
 ucarer_2026_meq,core,data/ucarer_2026_mindful_eating.py,2026-11-23
@@ -2532,4 +2534,3 @@ zhu_2026_ls_vsc,core,data/zhu_2026_live_streaming_loneliness.py,2026-11-25
 zieff_2023_snapiv18,cov,data/covariance/pmc_article_tables_ad.py,2026-11-18
 zmavc_2022_bsmas6,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
 zulkiewicz_2024_antiindustry7,cov,data/covariance/pmc_article_tables_av.py,2026-11-19
-tucker_2018_twosemald,core,data/tucker_2018_twosemald.R,2026-12-08
