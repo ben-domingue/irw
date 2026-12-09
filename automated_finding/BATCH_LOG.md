@@ -7,6 +7,117 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-09 — Repos monthly discovery+triage (mode 3, scheduled, full sweep)
+
+Scheduled monthly run, from a fresh checkout at `8d050b2` (`Add
+huertachavez_2025_anew_mexican (Mexican Spanish ANEW, rater-level) #2983
+(#3847)`). `reserved.py selftest`: ok. All 44 DOIs touched by this run's
+output cleared `check-stdin`, and `reserved.py check-diff origin/main` was
+clean before pushing.
+
+**Discovery:** `irw_discover_monthly.py --mode full --sources osf dataverse
+zenodo dryad figshare datacite` (scholars_portal and surf stay dropped per
+the 2026-10-29 decision), 125 `TERM_LIST` terms since each term's last run at
+this source set. **886 candidates found → `runs/monthly_candidates_full_2026-12-09.csv`**.
+All 125 terms logged to `search_terms_log.csv`.
+
+**Coverage warnings (read before trusting "0 new" from these sources next time):**
+- `dryad`: searched only 19/125 terms — the rest hit `403 Client Error:
+  Forbidden` directly from `datadryad.org`. Same shape as 2026-11-25/2026-12-02
+  but markedly worse (52/125 → 19/125 → 19/125); the script's own output calls
+  a source missing most of a run "a bug to chase, not a transient to ignore" —
+  flagging this as worth investigating rather than treating as routine noise.
+- `dataverse`: missed 6/125 terms — anxiety, loneliness, post-traumatic
+  stress, childhood trauma, insomnia, eating disorder.
+- `zenodo`: missed 1/125 term (go/no-go).
+
+Watermarks for all missed terms did not advance, so a later run re-covers them.
+
+**Triage:** `irw_batch_updated.py --limit 150 --retriage --resume --backlog
+repo_triage_backlog.csv`. `preflight_deps()` passed with no installs needed.
+Backlog `repo_triage_backlog.csv` had **154 row(s) triaged first**, which by
+itself filled the 150-row `--limit` cap — none of this run's 886
+newly-discovered candidates were triaged this run; they stay eligible for
+next month's run since their DOIs are not yet in `repo_triage_seen_keys.csv`.
+14,655 candidates were already-seen and excluded outright. **Backlog
+`repo_triage_backlog.csv`: 218 row(s) still owed (177 past the cap, 41 to
+retry)** after this run's rewrite, with 32 rows dropped after 3 failed
+attempts: `surf 10.34894/5oecq1`, `zenodo 10.5281/zenodo.22286336`,
+`dryad 10.5061/dryad.zw3r228q8`, `figshare 10.6084/m9.figshare.35018690`,
+`figshare 10.26188/28544495.v1`, `datacite 10.25451/flinders.27957138`,
+`zenodo 10.5281/zenodo.24453568`, `figshare 10.6084/m9.figshare.34925043`,
+`figshare 10.6084/m9.figshare.35009452`, `figshare 10.6084/m9.figshare.34917993`,
+`figshare 10.6084/m9.figshare.33942091`, `figshare 10.6084/m9.figshare.33455995`,
+`figshare 10.6084/m9.figshare.34913052`, `figshare 10.6084/m9.figshare.35045251`,
+`figshare 10.6084/m9.figshare.34030677`, `figshare 10.6084/m9.figshare.33774529`,
+`figshare 10.6084/m9.figshare.33605626`, `figshare 10.6084/m9.figshare.35117683`,
+`dryad 10.5061/dryad.cvdncjtm1`, `datacite 10.5061/dryad.2280gb679`,
+`dataverse 10.7910/dvn/ugtl8t`, `dataverse 10.5683/sp3/ntnuub`,
+`datacite 10.5061/dryad.g1jwstr59`, `dataverse 10.34894/4nrirw`,
+`figshare 10.6084/m9.figshare.34907337`, `surf 10.34894/szp6qa`,
+`surf 10.34894/xxft0x`, `surf 10.34894/9rzzpu`,
+`figshare 10.6084/m9.figshare.35112178`, `dataverse 10.7910/dvn/jf5qqb`,
+`datacite 10.5061/dryad.r7sqv9ssv`, `dataverse 10.7910/dvn/onqdm9`,
+`zenodo 10.5281/zenodo.22551202`.
+
+Flag breakdown (150 triaged):
+
+| flag | n |
+|---|---|
+| good | 2 |
+| human_assistance | 9 |
+| below_min_n | 1 |
+| no_usable_file | 62 |
+| license_restricted | 2 |
+| download_failed | 72 |
+| error | 2 |
+
+`download_failed` by source: figshare 50, datacite 7, dataverse 6, surf 4,
+dryad 3, zenodo 1, osf 1.
+
+Step 2b retriage of the 9 `human_assistance` rows (`[step 2b] 9 refined
+flag(s) recorded in repo_triage_seen_keys.csv`):
+
+| refined_flag | n |
+|---|---|
+| recoverable_format | 7 |
+| worth_retrying | 1 |
+| human_review | 1 |
+| conj | 0 |
+| not_item_response | 0 |
+| wrong_file_selected | 0 |
+| aggregate_continuous | 0 |
+
+`[human_review] archived 1 row(s)` → `human_review/human_review_zenodo_2026-12-09.csv`.
+
+**The two `good` rows** (both cc-by, Zenodo):
+- "Coded dataset: Authorship, collaboration and funding in health literacy
+  research in sub-Saharan Africa (Scopus, 2004–2026)" —
+  https://zenodo.org/records/24630282 — cc-by — 295 participants, 6 items.
+- "mediating role of mental well-being in the relationship between career
+  decisiveness and happiness among sports science students" —
+  https://zenodo.org/records/24632376 — cc-by — 311 participants, 29 items.
+
+No fit/licence judgement beyond what the scripts computed was made on
+either row.
+
+**Leads:** `leads/repos_leads_2026-12-09.csv` — 10 rows (2 `good`, 1
+`worth_retrying`, 7 `recoverable_format`; 0 `wrong_file_selected`, 0
+`aggregate_continuous`), all `unworked`. The 7 `recoverable_format` rows are
+mostly a wrong-delimiter/header-row/column-selection parse issue the
+auto-triager flagged but didn't fix on its own (one Zenodo file read as
+comma when it's semicolon-delimited; several "keep only the N columns
+sharing one small-integer domain" re-reads on Zenodo/Dataverse files that
+then triage as good — those still need a human to confirm the kept columns
+are really items and not binary covariates). The 1 `worth_retrying` row
+(DVN/9SZGNM, "Legitimacy Under Pressure") failed `dup_id_item` but its
+participant count and 1.0× duplication ratio look like a longitudinal
+design missing a wave/timepoint key rather than a true duplicate.
+
+Scope: discovery + triage only, per this run's instructions — no `data/`
+script written, no upload, no Google Sheet edit, no merge, no follow-up
+check-in scheduled.
+
 ## 2026-12-02 — Repos monthly discovery+triage (mode 3, scheduled, full sweep)
 
 Scheduled monthly run, from a fresh checkout at `0802782` (`itemtext: refresh
