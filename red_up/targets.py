@@ -239,7 +239,10 @@ def newest_shard(targets: list[Target]) -> Target:
 #: (897 tables in its draft) until he says to start filling 11.
 #: 2026-11-27: shard 10 published at the 1000-table cap; unpinned at Ben's
 #: request, so new tables go to the newest shard, item_response_warehouse_11.
-CORE_DEFAULT: str | None = None
+#: 2026-12-09: item_response_warehouse_12 (ac1e) registered and released (v1.0)
+#: so clients and the site can see it; pinned to shard 11 (572 tables) as was
+#: done for shard 11, until Ben says to start filling 12.
+CORE_DEFAULT: str | None = "item_response_warehouse_11"
 
 
 def core_target(targets: list[Target]) -> Target:

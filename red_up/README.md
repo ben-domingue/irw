@@ -32,8 +32,9 @@ anything else. The old scripts `chdir`'d into their own directory first, so
 shard, unless `ITEMTEXT_DEFAULT` in `targets.py` pins one (currently none, so
 new item text goes to `irw_text_4`, registered 2026-10-30 with `irw_text_3` at
 954 tables; before that `irw_text_3`, from 2026-09-25); otherwise the core shard pinned by `CORE_DEFAULT`, or
-the newest core shard when that is `None` (currently none, so new response
-data goes to `item_response_warehouse_11`: unpinned 2026-10-15 with shards 5
+the newest core shard when that is `None` (currently pinned to
+`item_response_warehouse_11` since `item_response_warehouse_12` was registered
+2026-12-09 with shard 11 at 572 tables; before that, unpinned 2026-10-15 with shards 5
 and 6 both near the cap, shard 8 registered 2026-10-21 with shard 7 at
 961, shard 9 registered 2026-11-09 with shard 8 at 864 released, and shard 10
 registered 2026-11-23 with shard 9 at 990 in its draft, and shard 11
