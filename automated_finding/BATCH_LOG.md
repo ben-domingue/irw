@@ -28847,3 +28847,61 @@ itemtext_provenance rows, 27 mapping_verification rows, 4 register rows. Respons
 **Uploaded 2026-12-04** by Claude (Ben's go-ahead in-session): 46 response tables to the item_response_warehouse_11
 draft (526 -> 572 tables), 46/46 row-count verified by `red_up`; then 27 item text tables to the irw_text_4 draft (310 ->
 337), 27/27 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
+
+## 2026-12-08 — the 2026-11-30 sweep's 156 unworked leads: 252 tables, 967,699 responses from 53 deposits
+
+Ben, in-session: "yes" to working the unworked leads of the repos sweeps (the 2026-11-30 HELD item). Every unworked
+row of `leads/repos_leads_2026-11-30.csv` was downloaded and profiled, scored by shape (unique ids >= 100,
+item-like columns >= 4), and given a status, one agent at a time. Procedure and screens as on 2026-11-28: licence
+on the record (figshare licences confirmed through DataCite; Mendeley files fetched as the public-api zip, never
+the Cloudflare-fronted page), reserved + dedupe checks, PII rules, pinned EXPECTED_DUP_ROWS with every nonzero count
+examined, `irw-validate --profile upload` and `irw_lint_covariates.py` clean on all 252. Scripts generated from one
+template, one spec per lead. **Not uploaded.** Staged in the worktree `~/irw-wt/leads-1208/automated_finding/irw_output/`
+(copied to the main checkout's `irw_output/`), with `MANIFEST_2026-12-08_repos_leads_1130.txt`. Branch
+`ben-domingue/repos-leads-2026-12-08` (a second lane adds the 2026-12-02 leads to it).
+
+**Outcomes** (all 156 now carry a status): 53 shipped (53 deposits, 54 scripts), 92 rejected_content, 9 skipped_pii,
+2 blocked_licence, 0 unworked.
+
+**Shipped, largest:** li_2026_bullying x4 (167,872; 2,752 Chinese adolescents, .sav), parma_2024_c19isws x2 (148,248;
+9,302 Italian students, CES-D8 and academic stress), elhamamsy_2023_cctt (63,895; the cCTt across four grade files,
+stacked), mercader_2025 x6 (27,132), alamri_2026 x14 (24,900), dussel_2022 x2 (24,180; PCL), kiranantawat_2026 x12
+(24,140), zhang_2025_tmx x5, sabbe_2024 x2 (DKQ/SCDI pre-test), farrukh_2026 x5, sinniah_2022 x9, abdrahman_2024 x2
+(ABC, ZBI), avendano_2026 x13, herlina_2024 x3, charbaji_2026 x2 (SRQ-20 -- on the rights register as ship_with_note --
+and ZBI), robotics_ct_2025 x7, brestovansky_2026 (ethical school climate, 2,222), and 36 smaller deposits. Caregiver
+burden is well represented: ZBI from rodriguez_2026 (2 waves), binsuliman_2022 (4 waves), abdrahman_2024, charbaji_2026.
+
+**Duplicate-row rejections (~12):** varied rows repeated exactly, sometimes at a constant offset or in near-total
+duplication -- zenodo 20116534 (308 of 462 rows), Mendeley 835n7ts3h7 (197 of 229), figshare 19767007 (232 of 262),
+Mendeley jtdfs2cbm8 (54 of 100), wz6nhr84pc (100 extra of 478), figshare 28606742 (offset 78), DVN/FA4OPT (75 extra
+of 227), zenodo 15689241, 15221885 (no block structure either), tandf 30245919, frontiers 26795326 (unnumbered rows
+pairing with numbered ones), zenodo 18727083 (106 of 502 straightliners plus 152 duplicates).
+
+**PII skips (9):** IP addresses (2), respondent names (4), emails (2), a phone number in a free-text comment (1).
+
+**Other rejections:** firm/bank/country panels (13), bibliometric exports (20), composite / mean / z-scored or
+fractional cells only (~15, e.g. L33 dyads, L38, L44), N < 100 (3), academic records, third-party census extract
+(APSC), and data not matching the record. elhamamsy_2022's grades 3-4 cCTt record (L81) is a subset of the 2023
+extended deposit, shipped there; the 2022 BCTt/cCTt comparison deposit ships as elhamamsy_2022_bctt/_cctt.
+GeoLInk (L88): Likert blocks hold fractional and out-of-range cells and [Inv.] items of unknown storage direction.
+
+**Blocked licence (2):** OSF xdg2s (SEL / school bonding / depression, ~2,513 adolescents -- strong if licensed) and
+uvsyn (25-item CT test, ~2,580 rows); both public with no licence, rows in `license_blocked_candidates.csv`.
+
+**Partial ships, data left behind:** rajratna_2026 wave 2 (310 respondents, no linking key stated); sabbe_2024's e_
+and Post_ blocks (66 and 109 respondents; the deposit does not say what e_ is); li_2024_chatgpt ships the post-test
+only; zawadzki_2025 drops 5 Ryff PWB blocks whose reversed items cannot be verified (personal growth ships);
+charkhabi_2024 drops the Karasek support block.
+
+**Construct names:** about 40 tables keep the deposit's codes (serafina_2026, suganda_2026, sutrisno_2025,
+tandoh_2022, safdar_2024, oppong_2026, logistics_ghrm_2025 x7, kiranantawat_2026, cavudissa_2024...); each header says so.
+
+**Item text:** none built; cheap later for li_2026_bullying (Chinese .sav headers), parma_2024 (English .sav labels),
+pinera_2024 (BMI_Codebook.xlsx), budi_2026 (Indonesian CSV headers), zawadzki_2025 (Legenda sheet; PWB register
+check), irwanto_2023 (English questionnaire PDF), gama_2024 (Portuguese sheet headers). **Covariate labels:**
+harvest owed after publication for 12 .sav/.dta scripts with covariates: tandoh_2022, shnu_2024, safdar_2024,
+castro_2012, murphy_2019_cfc, alamri_2026, li_2024_chatgpt, abdrahman_2024, sabbe_2024, parma_2024, charbaji_2026,
+li_2026_bullying.
+
+Staged: 252 dictionary_auto + codebook_at_ingest + tags_auto + itemtext_provenance rows, 247 script_at_ingest rows
+(5 single-script tables need none); leads file statuses and notes updated in place.
