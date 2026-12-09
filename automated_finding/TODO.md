@@ -1,5 +1,47 @@
 # IRW Automated Finding — TODO
 
+## Repos monthly discovery+triage 2026-12-09 (mode 3, scheduled, full sweep)
+
+Full write-up in `BATCH_LOG.md` (2026-12-09). Discovery + triage only; no `data/`
+scripts written this run.
+
+- [ ] **`dryad` searched only 19/125 terms** this run — down from 52/125
+  (2026-12-02) and still 403'd directly from `datadryad.org`, not the proxy.
+  Three runs in a row with dryad mostly or almost entirely dark, each worse
+  than the last. The pipeline's own output calls this "a bug to chase, not a
+  transient to ignore" — worth a dedicated look (slower pace? different
+  pagination? an IP-level block?) rather than waiting for it to clear on its
+  own again.
+- [ ] **`dataverse` missed 6/125 terms** (anxiety, loneliness, post-traumatic
+  stress, childhood trauma, insomnia, eating disorder) and `zenodo` missed
+  1/125 (`go/no-go`) — isolated this run, watermarks for the missed terms did
+  not advance, so a later run re-covers them automatically.
+- [ ] **This run's 150-triage cap was entirely consumed by the backlog**: 154
+  backlog rows triaged first, filling the cap by themselves — none of this
+  month's 886 newly-discovered candidates were triaged this run.
+  `repo_triage_backlog.csv` still owes 218 rows (177 past the cap, 41 to
+  retry) after the rewrite; 32 rows were dropped after 3 failed attempts (see
+  BATCH_LOG for the list). The backlog is growing faster than the cap can
+  clear it (154 → 218 this run); worth deciding whether to raise `--limit` or
+  split a dedicated backlog-only pass, since this month's new finds haven't
+  surfaced as `good`/`human_assistance` yet at all.
+- [ ] **10 leads in `leads/repos_leads_2026-12-09.csv`, all `unworked`**: 2
+  `good` (both Zenodo, cc-by — "Coded dataset: Authorship, collaboration and
+  funding in health literacy research in sub-Saharan Africa", 295
+  participants/6 items; "mediating role of mental well-being in... career
+  decisiveness and happiness among sports science students", 311
+  participants/29 items), 7 `recoverable_format` (mostly a wrong
+  delimiter/header-row/column-selection parse the auto-triager flagged but
+  didn't fix — several "keep only the N columns sharing one small-integer
+  domain" re-reads that then triage as good, still needing a human to confirm
+  the kept columns are really items and not binary covariates), 1
+  `worth_retrying` (DVN/9SZGNM "Legitimacy Under Pressure" — failed
+  `dup_id_item` but looks like a longitudinal design missing a wave key, not
+  a true duplicate).
+- [ ] **1 row archived to `human_review/human_review_zenodo_2026-12-09.csv`**
+  ("Organizational Change Intensity..." — an Indonesian Google Form export
+  with an unparsed intro-text row; genuinely ambiguous, needs a human read).
+
 ## Repos sweep 2026-12-02 — 46 tables + 27 item text tables live; only the 121 unworked leads remain
 
 Full write-up in `BATCH_LOG.md` (2026-12-02). Branch `ben-domingue/repos-sweep-2026-12-02`; staged files in the
