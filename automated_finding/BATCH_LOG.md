@@ -28905,3 +28905,68 @@ li_2026_bullying.
 
 Staged: 252 dictionary_auto + codebook_at_ingest + tags_auto + itemtext_provenance rows, 247 script_at_ingest rows
 (5 single-script tables need none); leads file statuses and notes updated in place.
+
+## 2026-12-08b — the 2026-12-02 sweep's unworked leads: 220 tables, 688,087 responses from 41 deposits
+
+Second lane of the 2026-12-08 leads pass (Ben, in-session: work the repos sweeps' unworked leads). Every unworked row
+of `leads/repos_leads_2026-12-02.csv` (121, keys L12-L132) and `leads/repos_leads_2026-12-02_monthly.csv` (5) was
+downloaded, profiled and given a status, with lane 1's template, helpers and screens unchanged: licence on the record
+(figshare through DataCite; Mendeley as the public-api zip), reserved + dedupe checks (no hits), PII rules, pinned
+EXPECTED_DUP_ROWS with every nonzero count examined, `irw-validate --profile upload` and `irw_lint_covariates.py` clean
+on all 220. One more screen this lane: within-block inter-item and between-block correlations of item means.
+**Not uploaded.** Staged in the worktree `~/irw-wt/leads-1208/automated_finding/irw_output_lane2/` (copied to the main
+checkout's `irw_output_lane2/`; lane 1's `irw_output/` untouched), with `MANIFEST_2026-12-08_repos_leads_1202.txt`.
+
+**Outcomes** (all 126 now carry a status): 41 shipped (41 scripts), 74 rejected_content (69 + the 5 monthly),
+9 skipped_pii, 2 blocked_licence, 0 unworked.
+
+**Shipped, largest:** hu_2025_disaster x5 (73,720; 760 Guizhou physicians, capability + four training-need blocks),
+sharma_2026_sportsinf x5 (51,040), megreya_2022 x5 (48,175; Arabic mAMAS, science / test / general anxiety, internet
+use), tsai_2026_ret x10 (48,040), fireservice_2025 x19 (36,720), adewale_2021_okefoko x2 (34,912; 856 Ibadan residents),
+tran_2026_disclosure x11, zhou_2026_yzparks x3 (1,189 Yangzhou residents), sharma_2026_teacher_eo x7, ashida_2021_kinki x7
+(SWLS, hazard risk perception, 15 preparedness actions; Japan), goel_2026_finfluencer x4, gonzalezluna_2026 x2,
+tan_2026_rsebis, pande_2026_esg x6, armas_2026_seismic x6, and 26 smaller deposits. Clinical: muller_2024_phq9 /
+_gad7 (Kinyarwanda translations), fathi_2020_sad x2 (social-anxiety fears 0-10, physical symptoms). Experimental:
+martinezlopez_2020 x7 (8-cell influencer-post experiment, cov_condition). Stacked: yi_2019_heritage (two World Heritage
+sites, cov_site).
+
+**Reversals restored:** megreya_2022 TA06R-TA09R and GA_04R, zuniga_2026_filter Cet4-Cet6 (labelled with a trailing
+minus; deposit composites confirm the stored direction). ashida_2021 preparedness recoded 1 done / 0 not yet.
+
+**Duplicate-row rejections (13):** varied rows repeated exactly, often at a constant offset -- L112 (41 of 423), L118
+(200 of 232, offset 35), L124 (rows 490-515 again as 586-603), L29 (9 of 180 at offsets 25 and 10), L49 (23 of 424),
+L50 (949 of 1,000), L52 (143 of 807), L53 (860 of 2,060), L65 (243 of 319), L70 (165 of 368), L102 (33 rows at offset
+463), plus L26, L42, L46, L61, L69 from the first pass. Kept with pinned counts: hu_2025 (7, mostly uniform rows),
+yang_2025_water_saving (rows 320-323: four adjacent respondents with the same 19 answers, age and gender, differing in
+income), fathi_2020 (two adjacent identical pairs), adewale_2021 (16, mostly uniform rows), billman_2026 (95, all but
+one straightliners).
+
+**Correlation-screen rejections (3):** L56, L57, L60 -- items inside each block nearly uncorrelated (mean r -0.01 to
+0.09). **Composite mismatch:** L67 (F_TC is a four-item mean with three items deposited; F_NPDP matches its items in
+49% of rows). **Reversal not verifiable:** L80 (Rosenberg items all stored positive; parenting items half-point
+averages).
+
+**PII skips (9):** respondent names (L13, L116, L131), emails (L16, L21), phone numbers (L19, L24 with emails), IP
+addresses (L32, L77). L131's de-identified twin (L30) ships as ayu_2025_makeup.
+
+**Other rejections:** bibliometric / review / meta-analysis sheets (L12, L14, L17, L20, L25, L103, L104, L106, L110),
+panels and indicator sets (L22, L54, L84, L95, L99, L101, L107, M2, M4), third-party survey extracts (L18 Findex, L23
+FinAccess, L88 CFPS, L91 TALIS, L97 ANES/CMPS), composites only (L31, L33, L43, L62, L87, L111), N < 100 (L76 -- 90 in the usable file, L105, L115 -- 76
+answered), non-survey data (L108, L125, L128, L130, L132, M1), aggregate tables (L100, L127), undocumented items
+(L36 headerless, L94), single questions only (L38, L44, L90, L98, L126, L129), coder-reliability material (M0), a
+persona-labelled commercial file (M3). Same-study duplicates: L40 (superseded by L78), L79 (= L82).
+
+**Blocked licence (2):** OSF 3xkhn (public, no licence) and Dataverse DVN/TTNART (custom terms); rows in
+`license_blocked_candidates.csv`.
+
+**Partial ships, data left behind:** mandagie_2026 -- the second deposit (L121) ships only its ad-attitude block, the
+other 15 columns equal the first deposit's cell for cell; zuniga_2026 ships Study 1 only (Study 2 N=81) and leaves
+VAR00003-VAR00020 (no labels); hu_2025 drops education (codes outside the codebook); several covariates without value
+labels are not carried (nguyen_2023, wei_2026, chen_2025, yi_2019).
+
+**Construct names:** ~10 tables keep deposit codes (mandagie_2026_ba, ikonko_2025 up/sn, billman_2026 ot/ca,
+chen_2025_mig_elderly_landscape_q2); each header says so.
+
+**Item text:** none built; cheap-later list in TODO.md. Staged: 220 dictionary_auto + codebook_at_ingest + tags_auto +
+itemtext_provenance rows, 216 script_at_ingest rows (4 single-script tables need none); lead statuses and notes
+updated in place in both leads files.
