@@ -8,8 +8,9 @@ worktree `~/irw-wt/sweep-1202/automated_finding/irw_output/` (46) and `itemtext_
   item_response_warehouse_11 draft (526 -> 572), 46/46 row-count verified; 27 item text tables to the irw_text_4 draft
   (310 -> 337), 27/27 verified; stamped. Both drafts published by Ben 2026-12-04.
 - [x] Issues-page entries: tania_2025_* x8 and rumangkit_2025_* x4 (IRW translation; tania code order), datapages/irw#478.
-- [ ] `leads/repos_leads_2026-12-02.csv`: 121 unworked (76 recoverable_format, 28 worth_retrying, 3
-  aggregate_continuous, 14 pii_suspected); the 12 good rows are done (8 shipped, 4 rejected).
+- [x] `leads/repos_leads_2026-12-02.csv`: the 121 unworked rows worked 2026-12-08 (second lane, with the 5 monthly
+  leads): 41 shipped (220 tables, 688,087 responses, staged not uploaded), 69 rejected, 9 PII, 2 blocked licence.
+  BATCH_LOG.md 2026-12-08b; MANIFEST_2026-12-08_repos_leads_1202.txt in `irw_output_lane2/`.
 - [ ] figshare never answered for 备灾 (422); re-run that one term there.
 
 ## Repos monthly discovery+triage 2026-12-02 (mode 3, scheduled, full sweep)
@@ -31,7 +32,8 @@ scripts written this run.
   candidates have not been triaged yet. 7 rows were dropped after 3 failed
   attempts (see BATCH_LOG). Expect another backlog-heavy pass before this month's
   new finds surface as `good`/`human_assistance`.
-- [ ] **5 leads in `leads/repos_leads_2026-12-02_monthly.csv`, all `unworked`**: 1 `good`
+- [x] (worked 2026-12-08b: all 5 rejected_content -- coder-reliability material, field / indicator / catalogue data, and
+  a persona-labelled commercial file; see BATCH_LOG) **5 leads in `leads/repos_leads_2026-12-02_monthly.csv`**: 1 `good`
   (Zenodo tech-phobia/robot-avoidance deposit, cc-by, 350 participants, 15 items),
   1 `recoverable_format` (DVN/W80AP7, triages as good once re-read with `header=1`
   but item columns are named `0.1`/`0.2`/`1.1` — confirm they're items, not binary
@@ -47,8 +49,28 @@ worktree `~/irw-wt/sweep-1130/automated_finding/irw_output/` and `itemtext_outpu
   draft (475 -> 526), 51/51 row-count verified; 10 item text tables to the irw_text_4 draft (300 -> 310), 10/10 verified;
   stamped. Ben publishes both drafts.
 - [x] Issues-page entries: datapages/irw#477 merged 2026-12-01 (nugroho_2026 x2, saragih_2026 x4 -- IRW translation).
-- [ ] HELD by Ben 2026-11-30 -- do not work until he says so: `leads/repos_leads_2026-11-30.csv` (156 unworked: 95 recoverable_format, 29 worth_retrying, 9
-  aggregate_continuous, 23 pii_suspected).
+- [x] `leads/repos_leads_2026-11-30.csv` worked 2026-12-08 (Ben: "yes"): 156 leads -> 53 shipped (252 tables, 967,699
+  responses, staged not uploaded), 92 rejected, 9 PII, 2 blocked licence. BATCH_LOG.md 2026-12-08; branch
+  `ben-domingue/repos-leads-2026-12-08`; MANIFEST_2026-12-08_repos_leads_1130.txt.
+- [ ] Ben: upload the 252 staged tables (MANIFEST_2026-12-08_repos_leads_1130.txt), then stamp.
+- [ ] Ben: licence asks for OSF xdg2s (SEL/depression, ~2,513 adolescents) and uvsyn (CT test, ~2,580) -- rows in
+  license_blocked_candidates.csv.
+- [ ] Ben's call, data left behind: rajratna_2026 wave 2 (310, no linking key), sabbe_2024 e_/Post_ blocks (66/109,
+  e_ undocumented), li_2024_chatgpt pre-test / experimental file. Default: leave unshipped.
+- [ ] After publication: covariate-label harvest for the 12 .sav/.dta scripts listed in BATCH_LOG 2026-12-08; item
+  text cheap later for li_2026_bullying, parma_2024, pinera_2024, budi_2026, zawadzki_2025, irwanto_2023, gama_2024.
+- [ ] Ben: upload the 220 lane-2 tables (`irw_output_lane2/MANIFEST_2026-12-08_repos_leads_1202.txt`; folder kept apart
+  from lane 1's `irw_output/`), then stamp.
+- [ ] Ben: licence asks for OSF 3xkhn (TPB parental-mediation intervention, 196 parents) and Dataverse DVN/TTNART
+  (YouGov elite-cue experiments, custom terms) -- rows in license_blocked_candidates.csv. Both small/medium; low priority.
+- [ ] After publication (lane 2): covariate-label harvest for the .sav scripts with covariates -- tsai_2026_returnee_
+  entrepreneurship, jackson_2017_public_speaking, zhou_2026_yangzhou_parks, martinezlopez_2020_influencer,
+  demissie_2023_school_leadership, adewale_2021_okefoko_place_attachment, zuniga_2026_beauty_filter,
+  ikonko_2025_ecotourism_digital_marketing. Item text cheap later (wording in the deposit) for ashida_2021_kinki_*
+  (SurveyQuestions CSV), sharma_2026_sportsinf_* and sharma_2026_teacher_eo_* (Code Book.docx), pande_2026_esg_* and
+  goel_2026_finfluencer_* (Code Book / Questionnaire docx), martinezlopez_2020_*, demissie_2023_*, adewale_2021_*
+  (SPSS variable labels), hu_2025_disaster_* and adediji_2026_* (sheet headers), zhou_2026_yzparks_* (English
+  questionnaire docx).
 - [ ] Code-named, no source found: harlianto_2025_icm/_icd, huang_2022_bl_* x8.
 - [x] Covariate labels: temple_2019_cfc14 built 2026-12-01 (7 covariates, 28 label rows; education codes 5 and 8 both
   'Postgraduate degree' in the deposit's own SPSS labels).
@@ -7149,3 +7171,9 @@ do not treat the CSV's `proposed_name` column as a work list.
   rows are an artefact of the analysis table's topic join. Needs a human read
   of the article's supplement. Their item text is in the same appendix as the
   statements above, so wording is not the blocker.
+
+- [ ] **Covariate labels for the 2026-12-08 leads (#3849).** `harvest.py --commit HEAD` ran 2026-12-09 on all 27
+  PR scripts that read .sav/.dta; logs are cached in `~/.cache/irw/covariate_labels/logs/`. `build.py` wrote nothing
+  because it keeps only tables in `metadata/metadata.csv`, and these 472 (shards 11 and 12, released 2026-12-09) reach
+  it on the next scheduled pipeline run. After that run: `python3 metadata/covariate_labels/build.py`, commit
+  `covariate_labels.csv` + `coverage.csv`. Do not re-harvest (it skips scripts with a cached log).
