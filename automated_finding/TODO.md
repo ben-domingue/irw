@@ -7171,3 +7171,9 @@ do not treat the CSV's `proposed_name` column as a work list.
   rows are an artefact of the analysis table's topic join. Needs a human read
   of the article's supplement. Their item text is in the same appendix as the
   statements above, so wording is not the blocker.
+
+- [ ] **Covariate labels for the 2026-12-08 leads (#3849).** `harvest.py --commit HEAD` ran 2026-12-09 on all 27
+  PR scripts that read .sav/.dta; logs are cached in `~/.cache/irw/covariate_labels/logs/`. `build.py` wrote nothing
+  because it keeps only tables in `metadata/metadata.csv`, and these 472 (shards 11 and 12, released 2026-12-09) reach
+  it on the next scheduled pipeline run. After that run: `python3 metadata/covariate_labels/build.py`, commit
+  `covariate_labels.csv` + `coverage.csv`. Do not re-harvest (it skips scripts with a cached log).
