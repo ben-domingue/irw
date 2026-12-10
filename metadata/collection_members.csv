@@ -22,6 +22,7 @@ ackeret_2022_scs_sf,longitudinal,rule:meta:longitudinal
 ackeret_2022_social_support,longitudinal,rule:meta:longitudinal
 act_kay_2025,longitudinal,rule:meta:longitudinal
 adamczyk_2022_cesd,cesd,supplied
+adediji_2026_inclusive_school,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 adelman_2014_fpp,lexical_decision,curated:lexical_decision #1428
 adelman_2014_fpp,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 adelman_2014_fpp,response_time,rule:var:rt
@@ -115,6 +116,7 @@ argentina_2018_risk_problems,longitudinal,rule:meta:longitudinal
 armour_2017_pcl5,pcl5,supplied
 artistic_preferences,response_time,rule:var:rt
 artistic_preferences,tipi,wording
+ashida_2021_kinki_swls,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 ashik_2026_phq9,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 ashik_2026_phq9,phq9,name
 aspell_2019_maas,mindfulness,rule:cname:mindful|\bffmq\b|\bmaas\b
@@ -149,6 +151,9 @@ autism_blotner_2025_s2_ffmi,dark_triad,rule:cname:dark triad|machiavell|narciss|
 autism_blotner_2025_s2_ffmi,longitudinal,rule:meta:longitudinal
 autism_blotner_2025_s2_qcae,longitudinal,rule:meta:longitudinal
 autonomysupport_mokken,rater_mediated,rule:var:rater
+avendano_2026_wb_economic,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+avendano_2026_wb_emotional,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+avendano_2026_wb_social,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 ay_2024_stai_state,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 ay_2024_stai_trait,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 babaei_2023_child_hygiene_behavior,longitudinal,rule:meta:longitudinal
@@ -305,6 +310,7 @@ bieleke_2022_assess_anxiety,clustered,rule:var:cluster_id
 bieleke_2022_assess_anxiety,longitudinal,rule:meta:longitudinal
 bieleke_2022_assess_enjoyment,clustered,rule:var:cluster_id
 bieleke_2022_assess_enjoyment,longitudinal,rule:meta:longitudinal
+binsuliman_2022_zbi,longitudinal,rule:meta:longitudinal
 bitew_2020_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 bitew_2020_phq9,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 bitew_2020_phq9,phq9,supplied
@@ -543,6 +549,8 @@ caetano-santos-lsas-2021,longitudinal,rule:meta:longitudinal
 caetano-santos-masi-2021,longitudinal,rule:meta:longitudinal
 cahyadi_2026_anime_self_expression,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 calla_2010_self_esteem,self_esteem,rule:cname:rosenberg|self.?esteem|\brses\b
+camic_2021_cws,longitudinal,rule:meta:longitudinal
+camic_2021_cws,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 campos_2023_swls,swls,name
 canada_eqao_g03_math,longitudinal,rule:meta:longitudinal
 canada_eqao_g03_math,math,rule:cname:^(?!.*(anxi|attitude|self.?efficacy|self.?concept|emotion|motivat|interest|enjoy|belief|confiden|value|stereotype)).*(\bmath|arithmetic|algebra|fraction)
@@ -610,6 +618,8 @@ cfq_ruiz_2025_dass,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass
 chakraborty2026_BSPWBA_IRW,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 chaple_gil_2021_gad7,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 chaple_gil_2021_gad7,gad7,name
+charkhabi_2024_hads_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+charkhabi_2024_hads_depression,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 chatton2024_honos13,longitudinal,rule:meta:longitudinal
 che_2026_social_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 chen2022_ses,rses,supplied
@@ -911,6 +921,8 @@ duraj_2026_te,longitudinal,rule:meta:longitudinal
 duraj_2026_te,math,rule:cname:^(?!.*(anxi|attitude|self.?efficacy|self.?concept|emotion|motivat|interest|enjoy|belief|confiden|value|stereotype)).*(\bmath|arithmetic|algebra|fraction)
 durand_2022_phq9,phq9,supplied
 dursun_2026_swemwbs,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+dussel_2022_hads,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+dussel_2022_hads,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 dutwin_2023_narcissism,dark_triad,rule:cname:dark triad|machiavell|narciss|psychopath
 dwyer_2019_clinton_cesd,cesd,wording
 dwyer_2019_clinton_cesd,longitudinal,rule:meta:longitudinal
@@ -1290,11 +1302,14 @@ falih_2026_dass21,dass21,supplied
 famous_melodies,rater_mediated,rule:var:rater
 famous_melodies,response_time,rule:var:rt
 famous_melodies,stimulus_norms,curated:inventory #2983
+farrukh_2026_workplace_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 faruk_2021_gad7,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 faruk_2021_gad7,gad7,supplied
 faruk_2021_phq9,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 faruk_2021_phq9,phq9,supplied
 fatemah_2024_spiritual_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+fathi_2020_sad_fears,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+fathi_2020_sad_physical,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 fazi_2026_bdi2,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 fazi_2026_stai_s,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 fazi_2026_stai_t,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
@@ -1940,6 +1955,7 @@ hart_2021_covid_concern,rct,rule:var:treat
 hart_2021_trump_support,longitudinal,rule:meta:longitudinal
 hart_2021_trump_support,rct,rule:var:treat
 hartmann_2026_climate_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+haslimin_2026_psychological_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 hawks_2023_anxdep,longitudinal,rule:meta:longitudinal
 hawks_2023_attention,longitudinal,rule:meta:longitudinal
 hawks_2023_panas_na,longitudinal,rule:meta:longitudinal
@@ -1979,6 +1995,7 @@ henderson_2023_lapanel_policy_support,longitudinal,rule:meta:longitudinal
 henderson_2023_lapanel_racial_resent,longitudinal,rule:meta:longitudinal
 henderson_2023_lapanel_tipi,tipi,name
 henderson_2023_lapanel_worry,longitudinal,rule:meta:longitudinal
+herlina_2024_employee_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 hernandezencuentra_2026_eheals,longitudinal,rule:meta:longitudinal
 hernandezencuentra_2026_ehlq,longitudinal,rule:meta:longitudinal
 hexaco_ashton_2014_a,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
@@ -2048,6 +2065,7 @@ huang_2025_dass21,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\
 huang_2025_perceived_social_support,mspss,name
 huentemilla_2026_digital_competence_test,longitudinal,rule:meta:longitudinal
 huentemilla_2026_digital_competence_test,rct,rule:var:treat
+huertachavez_2025_anew_mexican,rater_mediated,rule:var:rater
 hui_2024_pss10,pss10,name
 hung_2026_swls,swls,name
 hung_2026_swls,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
@@ -2145,7 +2163,12 @@ jablonska_2020_rses,rses,name
 jablonska_2020_rses,self_esteem,rule:cname:rosenberg|self.?esteem|\brses\b
 jablonska_2020_swls,swls,name
 jablonska_2020_swls,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+jackson_2017_big_five,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
+jackson_2017_social_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+jackson_2017_somatic_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 jackson_2020_pni,dark_triad,rule:cname:dark triad|machiavell|narciss|psychopath
+jang_2024_emotion_diary,intensive_longitudinal,rule:var:date+wave
+jang_2024_emotion_diary,longitudinal,rule:meta:longitudinal
 jankowska_2021_eq5d5l,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 janssen2_tam,mental_rotation,curated:mental_rotation
 jansseune_2024_neo_pi3,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
@@ -2672,6 +2695,10 @@ megart_tonkovic_2021,lexical_decision,curated:lexical_decision #1428
 megart_tonkovic_2021,longitudinal,rule:meta:longitudinal
 megart_tonkovic_2021,response_time,rule:var:rt
 megart_tonkovic_2021,trials,curated:scout
+megreya_2022_general_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+megreya_2022_math_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+megreya_2022_science_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+megreya_2022_test_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 mellat_2022_depression,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 mellat_2022_spiritual_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 menaldi_2023_brief_cope,brief_cope,name
@@ -2787,6 +2814,8 @@ much_tte_2025_matrixreasoning,rct,rule:var:treat
 much_tte_2025_matrixreasoning,response_time,rule:var:rt
 muffato_2023_bfi44,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
 muffato_2023_spatial_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+muller_2024_gad7,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+muller_2024_phq9,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 munns_2026_flags,mental_rotation,curated:mental_rotation
 munns_2026_flags,response_time,rule:var:rt
 munns_2026_mrt_battery,mental_rotation,curated:mental_rotation
@@ -2966,6 +2995,7 @@ opentsstvr_linnig_2025_vas,continuous_response,curated:bd
 opentsstvr_linnig_2025_vas,longitudinal,rule:meta:longitudinal
 opentsstvr_linnig_2025_vas,rct,rule:var:treat
 opentsstvr_linnig_2025_vrexperience,rct,rule:var:treat
+oppong_2026_green_mindfulness,mindfulness,rule:cname:mindful|\bffmq\b|\bmaas\b
 orovou_2021_pcl5,pcl5,supplied
 orsini_2018_self_esteem,self_esteem,rule:cname:rosenberg|self.?esteem|\brses\b
 OS_TBMWTFS_Schubert_2023_MAAS,mindfulness,rule:cname:mindful|\bffmq\b|\bmaas\b
@@ -3019,6 +3049,7 @@ parenting_anunciacao_2025_rejection,longitudinal,rule:meta:longitudinal
 parenting_anunciacao_2025_values,longitudinal,rule:meta:longitudinal
 park_2021_pss10,pss10,name
 park_2021_swls,swls,name
+parma_2024_c19isws_cesd8,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 pass20_klosowska_2025_csq_online,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 pass20_klosowska_2025_dass_online,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 pass20_klosowska_2025_dass_online,dass21,supplied
@@ -3054,6 +3085,12 @@ PEMAIW_Qiu_2020_PANAS,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\
 PEMAIW_Qiu_2020_SWLS,mindfulness,rule:cname:mindful|\bffmq\b|\bmaas\b
 PEMAIW_Qiu_2020_SWLS,swls,name
 PEMAIW_Qiu_2020_SWLS,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+penna_2025_business_networks,longitudinal,rule:meta:longitudinal
+penna_2025_din,longitudinal,rule:meta:longitudinal
+penna_2025_innovativeness,longitudinal,rule:meta:longitudinal
+penna_2025_performance,longitudinal,rule:meta:longitudinal
+penna_2025_proactiveness,longitudinal,rule:meta:longitudinal
+penna_2025_risk_taking,longitudinal,rule:meta:longitudinal
 perazzo_2020_pohw,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 perez_fuentes_2020_affect_balance,affect_panas,rule:cname:panas|positive and negative af
 perez_hernandez_2021_cesd7,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
@@ -3451,6 +3488,7 @@ robison_2026_retesting_tot,response_time,rule:var:rt
 robison_2026_retesting_tot,trials,curated:scout
 robles_marinos_2023_shai18,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 rodas_2026_stait_trait_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+rodriguez_2026_zbi,longitudinal,rule:meta:longitudinal
 rodriguezvillagra_2026_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 roelen_2020_dietary_diversity,rct,rule:var:treat
 roelen_2020_k6,rct,rule:var:treat
@@ -3484,6 +3522,8 @@ roy_2024_phq9,phq9,supplied
 rr98_accuracy,response_time,rule:var:rt
 rr98_accuracy,trials,curated:scout
 rrca_mcneish_2025_bdi,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
+ruck_2026_phq4,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+ruck_2026_phq4,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 ruiz_parra_2023_bdi2,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 ruiz_parra_2023_maas,mindfulness,rule:cname:mindful|\bffmq\b|\bmaas\b
 RvKDCS_Romiacg_Miroshnik_2020_BFI,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
@@ -3641,6 +3681,7 @@ shiota_2026_panas,affect_panas,rule:cname:panas|positive and negative af
 shiota_2026_panas,longitudinal,rule:meta:longitudinal
 shiota_2026_panas,panas,name
 shiota_2026_tipi,tipi,name
+shnu_2024_obse,self_esteem,rule:cname:rosenberg|self.?esteem|\brses\b
 short_dark_triad,dark_triad,rule:cname:dark triad|machiavell|narciss|psychopath
 short_dark_triad,sd3,wording
 shu_2024_gad7,gad7,name
@@ -3939,6 +3980,8 @@ tsukahara_2020_lettersets,response_time,rule:var:rt
 tsukahara_2020_numberseries,response_time,rule:var:rt
 tsukahara_2020_rapm,response_time,rule:var:rt
 tuason_2021_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+tucker_2018_twosemald,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+tucker_2018_twosemald,response_time,rule:var:rt
 tucker_2019_mald,lexical_decision,curated:lexical_decision #1428
 tucker_2019_mald,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 tucker_2019_mald,response_time,rule:var:rt
@@ -4295,6 +4338,7 @@ zautra_2015_caug,gse,name
 zautra_2015_caug,longitudinal,rule:meta:longitudinal
 zautra_2015_iri,longitudinal,rule:meta:longitudinal
 zautra_2015_tmms24,longitudinal,rule:meta:longitudinal
+zawadzki_2025_pwb_personal_growth,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 zeng_2016_neo_deliberation,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
 zeng_2016_neo_dutifulness,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
 zeng_2016_neo_self_discipline,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
@@ -4346,6 +4390,7 @@ zhou_2024_eq_tips,longitudinal,rule:meta:longitudinal
 zhou_2026_an,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 zhou_2026_an,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 zhou_2026_bo,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+zhou_2026_yzparks_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 zhu_2024_pyd,longitudinal,rule:meta:longitudinal
 zoorob_2021_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 zorowitz_2023_marsib,response_time,rule:var:rt
