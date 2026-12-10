@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-08T03:34:51+0000",
+  "generated": "2026-12-10T04:55:29+0000",
   "source": "metadata/11_status.R -- local pipeline CSVs, no Redivis calls",
-  "n_tables": 10390,
+  "n_tables": 10865,
   "coverage": {
     "tags": {
-      "n": 10318,
+      "n": 10791,
       "pct": 99.3
     },
     "tags_by_column": {
       "age range": {
         "class": "derived",
-        "n": 8431,
-        "pct": 81.1
+        "n": 8904,
+        "pct": 82
       },
       "child age (for child-focused studies)": {
         "class": "derived",
-        "n": 1015,
-        "pct": 65.1,
-        "denominator": 1558,
+        "n": 1027,
+        "pct": 64.3,
+        "denominator": 1597,
         "of": "tables whose `age range` is Child (<18y) or Mixed",
-        "pct_of_all_tables": 9.8
+        "pct_of_all_tables": 9.5
       },
       "sample": {
         "class": "definitional",
@@ -32,8 +32,8 @@
           "registry": "tags/decisions/value_definitions.csv"
         },
         "coverage_footnote": {
-          "n": 9687,
-          "pct": 93.2
+          "n": 10160,
+          "pct": 93.5
         }
       },
       "construct type": {
@@ -47,13 +47,13 @@
           "registry": "tags/decisions/value_definitions.csv"
         },
         "coverage_footnote": {
-          "n": 7932,
-          "pct": 76.3
+          "n": 8405,
+          "pct": 77.4
         }
       },
       "measurement tool": {
         "class": "tagger",
-        "n": 10277,
+        "n": 10750,
         "pct": 98.9,
         "accuracy": {
           "exact_pct": 86.8,
@@ -65,8 +65,8 @@
       },
       "item format": {
         "class": "tagger",
-        "n": 10106,
-        "pct": 97.3,
+        "n": 10579,
+        "pct": 97.4,
         "accuracy": {
           "exact_pct": 90.9,
           "n_answered": 22,
@@ -77,8 +77,8 @@
       },
       "primary language(s)": {
         "class": "tagger",
-        "n": 9578,
-        "pct": 92.2,
+        "n": 10002,
+        "pct": 92.1,
         "accuracy": {
           "exact_pct": 90.9,
           "precision_pct": 100,
@@ -91,8 +91,8 @@
       },
       "construct name": {
         "class": "description",
-        "n": 8137,
-        "pct": 78.3,
+        "n": 8610,
+        "pct": 79.2,
         "note": "free text, not a controlled vocabulary -- a fill rate, not a coverage target (#1837)"
       }
     },
@@ -116,7 +116,7 @@
     },
     "itemtext": {
       "n": 2862,
-      "pct": 27.5
+      "pct": 26.3
     }
   },
   "tags_by_shard": {
@@ -131,9 +131,14 @@
       "pct": 98.5
     },
     "item_response_warehouse_11": {
-      "n_tables": 572,
-      "tagged": 571,
-      "pct": 99.8
+      "n_tables": 1000,
+      "tagged": 997,
+      "pct": 99.7
+    },
+    "item_response_warehouse_12": {
+      "n_tables": 47,
+      "tagged": 47,
+      "pct": 100
     },
     "item_response_warehouse_2": {
       "n_tables": 990,
