@@ -5,7 +5,7 @@
 # License: CC BY 4.0 (Mendeley Data record)
 # Data: TSE_AfterCode.sav, 415 teachers, 1-5. Construct names from the record description and the .sav variable
 #   names (self-efficacy sub-scales, outcome expectancy, satisfaction, intention, seven TPACK components).
-# Covariates: sex, age band, experience band, teaching stage, teaches via BL, major, perceived effectiveness, training (deposited codes; labels in the .sav).
+# Covariates: sex, age band, experience band, teaching stage, teaches via BL, major, perceived effectiveness, training (deposited codes; no labels in the .sav, see covariate_labels/manual.csv; major undocumented).
 # Screens: 3 whole-row duplicates over items + covariates: six straightliners (one value on every item); kept, pinned.
 # PII: none
 # Item text: not shipped -- codes only in the deposit.
