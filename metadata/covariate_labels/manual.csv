@@ -141,3 +141,11 @@ wong_2025_vwm,cov_male,0,Female,data/wong_2025_spatial/wong_2025_spatial.R,Thesi
 wong_2025_vwm,cov_male,1,Male,data/wong_2025_spatial/wong_2025_spatial.R,ThesisDataset_SpatialAbility_VSWM_CogMapping_202507.sav,gender
 wong_2025_vwm,cov_order,0,paper first,data/wong_2025_spatial/wong_2025_spatial.R,ThesisDataset_SpatialAbility_VSWM_CogMapping_202507.sav,order
 wong_2025_vwm,cov_order,1,laptop first,data/wong_2025_spatial/wong_2025_spatial.R,ThesisDataset_SpatialAbility_VSWM_CogMapping_202507.sav,order
+li_2024_chatgpt_autonomous_motivation,cov_group,1,Control,data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
+li_2024_chatgpt_autonomous_motivation,cov_group,2,Experimental (ChatGPT-integrated instruction),data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
+li_2024_chatgpt_engagement,cov_group,1,Control,data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
+li_2024_chatgpt_engagement,cov_group,2,Experimental (ChatGPT-integrated instruction),data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
+li_2024_chatgpt_research_skills,cov_group,1,Control,data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
+li_2024_chatgpt_research_skills,cov_group,2,Experimental (ChatGPT-integrated instruction),data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
+li_2024_chatgpt_self_directed_learning,cov_group,1,Control,data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
+li_2024_chatgpt_self_directed_learning,cov_group,2,Experimental (ChatGPT-integrated instruction),data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
