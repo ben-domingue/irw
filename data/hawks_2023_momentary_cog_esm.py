@@ -17,7 +17,18 @@ Data: 0003_hawks_ts.tsv
 License: MIT. openESM labelled its copy CC BY-NC 4.0 until metadata release
     2.0.1 (2026-12-01), which corrected it to MIT; the Zenodo record
     (10.5281/zenodo.17347390) now says MIT too.
-Item text: not shipped (see coding notes)
+Item text: shipped for the two PANAS tables only, as a bare word list: each
+    item_text is the emotion word ('GP + afraid' in the openESM codebook
+    0003_hawks_codebook.pdf, the paper's S1) and option_text the codebook's
+    global rating scale, with the global prompt left out. That is the
+    word-list carve-out in the PANAS row of
+    itemtext/instrument_rights_register.csv (Ben, 2026-10-17): a PANAS table
+    ships the words and anchors, with no instructions and no stems. Not
+    shipped: hawks_2023_anxdep (Sliwinski et al. 2009, a named third-party
+    scale with no terms on file) and hawks_2023_attention (worded after the
+    DSM-5 ADHD criteria / ASRS: 'fidgeting with your hands or feet or
+    squirming in seat', 'on the go', 'driven by a motor'), both pending a
+    rights ruling.
 
 122 people (adults); 3x/day fixed time windows.
 
@@ -129,7 +140,12 @@ N_ROWS, N_IDS = 3109, 122
 EXCLUDE_IDS = []        # dropped; why is in the coding notes
 ORDER = {'beep_min': 1, 'beeps_per_day': 4, 'by': 'day_beep', 'day_min': 0}
 DATE = None
-ITEMTEXT = {'language': 'TODO', 'ship': False}
+ITEMTEXT = {'language': 'English', 'ship': True}
+# Only these tables get item text, and only the word itself (see the header).
+ITEMTEXT_TABLES = {'hawks_2023_panas_pa', 'hawks_2023_panas_na'}
+# The codebook's global rating scale (GRS), as printed.
+GRS = {1: 'Very slightly or not at all', 2: 'A little', 3: 'Moderately',
+       4: 'Quite a bit', 5: 'Extremely'}
 TABLES = [{'name': 'hawks_2023_panas_pa',
   'instrument': 'PANAS short form (Mackinnon et al., 1999), positive affect',
   'items': [{'column': 'enthusiastic',
@@ -470,9 +486,10 @@ def write_items(table):
         values = range(int(lo), int(hi) + 1) if e["integer"] else sorted(
             float(v) for v in e["anchors"])
         for v in values:
+            # Word-list carve-out: the word alone, no global prompt.
             rows.append([table["name"], f"{table['name']}_1", e["item"],
                          table["instrument"], ITEMTEXT["language"], "", "", "", "",
-                         e["stem"], "", "", e["anchors"].get(str(v), ""), "", v])
+                         e["column"], "", "", GRS[v], "", v])
     path = os.path.join(ITEMDIR, f"{table['name']}__items.csv")
     with open(path, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, quoting=csv.QUOTE_ALL, lineterminator="\n")
@@ -527,7 +544,7 @@ def main():
         long.to_csv(path, index=False)
         print(f"{path}: {long['id'].nunique()} people x {long['item'].nunique()} "
               f"items = {len(long):,} responses, max wave {long['wave'].max()}")
-        if ITEMTEXT["ship"]:
+        if ITEMTEXT["ship"] and table["name"] in ITEMTEXT_TABLES:
             ipath, k = write_items(table)
             print(f"{ipath}: {k} item text rows")
 

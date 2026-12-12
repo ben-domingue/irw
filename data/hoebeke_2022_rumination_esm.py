@@ -13,7 +13,14 @@ Paper: Hoebeke, Y., Blanchard, M. A., Contreras, A., & Heeren, A. (2022). An
     Neuropsychiatry, 19(5), 288-297. doi:10.36131/cnfioritieditore20220504
 Data: 0013_hoebeke_ts.tsv
 License: CC BY 4.0
-Item text: not shipped (see coding notes)
+Item text: shipped, in French as administered, from the deposit's formr
+    survey ESM-Rumination-Tool_Formr_FR.json (osf.io/dngyk, Formr Code &
+    Instructions; https://osf.io/download/7vt5e/), each item's label minus its
+    hover tooltip. English in the _translated fields is the authors' own (Table
+    S1 of the supplement, https://osf.io/download/wj6xn/; also openESM's
+    wording), translation_source=study_supplied. The formr FR brooding item
+    reads "causes et/ou aux conséquences" where S1 prints "causes et aux
+    conséquences"; the formr file is what participants saw.
 
 40 people (community sample); 4x/day time-contingent equidistant intervals.
 
@@ -33,10 +40,10 @@ Coding notes
 * The paper (footnote 4) removed one observation submitted 289 minutes after
   its prompt. openESM's copy already excludes it, as does the OSF raw file:
   the longest gap between prompt and submission in either is 153 minutes.
-* For whoever does item text: participants answered in French. The authors
-  developed the items in French and back-translated them into English
-  (paper; Table S1 of the supplement, osf.io/wj6xn), and openESM's English
-  wording is that back-translation.
+* Participants answered in French. The authors developed the items in
+  French and back-translated them into English (paper; Table S1 of the
+  supplement, osf.io/wj6xn), and openESM's English wording is that
+  back-translation. Item text ships the French (see the header).
 * For the openESM report (#1698): 0013_hoebeke's
   created/modified/ended/expired stamps carry a Z but hold Belgian local
   time.
@@ -105,11 +112,13 @@ DATE = {'column': 'created',
                 'as true UTC stamps would. So the Z stamps are '
                 'Belgian local time.',
  'window': ['2021-02-26', '2021-06-09']}
-ITEMTEXT = {'language': 'TODO', 'ship': False}
+ITEMTEXT = {'language': 'French', 'ship': True}
 TABLES = [{'name': 'hoebeke_2022_rumination',
   'instrument': 'ESM rumination items (Hoebeke et al., 2022)',
   'items': [{'column': 'perseverance',
              'item': 'perseverance',
+             'stem_fr': 'A quel point avez-vous passé du temps à penser à une ou plusieurs expériences émotionnelles ?',
+             'anchors_fr': {'0': 'A aucun moment', '100': 'Tout le temps'},
              'stem': 'How much time did you spend thinking of one or more '
                      'emotional experiences?',
              'anchors': {'0': 'None', '100': 'All the time'},
@@ -118,6 +127,8 @@ TABLES = [{'name': 'hoebeke_2022_rumination',
              'integer': True},
             {'column': 'negativity',
              'item': 'negativity',
+             'stem_fr': 'A quel point vos pensées ont-elles été négatives ?',
+             'anchors_fr': {'0': 'Pas du tout négatives', '100': 'Extrêmement négatives'},
              'stem': 'To what extent were your thoughts negative?',
              'anchors': {'0': 'Not at all', '100': 'Extremely'},
              'scale': [0, 100],
@@ -125,13 +136,17 @@ TABLES = [{'name': 'hoebeke_2022_rumination',
              'integer': True},
             {'column': 'self_criticism',
              'item': 'self_criticism',
-             'stem': '"To what extent were your thoughts self -critical?"',
+             'stem_fr': 'A quel point vos pensées ont-elles été critiques envers vous-même ?',
+             'anchors_fr': {'0': 'Pas du tout critiques', '100': 'Extrêmement critiques'},
+             'stem': 'To what extent were your thoughts self-critical?',
              'anchors': {'0': 'Not at all', '100': 'Extremely'},
              'scale': [0, 100],
              'na_codes': [],
              'integer': True},
             {'column': 'brooding',
              'item': 'brooding',
+             'stem_fr': 'Dans quelle mesure avez-vous pensé aux causes et/ou aux conséquences d’expériences émotionelles ?',
+             'anchors_fr': {'0': 'Pas du tout', '100': 'Tout à fait'},
              'stem': 'How much did you think about the causes and '
                      'consequences of emotional experiences?',
              'anchors': {'0': 'Not at all', '100': 'Absolutely'},
@@ -140,6 +155,8 @@ TABLES = [{'name': 'hoebeke_2022_rumination',
              'integer': True},
             {'column': 'replaying',
              'item': 'replaying',
+             'stem_fr': 'A quel point avez-vous rejoué dans votre esprit des parties d’expériences émotionnelles que vous avez vécues ?',
+             'anchors_fr': {'0': 'Pas du tout', '100': 'Tout à fait'},
              'stem': 'To what extent have you mentally replayed emotional '
                      'experiences that you’ve had?',
              'anchors': {'0': 'Not at all', '100': 'Absolutely'},
@@ -222,9 +239,17 @@ def write_items(table):
         values = range(int(lo), int(hi) + 1) if e["integer"] else sorted(
             float(v) for v in e["anchors"])
         for v in values:
+            if v == 50:
+                # formr's slider default; never submitted (coding notes), so
+                # it is not a resp value in the table and gets no row.
+                continue
+            # French as administered in the base fields, the authors'
+            # English in the _translated twins.
             rows.append([table["name"], f"{table['name']}_1", e["item"],
                          table["instrument"], ITEMTEXT["language"], "", "", "", "",
-                         e["stem"], "", "", e["anchors"].get(str(v), ""), "", v])
+                         e["stem_fr"], e["stem"], "",
+                         e["anchors_fr"].get(str(v), ""),
+                         e["anchors"].get(str(v), ""), v])
     path = os.path.join(ITEMDIR, f"{table['name']}__items.csv")
     with open(path, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, quoting=csv.QUOTE_ALL, lineterminator="\n")
