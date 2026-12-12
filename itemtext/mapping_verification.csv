@@ -3009,3 +3009,4 @@ tammilehto_2022_state_attachment,openesm_2026-10-13,data_labels,2026-10-15,,NOT_
 hoebeke_2022_rumination,openesm_2026-12-12,data_labels,2026-12-12,,NOT_NEEDED,"formr FR survey item names (perseverance, negativity, criticism, brooding, replaying) = openESM harmonised names (criticism -> self_criticism); text tied by name, each the item's own label"
 hawks_2023_panas_pa,openesm_2026-12-12,data_labels,2026-12-12,,NOT_NEEDED,openESM 0003_hawks codebook rows PA_<word> = 'GP + <word>'; item code is the word itself
 hawks_2023_panas_na,openesm_2026-12-12,data_labels,2026-12-12,,NOT_NEEDED,openESM 0003_hawks codebook rows NA_<word> = 'GP + <word>'; item code is the word itself
+ballou_2025_bangs,openesm_2026-12-12,data_labels,2026-12-12,,NOT_NEEDED,deposit codebook.xlsx Daily tab names each column (gaming_*) with its wording; item code is the openESM/deposit variable name

@@ -22,7 +22,15 @@ License: CC0 1.0. Licence: CC0 1.0 with an added no-reidentification clause
     information sources for the purpose of reidentification." The clause also
     bars sharing derived data in a way that could enable reidentification.
     Cleared on #3421 (2026-11-15).
-Item text: not shipped (see coding notes)
+Item text: shipped for ballou_2025_bangs only, in English (the daily surveys
+    went to US participants). Stems are the deposit's codebook.xlsx (Daily
+    tab), lead-in included (see coding notes); all six items are printed by
+    the scale's originators in Table 1 of Ballou, Denisova, Ryan, Rigby &
+    Deterding (2024), International Journal of Human-Computer Studies 188,
+    103289, doi:10.1016/j.ijhcs.2024.103289, an open-access article under CC BY
+    4.0. ballou_2025_bpnsfs ships none: the BPNSFS brief version (Martela &
+    Ryan 2024) falls under the CSDT library block in
+    itemtext/instrument_rights_register.csv.
 
 1284 people (18-40 year old people who play video games); 1x/day at 2 pm local
     time.
@@ -180,7 +188,9 @@ DATE = {'column': 'date',
                 "window is the data's own span (2024-10-01 18:54Z .. "
                 '2025-08-30 00:54Z), widened to whole days.',
  'window': ['2024-10-01', '2025-08-31']}
-ITEMTEXT = {'language': 'TODO', 'ship': False}
+ITEMTEXT = {'language': 'English', 'ship': True}
+# Only these tables get item text (see the header).
+ITEMTEXT_TABLES = {'ballou_2025_bangs'}
 TABLES = [{'name': 'ballou_2025_bangs',
   'instrument': 'Basic Needs in Games Scale (BANGS; Ballou & Deterding, '
                 '2024), 6-item daily version',
@@ -472,7 +482,7 @@ def main():
         long.to_csv(path, index=False)
         print(f"{path}: {long['id'].nunique()} people x {long['item'].nunique()} "
               f"items = {len(long):,} responses, max wave {long['wave'].max()}")
-        if ITEMTEXT["ship"]:
+        if ITEMTEXT["ship"] and table["name"] in ITEMTEXT_TABLES:
             ipath, k = write_items(table)
             print(f"{ipath}: {k} item text rows")
 

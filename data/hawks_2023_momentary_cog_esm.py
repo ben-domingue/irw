@@ -24,8 +24,11 @@ Item text: shipped for the two PANAS tables only, as a bare word list: each
     word-list carve-out in the PANAS row of
     itemtext/instrument_rights_register.csv (Ben, 2026-10-17): a PANAS table
     ships the words and anchors, with no instructions and no stems. Not
-    shipped: hawks_2023_anxdep (Sliwinski et al. 2009, a named third-party
-    scale with no terms on file) and hawks_2023_attention (worded after the
+    shipped: hawks_2023_anxdep (Sliwinski et al. 2009, Psychology and Aging
+    24(4):828, which splices four K6 items -- restless or fidgety, so sad
+    that nothing could cheer you up, that everything was an effort, hopeless
+    -- with three single adjectives from Lawton et al. 1992; K6 is `hold` in
+    the register, and three bare words of seven do not make the table) and hawks_2023_attention (worded after the
     DSM-5 ADHD criteria / ASRS: 'fidgeting with your hands or feet or
     squirming in seat', 'on the go', 'driven by a motor'), both pending a
     rights ruling.

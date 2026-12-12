@@ -15,7 +15,14 @@ Paper: Johannes, N., Meier, A., Reinecke, L., Ehlert, S., Setiawan, D. N.,
     Psychology, 24(5), 581-605. doi:10.1080/15213269.2020.1768122
 Data: 0051_johannes_ts.tsv
 License: CC BY 4.0
-Item text: not shipped (see coding notes)
+Item text: not shipped. The six bipolar items are Wilhelm & Schoebi's (2007)
+    short scale, the short form of the MDBF / Multidimensional Mood
+    Questionnaire (Steyer et al. 1997, Hogrefe); e.g. PMC11344957: "the German
+    short scale of the Multidimensional Mood Questionnaire (Steyer et al.,
+    1997), developed and validated for momentary assessment (Wilhelm and
+    Schoebi, 2007)". The MDBF row of itemtext/instrument_rights_register.csv
+    blocks it, short forms and adaptations included, as for
+    menghini_2023_mdmq (checked 2026-12-12).
 
 77 people (Dutch undergraduate students using social media); 8x semi-random
     with at least 45 minutes between surveys.
