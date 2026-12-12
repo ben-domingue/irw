@@ -97,6 +97,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          # Full history: 10_collections.R dates each curated member list with
+          # `git log`, and a shallow clone gives every file the tip commit's date.
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
