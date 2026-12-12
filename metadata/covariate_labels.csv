@@ -12006,6 +12006,49 @@ mugisha_2026_ehr_use,cov_qualification,4,Certificate
 mugisha_2026_ehr_use,cov_years_experience,1,1-5 years
 mugisha_2026_ehr_use,cov_years_experience,2,6-10 years
 mugisha_2026_ehr_use,cov_years_experience,3,11-15 years
+murphy_2019_cfc,cov_economic_problems_1,1,No difficulty
+murphy_2019_cfc,cov_economic_problems_1,2,With some difficulty
+murphy_2019_cfc,cov_economic_problems_1,3,With very great difficulty
+murphy_2019_cfc,cov_economic_problems_2,1,No difficulty
+murphy_2019_cfc,cov_economic_problems_2,2,With some difficulty
+murphy_2019_cfc,cov_economic_problems_2,3,With very great difficulty
+murphy_2019_cfc,cov_economic_problems_3,1,Some money left over
+murphy_2019_cfc,cov_economic_problems_3,2,Just enough to make ends meet
+murphy_2019_cfc,cov_economic_problems_3,3,Not enough to make ends meet
+murphy_2019_cfc,cov_education,1,No formal education
+murphy_2019_cfc,cov_education,2,Primary education
+murphy_2019_cfc,cov_education,3,Secondary education
+murphy_2019_cfc,cov_education,4,Some University education
+murphy_2019_cfc,cov_education,5,Primary University degree
+murphy_2019_cfc,cov_education,6,Postgraduate degree
+murphy_2019_cfc,cov_education,7,Doctorate
+murphy_2019_cfc,cov_ethnicity,1,Asian/Pacific Islander
+murphy_2019_cfc,cov_ethnicity,2,Black/African American
+murphy_2019_cfc,cov_ethnicity,3,Caucasian/White
+murphy_2019_cfc,cov_ethnicity,4,Hispanic
+murphy_2019_cfc,cov_ethnicity,5,Arab
+murphy_2019_cfc,cov_ethnicity,6,Latino
+murphy_2019_cfc,cov_ethnicity,7,Multiracial
+murphy_2019_cfc,cov_ethnicity,8,Other
+murphy_2019_cfc,cov_occupation,1,Employed for wages
+murphy_2019_cfc,cov_occupation,2,Self-employed
+murphy_2019_cfc,cov_occupation,3,Out of work for less than 1 month
+murphy_2019_cfc,cov_occupation,4,Out of work for more than 1 month but less than 1 year
+murphy_2019_cfc,cov_occupation,5,Out of work for more than 1 year
+murphy_2019_cfc,cov_occupation,6,A homemaker
+murphy_2019_cfc,cov_occupation,7,A student
+murphy_2019_cfc,cov_occupation,8,Retired
+murphy_2019_cfc,cov_occupation,9,Unable to work
+murphy_2019_cfc,cov_sex,1,Male
+murphy_2019_cfc,cov_sex,2,Female
+murphy_2019_cfc,cov_student_status,1,Yes
+murphy_2019_cfc,cov_student_status,2,No
+murphy_2019_cfc,cov_student_type,1,A student who is completing a level 5 or 6 qualification
+murphy_2019_cfc,cov_student_type,2,An undergraduate student who has transitioned directly from secondary school
+murphy_2019_cfc,cov_student_type,3,An undergraduate mature aged student
+murphy_2019_cfc,cov_student_type,4,A higher diploma student
+murphy_2019_cfc,cov_student_type,5,A masters student
+murphy_2019_cfc,cov_student_type,6,A doctorate student
 neivasantos_2026_bes,cov_gender,1,Feminino
 neivasantos_2026_bes,cov_gender,2,Masculino
 neivasantos_2026_bes,cov_gender,3,Não binário
