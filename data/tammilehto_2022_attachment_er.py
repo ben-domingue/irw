@@ -23,7 +23,14 @@ Item text: shipped for the two EMA tables only, English only. The study was
     text_source=translated_substitute, translation_source=study_supplied.
     The trait tables ship without item text: the paper quotes one example
     item per scale, and the column order of the AVO/ANX items is not tied to
-    the ECR-R's item numbers anywhere in the deposit.
+    the ECR-R's item numbers anywhere in the deposit. Rechecked 2026-12-12:
+    ECR-R is `block` in the register anyway (Fraley: no commercial use without
+    permission). The IPIP-NEO neuroticism wording is public domain, but no
+    file (codebook osf.io/download/yun2j, the paper, its figshare supplement,
+    the R script) ties NEUR_1..NEUR_9R to items. The paper names the item
+    dropped by error ("Am often down in the dumps"), which leaves 4 forward
+    and 5 reverse-keyed IPIP items, matching NEUR_1-4 and NEUR_5R-9R; the
+    order within each group is unattested, so a mapping would be a guess.
 
 Tables written
 --------------
