@@ -40,6 +40,20 @@ stahl_2016_mfq30,data/stahl_2016_moralized_rationality.py,considered_none_kept,"
 stahl_2021_bfas,data/stahl_2021_epistemic_values.py,considered_none_kept,"ambiguous source column: Ass1,Ass10R,Ass2,Ass3R,Ass4"
 stahl_2021_irs,data/stahl_2021_epistemic_values.py,considered_none_kept,"ambiguous source column: Ass1,Ass10R,Ass2,Ass3R,Ass4"
 stahl_2021_mrs,data/stahl_2021_epistemic_values.py,considered_none_kept,"ambiguous source column: Ass1,Ass10R,Ass2,Ass3R,Ass4"
+alamri_2026_ck,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_intention,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_outcome_expectancy,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_pck,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_pk,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_satisfaction,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_se_disciplinary,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_se_engagement,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_se_motivation,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_self_efficacy_bl,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_tck,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_tk,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_tpck,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
+alamri_2026_tpk,data/alamri_2026_teacher_blended_se.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes
 alcoholhealthwarninglabel_brennan_2022_awareness_harms_followup,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
 alcoholhealthwarninglabel_brennan_2022_emotional_arousal_followup,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
 alcoholhealthwarninglabel_brennan_2022_intentions_postexposure,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran

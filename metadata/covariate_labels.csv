@@ -2610,6 +2610,10 @@ cassidy_2024_rss,cov_survey_access,3,I accessed the link via a social media post
 cassidy_2024_rss,cov_survey_access,4,NU participation pool
 cassidy_2024_rss,cov_survey_access,5,I was sent the link directly
 cassidy_2024_rss,cov_survey_access,6,Other
+castro_2012_school_climate,cov_gender,1,Masculino
+castro_2012_school_climate,cov_gender,2,Femenino
+castro_2012_school_satisfaction,cov_gender,1,Masculino
+castro_2012_school_satisfaction,cov_gender,2,Femenino
 cavojova_2017_cfc,cov_sample,0,teacher
 cavojova_2017_cfc,cov_sample,1,student
 cavojova_2017_cfc,cov_sex,1,man
@@ -2722,6 +2726,40 @@ cetinkaya_2025_italy_travel_motives,cov_visits_to_italy,1,First time
 cetinkaya_2025_italy_travel_motives,cov_visits_to_italy,2,2 or 3
 cetinkaya_2025_italy_travel_motives,cov_visits_to_italy,3,4 or 5
 cetinkaya_2025_italy_travel_motives,cov_visits_to_italy,4,6 or more
+charbaji_2026_srq20,cov_care_arrangement,0,Need care occassionaly
+charbaji_2026_srq20,cov_care_arrangement,1,Need care much of time
+charbaji_2026_srq20,cov_education,0,low
+charbaji_2026_srq20,cov_education,1,intermediate
+charbaji_2026_srq20,cov_education,2,high
+charbaji_2026_srq20,cov_employed,0,Not Working
+charbaji_2026_srq20,cov_employed,1,Working
+charbaji_2026_srq20,cov_gender,0,Female
+charbaji_2026_srq20,cov_gender,1,Male
+charbaji_2026_srq20,cov_lives_with_older_adult,0,No
+charbaji_2026_srq20,cov_lives_with_older_adult,1,Yes
+charbaji_2026_srq20,cov_main_carer,0,organizational
+charbaji_2026_srq20,cov_main_carer,1,Main Hands on
+charbaji_2026_srq20,cov_married,0,Not married
+charbaji_2026_srq20,cov_married,1,Married
+charbaji_2026_srq20,cov_relationship,0,not immediate family
+charbaji_2026_srq20,cov_relationship,1,immediate family(spouse/children)
+charbaji_2026_zbi,cov_care_arrangement,0,Need care occassionaly
+charbaji_2026_zbi,cov_care_arrangement,1,Need care much of time
+charbaji_2026_zbi,cov_education,0,low
+charbaji_2026_zbi,cov_education,1,intermediate
+charbaji_2026_zbi,cov_education,2,high
+charbaji_2026_zbi,cov_employed,0,Not Working
+charbaji_2026_zbi,cov_employed,1,Working
+charbaji_2026_zbi,cov_gender,0,Female
+charbaji_2026_zbi,cov_gender,1,Male
+charbaji_2026_zbi,cov_lives_with_older_adult,0,No
+charbaji_2026_zbi,cov_lives_with_older_adult,1,Yes
+charbaji_2026_zbi,cov_main_carer,0,organizational
+charbaji_2026_zbi,cov_main_carer,1,Main Hands on
+charbaji_2026_zbi,cov_married,0,Not married
+charbaji_2026_zbi,cov_married,1,Married
+charbaji_2026_zbi,cov_relationship,0,not immediate family
+charbaji_2026_zbi,cov_relationship,1,immediate family(spouse/children)
 chatzoudes_2021_emotional_exhaustion,cov_age,1,18-25
 chatzoudes_2021_emotional_exhaustion,cov_age,2,25-35
 chatzoudes_2021_emotional_exhaustion,cov_age,3,35-45
@@ -10442,6 +10480,14 @@ li_2022_social_influence,cov_income_band,2,2501-5000Ôª2501RMB- 5000RMB
 li_2022_social_influence,cov_income_band,3,5001-7500Ôª5001RMB- 7500RMB
 li_2022_social_influence,cov_income_band,4,7501-10000Ôª7501RMB- 10000RMB
 li_2022_social_influence,cov_income_band,5,¸ßÓÚ10000ÔªMore than 10000 RMB
+li_2024_chatgpt_autonomous_motivation,cov_group,1,Control
+li_2024_chatgpt_autonomous_motivation,cov_group,2,Experimental (ChatGPT-integrated instruction)
+li_2024_chatgpt_engagement,cov_group,1,Control
+li_2024_chatgpt_engagement,cov_group,2,Experimental (ChatGPT-integrated instruction)
+li_2024_chatgpt_research_skills,cov_group,1,Control
+li_2024_chatgpt_research_skills,cov_group,2,Experimental (ChatGPT-integrated instruction)
+li_2024_chatgpt_self_directed_learning,cov_group,1,Control
+li_2024_chatgpt_self_directed_learning,cov_group,2,Experimental (ChatGPT-integrated instruction)
 li_2024_csc,cov_age,1,below 18
 li_2024_csc,cov_age,2,18-20
 li_2024_csc,cov_age,3,21-23
@@ -10571,6 +10617,26 @@ li_2025_socmedia_usefulness,cov_source_region,2,乡镇
 li_2025_socmedia_usefulness,cov_source_region,3,农村
 li_2025_socmedia_usefulness,cov_subject,1,体育类
 li_2025_socmedia_usefulness,cov_subject,2,非体育类
+li_2026_bullying_bystander,cov_family_economy,1,差
+li_2026_bullying_bystander,cov_family_economy,2,中等
+li_2026_bullying_bystander,cov_family_economy,3,好
+li_2026_bullying_bystander,cov_only_child,1,是
+li_2026_bullying_bystander,cov_only_child,2,否
+li_2026_bullying_perpetration,cov_family_economy,1,差
+li_2026_bullying_perpetration,cov_family_economy,2,中等
+li_2026_bullying_perpetration,cov_family_economy,3,好
+li_2026_bullying_perpetration,cov_only_child,1,是
+li_2026_bullying_perpetration,cov_only_child,2,否
+li_2026_bullying_school_climate,cov_family_economy,1,差
+li_2026_bullying_school_climate,cov_family_economy,2,中等
+li_2026_bullying_school_climate,cov_family_economy,3,好
+li_2026_bullying_school_climate,cov_only_child,1,是
+li_2026_bullying_school_climate,cov_only_child,2,否
+li_2026_bullying_victimization,cov_family_economy,1,差
+li_2026_bullying_victimization,cov_family_economy,2,中等
+li_2026_bullying_victimization,cov_family_economy,3,好
+li_2026_bullying_victimization,cov_only_child,1,是
+li_2026_bullying_victimization,cov_only_child,2,否
 li_2026_coach_leadership,cov_sex,1,男
 li_2026_coach_leadership,cov_sex,2,女
 li_2026_sport_commitment,cov_sex,1,男
@@ -12291,6 +12357,36 @@ pajnkihar_2017_cnpi,cov_location,2,UCC2
 pajnkihar_2017_cnpi,cov_location,4,H1
 pajnkihar_2017_cnpi,cov_location,7,H2
 pajnkihar_2017_cnpi,cov_location,10,UCC1b
+parma_2024_c19isws_academic_stress,cov_father_education,1,less than secondary
+parma_2024_c19isws_academic_stress,cov_father_education,2,secondary
+parma_2024_c19isws_academic_stress,cov_father_education,3,higher education
+parma_2024_c19isws_academic_stress,cov_father_education,4,do not know
+parma_2024_c19isws_academic_stress,cov_finished,0,Non completo
+parma_2024_c19isws_academic_stress,cov_finished,1,Finito
+parma_2024_c19isws_academic_stress,cov_gender,1,Male
+parma_2024_c19isws_academic_stress,cov_gender,2,Female
+parma_2024_c19isws_academic_stress,cov_gender,3,X
+parma_2024_c19isws_academic_stress,cov_mother_education,1,less than secondary
+parma_2024_c19isws_academic_stress,cov_mother_education,2,secondary
+parma_2024_c19isws_academic_stress,cov_mother_education,3,higher education
+parma_2024_c19isws_academic_stress,cov_mother_education,4,do not know
+parma_2024_c19isws_academic_stress,cov_survey_language,1,IT
+parma_2024_c19isws_academic_stress,cov_survey_language,2,EN-GB
+parma_2024_c19isws_cesd8,cov_father_education,1,less than secondary
+parma_2024_c19isws_cesd8,cov_father_education,2,secondary
+parma_2024_c19isws_cesd8,cov_father_education,3,higher education
+parma_2024_c19isws_cesd8,cov_father_education,4,do not know
+parma_2024_c19isws_cesd8,cov_finished,0,Non completo
+parma_2024_c19isws_cesd8,cov_finished,1,Finito
+parma_2024_c19isws_cesd8,cov_gender,1,Male
+parma_2024_c19isws_cesd8,cov_gender,2,Female
+parma_2024_c19isws_cesd8,cov_gender,3,X
+parma_2024_c19isws_cesd8,cov_mother_education,1,less than secondary
+parma_2024_c19isws_cesd8,cov_mother_education,2,secondary
+parma_2024_c19isws_cesd8,cov_mother_education,3,higher education
+parma_2024_c19isws_cesd8,cov_mother_education,4,do not know
+parma_2024_c19isws_cesd8,cov_survey_language,1,IT
+parma_2024_c19isws_cesd8,cov_survey_language,2,EN-GB
 peng_2024_grit,cov_gender,1,男
 peng_2024_grit,cov_gender,2,女
 peng_2024_language_boredom,cov_gender,1,男
@@ -13690,6 +13786,36 @@ rowe_2016_symptoms,cov_group,3,Healthy controls strain
 rowe_2016_symptoms,cov_group,4,Healthy controls sham
 rowe_2016_symptoms,cov_sex,1,male
 rowe_2016_symptoms,cov_sex,2,female
+sabbe_2024_dkq,cov_diploma,1,Paramedic Caregiver
+sabbe_2024_dkq,cov_diploma,2,Certified Nurse Assistant (CNA)
+sabbe_2024_dkq,cov_diploma,3,Level 5 nurse
+sabbe_2024_dkq,cov_diploma,4,Level 6 nurse (bachelor)
+sabbe_2024_dkq,cov_diploma,5,Level 6 nurse (bachelor) with extra formation
+sabbe_2024_dkq,cov_diploma,6,Level 7 nurse (master)
+sabbe_2024_dkq,cov_diploma_country,1,Belgium
+sabbe_2024_dkq,cov_diploma_country,2,The Neatherlands
+sabbe_2024_dkq,cov_diploma_country,3,Other
+sabbe_2024_dkq,cov_gender,1,Male
+sabbe_2024_dkq,cov_gender,2,Female
+sabbe_2024_dkq,cov_in_training,1,Yes
+sabbe_2024_dkq,cov_in_training,2,No
+sabbe_2024_dkq,cov_prior_delirium_training,1,Yes
+sabbe_2024_dkq,cov_prior_delirium_training,2,No
+sabbe_2024_scdi,cov_diploma,1,Paramedic Caregiver
+sabbe_2024_scdi,cov_diploma,2,Certified Nurse Assistant (CNA)
+sabbe_2024_scdi,cov_diploma,3,Level 5 nurse
+sabbe_2024_scdi,cov_diploma,4,Level 6 nurse (bachelor)
+sabbe_2024_scdi,cov_diploma,5,Level 6 nurse (bachelor) with extra formation
+sabbe_2024_scdi,cov_diploma,6,Level 7 nurse (master)
+sabbe_2024_scdi,cov_diploma_country,1,Belgium
+sabbe_2024_scdi,cov_diploma_country,2,The Neatherlands
+sabbe_2024_scdi,cov_diploma_country,3,Other
+sabbe_2024_scdi,cov_gender,1,Male
+sabbe_2024_scdi,cov_gender,2,Female
+sabbe_2024_scdi,cov_in_training,1,Yes
+sabbe_2024_scdi,cov_in_training,2,No
+sabbe_2024_scdi,cov_prior_delirium_training,1,Yes
+sabbe_2024_scdi,cov_prior_delirium_training,2,No
 sadish_2021_covid_beliefs,cov_location,1,In Bangalore hostel
 sadish_2021_covid_beliefs,cov_location,2,With family (NOT in Odisha)
 sadish_2021_covid_beliefs,cov_location,3,With family (in Odisha)
@@ -13704,6 +13830,22 @@ sadish_2021_covid_beliefs,cov_smartphone,1,Yes
 sadish_2021_covid_beliefs,cov_treatment,1,Voice Call
 sadish_2021_covid_beliefs,cov_treatment,2,Phone Call
 sadish_2021_covid_beliefs,cov_treatment,3,Text Message
+safdar_2024_cpc,cov_education,1,Bachelors
+safdar_2024_cpc,cov_education,2,Masters
+safdar_2024_cpc,cov_gender,1,Male
+safdar_2024_cpc,cov_gender,2,Female
+safdar_2024_folp,cov_education,1,Bachelors
+safdar_2024_folp,cov_education,2,Masters
+safdar_2024_folp,cov_gender,1,Male
+safdar_2024_folp,cov_gender,2,Female
+safdar_2024_knowledge_hiding,cov_education,1,Bachelors
+safdar_2024_knowledge_hiding,cov_education,2,Masters
+safdar_2024_knowledge_hiding,cov_gender,1,Male
+safdar_2024_knowledge_hiding,cov_gender,2,Female
+safdar_2024_pop,cov_education,1,Bachelors
+safdar_2024_pop,cov_education,2,Masters
+safdar_2024_pop,cov_gender,1,Male
+safdar_2024_pop,cov_gender,2,Female
 salomon_2014_ethnic_essentialism,cov_exclude,0,Include
 salomon_2014_ethnic_essentialism,cov_exclude,1,More than 1 Catch item wrong
 salomon_2014_ethnic_essentialism,cov_exclude,2,Non-US Ip Address
@@ -13890,6 +14032,14 @@ shen_2025_sabas,cov_school_type,1,public
 shen_2025_sabas,cov_school_type,2,private
 shen_2025_sabas,cov_teaching_experience,1,<=5
 shen_2025_sabas,cov_teaching_experience,2,>5
+shnu_2024_el,cov_sex,1,男
+shnu_2024_el,cov_sex,2,女
+shnu_2024_knowledge_hiding,cov_sex,1,男
+shnu_2024_knowledge_hiding,cov_sex,2,女
+shnu_2024_obse,cov_sex,1,男
+shnu_2024_obse,cov_sex,2,女
+shnu_2024_organizational_care,cov_sex,1,男
+shnu_2024_organizational_care,cov_sex,2,女
 sinche_2017_skill_development,cov_gender,1,Male
 sinche_2017_skill_development,cov_gender,2,Female
 sinche_2017_skill_development,cov_gender,3,Transgender
@@ -14684,6 +14834,204 @@ tabordabarata_2024_hls_eu_q47,cov_residence,1,Urbano
 tabordabarata_2024_hls_eu_q47,cov_residence,2,Vila
 tabordabarata_2024_hls_eu_q47,cov_residence,3,Aldeia
 tabordabarata_2024_hls_eu_q47,cov_residence,4,Quinta
+tandoh_2022_c,cov_annual_revenue,1,"250,000,000 or below"
+tandoh_2022_c,cov_annual_revenue,2,"Greater than 250,000,000 but below 500,000,000"
+tandoh_2022_c,cov_annual_revenue,3,"Greater than 500,000,000 but below 1,000,000,000"
+tandoh_2022_c,cov_annual_revenue,4,"Greater than 1,000,000,000 but below 2,500,000,000"
+tandoh_2022_c,cov_annual_revenue,5,"2,500,000,000 or greater"
+tandoh_2022_c,cov_education,1,High school or equivalent
+tandoh_2022_c,cov_education,2,Bachelor’s degree
+tandoh_2022_c,cov_education,3,Master’s degree or higher
+tandoh_2022_c,cov_gender,1,Male
+tandoh_2022_c,cov_gender,2,Female
+tandoh_2022_c,cov_industry,1,"Energy, Oil and Gas and Mining"
+tandoh_2022_c,cov_industry,2,"Finance, Banking, Insurance"
+tandoh_2022_c,cov_industry,3,"Government, Education, Non-profit"
+tandoh_2022_c,cov_industry,4,"Lumber, Furniture, Paper and Packaging"
+tandoh_2022_c,cov_industry,5,Manufacturing
+tandoh_2022_c,cov_industry,6,Other
+tandoh_2022_c,cov_work_area,1,Risk Management
+tandoh_2022_c,cov_work_area,2,General Management
+tandoh_2022_c,cov_work_area,3,Finance
+tandoh_2022_c,cov_work_area,4,Insurance
+tandoh_2022_c,cov_work_area,5,Accounting
+tandoh_2022_c,cov_work_area,7,Other:
+tandoh_2022_cd,cov_annual_revenue,1,"250,000,000 or below"
+tandoh_2022_cd,cov_annual_revenue,2,"Greater than 250,000,000 but below 500,000,000"
+tandoh_2022_cd,cov_annual_revenue,3,"Greater than 500,000,000 but below 1,000,000,000"
+tandoh_2022_cd,cov_annual_revenue,4,"Greater than 1,000,000,000 but below 2,500,000,000"
+tandoh_2022_cd,cov_annual_revenue,5,"2,500,000,000 or greater"
+tandoh_2022_cd,cov_education,1,High school or equivalent
+tandoh_2022_cd,cov_education,2,Bachelor’s degree
+tandoh_2022_cd,cov_education,3,Master’s degree or higher
+tandoh_2022_cd,cov_gender,1,Male
+tandoh_2022_cd,cov_gender,2,Female
+tandoh_2022_cd,cov_industry,1,"Energy, Oil and Gas and Mining"
+tandoh_2022_cd,cov_industry,2,"Finance, Banking, Insurance"
+tandoh_2022_cd,cov_industry,3,"Government, Education, Non-profit"
+tandoh_2022_cd,cov_industry,4,"Lumber, Furniture, Paper and Packaging"
+tandoh_2022_cd,cov_industry,5,Manufacturing
+tandoh_2022_cd,cov_industry,6,Other
+tandoh_2022_cd,cov_work_area,1,Risk Management
+tandoh_2022_cd,cov_work_area,2,General Management
+tandoh_2022_cd,cov_work_area,3,Finance
+tandoh_2022_cd,cov_work_area,4,Insurance
+tandoh_2022_cd,cov_work_area,5,Accounting
+tandoh_2022_cd,cov_work_area,7,Other:
+tandoh_2022_economic_csr,cov_annual_revenue,1,"250,000,000 or below"
+tandoh_2022_economic_csr,cov_annual_revenue,2,"Greater than 250,000,000 but below 500,000,000"
+tandoh_2022_economic_csr,cov_annual_revenue,3,"Greater than 500,000,000 but below 1,000,000,000"
+tandoh_2022_economic_csr,cov_annual_revenue,4,"Greater than 1,000,000,000 but below 2,500,000,000"
+tandoh_2022_economic_csr,cov_annual_revenue,5,"2,500,000,000 or greater"
+tandoh_2022_economic_csr,cov_education,1,High school or equivalent
+tandoh_2022_economic_csr,cov_education,2,Bachelor’s degree
+tandoh_2022_economic_csr,cov_education,3,Master’s degree or higher
+tandoh_2022_economic_csr,cov_gender,1,Male
+tandoh_2022_economic_csr,cov_gender,2,Female
+tandoh_2022_economic_csr,cov_industry,1,"Energy, Oil and Gas and Mining"
+tandoh_2022_economic_csr,cov_industry,2,"Finance, Banking, Insurance"
+tandoh_2022_economic_csr,cov_industry,3,"Government, Education, Non-profit"
+tandoh_2022_economic_csr,cov_industry,4,"Lumber, Furniture, Paper and Packaging"
+tandoh_2022_economic_csr,cov_industry,5,Manufacturing
+tandoh_2022_economic_csr,cov_industry,6,Other
+tandoh_2022_economic_csr,cov_work_area,1,Risk Management
+tandoh_2022_economic_csr,cov_work_area,2,General Management
+tandoh_2022_economic_csr,cov_work_area,3,Finance
+tandoh_2022_economic_csr,cov_work_area,4,Insurance
+tandoh_2022_economic_csr,cov_work_area,5,Accounting
+tandoh_2022_economic_csr,cov_work_area,7,Other:
+tandoh_2022_environmental_csr,cov_annual_revenue,1,"250,000,000 or below"
+tandoh_2022_environmental_csr,cov_annual_revenue,2,"Greater than 250,000,000 but below 500,000,000"
+tandoh_2022_environmental_csr,cov_annual_revenue,3,"Greater than 500,000,000 but below 1,000,000,000"
+tandoh_2022_environmental_csr,cov_annual_revenue,4,"Greater than 1,000,000,000 but below 2,500,000,000"
+tandoh_2022_environmental_csr,cov_annual_revenue,5,"2,500,000,000 or greater"
+tandoh_2022_environmental_csr,cov_education,1,High school or equivalent
+tandoh_2022_environmental_csr,cov_education,2,Bachelor’s degree
+tandoh_2022_environmental_csr,cov_education,3,Master’s degree or higher
+tandoh_2022_environmental_csr,cov_gender,1,Male
+tandoh_2022_environmental_csr,cov_gender,2,Female
+tandoh_2022_environmental_csr,cov_industry,1,"Energy, Oil and Gas and Mining"
+tandoh_2022_environmental_csr,cov_industry,2,"Finance, Banking, Insurance"
+tandoh_2022_environmental_csr,cov_industry,3,"Government, Education, Non-profit"
+tandoh_2022_environmental_csr,cov_industry,4,"Lumber, Furniture, Paper and Packaging"
+tandoh_2022_environmental_csr,cov_industry,5,Manufacturing
+tandoh_2022_environmental_csr,cov_industry,6,Other
+tandoh_2022_environmental_csr,cov_work_area,1,Risk Management
+tandoh_2022_environmental_csr,cov_work_area,2,General Management
+tandoh_2022_environmental_csr,cov_work_area,3,Finance
+tandoh_2022_environmental_csr,cov_work_area,4,Insurance
+tandoh_2022_environmental_csr,cov_work_area,5,Accounting
+tandoh_2022_environmental_csr,cov_work_area,7,Other:
+tandoh_2022_on,cov_annual_revenue,1,"250,000,000 or below"
+tandoh_2022_on,cov_annual_revenue,2,"Greater than 250,000,000 but below 500,000,000"
+tandoh_2022_on,cov_annual_revenue,3,"Greater than 500,000,000 but below 1,000,000,000"
+tandoh_2022_on,cov_annual_revenue,4,"Greater than 1,000,000,000 but below 2,500,000,000"
+tandoh_2022_on,cov_annual_revenue,5,"2,500,000,000 or greater"
+tandoh_2022_on,cov_education,1,High school or equivalent
+tandoh_2022_on,cov_education,2,Bachelor’s degree
+tandoh_2022_on,cov_education,3,Master’s degree or higher
+tandoh_2022_on,cov_gender,1,Male
+tandoh_2022_on,cov_gender,2,Female
+tandoh_2022_on,cov_industry,1,"Energy, Oil and Gas and Mining"
+tandoh_2022_on,cov_industry,2,"Finance, Banking, Insurance"
+tandoh_2022_on,cov_industry,3,"Government, Education, Non-profit"
+tandoh_2022_on,cov_industry,4,"Lumber, Furniture, Paper and Packaging"
+tandoh_2022_on,cov_industry,5,Manufacturing
+tandoh_2022_on,cov_industry,6,Other
+tandoh_2022_on,cov_work_area,1,Risk Management
+tandoh_2022_on,cov_work_area,2,General Management
+tandoh_2022_on,cov_work_area,3,Finance
+tandoh_2022_on,cov_work_area,4,Insurance
+tandoh_2022_on,cov_work_area,5,Accounting
+tandoh_2022_on,cov_work_area,7,Other:
+tandoh_2022_social_csr,cov_annual_revenue,1,"250,000,000 or below"
+tandoh_2022_social_csr,cov_annual_revenue,2,"Greater than 250,000,000 but below 500,000,000"
+tandoh_2022_social_csr,cov_annual_revenue,3,"Greater than 500,000,000 but below 1,000,000,000"
+tandoh_2022_social_csr,cov_annual_revenue,4,"Greater than 1,000,000,000 but below 2,500,000,000"
+tandoh_2022_social_csr,cov_annual_revenue,5,"2,500,000,000 or greater"
+tandoh_2022_social_csr,cov_education,1,High school or equivalent
+tandoh_2022_social_csr,cov_education,2,Bachelor’s degree
+tandoh_2022_social_csr,cov_education,3,Master’s degree or higher
+tandoh_2022_social_csr,cov_gender,1,Male
+tandoh_2022_social_csr,cov_gender,2,Female
+tandoh_2022_social_csr,cov_industry,1,"Energy, Oil and Gas and Mining"
+tandoh_2022_social_csr,cov_industry,2,"Finance, Banking, Insurance"
+tandoh_2022_social_csr,cov_industry,3,"Government, Education, Non-profit"
+tandoh_2022_social_csr,cov_industry,4,"Lumber, Furniture, Paper and Packaging"
+tandoh_2022_social_csr,cov_industry,5,Manufacturing
+tandoh_2022_social_csr,cov_industry,6,Other
+tandoh_2022_social_csr,cov_work_area,1,Risk Management
+tandoh_2022_social_csr,cov_work_area,2,General Management
+tandoh_2022_social_csr,cov_work_area,3,Finance
+tandoh_2022_social_csr,cov_work_area,4,Insurance
+tandoh_2022_social_csr,cov_work_area,5,Accounting
+tandoh_2022_social_csr,cov_work_area,7,Other:
+tandoh_2022_sustainability,cov_annual_revenue,1,"250,000,000 or below"
+tandoh_2022_sustainability,cov_annual_revenue,2,"Greater than 250,000,000 but below 500,000,000"
+tandoh_2022_sustainability,cov_annual_revenue,3,"Greater than 500,000,000 but below 1,000,000,000"
+tandoh_2022_sustainability,cov_annual_revenue,4,"Greater than 1,000,000,000 but below 2,500,000,000"
+tandoh_2022_sustainability,cov_annual_revenue,5,"2,500,000,000 or greater"
+tandoh_2022_sustainability,cov_education,1,High school or equivalent
+tandoh_2022_sustainability,cov_education,2,Bachelor’s degree
+tandoh_2022_sustainability,cov_education,3,Master’s degree or higher
+tandoh_2022_sustainability,cov_gender,1,Male
+tandoh_2022_sustainability,cov_gender,2,Female
+tandoh_2022_sustainability,cov_industry,1,"Energy, Oil and Gas and Mining"
+tandoh_2022_sustainability,cov_industry,2,"Finance, Banking, Insurance"
+tandoh_2022_sustainability,cov_industry,3,"Government, Education, Non-profit"
+tandoh_2022_sustainability,cov_industry,4,"Lumber, Furniture, Paper and Packaging"
+tandoh_2022_sustainability,cov_industry,5,Manufacturing
+tandoh_2022_sustainability,cov_industry,6,Other
+tandoh_2022_sustainability,cov_work_area,1,Risk Management
+tandoh_2022_sustainability,cov_work_area,2,General Management
+tandoh_2022_sustainability,cov_work_area,3,Finance
+tandoh_2022_sustainability,cov_work_area,4,Insurance
+tandoh_2022_sustainability,cov_work_area,5,Accounting
+tandoh_2022_sustainability,cov_work_area,7,Other:
+tandoh_2022_sz,cov_annual_revenue,1,"250,000,000 or below"
+tandoh_2022_sz,cov_annual_revenue,2,"Greater than 250,000,000 but below 500,000,000"
+tandoh_2022_sz,cov_annual_revenue,3,"Greater than 500,000,000 but below 1,000,000,000"
+tandoh_2022_sz,cov_annual_revenue,4,"Greater than 1,000,000,000 but below 2,500,000,000"
+tandoh_2022_sz,cov_annual_revenue,5,"2,500,000,000 or greater"
+tandoh_2022_sz,cov_education,1,High school or equivalent
+tandoh_2022_sz,cov_education,2,Bachelor’s degree
+tandoh_2022_sz,cov_education,3,Master’s degree or higher
+tandoh_2022_sz,cov_gender,1,Male
+tandoh_2022_sz,cov_gender,2,Female
+tandoh_2022_sz,cov_industry,1,"Energy, Oil and Gas and Mining"
+tandoh_2022_sz,cov_industry,2,"Finance, Banking, Insurance"
+tandoh_2022_sz,cov_industry,3,"Government, Education, Non-profit"
+tandoh_2022_sz,cov_industry,4,"Lumber, Furniture, Paper and Packaging"
+tandoh_2022_sz,cov_industry,5,Manufacturing
+tandoh_2022_sz,cov_industry,6,Other
+tandoh_2022_sz,cov_work_area,1,Risk Management
+tandoh_2022_sz,cov_work_area,2,General Management
+tandoh_2022_sz,cov_work_area,3,Finance
+tandoh_2022_sz,cov_work_area,4,Insurance
+tandoh_2022_sz,cov_work_area,5,Accounting
+tandoh_2022_sz,cov_work_area,7,Other:
+tandoh_2022_top_mgmt_commitment,cov_annual_revenue,1,"250,000,000 or below"
+tandoh_2022_top_mgmt_commitment,cov_annual_revenue,2,"Greater than 250,000,000 but below 500,000,000"
+tandoh_2022_top_mgmt_commitment,cov_annual_revenue,3,"Greater than 500,000,000 but below 1,000,000,000"
+tandoh_2022_top_mgmt_commitment,cov_annual_revenue,4,"Greater than 1,000,000,000 but below 2,500,000,000"
+tandoh_2022_top_mgmt_commitment,cov_annual_revenue,5,"2,500,000,000 or greater"
+tandoh_2022_top_mgmt_commitment,cov_education,1,High school or equivalent
+tandoh_2022_top_mgmt_commitment,cov_education,2,Bachelor’s degree
+tandoh_2022_top_mgmt_commitment,cov_education,3,Master’s degree or higher
+tandoh_2022_top_mgmt_commitment,cov_gender,1,Male
+tandoh_2022_top_mgmt_commitment,cov_gender,2,Female
+tandoh_2022_top_mgmt_commitment,cov_industry,1,"Energy, Oil and Gas and Mining"
+tandoh_2022_top_mgmt_commitment,cov_industry,2,"Finance, Banking, Insurance"
+tandoh_2022_top_mgmt_commitment,cov_industry,3,"Government, Education, Non-profit"
+tandoh_2022_top_mgmt_commitment,cov_industry,4,"Lumber, Furniture, Paper and Packaging"
+tandoh_2022_top_mgmt_commitment,cov_industry,5,Manufacturing
+tandoh_2022_top_mgmt_commitment,cov_industry,6,Other
+tandoh_2022_top_mgmt_commitment,cov_work_area,1,Risk Management
+tandoh_2022_top_mgmt_commitment,cov_work_area,2,General Management
+tandoh_2022_top_mgmt_commitment,cov_work_area,3,Finance
+tandoh_2022_top_mgmt_commitment,cov_work_area,4,Insurance
+tandoh_2022_top_mgmt_commitment,cov_work_area,5,Accounting
+tandoh_2022_top_mgmt_commitment,cov_work_area,7,Other:
 tao_2026_mpai,cov_ethnicity,1,汉族
 tao_2026_mpai,cov_ethnicity,2,少数民族
 tao_2026_mpai,cov_gender,1,男
@@ -16173,6 +16521,36 @@ tsai_2026_reliability,cov_years_resident,2,1-5 years
 tsai_2026_reliability,cov_years_resident,3,6-10 years
 tsai_2026_reliability,cov_years_resident,4,11-20 years
 tsai_2026_reliability,cov_years_resident,5,21 years or more
+tsai_2026_ret_education_climate,cov_grade,1,一年级
+tsai_2026_ret_education_climate,cov_grade,2,二年级
+tsai_2026_ret_education_climate,cov_grade,3,三年级
+tsai_2026_ret_ese_management,cov_grade,1,一年级
+tsai_2026_ret_ese_management,cov_grade,2,二年级
+tsai_2026_ret_ese_management,cov_grade,3,三年级
+tsai_2026_ret_ese_opportunity,cov_grade,1,一年级
+tsai_2026_ret_ese_opportunity,cov_grade,2,二年级
+tsai_2026_ret_ese_opportunity,cov_grade,3,三年级
+tsai_2026_ret_ese_relationship,cov_grade,1,一年级
+tsai_2026_ret_ese_relationship,cov_grade,2,二年级
+tsai_2026_ret_ese_relationship,cov_grade,3,三年级
+tsai_2026_ret_ese_risk,cov_grade,1,一年级
+tsai_2026_ret_ese_risk,cov_grade,2,二年级
+tsai_2026_ret_ese_risk,cov_grade,3,三年级
+tsai_2026_ret_place_dependence,cov_grade,1,一年级
+tsai_2026_ret_place_dependence,cov_grade,2,二年级
+tsai_2026_ret_place_dependence,cov_grade,3,三年级
+tsai_2026_ret_place_identity,cov_grade,1,一年级
+tsai_2026_ret_place_identity,cov_grade,2,二年级
+tsai_2026_ret_place_identity,cov_grade,3,三年级
+tsai_2026_ret_practical_education,cov_grade,1,一年级
+tsai_2026_ret_practical_education,cov_grade,2,二年级
+tsai_2026_ret_practical_education,cov_grade,3,三年级
+tsai_2026_ret_returnee_intention,cov_grade,1,一年级
+tsai_2026_ret_returnee_intention,cov_grade,2,二年级
+tsai_2026_ret_returnee_intention,cov_grade,3,三年级
+tsai_2026_ret_theoretical_education,cov_grade,1,一年级
+tsai_2026_ret_theoretical_education,cov_grade,2,二年级
+tsai_2026_ret_theoretical_education,cov_grade,3,三年级
 tsai_2026_suitability,cov_age_group,1,18-24 years
 tsai_2026_suitability,cov_age_group,2,25-34 years
 tsai_2026_suitability,cov_age_group,3,35-44 years old

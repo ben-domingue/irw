@@ -1,4 +1,5 @@
 script	recorded_exit	in_harvest_status	why_empty	last_output_line
+alamri_2026_teacher_blended_se	0	yes	the .sav carries no value labels and the deposit has no codebook; all eight covariates ship unlabelled codes	total responses 24900
 alcoholhealthwarninglabel_brennan_2022	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/Alcohol Health Warning Study_Data file.dta does not exist!
 anon_2026_soddq	0	yes	the .sav labels only filter_$; cov_age, the one covariate shipped, is continuous and carries no value labels	total responses 84509
 antunez_2015_circadian_optimism		no	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/runs/hr5/raw/zenodo_18681901__Dataset.sav does not exist!
