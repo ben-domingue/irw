@@ -214,6 +214,286 @@ aguirre_camacho_2021_shai,cov_study_or_work,2,FulltimeStudent+PartTimeJob
 aguirre_camacho_2021_shai,cov_study_or_work,3,PartTimeStudent
 aguirre_camacho_2021_shai,cov_study_or_work,4,PartimeStudent+PartTimeJob
 aguirre_camacho_2021_shai,cov_study_or_work,5,FulltimeStudentJob
+alamri_2026_ck,cov_age_band,1,20-30 years
+alamri_2026_ck,cov_age_band,2,31-40 years
+alamri_2026_ck,cov_age_band,3,41-50 years
+alamri_2026_ck,cov_age_band,4,51-60 years
+alamri_2026_ck,cov_bl_effectiveness,1,Yes
+alamri_2026_ck,cov_bl_effectiveness,2,No
+alamri_2026_ck,cov_bl_training,1,Yes
+alamri_2026_ck,cov_bl_training,2,No
+alamri_2026_ck,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_ck,cov_experience_band,2,11-20 years
+alamri_2026_ck,cov_experience_band,3,21-30 years
+alamri_2026_ck,cov_experience_band,4,31-40 years
+alamri_2026_ck,cov_sex,1,Male
+alamri_2026_ck,cov_sex,2,Female
+alamri_2026_ck,cov_teaching_bl,1,Yes
+alamri_2026_ck,cov_teaching_bl,2,No
+alamri_2026_ck,cov_teaching_stage,1,Kindergarten
+alamri_2026_ck,cov_teaching_stage,2,Elementary
+alamri_2026_ck,cov_teaching_stage,3,Intermediate
+alamri_2026_ck,cov_teaching_stage,4,Secondary
+alamri_2026_intention,cov_age_band,1,20-30 years
+alamri_2026_intention,cov_age_band,2,31-40 years
+alamri_2026_intention,cov_age_band,3,41-50 years
+alamri_2026_intention,cov_age_band,4,51-60 years
+alamri_2026_intention,cov_bl_effectiveness,1,Yes
+alamri_2026_intention,cov_bl_effectiveness,2,No
+alamri_2026_intention,cov_bl_training,1,Yes
+alamri_2026_intention,cov_bl_training,2,No
+alamri_2026_intention,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_intention,cov_experience_band,2,11-20 years
+alamri_2026_intention,cov_experience_band,3,21-30 years
+alamri_2026_intention,cov_experience_band,4,31-40 years
+alamri_2026_intention,cov_sex,1,Male
+alamri_2026_intention,cov_sex,2,Female
+alamri_2026_intention,cov_teaching_bl,1,Yes
+alamri_2026_intention,cov_teaching_bl,2,No
+alamri_2026_intention,cov_teaching_stage,1,Kindergarten
+alamri_2026_intention,cov_teaching_stage,2,Elementary
+alamri_2026_intention,cov_teaching_stage,3,Intermediate
+alamri_2026_intention,cov_teaching_stage,4,Secondary
+alamri_2026_outcome_expectancy,cov_age_band,1,20-30 years
+alamri_2026_outcome_expectancy,cov_age_band,2,31-40 years
+alamri_2026_outcome_expectancy,cov_age_band,3,41-50 years
+alamri_2026_outcome_expectancy,cov_age_band,4,51-60 years
+alamri_2026_outcome_expectancy,cov_bl_effectiveness,1,Yes
+alamri_2026_outcome_expectancy,cov_bl_effectiveness,2,No
+alamri_2026_outcome_expectancy,cov_bl_training,1,Yes
+alamri_2026_outcome_expectancy,cov_bl_training,2,No
+alamri_2026_outcome_expectancy,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_outcome_expectancy,cov_experience_band,2,11-20 years
+alamri_2026_outcome_expectancy,cov_experience_band,3,21-30 years
+alamri_2026_outcome_expectancy,cov_experience_band,4,31-40 years
+alamri_2026_outcome_expectancy,cov_sex,1,Male
+alamri_2026_outcome_expectancy,cov_sex,2,Female
+alamri_2026_outcome_expectancy,cov_teaching_bl,1,Yes
+alamri_2026_outcome_expectancy,cov_teaching_bl,2,No
+alamri_2026_outcome_expectancy,cov_teaching_stage,1,Kindergarten
+alamri_2026_outcome_expectancy,cov_teaching_stage,2,Elementary
+alamri_2026_outcome_expectancy,cov_teaching_stage,3,Intermediate
+alamri_2026_outcome_expectancy,cov_teaching_stage,4,Secondary
+alamri_2026_pck,cov_age_band,1,20-30 years
+alamri_2026_pck,cov_age_band,2,31-40 years
+alamri_2026_pck,cov_age_band,3,41-50 years
+alamri_2026_pck,cov_age_band,4,51-60 years
+alamri_2026_pck,cov_bl_effectiveness,1,Yes
+alamri_2026_pck,cov_bl_effectiveness,2,No
+alamri_2026_pck,cov_bl_training,1,Yes
+alamri_2026_pck,cov_bl_training,2,No
+alamri_2026_pck,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_pck,cov_experience_band,2,11-20 years
+alamri_2026_pck,cov_experience_band,3,21-30 years
+alamri_2026_pck,cov_experience_band,4,31-40 years
+alamri_2026_pck,cov_sex,1,Male
+alamri_2026_pck,cov_sex,2,Female
+alamri_2026_pck,cov_teaching_bl,1,Yes
+alamri_2026_pck,cov_teaching_bl,2,No
+alamri_2026_pck,cov_teaching_stage,1,Kindergarten
+alamri_2026_pck,cov_teaching_stage,2,Elementary
+alamri_2026_pck,cov_teaching_stage,3,Intermediate
+alamri_2026_pck,cov_teaching_stage,4,Secondary
+alamri_2026_pk,cov_age_band,1,20-30 years
+alamri_2026_pk,cov_age_band,2,31-40 years
+alamri_2026_pk,cov_age_band,3,41-50 years
+alamri_2026_pk,cov_age_band,4,51-60 years
+alamri_2026_pk,cov_bl_effectiveness,1,Yes
+alamri_2026_pk,cov_bl_effectiveness,2,No
+alamri_2026_pk,cov_bl_training,1,Yes
+alamri_2026_pk,cov_bl_training,2,No
+alamri_2026_pk,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_pk,cov_experience_band,2,11-20 years
+alamri_2026_pk,cov_experience_band,3,21-30 years
+alamri_2026_pk,cov_experience_band,4,31-40 years
+alamri_2026_pk,cov_sex,1,Male
+alamri_2026_pk,cov_sex,2,Female
+alamri_2026_pk,cov_teaching_bl,1,Yes
+alamri_2026_pk,cov_teaching_bl,2,No
+alamri_2026_pk,cov_teaching_stage,1,Kindergarten
+alamri_2026_pk,cov_teaching_stage,2,Elementary
+alamri_2026_pk,cov_teaching_stage,3,Intermediate
+alamri_2026_pk,cov_teaching_stage,4,Secondary
+alamri_2026_satisfaction,cov_age_band,1,20-30 years
+alamri_2026_satisfaction,cov_age_band,2,31-40 years
+alamri_2026_satisfaction,cov_age_band,3,41-50 years
+alamri_2026_satisfaction,cov_age_band,4,51-60 years
+alamri_2026_satisfaction,cov_bl_effectiveness,1,Yes
+alamri_2026_satisfaction,cov_bl_effectiveness,2,No
+alamri_2026_satisfaction,cov_bl_training,1,Yes
+alamri_2026_satisfaction,cov_bl_training,2,No
+alamri_2026_satisfaction,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_satisfaction,cov_experience_band,2,11-20 years
+alamri_2026_satisfaction,cov_experience_band,3,21-30 years
+alamri_2026_satisfaction,cov_experience_band,4,31-40 years
+alamri_2026_satisfaction,cov_sex,1,Male
+alamri_2026_satisfaction,cov_sex,2,Female
+alamri_2026_satisfaction,cov_teaching_bl,1,Yes
+alamri_2026_satisfaction,cov_teaching_bl,2,No
+alamri_2026_satisfaction,cov_teaching_stage,1,Kindergarten
+alamri_2026_satisfaction,cov_teaching_stage,2,Elementary
+alamri_2026_satisfaction,cov_teaching_stage,3,Intermediate
+alamri_2026_satisfaction,cov_teaching_stage,4,Secondary
+alamri_2026_se_disciplinary,cov_age_band,1,20-30 years
+alamri_2026_se_disciplinary,cov_age_band,2,31-40 years
+alamri_2026_se_disciplinary,cov_age_band,3,41-50 years
+alamri_2026_se_disciplinary,cov_age_band,4,51-60 years
+alamri_2026_se_disciplinary,cov_bl_effectiveness,1,Yes
+alamri_2026_se_disciplinary,cov_bl_effectiveness,2,No
+alamri_2026_se_disciplinary,cov_bl_training,1,Yes
+alamri_2026_se_disciplinary,cov_bl_training,2,No
+alamri_2026_se_disciplinary,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_se_disciplinary,cov_experience_band,2,11-20 years
+alamri_2026_se_disciplinary,cov_experience_band,3,21-30 years
+alamri_2026_se_disciplinary,cov_experience_band,4,31-40 years
+alamri_2026_se_disciplinary,cov_sex,1,Male
+alamri_2026_se_disciplinary,cov_sex,2,Female
+alamri_2026_se_disciplinary,cov_teaching_bl,1,Yes
+alamri_2026_se_disciplinary,cov_teaching_bl,2,No
+alamri_2026_se_disciplinary,cov_teaching_stage,1,Kindergarten
+alamri_2026_se_disciplinary,cov_teaching_stage,2,Elementary
+alamri_2026_se_disciplinary,cov_teaching_stage,3,Intermediate
+alamri_2026_se_disciplinary,cov_teaching_stage,4,Secondary
+alamri_2026_se_engagement,cov_age_band,1,20-30 years
+alamri_2026_se_engagement,cov_age_band,2,31-40 years
+alamri_2026_se_engagement,cov_age_band,3,41-50 years
+alamri_2026_se_engagement,cov_age_band,4,51-60 years
+alamri_2026_se_engagement,cov_bl_effectiveness,1,Yes
+alamri_2026_se_engagement,cov_bl_effectiveness,2,No
+alamri_2026_se_engagement,cov_bl_training,1,Yes
+alamri_2026_se_engagement,cov_bl_training,2,No
+alamri_2026_se_engagement,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_se_engagement,cov_experience_band,2,11-20 years
+alamri_2026_se_engagement,cov_experience_band,3,21-30 years
+alamri_2026_se_engagement,cov_experience_band,4,31-40 years
+alamri_2026_se_engagement,cov_sex,1,Male
+alamri_2026_se_engagement,cov_sex,2,Female
+alamri_2026_se_engagement,cov_teaching_bl,1,Yes
+alamri_2026_se_engagement,cov_teaching_bl,2,No
+alamri_2026_se_engagement,cov_teaching_stage,1,Kindergarten
+alamri_2026_se_engagement,cov_teaching_stage,2,Elementary
+alamri_2026_se_engagement,cov_teaching_stage,3,Intermediate
+alamri_2026_se_engagement,cov_teaching_stage,4,Secondary
+alamri_2026_se_motivation,cov_age_band,1,20-30 years
+alamri_2026_se_motivation,cov_age_band,2,31-40 years
+alamri_2026_se_motivation,cov_age_band,3,41-50 years
+alamri_2026_se_motivation,cov_age_band,4,51-60 years
+alamri_2026_se_motivation,cov_bl_effectiveness,1,Yes
+alamri_2026_se_motivation,cov_bl_effectiveness,2,No
+alamri_2026_se_motivation,cov_bl_training,1,Yes
+alamri_2026_se_motivation,cov_bl_training,2,No
+alamri_2026_se_motivation,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_se_motivation,cov_experience_band,2,11-20 years
+alamri_2026_se_motivation,cov_experience_band,3,21-30 years
+alamri_2026_se_motivation,cov_experience_band,4,31-40 years
+alamri_2026_se_motivation,cov_sex,1,Male
+alamri_2026_se_motivation,cov_sex,2,Female
+alamri_2026_se_motivation,cov_teaching_bl,1,Yes
+alamri_2026_se_motivation,cov_teaching_bl,2,No
+alamri_2026_se_motivation,cov_teaching_stage,1,Kindergarten
+alamri_2026_se_motivation,cov_teaching_stage,2,Elementary
+alamri_2026_se_motivation,cov_teaching_stage,3,Intermediate
+alamri_2026_se_motivation,cov_teaching_stage,4,Secondary
+alamri_2026_self_efficacy_bl,cov_age_band,1,20-30 years
+alamri_2026_self_efficacy_bl,cov_age_band,2,31-40 years
+alamri_2026_self_efficacy_bl,cov_age_band,3,41-50 years
+alamri_2026_self_efficacy_bl,cov_age_band,4,51-60 years
+alamri_2026_self_efficacy_bl,cov_bl_effectiveness,1,Yes
+alamri_2026_self_efficacy_bl,cov_bl_effectiveness,2,No
+alamri_2026_self_efficacy_bl,cov_bl_training,1,Yes
+alamri_2026_self_efficacy_bl,cov_bl_training,2,No
+alamri_2026_self_efficacy_bl,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_self_efficacy_bl,cov_experience_band,2,11-20 years
+alamri_2026_self_efficacy_bl,cov_experience_band,3,21-30 years
+alamri_2026_self_efficacy_bl,cov_experience_band,4,31-40 years
+alamri_2026_self_efficacy_bl,cov_sex,1,Male
+alamri_2026_self_efficacy_bl,cov_sex,2,Female
+alamri_2026_self_efficacy_bl,cov_teaching_bl,1,Yes
+alamri_2026_self_efficacy_bl,cov_teaching_bl,2,No
+alamri_2026_self_efficacy_bl,cov_teaching_stage,1,Kindergarten
+alamri_2026_self_efficacy_bl,cov_teaching_stage,2,Elementary
+alamri_2026_self_efficacy_bl,cov_teaching_stage,3,Intermediate
+alamri_2026_self_efficacy_bl,cov_teaching_stage,4,Secondary
+alamri_2026_tck,cov_age_band,1,20-30 years
+alamri_2026_tck,cov_age_band,2,31-40 years
+alamri_2026_tck,cov_age_band,3,41-50 years
+alamri_2026_tck,cov_age_band,4,51-60 years
+alamri_2026_tck,cov_bl_effectiveness,1,Yes
+alamri_2026_tck,cov_bl_effectiveness,2,No
+alamri_2026_tck,cov_bl_training,1,Yes
+alamri_2026_tck,cov_bl_training,2,No
+alamri_2026_tck,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_tck,cov_experience_band,2,11-20 years
+alamri_2026_tck,cov_experience_band,3,21-30 years
+alamri_2026_tck,cov_experience_band,4,31-40 years
+alamri_2026_tck,cov_sex,1,Male
+alamri_2026_tck,cov_sex,2,Female
+alamri_2026_tck,cov_teaching_bl,1,Yes
+alamri_2026_tck,cov_teaching_bl,2,No
+alamri_2026_tck,cov_teaching_stage,1,Kindergarten
+alamri_2026_tck,cov_teaching_stage,2,Elementary
+alamri_2026_tck,cov_teaching_stage,3,Intermediate
+alamri_2026_tck,cov_teaching_stage,4,Secondary
+alamri_2026_tk,cov_age_band,1,20-30 years
+alamri_2026_tk,cov_age_band,2,31-40 years
+alamri_2026_tk,cov_age_band,3,41-50 years
+alamri_2026_tk,cov_age_band,4,51-60 years
+alamri_2026_tk,cov_bl_effectiveness,1,Yes
+alamri_2026_tk,cov_bl_effectiveness,2,No
+alamri_2026_tk,cov_bl_training,1,Yes
+alamri_2026_tk,cov_bl_training,2,No
+alamri_2026_tk,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_tk,cov_experience_band,2,11-20 years
+alamri_2026_tk,cov_experience_band,3,21-30 years
+alamri_2026_tk,cov_experience_band,4,31-40 years
+alamri_2026_tk,cov_sex,1,Male
+alamri_2026_tk,cov_sex,2,Female
+alamri_2026_tk,cov_teaching_bl,1,Yes
+alamri_2026_tk,cov_teaching_bl,2,No
+alamri_2026_tk,cov_teaching_stage,1,Kindergarten
+alamri_2026_tk,cov_teaching_stage,2,Elementary
+alamri_2026_tk,cov_teaching_stage,3,Intermediate
+alamri_2026_tk,cov_teaching_stage,4,Secondary
+alamri_2026_tpck,cov_age_band,1,20-30 years
+alamri_2026_tpck,cov_age_band,2,31-40 years
+alamri_2026_tpck,cov_age_band,3,41-50 years
+alamri_2026_tpck,cov_age_band,4,51-60 years
+alamri_2026_tpck,cov_bl_effectiveness,1,Yes
+alamri_2026_tpck,cov_bl_effectiveness,2,No
+alamri_2026_tpck,cov_bl_training,1,Yes
+alamri_2026_tpck,cov_bl_training,2,No
+alamri_2026_tpck,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_tpck,cov_experience_band,2,11-20 years
+alamri_2026_tpck,cov_experience_band,3,21-30 years
+alamri_2026_tpck,cov_experience_band,4,31-40 years
+alamri_2026_tpck,cov_sex,1,Male
+alamri_2026_tpck,cov_sex,2,Female
+alamri_2026_tpck,cov_teaching_bl,1,Yes
+alamri_2026_tpck,cov_teaching_bl,2,No
+alamri_2026_tpck,cov_teaching_stage,1,Kindergarten
+alamri_2026_tpck,cov_teaching_stage,2,Elementary
+alamri_2026_tpck,cov_teaching_stage,3,Intermediate
+alamri_2026_tpck,cov_teaching_stage,4,Secondary
+alamri_2026_tpk,cov_age_band,1,20-30 years
+alamri_2026_tpk,cov_age_band,2,31-40 years
+alamri_2026_tpk,cov_age_band,3,41-50 years
+alamri_2026_tpk,cov_age_band,4,51-60 years
+alamri_2026_tpk,cov_bl_effectiveness,1,Yes
+alamri_2026_tpk,cov_bl_effectiveness,2,No
+alamri_2026_tpk,cov_bl_training,1,Yes
+alamri_2026_tpk,cov_bl_training,2,No
+alamri_2026_tpk,cov_experience_band,1,Less than 1 year to 10 years
+alamri_2026_tpk,cov_experience_band,2,11-20 years
+alamri_2026_tpk,cov_experience_band,3,21-30 years
+alamri_2026_tpk,cov_experience_band,4,31-40 years
+alamri_2026_tpk,cov_sex,1,Male
+alamri_2026_tpk,cov_sex,2,Female
+alamri_2026_tpk,cov_teaching_bl,1,Yes
+alamri_2026_tpk,cov_teaching_bl,2,No
+alamri_2026_tpk,cov_teaching_stage,1,Kindergarten
+alamri_2026_tpk,cov_teaching_stage,2,Elementary
+alamri_2026_tpk,cov_teaching_stage,3,Intermediate
+alamri_2026_tpk,cov_teaching_stage,4,Secondary
 alan_2018_teacher_extrinsic_motivation,cov_qualification,1,sinif ogretmenligi
 alan_2018_teacher_extrinsic_motivation,cov_qualification,2,linguistic
 alan_2018_teacher_extrinsic_motivation,cov_qualification,3,sciences

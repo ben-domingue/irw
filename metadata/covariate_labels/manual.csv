@@ -149,3 +149,283 @@ li_2024_chatgpt_research_skills,cov_group,1,Control,data/li_2024_chatgpt_researc
 li_2024_chatgpt_research_skills,cov_group,2,Experimental (ChatGPT-integrated instruction),data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
 li_2024_chatgpt_self_directed_learning,cov_group,1,Control,data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
 li_2024_chatgpt_self_directed_learning,cov_group,2,Experimental (ChatGPT-integrated instruction),data/li_2024_chatgpt_research_skills.py,post_ control + experiment.sav,group
+alamri_2026_ck,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_ck,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_ck,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_ck,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_ck,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_ck,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_ck,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_ck,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_ck,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_ck,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_ck,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_ck,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_ck,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_ck,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_ck,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_ck,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_ck,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_ck,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_ck,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_ck,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_intention,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_intention,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_intention,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_intention,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_intention,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_intention,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_intention,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_intention,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_intention,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_intention,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_intention,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_intention,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_intention,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_intention,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_intention,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_intention,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_intention,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_intention,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_intention,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_intention,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_outcome_expectancy,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_outcome_expectancy,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_outcome_expectancy,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_outcome_expectancy,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_outcome_expectancy,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_outcome_expectancy,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_outcome_expectancy,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_outcome_expectancy,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_outcome_expectancy,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_outcome_expectancy,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_outcome_expectancy,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_outcome_expectancy,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_outcome_expectancy,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_outcome_expectancy,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_outcome_expectancy,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_outcome_expectancy,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_outcome_expectancy,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_outcome_expectancy,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_outcome_expectancy,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_outcome_expectancy,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_pck,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_pck,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_pck,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_pck,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_pck,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_pck,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_pck,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_pck,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_pck,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_pck,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_pck,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_pck,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_pck,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_pck,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_pck,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_pck,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_pck,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_pck,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_pck,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_pck,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_pk,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_pk,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_pk,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_pk,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_pk,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_pk,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_pk,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_pk,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_pk,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_pk,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_pk,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_pk,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_pk,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_pk,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_pk,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_pk,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_pk,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_pk,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_pk,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_pk,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_satisfaction,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_satisfaction,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_satisfaction,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_satisfaction,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_satisfaction,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_satisfaction,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_satisfaction,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_satisfaction,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_satisfaction,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_satisfaction,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_satisfaction,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_satisfaction,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_satisfaction,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_satisfaction,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_satisfaction,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_satisfaction,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_satisfaction,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_satisfaction,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_satisfaction,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_satisfaction,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_se_disciplinary,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_se_disciplinary,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_se_disciplinary,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_disciplinary,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_disciplinary,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_disciplinary,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_disciplinary,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_disciplinary,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_disciplinary,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_disciplinary,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_disciplinary,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_disciplinary,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_disciplinary,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_disciplinary,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_disciplinary,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_se_disciplinary,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_se_disciplinary,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_se_disciplinary,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_se_disciplinary,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_se_disciplinary,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_se_engagement,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_se_engagement,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_se_engagement,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_engagement,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_engagement,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_engagement,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_engagement,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_engagement,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_engagement,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_engagement,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_engagement,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_engagement,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_engagement,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_engagement,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_engagement,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_se_engagement,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_se_engagement,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_se_engagement,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_se_engagement,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_se_engagement,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_se_motivation,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_se_motivation,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_se_motivation,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_motivation,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_motivation,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_motivation,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_se_motivation,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_motivation,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_motivation,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_motivation,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_se_motivation,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_motivation,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_motivation,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_motivation,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_se_motivation,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_se_motivation,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_se_motivation,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_se_motivation,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_se_motivation,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_se_motivation,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_self_efficacy_bl,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_self_efficacy_bl,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_self_efficacy_bl,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_self_efficacy_bl,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_self_efficacy_bl,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_self_efficacy_bl,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_self_efficacy_bl,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_self_efficacy_bl,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_self_efficacy_bl,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_self_efficacy_bl,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_self_efficacy_bl,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_self_efficacy_bl,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_self_efficacy_bl,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_self_efficacy_bl,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_self_efficacy_bl,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_self_efficacy_bl,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_self_efficacy_bl,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_self_efficacy_bl,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_self_efficacy_bl,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_self_efficacy_bl,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_tck,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_tck,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_tck,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tck,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tck,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tck,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tck,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tck,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tck,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tck,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tck,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tck,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tck,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tck,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tck,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_tck,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_tck,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_tck,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_tck,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_tck,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_tk,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_tk,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_tk,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tk,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tk,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tk,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tk,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tk,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tk,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tk,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tk,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tk,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tk,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tk,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tk,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_tk,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_tk,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_tk,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_tk,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_tk,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_tpck,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_tpck,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_tpck,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tpck,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tpck,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tpck,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tpck,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tpck,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tpck,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tpck,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tpck,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tpck,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tpck,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tpck,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tpck,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_tpck,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_tpck,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_tpck,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_tpck,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_tpck,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_tpk,cov_sex,1,Male,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_tpk,cov_sex,2,Female,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 5,Sex
+alamri_2026_tpk,cov_age_band,1,20-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tpk,cov_age_band,2,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tpk,cov_age_band,3,41-50 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tpk,cov_age_band,4,51-60 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 6,Age
+alamri_2026_tpk,cov_experience_band,1,Less than 1 year to 10 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tpk,cov_experience_band,2,11-20 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tpk,cov_experience_band,3,21-30 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tpk,cov_experience_band,4,31-40 years,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 7,Experience
+alamri_2026_tpk,cov_teaching_stage,1,Kindergarten,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tpk,cov_teaching_stage,2,Elementary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tpk,cov_teaching_stage,3,Intermediate,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tpk,cov_teaching_stage,4,Secondary,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 8,TeachingStages
+alamri_2026_tpk,cov_teaching_bl,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_tpk,cov_teaching_bl,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 9,TeachingBL
+alamri_2026_tpk,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_tpk,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
+alamri_2026_tpk,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+alamri_2026_tpk,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
