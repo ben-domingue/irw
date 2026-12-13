@@ -23,6 +23,9 @@
 ##Outcome: choice of one of the three scenarios (the question: choose between the status quo and the alternatives).
 ##Follow-up per set: "How certain are you in your choice of the scenario above?" (Very uncertain ... Very certain,
 ##Don't know): kept as trial_choice_certainty (task level text; NA where no certainty answer is coded).
+##One answer per set, repeated on its 3 rows; two sets have a slip in the file and take the answer coded on the most
+##rows (#3681): respondent 77 set 6 ("Certain" on all 3 rows, plus a second level on one) and respondent 124 set 6
+##("Certain" on 2 rows, nothing on the third).
 ##Restrictions: methodology says 2 of 8 sets were dropped as not realistic (design restriction on realism); level
 ##weights: fixed design, not a probability design -> unknown.
 ##Covariates kept (codebook: the Socio-economic file's Labels sheet): cov_gender, cov_birth_year (0 = missing -> NA),
@@ -58,5 +61,12 @@ d <- x[, .(id = match(Id, sort(unique(Id))), task = as.integer(Choiceset), profi
   cov_environmental_org = unname(L("env_org")[as.character(env_org)]), trial_choice_certainty = cert)]
 stopifnot(!anyNA(d[, .SD, .SDcols = patterns("^attr_|^task$|^profile$")]), d[, .N, .(id, task)][, all(N == 3)], d[, sum(choice), .(id, task)][, all(V1 == 1)],
   !anyNA(d$cov_education))
+lev <- c("Very uncertain", "Uncertain", "Neither certain nor uncertain", "Certain", "Very certain", "Don't know")
+k <- x[, lapply(.SD, sum), .(id = match(Id, sort(unique(Id))), task = as.integer(Choiceset)), .SDcols = lev]
+m <- as.matrix(k[, ..lev]); top <- apply(m, 1, max); stopifnot(all(rowSums(m == top & top > 0) <= 1))
+k[, cert := ifelse(top > 0, lev[max.col(m, "first")], NA)]
+old <- copy(d$trial_choice_certainty)
+d[k, trial_choice_certainty := i.cert, on = c("id", "task")]
+stopifnot(sum(is.na(old) != is.na(d$trial_choice_certainty) | (!is.na(old) & old != d$trial_choice_certainty)) == 2)
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "iscenco_2017_codru_reserve.csv"))

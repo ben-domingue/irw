@@ -20,7 +20,8 @@
 ##the 6 sets of alternative 1, then of alternative 2, then of 3: re-sorted here); profile = `alternatives` 1-3.
 ##Covariates kept: family size, extension service received (0/1, "Have you received any extension services",
 ##RECODE label), market access (0/1, "Do you have access to a market where you can ..." RECODE label), kebele code
-##(saq06 1-18, labelled KB_1..KB_18). Dropped: log age and log TLU (derived), household id columns (re-keyed
+##(saq06 1-18, labelled KB_1..KB_18). Four households (ids 21, 183, 304, 312) have another kebele code on one of their
+##18 rows, the first or last; those rows take the code on the other 17 (#3681). Dropped: log age and log TLU (derived), household id columns (re-keyed
 ##to 1..520), the authors' case/panel identifiers. No survey weight.
 library(haven); library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
@@ -35,5 +36,9 @@ o <- k[, .(id, task = as.integer(set), profile = as.integer(alternatives), choic
            cov_family_size = as.integer(familysize), cov_extension_service = as.integer(extension),
            cov_market_access = as.integer(marketaccess), cov_kebele_code = as.integer(saq06))]
 stopifnot(!anyNA(o[, 5:10]), o[profile == 3, uniqueN(paste(attr_ebw, attr_maturity, attr_price))] == 1)
+n <- o[, .N, .(id, cov_kebele_code)][order(id, -N)]
+stopifnot(identical(n[duplicated(id), id], c(21L, 183L, 304L, 312L)), n[duplicated(id), all(N == 1)])
+o[, cov_kebele_code := n[!duplicated(id)][.(.BY$id), cov_kebele_code, on = "id"], by = id]
+stopifnot(o[, uniqueN(.SD), id, .SDcols = patterns("^cov_")][, all(V1 == 1)])
 setorder(o, id, task, profile)
 fwrite(o, file.path(out, "etensa_2026_enset_varieties.csv"))
