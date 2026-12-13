@@ -12,7 +12,9 @@
 ##years; the author analyses them separately):
 ##  jones_2025_reform_legitimacy_s2: Study 2, Lucid US sample, Oct 2020, 1,891 respondents x 5 tasks.
 ##  jones_2025_reform_legitimacy_s3: Study 3, Lucid US sample, Jul 2023, 1,441 respondents x 4 tasks
-##    (524 rows with no outcome omitted; 124 respondents drop out entirely: 1,317 kept).
+##    (524 rows with no outcome omitted; 124 respondents drop out entirely: 1,317 kept.
+##    Checked for #3681: every one of these tasks comes after the respondent's last answer, and none of these respondents finished
+##    the survey, so nothing shows the tasks were reached and they stay out).
 ##Study 1 (single manipulated factor, a survey experiment) is not a conjoint and is not built. Study
 ##3's fifth task, which named the country as Saudi Arabia (Study3KSA files; the author's Figure 10),
 ##is a different design (named country, separate outcome columns) and is left out.

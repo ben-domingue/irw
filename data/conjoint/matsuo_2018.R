@@ -23,7 +23,9 @@
 ##Task = contest_number (1-4, recorded). Profile is INFERRED: rows are numbered (rowid) in pairs
 ##within each contest and the lower rowid is taken as Party A (profile 1); not verifiable.
 ##The source has 1,658 respondent IDs; tasks with Chosen_party missing (2,090 rows) are dropped,
-##as in the authors' code; 1,404 IDs answered at least one task. One ID holds two complete
+##as in the authors' code; 1,404 IDs answered at least one task.
+##Checked for #3681: the dropped tasks have no time recorded, none is followed by an answered task, and those respondents have almost
+##no other data, so nothing shows the tasks were reached and they stay out. One ID holds two complete
 ##answered sessions (each of its 4 contests stored twice with different profiles and choices,
 ##rowids 937-944 and 5025-5032): two people or one person taking it twice cannot be told apart,
 ##so that ID is dropped (the authors keep both). Result: 1,403 respondents, 5,607 tasks. The paper

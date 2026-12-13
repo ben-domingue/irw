@@ -20,9 +20,12 @@
 ##           "muy probable," ¿qué tan probable es que usted vote por el/la candidato/a A [B]?"
 ##           1 very unlikely ... 5 very likely; 832 profile ratings NA. The author's 0-1
 ##           rescaling (selected_Rating_rescaled) is dropped.
-##  Tasks where both are missing on both profiles (768 rows) are omitted; a profile with neither
-##  in an answered task keeps its row with both NA (19 tasks; #3536). 11,944 rows: 1,528
-##  respondents remain (61 answered no task) and 90 of them have fewer than 4 tasks. Choice rows: 11,224 (= the author's FC data).
+##  384 tasks have neither on either profile. Those the respondent is known to have passed are kept with both NA (#3681; all were
+##  omitted until 2026-12-13): a later task was answered, or one of the attitude items (Ideology to WhoVote2018 in the file) was.
+##  The deposit does not state that those items came after the conjoint; it is inferred from break-off: of the 68 respondents who stopped
+##  during the tasks nearly all had answered the background items and only about half any of these. The others may not have been
+##  shown and are left out; the script prints the counts. A profile with neither outcome in an answered task
+##  keeps its row with both NA (19 tasks; #3536). Choice rows: 11,224 (= the author's FC data).
 ##Attributes: the data file stores shortened English translations; this table stores the
 ##Spanish level text "presented to respondents" from the codebook (mapping English -> Spanish
 ##is the codebook's own table). Where the codebook writes a gendered form as "/a" (e.g.
@@ -84,6 +87,13 @@ d[, `:=`(cov_gender = c("male", "female", "other")[match(x$ResGender, 1:3)], cov
          cov_ideology = as.integer(x$Ideology), cov_economic = as.integer(x$Economic),
          cov_peace_vote_2016 = as.integer(x$PeaceAgreementVote))]
 stopifnot(d[!is.na(choice), sum(choice), .(id, task)][, all(V1 == 1)], d[, uniqueN(is.na(choice)), .(id, task)][, all(V1 == 1)])
-d <- d[d[, .I[any(!is.na(choice) | !is.na(rating))], .(id, task)]$V1]   # task-level: a shown profile stays
+post <- c("Ideology", "CivilianAttitude", "PeaceAgreementAttitu", "PeaceAgreementVote", "PriorsVictimization", "AttitudePeace",
+          "Patriarchy", "ExposureVictimizatio", "VictimizationGroup", "Vote2018", "WhoVote2018")
+post <- vapply(post, function(p) { k <- names(x)[startsWith(names(x), p)]; stopifnot(length(k) == 1); k }, "")
+past <- unique(x$id[rowSums(sapply(x[, ..post], function(v) !is.na(v) & trimws(v) != "")) > 0])
+d[, resp := any(!is.na(choice) | !is.na(rating)), .(id, task)][, last := max(0L, task[resp]), id]
+keep <- d[, resp | task < last | id %in% past]
+cat("unanswered tasks kept:", sum(keep & !d$resp) / 2, " left out:", sum(!keep) / 2, "\n")
+d <- d[keep][, c("resp", "last") := NULL]
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "levy_2022_perpetrator_candidates.csv"))
