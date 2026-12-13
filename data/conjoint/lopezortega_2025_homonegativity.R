@@ -10,7 +10,9 @@
 ##(41,660 rows). Question (Text S1): "Below you will see a profile of two couples who have applied to adopt a child. Imagine that you are the person
 ##responsible for matching the child to one of the two couples. Answer the questions below. Which of these two couples do you think should be given
 ##a child for adoption first?" (To couple 1 / To couple 2). choice = the couple chosen; forced choice, no opt-out. In 822 of the 20,830 tasks neither
-##couple has a choice recorded (1,644 rows with NA): those tasks have no outcome and are omitted.
+##couple has a choice recorded (1,644 rows with NA). The 525 followed by an answered task were shown and are kept with choice NA (#3681; all were
+##omitted until 2026-12-13). The 297 others come after the respondent's last answer; the question order is not documented, so nothing says they were
+##shown, and they are left out.
 ##Six attributes: the couple's sexuality (conveyed by the partners' names: man-woman, two-men, two-women couples; the data store the category only, the
 ##names are listed in Text S2), type of relationship (open / closed), ages of the partners (the data store the authors' grouping of ten displayed age pairs
 ##into more or less age difference), education, family values, reason for adoption. Level text is the Text S2 wording, translated from Catalan; the
@@ -26,8 +28,10 @@ stopifnot(nrow(d) == 41660, d[, .N, .(order, randomization)][, all(N == 2)])
 d[, t := paste(order, randomization)]
 nchosen <- d[, .(s = sum(choice, na.rm = TRUE), na = sum(is.na(choice))), t]
 stopifnot(nchosen[, all((s == 1 & na == 0) | (s == 0 & na == 2))])
-k <- d[!t %in% nchosen[s == 0, t]]
-cat("tasks dropped (no choice):", uniqueN(d$t) - uniqueN(k$t), "respondents kept:", uniqueN(k$order), "\n")
+d[, last := max(0L, randomization[!is.na(choice)]), order]
+k <- d[!is.na(choice) | randomization < last]
+stopifnot(uniqueN(k[is.na(choice), t]) == 525, uniqueN(k$order) == 4166)
+cat("tasks left out (no choice, after the last answer):", uniqueN(d$t) - uniqueN(k$t), "respondents kept:", uniqueN(k$order), "\n")
 rel <- c("Closed couple" = "Closed couple (they only have relationships with each other)", "Open couple" = "Open couple (they have relationships with other people)")
 age <- c("More age difference" = "More age difference (ages 30 and 50, 55 and 40, 51 and 33, 45 and 53 or 37 and 49)",
          "Less age difference" = "Less age difference (ages 28 and 32, 40 and 35, 29 and 36, 32 and 34 or 43 and 39)")
@@ -40,6 +44,6 @@ r <- data.table(id = as.integer(factor(k$order)), task = as.integer(k$randomizat
   attr_education = unname(edu[k$education_couple]), attr_family_values = k$values_couple, attr_reason_for_adoption = unname(reas[k$reason_couple]),
   cov_gender = tolower(k$sex), cov_age_group = k$age, cov_ideology = k$ideology, cov_survey_weight = k$weights)
 
-stopifnot(r[, sum(choice), .(id, task)][, all(V1 == 1)])
+stopifnot(r[, sum(choice), .(id, task)][, all(is.na(V1) | V1 == 1)])
 setorder(r, id, task, profile)
 fwrite(r, file.path(out, "lopezortega_2025_adoption_couples.csv")); cat("rows", nrow(r), "\n")

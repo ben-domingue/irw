@@ -23,6 +23,10 @@
 ##stored for every Businessman profile; whether it was shown to respondents is not documented, so
 ##it is kept as stored (FOR BEN: may need "(not shown)" if the questionnaire says otherwise).
 ##No source documents restrictions, probabilities or attribute order; all level pairs occur.
+##Unanswered tasks: 696 rounds (1,392 rows) have attributes but no answer, and are kept with the outcomes NA (#3681; dropped
+##until 2026-12-13). The attributes were stored as each round was shown: they stop at the round where the respondent left,
+##one per respondent at most, and all later rounds are blank. 220 of the 2,228 respondents left at round 1; they are
+##numbered after the others, so existing ids are unchanged.
 ##Outcomes (dictionary wording):
 ##  choice        "Which deal are you more likely to choose?" Options Deal 1 / Deal 2 (TV rounds) or
 ##                Bank account 1 / Bank account 2 (bank rounds), Both, Neither. choice = 1 on the
@@ -34,7 +38,7 @@
 ##  rating        trust (slider 0-10, "stated trust in this profile's deal, 0 (none) to 10 (full)";
 ##                dictionary paraphrase), as stored.
 ##Dropped: 10,548 rows of respondents who never reached the conjoint (no attributes, no outcome) and
-##696 tasks (1,392 rows) shown but not answered; the Qualtrics ResponseId (re-keyed to integers);
+##(the same rows) the rounds a respondent who left did not reach; the Qualtrics ResponseId (re-keyed to integers);
 ##the authors' derived variables (chose_deal/will_go_wrong recodes, imputations, moderator factors);
 ##consent/eligibility screeners (all "Yes" among the kept respondents); the phone-credit framing
 ##experiment (telecom_choice*), a separate experiment.
@@ -60,19 +64,21 @@ library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 x <- as.data.table(readRDS(file.path(raw, "conjoint_anonymous.rds")))
 s <- as.data.table(readRDS(file.path(raw, "fullsurvey_anonymous.rds")))
-x <- x[!is.na(choice)]
-stopifnot(!anyNA(x[, .(owner, hq, cost, party, behavior, wrong, trust)]), x[, .N, .(ResponseId, round)][, all(N == 2)],
+x <- x[!is.na(owner)]
+stopifnot(x[is.na(choice), all(is.na(wrong) & is.na(trust)) & .N == 1392], x[, sum(is.na(choice)), ResponseId][, all(V1 %in% c(0, 2))],
+          x[, all(round[is.na(choice)] == max(round)), ResponseId][, all(V1)],
+          !anyNA(x[, .(owner, hq, cost, party, behavior)]), !anyNA(x[!is.na(choice), .(wrong, trust)]), x[, .N, .(ResponseId, round)][, all(N == 2)],
           x[, uniqueN(type), .(ResponseId, round)][, all(V1 == 1)])
-pick <- function(resp, prof) { stopifnot(all(resp %in% c("Deal 1", "Deal 2", "Bank account 1", "Bank account 2", "Both", "Neither")))
-  as.integer(resp %in% c("Deal 1", "Bank account 1") & prof == 1 | resp %in% c("Deal 2", "Bank account 2") & prof == 2) }
-ids <- unique(x$ResponseId)
+pick <- function(resp, prof) { stopifnot(all(resp %in% c("Deal 1", "Deal 2", "Bank account 1", "Bank account 2", "Both", "Neither", NA)))
+  as.integer(fifelse(is.na(resp), NA, resp %in% c("Deal 1", "Bank account 1") & prof == 1 | resp %in% c("Deal 2", "Bank account 2") & prof == 2)) }
+ids <- unique(c(x[!is.na(choice)]$ResponseId, x$ResponseId))
 d <- data.table(id = match(x$ResponseId, ids), task = as.integer(x$round), profile = as.integer(x$profile),
                 choice = pick(x$choice, x$profile), choice_wrong = pick(x$wrong, x$profile), rating = as.integer(x$trust),
                 attr_owner = as.character(x$owner), attr_hq = as.character(x$hq), attr_cost = as.character(x$cost),
                 attr_party = as.character(x$party), attr_behavior = as.character(x$behavior),
                 trial_product = x$type, trial_choice_response = x$choice, trial_wrong_response = x$wrong)
-stopifnot(all(d$rating %in% 0:10), d[, .(a = sum(choice), b = sum(choice_wrong)), .(id, task)][, all(a <= 1 & b <= 1)],
-          all(x$chose_deal == pmax(d$choice, x$choice == "Both")))
+stopifnot(all(d$rating %in% c(0:10, NA)), d[!is.na(choice), .(a = sum(choice), b = sum(choice_wrong)), .(id, task)][, all(a <= 1 & b <= 1)],
+          all((x$chose_deal == pmax(d$choice, x$choice == "Both"))[!is.na(x$choice)]), d[, uniqueN(id)] == 2228)
 s <- s[match(x$ResponseId, s$ResponseId)]
 na <- function(v) fifelse(v %in% "Prefer not to answer", NA_character_, v)
 by <- suppressWarnings(as.integer(s$year_born))

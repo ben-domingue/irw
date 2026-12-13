@@ -18,9 +18,10 @@
 ##wording not deposited. TASK 3 IS DROPPED: its `selected` column duplicates task 2's (identical
 ##chosen position for all 981 respondents with both; its 121 "neither" rows are exactly the
 ##respondents with task 2 missing) while its profiles differ, so its real answers are not in the
-##deposit (asserted below; the authors' AMCE models include it). Of tasks 1-2, unanswered tasks
-##(selected missing) are omitted: 686 tasks; 1,274 respondents answered at least one task, and
-##every answered task has exactly one package selected.
+##deposit (asserted below; the authors' AMCE models include it). Of tasks 1-2, 686 are
+##unanswered (selected missing). The 80 task-1 cases of respondents who answered task 2 were shown and are kept with choice
+##NA (#3681; omitted until 2026-12-13). The 606 others are the last task or both tasks of a respondent; the question order is not
+##documented, so nothing says they were shown, and they are left out. 1,274 respondents; every answered task has exactly one package selected.
 ##Randomization: restrictions, level weights and attribute order are not documented; level
 ##shares are close to equal (every attribute within 1.13x) and no combination is missing.
 ##Covariates (codebook labels applied): cov_age_group (10s .. 80s, as stored), cov_gender
@@ -48,8 +49,10 @@ ch <- dcast(s[!is.na(selected)], ID + task ~ profile, value.var = "selected")
 w <- dcast(ch[, .(ID, task, pos = fifelse(`1` == 1, 1L, fifelse(`2` == 1, 2L, 0L)))], ID ~ task, value.var = "pos")
 stopifnot(w[!is.na(`2`) & !is.na(`3`), all(`2` == `3`)], w[is.na(`2`) & !is.na(`3`), all(`3` == 0L)],
           w[!is.na(`1`) & !is.na(`2`), mean(`1` == `2`) < .6])
-s <- s[task != 3 & !is.na(selected)]
-stopifnot(s[, .N, .(ID, task)][, all(N == 2)], s[, sum(selected), .(ID, task)][, all(V1 == 1)])
+s <- s[task != 3]
+s[, last := max(0L, task[!is.na(selected)]), ID]
+s <- s[!is.na(selected) | task < last]
+stopifnot(s[, .N, .(ID, task)][, all(N == 2)], s[, sum(selected), .(ID, task)][, all(is.na(V1) | V1 == 1) & sum(is.na(V1)) == 80])
 occ <- c("Managers", "Professionals", "Technicians and Associate Professionals", "Clerical Support Workers",
          "Services and Sales Workers", "Skilled Agricultural, Forestry and Fishery Workers",
          "Craft and Related Trades Workers", "Plant and Machine Operators, and Assemblers",

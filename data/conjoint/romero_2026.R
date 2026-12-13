@@ -17,11 +17,13 @@
 ##Outcome: choice = "1 = this profile was chosen" (codebook); the question wording is not deposited.
 ##Forced choice as stored: every answered task has exactly one chosen profile.
 ##Task and profile: the file is the authors' reshape in 6 blocks of 1,534 rows (block = task x profile).
-##Task is RECORDED (which of coyote_conj1-3 is non-missing on the row; that column holds the answer,
-##profile 1 or 2, on both rows of the task). Profile is INFERRED from row order within the task
+##Task is RECORDED by the block (blocks 1-2 = task 1, 3-4 = task 2, 5-6 = task 3) and, in answered tasks, by which of
+##coyote_conj1-3 is non-missing; the two agree on every answered row. That column holds the answer, profile 1 or 2, on both rows. Profile is INFERRED from row order within the task
 ##(first row = 1) and verified: in all 4,053 answered tasks the row with choice = 1 is the profile number
-##stored in coyote_conj<k>. 1,098 rows (549 tasks) have no answer (all coyote_conj NA, choice NA) and are
-##dropped; their task number is not recoverable. 119 ids answered no task, so the table holds 1,415
+##stored in coyote_conj<k>. 1,098 rows (549 tasks) have no answer (all coyote_conj NA, choice NA). The 79
+##tasks followed by an answered task were shown and are kept with choice NA (#3681; all 549 were dropped until 2026-12-13, when
+##this header wrongly said that their task number could not be recovered). The 470 others come after the respondent's last answer or belong to the
+##119 ids who answered none; the question order is not deposited, so nothing says they were shown, and they are left out. 1,415
 ##respondents (the authors' figures print N = 1,534 unique ids, cregg dropping the NA rows).
 ##The authors analyse with cjoint design = "uniform"; no restriction is documented.
 ##Covariates (codebook section 5 and section 1 meanings): cov_gender (female: 1 -> female, 0 -> male),
@@ -34,13 +36,16 @@ a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 s <- fread(file.path(raw, "CoyoteConjoint.csv"))
 stopifnot(nrow(s) == 9204, uniqueN(s$id) == 1534)
 s[, row := .I]
-s[, task := fifelse(!is.na(coyote_conj1), 1L, fifelse(!is.na(coyote_conj2), 2L, fifelse(!is.na(coyote_conj3), 3L, NA_integer_)))]
+s[, block := (row - 1L) %/% 1534L + 1L][, task := (block + 1L) %/% 2L]
+stopifnot(s[, uniqueN(id), block][, all(V1 == 1534)],
+          s[!is.na(choice), all(task == fifelse(!is.na(coyote_conj1), 1L, fifelse(!is.na(coyote_conj2), 2L, 3L)))])
 s[, ans := fcoalesce(coyote_conj1, coyote_conj2, coyote_conj3)]
-stopifnot(s[is.na(task), all(is.na(choice))], s[!is.na(task), !anyNA(choice)])
-s <- s[!is.na(task)]
+stopifnot(s[, all(is.na(choice) == is.na(ans))])
+s[, last := max(0L, task[!is.na(ans)]), id]
+s <- s[!is.na(ans) | task < last]
 stopifnot(s[, .N, .(id, task)][, all(N == 2)])
 s[, profile := as.integer(rank(row)), .(id, task)]
-stopifnot(s[, all(choice == as.integer(profile == ans))])
+stopifnot(s[!is.na(ans), all(choice == as.integer(profile == ans))], s[is.na(ans), .N] == 2 * 79)
 stopifnot(all(s$female %in% 0:1))
 d <- s[, .(id = as.integer(id), task, profile, choice = as.integer(choice),
            attr_price = price, attr_method = method, attr_extra_charges = extra_charges, attr_safety = safety,
@@ -50,7 +55,7 @@ d <- s[, .(id = as.integer(id), task, profile, choice = as.integer(choice),
            cov_gang = gang, cov_shootings = shootings, cov_extorsion = extorsion, cov_plan2mig = plan2mig,
            cov_migrated_inal = migrated_inal, cov_used_coyote = used_coyote, cov_num_coyote = num_coyote,
            cov_mig_inal_alone = mig_inal_alone, cov_mig_inal_family = mig_inal_family, cov_mig_inal_group = mig_inal_group)]
-stopifnot(d[, sum(choice), .(id, task)][, all(V1 == 1)], !anyNA(d[, .SD, .SDcols = patterns("^attr_")]))
+stopifnot(d[, sum(choice), .(id, task)][, all(is.na(V1) | V1 == 1)], !anyNA(d[, .SD, .SDcols = patterns("^attr_")]))
 stopifnot(uniqueN(d$id) == 1415)
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "romero_2026_coyote_choice.csv"))

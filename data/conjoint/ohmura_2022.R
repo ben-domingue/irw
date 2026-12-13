@@ -35,8 +35,9 @@
 ##    participants; the file has 2,971 rows, 37 without conjoint fields (dropped) -> 2,934.
 ##  ohmura_2022_covid_vaccination_lucid: Lucid, 26-28 March 2021; article 1,024; the file has
 ##    1,222 respondents, 198 without conjoint fields (dropped) -> 1,024 (matches).
-##Tasks with no answer are dropped (rows with no outcome are omitted; YCS 232-336 per task), so
-##YCS keeps 2,848 respondents with at least one answered task.
+##Unanswered tasks (YCS only: 1,458, 232-336 per task) are kept with choice NA (#3681; dropped until 2026-12-13): every
+##YCS respondent answered at least one question after the conjoint (Q21-Q22), so all 5 tasks were passed. 86 of the 2,934
+##respondents answered none.
 ##Covariates: cov_familiar_entity (the familiar presence picked: YCS Q19.1, Lucid Q10, text as
 ##exported, e.g. "older familiar"/"older family"), cov_age (YCS Q2.2 / Lucid `age`, the
 ##free-entry age "in half-width digits": kept only when it is a whole number 18-110; other entries -- 0,
@@ -63,8 +64,7 @@ build <- function(s, resp, fam, gen, age, name) {
     o[, cov_education_code := suppressWarnings(as.integer(s$Q2.4))]
     o
   }))))
-  d <- d[!is.na(ch)]
-  stopifnot(all(d$ch %in% 1:2), d[, .N, .(src, task)][, all(N == 2)],
+  stopifnot(all(d$ch %in% c(1:2, NA)), !anyNA(d$ch) | name == "ohmura_2022_covid_vaccination_ycs", d[, .N, .(src, task)][, all(N == 2)],
             d[, !anyNA(.SD), .SDcols = patterns("^attr")], d[, all(attr_myself %in% c("vaccinate", "not vaccinate", "wait and see"))])
   d[, choice := as.integer(ch == profile)]
   d[, id := as.integer(src)]
@@ -76,6 +76,7 @@ build <- function(s, resp, fam, gen, age, name) {
 }
 y <- fread(file.path(raw, "covid19_normal.csv"), colClasses = "character")
 stopifnot(nrow(y) == 2971)
+stopifnot(y[get("F-1-1") != "", all(Q21.1 != "" | Q21.2 != "" | Q21.3 != "" | Q22.1 != "")])
 build(y, paste0("Q20.", 1:5), "Q19.1", "Q2.1", "Q2.2", "ohmura_2022_covid_vaccination_ycs")
 l <- fread(file.path(raw, "covid19_lucid.csv"), colClasses = "character")
 l <- l[-1]  # question-text row

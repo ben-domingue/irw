@@ -27,6 +27,8 @@
 ##prefer to move to", our translation); forced choice between city 1 and 2, no opt-out. task = t,
 ##profile = city number (recorded). Respondents who stopped part-way keep the tasks they answered
 ##(as in the authors' reshaped data); respondents with no answered task are omitted.
+##Every unanswered task comes after the respondent's last answer, and 95% or more of those respondents answered none of the
+##later background questions: they had left, so the file does not show that those tasks were seen (#3681).
 ##Germany: 735 respondents, 3,512 tasks, identical to the authors' Conjoint_Germany_reshaped_data
 ##(7,024 non-missing chosen_ rows, 735 IDs; checked). Turkey: 4,322 respondents (3,717 with all 5 tasks).
 ##Covariates (English value-label text from the .sav): cov_gender (female: 1 Male, 2 Female; -1 "I do
