@@ -4,7 +4,7 @@ A cov table holds one published correlation or covariance matrix, not responses:
 one row per cell of the lower triangle (diagonal included), plus optional rows for
 each variable's SD and mean. The layout is the draft standard in
 `data/covariance/README.md`. Its rules are numbered V1-V8 so they cannot be
-confused with the core standard's C1-C7, conjoint's J1-J8 or rankings' R1-R8.
+confused with the core standard's C1-C7, conjoint's J1-J9 or rankings' R1-R8.
 
 There is no `id`, `item` or `resp`, so the core checks would fail every table at
 C1; this module runs instead of them, and a contributor can check a table first:

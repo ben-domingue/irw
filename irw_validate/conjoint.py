@@ -4,7 +4,7 @@ A conjoint table does not have the core layout. There is no `item` or `resp`:
 one row is one respondent x task x profile, with the profile's attribute levels
 in `attr_` columns and the answers in `choice` and/or `rating`. The layout is the
 draft conjoint standard, written down in `data/conjoint/README.md`. Its rules are
-numbered J1-J8 so they cannot be confused with the core standard's C1-C7.
+numbered J1-J9 so they cannot be confused with the core standard's C1-C7.
 
 The core checks (`validate_file`) would fail every one of these tables on C1, so
 `red_up` runs this module instead for the `conj` source. It replaces the R
@@ -47,6 +47,75 @@ DEPRECATED_COV = {"cov_female": "cov_gender", "cov_male": "cov_gender", "cov_sex
                   "cov_birthyr": "cov_birth_year", "cov_agegroup": "cov_age_group"}
 
 
+def optout_column(choice: str) -> str:
+    """The opt-out flag of a choice column: choice -> trial_optout, choice_vote -> trial_optout_vote."""
+    return "trial_optout" + choice[len("choice"):]
+
+
+def _level_problems(df, cols, outcomes, opt_out):
+    """J9: each fact sits at one level (respondent, task, profile). -> [(check, severity, message, details)]
+
+    The table stores respondent and task facts once per profile row, so nothing in
+    the layout stops the copies from disagreeing; these checks do (#3681).
+    """
+    import pandas as pd
+    out = []
+    by_task = df.groupby(["id", "task"], sort=False)
+    by_id = df.groupby("id", sort=False)
+    for groups, prefix, unit in ((by_task, "trial_", "task"), (by_id, "cov_", "respondent")):
+        bad = {}
+        for c in (c for c in cols if c.startswith(prefix)):
+            n = int((groups[c].nunique(dropna=False) > 1).sum())
+            if n:
+                bad[c] = n
+        if bad:
+            out.append(("conj_levels", "error",
+                        f"[J9] {prefix}* column(s) that vary within a {unit}: "
+                        + ", ".join(f"{c} ({n} {unit}s)" for c, n in bad.items()), tuple(bad)))
+    sizes = by_task.size().value_counts().sort_index()
+    if len(sizes) > 1:
+        out.append(("conj_levels", "warn",
+                    "[J9] tasks differ in their number of profile rows ("
+                    + ", ".join(f"{int(v)} tasks with {int(k)}" for k, v in sizes.items())
+                    + "): fine only if the design varied it; otherwise profiles that were shown are missing", ()))
+
+    keys = [df["id"], df["task"]]
+    for c in (c for c in outcomes if CHOICE.match(c)):
+        flag = optout_column(c)
+        chosen = pd.to_numeric(df[c], errors="coerce").groupby(keys).sum(min_count=1)
+        if flag not in cols:
+            # With one profile per task, rejecting it is the opt-out: the flag would be 1 - choice.
+            if (opt_out or {}).get(c) == "yes" and sizes.index.max() > 1:
+                out.append(("conj_optout", "warn",
+                            f"[J9] {c}: the design had an opt-out but the table has no {flag} "
+                            "(1 = took the opt-out, 0 = chose a profile, NA = did not answer)", (c,)))
+            continue
+        v = pd.to_numeric(df[flag], errors="coerce")
+        if (df[flag].notna() & ~v.isin([0, 1])).any():
+            out.append(("conj_optout", "error", f"[J9] {flag} must be 1, 0 or missing", (flag,)))
+            continue
+        f = v.groupby(keys).first()
+        wrong = int(((f == 1) & (chosen != 0)).sum() + ((f == 0) & (chosen != 1)).sum()
+                    + (f.isna() & chosen.notna()).sum())
+        if wrong:
+            out.append(("conj_optout", "error",
+                        f"[J9] {flag} disagrees with {c} in {wrong} tasks: 1 needs {c} = 0 on every profile, "
+                        f"0 needs one chosen profile, NA needs {c} = NA", (flag,)))
+    if "trial_optout" in cols and "choice" not in cols:
+        out.append(("conj_optout", "error",
+                    "[J9] trial_optout describes `choice`, which this table does not have; the flag for "
+                    "choice_<name> is trial_optout_<name>", ("trial_optout",)))
+    if "trial_answered" in cols and outcomes:
+        answered = df[outcomes].notna().any(axis=1).groupby(keys).any()
+        v = pd.to_numeric(df["trial_answered"], errors="coerce")
+        wrong = int((v.groupby(keys).first() != answered.astype(int)).sum())
+        if wrong or not v.isin([0, 1]).all():
+            out.append(("conj_optout", "error",
+                        f"[J9] trial_answered must be 1 when any outcome of the task is answered and 0 "
+                        f"otherwise ({wrong} tasks disagree)", ("trial_answered",)))
+    return out
+
+
 def _reserved_cov_problems(df, cols):
     """(column, problem) for reserved covariates whose values break their coding."""
     import pandas as pd
@@ -78,12 +147,13 @@ def _f(check: str, severity: str, message: str, table: str, details: tuple = ())
 
 
 def validate_conjoint_frame(df, *, label: str = "", opt_out: dict | None = None) -> Report:
-    """Check one conjoint table against rules J1-J7 and the intake floor.
+    """Check one conjoint table against rules J1-J9 and the intake floor.
 
     `opt_out` maps a choice column to its design_outcomes.csv value (yes/no/unknown).
     The table alone cannot say whether a task with no chosen profile is an opt-out,
     so without it (standalone use) such tasks only warn. red_up passes it: "no"
-    makes them an error, "yes" makes them silent, "unknown" keeps the warning.
+    makes them an error, "yes" allows them, "unknown" keeps the warning. A
+    trial_optout column (J9) states the opt-out in the table, and also ends the warning.
     """
     table = Path(label).stem if label else ""
     report = Report(label=label, profile="upload", kind="conjoint")
@@ -91,7 +161,7 @@ def validate_conjoint_frame(df, *, label: str = "", opt_out: dict | None = None)
     cols = list(df.columns)
     report.checks_run = ["conj_required_columns", "conj_duplicates", "conj_outcomes",
                          "conj_choice", "conj_rating", "conj_attributes", "conj_columns",
-                         "conj_pii_hint", "sample_floor"]
+                         "conj_pii_hint", "conj_levels", "conj_optout", "sample_floor"]
 
     # J1: rows and keys
     missing = [c for c in REQUIRED if c not in cols]
@@ -142,7 +212,7 @@ def validate_conjoint_frame(df, *, label: str = "", opt_out: dict | None = None)
                     out.append(_f("conj_choice", "error",
                                   f"[J3] {c}: {none} tasks with no chosen profile, but "
                                   "design_outcomes.csv says the design had no opt-out (opt_out=no)", table))
-                elif none and design != "yes":
+                elif none and design != "yes" and optout_column(c) not in cols:
                     out.append(_f("conj_choice", "warn",
                                   f"[J3] {c}: {none} tasks with no chosen profile -- valid only "
                                   "when the design offered an opt-out; say so in the script header "
@@ -152,14 +222,13 @@ def validate_conjoint_frame(df, *, label: str = "", opt_out: dict | None = None)
             if not pd.api.types.is_numeric_dtype(df[c]):
                 out.append(_f("conj_rating", "error", f"[J3] {c} is not numeric", table))
     if outcomes and not missing:
-        # A shown profile with no answer keeps its row when its task has any answer
-        # (README "Other rules", #3536); only a task with no answer at all is omitted.
+        # A task that was shown but not answered keeps its rows, every outcome NA (#3681).
+        # Counted, not warned about: it is how break-off and non-response are stored.
         rowna = df[outcomes].isna().all(axis=1)
-        task_na = rowna.groupby([df["id"], df["task"]]).all()
-        empty = int(task_na.sum())
-        if empty:
-            out.append(_f("conj_outcomes", "warn",
-                          f"[J3] {empty} tasks with no outcome at all; omit them", table))
+        report.stats["n_unanswered_tasks"] = int(rowna.groupby([df["id"], df["task"]]).all().sum())
+        # J9: facts at one level agree across the rows that repeat them
+        for check, severity, msg, details in _level_problems(df, cols, outcomes, opt_out):
+            out.append(_f(check, severity, msg, table, details))
 
     # J4: attributes, as displayed text
     attrs = [c for c in cols if c.startswith("attr_")]
@@ -229,9 +298,12 @@ def validate_conjoint_frame(df, *, label: str = "", opt_out: dict | None = None)
     if "id" in cols:
         n = int(df["id"].nunique())
         report.stats["n_respondents"] = n
+        # Respondents who answered nothing are kept, but do not count towards the floor.
+        if outcomes:
+            n = int(df.loc[df[outcomes].notna().any(axis=1), "id"].nunique())
         if n < MIN_IDS:
             out.append(_f("sample_floor", "warn",
-                          f"{n} unique ids; IRW intake policy sets a flat floor of {MIN_IDS}", table))
+                          f"{n} unique ids with an answer; IRW intake policy sets a flat floor of {MIN_IDS}", table))
     report.stats["n_rows"] = int(len(df))
     out.extend(check_name(table))
     # The write-path PII screen (#3227). The registry had no PII check for any
