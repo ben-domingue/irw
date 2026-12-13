@@ -15,6 +15,8 @@
 ##between); set k uses cards listed in the SPSS variable label of Choice<k> (e.g. Choice01:
 ###12 - #01 - #11), in that left-to-right order (profile 1-3), checked against the questionnaire.
 ##Every respondent saw the same 12 sets: one table, no blocks.
+##The card number is not kept (it was trial_card until 2026-12-13): it belongs to a profile, not a task, and the 12
+##cards are the 12 attribute combinations, one to one (#3681).
 ##Outcome: choice, "Welches dieser Produkte würden Sie kaufen?" (Which of these products would
 ##you buy?). Opt-out: "Keines dieser 3 Produkte" (None of these 3 products, coded 0 in the
 ##source) is a fixed alternative without attributes, so not a profile: those sets have choice = 0
@@ -66,7 +68,7 @@ d <- merge(long, sets, by = "task", allow.cartesian = TRUE)
 d[, choice := as.integer(profile == pick)]
 d <- merge(d, pr, by = "card")
 d <- d[, .(id, task, profile, choice, attr_packaging_material = mat, attr_biodegradability = bio,
-           attr_extra_shelf_life = shelf, attr_price = price, trial_card = card)]
+           attr_extra_shelf_life = shelf, attr_price = price)]
 cv <- data.table(id = as.integer(s$ID),
                  trial_info = c("with information about bioplastic", "without information about bioplastic")[as.integer(s$Group)])
 lab <- function(v) { z <- as.character(as_factor(s[[v]], levels = "labels")); z[z == "Prefer not to answer"] <- NA; z }
@@ -80,5 +82,6 @@ nm <- c(paste0("cov_envcon", 1:5), paste0("cov_foodwaste", 1:4), paste0("cov_fns
 for (i in seq_along(codes)) cv[, (nm[i]) := as.integer(zap_labels(s[[codes[i]]]))]
 d <- merge(d, cv, by = "id")
 stopifnot(!anyNA(d$trial_info), d[, sum(choice), .(id, task)][, all(V1 <= 1)])
+stopifnot(nrow(unique(d[, .SD, .SDcols = patterns("^attr_")])) == 12)
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "findrik_2026_bioplastic_packaging.csv"))
