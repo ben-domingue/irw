@@ -10,8 +10,10 @@
 ##kennedy_2023_hr_partner_s2 (1,218 respondents). Each respondent: 5 tasks (cjnum) x 2 profiles; per task one
 ##profile `chosen` (exactly one per task, checked; forced choice, no opt-out) and per profile an `acceptable`
 ##judgement (0/1, stored as rating_acceptable: a 0/1 judgement of each profile, not a pick among profiles).
-##Tasks where the choice is missing (NA in the source) are dropped (311 tasks study 1, 1,004 study 2); a missing
-##`acceptable` alone stays NA. Profile 1/2 = row order within a task (choiceNum c<task>c<k>: k = profile) - the deposit
+##The choice is missing (NA in the source) in 311 tasks of study 1 and 1,004 of study 2. Those known to have been shown are kept
+##with choice NA and any `acceptable` judgement (#3681; all were dropped until 2026-12-13): a profile of the task was judged, or a
+##later task has an answer. The others come after the respondent's last answer, or the respondent answered nothing; nothing says
+##they were shown, and they are left out (the script prints the counts). A missing `acceptable` alone stays NA. Profile 1/2 = row order within a task (choiceNum c<task>c<k>: k = profile) - the deposit
 ##marks the position by that suffix.
 ##LABELS: tags only. The deposit stores dummy-coded levels with short tags and ships no codebook; the paper could not
 ##be located, so neither the displayed attribute wording nor the question wording is recoverable. The profile is a
@@ -41,11 +43,15 @@ one <- function(f, idcol, fam, name) {
                   profile = as.integer(sub("^c[0-9]+c", "", x$choiceNum)), choice = as.integer(x$chosen), rating_acceptable = as.integer(x$acceptable))
   stopifnot(!anyNA(d$profile), d[, .N, .(id, task, profile)][, all(N == 1)])
   for (k in names(fam)) {
-    M <- sapply(fam[[k]], function(v) as.numeric(x[[v]])); ok <- !is.na(d$choice); stopifnot(all(rowSums(M[ok, , drop = FALSE]) == 1))
+    M <- sapply(fam[[k]], function(v) as.numeric(x[[v]])); stopifnot(all(rowSums(M) == 1))
     d[[paste0("attr_", k)]] <- fam[[k]][max.col(M, ties.method = "first")]; d[[paste0("attr_", k)]][rowSums(is.na(M)) > 0] <- NA
   }
-  d <- d[, if (!anyNA(choice)) .SD, .(id, task)]
-  stopifnot(d[, sum(choice), .(id, task)][, all(V1 == 1)], d[, .N, .(id, task)][, all(N == 2)])
+  stopifnot(d[, uniqueN(is.na(choice)), .(id, task)][, all(V1 == 1)])
+  d[, resp := any(!is.na(choice) | !is.na(rating_acceptable)), .(id, task)][, last := max(0L, task[resp]), id]
+  keep <- d[, resp | task < last]
+  cat("tasks with no choice kept:", sum(keep & is.na(d$choice)) / 2, " left out:", sum(!keep) / 2, "\n")
+  d <- d[keep][, c("resp", "last") := NULL]
+  stopifnot(d[, sum(choice), .(id, task)][, all(is.na(V1) | V1 == 1)], d[, .N, .(id, task)][, all(N == 2)])
   setcolorder(d, c("id", "task", "profile", "choice", "rating_acceptable"))
   setorder(d, id, task, profile)
   fwrite(d, file.path(out, name))

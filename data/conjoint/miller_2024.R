@@ -20,9 +20,11 @@
 ##of a respondent's tasks, checked in the data): attrpos_<attr> = the row
 ##(1-6) at which the attribute appeared (F-<task>-<pos> holds the attribute name).
 ##Sample: the authors' filter (consent "I AGREE", not typing REMOVE at debrief) leaves 2,254
-##rows; a task is kept when its choice question was answered: 2,076 respondents (the authors'
-##Study1_Final.csv has 2,077, one with no answered choice; the article says "nearly 2,100"). Partial completers keep
-##the tasks they answered. Attention-check failures are kept (cov_attention_pass_1/_2).
+##rows; 2,076 respondents answered a choice question (the authors'
+##Study1_Final.csv has 2,077, one with no answered choice; the article says "nearly 2,100"). A task with no choice is kept, with choice NA
+##and whatever ratings were given, when the respondent is known to have reached it (#3681; all were dropped until 2026-12-13): it was
+##rated, a later task was answered, or the survey was finished (Finished). The other unanswered tasks belong to respondents who left and
+##are left out, with the 177 respondents who answered nothing; the script prints the counts. Attention-check failures are kept (cov_attention_pass_1/_2).
 ##Outcomes (one table, same tasks), wording from the Qualtrics header row:
 ##  choice: "At which of these destinations are you most interested in vacationing?"
 ##          Destination 1 / 2 / 3 / "None of these destinations". OPT-OUT: "None" tasks have
@@ -65,21 +67,25 @@ rows <- list()
 for (t in 1:10) for (p in 1:3) {
   ch <- r[[qn[[t]][2]]]; rt <- r[[paste0(qn[[t]][1], "_", p)]]
   stopifnot(all(ch %in% c("", paste("Destination", 1:3), "None of these destinations")), all(rt %in% c("", names(rl))))
-  d <- data.table(ResponseId = r$ResponseId, task = t, profile = p, answered = ch != "",
-                  choice = as.integer(ch == paste("Destination", p)), rating = unname(rl[rt]))
+  d <- data.table(ResponseId = r$ResponseId, task = t, profile = p, answered = ch != "", fin = r$Finished == "TRUE",
+                  choice = fifelse(ch == "", NA_integer_, as.integer(ch == paste("Destination", p))), rating = unname(rl[rt]))
   for (k in 1:6) {
     nm <- r[[sprintf("F-%d-%d", t, k)]]; lv <- r[[sprintf("F-%d-%d-%d", t, p, k)]]
     for (x in names(an)) { w <- nm == x; d[w, paste0("attr_", an[[x]]) := lv[w]]; d[w, paste0("attrpos_", an[[x]]) := k] }
   }
   rows[[length(rows) + 1]] <- d
 }
-d <- rbindlist(rows, use.names = TRUE, fill = TRUE)[answered == TRUE][, answered := NULL]
+d <- rbindlist(rows, use.names = TRUE, fill = TRUE)
+d[, resp := any(answered | !is.na(rating)), .(ResponseId, task)][, last := max(0L, task[resp]), ResponseId]
+d[, keep := resp | task < last | fin]
+cat("tasks with no choice kept:", d[keep & !answered, .N] / 3, "(rated:", d[resp & !answered, .N] / 3, ") left out:", d[!keep & !answered, .N] / 3, "\n")
+d <- d[keep == TRUE][, c("answered", "fin", "resp", "last", "keep") := NULL]
 at <- paste0("attr_", an)
 stopifnot(!anyNA(d[, ..at]), d[, all(sapply(.SD, function(x) all(x != ""))), .SDcols = at])
 f <- fread(file.path(raw, "Study1_Final.csv"))
 ## cross-check against the authors' cleaned file
 chk <- f[!is.na(choice), .(ResponseId, task, profile, fc = choice, fr = rating, ft = as.character(temp), fn = recentnews)][
-  d, on = .(ResponseId, task, profile)]
+  d[!is.na(choice)], on = .(ResponseId, task, profile)]
 stopifnot(chk[, all(!is.na(fc))], chk[, all(fc == choice)], chk[, all(ft == attr_temperature)], chk[, all(fn == attr_recent_news)],
           chk[, all((is.na(fr) & is.na(rating)) | fr == rating, na.rm = TRUE)])
 pl <- c(D = "Democrat", I = "Independent", R = "Republican", O = "Other")  # Study1_Final_Codebook.txt, pid
@@ -93,8 +99,8 @@ stopifnot(!anyDuplicated(cv$ResponseId), all(r$education %in% c(names(el), "10")
 cv[, cov_education := unname(el[r$education[match(ResponseId, r$ResponseId)]])]
 d <- cv[d, on = "ResponseId"]
 ids <- unique(r$ResponseId); d[, id := match(ResponseId, ids)][, ResponseId := NULL]
-stopifnot(uniqueN(d$id) == 2076, !anyDuplicated(d[, .(id, task, profile)]), d[, .N, .(id, task)][, all(N == 3)],
-          d[, sum(choice), .(id, task)][, all(V1 <= 1)])
+stopifnot(uniqueN(d$id) == 2077, uniqueN(d[!is.na(choice)]$id) == 2076, !anyDuplicated(d[, .(id, task, profile)]), d[, .N, .(id, task)][, all(N == 3)],
+          d[, sum(choice), .(id, task)][, all(is.na(V1) | V1 <= 1)], !anyNA(d$cov_party_id))
 setcolorder(d, c("id", "task", "profile", "choice", "rating", at, paste0("attrpos_", an)))
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "miller_2024_backsliding_travel.csv"))

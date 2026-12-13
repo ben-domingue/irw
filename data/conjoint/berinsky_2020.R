@@ -18,7 +18,10 @@
 ##respondent and profile == 2 - imm_num %% 2. The Qualtrics report shows two survey branches:
 ##about 1,385 respondents saw 7 pairs, about 236 saw 10 pairs (the data agree: tasks 8-10 have
 ##~228 answers). The branch variable is not in the data; it is visible as the number of tasks.
-##Tasks a respondent did not answer (no choice and no rating) are omitted:
+##A task with no choice and no rating is kept, with the outcomes NA, when the respondent is known to have passed it (#3681; all were
+##omitted until 2026-12-13): a later task was answered, or the legal-immigration question asked after the conjoint was. Only pairs of
+##the respondent's own branch count (10 for cov_religion 3-9, 7 otherwise; pairs 8-10 were never given to the rest). The other
+##unanswered pairs belong to people who left, and are left out; the script prints the counts.
 ##1,627 respondents keep at least one answered task (1,623 with a choice). The article reports
 ##1,571 respondents; the deposit has 1,737 caseids and the difference is not explained (the
 ##authors' code applies no respondent filter beyond the analysis subsets).
@@ -105,7 +108,12 @@ d[, cov_education := txt(s$education_resp, c("Did not graduate from high school"
   "Some college, but no degree", "2-year college degree", "4-year college degree",
   "Postgraduate degree (MA, MBA, MD, JD, PhD, etc.)"))]
 d[, cov_party_id := txt(s$pid, c("Democrat", "Republican", "Independent", "Other Party"))]
-d <- d[d[, .I[any(!is.na(choice) | !is.na(rating))], .(id, task)]$V1]   # task-level: a shown profile stays
+d[, resp := any(!is.na(choice) | !is.na(rating)), .(id, task)][, last := max(0L, task[resp]), id]
+d[, given := task <= fifelse(cov_religion %in% 3:9, 10L, 7L)]
+stopifnot(d[resp == TRUE, all(given)])
+d[, keep := resp | (given & (task < last | !is.na(cov_legal_immigration)))]
+cat("unanswered tasks kept:", d[keep & !resp, .N] / 2, " left out:", d[!keep & given, .N] / 2, " never given:", d[given == FALSE, .N] / 2, "\n")
+d <- d[keep == TRUE][, c("resp", "last", "given", "keep") := NULL]   # a profile with no outcome in a kept task stays
 stopifnot(!anyNA(d[, .SD, .SDcols = patterns("^attr_")]), d[, sum(choice), .(id, task)][!is.na(V1), all(V1 == 1)])
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "berinsky_2020_immigrant_admission.csv"))

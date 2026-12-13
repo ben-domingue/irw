@@ -34,7 +34,8 @@
 ##    operate in the best interest of the American people?" codebook codes 1 = Not at all, 2 = Not too
 ##    much, 3 = A fair amount, 4 = A great deal (export holds text).
 ##  The Code Book also lists Q232 (qualification 1-7) in block 1 only; it is not in the export.
-##Rows with no outcome are omitted (tasks a respondent did not reach). 4,334 respondents answered
+##Rows with no outcome are omitted (tasks a respondent did not reach: the export holds no profiles for any of them; checked for
+##issue #3681). 4,334 respondents answered
 ##pair 1; 4,042 completed all 5 pairs (the authors' analysis sample, set-up script "N= 4042"); the
 ##partial respondents are KEPT here with the tasks they answered.
 ##Dropped (PII FOUND): IPAddress, LocationLatitude/Longitude, zip, Lucid rid, Qualtrics ResponseId;

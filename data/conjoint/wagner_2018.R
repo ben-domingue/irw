@@ -30,7 +30,9 @@
 ##Tables: wagner_2018_vaccine_attributes (DCE A), wagner_2018_vaccine_program (DCE B). id is one integer key shared by
 ##both tables (the same parent). trial_clinic = clinic number. No respondent covariates kept (demographic columns d*
 ##are recorded on single rows and disagree between the A and B forms for 422 parents).
-##Cleaning: sets with no recorded choice are omitted (453 sets), plus 2 sets with both or neither alternative marked
+##Unanswered sets (453): a blank set on a printed form whose other sets are answered was shown and is kept with choice NA (44 sets, see
+##issue #3681; all were omitted until 2026-12-13). The 409 sets of forms with no answer at all are left out: 89 of those 91 forms are all the
+##forms of clinics 46, 47 and 49, where the experiments look not to have been run or not entered. Cleaning: 2 sets with both or neither alternative marked
 ##(26_1 DCE A set 4, 31_11 DCE B set 3); the 'r' prefix of alternativeno is missing for some clinics (e.g. 26) and is
 ##normalised; parents 15_16 (DCE B rows duplicated) and 20_1 (rows of
 ##both forms duplicated/inconsistent) dropped.
@@ -63,15 +65,17 @@ stopifnot(x[, .N, .(rid, version, set, alternative)][, all(N == 1)], x[, all(alt
 x[, key := match(rid, sort(unique(rid)))]
 s <- x[, .(nch = sum(choice, na.rm = TRUE), nna = sum(is.na(choice)), n = .N), .(key, version, set)]
 stopifnot(s[, all(n == 2)])
-cat("sets dropped: unanswered", s[nna == 2, .N], "; both or neither marked", s[nna == 0 & nch != 1, .N], "\n")
-x <- merge(x, s[nna == 0 & nch == 1, .(key, version, set)], by = c("key", "version", "set"))
+cat("sets dropped: both or neither marked", s[nna == 0 & nch != 1, .N], "\n")
+s[, form_answered := any(nna == 0), .(key, version)]
+cat("blank sets kept:", s[nna == 2 & form_answered, .N], " left out:", s[nna == 2 & !form_answered, .N], "\n")
+x <- merge(x, s[(nna == 0 & nch == 1) | (nna == 2 & form_answered), .(key, version, set)], by = c("key", "version", "set"))
 x[, alternativeno := sub("^r?", "r", alternativeno)]
 build <- function(ver, look, tname, pre) {
   d <- merge(x[version == ver], look, by.x = "alternativeno", by.y = "alt_id")
   d[, `:=`(id = key, task = as.integer(set), profile = as.integer(alternative), choice = as.integer(choice), trial_clinic = as.integer(clinic))]
   keep <- c("id", "task", "profile", "choice", grep("^attr_", names(look), value = TRUE), "trial_clinic")
   d <- d[, ..keep]
-  stopifnot(!anyNA(d), d[, .N, .(id, task)][, all(N == 2)], d[, sum(choice), .(id, task)][, all(V1 == 1)])
+  stopifnot(!anyNA(d[, !"choice"]), d[, .N, .(id, task)][, all(N == 2)], d[, sum(choice), .(id, task)][, all(is.na(V1) | V1 == 1)])
   setorder(d, id, task, profile)
   fwrite(d, file.path(out, paste0(tname, ".csv")))
 }
