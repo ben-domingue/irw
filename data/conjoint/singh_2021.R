@@ -17,8 +17,12 @@
 ##ninguna"); the authors' code uses the same string (English "Compulsory voting with no punishment"),
 ##kept as stored. task = contest_no, profile = Profile (1/2), both recorded.
 ##choice = Chosen_country (1 = profile chosen). Forced choice: every answered contest has exactly one
-##chosen profile (checked). 2,242 contests (all profiles NA) were not answered and are dropped;
-##respondents with no answered contest disappear.
+##chosen profile (checked). 2,242 contests (both profiles NA) were not answered. Those the respondent is known
+##to have reached are kept with choice NA (#3681; all were dropped until 2026-12-13): a later contest was
+##answered, or any of the questions asked after the conjoint was (Female, Age, Income, Education, IMC: answered by
+##98% of those who answered all five contests and by 2% of those who answered none). The others
+##(counted by the script) come after the last recorded answer of a respondent who left, so the file does not say whether
+##they were shown; they are left out.
 ##Randomization restrictions, level probabilities and attribute order are not documented in the deposit.
 ##The authors' analysis keeps respondents who passed an instructed-response attention check (IMC ==
 ##"Otra"); all respondents are kept here with cov_attention_pass (1 = "Otra", 0 = any other answer,
@@ -48,8 +52,12 @@ d[, `:=`(cov_gender = c(Femenino = "female", Masculino = "male", Otra = "other")
          cov_attention_pass = fifelse(na(s$IMC) == "Otra", 1L, 0L))]
 d[, cov_gender := unname(cov_gender)]
 stopifnot(d[, all(is.na(choice)) | all(!is.na(choice)), .(id, task)]$V1)
-d <- d[!is.na(choice)]
-stopifnot(d[, sum(choice), .(id, task)][, all(V1 == 1)], d[, .N, .(id, task)][, all(N == 2)])
+past <- unique(d$id[rowSums(!is.na(sapply(s[, .(Female, Age, Income, Education, IMC)], function(x) na(as.character(x))))) > 0])
+d[, last := max(0L, task[!is.na(choice)]), id]
+keep <- d[, !is.na(choice) | task < last | id %in% past]
+cat("unanswered contests kept:", sum(keep & is.na(d$choice)) / 2, " left out:", sum(!keep) / 2, "\n")
+d <- d[keep][, last := NULL]
+stopifnot(d[, sum(choice), .(id, task)][, all(is.na(V1) | V1 == 1)], d[, .N, .(id, task)][, all(N == 2)])
 stopifnot(!anyNA(d[, .SD, .SDcols = patterns("^attr_")]))
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "singh_2021_chile_democracy.csv"))

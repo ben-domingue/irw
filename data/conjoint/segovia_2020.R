@@ -20,7 +20,8 @@
 ##    ahora que los siguientes candidatos han pasado a la segunda vuelta de la elección
 ##    presidencial. Por favor, revise la información y dígame, ¿a cuál de estos dos candidatos
 ##    preferiría Ud. como presidente de Chile?" Forced choice. 2,245 of 9,000 tasks have no
-##    recorded choice (voto missing; the code "Seleccionar" never occurs) and are omitted.
+##    recorded choice (voto missing; the code "Seleccionar" never occurs): kept, with choice NA (#3681; they
+##    were omitted until 2026-12-13). All count as shown: the levels were drawn when each question was asked.
 ##Attributes: level text = the deposit's Spanish value labels. Stata cut four labels at 60
 ##characters; they are completed here from the same phrases elsewhere in the labels and in
 ##the article: "... todos los es" -> "todos los estudiantes", "... todos los" -> "todos los
@@ -35,8 +36,8 @@
 ##-> female), cov_survey_weight (pond, "Ponderador"; the authors weight every model with it).
 ##Dropped: SbjNum (interview id, re-keyed to integers), id (row id), Candidato2 (the authors'
 ##recode of missing choices to 0), new_d01 / new2_d01 (recodes of d01).
-##N: 1,800 respondents in the deposit, matching the article; 1,542 have at least one answered
-##task and are in the table (258 answered none). Spot check: weighted LPM of choice on the attributes
+##N: 1,800 respondents in the deposit, matching the article, all in the table; 258 answered no task.
+##They have ids 1543-1800, so the ids of the 1,542 others are those of earlier versions. Spot check: weighted LPM of choice on the attributes
 ##reproduces appendix Table A1 (free university in favour 0.174, optimism 0.049, Frente Amplio
 ##-0.067, constant 0.362) exactly.
 library(haven); library(data.table)
@@ -58,9 +59,10 @@ d <- data.table(sbj = as.numeric(s$SbjNum), task = as.integer(s$par), profile = 
 stopifnot(uniqueN(d$sbj) == 1800, d[, .N, .(sbj, task)][, all(N == 2)], all(d$profile %in% 1:2),
           !anyNA(d[, .SD, .SDcols = patterns("^attr_")]), all(d$cov_gender %in% c("male", "female")),
           d[, uniqueN(attr_free_university)] == 2, d[, uniqueN(attr_future)] == 2, d[, uniqueN(attr_past)] == 2)
-d <- d[!is.na(choice)]
-stopifnot(d[, .(.N, sum(choice)), .(sbj, task)][, all(N == 2 & V2 == 1)])
-d[, id := match(sbj, sort(unique(sbj)))][, sbj := NULL]
+stopifnot(d[, .(.N, sum(choice)), .(sbj, task)][, all(N == 2 & (is.na(V2) | V2 == 1))], d[, uniqueN(is.na(choice)), .(sbj, task)][, all(V1 == 1)],
+          d[is.na(choice), .N] == 2 * 2245)
+ans <- d[!is.na(choice), sort(unique(sbj))]
+d[, id := match(sbj, c(ans, setdiff(sort(unique(sbj)), ans)))][, sbj := NULL]
 setcolorder(d, c("id", "task", "profile", "choice"))
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "segovia_2020_candidate_emotions.csv"))

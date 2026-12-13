@@ -3,11 +3,11 @@
 ##cooperation with the far-right in parliament. Comparative Political Studies.
 ##https://doi.org/10.1177/00104140261448429
 ##Replication data: Harvard Dataverse doi:10.7910/DVN/NPYXMK, CC0 1.0. File read:
-##data/survey_cj.rds (long, one row per respondent x conjoint round x profile, plus one row for
+##data/survey.rds (Finished only) and data/survey_cj.rds (long, one row per respondent x conjoint round x profile, plus one row for
 ##each respondent without conjoint data). codebooks/analysis_codebook.csv,
 ##tables/Table_1_conjoint_attributes_and_levels.csv (English translation of the levels),
 ##Table_2_example_choice_situation.csv and cordon_dilemma_replication.Rmd were read as text.
-##Usage: Rscript gross_2026.R <dir holding survey_cj.rds> <output dir>
+##Usage: Rscript gross_2026.R <dir holding survey_cj.rds and survey.rds> <output dir>
 ##
 ##German online survey (Qualtrics, 9 Aug - 20 Sep 2024, German; samples from Saxony, Thuringia
 ##and Western Germany, pooled by the authors with region as a moderator: one table, region in
@@ -24,7 +24,9 @@
 ##  choice = cj_elect "Candidate choice" (0/1; no opt-out). In 45 rounds neither profile is
 ##    chosen and both ratings are NA: the source codes an unanswered round 0/0 (the wide
 ##    survey.rds has fewer non-missing cjr<k>_elect in later rounds: 2,773 / 2,756 / ...).
-##    These 45 rounds are dropped as having no outcome.
+##    All 45 come after the respondent's last answer. Those of respondents who finished the survey (Finished) were
+##    passed, so they are kept with choice and rating NA (#3681; dropped until 2026-12-13). Those of the 17 who left at
+##    the conjoint (Progress 59-63%) may not have been shown and are left out; the script prints both counts.
 ##  rating = cj_skalo "Candidate thermometer", -5..+5 as stored (the survey's party/politician
 ##    thermometers use the same -5..+5 scale; higher = more positive); 90 profile ratings are
 ##    missing (NA, row kept for its choice).
@@ -62,8 +64,11 @@ d <- s[, .(id, task = as.integer(cjround), profile = as.integer(cjprofile), choi
            cov_duration_sec = as.integer(duration_sec))]
 d[, nch := sum(choice), .(id, task)]
 stopifnot(d[nch == 0, all(is.na(rating))], d[, all(nch <= 1)])
-d <- d[nch == 1][, nch := NULL]
-stopifnot(!anyNA(d[, .(choice)]), !anyNA(d[, .SD, .SDcols = patterns("^attr_")]),
-          d[, sum(choice), .(id, task)][, all(V1 == 1)], all(d$rating %in% c(-5:5, NA)))
+w <- as.data.table(readRDS(file.path(raw, "survey.rds")))
+fin <- s[ResponseId %in% w[Finished == TRUE, ResponseId], unique(id)]
+cat("unanswered rounds kept:", d[nch == 0 & id %in% fin, .N] / 2, " left out:", d[nch == 0 & !id %in% fin, .N] / 2, "\n")
+d <- d[nch == 1 | id %in% fin][nch == 0, choice := NA_integer_][, nch := NULL]
+stopifnot(!anyNA(d[, .SD, .SDcols = patterns("^attr_")]),
+          d[, sum(choice), .(id, task)][, all(is.na(V1) | V1 == 1)], all(d$rating %in% c(-5:5, NA)))
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "gross_2026_cordon_dilemma.csv"))
