@@ -14,6 +14,7 @@ Batches that emit these columns in different orders are both correct.
 |---|---|
 | `table` | Identifier used to link to the IRW response data. |
 | `section_id` | Identifier for a group of items that share a common context; functions like `item_family`, annotating testlets and grouped items. |
+| `subscale` | Optional. Name of the subscale the source assigns the item to, e.g. `Conscientiousness`. See "Subscales" below. |
 | `item` | Persistent identifier for the probe being used to measure — matches the core IRW dataset's `item` field exactly. |
 | `instrument` | Full, human-readable name or title for the instrument identified by `table`. |
 | `language` | Language the instrument was administered in, named plainly (`German`, `Spanish`) rather than as a code. Present when that language is not English. A multi-language administration lists every language, semicolon-separated (`English; Turkish; Dutch; German`) — see "Administered language" below. |
@@ -32,6 +33,17 @@ never be recorded in both fields. If framing or task-level text applies across t
 table, record it once in `instructions`. If it is specific to a subset of items sharing
 a `section_id` (e.g. a passage or context given before a testlet), record it in
 `section_prompt` only, even if it superficially resembles instructional language.
+
+**Subscales.** `subscale` (optional, ruled 2026-12-13, irw#3861) says which part of the instrument's
+scoring structure an item belongs to. `section_id` says which items were presented together. The
+two can differ, so never use one for the other. Rules:
+
+- Use the source's own assignment: a scoring key, codebook or paper, or item codes that name the
+  subscale. Never assign items by reading their wording or from a factor analysis of our own.
+- Write the full name (`Conscientiousness`, not `C`), the same on every row of an item.
+- An item scored on more than one subscale lists them separated by `; `. An item on none is blank.
+- Leave the column out when the table holds a single scale or the source gives no assignment.
+- It does not record keying. A reverse-keyed item carries the same subscale name as the others.
 
 **Administered language.** For a study administered in a language other than English,
 the four text fields hold the wording respondents actually read, verbatim, `language`
@@ -134,7 +146,8 @@ inspect a live example yourself before assuming this is exhaustive, sheets can v
 - **sections** (gid=971697782): `table, section_id, section_prompt` — one row per section;
   use a single trivial `section_id` (e.g. `<table>_1`) with blank `section_prompt` when the
   instrument has no real testlet/passage grouping, rather than omitting the tab.
-- **items** (gid=653192405): `table, section_id, item, item_text, correct_response`
+- **items** (gid=653192405): `table, section_id, item, item_text, correct_response`, plus
+  `subscale` where it applies
 - **responses** (gid=1308795295): `table, section_id, item, option_text, resp` (or
   `raw_resp` in place of `resp` — see above)
 

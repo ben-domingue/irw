@@ -656,6 +656,8 @@ produce data shaped like them before merging:
 
 - **instrument/instructions** — full instrument name + literal instructions text that
   applies to the entire table regardless of `section_id`.
+- **subscale** — optional; the source's own assignment of each item to a subscale, written as a full
+  name. Never inferred from wording. See "Subscales" in `references/itemtext_standard.md`.
 - **section_id/section_prompt** — only for testlets/shared-passage items, and scoped to
   just the items sharing that `section_id` (e.g. a passage or context given before a
   testlet). If the instrument has no such grouping, still emit one `section_id` per item

@@ -16,3 +16,7 @@ All four stored blanks as the text "NA"; they are now null. No other cell change
 **Left blank.** `psychtools_bfi`, `psychtools_msq`, `mpsycho_wilpat`, `gilbert_meta_58`, `gilbert_meta_81` and `gilbert_meta_82` have no `instructions`, and the source documents checked do not quote what respondents were told. The standard wants literal text there, so nothing was written in its place.
 
 `verify_3861.R` checks the NPI options against the codebook and the responses, and the MMRP labels against the sibling table. VERDICT: PASS on 2026-12-13.
+
+## `subscale` column (ruled 2026-12-13)
+
+`add_subscale.R` adds the optional `subscale` column (defined in `itemtext_standard.md`) to `psychtools_bfi` (5 subscales, 25 items) and `mft_validationandreplication` (6 subscales, 36 items). Uploaded to the same `irw_text` draft. Nothing else changed except that blanks stored as the text "NA" are now null.

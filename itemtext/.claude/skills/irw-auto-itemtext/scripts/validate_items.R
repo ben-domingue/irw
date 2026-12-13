@@ -84,6 +84,21 @@ if (!has_resp && is.na(raw_resp_col)) {
     cat("No resp or raw_resp/resp_raw column found at all -- output is incomplete.\n")
 }
 
+if ("subscale" %in% names(items)) {
+    cat("\n=== Subscale check ===\n")
+    sc <- trimws(ifelse(is.na(items$subscale), "", as.character(items$subscale)))
+    per_item <- tapply(sc, items$item, function(v) length(unique(v)))
+    uneven <- names(per_item)[per_item > 1]
+    if (length(uneven)) {
+        cat("FAIL: subscale differs between rows of the same item: ", paste(uneven, collapse = ", "), "\n", sep = "")
+    } else if (all(sc %in% c("", "NA"))) {
+        cat("FAIL: subscale is blank on every row -- leave the column out instead.\n")
+    } else {
+        n <- table(sc[!duplicated(items$item)])
+        cat("PASS: one subscale value per item (", paste0(ifelse(names(n) == "", "<blank>", names(n)), " ", n, collapse = ", "), ").\n", sep = "")
+    }
+}
+
 cat("\n=== Item set check ===\n")
 missing_from_items <- setdiff(unique(df$item), unique(items$item))
 extra_in_items <- setdiff(unique(items$item), unique(df$item))
