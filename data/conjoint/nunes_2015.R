@@ -7,7 +7,8 @@
 ##OLE2 signature and reads sheet 1). Usage: Rscript nunes_2015.R <dir holding CE_database.xls> <output dir>
 ##
 ##644 adult beach recreationists interviewed face to face at eight Catalan beaches, 14 Jun-15 Sep 2012. Two survey
-##types (A: 4 choice cards, B: 5 cards; one type per respondent, trial_survey_type). Each card: Beach A, Beach B and
+##types (A: 4 choice cards, B: 5 cards; one type per respondent, trial_survey_type). 136 respondents were given a single card of their
+##set (column `1card_pers` = 1), the others all of them. Each card: Beach A, Beach B and
 ##a third option "stay at home or do any recreational activity other than going to the beach" (status quo), which
 ##has no attributes: opt-out (opt_out = yes; its rows are dropped, choice is 0 on both profiles when chosen, 106
 ##of 2,395 answered cards). Outcome: choice among the three options (exact card wording not in the deposit).
@@ -21,9 +22,10 @@
 ##     respondent's reported travel minutes), the paper's Table 2 lists +5%/+10%/+15%; the two cannot be reconciled
 ##     from the files, so the stored value is kept as text ("0.2" = 0.2 x the reported travel time).
 ##Restrictions: none documented (36 profiles from a 2^2 x 3^2 design, orthogonal); level weights unknown.
-##Choices are missing (all three rows NA) for 497 of the 2,892 cards, including 4 respondents with none and 136
-##with only their first card answered (the paper does not say why); those cards are omitted (no outcome). One card
-##(id 196, card 1) has two options marked chosen and is dropped. Respondents kept: those with >= 1 answered card.
+##Choices are missing (all three rows NA) for 497 of the 2,892 cards. 478 are the cards that the 136 single-card respondents were
+##not given; they are left out. The other 19 (all the cards of 4 respondents, one card of a fifth) are kept with choice NA, since all 5
+##respondents finished the interview (#3681; omitted until 2026-12-13). Those 4 have ids 641-644, so the other ids are unchanged. One card
+##(id 196, card 1) has two options marked chosen and is dropped. All 644 respondents are kept.
 ##Covariates: cov_gender (sexe: man/woman -> male/female), cov_age (years, as recorded), cov_site (beach, case
 ##harmonised: Blanes, Barceloneta, Bogatell, De Castell, De la Fosca, Del Golfet, Gran de Palamos, Sabanell).
 ##Dropped: all other survey columns (interviewer name, interview date, place of birth/residence, postal-style
@@ -36,14 +38,16 @@ i <- which(bytes[1:2000] == sig[1] & c(bytes[2:2000], as.raw(0)) == sig[2])[1]
 stopifnot(identical(bytes[i:(i + 7)], sig))
 tf <- tempfile(fileext = ".xls"); writeBin(bytes[i:length(bytes)], tf)
 x <- as.data.table(suppressMessages(read_excel(tf, sheet = 1, guess_max = 1e5)))
-x <- x[, .(id, site, sexe, age, survey, choice_card, beaches, choice, risk = `risk...113`, water = `water...115`,
+x <- x[, .(one_card = `1card_pers`, id, site, sexe, age, survey, choice_card, beaches, choice, risk = `risk...113`, water = `water...115`,
   environ = `environ...117`, time)]
 stopifnot(nrow(x) == 8676, uniqueN(x$id) == 644, x[, .N, .(id, choice_card)][, all(N == 3)])
 cs <- x[, .(n1 = sum(choice, na.rm = TRUE), nna = sum(is.na(choice))), .(id, choice_card)]
 stopifnot(cs[, all(nna %in% c(0, 3))], cs[n1 > 1, .N] == 1)
 bad <- cs[n1 > 1]; x <- x[!(id == bad$id & choice_card == bad$choice_card)]
-x <- x[!is.na(choice)]
-stopifnot(x[, sum(choice), .(id, choice_card)][, all(V1 == 1)])
+stopifnot(x[, .(n = uniqueN(choice_card[!is.na(choice)]), one = one_card[1]), id][, all(n[one == 1] == 1) & sum(one == 1) == 136 & sum(n == 0) == 4 & all(n[one == 0] != 1)])
+x <- x[!is.na(choice) | one_card == 0]
+answered <- sort(unique(x[!is.na(choice)]$id))
+stopifnot(x[, sum(choice), .(id, choice_card)][, all(is.na(V1) | V1 == 1) & sum(is.na(V1)) == 19])
 stopifnot(x[beaches == "SQ", all(risk == "0" & time == 0)], x[beaches != "SQ", !any(risk == "0" | time == 0)])
 cov <- unique(x[, .(id, sexe = sexe, age = age, site = site)][, .(sexe = sexe[!is.na(sexe)][1], age = age[!is.na(age)][1], site = site[1]), id])
 sitefix <- c(barceloneta = "Barceloneta", blanes = "Blanes", bogatell = "Bogatell", sabanell = "Sabanell", `de castell` = "De Castell",
@@ -58,7 +62,7 @@ d <- p[, .(id, task = as.integer(choice_card), profile = ifelse(beaches == "A", 
     ptcs = "Parking, toilets, children's play area and first aid centre")[environ],
   attr_extra_travel_time = format(time, nsmall = 1), trial_survey_type = survey)]
 d <- merge(d, cov[, .(id, cov_gender = c(man = "male", woman = "female")[sexe], cov_age = ifelse(age >= 15 & age <= 100, as.integer(age), NA_integer_), cov_site = site)], by = "id")
-d[, id := match(id, sort(unique(id)))]
+d[, id := match(id, c(answered, setdiff(sort(unique(id)), answered)))]
 stopifnot(!anyNA(d[, .SD, .SDcols = patterns("^attr_")]), d[, .N, .(id, task)][, all(N == 2)])
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "nunes_2015_jellyfish_beach.csv"))
