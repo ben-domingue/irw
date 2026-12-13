@@ -22,20 +22,30 @@ Discrete choice experiments are in scope regardless of discipline (health, trans
 
 ## Layout
 
-One row per respondent × task × profile.
+One row per respondent × task × profile. A conjoint experiment has three levels of record, and each fact belongs to one of them:
+
+| level | key | columns |
+|---|---|---|
+| respondent | `id` | `cov_*` |
+| task | `id`, `task` | `trial_*` |
+| profile | `id`, `task`, `profile` | `attr_*`, `attrpos_*`, `choice*`, `rating*` |
+
+Respondent and task facts are repeated on every profile row, so `cov_*` is constant within `id` and `trial_*` within `id` × `task`; `irw_validate.conjoint` checks both (J9, #3681). A fact randomized or recorded per task is always a `trial_*` column, never a set of respondent columns (`cov_x_1`, `cov_x_2`, ...), and a detail that differs between the profiles of a task is an `attr_*` column. `irw_conj_respondents()`, `irw_conj_tasks()` and `irw_conj_profiles()` (Python: `irw.conj_respondents()`, ...) return the three levels as separate tables.
 
 | column | |
 |---|---|
 | `id` | respondent; never a platform worker ID |
 | `task` | task index within respondent, in the order shown |
 | `profile` | position within the task (1 = left or first) |
-| `choice` | 1 if this profile was chosen, else 0. With an opt-out, both profiles can be 0. |
+| `choice` | 1 if this profile was chosen, 0 if not, NA on every profile of a task that was not answered. With an opt-out, every profile can be 0. |
 | `rating` | a numeric judgement of this profile, stored as in the source, without rescaling or reversal. What it measures, its range and its direction are in `design_outcomes.csv`. |
 | `choice_<name>`, `rating_<name>` | further outcomes asked about the same tasks (e.g. "which would you vote for" and "which would reduce corruption most"); same coding as `choice`/`rating` |
 | `attr_<name>` | the level **as displayed**, as text (never a numeric code). An attribute the design left off this profile is the exact text `(not shown)`; never blank (below) |
 | `attrpos_<name>` | row position of the attribute, when attribute order was randomized |
 | `cov_<name>` | respondent covariates; a survey weight is `cov_survey_weight` |
 | `trial_<name>` | other task-level details, such as experiment arm. `trial_repeat_of` is reserved: on the rows of a task that repeats an earlier one (often task 1 shown again at the end, perhaps with the profiles swapped), the number of the task it repeats; NA elsewhere. The script header says whether the profiles were swapped. |
+| `trial_optout` | reserved, for a design with an opt-out: 1 = the respondent took the opt-out, 0 = chose a profile, NA = did not answer. It describes `choice`; the flag for `choice_<name>` is `trial_optout_<name>`. |
+| `trial_answered` | reserved, optional: 1 = any outcome of the task was answered, 0 = none was |
 
 Choice or rating:
 - `choice` (or `choice_<name>`) is a pick among the profiles of a task: 0/1, at most one 1 per task. A single-profile accept/reject (or vote/don't vote) question is also a `choice`, with `opt_out = yes`, since rejecting is the outside option.
@@ -60,17 +70,18 @@ In the text covariates, a refusal ("prefer not to say", "no answer") is NA, whil
 Other rules:
 - One experiment per table: one attribute set, one population, one fielding. **A population is one fielding**: one instrument fielded to one sample frame at one time, which may span countries. A multi-country fielding is one table when every country saw the same design and the same level text (translation aside); it is split into one table per country, named `<table>_<iso2>` (lowercase ISO 3166 alpha-2), when the attribute levels or the design differ by country (localized parties, currencies or place names; an attribute or level set that only some countries saw). A pooled table always carries `cov_country`. When the profiles are political actors (candidates, parties, leaders), the processing note says that effects may differ by country. A country table from a split may have fewer than 100 respondents; its note says so (Ben, 2026-11-15, #3536).
 - Drop derived variables (dummy codings, "co-partisan" flags). The authors' own coding of a displayed stimulus is not derived: the gender or ethnicity they assign to a photo, or the party they assign to a name, is kept as an `attr_` column next to the stimulus, since it cannot be recovered from the stimulus id (#3536).
-- Rows with no outcome are omitted, but a profile that was shown stays: when any outcome of its task was answered, the profile keeps its row with the unanswered outcome NA, so a task never loses a profile it displayed (#3536). A task with no answer at all is dropped.
-- A choice column is present on every profile of a task or on none of them.
-- Where `design_outcomes.csv` says `opt_out` is `no`, every task has exactly one chosen profile.
+- **Every task that was shown is kept** (#3681). An unanswered task keeps all its profile rows, with their attributes, and `choice` and `rating` are NA. A respondent who was shown tasks and answered none is kept the same way. This is how break-off and non-response are stored. In an answered task, a profile with no answer of its own also keeps its row (#3536). What cannot be kept is a task whose attribute levels the source did not save, or a respondent who left before the first task; the script header says how many were lost that way. Tables built before 2026-12-13 dropped unanswered tasks, and change only when they are rebuilt.
+- **An opt-out is stated, not implied.** A design with an opt-out and two or more profiles per task carries `trial_optout`. In a single-profile accept/reject design the flag is optional, since it is always `1 - choice`. "Opt-out" means any offered answer that picks no profile: neither, the status quo, no preference, don't know. After a build script, run `python3 data/conjoint/add_optout.py <table>.csv`, which adds the flag from `choice` and `design_outcomes.csv`; the tables it leaves alone, and why, are listed in the script. When the source cannot tell an opt-out from a skipped task, or scores another answer ("both") as 0 on every profile, say so in the header and the processing note and leave the flag out.
+- A choice column is answered on every profile of a task or on none of them.
+- Where `design_outcomes.csv` says `opt_out` is `no`, every answered task has exactly one chosen profile.
 - **`(not shown)`** is the one reserved `attr_` value: the design left this attribute off this profile (hidden attributes, arms that show a subset, clauses omitted by design). It is the same string in every table and language, so one equality test finds it across tables. Text respondents actually saw stays as displayed, even when it reads like an absence ("No information", "None"). A blank `attr_` cell would mean only that the level is missing in the source (not saved, unknown); such tasks are dropped or the table is held, so a blank cell is an error (J4). **Users:** software that reads `(not shown)` as missing, or drops a level with no attribute text, silently removes the whole manipulation wherever an attribute has one displayed level against `(not shown)`. Treat it as an ordinary level.
 - **Coded attributes.** An attribute whose displayed text no source gives keeps the deposit's codes, as deposited, in `attr_<name>_code`, as covariates do (`cov_gender_code`). The codes say which profiles share a level, which is all that position, task-order, fatigue, heterogeneity, consistency and response-time analyses need, and they support within-table effects up to the level's name. They do not say what a level was, so they are not comparable across tables and never enter the attribute crosswalk. The other attributes of the table keep their text. The script header and the processing note name the coded attributes and what each code is known to mean, if anything (#3474). `conj_metadata.csv` reports `levels_labelled`: `full` (no coded attribute), `partial` or `none` (every attribute coded), so users can filter coded tables out.
 
 ## Intake rules
 
 - **Licence.** CC0, CC BY, CC BY-SA or CC BY-NC (non-commercial is accepted, as elsewhere in IRW; a no-derivatives licence is not), confirmed from the Dataverse API, with no restricted files. The table's licence fields carry the deposit's licence. For a compilation that re-hosts other studies, the original study's licence governs.
-- **At least 100 respondents** per table.
-- **Keep every respondent with an outcome.** The authors' sample exclusions (duration or speeder cuts, attention-check drops, "drop independents and inconsistent partisans") are not applied: the table keeps the covariates the rule uses, and the processing note says "The authors' analysis sample excludes ...; reproduce it with ...". An analysis sample is the user's choice, and dropping cannot be undone (Ben, 2026-11-10; this overrides earlier builds that kept only the authors' valid cases).
+- **At least 100 respondents** who answered at least one task, per table.
+- **Keep every respondent who was shown a task.** The authors' sample exclusions (duration or speeder cuts, attention-check drops, "drop independents and inconsistent partisans") are not applied: the table keeps the covariates the rule uses, and the processing note says "The authors' analysis sample excludes ...; reproduce it with ...". An analysis sample is the user's choice, and dropping cannot be undone (Ben, 2026-11-10; this overrides earlier builds that kept only the authors' valid cases).
 - **Strip identifying columns:** MTurk, Prolific or panel worker IDs, IP addresses, GPS coordinates, and free-text personal information. Re-key respondent IDs to integers when the source ID is a platform ID.
 - **Levels as text where any source gives it.** Attribute levels are the text respondents saw, taken from the deposit, its codebook or value labels, the authors' code, or the article and its appendix. When no source gives the text but the deposit's codes stand one-to-one for the levels shown, the table is built with the codes (below, "Coded attributes"). Hold the deposit when the codes do not stand one-to-one for what was shown: the authors' recodes or coarsened levels (age bands, Low/Medium/High in place of the displayed values), dummies whose direction or reference level is unknown, or sources that disagree on what a code means. Hold it too when the level wording is licensed (for example, EQ-5D health states), even though codes carry no wording (Ben, 2026-11-10, #3474).
 - **Table names** follow `author_year_topic`: lowercase, at most 40 characters. `red_up` refuses a name already used in another IRW source.

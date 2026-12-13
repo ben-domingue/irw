@@ -4,7 +4,7 @@ A rankings table keeps the core column names but `resp` is a position, not a
 score: one row per respondent x task x marked position, `item` the option ranked
 (a candidate code, or a reserved value), `resp` = 1 for the first choice. The
 layout is the draft standard in `data/rankings/README.md`. Its rules are numbered
-R1-R8 so they cannot be confused with the core standard's C1-C7 or conjoint's J1-J8.
+R1-R8 so they cannot be confused with the core standard's C1-C7 or conjoint's J1-J9.
 
 The core checks would misread these tables (a position is not an ordered
 response, and a repeated item within a ballot is allowed), so this module runs

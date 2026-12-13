@@ -1,4 +1,4 @@
-"""Conjoint-table checks (irw_validate.conjoint, the draft standard's J1-J8)."""
+"""Conjoint-table checks (irw_validate.conjoint, the draft standard's J1-J9)."""
 import unittest
 
 import pandas as pd
@@ -80,10 +80,13 @@ class ConjointTest(unittest.TestCase):
         self.assertEqual(checks(df, "error"), set())
         self.assertNotIn("conj_outcomes", checks(df, "warn"))
 
-    def test_a_task_with_no_answer_at_all_warns(self):
-        df = table(choice=None)
-        df.loc[(df.id == 1) & (df.task == 1), "rating"] = None
-        self.assertIn("conj_outcomes", checks(df, "warn"))
+    def test_a_task_with_no_answer_at_all_is_kept_and_counted(self):
+        # #3681: break-off and non-response are stored, so no finding.
+        df = table()
+        df.loc[(df.id == 1) & (df.task == 1), ["choice", "rating"]] = None
+        r = validate_conjoint_frame(df, label="smith_2024_candidates.csv")
+        self.assertFalse([f for f in r.findings if f.check in ("conj_outcomes", "conj_choice")])
+        self.assertEqual(r.stats["n_unanswered_tasks"], 1)
 
     def test_no_chosen_profile_is_an_error_when_the_design_had_no_opt_out(self):
         df = table()
@@ -158,10 +161,6 @@ class ConjointTest(unittest.TestCase):
         self.assertIn("sample_floor", checks(table(), "warn"))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class ReservedCovariateTest(unittest.TestCase):
     """J8: reserved covariate names hold their fixed codings (data/conjoint/README.md)."""
 
@@ -187,3 +186,83 @@ class ReservedCovariateTest(unittest.TestCase):
 
     def test_repeat_of_must_be_a_task_number(self):
         self.assertIn("conj_columns", checks(table(trial_repeat_of="first"), "error"))
+
+
+class LevelTest(unittest.TestCase):
+    """J9: respondent and task facts agree on every row that repeats them (#3681)."""
+
+    def found(self, df, opt_out=None):
+        r = validate_conjoint_frame(df, label="smith_2024_candidates.csv", opt_out=opt_out)
+        return {(f.check, f.severity) for f in r.findings if f.check in ("conj_levels", "conj_optout")}
+
+    def opted_out(self, **over):
+        """Respondent 1 opts out of task 1 and does not answer task 2."""
+        df = table()
+        df["trial_optout"] = 0.0
+        t1, t2 = (df.id == 1) & (df.task == 1), (df.id == 1) & (df.task == 2)
+        df["choice"] = df["choice"].astype(float)
+        df.loc[t1, ["choice", "trial_optout"]] = [0, 1]
+        df.loc[t2, ["choice", "rating", "trial_optout"]] = None
+        for k, v in over.items():
+            df[k] = v
+        return df
+
+    def test_a_consistent_table_has_no_finding(self):
+        self.assertEqual(self.found(table(trial_arm="a")), set())
+
+    def test_trial_varying_within_a_task_is_an_error(self):
+        self.assertEqual(self.found(table(trial_arm=["a", "b"] * 4)), {("conj_levels", "error")})
+
+    def test_trial_varying_between_tasks_is_fine(self):
+        self.assertEqual(self.found(table(trial_arm=["a", "a", "b", "b"] * 2)), set())
+
+    def test_cov_varying_within_a_respondent_is_an_error(self):
+        self.assertEqual(self.found(table(cov_x=[1, 1, 1, 2, 5, 5, 5, 5])), {("conj_levels", "error")})
+
+    def test_a_partly_missing_cov_is_an_error(self):
+        self.assertEqual(self.found(table(cov_x=[1, 1, 1, None, 5, 5, 5, 5])), {("conj_levels", "error")})
+
+    def test_uneven_profiles_per_task_warn(self):
+        self.assertEqual(self.found(table().iloc[:-1]), {("conj_levels", "warn")})
+
+    def test_optout_flag_consistent_with_choice_passes(self):
+        self.assertEqual(self.found(self.opted_out(), {"choice": "yes"}), set())
+        self.assertEqual(checks(self.opted_out(), "error"), set())
+        self.assertNotIn("conj_choice", checks(self.opted_out(), "warn"))
+
+    def test_optout_flag_that_disagrees_with_choice_is_an_error(self):
+        for v in (0, 1, None):
+            self.assertIn(("conj_optout", "error"), self.found(self.opted_out(trial_optout=v)), v)
+
+    def test_optout_design_without_the_flag_warns(self):
+        self.assertEqual(self.found(table(), {"choice": "yes"}), {("conj_optout", "warn")})
+        self.assertEqual(self.found(table(), {"choice": "no"}), set())
+
+    def test_single_profile_accept_reject_needs_no_flag(self):
+        df = table()
+        self.assertEqual(self.found(df[df.profile == 1], {"choice": "yes"}), set())
+
+    def test_each_choice_column_has_its_own_flag(self):
+        df = self.opted_out().rename(columns={"choice": "choice_vote", "trial_optout": "trial_optout_vote"})
+        self.assertEqual(self.found(df, {"choice_vote": "yes"}), set())
+        df = df.rename(columns={"trial_optout_vote": "trial_optout"})
+        self.assertIn(("conj_optout", "error"), self.found(df))
+
+    def test_other_trial_optout_names_are_not_flags(self):
+        self.assertEqual(self.found(table(trial_optout_code="3")), set())
+
+    def test_trial_answered(self):
+        df = self.opted_out()
+        df["trial_answered"] = (~((df.id == 1) & (df.task == 2))).astype(int)
+        self.assertEqual(self.found(df), set())
+        self.assertIn(("conj_optout", "error"), self.found(self.opted_out(trial_answered=1)))
+
+    def test_respondents_with_no_answer_do_not_count_towards_the_floor(self):
+        df = pd.concat([table().assign(id=lambda d, k=k: d.id + 2 * k) for k in range(50)])
+        self.assertNotIn("sample_floor", checks(df, "warn"))
+        df.loc[df.id == 1, ["choice", "rating"]] = None
+        self.assertIn("sample_floor", checks(df, "warn"))
+
+
+if __name__ == "__main__":
+    unittest.main()

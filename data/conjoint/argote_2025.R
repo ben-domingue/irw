@@ -33,7 +33,8 @@
 ##"1 Izquierda" ... "10 Derecha", "No sé/ Ninguna"; the article's 1-10 left-right self-placement),
 ##cov_duration_sec (duration, whole wave-2 survey in seconds; = 60 x duration_min),
 ##cov_survey_weight (weight_joint, the census cell post-stratification weight of Appendix C) and
-##cov_weight_rake (the raking weight, Appendix C). The main text estimates are unweighted.
+##cov_weight_rake (the raking weight, Appendix C; the deposit has 0 on some rows of 740 respondents, 738 of
+##whom have one same positive weight on their other rows, which is used on all of them, #3681; 2 keep 0). The main text estimates are unweighted.
 library(data.table); library(haven)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 s <- as.data.table(read_dta(file.path(raw, "wave2_conjoint.dta")))
@@ -53,5 +54,7 @@ d <- s[, .(id, task = as.integer(set), profile = as.integer(posicion),
   trial_design_version = as.integer(version))]
 stopifnot(!anyNA(d[, .SD, .SDcols = patterns("^attr_")]), d[, sum(choice), .(id, task)][, all(V1 <= 1)])
 stopifnot(d[, sum(choice), .(id, task)][, sum(V1 == 0)] == 6184, d[, uniqueN(trial_design_version), id][, all(V1 == 1)])
+stopifnot(!anyNA(d$cov_weight_rake), d[cov_weight_rake > 0, uniqueN(cov_weight_rake), id][, all(V1 == 1)])
+d[, cov_weight_rake := max(cov_weight_rake), id]
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "argote_2025_ideology_candidates_chile.csv"))

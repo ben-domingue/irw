@@ -25,6 +25,8 @@
 ##after the no-option rows are removed), so recorded as observed. Attribute order fixed (assumed).
 ##Covariates kept (codes, no codebook, hence _code): cov_age (years), cov_gender_code (0/1/2), cov_education_code (1-6),
 ##cov_income_resp_rm (file inc_res, a number of Ringgit; period not stated).
+##One respondent (id 780) has another person's covariates on one row (card 1, option A: age 22, gender 1, education
+##3, income 1200; 58/0/5/4000 on the other 7); the row takes the respondent's values (#3681).
 ##Dropped: id_all/index counters, marital status, household composition, area of living, job, ethnicity.
 ##N vs paper: 799 respondents as in the article; the sheet's header row is read as an NA row and dropped.
 library(data.table); library(readxl)
@@ -47,5 +49,10 @@ d <- p[, .(id, task = as.integer(card), profile = as.integer(choset), choice = a
   cov_education_code = as.integer(edu), cov_income_resp_rm = as.integer(inc_res))]
 stopifnot(!anyNA(d[, .SD, .SDcols = patterns("^attr_|^task$|^profile$")]), d[, .N, .(id, task)][, all(N == 2)],
   d[, sum(choice), .(id, task)][, all(V1 <= 1)])
+cv <- grep("^cov_", names(d), value = TRUE)
+odd <- d[, .(n = uniqueN(.SD)), id, .SDcols = cv][n > 1, id]
+stopifnot(identical(as.integer(odd), 780L), d[id == 780, sum(cov_age == 58)] == 7)
+d[id == 780, (cv) := .SD[cov_age == 58][1], .SDcols = cv]
+stopifnot(d[, uniqueN(.SD), id, .SDcols = cv][, all(V1 == 1)])
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "kamaludin_2025_refrigerator_energy_label.csv"))
