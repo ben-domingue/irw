@@ -32,8 +32,11 @@
 ##wording and scale anchors are not in the deposit or the open text of the article (paraphrase).
 ##Not a choice. The own-life items q31-q36/q37 (the respondent's own situation) are covariates of
 ##the person, not the vignette, and are dropped.
-##Covariates: cov_gender (q22 value labels male/female), cov_age (q21, age in years at the wave;
-##"." -> NA for 7 rows), cov_language (NL/FR). trial_duplicate_deck = the file's duplicate_deck flag
+##Recorded once per wave, so task-level (#3681): trial_age (q21, age in years at the wave; "." -> NA for 7 rows) and
+##trial_language (NL/FR; cov_language until 2026-12-13; 5 respondents answered in both). 8 respondents have ages
+##more than one year apart across waves (up to 9); kept as deposited, so they may be two people sharing an id.
+##Covariates: cov_age = the age in the first wave with one; cov_gender (q22 value labels male/female; respondent
+##873 is female in three waves and male in wave 3: female). trial_duplicate_deck = the file's duplicate_deck flag
 ##("yes" on 35 rows = 5 vignette sets; meaning not documented, kept as is). Dropped: dates, timings,
 ##the wide-format low*/high* columns, COVID, health, contact, care, work items, open ends.
 ##No survey weight in the file. N vs paper: the 2022 paper reports 800 baseline respondents (wave
@@ -50,7 +53,13 @@ d <- data.table(id = as.integer(factor(k$id_res)), task = as.integer((k$wave - 1
                 attr_income = paste0("EUR ", lab(k$vig_inc), " per month"),
                 trial_wave = as.integer(k$wave), trial_deck = as.integer(k$vig_deck),
                 trial_duplicate_deck = ifelse(k$duplicate_deck == "yes", "yes", NA_character_),
-                cov_gender = lab(k$q22), cov_age = suppressWarnings(as.integer(k$q21)), cov_language = k$language)
+                trial_age = suppressWarnings(as.integer(k$q21)), trial_language = k$language,
+                cov_gender = lab(k$q22))
+stopifnot(d[, uniqueN(cov_gender), id][V1 > 1, identical(as.integer(id), 873L)], d[id == 873, uniqueN(trial_wave[cov_gender == "female"])] == 3)
+d[id == 873, cov_gender := "female"]
+setorder(d, id, task)
+d[, cov_age := trial_age[!is.na(trial_age)][1], id]
+stopifnot(d[, uniqueN(.SD), .(id, task), .SDcols = patterns("^trial_")][, all(V1 == 1)], d[, uniqueN(.SD), id, .SDcols = patterns("^cov_")][, all(V1 == 1)])
 stopifnot(!anyNA(d$rating), !anyNA(d[, .(attr_health, attr_social_relations, attr_engagement, attr_leisure, attr_religion, attr_income)]),
           d[, .N, .(id, task)][, all(N == 1)], all(d$cov_gender %in% c("male", "female")), d[, all(rating %in% 0:10)])
 setorder(d, id, task, profile)

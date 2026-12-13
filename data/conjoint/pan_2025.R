@@ -19,6 +19,10 @@
 ##no agreement has zero clauses (observed restriction: 1-8 clauses shown).
 ##choice = support_w2, "Support for CSR agreement" (Support = 1 / Oppose = 0; accept/reject of a
 ##single agreement, so opt_out = yes). Wording paraphrased (questionnaire not deposited).
+##rating_prob_attack_if_accept / rating_prob_attack_if_reject = accept_prob_chwar_w2 / reject_prob_chwar_w2, the
+##perceived probability (0-100) that China attacks Taiwan if the agreement is accepted / rejected, answered for each
+##agreement: the values differ between a respondent's agreements and the do-file analyses both as conjoint outcomes
+##(Figure 5). They were cov_prob_attack_if_accept / _if_reject until 2026-12-13 (#3681).
 ##trial_us_china_frame = random_usch_w2, a respondent-level randomized framing (none / US support /
 ##China threat / US support and China threat; "[Blank]" label -> "none").
 ##Task = row order within respondent (no task column; display order of the 5 agreements is not
@@ -29,8 +33,7 @@
 ##(ptyid: Pan-Green 0 / Pan-Blue 1), cov_natlid_chinese_or_both, cov_pro_unification,
 ##cov_pro_independence, cov_economy_over_security, cov_us_credible, cov_china_credible,
 ##cov_us_defend_no_indep / cov_us_defend_indep (1-4), cov_social_contact_china_live/born,
-##cov_prob_china_attack (0-100, before the agreements), cov_prob_attack_if_accept /
-##cov_prob_attack_if_reject (0-100, asked once per respondent). Qualtrics ResponseIds re-keyed;
+##cov_prob_china_attack (0-100, one value per respondent). Qualtrics ResponseIds re-keyed;
 ##start/end timestamps dropped. No survey weight in the deposit.
 library(haven); library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
@@ -50,7 +53,8 @@ txt <- c(ch_force_w2 = "China: Pledge to unify Taiwan without the use of force",
          tw_indep_w2 = "Taiwan: Pledge to renounce Taiwan's independence",
          tw_onech_w2 = "Taiwan: Recognize that both sides belong to one China",
          tw_invest_w2 = "Taiwan: Reduce restrictions on mainland China's investments in our country")
-d <- x[, .(id, task, profile = 1L, choice = as.integer(support_w2))]
+d <- x[, .(id, task, profile = 1L, choice = as.integer(support_w2),
+           rating_prob_attack_if_accept = round(accept_prob_chwar_w2, 4), rating_prob_attack_if_reject = round(reject_prob_chwar_w2, 4))]
 for (v in names(cl)) { stopifnot(all(x[[v]] %in% 0:1)); d[, (cl[[v]]) := ifelse(x[[v]] == 1, txt[[v]], "(not shown)")] }
 stopifnot(all(rowSums(x[, names(cl), with = FALSE]) >= 1), !anyNA(d$choice), x[, uniqueN(random_usch_w2), id][, all(V1 == 1)])
 d[, trial_us_china_frame := c("none", "US support", "China threat", "US support and China threat")[x$random_usch_w2]]
@@ -60,8 +64,9 @@ d[, `:=`(cov_gender = c("female", "male")[x$gender_w2 + 1L], cov_born_before_197
          cov_economy_over_security = x$economy_w2, cov_us_credible = x$us_credit_w2, cov_china_credible = x$ch_credit_w2,
          cov_us_defend_no_indep = x$usdef_noindep_w2, cov_us_defend_indep = x$usdef_indep_w2,
          cov_social_contact_china_live = x$soc_ch2_w2, cov_social_contact_china_born = x$soc_ch1_w2,
-         cov_prob_china_attack = x$prob_chwar_w2, cov_prob_attack_if_accept = round(x$accept_prob_chwar_w2, 4),
-         cov_prob_attack_if_reject = round(x$reject_prob_chwar_w2, 4))]
+         cov_prob_china_attack = x$prob_chwar_w2)]
+stopifnot(d[, all(rating_prob_attack_if_accept %between% c(0, 100) & rating_prob_attack_if_reject %between% c(0, 100))],
+          d[, uniqueN(.SD), id, .SDcols = patterns("^cov_")][, all(V1 == 1)])
 stopifnot(!anyNA(d$cov_gender), d[, .N, id][, all(N == 5)])
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "pan_2025_crossstrait_agreement.csv"))
