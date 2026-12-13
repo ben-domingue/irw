@@ -13,10 +13,13 @@
 ##(party lists, ages, town wording); the authors analyse them separately.
 ##
 ##(1) blackman_2021_tunisia_household: 1,193 face-to-face respondents in 5 governorates (Beja,
-##Bizerte, Sfax, Sidi Bouzid, Sousse); 709 answered at least one task and are kept. Profiles
+##Bizerte, Sfax, Sidi Bouzid, Sousse); 709 answered at least one task. All are kept. Profiles
 ##sex_k ... exper_k, k = 1..8; contest_k pairs them into 4 tasks (k = 1,2 -> task 1, ...);
 ##profile = position in the pair. choice_k: exactly one of the pair is 1 in every answered
-##task; 2,571 unanswered tasks (both NA) are dropped. trial_election = tassign_conjoint, the
+##task; 2,581 of the 4,772 tasks are unanswered (both NA) and are kept with choice NA (#3681; dropped until
+##2026-12-13). Every interview was finished (the end-of-interview item inroom_dur, "Were others in the room during the
+##interview?", has no blanks), so all respondents got past the conjoint. The deposit does not say why so many are blank; it varies by
+##governorate (in Sousse 1 of 240 respondents answered all four), so some interviewers may have skipped the tasks. trial_election = tassign_conjoint, the
 ##randomized election prompt read before the conjoint ("municipal" = local council elections,
 ##"natl_parl" = 2019 national parliamentary elections; codebook; the Arabic prompt is
 ##tinsert3). The interview was in Tunisian Arabic (tinsert3); the level text survives only in
@@ -65,8 +68,8 @@ h <- rbindlist(lapply(1:8, function(k) {
                   choice = as.integer(x[[paste0("choice_", k)]]))
   for (s in names(st)) z[, paste0("attr_", s) := as.character(x[[paste0(st[[s]], "_", k)]])]
   z }))
-h <- h[!is.na(choice)]
-stopifnot(h[, .(s = sum(choice), n = .N), .(id, task)][, all(s == 1 & n == 2)],
+stopifnot(!anyNA(x$inroom_dur),
+          h[, .(s = sum(choice), n = .N, k = uniqueN(is.na(choice))), .(id, task)][, all((is.na(s) | s == 1) & n == 2 & k == 1) & sum(is.na(s)) == 2581],
           !anyNA(h[, .SD, .SDcols = patterns("^attr_")]))
 age_yrs <- suppressWarnings(as.numeric(x$age_4_text))
 age_yrs[!(age_yrs %in% 18:100)] <- NA

@@ -17,8 +17,12 @@
 ##how many allies approve, civilian casualties, environmental damage. One row per pair in the
 ##source (s1_* = first option presented, s2_* = second); task = choiceNum, profile 1 = s1.
 ##Outcome: choice = which option was chosen (`choice` "Option 1"/"Option 2"); forced choice in
-##the data (exactly one chosen when answered). 1,439 unanswered pairs are omitted; 84
-##respondents answered none, so the table has 2,078 respondents.
+##the data (exactly one chosen when answered). Of 1,439 unanswered pairs, the
+##316 followed by an answered pair were shown and are kept with choice NA (#3681; omitted until 2026-12-13). The other 1,123
+##come after the respondent's last answer (115) or belong to 84 respondents who answered none (1,008). The
+##question order is not documented, but those 84 also left other items blank (98% answered employment, 85% the use-of-force
+##items, 74% the vignette, 26% its realism question), which looks like people leaving, so these pairs may not have been shown;
+##they are left out and the table has 2,078 respondents.
 ##Spot check: none reproducible from the deposit (results files are not included); weighted
 ##choice shares: nuclear option chosen 36% in realistic pairs, 43% of nuclear profiles in fully
 ##randomized pairs.
@@ -50,8 +54,9 @@ library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 s <- fread(file.path(raw, "BGG_mainstudy_choiceExperiment.csv"))
 stopifnot(uniqueN(s$id) == 2162, s[, .N, .(id, choiceNum)][, all(N == 1)])
-s <- s[!is.na(choice)]
-stopifnot(s[, all(choice %in% c("Option 1", "Option 2"))], s[, all(chosen == (choice == "Option 1"))])
+s[, last := max(0L, choiceNum[!is.na(choice)]), id]
+s <- s[!is.na(choice) | choiceNum < last]
+stopifnot(s[, all(choice %in% c("Option 1", "Option 2", NA))], s[!is.na(choice), all(chosen == (choice == "Option 1"))], s[is.na(choice), .N] == 316)
 att <- function(p) s[, .(attr_strike_type = get(paste0(p, "_strike")), attr_chance_of_success = get(paste0(p, "_chance")),
                          attr_military_casualties = get(paste0(p, "_mil")), attr_allies_approve = get(paste0(p, "_ally")),
                          attr_civilian_casualties = as.character(get(paste0(p, "_civ"))), attr_environmental_damage = get(paste0(p, "_env")))]
@@ -71,7 +76,7 @@ base <- s[, .(id = as.integer(id), task = as.integer(choiceNum), trial_randomiza
 d <- rbind(cbind(base, profile = 1L, choice = as.integer(s$choice == "Option 1"), att("s1"), cv),
            cbind(base, profile = 2L, choice = as.integer(s$choice == "Option 2"), att("s2"), cv))
 setcolorder(d, c("id", "task", "profile", "choice"))
-stopifnot(d[, sum(choice), .(id, task)][, all(V1 == 1)], !anyNA(d[, .SD, .SDcols = patterns("^attr_")]),
+stopifnot(d[, sum(choice), .(id, task)][, all(is.na(V1) | V1 == 1)], !anyNA(d[, .SD, .SDcols = patterns("^attr_")]),
           d[trial_randomization == "Realistic" & profile == 1, all(attr_strike_type == "Nuclear")],
           d[trial_randomization == "Realistic" & profile == 2, all(attr_strike_type == "Conventional")])
 setorder(d, id, task, profile)
