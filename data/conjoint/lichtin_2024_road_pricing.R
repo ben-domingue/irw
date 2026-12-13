@@ -25,8 +25,9 @@
 ##  rating: "How much would you favor or oppose Proposal A [B]?" (B_3_X / B_4_X), stored 1 = Strongly
 ##    favor, 2 = Somewhat favor, 3 = Neutral, 4 = Somewhat oppose, 5 = Strongly oppose (LOWER = more
 ##    favourable; kept raw, the authors' do-file reverses it for their figures). "Don't know" (9) -> NA.
-##Tasks with no recorded choice (1,094 of 17,240 respondent-tasks, 6%) are dropped whole (a choice column
-##must be on every profile of a task); no other tasks are dropped. 3,359 of the 3,448 respondents remain (89 had no recorded choice in any task).
+##1,094 of 17,240 tasks have no recorded choice. Those that were shown are kept with choice NA and whatever ratings were
+##given (#3681; all were dropped until 2026-12-13): a proposal of the task was rated ("Don't know" counts), or a later
+##task has a choice or a rating. The others may not have been shown and are left out (the script prints both counts).
 ##trial_info_treatment: between-respondent information vignette shown before the tasks (Control / CO2 emissions
 ##/ Air pollution / Noise pollution treatment; a short text about benefits of mobility pricing), a single
 ##randomised factor on respondents, not a profile attribute.
@@ -63,8 +64,8 @@ for (t in 1:5) for (p in 1:2) {
   parts <- tstrsplit(s[[paste0("w2_package_", t, sf)]], "|", fixed = TRUE)
   parts <- lapply(parts, trimws)
   rv <- unname(rev_map[parts[[5]]]); stopifnot(!anyNA(rv))
-  ch <- as.integer(s[[paste0("w2_choice_", t, sf)]]); rt <- as.integer(s[[paste0("w2_rating_", t, sf)]]); rt[rt == 9L] <- NA
-  L[[length(L) + 1]] <- data.table(id = s$ID, task = t, profile = p, choice = ch, rating = rt,
+  ch <- as.integer(s[[paste0("w2_choice_", t, sf)]]); rt <- as.integer(s[[paste0("w2_rating_", t, sf)]]); rated <- !is.na(rt); rt[rt == 9L] <- NA
+  L[[length(L) + 1]] <- data.table(id = s$ID, task = t, profile = p, choice = ch, rating = rt, rated = rated,
     attr_motorway_toll = paste0(num(parts[[1]]), " Rp/km"), attr_entrance_fee = paste0(num(parts[[2]]), " CHF per day"),
     attr_motorway_speed = paste0(num(parts[[3]]), " km/hr"), attr_urban_speed = paste0(num(parts[[4]]), " km/hr"),
     attr_revenue_use = rv, lang = lang_of(parts[[2]]))
@@ -76,7 +77,11 @@ d[, lang_id := lang[1], id]; stopifnot(d[, uniqueN(lang), id][V1 > 1, .N] <= 1) 
 bad <- d[, .(n = sum(choice, na.rm = TRUE), na = anyNA(choice)), .(id, task)]
 stopifnot(bad[na == FALSE, all(n == 1)], bad[, all(na == (n == 0) | !na)])
 cat("tasks with missing choice:", bad[na == TRUE, .N], "of", nrow(bad), "\n")
-d <- merge(d, bad[na == FALSE, .(id, task)], by = c("id", "task"))
+stopifnot(d[, uniqueN(is.na(choice)), .(id, task)][, all(V1 == 1)])
+d[, resp := any(rated | !is.na(choice)), .(id, task)][, last := max(0L, task[resp]), id]
+keep <- d[, resp | task < last]
+cat("tasks with no choice kept:", sum(keep & is.na(d$choice)) / 2, "(rated:", sum(d$resp & is.na(d$choice)) / 2, ") left out:", sum(!keep) / 2, "\n")
+d <- d[keep][, c("rated", "resp", "last") := NULL]
 tr <- c("Control", "CO2 emissions", "Noise pollution", "Air pollution")  # value labels 1..4 (Control, CO2, Noise, Air)
 cv <- s[, .(id = ID, trial_info_treatment = names(attr(w2_cj_treat, "labels"))[match(as.integer(w2_cj_treat), attr(w2_cj_treat, "labels"))],
             cov_household_income = names(attr(w1_q74, "labels"))[match(as.integer(w1_q74), attr(w1_q74, "labels"))],

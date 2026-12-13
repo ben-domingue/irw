@@ -17,9 +17,9 @@
 ##tell you some details about each of these two Afghan refugees, I want you to pick which one
 ##you would prefer to stay in Pakistan." choice = 1 for the profile picked. No opt-out was
 ##offered, but respondents could refuse/say don't know (source conj<r> = 0 "Skip/DK/NR"):
-##those tasks have no outcome and are omitted (841, 935, 986 tasks in rounds 1-3); 714
-##respondents skipped all three and are absent, leaving 2,786 respondents (the article
-##reports 714 = 20.4% skipping; the authors also drop skipped tasks).
+##those tasks were shown and are kept with choice NA (841, 935, 986 tasks in rounds 1-3; #3681,
+##omitted until 2026-12-13). 714 of the 3,500 respondents skipped all three (the article
+##reports 714 = 20.4% skipping; the authors drop skipped tasks).
 ##Attributes (4; row order randomized per the preprint, not recorded):
 ##  attr_ethnicity Pashtun (p = .5) / Tajik / Uzbek (.25 each; source label "Uzbik",
 ##    spelled Uzbek as the authors do);
@@ -69,10 +69,11 @@ d <- rbindlist(lapply(1:3, function(r) rbindlist(lapply(1:2, function(p) {
              attr_ethnicity = sub("^Uzbik$", "Uzbek", lab(g("ethnicity"))), attr_gender = lab(g("gender")),
              attr_household_head_occupation = lab(g("occup")), attr_years_in_pakistan = lab(g("reside")))
 }))))
-d <- d[sel %in% 1:2][, choice := as.integer(sel == profile)][, sel := NULL]
+stopifnot(d$sel %in% 0:2)
+d[, choice := fifelse(sel == 0L, NA_integer_, as.integer(sel == profile))][, sel := NULL]
 d <- cv[d, on = "id"]
 setcolorder(d, c("id", "task", "profile", "choice", grep("^attr_", names(d), value = TRUE)))
-stopifnot(d[, sum(choice), .(id, task)][, all(V1 == 1)], d[, .N, .(id, task)][, all(N == 2)],
-          uniqueN(d$id) == 3500 - 714)
+stopifnot(d[, sum(choice), .(id, task)][, all(is.na(V1) | V1 == 1) & sum(is.na(V1)) == 841 + 935 + 986], d[, .N, .(id, task)][, all(N == 2)],
+          uniqueN(d$id) == 3500, d[, all(is.na(choice)), id][, sum(V1)] == 714)
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "malik_2025_afghan_refugees.csv"))
