@@ -19,7 +19,8 @@
 ##Outcome: choice = the conjointAB<k> answer (1 = Parti A, 2 = Parti B). The deposit does not
 ##hold the question wording; the article describes it as vote choice for a party (paraphrase in
 ##the design record). No opt-out was offered; 9996 (not answered) occurs in 106-137 tasks per
-##round and those tasks are omitted (rows with no outcome), as the authors' code does.
+##round (579 tasks). It is the survey's code for a question that was put and left blank, so those tasks are kept with
+##choice NA (#3681; omitted until 2026-12-13, as in the authors' code). 17 respondents answered no task.
 ##REPEATED TASK: task 5 shows task 1 again with the profiles swapped (dimKombPartA5 ==
 ##dimKombPartB1 and B5 == A1 for every respondent; checked below) -> trial_repeat_of = 1 on task 5.
 ##The authors pool all 5 rounds in their cregg-style `conjoint` models.
@@ -68,11 +69,10 @@ for (k in 1:5) {
 }
 d <- rbindlist(L)
 stopifnot(all(d$ans %in% c(1, 2, 9996)))
-d <- d[ans != 9996]
-d[, choice := as.integer(ans == profile)][, ans := NULL]
+d[, choice := fifelse(ans == 9996, NA_integer_, as.integer(ans == profile))][, ans := NULL]
 d[, trial_repeat_of := fifelse(task == 5L, 1L, NA_integer_)]
 d <- merge(d, cov, by = "id")
-stopifnot(d[, .N, .(id, task)][, all(N == 2)], d[, sum(choice), .(id, task)][, all(V1 == 1)])
+stopifnot(d[, .N, .(id, task)][, all(N == 2)], d[, sum(choice), .(id, task)][, all(is.na(V1) | V1 == 1) & sum(is.na(V1)) == 579])
 setcolorder(d, c("id", "task", "profile", "choice"))
 setorder(d, id, task, profile)
 fwrite(d, file.path(out, "binningsbo_2025_party_platforms.csv"))
