@@ -19,7 +19,8 @@
 ##(C-locale sort), checked to give exactly one text per class in every country, and each class is stored as the UK (English)
 ##text that UK respondents saw: the texts are translations of one English master. attr_income is the authors' relative income level,
 ##recovered as the rank of the displayed amount within the country (0.8, 0.9, 1.0, 1.1, 1.25 times the average income, as in the
-##do-file income_c recode; checked against the amount ratios); the amount actually displayed (local currency) is trial_income_shown.
+##do-file income_c recode; checked against the amount ratios); the amount actually displayed (local currency) is attr_income_shown
+##(trial_income_shown until 2026-12-13; it differs between the profiles of a task, #3681).
 ##Attribute order and any restrictions are not documented (all level combinations occur). No covariates, no weight in the deposit.
 ##Count check: the Crossref abstract gives no N; the seven country samples sum to 12,903 as in the file. Not verified against the article text.
 ##Dropped: ResponseId (Qualtrics, re-keyed to an integer), Flow (all "Completed").
@@ -58,7 +59,7 @@ r <- d[, .(id = match(ResponseId, unique(ResponseId)), task = as.integer(task), 
            attr_elections, attr_media, attr_protests = attr_protest, attr_judges, attr_parliament, attr_laws, attr_income,
            cov_country = fcase(Country == "Hungary", "HU", Country == "Israel", "IL", Country == "Poland", "PL", Country == "Portugal", "PT",
                                Country == "Spain", "ES", Country == "Sweden", "SE", Country == "UK", "GB"),
-           trial_income_shown = trimws(income))]
+           attr_income_shown = trimws(income))]
 setorder(r, id, task, profile)
 stopifnot(!anyNA(r[, grep("^attr_", names(r)), with = FALSE]), !anyNA(r$cov_country))
 fwrite(r, file.path(out, "ferrer_2025_liberal_democracy.csv"))

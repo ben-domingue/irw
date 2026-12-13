@@ -38,7 +38,9 @@
 ##the will of the people when making laws" over "... their own knowledge and opinions");
 ##cov_duration_sec (`duration`, whole wave-1 survey, = 60 x duration_min); cov_survey_weight =
 ##weight_joint (census cell weight, article p. 7) and cov_weight_rake = weight_rake2 (raking weight;
-##NA for 1,097 rows); the main estimates are unweighted. Codes without labels (agerecode, nse,
+##blank in the deposit on 1,097 rows, of which those of a respondent with a weight on other rows, always the
+##same one, are filled with it, so it is constant within id, #3681; NA for the 4 respondents with none);
+##the main estimates are unweighted. Codes without labels (agerecode, nse,
 ##education, region, device) are not kept.
 ##Dropped: key, numericalid, codpanelista (panel IDs; id re-keyed in source order), timestamps,
 ##access count, status, badwordsvariables; the authors' many derived dummies/interactions, ipw,
@@ -71,6 +73,8 @@ d <- data.table(rkey = k$key, task = z(k$set), profile = z(k$posicion), choice =
 stopifnot(!anyNA(d[, .(task, profile, choice, attr_coalition, attr_occupation, attr_age, attr_gender, cov_gender)]),
           !anyDuplicated(d[, .(rkey, task, profile)]), d[, .N, rkey][, all(N == 10)],
           d[, sum(choice), .(rkey, task)][, all(V1 <= 1)])
+stopifnot(d[!is.na(cov_weight_rake), uniqueN(cov_weight_rake), rkey][, all(V1 == 1)])
+d[, cov_weight_rake := cov_weight_rake[!is.na(cov_weight_rake)][1], rkey]
 d[, id := match(rkey, unique(rkey))][, rkey := NULL]
 setcolorder(d, c("id", "task", "profile"))
 setorder(d, id, task, profile)

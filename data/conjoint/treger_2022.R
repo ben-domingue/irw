@@ -13,7 +13,8 @@
 ##retirement savings / working hours; morals: euthanasia / pornography); a respondent saw one issue per domain, in two consecutive pair-slots (pairs 1-2 safety, 3-4 health, ...; trial_policy_goal).
 ##Randomized attributes:
 ##  policy instrument  : Info, Default/Decision, Tax/Restriction, Ban/Mandate (labels of `coer`; the displayed proposal wording is
-##                       in `policy_`, kept as trial_policy_text),
+##                       in `policy_`, kept as attr_policy_text; trial_policy_text until 2026-12-13,
+##                       #3681: it differs between the profiles of a task),
 ##  reported public support: 20%-30%, 35%-45%, 55%-65%, 75%-85%, unknown (pub_support_),
 ##  reported effectiveness: Somewhat effective, Effective, Very effective, Unknown (effectiveness_),
 ##  promoter: Democrat politician, Republican politician, Federal government, Member of Congress, Non-governmental organization (NGO),
@@ -48,7 +49,7 @@ t <- data.table(id = as.integer(d$rid1), task = as.integer(d$proposal %/% 10), p
   choice = as.integer(d$choice_), rating = as.integer(d$support_),
   attr_policy_instrument = lab("coer"), attr_public_support = d$pub_support_, attr_effectiveness = d$effectiveness_,
   attr_promoter = d$promoter_, attr_implementation = d$implementation_,
-  trial_policy_goal = lab("po_goal"), trial_policy_domain = lab("po_domain"), trial_policy_text = d$policy_,
+  trial_policy_goal = lab("po_goal"), trial_policy_domain = lab("po_domain"), attr_policy_text = d$policy_,
   cov_gender = lab("gender"), cov_age_group = lab("age"), cov_education = lab("edu"), cov_party_id = lab("party"),
   cov_ideology = as.integer(d$ideo), cov_region = lab("region"), cov_race = lab("race"), cov_household_income = lab("hhi"),
   cov_attention_pass = as.integer(as.character(d$attention) == "4,5"))
