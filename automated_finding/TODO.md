@@ -1,12 +1,16 @@
 # IRW Automated Finding — TODO
 
-## Repos sweep 2026-12-14 (mode 3, 15 new topics x 9 languages) — triaged, nothing built
+## Repos sweep 2026-12-14 (mode 3, 15 new topics x 9 languages) — 28 tables + 5 item text tables staged
 
-Full write-up in `BATCH_LOG.md` (2026-12-14b); leads in `leads/repos_leads_2026-12-14.csv`.
+Full write-up in `BATCH_LOG.md` (2026-12-14c); leads in `leads/repos_leads_2026-12-14.csv`.
 
+- [ ] **Upload** 28 response tables, then 5 item text tables, from `~/irw-wt/sweep-1214/automated_finding/`; stamp
+  `uploaded` in `itemtext_provenance.csv` (28) and `mapping_verification.csv` (5) afterwards.
 - [ ] **Mendeley file downloads are behind a Cloudflare challenge** (every file, since at least 2026-12-14). Needs an
   authenticated route (Mendeley's registered-app API) or hand downloads; 84 deposits are waiting as `blocked_access`.
-- [ ] 10 `good` deposits profiled and ready for a build decision.
+- [ ] **Ben decides:** Zenodo 24013003 (Lima hospital, 255 x 108) held over 18 possible repeat records in six groups;
+  keep one per group (243 respondents) or exclude.
+- [ ] 2 weak `good` deposits not built: Zenodo 17170442 (134 x 10, 58 straightliners) and 23423101 (110 universities).
 - [ ] 124 other unworked rows: 100 from Step 2b, 12 `pii_suspected`, 12 parse errors or timeouts.
 - [ ] 8 Dataverse deposits need a guestbook response before download.
 
