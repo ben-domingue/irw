@@ -7,6 +7,60 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-14b — The 47 backlog leads worked: 112 tables from 27 deposits
+
+Local run, worktree `~/irw-wt/leads-1214`, branch `ben-domingue/repos-leads-2026-12-14b`. Reserved guard ok. Every lead in
+`leads/repos_backlog_leads_2026-12-14.csv` now has a verdict and a note. The 20 tables of the entry below were uploaded the
+same day (20/20 row-count verified, shard 12 draft; Ben publishes).
+
+**Built (27 deposits, 112 tables, 2,073,254 responses),** one `data/*.py` each:
+you_2026_ipe_experiment (5); zeng_2026_language_attitudes (4); lin_2026_joint_purchase (11); li_2026_l2_grit_anxiety
+(4); vargas_2026_dark_triad_xenophobia (5); dinh_2026_mdas (1); yu_2026_srl_genai (2); proano_2026_tax_culture (8);
+ma_2026_mentoring_robot_fluency (4); raharjo_2026_genz_turnover (3); fan_2026_drm_interactions (3);
+losada_2026_genai_creativity (4); tang_2026_microdrama (7); villarreal_2026_phq9_gad7 (2); liu_2026_rhythm_learning (3);
+liu_2026_self_explanation (6); benamor_2026_genai_purchase (5); brudek_2026_gerotranscendence (3);
+alexseev_2026_authenticity (3); talavera_2026_burnout_coping (2); koc_2026_ai_psycap (3); serpe_2026_ibs_eating (5);
+anonymous_2026_inpatient_battery (5); flegr_2026_mspaq (1); choi_2026_physician_payments (4);
+battiston_2026_covid_coping (4); ismail_2026_ai_trust (5).
+
+**Rejected (20):**
+- https://osf.io/gyfjc/: scripts and word lexicons only, no person-level data
+- 10.6084/m9.figshare.35146480.v1: no codebook; item codes unexplained
+- 10.5281/zenodo.24832774: N=107; the PSS items all correlate positively with no record of reversal, and the coping
+  items are coded 0-4 where the questionnaire says 1-5
+- 10.6084/m9.figshare.35143861.v1: no authors and no description of the samples
+- 10.25381/cput.34899051: 143 of 211 rows duplicate another row (68 distinct)
+- 10.7910/dvn/o9brqk: re-deposit of DVN/ZA15RI, live as galindo_2026_* (same 951 adolescents)
+- 10.7910/dvn/ltgc9x: MIDUS extract (third-party survey)
+- 10.6084/m9.figshare.35220997.v1: 169 of 330 respondents use only 3 distinct values; 9 full-row repeats
+- 10.6084/m9.figshare.35252044.v1: items within each scale are uncorrelated at every wave (alpha -0.2 to 0.1), and T0
+  and T2 do not correlate
+- 10.6084/m9.figshare.35150086.v1: the codebook gives a 7-point scale, the data hold only 1-5
+- 10.6084/m9.figshare.35231716.v1: 63 of 130 respondents share an identical 12-item pattern with another respondent
+- 10.6084/m9.figshare.35202592.v1: rows are coded text passages, not respondents
+- 10.7910/dvn/ahybir: composite scores only
+- 10.7910/dvn/i45o5g: composite scores only
+- 10.6084/m9.figshare.35203270.v1: HRS extract (third-party survey)
+- 10.7910/dvn/nrwdhz: composite scores only
+- 10.7910/dvn/zgauzd: composite scores only
+- 10.7910/dvn/pr01mt: the survey data are not in the deposit
+- 10.6084/m9.figshare.32054640.v1: N=34 fish
+- 10.6084/m9.figshare.35241559.v1: N=51
+
+**Partial ships.** yu/you: undocumented construct codes kept (you_2026_ipe_ib/lo/ir). liu_2026_rhythm leaves out two
+unexplained blocks (Ga, Lv). serpe_2026 leaves out the PSS-4 (already reversed, undocumented). villarreal_2026 leaves out
+clinical-history columns. choi_2026 leaves out Web Appendix C (rows of two other studies). Undocumented covariate codes
+(lin, dinh, ma, benamor, liu conditions) ship as codes.
+
+**Gates.** irw-validate upload profile: 112 pass; WARNs are observed-range, concentration and item-code matches to the
+rights register (item codes only, no wording ships there). irw_lint_covariates: 1 false positive (fan_2026_drm_affect item
+`pa_satisfied` is momentary satisfaction, not a job satisfaction covariate).
+
+**Item text.** Shipped for 15 tables: 8 proano_2026_tax_* (codebook sheet, Spanish) and 7 tang_2026_microdrama_*
+(dictionary sheet, Chinese, with the authors' English). The other 97 have a provenance row saying where the text is.
+Cheap later: villarreal_2026 PHQ-9/GAD-7 (free forms), choi_2026 (SPSS labels hold full stems; authorship to check).
+8 holds added to the rights register.
+
 ## 2026-12-14 — Repos leads 2026-12-09 worked, and the backlog drained (218 rows, 59 leads)
 
 Local run, worktree `~/irw-wt/leads-1214`, branch `ben-domingue/repos-leads-2026-12-14`. Reserved guard ok.

@@ -5,9 +5,10 @@
 Full write-up in `BATCH_LOG.md` (2026-12-14).
 - [x] Uploaded 2026-12-14 by Claude (Ben: "yes"): 20 tables to the item_response_warehouse_12 draft (48 -> 68), 20/20 row-count
   verified; stamped. Ben publishes.
-- [ ] **47 unworked leads in `leads/repos_backlog_leads_2026-12-14.csv`.** Largest person-level ones: figshare 32504685
-  (sociopolitical attitudes, N=5,986), DVN/NRWDHZ (social trust, 4,069), DVN/O9BRQK (adolescent happiness and AI, 951),
-  figshare 35172358 (language attitudes, 906), figshare 35252044 (career education trial, 804).
+- [x] 47 backlog leads worked 2026-12-14: 27 deposits built, 20 rejected (`BATCH_LOG.md`, 2026-12-14b).
+- [ ] **112 response tables + 15 item text tables need uploading**, staged in `~/irw-wt/leads-1214/automated_finding/irw_output/`
+  and `itemtext_output/`. Response tables first. Then stamp `itemtext_provenance.csv` and `itemtext/mapping_verification.csv`.
+- [ ] Item text, cheap later: villarreal_2026_phq9/gad7 (free forms), choi_2026_* (SPSS labels; check who wrote the stems).
 - [ ] `dursun_2026_ohq_short` (live): every item correlates positively although the Oxford short form has reverse-keyed
   items, so it looks already reversed, with no record of which items. Check against the pre-scored-reversal rule.
 
