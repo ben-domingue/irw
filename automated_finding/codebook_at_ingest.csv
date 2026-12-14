@@ -1855,6 +1855,15 @@ endeshaw_2026_healthperf,core,https://ndownloader.figshare.com/files/71293723,20
 endo_2025_candidate_ambition,conj,https://dataverse.harvard.edu/api/access/datafile/12512566,2026-10-08
 endo_2026_presiding_elites,conj,https://dataverse.harvard.edu/api/access/datafile/14410424,2026-11-10
 endo_2026_presiding_voters,conj,https://dataverse.harvard.edu/api/access/datafile/14410424,2026-11-10
+engst_2026_court_reforms_de,conj,https://dataverse.harvard.edu/api/access/datafile/14329201,2026-12-14
+engst_2026_court_reforms_es,conj,https://dataverse.harvard.edu/api/access/datafile/14329201,2026-12-14
+engst_2026_court_reforms_fr,conj,https://dataverse.harvard.edu/api/access/datafile/14329201,2026-12-14
+engst_2026_court_reforms_gb,conj,https://dataverse.harvard.edu/api/access/datafile/14329201,2026-12-14
+engst_2026_court_reforms_hu,conj,https://dataverse.harvard.edu/api/access/datafile/14329201,2026-12-14
+engst_2026_court_reforms_it,conj,https://dataverse.harvard.edu/api/access/datafile/14329201,2026-12-14
+engst_2026_court_reforms_nl,conj,https://dataverse.harvard.edu/api/access/datafile/14329201,2026-12-14
+engst_2026_court_reforms_pl,conj,https://dataverse.harvard.edu/api/access/datafile/14329201,2026-12-14
+engst_2026_court_reforms_se,conj,https://dataverse.harvard.edu/api/access/datafile/14329201,2026-12-14
 enke_2023_anchoring,core,none,2026-10-19
 enke_2023_brn,core,none,2026-10-19
 enke_2023_crt,core,none,2026-10-19
@@ -3437,6 +3446,7 @@ kilavlevin_2025_session_rating,core,none,2026-11-29
 kilintzis_2026_dhp_features,core,none,2026-11-09
 kim_2017_pharmacy_skills_attitude,core,none,2026-11-10
 kim_2019_trade_policy_firms,conj,https://dataverse.harvard.edu/api/access/datafile/3450330,2026-10-08
+kim_2021_crane_habitat,conj,https://zenodo.org/records/4876535/files/Kim_et_al_2021_NLOGIT_data_README.txt,2026-12-14
 kim_2021_faculty_roles_current,core,none,2026-11-10
 kim_2021_faculty_roles_importance,core,none,2026-11-10
 kim_2021_faculty_roles_preferred,core,none,2026-11-10
@@ -5414,6 +5424,7 @@ prihatna_2026_intention_ewallet,core,none,2026-11-21
 prihatna_2026_intention_mobile_banking,core,none,2026-11-21
 prihatna_2026_observability,core,none,2026-11-21
 prihatna_2026_usefulness,core,none,2026-11-21
+prike_2022_migration_drivers,conj,none,2026-12-14
 prilyasinta_2025_balinese_attitudes,core,none,2026-11-23
 prilyasinta_2025_parental_involvement,core,none,2026-11-23
 prilyasinta_2026_connectedness,core,https://zenodo.org/api/records/18365911/files/Full%20questionnaire%20items%20for%20pilot%20and%20main%20Study.pdf/content,2026-10-09
@@ -7720,6 +7731,9 @@ trusz_2022_las,core,https://dataverse.harvard.edu/api/access/datafile/6318584,20
 trusz_2025_ai_tpack,core,none,2026-10-07
 trusz_2025_techno_anxiety,core,none,2026-10-07
 trusz_2025_technostress,core,none,2026-10-07
+tsai_2021_anticorruption_beijing,conj,none,2026-12-14
+tsai_2021_anticorruption_fujian,conj,none,2026-12-14
+tsai_2021_anticorruption_online,conj,none,2026-12-14
 tsai_2026_civic_engagement,core,none,2026-11-27
 tsai_2026_cultural_participation,core,none,2026-11-27
 tsai_2026_place_dependence,core,none,2026-11-27
