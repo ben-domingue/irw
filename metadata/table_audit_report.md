@@ -1,11 +1,11 @@
-# IRW table-name consistency audit -- 2026-12-12
+# IRW table-name consistency audit -- 2026-12-14
 
 Ground truth: `irw::irw_list_tables(source = c("core","comp","nom","sim"))`. 
 Dictionary sheets plus automated_finding/dictionary_auto*.csv included (Public rows only).
 
 ## A. Incomplete coverage (missing >=2 sources, tag-only rows dropped -- matches metadata/04_tables.R's `zz`)
 
-Full list, aligned columns: `table_audit_report_incomplete.txt`. Same data as CSV: `table_audit_report_incomplete.csv` (213 rows). Nothing here is auto-fixed -- triage by hand.
+Full list, aligned columns: `table_audit_report_incomplete.txt`. Same data as CSV: `table_audit_report_incomplete.csv` (220 rows). Nothing here is auto-fixed -- triage by hand.
 
 | table | category | redivis | dictionary_sheet | biblio_csv | metadata_csv | tags_csv |
 |---|---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Full list, aligned columns: `table_audit_report_incomplete.txt`. Same data as CS
 | kazarovytska_2026_ingroup_event_attribution | core |  |  | 1 |  |  |
 | kwiatkowska_2022_bemas | core |  |  | 1 |  |  |
 | liang2026_extrinsic_motivation | core |  |  | 1 |  |  |
-_...and 183 more, see the .txt or .csv._
+_...and 190 more, see the .txt or .csv._
 
 ## B. Urgent -- live in Redivis, not in any local CSV yet
 
