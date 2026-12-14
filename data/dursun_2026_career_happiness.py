@@ -5,6 +5,9 @@
 # License: CC BY 4.0 (record metadata)
 # Data: one .sav, 311 sport-science students at four Turkish universities; id = row order. K1-6 career decisiveness, Warwick_M1-7 (SWEMWBS),
 #   OXF_M1-7 (Oxford happiness, 7 items), all 1-5.
+# Scoring: OXF_M1 and OXF_M7 are stored already reversed. They are the two reverse-keyed items of the Turkish 7-item form
+#   (items 1 and 8 of the original 8; Dogan & Akinci Cotok 2011, Table 2), yet every item here correlates positively with the
+#   others and with SWEMWBS, and the stored score is the plain item mean. Shipped as stored.
 # Covariates: gender, age, university, department, year, income, satisfaction with department, career thought, reason, does sport (codes).
 # PII: none.
 # Item text: codes only in the deposit.

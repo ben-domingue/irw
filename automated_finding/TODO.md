@@ -3,13 +3,13 @@
 ## Repos leads + backlog drain 2026-12-14
 
 Full write-up in `BATCH_LOG.md` (2026-12-14).
-- [ ] Upload the 20 staged tables (`~/irw-wt/leads-1214/automated_finding/irw_output/`: philidion_2026_* x7, sun_2026_* x6,
-  mason_2026_* x6, hameduddin_2026_agency_reputation). No item text. Then stamp.
-- [ ] **47 unworked leads in `leads/repos_backlog_leads_2026-12-14.csv`.** Largest person-level ones: figshare 32504685
-  (sociopolitical attitudes, N=5,986), DVN/NRWDHZ (social trust, 4,069), DVN/O9BRQK (adolescent happiness and AI, 951),
-  figshare 35172358 (language attitudes, 906), figshare 35252044 (career education trial, 804).
-- [ ] `dursun_2026_ohq_short` (live): every item correlates positively although the Oxford short form has reverse-keyed
-  items, so it looks already reversed, with no record of which items. Check against the pre-scored-reversal rule.
+- [x] Uploaded 2026-12-14 by Claude (Ben: "yes"): 20 tables to the item_response_warehouse_12 draft (48 -> 68), 20/20 row-count
+  verified; stamped. Ben publishes.
+- [x] 47 backlog leads worked 2026-12-14: 27 deposits built, 20 rejected (`BATCH_LOG.md`, 2026-12-14b).
+- [x] Uploaded 2026-12-14 by Claude (Ben: "yes"): 112 tables to the item_response_warehouse_12 draft (68 -> 180) and 20 item text
+  tables to the irw_text_4 draft (341 -> 361), all row-count verified; stamped. Ben publishes.
+- [x] `dursun_2026_ohq_short` (live) checked 2026-12-14: items 1 and 7 are stored reversed, and they are the two reverse-keyed
+  items of the published Turkish form (Dogan & Akinci Cotok 2011, Table 2). Documented in the description; table stays.
 
 ## Repos monthly discovery+triage 2026-12-09 (mode 3, scheduled, full sweep)
 
