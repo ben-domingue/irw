@@ -8,9 +8,9 @@ Full write-up in `BATCH_LOG.md` (2026-12-14).
 - [x] 47 backlog leads worked 2026-12-14: 27 deposits built, 20 rejected (`BATCH_LOG.md`, 2026-12-14b).
 - [ ] **112 response tables + 15 item text tables need uploading**, staged in `~/irw-wt/leads-1214/automated_finding/irw_output/`
   and `itemtext_output/`. Response tables first. Then stamp `itemtext_provenance.csv` and `itemtext/mapping_verification.csv`.
-- [ ] Item text, cheap later: villarreal_2026_phq9/gad7 (free forms), choi_2026_* (SPSS labels; check who wrote the stems).
-- [ ] `dursun_2026_ohq_short` (live): every item correlates positively although the Oxford short form has reverse-keyed
-  items, so it looks already reversed, with no record of which items. Check against the pre-scored-reversal rule.
+- [ ] Item text, later: villarreal_2026_phq9/gad7 (free forms; needs the administered Spanish version).
+- [x] `dursun_2026_ohq_short` (live) checked 2026-12-14: items 1 and 7 are stored reversed, and they are the two reverse-keyed
+  items of the published Turkish form (Dogan & Akinci Cotok 2011, Table 2). Documented in the description; table stays.
 
 ## Repos monthly discovery+triage 2026-12-09 (mode 3, scheduled, full sweep)
 

@@ -14,8 +14,8 @@
 # Covariates: study, age, gender, and the disclosed payment where a study varied it (cov_payment)
 # Screens: alpha .95-.98 for trust in every study
 # PII: none; respondent ids are row numbers
-# Item text: not shipped. The SPSS labels hold the full wording (variable labels) and the 1-7 answers (value
-#   labels); who wrote the stems was not established, so they wait for a later pass.
+# Item text: shipped for the motives, conflict and objectivity tables (SPSS variable and value labels). Not shipped for trust:
+#   its four stems follow the trust scale of Morgan & Hunt (1994), a published instrument.
 import io
 import sys
 import tempfile

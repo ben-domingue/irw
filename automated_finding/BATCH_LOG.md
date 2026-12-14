@@ -58,8 +58,10 @@ rights register (item codes only, no wording ships there). irw_lint_covariates: 
 
 **Item text.** Shipped for 15 tables: 8 proano_2026_tax_* (codebook sheet, Spanish) and 7 tang_2026_microdrama_*
 (dictionary sheet, Chinese, with the authors' English). The other 97 have a provenance row saying where the text is.
-Cheap later: villarreal_2026 PHQ-9/GAD-7 (free forms), choi_2026 (SPSS labels hold full stems; authorship to check).
-8 holds added to the rights register.
+Then 3 more from choi_2026 (motives, conflict, objectivity; SPSS labels), so 18 in all; its trust scale is held (Morgan &
+Hunt 1994). Later: villarreal_2026 PHQ-9/GAD-7 (free forms). 9 holds added to the rights register.
+
+**Closed:** `dursun_2026_ohq_short` stays. Its items 1 and 7 are stored reversed and match the published reverse-keyed items.
 
 ## 2026-12-14 — Repos leads 2026-12-09 worked, and the backlog drained (218 rows, 59 leads)
 
