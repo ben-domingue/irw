@@ -1,5 +1,15 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-14 (mode 3, 15 new topics x 9 languages) — triaged, nothing built
+
+Full write-up in `BATCH_LOG.md` (2026-12-14b); leads in `leads/repos_leads_2026-12-14.csv`.
+
+- [ ] **Mendeley file downloads are behind a Cloudflare challenge** (every file, since at least 2026-12-14). Needs an
+  authenticated route (Mendeley's registered-app API) or hand downloads; 84 deposits are waiting as `blocked_access`.
+- [ ] 10 `good` deposits profiled and ready for a build decision.
+- [ ] 124 other unworked rows: 100 from Step 2b, 12 `pii_suspected`, 12 parse errors or timeouts.
+- [ ] 8 Dataverse deposits need a guestbook response before download.
+
 ## Repos leads + backlog drain 2026-12-14
 
 Full write-up in `BATCH_LOG.md` (2026-12-14).

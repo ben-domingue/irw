@@ -7,6 +7,43 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-14b — repos sweep (mode 3): 15 new topics x 9 languages; discovery + triage, nothing built yet
+
+Ben, in-session: "fire an automated search". Reserved-source guard: `selftest` ok, every triaged URL/DOI `check-stdin`
+clear. Worktree `~/irw-wt/sweep-1214`, branch `ben-domingue/repos-sweep-2026-12-14`. The scheduled run's 10 leads and the
+triage backlog belonged to the parallel leads-1214 session; `--backlog` was not passed here.
+
+**Terms** (135; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously logged):
+green innovation, supply chain resilience, live streaming commerce, customer engagement, cultural intelligence, work from
+home, electric vehicle adoption, smart farming adoption, student satisfaction, digital leadership, menstrual hygiene
+knowledge, vaccine literacy, palliative care knowledge, psychological empowerment, organizational culture. One query
+failed (Zenodo 502 on the Korean palliative-care term) and was re-run clean, 0 hits.
+
+**1,183 candidates**; 657 already in the seen ledger and 1 in the parallel session's leads; **526 triaged** with
+`--retriage`: 216 no_usable_file, 126 download_failed, 123 human_assistance, 18 good, 14 below_min_n, 12
+not_item_response, 12 pii_suspected, 4 license_restricted, 1 error. Step 2b: 69 recoverable_format, 26 worth_retrying,
+19 human_review (archived to `human_review/human_review_zenodo_2026-12-14.csv`), 5 aggregate_continuous, 4
+not_item_response.
+
+**Mendeley downloads are blocked.** All 83 Mendeley deposits with a tabular file (plus one reached via DataCite) failed
+with 403: `data.mendeley.com/public-files/...` now answers with a Cloudflare browser challenge (`cf-mitigated:
+challenge`). 4vrmr6d86g, downloaded by the 2026-12-02 sweep, is refused too, so this is not about these deposits. The
+listing API still works, so file names, sizes and licences are in the leads notes. The challenge was not worked around.
+Until this is solved every sweep loses Mendeley, usually one of its best sources.
+
+**Other failures, each checked through the Dataverse API:** 21 files restricted by the depositor, 8 that need a guestbook
+response, 2 Dryad files behind a bearer token (401). DataverseNL/DANS refusals are among the restricted ones. The rest are
+parse errors and Zenodo timeouts, left unworked.
+
+**Leads:** `leads/repos_leads_2026-12-14.csv`, 257 rows: 134 unworked, 115 blocked_access, 5 rejected_content, 2
+blocked_licence, 1 skipped_pii. The 18 good rows were opened and profiled (shape, repeated rows, straightlining, licence);
+10 stay open for building, each with a note. Closed: 20839600 (names column), 4977096 (species-level counts), 16436802
+(expert-rated rules), 30511274 (second deposit of 30511292), 32412729 (78 of 308 varied rows repeat another row) and
+18276396 (61 of 300), both with repeats concentrated at a few row offsets; no licence on 15743110 and 23940093.
+
+**Re-deposits worth using:** two blocked Mendeley deposits have same-title copies elsewhere, so far matched on title only:
+rgysk7vcg8 = zenodo 20513791, r6spgvk73g = figshare 35102167.
+
 ## 2026-12-14 — Repos leads 2026-12-09 worked, and the backlog drained (218 rows, 59 leads)
 
 Local run, worktree `~/irw-wt/leads-1214`, branch `ben-domingue/repos-leads-2026-12-14`. Reserved guard ok.

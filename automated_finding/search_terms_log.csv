@@ -14032,3 +14032,138 @@ date,query,output_file,notes
 2026-12-09,youth development,runs/monthly_candidates_full_2026-12-09.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-12-02"
 2026-12-09,employability skills,runs/monthly_candidates_full_2026-12-09.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
 2026-12-09,[full] 125 terms x journals=plosone,runs/plos_monthly_candidates_full_2026-12-09.csv,"plos monthly-script automated run; mode=full; 0 candidates triaged; 125/125 terms visited (0 hit per-term cap 1, 0 out of attempts)"
+2026-12-14,green innovation,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,innovación verde,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,grüne Innovation,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,innovation verte,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,绿色创新,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,グリーンイノベーション,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,الابتكار الأخضر,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,groene innovatie,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,녹색혁신,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,supply chain resilience,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,resiliencia de la cadena de suministro,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Resilienz der Lieferkette,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,résilience de la chaîne d'approvisionnement,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,供应链韧性,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,サプライチェーンのレジリエンス,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,مرونة سلسلة التوريد,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,veerkracht van de toeleveringsketen,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,공급망 회복탄력성,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,live streaming commerce,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,comercio por transmisión en vivo,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Livestream-Shopping,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,commerce en direct,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,直播带货,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,ライブコマース,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,التسوق عبر البث المباشر,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,livestream winkelen,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,라이브 커머스,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,customer engagement,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,compromiso del cliente,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Kundenengagement,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,engagement client,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,顾客契合,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,顧客エンゲージメント,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,تفاعل العملاء,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,klantbetrokkenheid,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,고객 참여,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,cultural intelligence,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,inteligencia cultural,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,kulturelle Intelligenz,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,intelligence culturelle,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,文化智力,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,文化的知能,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,الذكاء الثقافي,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,culturele intelligentie,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,문화지능,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,work from home,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,trabajo desde casa,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Arbeiten im Homeoffice,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,travail à domicile,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,居家办公,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,在宅勤務,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,العمل من المنزل,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,thuiswerken,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,재택근무,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,electric vehicle adoption,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,adopción de vehículos eléctricos,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Akzeptanz von Elektroautos,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,adoption des véhicules électriques,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,电动汽车购买意愿,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,電気自動車の受容,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,تبني السيارات الكهربائية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,acceptatie van elektrische auto's,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,전기차 수용,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,smart farming adoption,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,adopción de agricultura inteligente,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Akzeptanz digitaler Landwirtschaft,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,adoption de l'agriculture intelligente,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,智慧农业采纳,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,スマート農業の受容,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,تبني الزراعة الذكية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,acceptatie van slimme landbouw,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,스마트 농업 수용,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,student satisfaction,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,satisfacción estudiantil,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Studierendenzufriedenheit,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,satisfaction des étudiants,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,学生满意度,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,学生満足度,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,رضا الطلاب,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,studenttevredenheid,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,학생 만족도,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,digital leadership,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,liderazgo digital,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,digitale Führung,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,leadership numérique,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,数字化领导力,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,デジタルリーダーシップ,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,القيادة الرقمية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,digitaal leiderschap,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,디지털 리더십,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,menstrual hygiene knowledge,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,conocimientos sobre higiene menstrual,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Wissen über Menstruationshygiene,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,connaissances sur l'hygiène menstruelle,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,经期卫生知识,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,月経衛生の知識,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,المعرفة بالنظافة الشهرية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,kennis menstruele hygiëne,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,월경 위생 지식,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,vaccine literacy,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,alfabetización en vacunas,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Impfkompetenz,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,littératie vaccinale,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,疫苗素养,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,ワクチンリテラシー,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,الثقافة اللقاحية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,vaccingeletterdheid,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,백신 리터러시,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,palliative care knowledge,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,conocimientos sobre cuidados paliativos,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Wissen über Palliativversorgung,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,connaissances en soins palliatifs,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,安宁疗护知识,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,緩和ケアの知識,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,المعرفة بالرعاية التلطيفية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,kennis palliatieve zorg,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,완화의료 지식,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,psychological empowerment,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,empoderamiento psicológico,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,psychologisches Empowerment,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,habilitation psychologique,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,心理授权,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,心理的エンパワーメント,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,التمكين النفسي,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,psychologische empowerment,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,심리적 임파워먼트,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,organizational culture,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,cultura organizacional,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Organisationskultur,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,culture organisationnelle,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,组织文化,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,組織文化,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,الثقافة التنظيمية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,organisatiecultuur,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,조직문화,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
