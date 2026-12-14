@@ -47,7 +47,7 @@ battiston_2026_covid_coping (4); ismail_2026_ai_trust (5).
 - 10.6084/m9.figshare.32054640.v1: N=34 fish
 - 10.6084/m9.figshare.35241559.v1: N=51
 
-**Partial ships.** yu/you: undocumented construct codes kept (you_2026_ipe_ib/lo/ir). liu_2026_rhythm leaves out two
+**Partial ships.** you_2026: undocumented construct codes kept (you_2026_ipe_ib/lo/ir). liu_2026_rhythm leaves out two
 unexplained blocks (Ga, Lv). serpe_2026 leaves out the PSS-4 (already reversed, undocumented). villarreal_2026 leaves out
 clinical-history columns. choi_2026 leaves out Web Appendix C (rows of two other studies). Undocumented covariate codes
 (lin, dinh, ma, benamor, liu conditions) ship as codes.
