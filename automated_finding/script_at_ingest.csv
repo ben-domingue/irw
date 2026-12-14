@@ -872,6 +872,7 @@ gracia_2026_bis_bas,core,data/gracia_2026_ego_depletion.py,2026-11-25
 gracia_2026_brief_self_control,core,data/gracia_2026_ego_depletion.py,2026-11-25
 gracia_2026_need_for_cognition,core,data/gracia_2026_ego_depletion.py,2026-11-25
 grant_2025_policy_support,core,data/grant_2025_family_matters.py,2026-11-27
+green_2026_aoa_mwe,core,data/green_2026_aoa_mwe.py,2026-12-14
 green_2026_caregiverwellness9,cov,data/covariance/pmc_article_tables.py,2026-11-17
 griffith_1998_interpersonal24,cov,data/covariance/batch_rpackages2.R,2026-11-17
 grob_2018_ids2_14,cov,data/covariance/batch_rpackages2.R,2026-11-17
