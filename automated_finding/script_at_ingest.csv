@@ -784,6 +784,15 @@ elshanhaby_2026_manipulation_check,core,data/elshanhaby_2026_ai_influencer.py,20
 elshanhaby_2026_parasocial_interaction,core,data/elshanhaby_2026_ai_influencer.py,2026-11-27
 elshanhaby_2026_purchase_intention,core,data/elshanhaby_2026_ai_influencer.py,2026-11-27
 endeshaw_2026_healthperf,core,data/endeshaw_2026_healthperf.py,2026-11-21
+engst_2026_court_reforms_de,conj,data/conjoint/engst_2026.R,2026-12-14
+engst_2026_court_reforms_es,conj,data/conjoint/engst_2026.R,2026-12-14
+engst_2026_court_reforms_fr,conj,data/conjoint/engst_2026.R,2026-12-14
+engst_2026_court_reforms_gb,conj,data/conjoint/engst_2026.R,2026-12-14
+engst_2026_court_reforms_hu,conj,data/conjoint/engst_2026.R,2026-12-14
+engst_2026_court_reforms_it,conj,data/conjoint/engst_2026.R,2026-12-14
+engst_2026_court_reforms_nl,conj,data/conjoint/engst_2026.R,2026-12-14
+engst_2026_court_reforms_pl,conj,data/conjoint/engst_2026.R,2026-12-14
+engst_2026_court_reforms_se,conj,data/conjoint/engst_2026.R,2026-12-14
 ercan_2026_ai_anxiety,core,data/ercan_2026_ai_anxiety_tourism.py,2026-11-25
 ercan_2026_career_motivation,core,data/ercan_2026_ai_anxiety_tourism.py,2026-11-25
 ercan_2026_self_efficacy,core,data/ercan_2026_ai_anxiety_tourism.py,2026-11-25
@@ -1354,6 +1363,7 @@ kielblock_2026_inclusionatt7,cov,data/covariance/pmc_article_tables_au.py,2026-1
 kilavlevin_2025_final,core,data/kilavlevin_2025_flipped_anatomy.py,2026-11-29
 kilavlevin_2025_session_rating,core,data/kilavlevin_2025_flipped_anatomy.py,2026-11-29
 kilic_2026_teacherclimate12,cov,data/covariance/pmc_article_tables_p.py,2026-11-18
+kim_2021_crane_habitat,conj,data/conjoint/kim_2021.R,2026-12-14
 kim_2026_medicationerror9,cov,data/covariance/pmc_article_tables_aq.py,2026-11-19
 kiranantawat_2026_environmental_perf,core,data/kiranantawat_2026_sme_sustainability.py,2026-12-08
 kiranantawat_2026_financial_perf,core,data/kiranantawat_2026_sme_sustainability.py,2026-12-08
@@ -2173,6 +2183,7 @@ prihatna_2026_intention_ewallet,core,data/prihatna_2026_digital_payment.py,2026-
 prihatna_2026_intention_mobile_banking,core,data/prihatna_2026_digital_payment.py,2026-11-21
 prihatna_2026_observability,core,data/prihatna_2026_digital_payment.py,2026-11-21
 prihatna_2026_usefulness,core,data/prihatna_2026_digital_payment.py,2026-11-21
+prike_2022_migration_drivers,conj,data/conjoint/prike_2022.R,2026-12-14
 prilyasinta_2025_balinese_attitudes,core,data/prilyasinta_2025_balinese_attitudes.py,2026-11-23
 prilyasinta_2025_parental_involvement,core,data/prilyasinta_2025_balinese_attitudes.py,2026-11-23
 proano_2026_tax_attitude,core,data/proano_2026_tax_culture.py,2026-12-14
@@ -2754,6 +2765,9 @@ tran_2026_disclosure_psr,core,data/tran_2026_influencer_disclosure.py,2026-12-08
 tran_2026_disclosure_rec,core,data/tran_2026_influencer_disclosure.py,2026-12-08
 tran_2026_disclosure_skepticism,core,data/tran_2026_influencer_disclosure.py,2026-12-08
 tran_2026_disclosure_ta,core,data/tran_2026_influencer_disclosure.py,2026-12-08
+tsai_2021_anticorruption_beijing,conj,data/conjoint/tsai_2021.R,2026-12-14
+tsai_2021_anticorruption_fujian,conj,data/conjoint/tsai_2021.R,2026-12-14
+tsai_2021_anticorruption_online,conj,data/conjoint/tsai_2021.R,2026-12-14
 tsai_2026_civic_engagement,core,data/tsai_2026_chiayi_cultural_service.py,2026-11-27
 tsai_2026_cultural_participation,core,data/tsai_2026_chiayi_cultural_service.py,2026-11-27
 tsai_2026_place_dependence,core,data/tsai_2026_chiayi_cultural_service.py,2026-11-27
