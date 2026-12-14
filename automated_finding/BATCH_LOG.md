@@ -80,7 +80,7 @@ mapping_verification rows, 2 register rows. Tables are in the worktree's `irw_ou
 
 **Uploaded 2026-12-14** by Claude (Ben: "upload the tables"): 28 response tables to the item_response_warehouse_12 draft
 (183 -> 211), 28/28 row-count verified by `red_up`; then 5 item text tables to the irw_text_4 draft (361 -> 366), 5/5
-verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
+verified. Provenance and mapping_verification rows stamped. Both drafts published by Ben 2026-12-14.
 
 ## 2026-12-14b — The 47 backlog leads worked: 112 tables from 27 deposits
 

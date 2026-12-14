@@ -4,8 +4,6 @@
 
 Full write-up in `BATCH_LOG.md` (2026-12-14c); leads in `leads/repos_leads_2026-12-14.csv`.
 
-- [ ] **Publish** the item_response_warehouse_12 and irw_text_4 drafts (28 response + 5 item text tables, uploaded
-  2026-12-14).
 - [ ] **Mendeley file downloads are behind a Cloudflare challenge** (every file, since at least 2026-12-14). Needs an
   authenticated route (Mendeley's registered-app API) or hand downloads; 84 deposits are waiting as `blocked_access`.
 - [ ] 2 weak `good` deposits not built: Zenodo 17170442 (134 x 10, 58 straightliners) and 23423101 (110 universities).
