@@ -62,7 +62,7 @@ Then 3 more from choi_2026 (motives, conflict, objectivity; SPSS labels), so 18 
 Hunt 1994). villarreal_2026
 PHQ-9/GAD-7 built afterwards from the official Spanish for Peru forms (mapping PARTIAL: marker items 8, 9 and GAD 5). 9 holds added to the rights register.
 
-**Uploaded 2026-12-14** by Claude (Ben: "yes"): 112/112 to the item_response_warehouse_12 draft, 18/18 item text to the
+**Uploaded 2026-12-14** by Claude (Ben: "yes"): 112/112 to the item_response_warehouse_12 draft, 20/20 item text to the
 irw_text_4 draft, row-count verified, stamped. Ben publishes.
 
 **Closed:** `dursun_2026_ohq_short` stays. Its items 1 and 7 are stored reversed and match the published reverse-keyed items.

@@ -6,10 +6,8 @@ Full write-up in `BATCH_LOG.md` (2026-12-14).
 - [x] Uploaded 2026-12-14 by Claude (Ben: "yes"): 20 tables to the item_response_warehouse_12 draft (48 -> 68), 20/20 row-count
   verified; stamped. Ben publishes.
 - [x] 47 backlog leads worked 2026-12-14: 27 deposits built, 20 rejected (`BATCH_LOG.md`, 2026-12-14b).
-- [x] Uploaded 2026-12-14 by Claude (Ben: "yes"): 112 tables to the item_response_warehouse_12 draft (68 -> 180) and 18 item text
-  tables to the irw_text_4 draft (341 -> 359), all row-count verified; stamped. Ben publishes.
-- [ ] 2 item text tables (villarreal_2026_phq9/gad7, official Spanish for Peru) built and gated in `~/irw-wt/text-villa/`; need
-  uploading to irw_text, then stamping.
+- [x] Uploaded 2026-12-14 by Claude (Ben: "yes"): 112 tables to the item_response_warehouse_12 draft (68 -> 180) and 20 item text
+  tables to the irw_text_4 draft (341 -> 361), all row-count verified; stamped. Ben publishes.
 - [x] `dursun_2026_ohq_short` (live) checked 2026-12-14: items 1 and 7 are stored reversed, and they are the two reverse-keyed
   items of the published Turkish form (Dogan & Akinci Cotok 2011, Table 2). Documented in the description; table stays.
 
