@@ -170,6 +170,7 @@ baka2023_olbi,"Oldenburg Burnout Inventory (OLBI), Polish version (8-item form a
 baka2023_uwes,"Utrecht Work Engagement Scale (UWES-17), Polish version",6.35294117647059,41.7647058823529,7.57142857142857,3.755,Polish,table
 bakker_2020_rses,"Rosenberg Self-Esteem Scale (RSES), Amharic version",10.2,45.4,11,NA,unknown,unestablished
 bakumenko_2023_adyghe_values,"Опросный лист пилотного исследования «Отношение адыгов к традиционным ценностям народной культуры в повседневной жизни», Раздел 2 «Значение базовых ценностей народной культуры в повседневной жизни» (Pilot Study Questionnaire, 'The Relationship of the Adyghe's to the Traditional Values of Folk Culture in Everyday Life', Section 2)",6.33333333333333,49.3809523809524,5,6.41666666666667,Russian,table
+ballou_2025_bangs,"Basic Needs in Games Scale (BANGS; Ballou & Deterding, 2024), 6-item daily version",1,NA,19,NA,English,table
 balmas2018_leader_attitudes,Leader/citizen exemplar evaluation (Study 1) -- political interest items,19.6666666666667,111.666666666667,6.2,11.09,English,standard_omission
 balmas2018_leader_personality,"Leader/citizen exemplar evaluation (Study 1) -- attitude, respect and trait ratings",5.85714285714286,44.4285714285714,5.15714285714286,13.1133333333333,English,standard_omission
 bang_2023_self_esteem,"Korean version of the Rosenberg Self-Esteem Scale (RSES; Jon, 1974)",10.3076923076923,45.7435897435897,5.48717948717949,-3.4,Korean,table
@@ -307,6 +308,11 @@ c19prc_uk_mcbride_2021_vaccineattitudes,General vaccine attitudes (C19PRC-UK Wav
 cacciatore_2021_crisis_care_satisfaction,"Defining and Understanding Social Support in Grief survey (Cacciatore et al., 2021): crisis care satisfaction items",2.11111111111111,16.5555555555556,20.8,NA,unknown,unestablished
 cacciatore_2021_isel,"Interpersonal Support Evaluation List, 12-item version (ISEL-12), adapted to a bereavement context",18,89.9166666666667,14.5,6.43232142857143,English,standard_omission
 cacciatore_2021_ongoing_satisfaction,Satisfaction with ongoing social support after traumatic grief (study-designed survey item set),1.88888888888889,14.6666666666667,20.8,8.4,English,standard_omission
+callista_2026_engagement,Cross-border proxy buying questionnaire (Callista & Tjhiputra 2026),15.5714285714286,88.8571428571429,2,8.41285714285715,English,standard_omission
+callista_2026_perceived_risk,Cross-border proxy buying questionnaire (Callista & Tjhiputra 2026),15.8333333333333,94.8333333333333,2,9.825,English,standard_omission
+callista_2026_seller_interaction,Cross-border proxy buying questionnaire (Callista & Tjhiputra 2026),13.5,88.6666666666667,2,10.905,English,standard_omission
+callista_2026_social_belonging,Cross-border proxy buying questionnaire (Callista & Tjhiputra 2026),16.6,99.8,2,10.5625,English,standard_omission
+callista_2026_trust,Cross-border proxy buying questionnaire (Callista & Tjhiputra 2026),16.1666666666667,91.1666666666667,2,9.11375,English,standard_omission
 carney_2023_substance_use,"WHO ASSIST (Alcohol, Smoking and Substance Involvement Screening Test), with the alcohol indicator from the AUDIT (Alcohol Use Disorders Identification Test)",12.5,75.75,30.6875,7.97333333333333,English,standard_omission
 carver_2017_puggs_pilot1_attitudes,"Public Understanding of Genetics and Genomics Survey (PUGGS), initial version used in the first pilot study — Section 4: Attitudes towards applications of genetics and genomics",1,2,11,-3.4,Portuguese,table
 carver_2017_puggs_pilot1_det_core,"Public Understanding and Attitudes towards Genetics and Genomics Survey (PUGGS), initial version used in the first pilot study — Section 2 Part 2: degree of genetic determinism",1,2,11,-3.4,Portuguese,table
@@ -349,6 +355,9 @@ chile_2023_social-welfare-survey_vv,"Encuesta de Bienestar Social 2023 (EBS 2023
 chile_2023_social-welfare-survey_yy,"Encuesta de Bienestar Social 2023 (EBS 2023), Subsecretaría de Evaluación Social / Instituto Nacional de Estadísticas, Chile",19.7592592592593,109.030864197531,3.85185185185185,7.34631578947369,Spanish,table
 chinvararak_2021_phq15,"Patient Health Questionnaire-15: Physical Symptoms (PHQ-15), Thai administration",1,2,9.66666666666667,-3.4,Thai,table
 chinvararak_2022_gad7,"Generalized Anxiety Disorder-7 (GAD-7), official Thai version for Thailand (phqscreeners.com)",6.42857142857143,37.7142857142857,14.25,6.705,Thai,table
+choi_2026_conflict_of_interest,Patient perceptions of physicians who receive industry payments,14.25,104.5,14.4285714285714,13.6021568627451,English,standard_omission
+choi_2026_payment_motives,Patient perceptions of physicians who receive industry payments,12.25,76.5,14.4285714285714,10.4638235294118,English,standard_omission
+choi_2026_physician_objectivity,Patient perceptions of physicians who receive industry payments,10.5,74.25,14.4285714285714,11.7855555555556,English,standard_omission
 choy_2022_extraneous_events,Extraneous Events scale,15,94,6.5,11.1619696969697,English,standard_omission
 chuemchit_2024_nonpartner_violence,"Interview survey questionnaire, Section 4 (General Safety): non-intimate partner violence module, adapted from the WHO multi-country study on women's health and domestic violence",1,2,2.5,-3.4,"Khmer, Lao, Myanmar",table
 cinar_tanriverdi_2023_gad7,"Yaygın Anksiyete Bozukluğu-7 (YAB-7) [Generalized Anxiety Disorder-7 (GAD-7), Turkish adaptation]",6.42857142857143,37.8571428571429,15.5,6.705,Turkish,table
@@ -971,6 +980,8 @@ hartmann_2026_climate_commitment,Climate commitment items (author-developed),1,2
 hartmann_2026_food_forest_wtp,"Willingness to pay for food forest products (Hartmann 2026, TRANSCLIMA survey)",1,2,7.4,-3.4,English,table
 hartmann_2026_monoculture_health_risk,"Perceived health risk of monoculture farming (Hartmann 2026, TRANSCLIMA survey)",1,2,7.4,-3.4,English,table
 hartmann_2026_pro_climate_intention,Pro-climate behavioural intention items (author-developed),1,2,6,-3.4,English,table
+hawks_2023_panas_na,"PANAS short form (Mackinnon et al., 1999), negative affect",1,NA,13,NA,English,table
+hawks_2023_panas_pa,"PANAS short form (Mackinnon et al., 1999), positive affect",1,NA,13,NA,English,table
 hayek_2022_attitude,Attitude toward getting good academic grades (I-Change Model socio-cognitive questionnaire),10.75,58.5,14,3.84333333333333,English,standard_omission
 hayek_2022_self_efficacy,Self-efficacy towards getting good academic grades (I-Change model socio-cognitive questionnaire),12.4,58.8,14,4.19857142857143,English,standard_omission
 hayek_2022_subj_norm,Social norms towards getting good academic grades (I-Change Model socio-cognitive measures),9,48.3333333333333,14,6.27555555555556,English,standard_omission
@@ -1022,6 +1033,7 @@ hoai_2026_learning_experience,"Blended learning survey (Le Thu Hoai), Part I: Le
 hoai_2026_social_presence,Blended Learning Learning-Experience Questionnaire (Le Thu Hoai) - Social Presence subscale,10.75,67.75,13,9.87948717948718,Vietnamese,table
 hoai_2026_student_engagement,Blended Learning Learning-Experience Questionnaire (Le Thu Hoai) - Student Engagement subscale,8.5,56.75,13,9.85,Vietnamese,table
 hoai_2026_teaching_presence,Blended Learning Learning-Experience Questionnaire (Le Thu Hoai) - Teaching Presence subscale,12.8,89.8,13,12.6271428571429,Vietnamese,table
+hoebeke_2022_rumination,"ESM rumination items (Hoebeke et al., 2022)",10.4,65.4,15.5,8.54153846153846,French,table
 hohn_2024_library_agreement,"Library resource-discovery agreement statements (study-authored), Hohn 2024",12.2,75.2,12,10.2088888888889,English,standard_omission
 hoorani_2022_epreas,"Young Lives caregiver questionnaire (India, older cohort, round two), Caregiver Perceptions and Attitudes: reasons for wanting children",12.2,72.2,16.2,NA,Telugu,table
 hoorani_2022_sp,"Young Lives Older Cohort Child Questionnaire (India), Round 3 - self-esteem pride items",8.5,42.5,11.2,3.65333333333334,English,standard_omission
@@ -1673,7 +1685,6 @@ nas_rogoza_2024_study5_nas,"Narcissistic Antagonism Scale (NAS), 4-adjective wit
 nas_rogoza_2024_study5_ngs,"Narcissistic Grandiosity Scale (NGS), four-adjective daily state version administered in Study 5",1,9,2.12871287128713,20.2,Polish,table
 nas_rogoza_2024_study5_nvs,"Narcissistic Vulnerability Scale (NVS), four-item daily state version administered in Study 5",1,11.25,2.12871287128713,26.1,Polish,table
 nature_relatedness,"Nature Relatedness Scale, 6-item short form (NR-6; Nisbet & Zelenski, 2013), administered with the Ten Item Personality Inventory (Gosling, Rentfrow & Swann, 2003) and a 16-word vocabulary check-list",3.99242424242424,27.4318181818182,12.1212121212121,13.1133333333333,English,standard_omission
-nelson2019_ipqrd,"Illness Perception Questionnaire - Revised for Dental Use in Older Adults (IPQ-RDE), 43-item form",11.8837209302326,66.6511627906977,14,6.79,English,standard_omission
 nelson_2019_ipqrde,Illness Perception Questionnaire - Revised for Dental Use in Older Adults (IPQ-RDE),11.8837209302326,66.6511627906977,14,6.79,English,standard_omission
 nepal_2024_phq4,Patient Health Questionnaire-4 (PHQ-4),1,NA,15.25,-3.4,English,table
 nepal_2024_state_self_esteem,"State Self-Esteem Scale, four items",1,NA,9.6,-3.4,English,table
@@ -1939,6 +1950,14 @@ prilyasinta_2026_intensity,Balinese language motivation questionnaire (Prilyasin
 prilyasinta_2026_multilingualism,Balinese language motivation questionnaire (Prilyasinta & Purnawan 2026; tripartite motivation framework),10,64.3333333333333,2,8.89777777777778,Indonesian,table
 prilyasinta_2026_pilot_items,Balinese language motivation questionnaire (Prilyasinta & Purnawan 2026; tripartite motivation framework),11.5625,72.625,2,9.79083333333334,Indonesian,table
 prilyasinta_2026_responsibility,Balinese language motivation questionnaire (Prilyasinta & Purnawan 2026; tripartite motivation framework),11,64.5,2,7.37833333333334,Indonesian,table
+proano_2026_tax_attitude,Questionnaire on trust in the tax administration and tax culture,1,2,19.8,-3.4,Spanish,table
+proano_2026_tax_compliance,Questionnaire on trust in the tax administration and tax culture,1,2,19.8,-3.4,Spanish,table
+proano_2026_tax_efficiency,Questionnaire on trust in the tax administration and tax culture,1,2,19.8,-3.4,Spanish,table
+proano_2026_tax_integrity,Questionnaire on trust in the tax administration and tax culture,1,2,19.8,-3.4,Spanish,table
+proano_2026_tax_knowledge,Questionnaire on trust in the tax administration and tax culture,1,2,19.8,-3.4,Spanish,table
+proano_2026_tax_morale,Questionnaire on trust in the tax administration and tax culture,1,2,19.8,-3.4,Spanish,table
+proano_2026_tax_service,Questionnaire on trust in the tax administration and tax culture,1,2,19.8,-3.4,Spanish,table
+proano_2026_tax_transparency,Questionnaire on trust in the tax administration and tax culture,1,2,19.8,-3.4,Spanish,table
 promis1wave1_cesd,"PROMIS Wave 1 field test: CES-D (legacy items, Emotional Distress - Depression)",6.4,31.3,42.25,1.89833333333334,English,standard_omission
 promis1wave1_haq,"PROMIS Wave 1 field test: HAQ (legacy items, Physical Function) - difficulty performing activities",10.632183908046,50.5977011494253,17.1034482758621,2.34222222222223,English,standard_omission
 protestant_workethic,"Protestant Work Ethic Scale (Mirels & Garrett, 1971), administered with the Ten Item Personality Inventory (Gosling, Rentfrow & Swann, 2003) and a 16-word vocabulary check-list",6.96446700507614,42.4670050761421,12.4619289340102,8.89777777777778,English,standard_omission
@@ -1961,7 +1980,6 @@ pytlikzillig_2017_dispositional_trust,"Dispositional trust (PytlikZillig et al. 
 pytlikzillig_2017_government_trust,"Governmental trust (PytlikZillig et al. 2017, S1 Appendix of Measures)",12.2857142857143,62.4285714285714,5.85714285714286,4.00307692307693,English,standard_omission
 pytlikzillig_2017_institutional_trust,"Institutional trust and trustworthiness items (PytlikZillig et al. 2017, S1 Appendix of Measures); [institution] = the Nebraska Department of Natural Resources (items NDNR_*) or the Natural Resources Districts (items NRD_*)",11.1590909090909,69.6136363636364,5.85714285714286,10.4161085972851,English,standard_omission
 QADT_Kleka_2023,"Questionnaire for the Attainment of Developmental Tasks (QADT / 'Zadania Rozwojowe'), a 12-item forced-choice questionnaire for school-aged children. Polish and English wording, the item numbering and the reverse-scoring marks are Appendix 1 of QADT.pdf in the study's own OSF deposit osf.io/6vqp3 (CC BY 4.0), which prints the two languages side by side and states 'Scoring of answers: A - 1 point, B - 0. Statements marked with * are scored in reverse.' Grzegorzewska, Kleka & Felinska, 'Achieving mental wellness in school-aged children: Validating a questionnaire to measure developmental task completion (QADT)'. The appendix labels the items DT_1..DT_12 and the data ZR_1..ZR_12; the deposit's own analysis code uses the two interchangeably (a comment reading '# moved DT_2' sits above a model that moves ZR_2). The line 'Zycie szkolne jest:' / 'School life is:' is printed once, in the appendix table's header row above DT_1, so it is shipped as a section_prompt shared by all twelve items rather than as any one item's stem; the items themselves have no stems, only the A/B statements, so item_text is blank.",1,2,35.7916666666667,-3.4,Polish,table
-qaslu_lopez_2024,Questionnaire for the Self-assessment of University Service-learning Experiences (QaSLu),11.2888888888889,85.8222222222222,7.2,NA,unknown,unestablished
 qaslu_prado_2024,Questionnaire for the Self-assessment of University Service-learning Experiences（QaSLU),11.3777777777778,83.9111111111111,7.2,NA,unknown,unestablished
 QCDQES_Oliveira_2022,"Organizational Climate Description Questionnaire Revised for Elementary Schools (OCDQ-RE), Portuguese version",7.78571428571429,55.1666666666667,12,9.05428571428572,Portuguese,table
 qi_2024_mspss,"Perceived Social Support Scale (PSSS / MSPSS), Chinese version",1,2,5.85714285714286,-3.4,Chinese,table
@@ -2533,6 +2551,13 @@ tan_2026_stem_technology_integration,"Science Teacher’s Belief, Attitude, and 
 tang_2026_conservation_expectancy,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",15.2857142857143,99.2857142857143,2,13.5568421052632,English,standard_omission
 tang_2026_conservation_valence,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",14.1428571428571,99.2857142857143,2,13.45,English,standard_omission
 tang_2026_constructive_authenticity,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",17.1428571428571,115.571428571429,2,13.3718181818182,English,standard_omission
+tang_2026_microdrama_ai_attitude,Post-viewing questionnaire on AI-remade micro-dramas,13.8,88.8,3.57142857142857,11.7842857142857,Chinese,table
+tang_2026_microdrama_authenticity,Post-viewing questionnaire on AI-remade micro-dramas,11,66.8,3.57142857142857,10.73,Chinese,table
+tang_2026_microdrama_disclosure_clarity,Post-viewing questionnaire on AI-remade micro-dramas,10.3333333333333,60.6666666666667,3.57142857142857,8.37,Chinese,table
+tang_2026_microdrama_emotional_resonance,Post-viewing questionnaire on AI-remade micro-dramas,10.8,66.8,3.57142857142857,10.2088888888889,Chinese,table
+tang_2026_microdrama_perceived_ai,Post-viewing questionnaire on AI-remade micro-dramas,12.6666666666667,77,3.57142857142857,9.74,Chinese,table
+tang_2026_microdrama_realism,Post-viewing questionnaire on AI-remade micro-dramas,10,65.2,3.57142857142857,12.3,Chinese,table
+tang_2026_microdrama_watch_intention,Post-viewing questionnaire on AI-remade micro-dramas,12.6,73.2,3.57142857142857,7.57,Chinese,table
 tang_2026_objective_authenticity,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",18.2857142857143,132.857142857143,2,17.0066666666667,English,standard_omission
 tang_2026_place_affect,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",11.5714285714286,57.7142857142857,2,4.96444444444445,English,standard_omission
 tang_2026_place_dependence,"Heritage authenticity, place attachment and conservation questionnaire (Tang 2026)",15.2857142857143,97.5714285714286,2,9.44923076923077,English,standard_omission
@@ -2673,6 +2698,8 @@ vcism_polish_trzcinska_2023,Preschool Implicit Association Test,4,21.08333333333
 VEI_Brazillian_Shiramizu_2018_EI,"Empathy Index (EI; Jordan, Amir & Bloom, 2016), Brazilian Portuguese version (Shiramizu & Yamamoto, 2018): Empathy and Behavioral Contagion subscales",15.8571428571429,81.2857142857143,10.6,6.75807692307692,Portuguese,table
 Veterans_Affairs_SSVF_Survey_2016-17,"SSVF (Supportive Services for Veteran Families) Veteran Satisfaction Survey, FY2016-2017 form",14.0338983050847,94.2090395480226,7.59322033898305,10.545,English,standard_omission
 veterans_affairs_ssvf_survey_2018-20,VA Satisfaction survey related to supportive services for low-income veterans (2-18-2020),14.7398843930636,99.0404624277457,7.73988439306358,NA,unknown,unestablished
+villarreal_2026_gad7,"Generalized Anxiety Disorder-7 (GAD-7), official Spanish version for Peru (phqscreeners.com)",6.42857142857143,37.7142857142857,16.5,6.705,Spanish,table
+villarreal_2026_phq9,"Patient Health Questionnaire-9 (PHQ-9), official Spanish version for Peru (phqscreeners.com)",12,69.2222222222222,16.5,7.81888888888889,Spanish,table
 vocabulary_iq,"Vocabulary IQ Test (VIQT), with its optional supplemental survey",5.51666666666667,36.3,6.5,9.96,English,standard_omission
 vocabulary_iq_survey,Vocabulary IQ Test (VIQT) supplemental personality survey,7.06666666666667,34.7333333333333,6.5,3.87607142857143,English,standard_omission
 VSOCFP_Sebo_2024,"Sense of Coherence scale, French version, refined 8-item form (SOC-8)",14.625,78.5,7.89285714285714,5.95583333333333,French,table
