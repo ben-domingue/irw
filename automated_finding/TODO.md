@@ -1,5 +1,16 @@
 # IRW Automated Finding — TODO
 
+## Repos leads + backlog drain 2026-12-14
+
+Full write-up in `BATCH_LOG.md` (2026-12-14).
+- [ ] Upload the 20 staged tables (`~/irw-wt/leads-1214/automated_finding/irw_output/`: philidion_2026_* x7, sun_2026_* x6,
+  mason_2026_* x6, hameduddin_2026_agency_reputation). No item text. Then stamp.
+- [ ] **47 unworked leads in `leads/repos_backlog_leads_2026-12-14.csv`.** Largest person-level ones: figshare 32504685
+  (sociopolitical attitudes, N=5,986), DVN/NRWDHZ (social trust, 4,069), DVN/O9BRQK (adolescent happiness and AI, 951),
+  figshare 35172358 (language attitudes, 906), figshare 35252044 (career education trial, 804).
+- [ ] `dursun_2026_ohq_short` (live): every item correlates positively although the Oxford short form has reverse-keyed
+  items, so it looks already reversed, with no record of which items. Check against the pre-scored-reversal rule.
+
 ## Repos monthly discovery+triage 2026-12-09 (mode 3, scheduled, full sweep)
 
 Full write-up in `BATCH_LOG.md` (2026-12-09). Discovery + triage only; no `data/`
@@ -16,28 +27,9 @@ scripts written this run.
   stress, childhood trauma, insomnia, eating disorder) and `zenodo` missed
   1/125 (`go/no-go`) — isolated this run, watermarks for the missed terms did
   not advance, so a later run re-covers them automatically.
-- [ ] **This run's 150-triage cap was entirely consumed by the backlog**: 154
-  backlog rows triaged first, filling the cap by themselves — none of this
-  month's 886 newly-discovered candidates were triaged this run.
-  `repo_triage_backlog.csv` still owes 218 rows (177 past the cap, 41 to
-  retry) after the rewrite; 32 rows were dropped after 3 failed attempts (see
-  BATCH_LOG for the list). The backlog is growing faster than the cap can
-  clear it (154 → 218 this run); worth deciding whether to raise `--limit` or
-  split a dedicated backlog-only pass, since this month's new finds haven't
-  surfaced as `good`/`human_assistance` yet at all.
-- [ ] **10 leads in `leads/repos_leads_2026-12-09.csv`, all `unworked`**: 2
-  `good` (both Zenodo, cc-by — "Coded dataset: Authorship, collaboration and
-  funding in health literacy research in sub-Saharan Africa", 295
-  participants/6 items; "mediating role of mental well-being in... career
-  decisiveness and happiness among sports science students", 311
-  participants/29 items), 7 `recoverable_format` (mostly a wrong
-  delimiter/header-row/column-selection parse the auto-triager flagged but
-  didn't fix — several "keep only the N columns sharing one small-integer
-  domain" re-reads that then triage as good, still needing a human to confirm
-  the kept columns are really items and not binary covariates), 1
-  `worth_retrying` (DVN/9SZGNM "Legitimacy Under Pressure" — failed
-  `dup_id_item` but looks like a longitudinal design missing a wave key, not
-  a true duplicate).
+- [x] Backlog drained 2026-12-14 (218 rows triaged, 9 retries left). Still open: the scheduled `--limit 150` is smaller than
+  a month's new finds, so the backlog will grow again.
+- [x] 10 leads in `leads/repos_leads_2026-12-09.csv` worked 2026-12-14: 4 shipped (20 tables), 6 rejected.
 - [ ] **1 row archived to `human_review/human_review_zenodo_2026-12-09.csv`**
   ("Organizational Change Intensity..." — an Indonesian Google Form export
   with an unparsed intro-text row; genuinely ambiguous, needs a human read).

@@ -7,6 +7,61 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-14 — Repos leads 2026-12-09 worked, and the backlog drained (218 rows, 59 leads)
+
+Local run, worktree `~/irw-wt/leads-1214`, branch `ben-domingue/repos-leads-2026-12-14`. Reserved guard ok.
+
+**The 10 leads in `leads/repos_leads_2026-12-09.csv`:** 4 shipped (20 tables, 138,245 responses, staged not uploaded),
+6 rejected.
+
+| deposit | tables |
+|---|---|
+| zenodo 24653092 | `philidion_2026_*` x7: four overload dimensions, fatigue, discontinuance, engagement decrement; 252 people |
+| zenodo 24677008 | `sun_2026_*` x6: hiking participation, nature connectedness, flow, life satisfaction, positive / negative affect; 444 students, well-being at waves 1 and 3 |
+| dataverse SB4EPO | `mason_2026_*` x6: dog relationship, peer stress, stress responses, each by teen and by parent; 514 families |
+| dataverse GV7HCI | `hameduddin_2026_agency_reputation`: 5 items, 1,413 people in three countries |
+
+Rejected: zenodo 24632376 (second deposit of zenodo 24404396, live as `dursun_2026_*`; the DOI check cannot see this,
+the title check does), zenodo 24688951 (stablecoin: 42 of 152 respondents give one value to all 21 items; item groups
+unlabelled), DVN/6POSHY (beef safety: best-worst tasks and two rankings, not core; would suit the draft rankings
+source), zenodo 24630282 (coded journal articles), zenodo 24761801 (leaf spectra), DVN/9SZGNM (scripts over the European
+Social Survey, data not included).
+
+All 20 pass `irw-validate --profile upload` and `irw_lint_covariates.py`. WARNs read: nested ranges (a lowest category
+not used), one hiking item at 65% on one value, and PANAS code matches on `sun_2026_*_affect` (codes pa_/na_, not words).
+Item text, none shipped: philidion -- codes only in the deposit. sun -- Chinese stems in the deposit's codebook.xlsx, but
+SWLS and PANAS are register blocks, the nature and flow scales are silent, and the hiking items lack their category
+labels. mason -- the codebook withholds the RSQ as proprietary; dog relationship stems are printed there but the source
+instrument is silent (new register row PDRI, hold). hameduddin -- wording is in the .dta variable labels; published
+reputation scale, silent.
+
+**Backlog drain:** `irw_batch_updated.py <empty candidates> --backlog repo_triage_backlog.csv --retriage`, no cap.
+
+| flag | n |
+|---|---|
+| no_usable_file | 101 |
+| human_assistance | 72 |
+| download_failed | 11 |
+| good | 10 |
+| not_item_response | 9 |
+| below_min_n | 8 |
+| pii_suspected | 4 |
+| license_restricted | 3 |
+
+Step 2b over the 72: 38 recoverable_format, 14 human_review (archived to `human_review/human_review_figshare_2026-12-14.csv`),
+10 not_item_response, 6 worth_retrying, 4 aggregate_continuous, 0 conj. Backlog now 9 rows, all retries (6 Dryad files
+refused, 2 Zenodo records now 410 Gone, 1 figshare file 403); 2 dropped after 3 failed attempts (dryad gtht76j49, datacite
+10.18742/33972121).
+
+**Leads:** `leads/repos_backlog_leads_2026-12-14.csv`, 59 rows: 47 `unworked`, 12 rejected on sight (simulation or
+non-person data, duplicate rows or deposits). The one PII row kept is figshare 35241559, where the only hit is a participant
+code column. `good` here does not test composites, duplicate respondents or straightlining.
+
+**Figshare licences (fixed):** the figshare API now returns `license: {"name": null}` for figshare.com user deposits,
+including old ones known to be CC BY, so this run triaged all of them as licence `unknown`. DataCite, where figshare itself
+registers the licence, has CC BY 4.0 for all of them. `_figshare_files()` falls back to DataCite when the API name is null
+(`tests/test_figshare_null_license.py`). Runs from about 2026-12-02 on may hold figshare rows marked `unknown` for this reason.
+
 ## 2026-12-09 — Repos monthly discovery+triage (mode 3, scheduled, full sweep)
 
 Scheduled monthly run, from a fresh checkout at `8d050b2` (`Add
