@@ -3,8 +3,8 @@
 ## Repos leads + backlog drain 2026-12-14
 
 Full write-up in `BATCH_LOG.md` (2026-12-14).
-- [ ] Upload the 20 staged tables (`~/irw-wt/leads-1214/automated_finding/irw_output/`: philidion_2026_* x7, sun_2026_* x6,
-  mason_2026_* x6, hameduddin_2026_agency_reputation). No item text. Then stamp.
+- [x] Uploaded 2026-12-14 by Claude (Ben: "yes"): 20 tables to the item_response_warehouse_12 draft (48 -> 68), 20/20 row-count
+  verified; stamped. Ben publishes.
 - [ ] **47 unworked leads in `leads/repos_backlog_leads_2026-12-14.csv`.** Largest person-level ones: figshare 32504685
   (sociopolitical attitudes, N=5,986), DVN/NRWDHZ (social trust, 4,069), DVN/O9BRQK (adolescent happiness and AI, 951),
   figshare 35172358 (language attitudes, 906), figshare 35252044 (career education trial, 804).
