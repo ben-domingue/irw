@@ -35,8 +35,8 @@ Until this is solved every sweep loses Mendeley, usually one of its best sources
 response, 2 Dryad files behind a bearer token (401). DataverseNL/DANS refusals are among the restricted ones. The rest are
 parse errors and Zenodo timeouts, left unworked.
 
-**Leads:** `leads/repos_leads_2026-12-14.csv`, 257 rows: 126 unworked, 115 blocked_access, 7 rejected_content, 5
-shipped, 2 blocked_licence, 1 held, 1 skipped_pii. The 18 good rows were opened and profiled (shape, repeated rows, straightlining, licence);
+**Leads:** `leads/repos_leads_2026-12-14.csv`, 257 rows: 126 unworked, 115 blocked_access, 8 rejected_content, 5
+shipped, 2 blocked_licence, 1 skipped_pii. The 18 good rows were opened and profiled (shape, repeated rows, straightlining, licence);
 8 closed at that point: 20839600 (names column), 4977096 (species-level counts), 16436802
 (expert-rated rules), 30511274 (second deposit of 30511292), 32412729 (78 of 308 varied rows repeat another row) and
 18276396 (61 of 300), both with repeats concentrated at a few row offsets; no licence on 15743110 and 23940093.
@@ -44,8 +44,8 @@ shipped, 2 blocked_licence, 1 held, 1 skipped_pii. The 18 good rows were opened 
 **Re-deposits worth using:** two blocked Mendeley deposits have same-title copies elsewhere, so far matched on title only:
 rgysk7vcg8 = zenodo 20513791, r6spgvk73g = figshare 35102167.
 
-**Build (Ben: "yes, build those 8 and push the PR").** Eight good deposits taken to a decision: 5 shipped, 2 rejected and
-1 held on the closer look. Shipped (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors;
+**Build (Ben: "yes, build those 8 and push the PR").** Eight good deposits taken to a decision: 5 shipped, 3 rejected on
+the closer look. Shipped (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors;
 straightliner counts pinned in every script, and columns balanced):
 
 - sabaruddinsah_2026 x4 (Zenodo 24341903; 250 MSME owners/managers). Two single global items and unlabelled firm
@@ -64,12 +64,11 @@ straightliner counts pinned in every script, and columns balanced):
 - figshare 30511292 (family firms, 398 x 24): 9 of 15 consecutive submissions on 2025-09-12 are within 2 of 24 answers of
   another, with different age, gender, position and sector; 4 more around 2025-09-04; 2 exact adjacent repeats.
 
-**Held for Ben:** Zenodo 24013003 (Lima hospital, 255 x 108; Denison, MLQ-5X, IWPQ; CC BY). 29 rows agree with another
+**Excluded (Ben, in-session: "drop the Lima deposit"):** Zenodo 24013003 (Lima hospital, 255 x 108; Denison, MLQ-5X, IWPQ; CC BY). 29 rows agree with another
 row on at least 98 of 108 answers. 11 are uniform responding (90% or more one answer once reverse-keyed items are turned),
 which is fine. The other 18, all nurses, form six groups with nearly the same irregular answer string: 119/120/195/220/221,
 116/118/190/219, 177/179/194, 182/183, 207/241, 215/216 (2 to 11 answers differ within a group). Demographics mostly match
-within a group, so they may be repeat records of one respondent, but they are not exact copies. Either keep one per group or
-exclude the deposit.
+within a group, so they may be repeat records of one respondent, but they are not exact copies and the deposit does not explain them.
 
 **Item text:** callista_2026 x5 shipped (`itemtext_verification/make_itemtext_repos_2026-12-14.py`; headers are the stems,
 `data_labels` + `study_materials`; language left unstated because one other header is Indonesian). All gates PASS.
@@ -78,7 +77,10 @@ article located), sterner (National League for Nursing instruments; wording is i
 
 Staged: 28 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 5
 mapping_verification rows, 2 register rows. Tables are in the worktree's `irw_output/` (28) and `itemtext_output/` (5).
-**Not uploaded.**
+
+**Uploaded 2026-12-14** by Claude (Ben: "upload the tables"): 28 response tables to the item_response_warehouse_12 draft
+(183 -> 211), 28/28 row-count verified by `red_up`; then 5 item text tables to the irw_text_4 draft (361 -> 366), 5/5
+verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
 
 ## 2026-12-14b — The 47 backlog leads worked: 112 tables from 27 deposits
 
