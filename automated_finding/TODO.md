@@ -1,5 +1,15 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-14 (mode 3, 15 new topics x 9 languages) — 28 tables + 5 item text tables on the shard 12 / irw_text_4 drafts
+
+Full write-up in `BATCH_LOG.md` (2026-12-14c); leads in `leads/repos_leads_2026-12-14.csv`.
+
+- [ ] **Mendeley file downloads are behind a Cloudflare challenge** (every file, since at least 2026-12-14). Needs an
+  authenticated route (Mendeley's registered-app API) or hand downloads; 84 deposits are waiting as `blocked_access`.
+- [ ] 2 weak `good` deposits not built: Zenodo 17170442 (134 x 10, 58 straightliners) and 23423101 (110 universities).
+- [ ] 124 other unworked rows: 100 from Step 2b, 12 `pii_suspected`, 12 parse errors or timeouts.
+- [ ] 8 Dataverse deposits need a guestbook response before download.
+
 ## Repos leads + backlog drain 2026-12-14
 
 Full write-up in `BATCH_LOG.md` (2026-12-14).

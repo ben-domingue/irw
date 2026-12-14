@@ -7,6 +7,81 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-14c — repos sweep (mode 3): 15 new topics x 9 languages, 28 tables, 43,374 responses from 5 deposits; 5 item text tables
+
+Ben, in-session: "fire an automated search". Reserved-source guard: `selftest` ok, every triaged URL/DOI `check-stdin`
+clear. Worktree `~/irw-wt/sweep-1214`, branch `ben-domingue/repos-sweep-2026-12-14`. The scheduled run's 10 leads and the
+triage backlog belonged to the parallel leads-1214 session; `--backlog` was not passed here.
+
+**Terms** (135; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously logged):
+green innovation, supply chain resilience, live streaming commerce, customer engagement, cultural intelligence, work from
+home, electric vehicle adoption, smart farming adoption, student satisfaction, digital leadership, menstrual hygiene
+knowledge, vaccine literacy, palliative care knowledge, psychological empowerment, organizational culture. One query
+failed (Zenodo 502 on the Korean palliative-care term) and was re-run clean, 0 hits.
+
+**1,183 candidates**; 657 already in the seen ledger and 1 in the parallel session's leads; **526 triaged** with
+`--retriage`: 216 no_usable_file, 126 download_failed, 123 human_assistance, 18 good, 14 below_min_n, 12
+not_item_response, 12 pii_suspected, 4 license_restricted, 1 error. Step 2b: 69 recoverable_format, 26 worth_retrying,
+19 human_review (archived to `human_review/human_review_zenodo_2026-12-14.csv`), 5 aggregate_continuous, 4
+not_item_response.
+
+**Mendeley downloads are blocked.** All 83 Mendeley deposits with a tabular file (plus one reached via DataCite) failed
+with 403: `data.mendeley.com/public-files/...` now answers with a Cloudflare browser challenge (`cf-mitigated:
+challenge`). 4vrmr6d86g, downloaded by the 2026-12-02 sweep, is refused too, so this is not about these deposits. The
+listing API still works, so file names, sizes and licences are in the leads notes. The challenge was not worked around.
+Until this is solved every sweep loses Mendeley, usually one of its best sources.
+
+**Other failures, each checked through the Dataverse API:** 21 files restricted by the depositor, 8 that need a guestbook
+response, 2 Dryad files behind a bearer token (401). DataverseNL/DANS refusals are among the restricted ones. The rest are
+parse errors and Zenodo timeouts, left unworked.
+
+**Leads:** `leads/repos_leads_2026-12-14.csv`, 257 rows: 126 unworked, 115 blocked_access, 8 rejected_content, 5
+shipped, 2 blocked_licence, 1 skipped_pii. The 18 good rows were opened and profiled (shape, repeated rows, straightlining, licence);
+8 closed at that point: 20839600 (names column), 4977096 (species-level counts), 16436802
+(expert-rated rules), 30511274 (second deposit of 30511292), 32412729 (78 of 308 varied rows repeat another row) and
+18276396 (61 of 300), both with repeats concentrated at a few row offsets; no licence on 15743110 and 23940093.
+
+**Re-deposits worth using:** two blocked Mendeley deposits have same-title copies elsewhere, so far matched on title only:
+rgysk7vcg8 = zenodo 20513791, r6spgvk73g = figshare 35102167.
+
+**Build (Ben: "yes, build those 8 and push the PR").** Eight good deposits taken to a decision: 5 shipped, 3 rejected on
+the closer look. Shipped (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors;
+straightliner counts pinned in every script, and columns balanced):
+
+- sabaruddinsah_2026 x4 (Zenodo 24341903; 250 MSME owners/managers). Two single global items and unlabelled firm
+  size/age codes not carried.
+- akbar_2026 x9 (figshare 32815121; 246 livestock farm businesses). INV/PRO/RST ship as entrepreneurial orientation; the
+  other eight prefixes are not expanded in the deposit and keep their codes.
+- callista_2026 x5 (Zenodo 21723777; 150 proxy-buying users). No constructs named; blocks read from the stems.
+- vebrianti_2025 x6 (figshare 28832330; 380 chatbot users). **The last 20 of 400 rows are dropped**: timestamps 5-17
+  December 2025, after the deposit's only version (2025-04-21).
+- sterner_2026 x4 (figshare 35131585; Swedish SSSCL as two subscales, SDS, EPQ; N 135 / 111 / 164). Missing answers are
+  stored as a blank character in one file; counts match the README (8 / 16 / 43).
+
+**Rejected at build:**
+- figshare 30298804 (nurses, advance care planning): the headers do not describe the columns. The column headed item 5
+  equals the job-title column in all 843 rows; the one headed item 6 takes 28 values.
+- figshare 30511292 (family firms, 398 x 24): 9 of 15 consecutive submissions on 2025-09-12 are within 2 of 24 answers of
+  another, with different age, gender, position and sector; 4 more around 2025-09-04; 2 exact adjacent repeats.
+
+**Excluded (Ben, in-session: "drop the Lima deposit"):** Zenodo 24013003 (Lima hospital, 255 x 108; Denison, MLQ-5X, IWPQ; CC BY). 29 rows agree with another
+row on at least 98 of 108 answers. 11 are uniform responding (90% or more one answer once reverse-keyed items are turned),
+which is fine. The other 18, all nurses, form six groups with nearly the same irregular answer string: 119/120/195/220/221,
+116/118/190/219, 177/179/194, 182/183, 207/241, 215/216 (2 to 11 answers differ within a group). Demographics mostly match
+within a group, so they may be repeat records of one respondent, but they are not exact copies and the deposit does not explain them.
+
+**Item text:** callista_2026 x5 shipped (`itemtext_verification/make_itemtext_repos_2026-12-14.py`; headers are the stems,
+`data_labels` + `study_materials`; language left unstated because one other header is Indonesian). All gates PASS.
+Register rows CALLISTA-2026-PROXY (ship) and NLN-SIM (hold). Not shipped: sabaruddinsah, akbar, vebrianti (codes only, no
+article located), sterner (National League for Nursing instruments; wording is in the article's Supporting File 1).
+
+Staged: 28 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 5
+mapping_verification rows, 2 register rows. Tables are in the worktree's `irw_output/` (28) and `itemtext_output/` (5).
+
+**Uploaded 2026-12-14** by Claude (Ben: "upload the tables"): 28 response tables to the item_response_warehouse_12 draft
+(183 -> 211), 28/28 row-count verified by `red_up`; then 5 item text tables to the irw_text_4 draft (361 -> 366), 5/5
+verified. Provenance and mapping_verification rows stamped. Both drafts published by Ben 2026-12-14.
+
 ## 2026-12-14b — The 47 backlog leads worked: 112 tables from 27 deposits
 
 Local run, worktree `~/irw-wt/leads-1214`, branch `ben-domingue/repos-leads-2026-12-14b`. Reserved guard ok. Every lead in
