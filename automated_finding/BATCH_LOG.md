@@ -61,6 +61,9 @@ rights register (item codes only, no wording ships there). irw_lint_covariates: 
 Then 3 more from choi_2026 (motives, conflict, objectivity; SPSS labels), so 18 in all; its trust scale is held (Morgan &
 Hunt 1994). Later: villarreal_2026 PHQ-9/GAD-7 (free forms). 9 holds added to the rights register.
 
+**Uploaded 2026-12-14** by Claude (Ben: "yes"): 112/112 to the item_response_warehouse_12 draft, 18/18 item text to the
+irw_text_4 draft, row-count verified, stamped. Ben publishes.
+
 **Closed:** `dursun_2026_ohq_short` stays. Its items 1 and 7 are stored reversed and match the published reverse-keyed items.
 
 ## 2026-12-14 — Repos leads 2026-12-09 worked, and the backlog drained (218 rows, 59 leads)
