@@ -6910,6 +6910,8 @@ hahn_2025_sqc,cov_school_type,4,high school
 hahn_2025_sqc,cov_school_type,5,comprehensive school
 hahn_2025_sqc,cov_school_type,6,school for special education
 hahn_2025_sqc,cov_school_type,7,other
+hameduddin_2026_agency_reputation,cov_sample_split,1,S1
+hameduddin_2026_agency_reputation,cov_sample_split,2,S2
 hartmann_2026_ai_env_awareness,cov_education,1,Completed some high school or less
 hartmann_2026_ai_env_awareness,cov_education,2,High school graduate
 hartmann_2026_ai_env_awareness,cov_education,3,Completed some college/technical school/associate degree
