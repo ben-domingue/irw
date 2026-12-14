@@ -73,6 +73,10 @@ metadata/logs/codebook_readme_text.json
 metadata/logs/codebook_table_names.json
 # Aggregator registry (openESM, ...) keyed by the dictionary's `Source via` (#2421).
 !metadata/aggregators.csv
+# The R package's built-in `diff_long` (item difficulties and SEs), exported as
+# CSV for the Python package's simu_diff() (itemresponsewarehouse/Python-pkg#25).
+# Static: it changes only if Rpkg/data/diff_long.rda does.
+!metadata/diff_long.csv
 # Covariate value labels (#1775): the irw_meta table and the generator's
 # hand-reviewed institution list and coverage record. Manual, not weekly.
 !metadata/covariate_labels.csv
