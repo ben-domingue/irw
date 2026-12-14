@@ -177,6 +177,20 @@ def _zenodo_files(url: str) -> tuple:
     return out, license_raw, oversized
 
 
+def _datacite_license(doi: str) -> str:
+    """The licence a deposit's host registered with DataCite, or ''. Best effort: a
+    failed lookup leaves the licence unknown, it never fails the candidate."""
+    if not doi:
+        return ""
+    try:
+        r = requests.get(f"https://api.datacite.org/dois/{doi}", headers=UA, timeout=30)
+        r.raise_for_status()
+        rights = r.json()["data"]["attributes"].get("rightsList") or []
+    except (requests.RequestException, KeyError, TypeError, ValueError):
+        return ""
+    return next((x.get("rightsIdentifier") or x.get("rights") or "" for x in rights), "")
+
+
 def _figshare_files(url: str) -> tuple:
     # The article id is the LAST number, except for a trailing version
     # segment. The two-optional-segments form read the version of a legacy
@@ -190,7 +204,10 @@ def _figshare_files(url: str) -> tuple:
                      headers=UA, timeout=30)
     r.raise_for_status()
     data = r.json()
-    license_raw = (data.get("license") or {}).get("name", "")
+    # Seen 2026-12-14: the API answers {"value": null, "name": null, "url": null} for
+    # figshare.com user deposits, including old ones known to be CC BY, while figshare's
+    # own DataCite record still carries the licence.
+    license_raw = (data.get("license") or {}).get("name") or _datacite_license(data.get("doi", ""))
     out, oversized = [], []
     for f in data.get("files", []):
         name = f.get("name", "")
