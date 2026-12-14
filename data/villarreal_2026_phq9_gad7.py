@@ -11,8 +11,8 @@
 #   clinical and life-event columns (diagnoses, medication, pregnancy, drug use) are left out.
 # Screens: alpha .86 and .87; 44 respondents answered 0 or one value throughout, plausible here
 # PII: none; the patient code is replaced by a row number
-# Item text: not shipped. The file gives codes; the PHQ-9 and GAD-7 are free to use, so a later pass can add the
-#   Peruvian Spanish wording from the published forms.
+# Item text: shipped, from the official "Spanish for Peru" PHQ-9 and GAD-7 forms (phqscreeners.com). The deposit has codes
+#   only and does not say which Spanish wording was used.
 import io
 import sys
 from pathlib import Path

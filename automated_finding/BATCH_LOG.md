@@ -59,7 +59,8 @@ rights register (item codes only, no wording ships there). irw_lint_covariates: 
 **Item text.** Shipped for 15 tables: 8 proano_2026_tax_* (codebook sheet, Spanish) and 7 tang_2026_microdrama_*
 (dictionary sheet, Chinese, with the authors' English). The other 97 have a provenance row saying where the text is.
 Then 3 more from choi_2026 (motives, conflict, objectivity; SPSS labels), so 18 in all; its trust scale is held (Morgan &
-Hunt 1994). Later: villarreal_2026 PHQ-9/GAD-7 (free forms). 9 holds added to the rights register.
+Hunt 1994). villarreal_2026
+PHQ-9/GAD-7 built afterwards from the official Spanish for Peru forms (mapping PARTIAL: marker items 8, 9 and GAD 5). 9 holds added to the rights register.
 
 **Uploaded 2026-12-14** by Claude (Ben: "yes"): 112/112 to the item_response_warehouse_12 draft, 18/18 item text to the
 irw_text_4 draft, row-count verified, stamped. Ben publishes.
