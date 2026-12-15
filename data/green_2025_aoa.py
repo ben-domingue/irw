@@ -100,7 +100,11 @@ def main() -> None:
     assert df.resp.between(0, 20).all() and (df.resp * 2 % 1 == 0).all()
     df.loc[df.dontknow == 1, "resp"] = pd.NA
     df = df.rename(columns={"Anonymized_Participant_Id": "rater"})
-    cols = ["id", "item", "resp", "dontknow", "trial_hit", "cov_age", "cov_age_english",
+    # resp_miss (datastandard.md, "Recording why a response is missing"): the rater
+    # was shown the word and said they did not know it. `dontknow` is kept as it was.
+    df["resp_miss"] = pd.Series(pd.NA, index=df.index, dtype="string")
+    df.loc[df["dontknow"].eq(1).fillna(False).astype(bool), "resp_miss"] = "dont_know"
+    cols = ["id", "item", "resp", "dontknow", "resp_miss", "trial_hit", "cov_age", "cov_age_english",
             "cov_gender", "cov_education", "rater"]
     df = df[cols].sort_values(["id", "item", "rater", "trial_hit"]).reset_index(drop=True)
     assert not df.duplicated(["id", "item", "trial_hit"]).any()

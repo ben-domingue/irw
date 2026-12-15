@@ -319,7 +319,12 @@ def build_year(year):
             bad = set(df["resp_raw"].unique()) - ALPHABET
             assert not bad, f"{name}: unexpected codes {bad}"
             df["resp"] = (df["resp_raw"] == df["key"]).astype(int)
-            df = df[["id", "item", "resp", "resp_raw", "position", "booklet"]]
+            # resp_miss (datastandard.md, "Recording why a response is missing"):
+            # a blank answer sheet cell is an omitted item, scored 0 as INEP
+            # scores it. INEP has no not-reached code, so none is inferred from
+            # position. A double mark ("*") is an answer, not a missing one.
+            df["resp_miss"] = np.where(df["resp_raw"] == ".", "omitted", None)
+            df = df[["id", "item", "resp", "resp_raw", "resp_miss", "position", "booklet"]]
             df = df.sort_values(["id", "position"], kind="stable")
             assert not df.duplicated(["id", "item"]).any(), f"{name}: duplicate id x item"
 
@@ -329,7 +334,8 @@ def build_year(year):
                   f"{len(df)} rows; raw " + " ".join(f"{k}={v:.4f}" for k, v in codes.items()))
 
             df.to_csv(f"{name}.csv", index=False)
-            df.rename(columns={"resp_raw": "text"}).to_csv(f"{name}_nom.csv", index=False)
+            df.drop(columns="resp_miss").rename(columns={"resp_raw": "text"}).to_csv(
+                f"{name}_nom.csv", index=False)
             summary.append({"table": name, "year": year, "level": levname, "area": area,
                             "n_present": n_present, "n_ids": df["id"].nunique(),
                             "n_items": df["item"].nunique(), "n_rows": len(df),

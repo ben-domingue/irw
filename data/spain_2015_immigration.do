@@ -232,6 +232,9 @@ drop if missing(resp)
 sort id item
 keep id cov_* item resp
 label values resp .
+* The uploaded spain_2015_immigration_rights also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty). It is built by
+* tools/repairs/spain_cis_resp_miss.py; rebuilding from this block alone loses it.
 export delimited using "spain_2015_immigration_rights.csv", replace
 
 **# Bookmark 5: health
@@ -528,6 +531,9 @@ drop if missing(resp)
 sort id item
 keep id cov_* item resp
 label values resp .
+* The uploaded spain_2015_immigration_contact also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty). It is built by
+* tools/repairs/spain_cis_resp_miss.py; rebuilding from this block alone loses it.
 export delimited using "spain_2015_immigration_contact.csv", replace
 
 **# Bookmark 12: proximity

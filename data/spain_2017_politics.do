@@ -158,6 +158,9 @@ drop if missing(item) | item == ""
 drop if missing(resp)
 sort id item
 drop p601 p602 p603 p604 p605 p606 p607 p608 p609
+* The uploaded spain_2017_politics_services also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty). It is built by
+* tools/repairs/spain_cis_resp_miss.py; rebuilding from this block alone loses it.
 export delimited using "spain_2017_politics_services.csv", replace
 
 **# Table 4: spending
