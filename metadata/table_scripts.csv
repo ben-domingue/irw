@@ -1993,6 +1993,9 @@ cos101_2026_nom,data/cos101_2026_openended.py
 costa_1992_neopir30,data/covariance/batch_rpackages3.R
 costa_2020_punishment,data/costa_2020_metoo.py
 costa_2020_sexism,data/costa_2020_metoo.py
+costa_2021_representation_cces,data/conjoint/costa_2021.R
+costa_2021_representation_choice,data/conjoint/costa_2021.R
+costa_2021_representation_vignette,data/conjoint/costa_2021.R
 costa_2023_research_ethics,data/conjoint/costa_2023.R
 courbiere_2020_mar_attitudes,data/courbiere_2020_mar_burden.py
 courbiere_2020_mar_couple,data/courbiere_2020_mar_burden.py
