@@ -2722,6 +2722,11 @@ tania_2025_intention_to_use,core,data/tania_2025_investment_apps.py,2026-12-04
 tania_2025_privacy,core,data/tania_2025_investment_apps.py,2026-12-04
 tania_2025_social_media_literacy,core,data/tania_2025_investment_apps.py,2026-12-04
 tareke_2022_hbmpractice11,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
+teele_2018_double_bind_leg2014,conj,data/conjoint/teele_2018.R,2026-12-14
+teele_2018_double_bind_leg2017,conj,data/conjoint/teele_2018.R,2026-12-14
+teele_2018_double_bind_leg2017_lawyer,conj,data/conjoint/teele_2018.R,2026-12-14
+teele_2018_double_bind_leg2017_post,conj,data/conjoint/teele_2018.R,2026-12-14
+teele_2018_double_bind_voters,conj,data/conjoint/teele_2018.R,2026-12-14
 tekin_2025_commitment,core,data/tekin_2025_favoritism.py,2026-11-25
 tekin_2025_favoritism,core,data/tekin_2025_favoritism.py,2026-11-25
 tekin_2025_justice,core,data/tekin_2025_favoritism.py,2026-11-25

@@ -11818,3 +11818,8 @@ zvi_2022_legal_judgment,data/zvi_2022_harassment_perception.py
 zvi_2022_rei,data/zvi_2022_harassment_perception.py
 carter_2021_indigenous_candidates,data/conjoint/carter_2021.R
 peterson_2018_issue_frames,data/conjoint/peterson_2018.R
+teele_2018_double_bind_voters,data/conjoint/teele_2018.R
+teele_2018_double_bind_leg2014,data/conjoint/teele_2018.R
+teele_2018_double_bind_leg2017,data/conjoint/teele_2018.R
+teele_2018_double_bind_leg2017_lawyer,data/conjoint/teele_2018.R
+teele_2018_double_bind_leg2017_post,data/conjoint/teele_2018.R
