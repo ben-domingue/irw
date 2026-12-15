@@ -76,7 +76,11 @@ writes the do-file's labels out as text.
 
 Staged: 28 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 2
 mapping_verification rows, 2 register rows. Tables in the worktree's `irw_output/` (28) and `itemtext_output/` (2).
-**Not uploaded, not pushed.**
+
+**Uploaded 2026-12-14** by Claude (Ben: "go ahead and finish this off"): 28 response tables to the
+item_response_warehouse_12 draft (211 -> 239), 28/28 row-count verified by `red_up` (the first pass hit Redivis 429s
+after 2 tables; re-run with `--jobs 1`, which replaces in place); then 2 item text tables to the irw_text_4 draft
+(366 -> 368), 2/2 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
 
 ## 2026-12-14c — repos sweep (mode 3): 15 new topics x 9 languages, 28 tables, 43,374 responses from 5 deposits; 5 item text tables
 
