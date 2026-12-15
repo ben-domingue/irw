@@ -1924,3 +1924,5 @@
 "profile_gender","saha_2022_ambition_ssi","attr_gender","Male","male","explicit","level text (Figure A1 shows Gender Female / Male)"
 "profile_gender","saha_2022_ambition_prolific","attr_gender","Female","female","explicit","level text (Figure A1 shows Gender Female / Male)"
 "profile_gender","saha_2022_ambition_prolific","attr_gender","Male","male","explicit","level text (Figure A1 shows Gender Female / Male)"
+"profile_gender","peterson_2018_issue_frames","attr_gender","Female","female","explicit","level text (factor level in tess.candidate.features.RData)"
+"profile_gender","peterson_2018_issue_frames","attr_gender","Male","male","explicit","level text (factor level in tess.candidate.features.RData)"
