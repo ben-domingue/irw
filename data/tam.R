@@ -52,10 +52,24 @@ timss_tam <- read_csv("timss_tam.csv")
 # 96 (CR); the TAM data keeps them apart (1,768 omitted and 84 not-reached cells
 # in these 11 items, plus 44 NA). Following IEA calibration scoring, an omitted
 # item is scored 0 with its source code kept in resp_raw, and a not-reached item
-# was never administered, so its row is dropped. This replaces #1046's rule
-# (both set to NA). resp_raw carries the source code for every row.
+# was never administered. This replaces #1046's rule (both set to NA).
+# resp_raw carries the source code for every row.
+#
+# Missingness pilot (datastandard "Recording why a response is missing"):
+# not-reached rows are kept with resp = NA rather than dropped, and resp_miss
+# says why a response is missing in the source. Omitted keeps its IEA score of
+# 0, so resp_miss = "omitted" sits on rows where resp is 0. The 44 cells that
+# are NA in the TAM data (4 students with no responses at all) get "missing":
+# the source does not say why. Users who drop NA resp get exactly the table
+# the IEA rule gave before.
 timss_tam$resp_raw <- as.character(timss_tam$resp)
-timss_tam <- timss_tam[!(timss_tam$resp %in% c(6, 96)), ]
+timss_tam$resp_miss <- dplyr::case_when(
+  timss_tam$resp %in% c(9, 99) ~ "omitted",
+  timss_tam$resp %in% c(6, 96) ~ "not_reached",
+  is.na(timss_tam$resp)        ~ "missing",
+  TRUE                         ~ NA_character_
+)
+timss_tam$resp[timss_tam$resp %in% c(6, 96)] <- NA
 timss_tam$resp[timss_tam$resp %in% c(9, 99)] <- 0
 
 # Recode CR items
@@ -79,5 +93,5 @@ timss_tam <- timss_tam %>%
     resp
   ))
 
-timss_tam <- timss_tam %>% select(id, item, resp, resp_raw, everything())
+timss_tam <- timss_tam %>% select(id, item, resp, resp_raw, resp_miss, everything())
 write_csv(timss_tam, "timss_tam.csv", na = "")  # not the string "NA" (#2029)

@@ -33,7 +33,11 @@ CORE_CHECKS = frozenset({
 #: explicit external documentation (#1697): an observed code outside its
 #: permitted set, or documented constructs with different observed ranges.
 #: Their width-only counterparts are raw WARN and are never promoted here.
-GATE_ERRORS = frozenset({"resp_variation*", "resp_outside_permitted", "resp_scale_constructs"})
+#: `resp_miss` is a closed vocabulary (datastandard.md, "Recording why a
+#: response is missing"), and the `missingness` collection is only usable if
+#: the codes mean the same thing in every table, so a value outside it blocks.
+GATE_ERRORS = frozenset({"resp_variation*", "resp_outside_permitted", "resp_scale_constructs",
+                         "resp_miss"})
 
 PROFILES = ("core", "triage", "upload", "legacy")
 

@@ -60,18 +60,10 @@ save "spain_2013_services_master.dta", replace
 use "spain_2013_services_master.dta", clear
 keep id cov_* p1 p2 p301 p302 p303 p304 p305 p306 p307 p308 p309
 
-* per-item sentinel recode on WIDE data (before reshape); keyed to each item's own scale
-replace p1 = . if inlist(p1, 8, 9)
-replace p2 = . if inlist(p2, 8, 9)
-replace p301 = . if inlist(p301, 8, 9)
-replace p302 = . if inlist(p302, 8, 9)
-replace p303 = . if inlist(p303, 8, 9)
-replace p304 = . if inlist(p304, 8, 9)
-replace p305 = . if inlist(p305, 8, 9)
-replace p306 = . if inlist(p306, 8, 9)
-replace p307 = . if inlist(p307, 8, 9)
-replace p308 = . if inlist(p308, 8, 9)
-replace p309 = . if inlist(p309, 8, 9)
+* Missingness pilot (datastandard "Recording why a response is missing"): every
+* item here codes 8 = N.S. (no sabe) and 9 = N.C. (no contesta), per ES2986. They are
+* recoded to missing after the reshape, inside the loop below, so that resp_miss can
+* record which one it was. No item in this block has a "No procede" code.
 
 local question_cols p1 p2 p301 p302 p303 p304 p305 p306 p307 p308 p309
 tempfile long_data
@@ -81,7 +73,11 @@ foreach var of local question_cols {
     keep id cov_* `var'
     gen item = "`var'"
     rename `var' resp
-    order id item resp cov_*
+    gen str9 resp_miss = ""
+    replace resp_miss = "dont_know" if resp == 8
+    replace resp_miss = "no_answer" if resp == 9
+    replace resp = . if inlist(resp, 8, 9)
+    order id item resp resp_miss cov_*
     append using `long_data'
     save `long_data', replace
     restore
@@ -89,7 +85,7 @@ foreach var of local question_cols {
 use `long_data', clear
 drop p1 p2 p301 p302 p303 p304 p305 p306 p307 p308 p309
 drop if missing(item) | item == ""
-order id item resp cov_*, first
+order id item resp resp_miss cov_*, first
 sort id item
 export delimited using "spain_2013_services_functioning.csv", replace
 

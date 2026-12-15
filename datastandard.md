@@ -79,6 +79,7 @@ Every IRW file is a CSV in long format with one row per person-item observation.
 | `item` | yes | Item identifier. String. Use original column names when they are meaningful; use `item_1`, `item_2`, … when they are not. Item names should be chosen to allow straightforward downstream matching with item text — prefer names that correspond directly to identifiers used in the source instrument or codebook (e.g., `BDI_1`, `PHQ_3`) over generic positional labels whenever such identifiers exist. |
 | `resp` | yes | Response value. Must be numeric. Higher values represent a consistent directional change **within** each item, but direction may vary **across** items — do not recode reverse-scored items unless you have specific reason to. Remove imputed values. Continuous responses are acceptable (e.g. a 0–100 slider, "how well does this describe you?") — keep `resp` as a float and don't coerce to integer. Don't confuse this with an *aggregate* score summed/averaged across items; that's a composite, not a response, and doesn't belong in `resp` (see "Subscale aggregate columns" below). |
 | `resp_raw` | no | The response as originally recorded, where `resp` holds a scored or recoded version of it — the letter a candidate marked (`A`–`E`), an option label, a categorical string. Use it only when `resp` genuinely loses information; don't mirror a numeric `resp` into it. **Spell it `resp_raw`, not `raw_resp`.** Both spellings are live in the corpus and this is the one to emit — see "The raw response and the nominal family" below for why the spelling is load-bearing rather than cosmetic. |
+| `resp_miss` | no | Why a response is missing in the source, from a closed vocabulary. Optional, and only in tables that opt in. See "Recording why a response is missing" below. |
 | `cov_*` | no | Covariates that are invariant to the focal unit (e.g., a person's gender or age). Always prefix with `cov_`. |
 | `itemcov_*` | no | Covariates invariant to measurement probes (item-level attributes). Always prefix with `itemcov_`. |
 | `wave` | no | Longitudinal wave indicator. Larger values indicate later collection. Use when the same focal unit appears at multiple time points. |
@@ -267,7 +268,7 @@ long = long[(long["resp"] >= 1) & (long["resp"] <= valid_max)]
 
 **A sentinel can hide inside the valid range, and `dropna()` will not catch it.** Check the codebook (variable-description file, OSF wiki, or paper) for every response scale before trusting raw codes as `resp`. A source column can be pure `int64` with zero `NaN`s and still be wrong: a category like "don't know" / "not applicable" / "refused" is a non-response, not a step on the ordinal scale, even though it's stored as an in-range integer — e.g. a 3-item financial-literacy quiz coded `0=incorrect, 1=correct, 2=don't know`; `2` is not "more correct" than `1`. Identify these values from the codebook and filter out those specific item-responses (don't recode them to 0 and don't drop the person entirely) before the file is considered ordinal and upload-ready.
 
-**Exception: omitted vs. not reached in achievement tests (IEA and similar).** When the source documents *separate* codes for an item the respondent saw and skipped ("omitted") and an item they never reached (e.g. TIMSS/PIRLS 9/99 omitted, 6/96 not reached), keep the distinction: score **omitted as `resp = 0`** and keep the source's code in `resp_raw`; **drop not-reached rows** (the item was never administered to that person). This is how the IEA scores items for calibration. Apply it only where the source documents both codes; a generic missing code, or a source that pools the two, follows the default above (filter it out). Decided in irw#2513 (2026-09-28); see C4 in the site standard.
+**Exception: omitted vs. not reached in achievement tests (IEA and similar).** When the source documents *separate* codes for an item the respondent saw and skipped ("omitted") and an item they never reached (e.g. TIMSS/PIRLS 9/99 omitted, 6/96 not reached), keep the distinction: score **omitted as `resp = 0`** and keep the source's code in `resp_raw`; **drop not-reached rows** (the item was never administered to that person). This is how the IEA scores items for calibration. Apply it only where the source documents both codes; a generic missing code, or a source that pools the two, follows the default above (filter it out). Decided in irw#2513 (2026-09-28); see C4 in the site standard. A table that carries `resp_miss` keeps its not-reached rows instead, with `resp` empty and `resp_miss = not_reached` (see "Recording why a response is missing" below).
 
 **Parse text-coded responses.** Some datasets store responses as strings like `"3 - Sometimes"` or `"Strongly agree (5)"`. Extract the leading integer:
 ```python
@@ -464,6 +465,29 @@ Known exceptions, being converted rather than blessed: seven published tables ca
 `wilmer-mrmet-normative-data-set-2022`, `wilmer-rmet-normative-data-set-2022`. Downstream
 readers that must cope with both (e.g. the item-text validator) accept either spelling;
 that tolerance is there for these seven, not as licence to add an eighth.
+
+### Recording why a response is missing (`resp_miss`)
+
+By default a missing response leaves no trace: sentinel codes are filtered out and the row is dropped or left with an empty `resp`. That is right for most users, but it erases what people who study missingness need. A table can opt in to keeping it. Keep the row with `resp` empty (a true null, never the string `NA`), and add a `resp_miss` column that says why the response is missing. Opt in only when the source documents *distinct* missing codes. A source with one generic missing code teaches nothing, so it keeps the default. Started as a pilot on `timss_tam` and `spain_2013_services_functioning` (2026-12-14). Tables that opt in form the `missingness` collection.
+
+`resp_miss` takes exactly these values:
+
+| Value | Meaning |
+|---|---|
+| `omitted` | Achievement test: the item was presented and the student skipped it (IEA codes 9/99). |
+| `not_reached` | Achievement test: the student never got to the item, usually at the end of a timed block (IEA 6/96). |
+| `dont_know` | Survey: the respondent was asked and said they don't know (CIS N.S., "no sabe"). |
+| `no_answer` | Survey: the respondent was asked and declined or gave no answer (CIS N.C., "no contesta"; refusals). |
+| `not_applicable` | Asked of nobody in this person's situation: routed past by a filter question (CIS 0 "No procede"). |
+| `missing` | Missing in the source with no reason given, in a table whose other missing rows do have one. |
+
+The rules:
+
+- `resp_miss` is empty on every row with an observed response, with one exception. Under the IEA rule above, an omitted item is scored `resp = 0`, so `resp_miss = omitted` sits on a scored row. `resp_raw` keeps the source code there too. Every other value goes with an empty `resp`.
+- A row that is absent still means the item was never part of this person's form (booklet and matrix designs). `resp_miss` describes only rows that are present. Don't add rows for items a design never gave someone.
+- Map each source code to a value from its codebook, per item. Never infer the reason from where an item sits.
+- Need a value this list doesn't have? Raise it with the maintainer rather than inventing one. `irw-validate` fails a table that has any other value.
+- A user who drops rows with empty `resp` gets the same table the default rules give, so opting in changes nothing for anyone who doesn't use the column.
 
 ### Conjoint experiments go to their own family
 
