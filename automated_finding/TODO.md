@@ -1,5 +1,13 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-14d (mode 3, 15 new topics x 9 languages) — 28 tables + 2 item text tables staged, not uploaded
+
+Full write-up in `BATCH_LOG.md` (2026-12-14d); leads in `leads/repos_leads_2026-12-14d.csv`. Worktree `~/irw-wt/sweep-1214d`.
+- [ ] 28 response tables (`irw_output/`) + 2 item text tables (`itemtext_output/`) need uploading; branch not yet pushed.
+- [ ] 2 rejections rest only on the correlation/straightliner contrast (Zenodo 19154411, 23650266); Ben may overrule.
+- [ ] 119 unworked rows: 32 recoverable_format, 30 worth_retrying, 8 aggregate_continuous, 13 pii_suspected, 34 other
+  download/parse failures. 47 more Mendeley rows are blocked_access (see the Mendeley item below).
+
 ## Repos sweep 2026-12-14 (mode 3, 15 new topics x 9 languages) — 28 tables + 5 item text tables on the shard 12 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-12-14c); leads in `leads/repos_leads_2026-12-14.csv`.
