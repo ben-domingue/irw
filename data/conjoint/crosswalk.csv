@@ -1934,3 +1934,7 @@
 "profile_gender","teele_2018_double_bind_leg2017_lawyer","attr_gender","Male","male","explicit","level text (appendix 1.8 'Gender: Female, Male'; screenshot); deposit dummy *_cand_female"
 "profile_gender","teele_2018_double_bind_leg2017_post","attr_gender","Female","female","explicit","level text (appendix 1.8 'Gender: Female, Male'; screenshot); deposit dummy *_cand_female"
 "profile_gender","teele_2018_double_bind_leg2017_post","attr_gender","Male","male","explicit","level text (appendix 1.8 'Gender: Female, Male'; screenshot); deposit dummy *_cand_female"
+"profile_gender","costa_2021_representation_choice","attr_sex","Female","female","explicit","level text (codebook p.1 'Sex: Male, Female'; deposit F-t-p-1)"
+"profile_gender","costa_2021_representation_choice","attr_sex","Male","male","explicit","level text (codebook p.1 'Sex: Male, Female'; deposit F-t-p-1)"
+"profile_gender","costa_2021_representation_cces","attr_gender","Female","female","explicit","level text (DAR326*_gender value labels; questionnaire row 'Gender')"
+"profile_gender","costa_2021_representation_cces","attr_gender","Male","male","explicit","level text (DAR326*_gender value labels; questionnaire row 'Gender')"

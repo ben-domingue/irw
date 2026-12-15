@@ -660,6 +660,9 @@ colom_2002_wais14,cov,data/covariance/batch_rpackages2.R,2026-11-17
 contreraslopez_2026_fvpurchase6,cov,data/covariance/pmc_article_tables_y.py,2026-11-18
 cooke_2016_tpbalcohol,cov,data/covariance/batch_metasem.R,2026-11-17
 costa_1992_neopir30,cov,data/covariance/batch_rpackages3.R,2026-11-17
+costa_2021_representation_cces,conj,data/conjoint/costa_2021.R,2026-12-15
+costa_2021_representation_choice,conj,data/conjoint/costa_2021.R,2026-12-15
+costa_2021_representation_vignette,conj,data/conjoint/costa_2021.R,2026-12-15
 cox_1996_anger4,cov,data/covariance/batch_rpackages2.R,2026-11-17
 cox_1996_coping4,cov,data/covariance/batch_rpackages4.R,2026-11-17
 craft_2003_csai4,cov,data/covariance/batch_metasem.R,2026-11-17
