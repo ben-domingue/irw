@@ -32,6 +32,10 @@ import pandas as pd
 OCCASION = ("rt", "rater", "wave", "timepoint", "date", "trialnum", "trial",
             "order", "session", "occasion", "period", "block", "subtest")
 
+#: datastandard.md, "Recording why a response is missing" (`resp_miss`).
+RESP_MISS_VALUES = frozenset({"omitted", "not_reached", "dont_know", "no_answer",
+                              "not_applicable", "missing"})
+
 
 def occasion_columns(df) -> list:
     """Occasion columns present that may legitimately key a repeated id+item.
@@ -490,7 +494,7 @@ def run_qc(df: pd.DataFrame, coercion_method: str = "",
     # `cluster_id`, `block_id` and `std_baseline*` are the standard's design
     # columns (irw#2755): ~80 tables carry them, and the warning told every one
     # to rename a randomisation unit to a covariate.
-    known = {"id", "item", "resp", "resp_raw", "date", "treat",
+    known = {"id", "item", "resp", "resp_raw", "resp_miss", "date", "treat",
              "cluster_id", "block_id", "item_family"} | set(OCCASION)
     known_prefix = ("cov_", "itemcov_", "qmatrix", "trial_", "std_baseline")
     unprefixed = [c for c in df.columns
@@ -499,6 +503,26 @@ def run_qc(df: pd.DataFrame, coercion_method: str = "",
         checks.append(Check("cov_prefix", "warn",
                             f"unrecognized columns (prefix with cov_ if "
                             f"covariates): {', '.join(unprefixed)}"))
+
+    # resp_miss: the closed vocabulary of datastandard.md, "Recording why a
+    # response is missing". Only `omitted` may sit on a row with a response
+    # (the IEA rule scores it 0); every other value goes with an empty resp.
+    if "resp_miss" in df.columns:
+        rm = df["resp_miss"].astype("string").str.strip().replace("", pd.NA)
+        bad = sorted(set(rm.dropna()) - RESP_MISS_VALUES)
+        clash = int((rm.notna() & (rm != "omitted") & resp_num.notna()).sum())
+        if bad:
+            checks.append(Check("resp_miss", "fail",
+                                f"resp_miss values outside the standard's vocabulary: "
+                                f"{', '.join(bad[:10])}"))
+        elif clash:
+            checks.append(Check("resp_miss", "fail",
+                                f"{clash} row(s) give a resp_miss reason other than "
+                                f"`omitted` but also have a resp"))
+        else:
+            checks.append(Check("resp_miss", "pass",
+                                f"resp_miss: {int(rm.notna().sum())} coded row(s), "
+                                f"vocabulary ok"))
 
     # ===== extra heuristics (beyond the official validator) ===============
 

@@ -132,6 +132,29 @@ class Profiles(unittest.TestCase):
         report = validate_frame(FIXTURES["unprefixed_cov"](), profile="legacy")
         self.assertNotIn("cov_prefix", [f.check for f in report.findings])
 
+    @staticmethod
+    def _miss(codes, resp=(0, None, None, 1, 2, None)):
+        return F(id=[1, 1, 2, 2, 3, 3], item=["a", "b"] * 3, resp=list(resp),
+                 resp_miss=list(codes))
+
+    def test_resp_miss_in_vocabulary_passes(self):
+        # `omitted` may sit on a scored row (IEA: omitted = 0); the rest go
+        # with an empty resp. resp_miss is a known column, not a covariate.
+        df = self._miss(["omitted", "not_reached", "dont_know", None, None, "no_answer"])
+        report = validate_frame(df, profile="upload")
+        self.assertNotIn("resp_miss", [f.check for f in report.findings])
+        self.assertNotIn("cov_prefix", [f.check for f in report.findings])
+
+    def test_resp_miss_outside_vocabulary_blocks(self):
+        df = self._miss([None, "skipped", "dont_know", None, None, "missing"])
+        report = validate_frame(df, profile="upload")
+        self.assertIn("resp_miss", [f.check for f in report.errors])
+
+    def test_resp_miss_reason_on_an_observed_response_blocks(self):
+        df = self._miss([None, "dont_know", "dont_know", "dont_know", None, None])
+        report = validate_frame(df, profile="upload")
+        self.assertIn("resp_miss", [f.check for f in report.errors])
+
 
 class ExtraChecks(unittest.TestCase):
     """The prose rules in datastandard.md, now executable."""

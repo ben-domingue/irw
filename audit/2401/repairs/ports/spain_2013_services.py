@@ -55,6 +55,10 @@ def execute(d, lines):
         m = re.fullmatch(r'replace (\w+) = (\.|\d+) if (.*)', l)
         if m:
             d.loc[stata_cond(d, m[3]), m[1]] = np.nan if m[2] == '.' else float(m[2]); continue
+        m = re.fullmatch(r'replace (\w+) = "(\w*)" if (.*)', l)
+        if m: d.loc[stata_cond(d, m[3]), m[1]] = m[2]; continue
+        m = re.fullmatch(r'gen str\d+ (\w+) = ""', l)
+        if m: d[m[1]] = ''; continue
         m = re.fullmatch(r'gen byte (\w+) = (\w+) != 0', l)
         if m: d[m[1]] = (d[m[2]] != 0).astype(float); continue
         m = re.fullmatch(r'drop (.*)', l)
@@ -88,7 +92,12 @@ def run(do_path, raw_path, outdir):
         qcols = bl[q].split()[2:]
         d = execute(m[['id'] + covs + keep].copy(), bl[k+1:q])
         long = d.melt(id_vars=['id'] + covs, value_vars=qcols, var_name='item', value_name='resp')
-        long = long[['id', 'item', 'resp'] + covs].sort_values(['id', 'item']).reset_index(drop=True)
+        # Statements on `resp`/`resp_miss` inside the reshape loop (the missingness
+        # pilot) run on the long frame; the loop's other lines are the reshape itself.
+        loop = [l for l in bl[q:] if re.match(r'\s*(gen str\d+ resp_miss|replace resp)', l)]
+        long = execute(long, loop)
+        extra = ['resp_miss'] if 'resp_miss' in long else []
+        long = long[['id', 'item', 'resp'] + extra + covs].sort_values(['id', 'item']).reset_index(drop=True)
         os.makedirs(outdir, exist_ok=True)
         long.to_csv(os.path.join(outdir, exp[1]), index=False, float_format='%.0f')
         out[exp[1]] = long
