@@ -41,6 +41,10 @@ class ConjointTest(unittest.TestCase):
     def test_missing_profile_is_an_error(self):
         self.assertIn("conj_required_columns", checks(table().drop(columns="profile"), "error"))
 
+    def test_profile_counted_from_zero_is_an_error(self):
+        df = table(); df["profile"] = df["profile"] - 1
+        self.assertIn("conj_duplicates", checks(df, "error"))
+
     def test_duplicate_rows_are_an_error(self):
         df = table()
         self.assertIn("conj_duplicates", checks(pd.concat([df, df.head(1)]), "error"))

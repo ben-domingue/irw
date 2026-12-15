@@ -13,6 +13,8 @@
 ##levels are English, while the survey was fielded in Peru and one attribute is the candidate's
 ##language, so the stored level text is the author's English rendering (label_language en,
 ##display_language unknown: the deposit ships no instrument).
+##profile = the deposit's `First Profile` (a factor, "1" = shown first): 1 = first, 2 = second. Versions
+##before irw#3547 stored 0 = first, 1 = second, because as.integer() read the factor's codes.
 ##
 ##Design. Eight attributes, all as displayed text: incumbency with performance information
 ##(attr_incumbent: Challenger, or Incumbent with no / good / bad performance information about
@@ -47,7 +49,7 @@ stopifnot(nrow(s) == 7576L, uniqueN(s$respondentID) == 1037L)
 d <- data.table(
   id = as.integer(frank(s$respondentID, ties.method = "dense")),
   task = as.integer(s$`Task Number`),
-  profile = 2L - as.integer(s$`First Profile`),
+  profile = 2L - as.integer(as.character(s$`First Profile`)),   # factor "1" = first shown -> 1, "0" -> 2 (#3547: as.integer on the factor gave 0/1)
   choice = as.integer(s$outcome_votechoice_binary),
   attr_incumbent = as.character(s$feat.incumbent),
   attr_soc_orgs = as.character(s$feat.soc.orgs),
@@ -67,7 +69,7 @@ d <- data.table(
 
 stopifnot(d[, .N, .(id, task)][, all(N == 2L)],
           d[, sum(choice), .(id, task)][, all(V1 == 1L)],
-          d[, uniqueN(profile), .(id, task)][, all(V1 == 2L)],
+          d[, uniqueN(profile), .(id, task)][, all(V1 == 2L)], d[, all(profile %in% 1:2)],
           !anyNA(d[, grep("^attr_", names(d)), with = FALSE]),
           d[, sum(attr_incumbent == "Challenger"), .(id, task)][, all(V1 == 1L)],
           d[, uniqueN(id)] == 1037L, nrow(d) == 7576L)
