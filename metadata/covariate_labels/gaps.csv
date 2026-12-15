@@ -198,6 +198,7 @@ ma_2026_mentoring,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav
 ma_2026_robot_fluency,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
 ma_2026_robot_trust,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
 ma_2026_salary_satisfaction,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
+martin_2021_food_waste_blame,data/martin_2021_food_waste_blame.py,harvest_empty,"the .dta carries no value labels; the script writes every covariate as text, mapped from the codes in the authors' do-file"
 mohammed_2021_job_satisfaction,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
 mohammed_2021_patient_safety_culture,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
 nguyen_2026_consumer_effectiveness,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
