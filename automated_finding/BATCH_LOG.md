@@ -7,6 +7,81 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-14d — repos sweep (mode 3): 15 new topics x 9 languages, 28 tables, 70,617 responses from 4 deposits; 2 item text tables
+
+Ben, in-session: "please fire an automated search", then "build the good ones when triage finishes ... just keep going".
+Reserved-source guard: `selftest` ok, all 529 triaged URLs/DOIs `check-stdin` clear. Worktree `~/irw-wt/sweep-1214d`,
+branch `ben-domingue/repos-sweep-2026-12-14d`; `--backlog` not passed (the backlog belongs to the scheduled run).
+
+**Terms** (133; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean; "STEM attitudes" and
+"interkulturelle Kompetenz" were already logged and dropped): language learning strategies, academic integrity, dementia
+knowledge, environmental knowledge, food waste, public service motivation, metaverse, information security awareness,
+STEM attitudes, mathematics self-efficacy, occupational safety, psychological contract, memorable tourism experience,
+intercultural competence, tuberculosis knowledge. DataCite timed out on 2 queries and once for the Mendeley lookup.
+
+**966 candidates; 529 triaged** with `--retriage` (the rest already in the seen ledger): 265 no_usable_file, 108
+human_assistance, 81 download_failed, 26 not_item_response, 21 below_min_n, 13 pii_suspected, 8 good, 5
+license_restricted, 1 file_too_large, 1 error. Step 2b: 32 recoverable_format, 30 worth_retrying, 29 human_review (27 new
+rows archived to `human_review/human_review_zenodo_2026-12-14.csv`), 9 not_item_response, 8 aggregate_continuous; 108
+refined flags written to the seen ledger.
+
+**Mendeley still blocked:** 47 Mendeley files 403 behind the Cloudflare challenge (rechecked on 4vrmr6d86g before the
+run). Other download failures: 12 Dataverse 403 (restricted), 4 Dataverse 400, 7 Dryad 401, 3 figshare/S3 404.
+
+**Leads:** `leads/repos_leads_2026-12-14d.csv`, 174 rows: 119 unworked (32 recoverable_format, 30 worth_retrying, 8
+aggregate_continuous, 13 pii_suspected, the non-Mendeley download failures, 1 error, 1 oversized), 47 blocked_access,
+4 shipped, 4 rejected_content.
+
+**The 8 good rows, screened** (repeated and near-repeated answer rows, straightliners, within- and between-block
+correlations, timestamps where present):
+
+Shipped (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors / 0 warnings;
+duplicate-row and straightliner counts pinned, every repeated row examined; columns balanced):
+- chatzopoulou_2026_mv_* x17 (Zenodo 22763861, CC BY; 603 respondents, 94 pilot + 509 main; extended-TAM3 constructs
+  one table each, plus 19 civic practices and 10 barriers rated for importance). 8 repeated rows, all uniform strings
+  except one pair answering 5 throughout and 1 on the four anxiety items. Read from the JSON twin; the CSV is
+  semicolon-delimited with embedded line breaks. USE (single question) dropped.
+- liu_2022_cs_* x4 (Frontiers Data Sheet 2, figshare 21687062, CC BY; 200 Chinese civil servants). Every item is stored
+  1/3/5/7/9 and ships as stored. The 10th leader item's header is a second copy of item 9's stem; shipped as lisb_10.
+  Demographics are unlabelled codes and not carried.
+- buananta_2026_* x6 (Zenodo 19720263, CC BY; 216 Indonesian cloud-storage users). P/E/D take UEQ's scale names but are
+  agreement statements; SU/SA/SB named from the stems. `irw-validate` WARNs rights_register on P1-P5: the
+  Honarvar-KAP row's code pattern matches any `P<n>`. These codes are not wording, so the WARN is a false positive.
+- martin_2021_food_waste_blame (Dataverse LI00AP, CC0; 1,462 of 1,506 respondents placed at least one stakeholder). Six
+  stakeholders sorted into primarily / somewhat / not to blame, shipped with the authors' do-file recode (3 = primarily).
+  Age, income, region and household size are not carried: their codes appear nowhere in the deposit.
+
+Rejected:
+- Dataverse AOK08J (graduate students, generative AI and academic integrity): the deposit holds SmartPLS output and a
+  file named `pls_sem_synthetic_dataset_450.xlsx`, which triage read; no raw responses.
+- figshare 30999862 (metaverse tourism, 412 x 53): the Age column runs "18-27 (Zoomer/Gen-Z)", "18-28", ... "18-438",
+  one value per row. No straightliners, no near-repeated rows, between-block r mean .11 (within .68-.75).
+- Zenodo 19154411 (metaverse music, 435 x 33; same depositor as 30999862): no straightliners, no near-repeated rows,
+  within-block r .66-.77, between-block r mean .15, with one block (TA) negative against every other.
+- Zenodo 23650266 (online food delivery food-waste prevention, 528 x 50): no straightliners, no near-repeated rows,
+  within-block r .45-.68, between-block r mean .12 with negatives among the model's predictors (attitude vs perceived
+  value -.16, vs AC -.16). The deposited R script is QCA calibration only.
+  For comparison, the four shipped deposits show between-block r .33-.63, 8-38 straightliners each, and repeated
+  uniform rows. The last two rejections rest on that contrast alone; err-on-exclusion call, logged for review.
+
+**Item text:** chatzopoulou_2026_mv_practices and _mv_barriers shipped (codebook.xlsx labels, `data_labels` +
+`study_materials`, English as administered; `itemtext_verification/make_itemtext_repos_2026-12-14d.py`). All gates PASS
+(normalize_nulls, validate_items --resp-csv, audit_batch --resp-dir, irw-validate). Register rows
+CHATZOPOULOU-2026-LISTS (ship; two stems searched verbatim, no hits) and CHATZOPOULOU-2026-TAM3 (hold: the 15 construct
+blocks are TAM3 reworded for civic metaverse use, the DAVIS / VENKATESH / TAM-ewallet precedent). Not shipped: liu_2022
+(English headers, but adapted PSM / taking-charge scales, rights not checked), buananta_2026 (Indonesian headers; cheap
+later with an English _translated column), martin_2021 (question and boxes quoted in the do-file comments; cheap later).
+**Covariate labels:** no harvest owed. martin_2021 reads a .dta, but the file carries no value labels, and the script
+writes the do-file's labels out as text.
+
+Staged: 28 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 2
+mapping_verification rows, 2 register rows. Tables in the worktree's `irw_output/` (28) and `itemtext_output/` (2).
+
+**Uploaded 2026-12-14** by Claude (Ben: "go ahead and finish this off"): 28 response tables to the
+item_response_warehouse_12 draft (211 -> 239), 28/28 row-count verified by `red_up` (the first pass hit Redivis 429s
+after 2 tables; re-run with `--jobs 1`, which replaces in place); then 2 item text tables to the irw_text_4 draft
+(366 -> 368), 2/2 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
+
 ## 2026-12-14c — repos sweep (mode 3): 15 new topics x 9 languages, 28 tables, 43,374 responses from 5 deposits; 5 item text tables
 
 Ben, in-session: "fire an automated search". Reserved-source guard: `selftest` ok, every triaged URL/DOI `check-stdin`
