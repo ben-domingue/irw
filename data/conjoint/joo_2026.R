@@ -17,16 +17,24 @@
 ##mention ideology, but ideology varies by profile in the file and the authors' models condition on it.
 ##"Complete randomization using the Conjoint Survey Design Tool" (article); attribute order not described.
 ##task = `task`, profile = `candidate`, both recorded.
+##ONLY TASK 6 HAS ANSWERS (#3919). In the deposit every outcome (dv1-dv5) is identical across a respondent's six
+##tasks within each candidate slot, while the attributes change from task to task: one answer per respondent and
+##slot was saved and copied onto all six tasks. The copied answers belong to task 6: a model of each outcome on
+##the attributes is null in tasks 1-5 and strong in task 6 alone (vote choice: -log10 p = 22 in task 6, <= 2.2
+##elsewhere; P(choose slot 1) = 0.70 when only slot 1 shares the respondent's party, 0.29 when only slot 2 does,
+##about 0.5 in every other task; dv2-dv5 the same). Tasks 1-5 were shown and answered, but their answers are not
+##in the deposit, so their profile rows are kept with every outcome NA (README: every task shown is kept). The
+##authors' published analyses use all six copies. The raw q* columns hold no per-task answers.
 ##Outcomes (dv names = .dta variable labels):
 ##  choice          = dv1 "Vote Choice": select a candidate to vote for, with "I would not vote" offered
-##                    after each task (article). 1,056 tasks (176 respondents, all 6 of their tasks) have
-##                    no candidate chosen = opt-out.
+##                    after each task (article). 176 respondents chose no candidate in task 6 = opt-out
+##                    (trial_optout, added by add_optout.py).
 ##  choice_concerns = dv5 "Candidate addresses concerns": one candidate picked in every answered task.
 ##  rating_contact  = dv2 "Likelihood of Contact", rating_donate = dv3 "Likelihood of Donating",
 ##  rating_trust    = dv4 "Trustworthiness": per candidate, 1-4, stored raw. Wording, anchors and direction
 ##                    are not in the deposit or the article text read; the authors' derived `trust` = 5 - dv4
 ##                    (dropped) suggests 1 = most trustworthy for dv4.
-##Dropped: 96 rows with no outcome at all; the authors' derived variables (voted/novote, same_party, trust,
+##Dropped: 96 rows (8 respondents) with no outcome at all; the authors' derived variables (voted/novote, same_party, trust,
 ##dummies, _est_*), Qualtrics ResponseId (v6), raw q* columns.
 ##Covariates: cov_age (age, years), cov_gender (women: 1 = female, 0 = male; .dta value labels Men/Women),
 ##cov_ideology (resp_ideology value-label text, 7-point; NA = missing or "Haven't thought much"),
@@ -53,6 +61,10 @@ d[, `:=`(cov_age = as.integer(r$age), cov_gender = c("male", "female")[as.intege
          cov_republican = as.integer(zap_labels(r$republican)), cov_independent = as.integer(zap_labels(r$independent)),
          cov_income_code = as.integer(zap_labels(r$income)), cov_education_code = as.integer(zap_labels(r$ed_attain)))]
 d <- d[!(is.na(choice) & is.na(choice_concerns) & is.na(rating_contact) & is.na(rating_donate) & is.na(rating_trust))]
+outs <- c("choice", "choice_concerns", "rating_contact", "rating_donate", "rating_trust")
+#the deposit copies one answer per respondent x slot onto all six tasks (#3919); check, then keep it on task 6 only
+stopifnot(d[, lapply(.SD, uniqueN), .(id, profile), .SDcols = outs][, all(unlist(.SD) == 1L), .SDcols = outs])
+d[task != 6L, (outs) := NA_integer_]
 stopifnot(d[, sum(choice), .(id, task)][, all(V1 <= 1, na.rm = TRUE)],
           d[, sum(choice_concerns), .(id, task)][, all(V1 == 1, na.rm = TRUE)],
           d[, .N, .(id, task, profile)][, all(N == 1)])
