@@ -1912,3 +1912,7 @@
 "profile_gender","sances_2026_prosecutors_mturk","attr_sex","Male","male","explicit","level text (codebook_voters.txt sex)"
 "profile_gender","carter_2021_indigenous_candidates","attr_gender","Female","female","explicit","level text (codebook: male = Candidate is a male)"
 "profile_gender","carter_2021_indigenous_candidates","attr_gender","Male","male","explicit","level text (codebook: male = Candidate is a male)"
+"profile_gender","walder_2025_mp_behaviour","attr_gender","Female","female","explicit","level text (article Table 1 'Gender: Male, female'; deposit gender man/woman)"
+"profile_gender","walder_2025_mp_behaviour","attr_gender","Male","male","explicit","level text (article Table 1 'Gender: Male, female'; deposit gender man/woman)"
+"profile_gender","walder_2025_mp_behaviour_chde","attr_gender","Female","female","explicit","level text (article Table 1 'Gender: Male, female'; deposit gender man/woman)"
+"profile_gender","walder_2025_mp_behaviour_chde","attr_gender","Male","male","explicit","level text (article Table 1 'Gender: Male, female'; deposit gender man/woman)"
