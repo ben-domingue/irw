@@ -2109,6 +2109,7 @@ perski_2020_dbci10,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
 perttula_2026_climate_anxiety,core,data/perttula_2026_climate_anxiety.py,2026-11-21
 perttula_2026_climate_behavior,core,data/perttula_2026_climate_anxiety.py,2026-11-21
 perttula_2026_climate_experience,core,data/perttula_2026_climate_anxiety.py,2026-11-21
+peterson_2018_issue_frames,conj,data/conjoint/peterson_2018.R,2026-12-14
 pham_2026_ai_usefulness,core,data/pham_2026_ai_job_satisfaction.py,2026-11-25
 pham_2026_cb,core,data/pham_2026_ai_job_satisfaction.py,2026-11-25
 pham_2026_job_satisfaction,core,data/pham_2026_ai_job_satisfaction.py,2026-11-25

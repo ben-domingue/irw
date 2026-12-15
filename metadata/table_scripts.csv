@@ -11815,3 +11815,4 @@ zuniga_2026_filter_skepticism,data/zuniga_2026_beauty_filter.py
 zvi_2022_legal_judgment,data/zvi_2022_harassment_perception.py
 zvi_2022_rei,data/zvi_2022_harassment_perception.py
 carter_2021_indigenous_candidates,data/conjoint/carter_2021.R
+peterson_2018_issue_frames,data/conjoint/peterson_2018.R
