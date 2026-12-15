@@ -22,6 +22,9 @@
 ##fixed effects, Table 4 and appendix Tables A17-A18) and their processed files carry one shared
 ##English text for every level. Respondents saw the survey in Spanish (Chile), Chinese (China)
 ##and English (India, UK); the stored levels are the authors' English (= the UK/India display text).
+##Keep-all rebuild NOT done (irw#3547, ruled 2026-12-15): respondents who consented but did not finish (China 46,
+##India 3, UK 6) exist only in the raw Qualtrics exports; recovering them would need a rebuild from raw for 55
+##people, so they stay out.
 ##SPLIT BY COUNTRY, duch_2022_destination_country ONLY (#3536, 2026-11-15): one table per country,
 ##duch_2022_destination_country_<iso2> (cl, cn, in, gb), replacing the pooled
 ##duch_2022_destination_country, because the level text differs by country: UK subjects saw Canada

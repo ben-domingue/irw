@@ -31,7 +31,7 @@ DOMAINS = {"candidate_choice", "immigration_asylum", "climate_energy_environment
 CHOICE_OBJECTS = {"person", "policy", "scenario", "product_service", "place", "organisation",
                   "message"}
 OUTCOME_COLS = ["table", "outcome", "type", "question", "opt_out", "scale_min", "scale_max",
-                "low_anchor", "high_anchor", "rescaled_from", "evidence"]
+                "low_anchor", "high_anchor", "rescaled_from", "linked_to", "evidence"]
 SOURCE = {"recorded", "inferred", "unknown"}
 #: README "Design records": where a repeated task's levels and positions come from.
 REPEAT_SOURCE = {"none", "recorded", "copied", "inferred_from_answers", "unknown"}
@@ -126,6 +126,18 @@ class OutcomesFile(unittest.TestCase):
                 lo, hi = float(r["scale_min"]), float(r["scale_max"])
                 self.assertLess(lo, hi, k)
                 self.assertTrue(r["low_anchor"] and r["high_anchor"], k)
+
+    def test_linked_to(self):
+        """linked_to names another outcome of the same table, and the link is recorded both ways."""
+        have = {(r["table"], r["outcome"]): r["linked_to"] for r in self.rows}
+        for (t, o), v in have.items():
+            if not v:
+                continue
+            k = f"{t}:{o}"
+            for w in v.split(";"):
+                self.assertNotEqual(w, o, k)
+                self.assertIn((t, w), have, f"{k}: linked_to {w} is not an outcome of the table")
+                self.assertIn(o, have[(t, w)].split(";"), f"{k}: {t}:{w} does not link back")
 
 
 class TagsFile(unittest.TestCase):
