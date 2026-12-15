@@ -47,7 +47,9 @@
 ##its row with both ratings NA (17 tasks; #3536). Count check: 807 respondents saw the tasks; those
 ##with any rating are kept: 745 respondents, 4,314 rows (687 rated all 6 scenarios). The PAP reports 734
 ##responses collected Feb 23 - Apr 20, 2017 (the 02 script comment says "around ~700"); 745 vs 734
-##not reconciled. Spot check (lm with respondent FE, interest rescaled 0-1, SE clustered by id):
+##not reconciled. The appendix models (Table 3) report N = 4,347 for interest and 4,274 for win
+##probability; this table has 4,277 and 4,204 non-missing (743 and 731 respondents), 70 fewer of each; not
+##reconciled (irw#3547). Spot check (lm with respondent FE, interest rescaled 0-1, SE clustered by id):
 ##fundraising $300,000 vs $25,000 = -0.149 (SE 0.013), salary $80,000 vs $15,000 = +0.060.
 library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]

@@ -22,6 +22,9 @@
 ##"5 years", "10 years"), attr_advisory_support ("Yes, free of charge" / "No"), attr_admin_effort
 ##(Low / Medium / High), attr_payment ("£620 per hectare", yearly payment) as displayed. Payment levels are
 ##scheme-specific (five per scheme, article Appendix A), so payment is restricted by scheme.
+##Currency (irw#3547): payments are in GBP, as shown to the farmers and as in the article's Appendix A (UK,
+##£/hectare/year). The article's Table 3 reports the UK willingness-to-accept (MRS) converted to EUR, at a rate
+##it does not state, so the UK MRS there will not match a model fitted to this table without conversion.
 ##choice: "Scenario x/6: Please choose your preferred scheme. ... If you do not have permanent grassland,
 ##  please do not consider the option "Maintaining permanent grassland"." Options 1-4 schemes, 5 = No
 ##  scheme (same codes in both groups; Survey_EN.pdf). opt-out yes: a No-scheme task has choice 0 on all

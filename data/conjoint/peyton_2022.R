@@ -43,6 +43,12 @@
 ##cov_income (x_income_cat), cov_employment (x_emp_long_t0), cov_survey_weight (`weights`,
 ##raking weights to ACS margins; the authors do not use them, SI S1.2). The police table has
 ##no covariates (none deposited). Qualtrics ResponseIds (person_id) are re-keyed to integers.
+##Choice and rating agree (irw#3547): in every task with both profiles rated and a choice, the chosen
+##profile is rated at least as high as the other, never lower; ties are common, and the choice is kept
+##as recorded. So the two were linked, either by the survey (e.g. a consistency check) or by deriving
+##one from the other; the deposit does not say which. Do not treat them as independent outcomes.
+##Counts: peyton_2022_police_recruit_officers: 1,220 tasks with both rated, 521 ties;
+##peyton_2022_police_recruit_residents: 7,009 tasks with both rated, 1,471 ties.
 library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 s <- as.data.table(readRDS(file.path(raw, "conjoints_stacked.rds")))

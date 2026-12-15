@@ -32,6 +32,10 @@
 ##Dropped: PII/device columns (deviceid IMEI-like device id, subscriberid, simid, devicephonenum, submission and
 ##start/end times, today), all other household-survey and pregnancy columns, the source dummy columns.
 ##N vs paper: 421 here vs 411 women and "20,080 choice tasks" in the paper (here 6,736 tasks, 20,208 option rows).
+##Refitting the article's model (irw#3547): the opt-out has no row here. To fit the three-alternative
+##model (A / B / none, with an opt-out constant), add one row per task for the opt-out, chosen when
+##neither profile is (trial_optout = 1), with every attribute dummy 0 and cost 0, as in
+##the deposit's alt 3 rows.
 library(data.table); library(readxl)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 fn <- list.files(raw, pattern = "[.]xlsx$", full.names = TRUE)[1]
