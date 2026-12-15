@@ -1910,3 +1910,5 @@
 "profile_gender","sances_2026_prosecutors_forthright","attr_sex","Male","male","explicit","level text (codebook_voters.txt sex)"
 "profile_gender","sances_2026_prosecutors_mturk","attr_sex","Female","female","explicit","level text (codebook_voters.txt sex)"
 "profile_gender","sances_2026_prosecutors_mturk","attr_sex","Male","male","explicit","level text (codebook_voters.txt sex)"
+"profile_gender","carter_2021_indigenous_candidates","attr_gender","Female","female","explicit","level text (codebook: male = Candidate is a male)"
+"profile_gender","carter_2021_indigenous_candidates","attr_gender","Male","male","explicit","level text (codebook: male = Candidate is a male)"
