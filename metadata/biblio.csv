@@ -8057,6 +8057,72 @@ brysbaert_2024_expected_utility,NA,NA,"Brysbaert, M. (2024). Expected Utility ra
 }",
 BSCS_fadplus_goto2021,10.3389/fpsyg.2021.720601,NA,"Goto, T. (2021). Comparing the Psychometric Properties of Two Japanese-Translated Scales of the Free Will and Determinism-Plus Scale. Frontiers in Psychology, 12, 720601.",https://osf.io/2xbe5/?view_only=,CC BY 4.0,CC BY 4.0,NA,Brief self-control scale,"@article{Goto_2021, title={Comparing the Psychometric Properties of Two Japanese-Translated Scales of the Free Will and Determinism-Plus Scale}, volume={12}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2021.720601}, DOI={10.3389/fpsyg.2021.720601}, journal={Frontiers in Psychology}, publisher={Frontiers Media SA}, author={Goto, Takayuki}, year={2021}, month=oct }
 ",
+buananta_2026_dependability,NA,10.5281/zenodo.19720263,"Buananta, S. E. A., Aldora, M. A., Fadillah, M. R., & Athalla, M. A. (2026). Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ"" [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19720263",https://zenodo.org/records/19720263,CC BY 4.0,CC BY 4.0,NA,"Dependability of the cloud storage interface (UEQ scale name). 216 Indonesian cloud storage users, Google Forms survey on the UX quality of cloud storage and information security awareness (Buananta et al. 2026, Zenodo). 5 items, 1-5; 216 respondents, 1,080 responses.","@misc{https://doi.org/10.5281/zenodo.19720263,
+  doi = {10.5281/ZENODO.19720263},
+  url = {https://zenodo.org/doi/10.5281/zenodo.19720263},
+  author = {Buananta, Septian Eka Ady and Aldora, Muhammad Arvin and Fadillah, Muhammad Raihan and Athalla, Muhamad Azka},
+  language = {en},
+  title = {Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ""},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+buananta_2026_efficiency,NA,10.5281/zenodo.19720263,"Buananta, S. E. A., Aldora, M. A., Fadillah, M. R., & Athalla, M. A. (2026). Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ"" [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19720263",https://zenodo.org/records/19720263,CC BY 4.0,CC BY 4.0,NA,"Efficiency of the cloud storage interface (UEQ scale name). 216 Indonesian cloud storage users, Google Forms survey on the UX quality of cloud storage and information security awareness (Buananta et al. 2026, Zenodo). 5 items, 1-5; 216 respondents, 1,080 responses.","@misc{https://doi.org/10.5281/zenodo.19720263,
+  doi = {10.5281/ZENODO.19720263},
+  url = {https://zenodo.org/doi/10.5281/zenodo.19720263},
+  author = {Buananta, Septian Eka Ady and Aldora, Muhammad Arvin and Fadillah, Muhammad Raihan and Athalla, Muhamad Azka},
+  language = {en},
+  title = {Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ""},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+buananta_2026_perspicuity,NA,10.5281/zenodo.19720263,"Buananta, S. E. A., Aldora, M. A., Fadillah, M. R., & Athalla, M. A. (2026). Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ"" [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19720263",https://zenodo.org/records/19720263,CC BY 4.0,CC BY 4.0,NA,"Perspicuity of the cloud storage interface (UEQ scale name). 216 Indonesian cloud storage users, Google Forms survey on the UX quality of cloud storage and information security awareness (Buananta et al. 2026, Zenodo). 5 items, 1-5; 216 respondents, 1,080 responses.","@misc{https://doi.org/10.5281/zenodo.19720263,
+  doi = {10.5281/ZENODO.19720263},
+  url = {https://zenodo.org/doi/10.5281/zenodo.19720263},
+  author = {Buananta, Septian Eka Ady and Aldora, Muhammad Arvin and Fadillah, Muhammad Raihan and Athalla, Muhamad Azka},
+  language = {en},
+  title = {Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ""},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+buananta_2026_security_attitude,NA,10.5281/zenodo.19720263,"Buananta, S. E. A., Aldora, M. A., Fadillah, M. R., & Athalla, M. A. (2026). Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ"" [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19720263",https://zenodo.org/records/19720263,CC BY 4.0,CC BY 4.0,NA,"Information security awareness: attitude toward file-sharing security. 216 Indonesian cloud storage users, Google Forms survey on the UX quality of cloud storage and information security awareness (Buananta et al. 2026, Zenodo). 3 items, 1-5; 216 respondents, 648 responses.","@misc{https://doi.org/10.5281/zenodo.19720263,
+  doi = {10.5281/ZENODO.19720263},
+  url = {https://zenodo.org/doi/10.5281/zenodo.19720263},
+  author = {Buananta, Septian Eka Ady and Aldora, Muhammad Arvin and Fadillah, Muhammad Raihan and Athalla, Muhamad Azka},
+  language = {en},
+  title = {Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ""},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+buananta_2026_security_behaviour,NA,10.5281/zenodo.19720263,"Buananta, S. E. A., Aldora, M. A., Fadillah, M. R., & Athalla, M. A. (2026). Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ"" [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19720263",https://zenodo.org/records/19720263,CC BY 4.0,CC BY 4.0,NA,"Information security awareness: permission-management behaviour. 216 Indonesian cloud storage users, Google Forms survey on the UX quality of cloud storage and information security awareness (Buananta et al. 2026, Zenodo). 4 items, 1-5; 216 respondents, 864 responses.","@misc{https://doi.org/10.5281/zenodo.19720263,
+  doi = {10.5281/ZENODO.19720263},
+  url = {https://zenodo.org/doi/10.5281/zenodo.19720263},
+  author = {Buananta, Septian Eka Ady and Aldora, Muhammad Arvin and Fadillah, Muhammad Raihan and Athalla, Muhamad Azka},
+  language = {en},
+  title = {Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ""},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+buananta_2026_security_understanding,NA,10.5281/zenodo.19720263,"Buananta, S. E. A., Aldora, M. A., Fadillah, M. R., & Athalla, M. A. (2026). Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ"" [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19720263",https://zenodo.org/records/19720263,CC BY 4.0,CC BY 4.0,NA,"Information security awareness: understanding of file-sharing permission risks. 216 Indonesian cloud storage users, Google Forms survey on the UX quality of cloud storage and information security awareness (Buananta et al. 2026, Zenodo). 3 items, 1-5; 216 respondents, 648 responses.","@misc{https://doi.org/10.5281/zenodo.19720263,
+  doi = {10.5281/ZENODO.19720263},
+  url = {https://zenodo.org/doi/10.5281/zenodo.19720263},
+  author = {Buananta, Septian Eka Ady and Aldora, Muhammad Arvin and Fadillah, Muhammad Raihan and Athalla, Muhamad Azka},
+  language = {en},
+  title = {Dataset of ""Evaluating UI/UX Quality Design and its Impact on Information Security Awareness of Cloud Storage Users Using UEQ - ISAQ""},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 buczel_2022_inoculation_belief,10.1371/journal.pone.0267463,NA,"Buczel KA, Szyszka PD, Siwiak A, Szpitalak M, Polczyk R (2022) Vaccination against misinformation: The inoculation technique reduces the continued influence effect. PLoS ONE 17(4): e0267463.",https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0267463.s001&type=supplementary,CC BY 4.0,CC BY 4.0,NA,"6-item misinformation/retraction belief-rating scale (1-11), from an inoculation-technique experiment on the continued influence effect"," @article{Buczel_2022, title={Vaccination against misinformation: The inoculation technique reduces the continued influence effect}, volume={17}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0267463}, DOI={10.1371/journal.pone.0267463}, number={4}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Buczel, Klara Austeja and Szyszka, Paulina D. and Siwiak, Adam and Szpitalak, Malwina and Polczyk, Romuald}, editor={Garrido, Margarida Vaz}, year={2022}, month=Apr, pages={e0267463} }
 ",
 budi_2026_altruistic_concern,NA,10.5281/zenodo.23921292,"Budi BO, Natalia N (2026). Survey Dataset: How Egoistic, Altruistic, and Biospheric Concerns Shape Pro-Environmental Self-Identity and Sustainable Consumption Intention [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23921292",https://zenodo.org/records/23921292,CC BY 4.0,CC BY 4.0,NA,"Environmental concern: altruistic, 6 items, 1-7. 248 adult consumers in Indonesia who bought sustainable food in the past three months, online survey in Bahasa Indonesia (Budi & Natalia 2026, Zenodo).","@misc{https://doi.org/10.5281/zenodo.23921292,
@@ -10874,6 +10940,210 @@ chatton2024_honos13,NA,10.6084/m9.figshare.26631202.v1,"Chatton, A., Khazaal, Y.
   title = {Additional file 1 of A 13-item Health of the Nation Outcome Scale (HoNOS-13): validation by item response theory (IRT) in patients with substance use disorder},
   publisher = {figshare},
   year = {2024},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_anxiety,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): metaverse anxiety. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 4 items, 1-5 agreement; 603 respondents, 2,412 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_barriers,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Importance of barriers to metaverse civic participation (technological, psychological, skill, socio-cultural, systemic). 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 10 items, 1-5 importance; 603 respondents, 6,030 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_civic_relevance,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): civic relevance. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 3 items, 1-5 agreement; 603 respondents, 1,809 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_demonstrability,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): result demonstrability. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 4 items, 1-5 agreement; 603 respondents, 2,412 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_ease_of_use,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): perceived ease of use. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 4 items, 1-5 agreement; 603 respondents, 2,412 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_enjoyment,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): perceived enjoyment. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 3 items, 1-5 agreement; 603 respondents, 1,809 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_experience,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): previous experience. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 4 items, 1-5 agreement; 603 respondents, 2,412 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_external_control,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): perceptions of external control. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 4 items, 1-5 agreement; 603 respondents, 2,412 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_image,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): image. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 3 items, 1-5 agreement; 603 respondents, 1,809 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_intention,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): behavioural intention. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 3 items, 1-5 agreement; 603 respondents, 1,809 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_output_quality,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): output quality. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 3 items, 1-5 agreement; 603 respondents, 1,809 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_playfulness,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): metaverse playfulness. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 4 items, 1-5 agreement; 603 respondents, 2,412 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_practices,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Importance of metaverse civic practices (platforms, gamification, education and youth events, urban planning). 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 19 items, 1-5 importance; 603 respondents, 11,457 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_self_efficacy,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): metaverse self-efficacy. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 4 items, 1-5 agreement; 603 respondents, 2,412 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_subjective_norm,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): subjective norm. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 4 items, 1-5 agreement; 603 respondents, 2,412 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_usefulness,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): perceived usefulness. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 4 items, 1-5 agreement; 603 respondents, 2,412 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+chatzopoulou_2026_mv_voluntariness,NA,10.5281/zenodo.22763861,"Chatzopoulou, I., Tsoutsa, P., & Fitsilis, P. (2026). Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22763861",https://zenodo.org/records/22763861,CC BY 4.0,CC BY 4.0,NA,"Metaverse for civic participation (extended TAM3): voluntariness. 603 respondents (94 pilot, 509 main phase), mostly in Greece, English-language Google Forms survey on using metaverse technologies for civic participation and smart city governance (Chatzopoulou et al. 2026, Zenodo). 3 items, 1-5 agreement; 603 respondents, 1,809 responses.","@misc{https://doi.org/10.5281/zenodo.22763861,
+  doi = {10.5281/ZENODO.22763861},
+  url = {https://zenodo.org/doi/10.5281/zenodo.22763861},
+  author = {Chatzopoulou, Ioanna and Tsoutsa, Paraskevi and Fitsilis, Panos},
+  keywords = {metaverse, civic participation, smart cities, technology acceptance, TAM3, citizen engagement, virtual reality, augmented reality, digital governance, behavioural intention, survey data},
+  language = {en},
+  title = {Survey Dataset on the Determinants of Metaverse-Enabled Civic Participation in Smart Cities: An Extended TAM3 Approach},
+  publisher = {Zenodo},
+  year = {2026},
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
@@ -37820,6 +38090,14 @@ College Students in terms of VR experience / how good it felt / motion sickness.
   howpublished = {\url{https://hdl.handle.net/11299/224576}},
   note = {Retrieved from the University Digital Conservancy}
 }",
+liu_2022_cs_emotional_trust,10.3389/fpsyg.2022.938762,10.6084/m9.figshare.21687062,"Liu, J.-N., Hou, Y.-Z., Wang, J., Fu, P., & Xia, C.-Z. (2022). How does leaders' information-sharing behavior affect subordinates' taking charge behavior in public sector? A moderated mediation effect. Frontiers in Psychology, 13, 938762. https://doi.org/10.3389/fpsyg.2022.938762",https://doi.org/10.6084/m9.figshare.21687062,CC BY 4.0,CC BY 4.0,NA,"Emotional trust in the leader. 200 Chinese civil servants, online survey on leaders' information sharing, emotional trust, public service motivation and taking charge behaviour (Liu et al. 2022, Frontiers in Psychology). 5 items, five categories stored 1/3/5/7/9; 200 respondents, 1,000 responses."," @article{Liu_2022, title={How does leaders’ information-sharing behavior affect subordinates’ taking charge behavior in public sector? A moderated mediation effect}, volume={13}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2022.938762}, DOI={10.3389/fpsyg.2022.938762}, journal={Frontiers in Psychology}, publisher={Frontiers Media SA}, author={Liu, Jun-Na and Hou, Yun-Zhang and Wang, Jun and Fu, Ping and Xia, Cong-Zhen}, year={2022}, month=Dec }
+",
+liu_2022_cs_leader_info_sharing,10.3389/fpsyg.2022.938762,10.6084/m9.figshare.21687062,"Liu, J.-N., Hou, Y.-Z., Wang, J., Fu, P., & Xia, C.-Z. (2022). How does leaders' information-sharing behavior affect subordinates' taking charge behavior in public sector? A moderated mediation effect. Frontiers in Psychology, 13, 938762. https://doi.org/10.3389/fpsyg.2022.938762",https://doi.org/10.6084/m9.figshare.21687062,CC BY 4.0,CC BY 4.0,NA,"Leader information-sharing behaviour as perceived by subordinates (work and family information), 12 items. 200 Chinese civil servants, online survey on leaders' information sharing, emotional trust, public service motivation and taking charge behaviour (Liu et al. 2022, Frontiers in Psychology). 12 items, five categories stored 1/3/5/7/9; 200 respondents, 2,400 responses."," @article{Liu_2022, title={How does leaders’ information-sharing behavior affect subordinates’ taking charge behavior in public sector? A moderated mediation effect}, volume={13}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2022.938762}, DOI={10.3389/fpsyg.2022.938762}, journal={Frontiers in Psychology}, publisher={Frontiers Media SA}, author={Liu, Jun-Na and Hou, Yun-Zhang and Wang, Jun and Fu, Ping and Xia, Cong-Zhen}, year={2022}, month=Dec }
+",
+liu_2022_cs_public_service_motiv,10.3389/fpsyg.2022.938762,10.6084/m9.figshare.21687062,"Liu, J.-N., Hou, Y.-Z., Wang, J., Fu, P., & Xia, C.-Z. (2022). How does leaders' information-sharing behavior affect subordinates' taking charge behavior in public sector? A moderated mediation effect. Frontiers in Psychology, 13, 938762. https://doi.org/10.3389/fpsyg.2022.938762",https://doi.org/10.6084/m9.figshare.21687062,CC BY 4.0,CC BY 4.0,NA,"Public service motivation. 200 Chinese civil servants, online survey on leaders' information sharing, emotional trust, public service motivation and taking charge behaviour (Liu et al. 2022, Frontiers in Psychology). 8 items, five categories stored 1/3/5/7/9; 200 respondents, 1,600 responses."," @article{Liu_2022, title={How does leaders’ information-sharing behavior affect subordinates’ taking charge behavior in public sector? A moderated mediation effect}, volume={13}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2022.938762}, DOI={10.3389/fpsyg.2022.938762}, journal={Frontiers in Psychology}, publisher={Frontiers Media SA}, author={Liu, Jun-Na and Hou, Yun-Zhang and Wang, Jun and Fu, Ping and Xia, Cong-Zhen}, year={2022}, month=Dec }
+",
+liu_2022_cs_taking_charge,10.3389/fpsyg.2022.938762,10.6084/m9.figshare.21687062,"Liu, J.-N., Hou, Y.-Z., Wang, J., Fu, P., & Xia, C.-Z. (2022). How does leaders' information-sharing behavior affect subordinates' taking charge behavior in public sector? A moderated mediation effect. Frontiers in Psychology, 13, 938762. https://doi.org/10.3389/fpsyg.2022.938762",https://doi.org/10.6084/m9.figshare.21687062,CC BY 4.0,CC BY 4.0,NA,"Taking charge behaviour (proactive work improvement). 200 Chinese civil servants, online survey on leaders' information sharing, emotional trust, public service motivation and taking charge behaviour (Liu et al. 2022, Frontiers in Psychology). 9 items, five categories stored 1/3/5/7/9; 200 respondents, 1,800 responses."," @article{Liu_2022, title={How does leaders’ information-sharing behavior affect subordinates’ taking charge behavior in public sector? A moderated mediation effect}, volume={13}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2022.938762}, DOI={10.3389/fpsyg.2022.938762}, journal={Frontiers in Psychology}, publisher={Frontiers Media SA}, author={Liu, Jun-Na and Hou, Yun-Zhang and Wang, Jun and Fu, Ping and Xia, Cong-Zhen}, year={2022}, month=Dec }
+",
 liu_2022_fragreading_cdq,10.7717/peerj.13861,NA,"Liu W, Huang H, Saleem A, Zhao Z (2022). The effects of university students' fragmented reading on cognitive development in the new media age: evidence from Chinese higher education. PeerJ.",https://europepmc.org/article/PMC/PMC9415515,CC BY 4.0,CC BY 4.0,NA,"11-item Cognitive Development Questionnaire (5-point Likert), same n=916 Chinese university student sample as liu_2022_fragreading_frq"," @article{Liu_2022, title={The effects of university students’ fragmented reading on cognitive development in the new media age: evidence from Chinese higher education}, volume={10}, ISSN={2167-8359}, url={http://dx.doi.org/10.7717/peerj.13861}, DOI={10.7717/peerj.13861}, journal={PeerJ}, publisher={PeerJ}, author={Liu, Wei and Huang, Heng and Saleem, Atif and Zhao, Zhongping}, year={2022}, month=Aug, pages={e13861} }
 ",
 liu_2022_fragreading_frq,10.7717/peerj.13861,NA,"Liu W, Huang H, Saleem A, Zhao Z (2022). The effects of university students' fragmented reading on cognitive development in the new media age: evidence from Chinese higher education. PeerJ.",https://europepmc.org/article/PMC/PMC9415515,CC BY 4.0,CC BY 4.0,NA,"22-item Fragmented Reading Questionnaire (5-point Likert), Chinese university students, n=916"," @article{Liu_2022, title={The effects of university students’ fragmented reading on cognitive development in the new media age: evidence from Chinese higher education}, volume={10}, ISSN={2167-8359}, url={http://dx.doi.org/10.7717/peerj.13861}, DOI={10.7717/peerj.13861}, journal={PeerJ}, publisher={PeerJ}, author={Liu, Wei and Huang, Heng and Saleem, Atif and Zhao, Zhongping}, year={2022}, month=Aug, pages={e13861} }
@@ -40737,6 +41015,16 @@ marsintauli_2025_use_behavior,NA,10.5281/zenodo.17015462,Marsintauli F (2025). E
 martin_2021_cesdr,10.1371/journal.pone.0260676,NA,"Martin F, Bachert KE, Snow L, Tu H-W, Belahbib J, Lyn SA (2021). Depression, anxiety, and happiness in dog owners and potential dog owners during the COVID-19 pandemic in the United States. PLOS ONE 16(12): e0260676.",https://doi.org/10.1371/journal.pone.0260676.s029,CC BY 4.0,CC BY 4.0,NA,"CESD-R (Center for Epidemiologic Studies Depression Scale - Revised; 20 items, 1 not at all or less than 1 day to 5 nearly every day for 2 weeks). 1,505 US adults (753 dog owners, 752 non-owners open to owning a dog), online panel during the COVID-19 pandemic, 2020. Covariates: dog owner, age, gender, Census region, household size, marital status, education, employment, urbanicity, Hispanic origin, race, income, and for owners the number, age, ownership duration and assistance status of the dog."," @article{Martin_2021, title={Depression, anxiety, and happiness in dog owners and potential dog owners during the COVID-19 pandemic in the United States}, volume={16}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0260676}, DOI={10.1371/journal.pone.0260676}, number={12}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Martin, Francois and Bachert, Katherine E. and Snow, LeAnn and Tu, Hsiao-Wei and Belahbib, Julien and Lyn, Sandra A.}, editor={Clegg, Simon}, year={2021}, month=Dec, pages={e0260676} }
 ",
 martin_2021_covid_impact,10.1371/journal.pone.0260676,NA,"Martin F, Bachert KE, Snow L, Tu H-W, Belahbib J, Lyn SA (2021). Depression, anxiety, and happiness in dog owners and potential dog owners during the COVID-19 pandemic in the United States. PLOS ONE 16(12): e0260676.",https://doi.org/10.1371/journal.pone.0260676.s029,CC BY 4.0,CC BY 4.0,NA,"Study-authored items: how negatively the COVID-19 pandemic affected the respondent's finances, emotions, health and lifestyle (4 items, 1 extremely negative effect to 5 no negative effect at all). 1,505 US adults (753 dog owners, 752 non-owners open to owning a dog), online panel during the COVID-19 pandemic, 2020. Covariates: dog owner, age, gender, Census region, household size, marital status, education, employment, urbanicity, Hispanic origin, race, income, and for owners the number, age, ownership duration and assistance status of the dog."," @article{Martin_2021, title={Depression, anxiety, and happiness in dog owners and potential dog owners during the COVID-19 pandemic in the United States}, volume={16}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0260676}, DOI={10.1371/journal.pone.0260676}, number={12}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Martin, Francois and Bachert, Katherine E. and Snow, LeAnn and Tu, Hsiao-Wei and Belahbib, Julien and Lyn, Sandra A.}, editor={Clegg, Simon}, year={2021}, month=Dec, pages={e0260676} }
+",
+martin_2021_food_waste_blame,NA,10.7910/DVN/LI00AP,"Wilson, N. (2021). Replication Data for: Attribution of Blame for Food Waste [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/LI00AP. Data for Martin, E., Hallett, E., Fan, L., Ellison, B., & Wilson, N., Attribution of Blame for Food Waste.",https://doi.org/10.7910/DVN/LI00AP,CC0 1.0,CC0 1.0,NA,"Attribution of blame for US food waste to six stakeholders. 1,506 US adults from a larger online food-waste choice experiment, placing six stakeholders into Primarily / Somewhat / Not to Blame boxes for US food waste (Martin, Hallett, Fan, Ellison & Wilson; data Wilson 2021, Dataverse). 6 items, 1 = not to blame, 2 = somewhat, 3 = primarily to blame (authors' recode); 1,462 respondents, 8,368 responses.","@misc{https://doi.org/10.7910/dvn/li00ap,
+  doi = {10.7910/DVN/LI00AP},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/LI00AP},
+  author = {Wilson, Norbert},
+  keywords = {Agricultural Sciences, Social Sciences, food waste, attribution, blame, food policy},
+  title = {Replication Data for: Attribution of Blame for Food Waste},
+  publisher = {Harvard Dataverse},
+  year = {2021}
+}
 ",
 martin_2021_gad7,10.1371/journal.pone.0260676,NA,"Martin F, Bachert KE, Snow L, Tu H-W, Belahbib J, Lyn SA (2021). Depression, anxiety, and happiness in dog owners and potential dog owners during the COVID-19 pandemic in the United States. PLOS ONE 16(12): e0260676.",https://doi.org/10.1371/journal.pone.0260676.s029,CC BY 4.0,CC BY 4.0,NA,"GAD-7 (7 items, 0 not at all to 3 nearly every day). 1,505 US adults (753 dog owners, 752 non-owners open to owning a dog), online panel during the COVID-19 pandemic, 2020. Covariates: dog owner, age, gender, Census region, household size, marital status, education, employment, urbanicity, Hispanic origin, race, income, and for owners the number, age, ownership duration and assistance status of the dog."," @article{Martin_2021, title={Depression, anxiety, and happiness in dog owners and potential dog owners during the COVID-19 pandemic in the United States}, volume={16}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0260676}, DOI={10.1371/journal.pone.0260676}, number={12}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Martin, Francois and Bachert, Katherine E. and Snow, LeAnn and Tu, Hsiao-Wei and Belahbib, Julien and Lyn, Sandra A.}, editor={Clegg, Simon}, year={2021}, month=Dec, pages={e0260676} }
 ",

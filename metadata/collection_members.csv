@@ -347,6 +347,7 @@ BPAQ_Christopher_2024_PCL5,pcl5,wording
 BPAQ_Christopher_2024_PROMIS,promis,rule:cname:promis
 BPAQ_Christopher_2024_PSS10,pss10,name
 brain_hemisphere,response_time,rule:var:rt
+brand_2026_czelex,missingness,rule:var:resp_miss
 brand_2026_czelex,rater_mediated,rule:var:rater
 brand_2026_czelex,stimulus_norms,curated:#2983
 brand_2026_czelex,word_norms,curated:#2983
@@ -376,6 +377,7 @@ brysbaert_2019_dcp,longitudinal,rule:meta:longitudinal
 brysbaert_2019_dcp,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 brysbaert_2019_dcp,response_time,rule:var:rt
 brysbaert_2019_dcp,trials,curated:lexical_decision #1428
+brysbaert_2024_expected_utility,missingness,rule:var:resp_miss
 brysbaert_2024_expected_utility,rater_mediated,rule:var:rater
 brysbaert_2024_expected_utility,stimulus_norms,curated:#2983
 brysbaert_2024_expected_utility,word_norms,curated:#2983
@@ -628,6 +630,7 @@ chaple_gil_2021_gad7,gad7,name
 charkhabi_2024_hads_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 charkhabi_2024_hads_depression,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 chatton2024_honos13,longitudinal,rule:meta:longitudinal
+chatzopoulou_2026_mv_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 che_2026_social_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 chen2022_ses,rses,supplied
 chen2022b_selfesteem,rses,name
@@ -845,6 +848,7 @@ desender_2022_dots_e2b,psychophysics,curated:confidence_db #3686
 desender_2022_dots_e2b,response_time,rule:var:rt
 desender_2022_dots_e2b,trials,curated:confidence_db #3686
 det_naismith_2023,rater_mediated,rule:var:rater
+devarda_2025_iconicita,missingness,rule:var:resp_miss
 devarda_2025_iconicita,rater_mediated,rule:var:rater
 devarda_2025_iconicita,stimulus_norms,curated:#2983
 devarda_2025_iconicita,word_norms,curated:#2983
@@ -1049,12 +1053,16 @@ encceja_2020_em_lc,multistage,rule:var_any:booklet|block_id
 encceja_2020_em_mt,item_position,rule:var:position
 encceja_2020_em_mt,multistage,rule:var_any:booklet|block_id
 encceja_2022_ef_ci,item_position,rule:var:position
+encceja_2022_ef_ci,missingness,rule:var:resp_miss
 encceja_2022_ef_ci,multistage,rule:var_any:booklet|block_id
 encceja_2022_ef_hg,item_position,rule:var:position
+encceja_2022_ef_hg,missingness,rule:var:resp_miss
 encceja_2022_ef_hg,multistage,rule:var_any:booklet|block_id
 encceja_2022_ef_lp,item_position,rule:var:position
+encceja_2022_ef_lp,missingness,rule:var:resp_miss
 encceja_2022_ef_lp,multistage,rule:var_any:booklet|block_id
 encceja_2022_ef_ma,item_position,rule:var:position
+encceja_2022_ef_ma,missingness,rule:var:resp_miss
 encceja_2022_ef_ma,multistage,rule:var_any:booklet|block_id
 encceja_2022_em_ch,item_position,rule:var:position
 encceja_2022_em_ch,multistage,rule:var_any:booklet|block_id
@@ -1911,6 +1919,7 @@ graphmapping_study1,response_time,rule:var:rt
 graves_2021_brief_cope,brief_cope,supplied
 graves_2021_pss10,pss10,name
 gray_2026_pwb,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+green_2025_aoa,missingness,rule:var:resp_miss
 green_2025_aoa,rater_mediated,rule:var:rater
 green_2025_aoa,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 green_2025_aoa,stimulus_norms,curated:#2983
@@ -2833,6 +2842,7 @@ mpsycho_lakes,rater_mediated,rule:var:rater
 mpsycho_rogers_depression,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 mpsycho_youthdep,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 mq_supremecourt,longitudinal,rule:meta:longitudinal
+mthimkhulu_2023_pirls_reading,missingness,rule:var:resp_miss
 mturkddm_by,psychophysics,curated:inventory #3686
 mturkddm_by,response_time,rule:var:rt
 mturkddm_by,trials,curated:scout
@@ -3291,8 +3301,10 @@ PPPSSAPIS_Figlova_2021_PSS10,pss10,name
 pranckeviciene_2022_gad7,gad7,name
 pranckeviciene_2022_phq9,phq9,name
 PRCPSFFMQ_Lecuona_2017,mindfulness,rule:cname:mindful|\bffmq\b|\bmaas\b
+preininger_2025_sociolex_images,missingness,rule:var:resp_miss
 preininger_2025_sociolex_images,rater_mediated,rule:var:rater
 preininger_2025_sociolex_images,stimulus_norms,curated:#2983
+preininger_2025_sociolex_words,missingness,rule:var:resp_miss
 preininger_2025_sociolex_words,rater_mediated,rule:var:rater
 preininger_2025_sociolex_words,stimulus_norms,curated:#2983
 preininger_2025_sociolex_words,word_norms,curated:#2983
@@ -3784,9 +3796,16 @@ song_2026_irs_teacher_interaction,rct,rule:var:treat
 song_2026_mspss,mspss,name
 sorokowska_2024_child_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 spain_2011_immigrant_satisfaction,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+spain_2013_services_functioning,missingness,rule:var:resp_miss
 spain_2014_volunteering_satisfaction,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+spain_2015_immigration_contact,missingness,rule:var:resp_miss
+spain_2015_immigration_rights,missingness,rule:var:resp_miss
 spain_2016_pain_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+spain_2017_politics_services,missingness,rule:var:resp_miss
 spain_2017_politics_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+spain_2026_disinformation_concern,missingness,rule:var:resp_miss
+spain_2026_love_apps,missingness,rule:var:resp_miss
+spain_2026_love_attitudes,missingness,rule:var:resp_miss
 spalex_aguasvivas_2020,lexical_decision,curated:lexical_decision #1428
 spalex_aguasvivas_2020,longitudinal,rule:meta:longitudinal
 spalex_aguasvivas_2020,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
@@ -3964,6 +3983,7 @@ timsina_2026_cancer_stigma,longitudinal,rule:meta:longitudinal
 timsina_2026_cancer_stigma,rct,rule:var:treat
 timss_tam,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
 timss_tam,math,rule:cname:^(?!.*(anxi|attitude|self.?efficacy|self.?concept|emotion|motivat|interest|enjoy|belief|confiden|value|stereotype)).*(\bmath|arithmetic|algebra|fraction)
+timss_tam,missingness,rule:var:resp_miss
 timss_tam,multistage,rule:var_any:booklet|block_id
 tipples_2019_bisection,psychophysics,curated:timing_db #3686
 tipples_2019_bisection,response_time,rule:var:rt

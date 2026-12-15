@@ -1173,6 +1173,12 @@ brysbaert_2016_dlp2,Adult (18+),NA,General/non-specific,Cognitive/educational,Te
 brysbaert_2019_dcp,Adult (18+),NA,Internet-based,Cognitive/educational,Test,Likert Scale/selected response,dut,"Lexical decision (Dutch, online vocabulary test)"
 brysbaert_2024_expected_utility,Not applicable (non-person),NA,Non-person unit,Other,Survey/questionnaire,Likert Scale/selected response,dut,Expected utility of Dutch words
 bscs_fadplus_goto2021,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,jpn,Measure of Belief in Free Will and Determinism
+buananta_2026_dependability,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Dependability of the cloud storage interface (UEQ scale name)
+buananta_2026_efficiency,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Efficiency of the cloud storage interface (UEQ scale name)
+buananta_2026_perspicuity,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Perspicuity of the cloud storage interface (UEQ scale name)
+buananta_2026_security_attitude,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Information security awareness: attitude toward file-sharing security
+buananta_2026_security_behaviour,Adult (18+),NA,Internet-based,Behavioral,Survey/questionnaire,Likert Scale/selected response,ind,Information security awareness: permission-management behaviour
+buananta_2026_security_understanding,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Information security awareness: understanding of file-sharing permission risks
 buczel_2022_inoculation_belief,Adult (18+),NA,"Educational, Internet-based",NA,Survey/questionnaire,Likert Scale/selected response,pol,NA
 budi_2026_altruistic_concern,Adult (18+),NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Environmental concern: altruistic
 budi_2026_biospheric_concern,Adult (18+),NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Environmental concern: biospheric
@@ -1549,6 +1555,23 @@ charzynska_2026_mwms6,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionn
 charzynska_2026_uwes3,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,NA,"Utrecht Work Engagement Scale, 3-item (UWES-3)"
 chatterjee_2017_jse,Adult (18+),NA,Educational,"Opinion/attitude, Personality",Survey/questionnaire,Likert Scale/selected response,eng,Jefferson Scale of Empathy - Student version (JSE-S)
 chatton2024_honos13,NA,NA,Clinical,NA,Observational rating,Likert Scale/selected response,fre,NA
+chatzopoulou_2026_mv_anxiety,Adult (18+),NA,Internet-based,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): metaverse anxiety
+chatzopoulou_2026_mv_barriers,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,"Importance of barriers to metaverse civic participation (technological, psychological, skill, socio-cultural, systemic)"
+chatzopoulou_2026_mv_civic_relevance,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): civic relevance
+chatzopoulou_2026_mv_demonstrability,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): result demonstrability
+chatzopoulou_2026_mv_ease_of_use,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): perceived ease of use
+chatzopoulou_2026_mv_enjoyment,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): perceived enjoyment
+chatzopoulou_2026_mv_experience,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): previous experience
+chatzopoulou_2026_mv_external_control,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): perceptions of external control
+chatzopoulou_2026_mv_image,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): image
+chatzopoulou_2026_mv_intention,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): behavioural intention
+chatzopoulou_2026_mv_output_quality,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): output quality
+chatzopoulou_2026_mv_playfulness,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): metaverse playfulness
+chatzopoulou_2026_mv_practices,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,"Importance of metaverse civic practices (platforms, gamification, education and youth events, urban planning)"
+chatzopoulou_2026_mv_self_efficacy,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): metaverse self-efficacy
+chatzopoulou_2026_mv_subjective_norm,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): subjective norm
+chatzopoulou_2026_mv_usefulness,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): perceived usefulness
+chatzopoulou_2026_mv_voluntariness,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Metaverse for civic participation (extended TAM3): voluntariness
 chatzoudes_2021_emotional_exhaustion,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,NA,NA
 chatzoudes_2021_ethical_leadership,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,NA,NA
 chatzoudes_2021_job_satisfaction,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,NA,NA
@@ -5480,6 +5503,10 @@ liu_2021_vrexp_depression,Adult (18+),NA,General/non-specific,Affective/mental h
 College Students measured through Beck Depression Inventory"
 liu_2021_vrexp_experience,Adult (18+),NA,General/non-specific,"Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,"Effects of Virtual Reality Exercise on Promoting Physical Activity and Health among
 College Students in terms of VR experience / how good it felt / motion sickness."
+liu_2022_cs_emotional_trust,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,Emotional trust in the leader
+liu_2022_cs_leader_info_sharing,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,"Leader information-sharing behaviour as perceived by subordinates (work and family information), 12 items"
+liu_2022_cs_public_service_motiv,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,Public service motivation
+liu_2022_cs_taking_charge,Adult (18+),NA,Workplace,Behavioral,Survey/questionnaire,Likert Scale/selected response,chi,Taking charge behaviour (proactive work improvement)
 liu_2022_fragreading_cdq,Adult (18+),NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 liu_2022_fragreading_frq,Adult (18+),NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 liu_2022_mice_skills,NA,NA,"Educational, Workplace",NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
@@ -5938,6 +5965,7 @@ marsintauli_2025_social_influence,Adult (18+),NA,General/non-specific,Opinion/at
 marsintauli_2025_use_behavior,Adult (18+),NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Use behavior
 martin_2021_cesdr,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Center for Epidemiologic Studies Depression Scale - Revised (CESD-R)
 martin_2021_covid_impact,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Perceived negative impact of COVID-19
+martin_2021_food_waste_blame,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Attribution of blame for US food waste to six stakeholders
 martin_2021_gad7,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Generalized Anxiety Disorder-7 (GAD-7)
 martin_2021_mspss,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Multidimensional Scale of Perceived Social Support (MSPSS)
 martin_2021_ohq,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Oxford Happiness Questionnaire (OHQ)
