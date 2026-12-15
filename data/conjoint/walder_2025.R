@@ -31,7 +31,10 @@
 ##of 8,034 profiles, "Personal assistant to a politician" on 1,206); the authors then corrected the randomization and fielded
 ##Belgium, France, the Netherlands, Poland and the UK between June and August 2021 (the paper's main data).
 ##  walder_2025_mp_behaviour       Belgium, France, Netherlands, Poland (the second field; UK held, below)
-##  walder_2025_mp_behaviour_chde  Germany, Switzerland (the first field; level shares are unequal)
+##  Germany, Switzerland (the first field): HELD (irw#3547 follow-up, 2026-12-14). Beyond unequal shares, the five
+##  binary attributes come in two fixed bundles (female / few projects / little voter time / ... against the opposite
+##  on every one) on about 88% of profiles, and nearly every pair sets one bundle against the other, so their
+##  effects cannot be separated. The authors discarded this field as well.
 ##Within each field every country saw the same attributes and levels, so the countries are pooled with
 ##cov_country (the deposit's country name). The profiles are politicians: effects may differ by country.
 ##UNITED KINGDOM HELD: the deposit has no party-career level for the second profile of any UK respondent
@@ -111,4 +114,4 @@ build <- function(cc, name, n_resp) {
   fwrite(d, file.path(out, paste0(name, ".csv")))
 }
 build(c("Belgium", "France", "Netherlands", "Poland"), "walder_2025_mp_behaviour", 8056L)
-build(c("Germany", "Switzerland"), "walder_2025_mp_behaviour_chde", 4017L)
+# Germany/Switzerland (first fielding) is held: see the header.
