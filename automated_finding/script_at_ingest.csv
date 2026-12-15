@@ -2395,6 +2395,7 @@ salazarcampo_2025_pic7,cov,data/covariance/pmc_article_tables_ar.py,2026-11-19
 saleem_2021_gad7,core,data/saleem_2021_gad7_reopening.py,2026-11-27
 samaranayake_2026_math_task_anxiety,core,data/samaranayake_2026_math_anxiety.py,2026-11-27
 samaranayake_2026_math_test_anxiety,core,data/samaranayake_2026_math_anxiety.py,2026-11-27
+sances_2018_local_candidates,conj,data/conjoint/sances_2018.R,2026-12-14
 sanzmartos_2023_nursing_knowledge,core,data/sanzmartos_2023_nursing_gamification.py,2026-11-28
 sanzmartos_2023_session_satisfaction,core,data/sanzmartos_2023_nursing_gamification.py,2026-11-28
 saputra_2025_dm_digital_mastery,core,data/saputra_2025_digital_mastery_iwb.py,2026-11-23
@@ -2917,6 +2918,8 @@ villarrealzegarra_2025_phq4,core,data/villarrealzegarra_2025_ecoanxiety_peru.py,
 vlachopoulos_2023_brums6,cov,data/covariance/pmc_article_tables_ay.py,2026-11-25
 vonpeter_2022_nept11,cov,data/covariance/pmc_article_tables_an.py,2026-11-19
 waddimba_2020_autonomysupp6,cov,data/covariance/pmc_article_tables_ax.py,2026-11-25
+walder_2025_mp_behaviour,conj,data/conjoint/walder_2025.R,2026-12-14
+walder_2025_mp_behaviour_chde,conj,data/conjoint/walder_2025.R,2026-12-14
 walker_2023_impostor13,cov,data/covariance/pmc_article_tables_am.py,2026-11-19
 wang_2021_attachexplore12,cov,data/covariance/pmc_article_tables_an.py,2026-11-19
 wang_2024_socburnout6,cov,data/covariance/pmc_article_tables_az.py,2026-11-25
