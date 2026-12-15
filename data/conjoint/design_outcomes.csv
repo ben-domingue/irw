@@ -2652,3 +2652,5 @@
 "tsai_2021_anticorruption_fujian","choice","choice","who they would prefer to have serving in their own township (paraphrase)","no","","","","","","article p. 2; vote in the deposit; exactly one chosen per answered round"
 "tsai_2021_anticorruption_beijing","choice","choice","who they would prefer to have serving in their own township (paraphrase)","no","","","","","","article p. 2; vote in the deposit; exactly one chosen per answered round"
 "tsai_2021_anticorruption_online","choice","choice","who they would prefer to have serving in their own township (paraphrase)","no","","","","","","article p. 2; vote in the deposit; exactly one chosen per answered round"
+"carter_2021_indigenous_candidates","choice","choice","Evaluation of profiles (discrete choice): chose this candidate or not (paraphrase)","no","","","","","","codebook.txt conj$outcome; exactly one profile chosen in every answered task"
+"carter_2021_indigenous_candidates","rating","rating","Evaluation of profiles (rating), 1 = Strongly oppose to 5 = Strongly support (paraphrase)","","1","5","Strongly oppose","Strongly support","","codebook.txt conj$ratings"
