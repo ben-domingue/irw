@@ -11,6 +11,7 @@ ferrand_2010_flp,curated:lexical_decision #1428,"visual lexical decision, French
 ferrand_2018_megalex_auditory,curated:lexical_decision #1428,"auditory lexical decision, French (MEGALEX); item = spelling of the string heard"
 ferrand_2018_megalex_visual,curated:lexical_decision #1428,"visual lexical decision, French (MEGALEX); item = string shown"
 haro_2024_emotional_ld,curated:lexical_decision #1428,"visual lexical decision, Spanish emotional words; item = string shown"
+hutchison_2013_spp_ld,curated:lexical_decision #1428,"primed visual lexical decision, English (Semantic Priming Project; related/unrelated associates, 200/1,200 ms SOA); item = target string"
 keuleers_2012_blp,curated:lexical_decision #1428,"visual lexical decision, British English (BLP); item = string shown"
 mandera_2020_ecp,curated:lexical_decision #1428,"online visual lexical decision, English (English Crowdsourcing Project); item = string shown"
 martineztomas_2026_pseudoword_ld,curated:lexical_decision #1428,"visual lexical decision, Spanish pseudoword megastudy; item = string shown"
