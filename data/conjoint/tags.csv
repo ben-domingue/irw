@@ -1309,7 +1309,6 @@ singleton_2021_roundabout_bicycle,climate_energy_environment,place,claude 2026-1
 "peterson_2018_issue_frames","candidate_choice","person","claude-auto 2026-12-14","hypothetical congressional candidates (party, gender, profession, trade and education positions) after an issue-framing experiment"
 "sances_2018_local_candidates","candidate_choice","person","claude-auto 2026-12-14","hypothetical local-election candidates varying race, spending/tax position, neighbourhood and local-government experience"
 "walder_2025_mp_behaviour","candidate_choice","person","claude-auto 2026-12-14","hypothetical members of parliament varying behaviour in office (legislative effectiveness, constituency time, voter knowledge, social media) and personal traits"
-"walder_2025_mp_behaviour_chde","candidate_choice","person","claude-auto 2026-12-14","same design as walder_2025_mp_behaviour, first field (Germany, Switzerland)"
 "saha_2022_ambition_dlabss1","candidate_choice","person","claude 2026-12-14 (Coppock holds b)","hypothetical candidates (Governor or school board primary, general election, or UK MPs) varying gender and ambition"
 "saha_2022_ambition_dlabss3","candidate_choice","person","claude 2026-12-14 (Coppock holds b)","hypothetical candidates (Governor or school board primary, general election, or UK MPs) varying gender and ambition"
 "saha_2022_ambition_ssi","candidate_choice","person","claude 2026-12-14 (Coppock holds b)","hypothetical candidates (Governor or school board primary, general election, or UK MPs) varying gender and ambition"

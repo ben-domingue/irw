@@ -10873,7 +10873,6 @@ wagner_2018_vaccine_program,data/conjoint/wagner_2018.R
 wagner_2025_provider_choice,data/conjoint/wagner_2025.R
 wakefield_2025_latino_appeals,data/conjoint/wakefield_2025.R
 walder_2025_mp_behaviour,data/conjoint/walder_2025.R
-walder_2025_mp_behaviour_chde,data/conjoint/walder_2025.R
 walker_2023_acssfad,data/walker_2023_camouflaging.py
 walker_2023_bapq,data/walker_2023_camouflaging.py
 walker_2023_catq,data/walker_2023_camouflaging.py
