@@ -18,7 +18,9 @@ Stimulus-norms shape (irw#2983): id = word, item = `concreteness`, rater = `Work
 (the authors' anonymised code). The file also carries `WorkerId`, the raw MTurk worker
 ID, which the legend does not list; it is dropped here and never written. n and N are not
 ratings: the row is kept with resp NA and `dontknow` = 1 (0 otherwise). The legend gives
-both as "unknown word", and 565 assignments use both, so they are not distinguished.
+both as "unknown word", and 565 assignments use both, so they are not distinguished. Those
+rows also carry `resp_miss` = dont_know (datastandard.md, "Recording why a response is
+missing"), which puts the table in the missingness collection.
 
 `trial_hit` numbers the assignments. The rows are not in HIT order and there is no HIT
 id, so an assignment is the set of rows sharing worker, `WorkTimeInSeconds`, the three
@@ -54,9 +56,30 @@ import sys
 
 import pandas as pd
 import pyreadr
+import pyreadr._pyreadr_parser
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from irw_validate import validate_frame  # noqa: E402
+
+
+def _fast_value_labels(self):
+    """Drop-in for pyreadr's factor decoding. pyreadr 0.5.x calls DataFrame.replace once per
+    factor column; under pandas 3 that stalls for hours on the 63,039-level `Word` factor over
+    2M rows. A per-column map from code to label gives the same categories (codes with no
+    label, i.e. NA, stay NA)."""
+    if not self.value_labels:
+        return
+    cols = self.df.columns.tolist()
+    if self.dim_num > 0:
+        dim = self.dim[1] if len(self.dim) > 1 else 1
+        pairs = [(x, self.value_labels[0]) for x in range(dim)]
+    else:
+        pairs = list(self.value_labels.items())
+    for i, labels in pairs:
+        self.df[cols[i]] = self.df[cols[i]].map(labels).astype("category")
+
+
+pyreadr._pyreadr_parser.Table._handle_value_labels = _fast_value_labels
 
 TABLE = "brysbaert_2014_concreteness"
 KEY = ["Worker_code", "WorkTimeInSeconds", "LifetimeApprovalRate", "Last30DaysApprovalRate",
@@ -119,7 +142,9 @@ def main() -> None:
     rep2 = df.trial_repeat > 1
     assert df.loc[rep2, "trial_hit"].isin(big).all() and df.trial_repeat.max() == 2
     print(f"  trial_repeat = 2 rows (merged HITs): {int(rep2.sum())}")
-    cols = ["id", "item", "resp", "dontknow", "trial_hit", "trial_repeat", "cov_age",
+    df["resp_miss"] = pd.Series(pd.NA, index=df.index, dtype="string")
+    df.loc[df["dontknow"].eq(1), "resp_miss"] = "dont_know"
+    cols = ["id", "item", "resp", "dontknow", "resp_miss", "trial_hit", "trial_repeat", "cov_age",
             "cov_gender", "cov_education", "cov_hand", "cov_state_raised", "cov_language",
             "rater"]
     df = df[cols].sort_values(["id", "rater", "trial_hit", "trial_repeat"]).reset_index(drop=True)
