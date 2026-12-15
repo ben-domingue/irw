@@ -60,6 +60,12 @@
 ##Sex_same_*), the duplicate `gender` code (kept as cov_gender) and profile_order.
 ##Count: 1,600 respondents, 6,400 tasks; the .do file's figure titles give N by age band
 ##(e.g. "18 to 29 years old: N=800"), which counts rows, not people. Article not checked.
+##Choice and rating agree (irw#3547): in every task with both profiles rated and a choice, the chosen
+##profile is rated at least as high as the other, never lower; ties are common, and the choice is kept
+##as recorded. So the two were linked, either by the survey (e.g. a consistency check) or by deriving
+##one from the other; the deposit does not say which. Do not treat them as independent outcomes.
+##Counts: zhang_2024_bureaucrat_cooperation: 4,800 tasks with both rated, 1,119 ties;
+##zhang_2024_hotline_operator: 1,600 tasks with both rated, 319 ties.
 library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 s <- fread(file.path(raw, "Replication_data_PublicAdiministration.tab"))

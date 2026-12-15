@@ -70,6 +70,11 @@
 ##   consecutive rows per task, exactly one chosen). N = 2,003 and 54,342 rated options match
 ##   article Figure 6.
 ##No covariates ship with the pilot or validation files.
+##Choice and rating agree (irw#3547): in every task with both profiles rated and a choice, the chosen
+##profile is rated at least as high as the other, never lower; ties are common, and the choice is kept
+##as recorded. So the two were linked, either by the survey (e.g. a consistency check) or by deriving
+##one from the other; the deposit does not say which. Do not treat them as independent outcomes.
+##Counts: bechtel_2020_income_reforms: 9,453 tasks with both rated, 2,993 ties.
 library(haven); library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 lab <- function(x) { y <- as.character(as_factor(x, levels = "labels")); stopifnot(!anyNA(y[!is.na(x)])); y }

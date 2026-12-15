@@ -8,7 +8,8 @@
 ##Usage: Rscript doidge_2019.R <dir holding data_plosone.tab> <output dir>
 ##
 ##306 farm veterinarians from 199 UK practices (English-language postal survey, March 2018; = the
-##article), 8 text vignettes each (VigNum = task; one vignette per task, profile = 1). A farmer asks
+##article; its models use the 287 vets / 2,281 vignettes complete on the rating and the model covariates,
+##which the same complete-case rule reproduces here, irw#3547), 8 text vignettes each (VigNum = task; one vignette per task, profile = 1). A farmer asks
 ##for a bottle of antibiotic; 7 factors vary, in a fixed order within a fixed template (S1 File):
 ##  "A farmer comes into the vet practice asking for a bottle of particular antibiotic as [knowledge].
 ##   [habit] [farmer], [vet], but [ease]. [time], and [confidence]."

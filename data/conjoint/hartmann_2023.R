@@ -45,6 +45,11 @@
 ##Ja/Nein/Weiss nicht), cov_vaccination_intent (v_33 label text; asked of the unvaccinated),
 ##cov_party_id (v_69 label text; "keiner Partei" kept as text), cov_sample (group: Full Launch /
 ##Refreshment Sample). No platform IDs; ID (panel numbers) re-keyed to 1..N in source order.
+##Choice and rating agree (irw#3547): in every task with both profiles rated and a choice, the chosen
+##profile is rated at least as high as the other, never lower; ties are common, and the choice is kept
+##as recorded. So the two were linked, either by the survey (e.g. a consistency check) or by deriving
+##one from the other; the deposit does not say which. Do not treat them as independent outcomes.
+##Counts: hartmann_2023_covid_restrictions: 21,050 tasks with both rated, 3,538 ties.
 library(haven); library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 k <- readRDS(file.path(raw, "df_long_rep_export.rds"))
