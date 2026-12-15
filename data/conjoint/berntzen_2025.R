@@ -13,6 +13,8 @@
 ##failed the attention check; reproduce it with cov_attention_pass == 1 (1,521). The 423 non-partisans (pure independents and those leaning
 ##to neither party) stay out: the inparty/outparty tokens of vignettes B3-B6 are filled from the respondent's party, and no source says what
 ##a non-partisan saw there, so their party-condition level is undefined.
+##Keep-all rebuild NOT done (irw#3547, ruled 2026-12-15): adding the non-partisans would mean guessing the party
+##condition they saw, so they stay out.
 ##Attributes (codebook B1-B6):
 ##  party condition: B1, B2 = no party labels (control: "(not shown)"); B3, B4 = the respondent's own-party people beat disruptors of the
 ##    opposing party; B5, B6 = opposing-party people beat disruptors of the respondent's own party ("Inparty"/"Outparty" in the authors' code is the

@@ -127,6 +127,7 @@ The tables share one layout but not one meaning: `choice` is "vote for" in one t
 | `opt_out` | choice rows only: `yes` if respondents could choose neither profile, otherwise `no` |
 | `scale_min`, `scale_max`, `low_anchor`, `high_anchor` | rating rows only: the stored range and the labels of its two ends |
 | `rescaled_from` | rating rows only: when the deposit holds the authors' transformation of the answers (a 0-10 item divided by 10, a 1-7 item mapped to 0-1), the scale respondents answered on and the mapping, e.g. `0-10, divided by 10`; blank when the stored values are the answers. The stored range is still `scale_min`/`scale_max`. |
+| `linked_to` | the other outcome(s) of the same table that this one is not independent of, `;`-joined; blank otherwise. Set when the deposit shows the two were linked (for example, the chosen profile is never rated below the other, so one was derived from the other or checked against it) but does not say which came first, so no direction is recorded. Recorded on both rows. Analyses that pool outcomes should not count a linked pair as two answers (irw#3547). |
 
 ## Attribute crosswalk
 
