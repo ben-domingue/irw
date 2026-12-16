@@ -52,6 +52,7 @@ import requests
 import pandas as pd
 
 from reserved import drop_reserved
+from dryad_auth import dryad_headers, is_dryad
 from irw_triage_updated import load_table, reread_hint, triage_dataset, irw_metadata, preflight_deps
 from irw_discover_updated import (SourceBlocked, in_runs_dir, resolve_in_path,
                                   canonical_doi)
@@ -225,7 +226,7 @@ def _dryad_files(doi: str) -> tuple:
         return [], "", []
     enc = requests.utils.quote(f"doi:{doi}", safe="")
     base = "https://datadryad.org/api/v2"
-    r = requests.get(f"{base}/datasets/{enc}/versions", headers=UA, timeout=30)
+    r = requests.get(f"{base}/datasets/{enc}/versions", headers=dryad_headers(UA), timeout=30)
     r.raise_for_status()
     versions = r.json().get("_embedded", {}).get("stash:versions", [])
     if not versions:
@@ -235,7 +236,7 @@ def _dryad_files(doi: str) -> tuple:
     files_link = latest_ver.get("_links", {}).get("stash:files", {}).get("href", "")
     if not files_link:
         return [], license_raw, []
-    r2 = requests.get(f"https://datadryad.org{files_link}", headers=UA, timeout=30)
+    r2 = requests.get(f"https://datadryad.org{files_link}", headers=dryad_headers(UA), timeout=30)
     r2.raise_for_status()
     out, oversized = [], []
     for f in r2.json().get("_embedded", {}).get("stash:files", []):
@@ -245,6 +246,8 @@ def _dryad_files(doi: str) -> tuple:
             if (f.get("size") or 0) > MAX_FILE_BYTES:
                 oversized.append((name, f.get("size")))
                 continue
+            # (dryad_auth.py, 2026-12-16: with DRYAD_TOKEN or a client
+            # id/secret configured this URL is fetched with a bearer token.)
             # Dryad downloads are not reachable unauthenticated as of
             # 2026-08-26, and neither available path is usable:
             #   /api/v2/files/{id}/download  -> 401 Unauthorized
@@ -887,7 +890,8 @@ def polite_get(url: str, max_bytes: int = MAX_FILE_BYTES) -> requests.Response:
         if wait > 0:
             time.sleep(wait)
         try:
-            resp = requests.get(url, headers=UA, timeout=120, stream=True)
+            hdrs = dryad_headers(UA) if is_dryad(url) else UA
+            resp = requests.get(url, headers=hdrs, timeout=120, stream=True)
             _last_hit[dom] = time.time()
             resp.raise_for_status()
             break
