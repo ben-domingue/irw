@@ -3218,3 +3218,5 @@ zuniga_2026_filter_purchase_int,core,data/zuniga_2026_beauty_filter.py,2026-12-0
 zuniga_2026_filter_skepticism,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 hutchison_2013_spp_ld,core,data/hutchison_2013_spp_ld.py,2026-12-15
 hutchison_2013_spp_naming,core,data/hutchison_2013_spp_naming.py,2026-12-15
+balota_2007_elp_ld,core,data/balota_2007_elp.py,2026-12-15
+balota_2007_elp_naming,core,data/balota_2007_elp.py,2026-12-15
