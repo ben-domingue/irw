@@ -1,28 +1,15 @@
 # IRW Automated Finding — TODO
 
-## Dryad re-mine with the API key — handoff (2026-12-16)
+## Dryad with the API key — check and pilot done 2026-12-16 (BATCH_LOG 2026-12-16f)
 
-Ben, 2026-12-16: "we should do a dryad search ... to at least get a sense". Not started; this is the handoff.
-
-- **Why now.** Authenticated Dryad works as of #3930 (`dryad_auth.py`): `DRYAD_CLIENT_ID`/`DRYAD_CLIENT_SECRET` are exported by
-  Ben's `~/.bashrc`, so any local shell gets a self-renewing token; `/api/v2/test` answered "Welcome application owner Ben
-  Domingue", and two file downloads that 401'd that morning returned real CSVs. The cloud routines stay anonymous (Ben:
-  no need to add the variables there).
-- **What has been searched so far.** Never a Dryad-only pass. The monthly logged Dryad as completed on 228 distinct terms
-  (Aug-Dec), but 403s cost it most terms from November on (19/125 on 12-09); hand sweeps don't record per-source coverage.
-  Per-file downloads have answered 401 anonymously since 2026-08-26 (BATCH_LOG 2026-08-26).
-- **The ledger.** 470 Dryad keys in `repo_triage_seen_keys.csv`, 422 triaged since 2026-08-26: 170 human_assistance, 155
-  no_usable_file, 50 below_min_n, 32 not_item_response, 10 good. First check whether those verdicts were made on file
-  contents at all (if downloads 401'd, a no_usable_file/human_assistance verdict may be an artefact); if so, drop them with
-  `seen_ledger.py drop ... --apply` and re-triage.
-- **Plan, pilot first** (feedback: pilot on ~10 before scale). (1) `python3 irw_discover_updated.py <terms> --sources dryad
-  --out runs/dryad_pilot.csv` on ~30 terms from `TERM_LIST`, then triage with `--retriage`; report hits per term, `good`
-  rate, and any 429s. (2) If it earns its keep, run `TERM_LIST` plus the last two months' sweep terms the same way, and
-  re-triage the suspect ledger keys.
-- **Rate limit.** A token raises Dryad's limit but does not remove it: eco hit 429 on everything after ~220 requests in an
-  hour (eco BATCH_LOG batch 37), anonymous and authenticated alike, and the limit resets per clock hour. Pace it.
-- **Record.** Log the terms in `search_terms_log.csv` with a note naming the Dryad-only pass; leads to
-  `leads/dryad_leads_<date>.csv`.
+- [x] Check: the ledger's Dryad verdicts stand (15/16 identical with the token). No reset.
+- [x] Pilot: 30 terms, search complete in 190 s with no 403; 204 new candidates triaged, 2 good, 43 Step-2b leads;
+  `leads/dryad_leads_2026-12-16.csv` (114 unworked).
+- [ ] 66 pilot rows failed on 429 (Dryad hourly limit): retry them in a paced run (they stayed out of the seen ledger).
+- [ ] Before a full Dryad pass: pace datadryad.org in `irw_batch_updated.py` (per-domain delay) or split triage across
+  clock hours; then run `TERM_LIST` plus recent sweep terms with `--sources dryad`.
+- [ ] Triage reads every Dryad licence as `unknown` (all Dryad deposits are CC0): small fix in the licence parsing.
+- [ ] Work the 2 good rows and the Step-2b leads in `leads/dryad_leads_2026-12-16.csv`.
 
 ## Repos leads 2026-12-16b/c/d (the 2026-12-14, 2026-12-14d and 2026-12-16 sweeps' unworked leads)
 

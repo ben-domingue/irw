@@ -14433,3 +14433,33 @@ date,query,output_file,notes
 2026-12-16,تبني المزارعين للتكنولوجيا,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
 2026-12-16,technologieadoptie door boeren,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
 2026-12-16,농민 기술 수용,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,sleep quality,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,conspiracy beliefs,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,vaccine trust,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,dissociation,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,vitality,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,eating disorder,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,relationship satisfaction,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,personality,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,hope,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,multiple choice exam,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,workplace incivility,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,risk perception,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,phobia,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,substance use,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,organizational justice,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,insomnia,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,self-esteem,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,health anxiety,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,math anxiety,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,numeracy,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,quality of life,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,microaggressions,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,creativity,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,delay discounting,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,prospective memory,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,impostor syndrome,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,grit,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,spatial ability,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,vocabulary test,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,gaming disorder,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
