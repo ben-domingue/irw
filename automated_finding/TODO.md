@@ -1,5 +1,25 @@
 # IRW Automated Finding — TODO
 
+## Repos leads 2026-12-16b/c/d (the 2026-12-14, 2026-12-14d and 2026-12-16 sweeps' unworked leads)
+
+Full write-up in `BATCH_LOG.md` (2026-12-16b, 16c, 16d). Worktree `~/irw-wt/leads-1216`, branch `ben-domingue/repos-leads-2026-12-16`.
+- [x] 16b: 150 tables uploaded 2026-12-16 by Claude to the item_response_warehouse_12 draft (244 -> 394), 150/150 row-count verified, from `~/irw-wt/upload-1216b`; Ben publishes.
+- [x] 16b: covariate-label harvest done 2026-12-16 for the 6 lane scripts that read .sav/.dta (alqerem_2025_vaccine_literacy, bauwens_2022_digital_leadership, hartmann_2026_bev_health, kriner_2021_vax_mandates, run_2026_prof_development, zhang_2019_ai_attitudes; logs in ~/.cache/irw/covariate_labels/logs).
+- [ ] `python3 metadata/covariate_labels/build.py` and committing covariate_labels.csv waits until Ben publishes the shard 12 draft and the weekly pipeline picks the tables up (build.py skips tables not in metadata/metadata.csv); covers the 16c .sav scripts below too.
+- [x] 16c: upload the 82 tables (kurniawan_2026_*, liu_lee_2025_*, tsvetkova_2026_*, hsiao_2025_sfa_*, colot_2026_*, rosli_2025_*, chandra_2026_mv_*, jiang_2025_*, elshaer_2024_*, yan_2022_*, neumann_2021_psm, mohamud_2026_*) and the 5 jiang_2025 `__items.csv` when Ben says so; stamp after. Uploaded 2026-12-16 by Claude (Ben: "yes upload those new ones"): the 82 tables to the item_response_warehouse_12 draft (394 -> 499 with 16d), row-count verified; their 5 jiang_2025 item text tables to the irw_text_4 draft (411 -> 416), verified and stamped. Ben publishes.
+- [x] 16c: covariate-label harvest for liu_lee_2025_intercultural and tsvetkova_2026_cape (.sav), 2026-12-16.
+- [ ] 16c: Ben's calls -- CAPE-2026 item text (Barrett is a deposit author: depositor-originated ship?); L162 Romania licence ask; coin-flip exclusions L38/L39 OPTIMA, L47, L71.
+- [ ] 16c: Dryad L92, L93, L142 need a `DRYAD_TOKEN` (eco repo `lib/eco_common.R` download_dryad pattern); 11 Dataverse rows restricted/guestbook.
+- [x] 16d: upload the 23 tables (liu_2026_genai_*, yulianto_2026_aichat_*, lozano_2026_work_climate, zendle_2018_pgsi, nimmawitt_2020_*) when Ben says so; stamp after. No item text (all held or codes only). Uploaded 2026-12-16 by Claude (Ben: "yes upload those new ones"): the 23 tables to the item_response_warehouse_12 draft (394 -> 499 with 16d), row-count verified. Ben publishes.
+- [x] 16d: covariate-label harvest for zendle_2018_pgsi (.sav), 2026-12-16.
+- [ ] 16d: Ben's calls -- coin-flip exclusions L22 (gamblification, 377 x 29, clean but codes only, no construct names), L9 (100 SMEs); 11 restricted/guestbook Dataverse/DANS rows stay unworked.
+- [ ] Coin-flip exclusions Ben may overrule: L92 (170 x 38, within-block r 0.31), L94 (104 client-therapist dyads).
+- [ ] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934, ~1,212 respondents) waits on a licence ask.
+- [x] 16e: item text pass done 2026-12-16 over the 150 16b tables (BATCH_LOG 2026-12-16e): 42 shipped, 21 held, 87 not shipped.
+- [x] 16e: uploaded 2026-12-16 by Claude (Ben: "keep going with these various things"): the 42 `__items.csv` to the irw_text_4 draft (369 -> 411), 42/42 row-count verified, from a frozen copy in `~/irw-wt/upload-1216e`; stamped. Ben publishes. Tables: bauwens_2022_dli_{networked,open,participative,adaptive_agility,proactive_agility,leader_trust,digital_skills,adaptation}, bauwens_2022_s3_recycling, hartmann_2026_bev_{climate_concern,air_pollution_concern,intention,barriers,health_orientation}, zhang_2019_ai_{risk_likelihood,risk_impact,conf_develop,conf_manage,challenge_us,challenge_world,challenge_importance,us_china_coop}, sarker_2025_{protection_motivation,imp_room_wellness,imp_wellness_facilities,imp_health_safety,wellness_stay_intention,willingness_to_pay,word_of_mouth}, weil_2023_{vaccine_hesitancy,covid_risk}, li_2025_hanfu_{culture,product_quality,customer_service,cocreation,page_design,social_media}, dewara_2026_{business_strategy,business_performance,green_innovation,competitive_advantage}, alqerem_2025_vaccine_attitudes. (The 5 jiang_2025 files in the same folder belong to 16c.)
+- [ ] 16e holds (21, `itemtext_hold_2026-12-16.csv`, files in Dropbox data/itemtext/): 15 bauwens s3 third-party batteries, sarker grit + resilience, weil science_knowledge, li purchase_intention, alqerem vl_functional + vl_interactive; plus song_2018 (KHLS, not extracted). Release only on a located grant.
+- [ ] 16e: no issues-page entries (no text-vs-table mismatches). kriner_2021 x2 would ship with NORC's questionnaire text (labels truncated at 80 chars); amelia_2026 x6 needs the questionnaire.
+
 ## CZYTEST 2026-12-16 (single deposit, OSF dsxg4) — 1 table + 1 item text table on the shard 12 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-12-16).
