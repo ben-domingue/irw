@@ -771,6 +771,8 @@ ballou_2025_bangs,Adult (18+),NA,"Internet-based, Targeted/specific",Affective/m
 ballou_2025_bpnsfs,Adult (18+),NA,"Internet-based, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,"Basic Psychological Need Satisfaction and Frustration Scale (BPNSFS), brief version"
 balmas2018_leader_attitudes,Adult (18+),NA,NA,NA,Survey/questionnaire,Likert Scale/selected response,NA,NA
 balmas2018_leader_personality,Adult (18+),NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,NA,NA
+balota_2007_elp_ld,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,eng,English lexical decision (megastudy)
+balota_2007_elp_naming,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,eng,English word naming (megastudy)
 balparda_2021_kepaq_emotional,NA,NA,Clinical,NA,Survey/questionnaire,NA,spa,NA
 balparda_2021_kepaq_functional,NA,NA,Clinical,NA,Survey/questionnaire,Likert Scale/selected response,NA,NA
 balparda_2021_korq_activity_limitation,Mixed,"Child (6-12y), Adolescent (12-18y)",Clinical,NA,Survey/questionnaire,Likert Scale/selected response,spa,NA
@@ -4171,6 +4173,8 @@ huo_2025_relationship_continuity,NA,NA,Workplace,NA,Survey/questionnaire,Likert 
 hussain_2026_ai_self_expression,Adult (18+),NA,General/non-specific,Behavioral,Survey/questionnaire,Likert Scale/selected response,NA,Outsourcing self-expression to generative AI
 hussain_2026_digital_flourishing,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,NA,Digital flourishing
 hussain_2026_self_concept_clarity,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,NA,Self-concept clarity
+hutchison_2013_spp_ld,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,eng,Semantic priming lexical decision (English)
+hutchison_2013_spp_naming,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,eng,Semantic priming word naming (English)
 hyatt_2023_aggression_aeq,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Aggression Expectancies
 hyatt_2023_aggression_cab,Adult (18+),NA,"General/non-specific, Internet-based",Behavioral,Survey/questionnaire,Likert Scale/selected response,eng,Cognitive/Affective/Behavioral Aggression
 hyatt_2023_aggression_neo,Adult (18+),NA,"General/non-specific, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Big Five Personality

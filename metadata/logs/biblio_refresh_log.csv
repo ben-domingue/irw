@@ -19,32 +19,11 @@ anunciacao_2025_personality_order,Derived_License,conflict,CC BY 4.0,Permission 
 anunciacao_2025_personality_persistence,Derived_License,conflict,CC BY 4.0,Permission via Email
 anunciacao_2025_personality_succorance,Derived_License,conflict,CC BY 4.0,Permission via Email
 Aspirations_Sonmez_2022,Original_License,conflict,Permission via Email,Missing (NA)
+balota_2007_elp_ld,Original_License,fill,NA,Permission via Email
+balota_2007_elp_naming,Original_License,fill,NA,Permission via Email
 brain_hemisphere,Original_License,conflict,Permission via Email,Missing (NA)
 broadband_inventories,Original_License,conflict,Permission via Email,Missing (NA)
-buananta_2026_dependability,Original_License,fill,NA,CC BY 4.0
-buananta_2026_efficiency,Original_License,fill,NA,CC BY 4.0
-buananta_2026_perspicuity,Original_License,fill,NA,CC BY 4.0
-buananta_2026_security_attitude,Original_License,fill,NA,CC BY 4.0
-buananta_2026_security_behaviour,Original_License,fill,NA,CC BY 4.0
-buananta_2026_security_understanding,Original_License,fill,NA,CC BY 4.0
 cdm_timss07,Description,conflict,Subsample of TIMSS 2007 grade 4 mathematics items from Austria (booklets 4 and 5) with Q matrix,Subsample of TIMSS items from Australia with Q matrix
-chatzopoulou_2026_mv_anxiety,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_barriers,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_civic_relevance,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_demonstrability,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_ease_of_use,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_enjoyment,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_experience,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_external_control,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_image,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_intention,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_output_quality,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_playfulness,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_practices,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_self_efficacy,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_subjective_norm,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_usefulness,Original_License,fill,NA,CC BY 4.0
-chatzopoulou_2026_mv_voluntariness,Original_License,fill,NA,CC BY 4.0
 close_relationships,Original_License,conflict,Permission via Email,Missing (NA)
 COACH_Chen_2022_CSQ,Description,conflict,"Consultation Satisfaction Questionnaire short form (CSQ-9), items 1-8, 5-point agree-disagree",Client Satisfaction Questionnaire 8-item
 colombia_2023_politics_anticorruption,Derived_License,conflict,Custom,Permission via Email
@@ -354,6 +333,8 @@ hexaco_ashton_2014_o,URL__for_data_,conflict,http://openpsychometrics.org/_rawda
 hexaco_ashton_2014_x,Original_License,conflict,Permission via Email,Missing (NA)
 hexaco_ashton_2014_x,URL__for_data_,conflict,http://openpsychometrics.org/_rawdata/,https://ipip.ori.org/newhexaco_pi_key.htm
 humor_styles,Original_License,conflict,Permission via Email,Missing (NA)
+hutchison_2013_spp_ld,Original_License,fill,NA,Permission via Email
+hutchison_2013_spp_naming,Original_License,fill,NA,Permission via Email
 hypersensitive_narcissism,Original_License,conflict,Permission via Email,Missing (NA)
 iat_difference,Derived_License,conflict,CC0 1.0,CC BY 4.0
 iat_poverty,Derived_License,conflict,CC0 1.0,CC BY 4.0
@@ -381,14 +362,9 @@ karabiyik_2020_intentions,Original_License,conflict,CC0 1.0,CC0
 karabiyik_2020_prescriptive_norms,Derived_License,conflict,CC0 1.0,CC0
 karabiyik_2020_prescriptive_norms,Original_License,conflict,CC0 1.0,CC0
 li_2024_bdyz,Description,conflict,"4-item Expressive Suppression subscale of the ERQ (Gross & John, 2003; 1-7 Likert; deposit ships the items labelled 1/2/6/9), same sample as li_2024_fa","4-item body-image scale subset (items 1/2/6/9 only, 1-7 Likert), same sample as li_2024_fa"
-liu_2022_cs_emotional_trust,Original_License,fill,NA,CC BY 4.0
-liu_2022_cs_leader_info_sharing,Original_License,fill,NA,CC BY 4.0
-liu_2022_cs_public_service_motiv,Original_License,fill,NA,CC BY 4.0
-liu_2022_cs_taking_charge,Original_License,fill,NA,CC BY 4.0
 machivallianism_test_main,Original_License,conflict,Permission via Email,Missing (NA)
 machivallianism_test_tipi,Original_License,conflict,Permission via Email,Missing (NA)
 machivallianism_test_vcl,Original_License,conflict,Permission via Email,Missing (NA)
-martin_2021_food_waste_blame,Original_License,fill,NA,CC0 1.0
 MEFSIRODGAS_Nileksela_2023_freq,URL__for_data_,conflict,https://osf.io/khwzy/,https://osf.io/khwzy/?view_only=
 MEFSIRODGAS_Nileksela_2023_severity,URL__for_data_,conflict,https://osf.io/khwzy/,https://osf.io/khwzy/?view_only=
 mexico_2023_quality_administration,Derived_License,conflict,Custom,Permission via Email
