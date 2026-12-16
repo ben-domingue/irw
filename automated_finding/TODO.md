@@ -15,7 +15,10 @@ Full write-up in `BATCH_LOG.md` (2026-12-16b, 16c, 16d). Worktree `~/irw-wt/lead
 - [ ] 16d: Ben's calls -- coin-flip exclusions L22 (gamblification, 377 x 29, clean but codes only, no construct names), L9 (100 SMEs); 11 restricted/guestbook Dataverse/DANS rows stay unworked.
 - [ ] Coin-flip exclusions Ben may overrule: L92 (170 x 38, within-block r 0.31), L94 (104 client-therapist dyads).
 - [ ] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934, ~1,212 respondents) waits on a licence ask.
-- [ ] Item text cheap later for most of the 24 deposits (statements are in the export headers or the paper).
+- [x] 16e: item text pass done 2026-12-16 over the 150 16b tables (BATCH_LOG 2026-12-16e): 42 shipped, 21 held, 87 not shipped.
+- [ ] 16e: upload the 42 `__items.csv` in `automated_finding/itemtext_output/` to irw_text_4 when Ben says so; stamp `uploaded` after: bauwens_2022_dli_{networked,open,participative,adaptive_agility,proactive_agility,leader_trust,digital_skills,adaptation}, bauwens_2022_s3_recycling, hartmann_2026_bev_{climate_concern,air_pollution_concern,intention,barriers,health_orientation}, zhang_2019_ai_{risk_likelihood,risk_impact,conf_develop,conf_manage,challenge_us,challenge_world,challenge_importance,us_china_coop}, sarker_2025_{protection_motivation,imp_room_wellness,imp_wellness_facilities,imp_health_safety,wellness_stay_intention,willingness_to_pay,word_of_mouth}, weil_2023_{vaccine_hesitancy,covid_risk}, li_2025_hanfu_{culture,product_quality,customer_service,cocreation,page_design,social_media}, dewara_2026_{business_strategy,business_performance,green_innovation,competitive_advantage}, alqerem_2025_vaccine_attitudes. (The 5 jiang_2025 files in the same folder belong to 16c.)
+- [ ] 16e holds (21, `itemtext_hold_2026-12-16.csv`, files in Dropbox data/itemtext/): 15 bauwens s3 third-party batteries, sarker grit + resilience, weil science_knowledge, li purchase_intention, alqerem vl_functional + vl_interactive; plus song_2018 (KHLS, not extracted). Release only on a located grant.
+- [ ] 16e: no issues-page entries (no text-vs-table mismatches). kriner_2021 x2 would ship with NORC's questionnaire text (labels truncated at 80 chars); amelia_2026 x6 needs the questionnaire.
 
 ## CZYTEST 2026-12-16 (single deposit, OSF dsxg4) — 1 table + 1 item text table on the shard 12 / irw_text_4 drafts
 

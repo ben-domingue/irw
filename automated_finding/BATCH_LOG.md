@@ -29578,3 +29578,52 @@ could take the official Chinese GAD-7), jiang ease_of_use / usefulness (not in t
 Staged: 82 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 5
 mapping_verification rows, 5 register rows; lead statuses and notes updated in place. Covariate labels: liu_lee and
 tsvetkova (.sav) harvested with `harvest.py --commit` after this commit; `build.py` waits until the tables are live.
+
+## 2026-12-16e — item text for the 2026-12-16b lane: 42 tables
+
+Item text pass over the 150 tables of the 2026-12-16b lane (commit 0d815186; uploaded to the item_response_warehouse_12
+draft and row-count verified). Generator `automated_finding/itemtext_verification/make_itemtext_2026-12-16e.py <raw>
+<resp_dir> <held_dir>`, run against the frozen upload copy `~/irw-wt/upload-1216b` so every `item` and `resp` is checked
+against what was uploaded; records written by `records_2026-12-16e.py` in the same folder. Raw deposits in
+`~/irw-wt/raw-1216L/` (kriner's original .dta added as `101o/`, song's S1/S2 supplements as `song_supp/`).
+
+**Outcome over the 150 tables:** 42 shipped, 21 held, 87 not shipped.
+
+**Shipped (42, `itemtext_output/`):** bauwens_2022 x9 (the 8 Digital Leadership Inventory tables + s3_recycling; SPSS
+labels, study 1's code system), hartmann_2026_bev x5 (SPSS labels, unlabelled midpoints NA), zhang_2019_ai x8 (each Q*_k
+pinned by the YouGov codebook's description of that variable, wording from the report's Appendix B topline
+questionnaire), sarker_2025 x7 (Qualtrics question-text row; protection motivation, hotel wellness importance x3, stay
+intention, willingness to pay, word of mouth), weil_2023 x2 (vaccine hesitancy, no anchors in the deposit; COVID risk
+0-100 sliders, every observed value unlabelled), li_2025_hanfu x6 (column headers = PLOS Table 9), dewara_2026 x4 (the
+only `paper_order` mapping: BS/BP/GI/CA 1-6 against the Operationalization Table's printed order; NO_ROUTE),
+alqerem_2025_vaccine_attitudes (SPSS labels; v4/v5's reversed value labels carried per item). All study-authored under
+the deposit licence: one `*-OWN` ship register row per deposit (8), each with its verbatim stem searches recorded.
+
+**Held (21, files in Dropbox `data/itemtext/`, list `automated_finding/itemtext_hold_2026-12-16.csv`):** bauwens s3 x15
+(Roman et al. 2019 e-leadership; leader effectiveness + MLQ-style laissez-faire; UWES-3 = block; MBI-GS exhaustion =
+block; TAM PU/PEOU; Tarafdar et al. 2007 technostress creators x5; Ragu-Nathan et al. 2008 inhibitors x3), sarker grit
+(Grit-S = block) and resilience (CD-RISC-10 = block), weil science knowledge (Oxford scale = hold), li purchase intention
+(the paper says those items come from cited scales), alqerem vl_functional / vl_interactive (HLVa-IT, Biasio et al.).
+New hold register rows: HLVA, E-LEADERSHIP-ROMAN, TECHNOSTRESS-CREATORS, TECHNOSTRESS-INHIBITORS, BAUWENS-2022-LEF-LAF,
+TAM-BAUWENS-2022, LI-2025-HANFU-PI, KHLS.
+
+**Not shipped (87), provenance says where the text is:** kriner_2021 x2 (original Stata labels cut at 80 characters;
+COR1 is the Vaccine Confidence Index trio, needs NORC's questionnaire); amelia_2026 x6 (the deposit has construct names
+and codes only, no statements); song_2018 (Korean Health Literacy Scale short form, English item sheets in PLOS S2;
+named instrument, no grant: held, not extracted, register row KHLS); dacorte_2025 x12 (codes only, no article; DASS-21
+ship but which DASS-21 item each column is cannot be pinned; SWLS block, BRS hold, Carlson WFC and technostress would
+hold); lv_2021 x4 (codes only; SWLS and HFS block, DFPS would hold, GQ-6 ship but language unstated and items stored
+reversed); ben_2026, cassandra_2026, elsayed_2026, farishi_2025, jeon_2026, run_2026, saputra_2026, setiawati_2026,
+trisnajaya_2026, widodo_2025, yuniarty_2026 (62 tables: codes only, no article with item wording; provenance unchanged).
+
+**Gates:** `validate_items.R --resp-csv` PASS on all 42 (item and resp sets exact); `normalize_nulls.R` applied;
+`irw-validate` ok on all 42 shipped and the 21 held files; `audit_batch.R --resp-dir ~/irw-wt/upload-1216b` (report kept
+outside itemtext_output) raises only expected row-count WARNs: bauwens items asked in study 1 alone (ADA/PRA/DS/OP) and
+zhang Q1_8/Q2_8 (random five-of-fifteen assignment). Issues page: no text-vs-table mismatches, no entries. One wording
+note in provenance: the codebook titles zhang challenge 5 "Make autonomous vehicles safe", the report "Make sure
+autonomous vehicles are safe" (report text kept). Side effect: `normalize_nulls.R` was pointed at the Dropbox held store
+and rewrote ~370 existing held files to the NA-token form (values unchanged).
+
+**Records:** 63 itemtext_provenance rows rewritten in place (42 shipped, 21 held) and 25 not-shipped notes refined
+(kriner, amelia, song, dacorte, lv), uploaded blank; 42 mapping_verification rows (41 data_labels NOT_NEEDED, dewara
+NO_ROUTE); 16 register rows (8 ship, 8 hold).
