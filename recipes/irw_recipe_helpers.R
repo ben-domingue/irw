@@ -48,7 +48,11 @@ recipe_canonical <- function(df) {
   resp_level <- intersect(c("resp_raw", "wave", "treat", "rt", "date"), names(df))
   rest <- setdiff(names(df), c("id", "item", "resp", resp_level))
   df <- df[, c("id", "item", "resp", resp_level, sort(rest))]
-  ord <- do.call(order, unname(as.list(df[, intersect(c("id", "item", "date", "wave"), names(df))])))
+  # method = "radix" sorts strings bytewise (C locale) whatever the machine's
+  # locale, so the hash is the same everywhere. The default method follows
+  # LC_COLLATE and gave different orders in C and en_US.UTF-8.
+  keys <- unname(as.list(df[, intersect(c("id", "item", "date", "wave"), names(df)), drop = FALSE]))
+  ord <- do.call(order, c(keys, method = "radix"))
   df <- df[ord, ]
   rownames(df) <- NULL
   df
@@ -74,12 +78,21 @@ recipe_output <- function(df, table, expect, out_dir = ".") {
   df <- recipe_canonical(df)
   got <- recipe_summary(df)
   got$sha256 <- recipe_hash(df)
+  if (length(expect) == 0) {
+    # Nothing pinned yet (a recipe being written): report, claim nothing.
+    message(table, " (not yet pinned): ",
+            paste(names(got), vapply(got, function(v) format(v, scientific = FALSE), ""),
+                  sep = " = ", collapse = ", "))
+    out <- file.path(out_dir, paste0(table, ".csv"))
+    utils::write.csv(df, out, row.names = FALSE, na = "")
+    return(invisible(df))
+  }
   ok <- mapply(function(a, b) isTRUE(all.equal(a, b)), got[names(expect)], expect)
   for (k in names(expect))
     message(sprintf("  %-8s %s  %s", k, if (ok[[k]]) "ok      " else "MISMATCH",
                     format(got[[k]], scientific = FALSE)))
-  if (all(ok)) message(table, ": identical to IRW's copy.")
-  else warning(table, ": differs from IRW's copy (see MISMATCH above).", call. = FALSE)
+  if (all(ok)) message(table, ": matches the published fingerprint.")
+  else warning(table, ": differs from the published fingerprint (see MISMATCH above).", call. = FALSE)
   out <- file.path(out_dir, paste0(table, ".csv"))
   utils::write.csv(df, out, row.names = FALSE, na = "")
   message("Wrote ", out)
