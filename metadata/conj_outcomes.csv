@@ -542,7 +542,7 @@ cohen_2024_poll_watchers_s3,choice,choice,Which of these two polling locations w
 conroykrutz_2025_media_restrictions,rating,rating,Task k Preference: what should be done to the station (Nothing / Issue a written warning to the station / Fine the station / Shut down the station for a temporary period / Shut down the station permanently) (paraphrase),,1,5,Nothing,Shut down the station permanently,,
 costa_2021_representation_cces,rating,rating,"Based on the information provided, would you approve or disapprove of the job this person is doing in Congress?",,1,5,Approve strongly,Disapprove strongly,,
 costa_2021_representation_choice,choice,choice,"If you had to choose, which member of Congress would you prefer to have as your representative?",no,,,,,,
-costa_2021_representation_vignette,rating,rating,Approval of legislator (paraphrase),,1,5,Approve strongly,Disapprove strongly,,
+costa_2021_representation_vignette,rating,rating,"Based on the information provided, would you approve or disapprove of the job this person is doing in Congress?",,1,5,Approve strongly,Disapprove strongly,,
 costa_2023_research_ethics,choice,choice,"If you had to choose, which of the two studies would you say is more ethical?",no,,,,,,
 cozza_2025_party_leaders,choice_earned,choice,Which of these leaders earned their position?,no,,,,,,
 cozza_2025_party_leaders,choice_legislation,choice,Which of these leaders would be more effective in passing legislation?,no,,,,,,
