@@ -695,6 +695,8 @@ chromy_2026_czeled,lexical_decision,curated:lexical_decision #1428
 chromy_2026_czeled,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 chromy_2026_czeled,response_time,rule:var:rt
 chromy_2026_czeled,trials,curated:lexical_decision #1428
+chyltanas_2026_czytest,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+chyltanas_2026_czytest,response_time,rule:var:rt
 cifar10h,response_time,rule:var:rt
 cinar_tanriverdi_2023_gad7,gad7,name
 cinar_tanriverdi_2023_gad7,longitudinal,rule:meta:longitudinal
@@ -775,6 +777,10 @@ cwalina_2023_affect,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 cwalina_2023_affect,rct,rule:var:treat
 cwalina_2023_covid_attitudes,rct,rule:var:treat
 cwalina_2023_gcbs,rct,rule:var:treat
+dacorte_2025_dass_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+dacorte_2025_dass_anxiety,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
+dacorte_2025_dass_stress,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
+dacorte_2025_swls,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 dagdelen_2026_flourishing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 dahlstrom_2022_scoare,longitudinal,rule:meta:longitudinal
 dai_2024_self_esteem,self_esteem,rule:cname:rosenberg|self.?esteem|\brses\b
@@ -2566,6 +2572,7 @@ luttenberger_2021_rses,rses,name
 luttenberger_2021_rses,self_esteem,rule:cname:rosenberg|self.?esteem|\brses\b
 luttenberger_2021_scl_social,longitudinal,rule:meta:longitudinal
 luttenberger_2021_scl_social,rct,rule:var:treat
+lv_2021_life_satisfaction,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 lynott_2020_sensorimotor,rater_mediated,rule:var:rater
 lynott_2020_sensorimotor,stimulus_norms,curated:#2983
 lynott_2020_sensorimotor,word_norms,curated:#2983
@@ -3786,6 +3793,7 @@ soderberg_2024_esm_affect,longitudinal,rule:meta:longitudinal
 soderberg_2024_esm_lecture,longitudinal,rule:meta:longitudinal
 soderberg_2024_esm_morning,longitudinal,rule:meta:longitudinal
 sondell_2018_dementia_motivation,longitudinal,rule:meta:longitudinal
+song_2018_nk_health_literacy,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 song_2023_rses,rses,supplied
 song_2025_lwb,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 song_2025_pwb,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
@@ -4368,6 +4376,7 @@ yamada_2021_covidistress_bffext,big_five,rule:cname:big.?five|five.?factor|\bipi
 yamada_2021_covidistress_bffneu,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
 yamada_2021_covidistress_bffope,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
 yamada_2021_covidistress_pss10,pss10,name
+yan_2022_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 yandun2026_attention,longitudinal,rule:meta:longitudinal
 yandun2026_language,longitudinal,rule:meta:longitudinal
 yandun2026_logical_thinking,longitudinal,rule:meta:longitudinal

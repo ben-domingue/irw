@@ -81,6 +81,7 @@ allen_2025_delaydiscount,"Monetary Choice Questionnaire (MCQ; Kirby, Petry & Bic
 alqerem_2024_diabetic_health_literacy,Jordanian Diabetic Health Literacy Questionnaire (JDHLQ),7.85714285714286,54.5714285714286,2,NA,Arabic,table
 alqerem_2024_mhls,"Mental Health Literacy Scale (MHLS), Jordanian Arabic version",19.0375,106.50625,9.66875,8.35,Arabic,table
 alqerem_2025_gina_control,"GINA asthma symptom control assessment (Global Initiative for Asthma), parent report",5.75,37.25,2.5,5.06642857142857,Arabic,table
+alqerem_2025_vaccine_attitudes,"Attitudes to vaccination among adults with asthma, Al-Qerem (2025) (Zenodo 10.5281/zenodo.16206724)",8.16666666666667,54,12.6,7.71944444444445,English,standard_omission
 alsecypiamh_wu_2022_nei,Gallup's negative experience index,3.2,18.2,2.5,NA,unknown,unestablished
 ALSECYPIAMH_WU_2022_PHQ,Patient Health Questionnaire-2 (PHQ-2),6,39.5,15.25,-3.4,Chinese,table
 alsecypiamh_wu_2022_pil,Purpose in Life,4,21.75,9.5,NA,unknown,unestablished
@@ -188,9 +189,18 @@ baseler_2022_sensory,"Self-rated cognitive and sensory problems during the COVID
 bate_2019_srq,Super Recognizer Questionnaire (SRQ),12.1,67.8,7.4,7.37833333333334,English,standard_omission
 baumgaertner_2018_vaccine_trust,"Vaccination likelihood under low-risk and high-risk scenarios (study-specific items; Baumgaertner, Carlisle & Justwan, 2018)",7,55.8333333333333,13,15.7971428571429,English,standard_omission
 bauwens_2022_autonomy,Autonomy (Dutch),1,2,15.2857142857143,-3.4,Dutch,table
+bauwens_2022_dli_adaptation,"Digital Leadership Inventory (DLI), Bauwens (2022), item pool as administered in the three validation studies (Zenodo 10.5281/zenodo.7153449)",7.54545454545455,57.4545454545455,11.7142857142857,14.6566666666667,English,standard_omission
+bauwens_2022_dli_adaptive_agility,"Digital Leadership Inventory (DLI), Bauwens (2022), item pool as administered in the three validation studies (Zenodo 10.5281/zenodo.7153449)",7.2,48.4,11.7142857142857,8.98979797979798,English,standard_omission
+bauwens_2022_dli_digital_skills,"Digital Leadership Inventory (DLI), Bauwens (2022), item pool as administered in the three validation studies (Zenodo 10.5281/zenodo.7153449)",9.66666666666667,57.6666666666667,11.7142857142857,8.59125,English,standard_omission
+bauwens_2022_dli_leader_trust,"Digital Leadership Inventory (DLI), Bauwens (2022), item pool as administered in the three validation studies (Zenodo 10.5281/zenodo.7153449)",10.7142857142857,63.5714285714286,11.7142857142857,5.80666666666667,English,standard_omission
+bauwens_2022_dli_networked,"Digital Leadership Inventory (DLI), Bauwens (2022), item pool as administered in the three validation studies (Zenodo 10.5281/zenodo.7153449)",11.1666666666667,80.8333333333333,11.7142857142857,13.4783333333333,English,standard_omission
+bauwens_2022_dli_open,"Digital Leadership Inventory (DLI), Bauwens (2022), item pool as administered in the three validation studies (Zenodo 10.5281/zenodo.7153449)",10,57.8333333333333,11.7142857142857,5.97920634920635,English,standard_omission
+bauwens_2022_dli_participative,"Digital Leadership Inventory (DLI), Bauwens (2022), item pool as administered in the three validation studies (Zenodo 10.5281/zenodo.7153449)",14.8333333333333,88.5,11.7142857142857,8.56497975708502,English,standard_omission
+bauwens_2022_dli_proactive_agility,"Digital Leadership Inventory (DLI), Bauwens (2022), item pool as administered in the three validation studies (Zenodo 10.5281/zenodo.7153449)",9.15384615384615,57.5384615384615,11.7142857142857,7.57,English,standard_omission
 bauwens_2022_empowering_leadership,"Empowering leadership (Pearce & Sims 2002), Dutch",1,2,10,-3.4,Dutch,table
 bauwens_2022_lmx,"Leader-member exchange, LMX-7 (Dutch)",1,2,10,-3.4,Dutch,table
 bauwens_2022_red_tape,Red tape (Dutch),1,2,15.2857142857143,-3.4,Dutch,table
+bauwens_2022_s3_recycling,"Recycling attitude statements, as administered by Bauwens (2022) study 3 (Zenodo 10.5281/zenodo.7153449)",12.25,65.75,11.7142857142857,7.18,English,standard_omission
 bauwens_2022_supervisory_support,Perceived supervisory support (Dutch),1,2,10,-3.4,Dutch,table
 bauwens_2022_technostress_inhibitors,"Technostress inhibitors: technical support, literacy facilitation, involvement facilitation (Dutch)",1,2,10,-3.4,Dutch,table
 bauwens_2022_work_pressure,Work pressure (Dutch),1,2,15.2857142857143,-3.4,Dutch,table
@@ -362,6 +372,7 @@ choi_2026_payment_motives,Patient perceptions of physicians who receive industry
 choi_2026_physician_objectivity,Patient perceptions of physicians who receive industry payments,10.5,74.25,14.4285714285714,11.7855555555556,English,standard_omission
 choy_2022_extraneous_events,Extraneous Events scale,15,94,6.5,11.1619696969697,English,standard_omission
 chuemchit_2024_nonpartner_violence,"Interview survey questionnaire, Section 4 (General Safety): non-intimate partner violence module, adapted from the WHO multi-country study on women's health and domestic violence",1,2,2.5,-3.4,"Khmer, Lao, Myanmar",table
+chyltanas_2026_czytest,CZYTEST: online test of functional reading comprehension for adults (Polish),31.3658536585366,192.048780487805,2,4.48493506493507,Polish,table
 cinar_tanriverdi_2023_gad7,"Yaygın Anksiyete Bozukluğu-7 (YAB-7) [Generalized Anxiety Disorder-7 (GAD-7), Turkish adaptation]",6.42857142857143,37.8571428571429,15.5,6.705,Turkish,table
 cisneros_2023_digital_competence,"Teaching digital competence self-assessment, 22 indicators in four dimensions",5.18181818181818,41.3636363636364,9.6,17.425,Spanish,table
 clemente_2024_attitude_father,"Attitudes toward the children's father after divorce (Clemente et al., 10 items)",9.6,50.1,20.8,3.93772727272727,Spanish,table
@@ -476,6 +487,10 @@ depue_2023_gds15,"Geriatric Depression Scale, 15-item short form (GDS-15; Sheikh
 depue_2023_pwi,"Personal Wellbeing Index - Adult (PWI-A), 5th edition (International Wellbeing Group, 2013), with the optional general life satisfaction item; administered in the Dutch version (Van Beuningen & de Jonge, 2011)",11,58.375,5.45454545454545,NA,Dutch,table
 depue_2023_subjcog,"Subjective cognitive change questions (ad hoc, De Pue et al. 2021, 2023); administered in Dutch",14.2083333333333,98.3333333333333,13.2708333333333,NA,Dutch,table
 derubeis_2017_arsq,"Adult Rejection Sensitivity Questionnaire (ARSQ), German version",17.75,93.425,7.25,7.27791979949875,German,table
+dewara_2026_business_performance,"Green innovation and SME competitive advantage questionnaire, Dewara (2026), Operationalization Table of Variables (Zenodo 10.5281/zenodo.20513791)",6.66666666666667,46.8333333333333,2,12.4608333333333,English,standard_omission
+dewara_2026_business_strategy,"Green innovation and SME competitive advantage questionnaire, Dewara (2026), Operationalization Table of Variables (Zenodo 10.5281/zenodo.20513791)",9.83333333333333,71,2,11.715,English,standard_omission
+dewara_2026_competitive_advantage,"Green innovation and SME competitive advantage questionnaire, Dewara (2026), Operationalization Table of Variables (Zenodo 10.5281/zenodo.20513791)",8.16666666666667,59.6666666666667,2,12.2066666666667,English,standard_omission
+dewara_2026_green_innovation,"Green innovation and SME competitive advantage questionnaire, Dewara (2026), Operationalization Table of Variables (Zenodo 10.5281/zenodo.20513791)",8.83333333333333,72.1666666666667,2,17.42,English,standard_omission
 dewi_2026_digital_infrastructure,"Digital leadership, digital infrastructure, digital literacy and digital transformation questionnaire, Indonesian pulp and paper sector (Dewi, Sofian, Simangunsong & Syahchari 2026)",11,76,2,14.6566666666667,English,standard_omission
 dewi_2026_digital_leadership,"Digital leadership, digital infrastructure, digital literacy and digital transformation questionnaire, Indonesian pulp and paper sector (Dewi, Sofian, Simangunsong & Syahchari 2026)",12.3846153846154,94.8461538461538,2,16.6233333333333,English,standard_omission
 dewi_2026_digital_literacy,"Digital leadership, digital infrastructure, digital literacy and digital transformation questionnaire, Indonesian pulp and paper sector (Dewi, Sofian, Simangunsong & Syahchari 2026)",10.5333333333333,78.6,2,15.64,English,standard_omission
@@ -978,6 +993,11 @@ hao_2025_metacognitive_regulation,"Foreign Language Learning Resilience Scale (F
 hao_2025_social_regulation,"Foreign Language Learning Resilience Scale (FLLRS; Guo & Li, 2022), social resilience subscale",18,111.125,2,10.1334615384615,Chinese,table
 hartmann_2026_ai_env_awareness,Awareness of AI's environmental impact items (author-developed),1,2,7.4,-3.4,English,table
 hartmann_2026_ai_use_intensity,AI use intensity items (author-developed),1,2,13,-3.4,English,table
+hartmann_2026_bev_air_pollution_concern,"Battery electric vehicle health-claims survey, Hartmann (2026), air pollution concern items (Zenodo 10.5281/zenodo.22035301)",15.5,86.25,6.85,8.27642857142857,English,standard_omission
+hartmann_2026_bev_barriers,"Battery electric vehicle health-claims survey, Hartmann (2026), perceived barriers to electric vehicles items (Zenodo 10.5281/zenodo.22035301)",15.5,96.1666666666667,8.2,11.734696969697,English,standard_omission
+hartmann_2026_bev_climate_concern,"Battery electric vehicle health-claims survey, Hartmann (2026), climate change concern items (Zenodo 10.5281/zenodo.22035301)",12,69.75,7.6,7.14857142857143,English,standard_omission
+hartmann_2026_bev_health_orientation,"Battery electric vehicle health-claims survey, Hartmann (2026), health orientation items (Zenodo 10.5281/zenodo.22035301)",15.6666666666667,90.3333333333333,8.4,9.06809523809524,English,standard_omission
+hartmann_2026_bev_intention,"Battery electric vehicle health-claims survey, Hartmann (2026), intention to buy an electric vehicle items (Zenodo 10.5281/zenodo.22035301)",12.3333333333333,58.3333333333333,8.2,4.91076923076923,English,standard_omission
 hartmann_2026_climate_commitment,Climate commitment items (author-developed),1,2,7.4,-3.4,English,table
 hartmann_2026_food_forest_wtp,"Willingness to pay for food forest products (Hartmann 2026, TRANSCLIMA survey)",1,2,7.4,-3.4,English,table
 hartmann_2026_monoculture_health_risk,"Perceived health risk of monoculture farming (Hartmann 2026, TRANSCLIMA survey)",1,2,7.4,-3.4,English,table
@@ -1149,6 +1169,11 @@ jeon_2019_cbi,Korean version of the Copenhagen Burnout Inventory (CBI-K),11.2105
 jeon_2019_cesd10,Korean version of the 10-item short-form Center for Epidemiological Studies Depression (CESD-10) scale,1,2,40.75,-3.4,Korean,table
 jian-wen-low-sepsis-and-trauma-resuscitation-2024,Simulated Resuscitation Checklist (sepsis and trauma assessment scenarios; Low et al. 2024),11.1451612903226,73.758064516129,22.3333333333333,13.9077777777778,English,standard_omission
 jiang_2021_resilience,Individual resilience questionnaire based on earthquake disaster from the perspective of nursing,14.9411764705882,88.5882352941177,4.6,7.36857142857143,Chinese,table
+jiang_2025_content_design,"Metaverse-based English learning questionnaire, Jiang (2025), Appendix A research instrument (Zenodo 10.5281/zenodo.17454399)",9.22222222222222,68,2,12.4257142857143,English,standard_omission
+jiang_2025_intention_to_use,"Metaverse-based English learning questionnaire, Jiang (2025), Appendix A research instrument (Zenodo 10.5281/zenodo.17454399)",11.5555555555556,65.4444444444444,2,8.37,English,standard_omission
+jiang_2025_metaverse_technology,"Metaverse-based English learning questionnaire, Jiang (2025), Appendix A research instrument (Zenodo 10.5281/zenodo.17454399)",11.1666666666667,75.8333333333333,2,11.0843506493507,English,standard_omission
+jiang_2025_pedagogy_design,"Metaverse-based English learning questionnaire, Jiang (2025), Appendix A research instrument (Zenodo 10.5281/zenodo.17454399)",10.2222222222222,64.8888888888889,2,8.89777777777778,English,standard_omission
+jiang_2025_student_preference,"Metaverse-based English learning questionnaire, Jiang (2025), Appendix A research instrument (Zenodo 10.5281/zenodo.17454399)",12,85.6666666666667,2,13.8305128205128,English,standard_omission
 jimenezherrera_2022_moral_sensitivity,"Moral Sensitivity Questionnaire, Spanish version (MSQ-SPV; Spanish adaptation of Lützén's Moral Sensitivity Questionnaire)",18.3333333333333,96.4444444444444,2,8.47444444444444,Spanish,table
 jo_2023_arp,"Affective Risk Perception (3 items, adapted from Brug et al. 2004)",7.66666666666667,48.3333333333333,2,7.19,English,standard_omission
 jo_2023_cfs,"Cabin Fever Syndrome scale (Jo & Baek, 2023)",9.33333333333333,63.6666666666667,2,8.75666666666667,English,standard_omission
@@ -1326,6 +1351,12 @@ li_2024_vr_presence,"Li & Lv (2024) online VR exhibition acceptance questionnair
 li_2024_vr_usefulness,"Li & Lv (2024) online VR exhibition acceptance questionnaire (Table 1), a TAM extension with interactivity, immersion and presence",9,51.25,2,9.24833333333333,English,standard_omission
 li_2024_vr_visit_actual_site,"Li & Lv (2024) online VR exhibition acceptance questionnaire (Table 1), a TAM extension with interactivity, immersion and presence",12,65.3333333333333,2,9.08181818181818,English,standard_omission
 li_2025_corporate_performance,Corporate Performance (PERF) scale,1,2,13.6666666666667,-3.4,Chinese,table
+li_2025_hanfu_cocreation,"Consumer purchase intention evaluation scale for modern Hanfu, Li, Ding, Wu & Ye (2025), PLOS ONE e0337228, Table 9",9.33333333333333,59.6666666666667,5.85714285714286,11.13,English,standard_omission
+li_2025_hanfu_culture,"Consumer purchase intention evaluation scale for modern Hanfu, Li, Ding, Wu & Ye (2025), PLOS ONE e0337228, Table 9",11.6666666666667,61.3333333333333,5.85714285714286,6.93636363636364,English,standard_omission
+li_2025_hanfu_customer_service,"Consumer purchase intention evaluation scale for modern Hanfu, Li, Ding, Wu & Ye (2025), PLOS ONE e0337228, Table 9",9,62.6666666666667,5.85714285714286,9.655,English,standard_omission
+li_2025_hanfu_page_design,"Consumer purchase intention evaluation scale for modern Hanfu, Li, Ding, Wu & Ye (2025), PLOS ONE e0337228, Table 9",10.5,55,5.85714285714286,5.90833333333333,English,standard_omission
+li_2025_hanfu_product_quality,"Consumer purchase intention evaluation scale for modern Hanfu, Li, Ding, Wu & Ye (2025), PLOS ONE e0337228, Table 9",10,55,5.85714285714286,6.27555555555556,English,standard_omission
+li_2025_hanfu_social_media,"Consumer purchase intention evaluation scale for modern Hanfu, Li, Ding, Wu & Ye (2025), PLOS ONE e0337228, Table 9",15,88.6666666666667,5.85714285714286,10.7133333333333,English,standard_omission
 li_2025_socmedia_enjoyment,"Perceived enjoyment scale (Al-Adwan et al., 2023)",9.75,61.75,3.2,10.4875,Chinese,table
 li_2025_socmedia_ewom,"Electronic word-of-mouth scale (Xu et al., 2024)",16.3333333333333,119.5,3.2,13.6206140350877,Chinese,table
 li_2025_socmedia_infoquality,"Information quality scale (Idkhan & Idris, 2023)",11.6666666666667,77,3.2,13.9876923076923,Chinese,table
@@ -2113,6 +2144,13 @@ saragih_2026_corporate_reputation,Corporate reputation questionnaire for electri
 saragih_2026_csr,Corporate reputation questionnaire for electric vehicle brand XYZ (Saragih 2026),18.5,110.5,2,12.08,id,table
 saragih_2026_tech_innovation,Corporate reputation questionnaire for electric vehicle brand XYZ (Saragih 2026),18,114.75,2,14.823487394958,id,table
 sariyska_2019_food_frequency,"Food-frequency questions (study-authored), Sariyska, Markett, Lachmann & Montag 2019",1.5,8.1,8.85714285714286,2.89,English,standard_omission
+sarker_2025_imp_health_safety,"Grit and wellness-hotel survey (part 2), Ohio University, Sarker (2025) (Zenodo 10.5281/zenodo.17764567)",2.25,20.25,18.6,15.8683333333333,English,standard_omission
+sarker_2025_imp_room_wellness,"Grit and wellness-hotel survey (part 2), Ohio University, Sarker (2025) (Zenodo 10.5281/zenodo.17764567)",2.71428571428571,27,18.6,12.8311111111111,English,standard_omission
+sarker_2025_imp_wellness_facilities,"Grit and wellness-hotel survey (part 2), Ohio University, Sarker (2025) (Zenodo 10.5281/zenodo.17764567)",2.57142857142857,20,18.6,12.52,English,standard_omission
+sarker_2025_protection_motivation,"Grit and wellness-hotel survey (part 2), Ohio University, Sarker (2025) (Zenodo 10.5281/zenodo.17764567)",10.5,64,16.2,9.24833333333333,English,standard_omission
+sarker_2025_wellness_stay_intention,"Grit and wellness-hotel survey (part 2), Ohio University, Sarker (2025) (Zenodo 10.5281/zenodo.17764567)",15.25,82.75,13,7.14641025641026,English,standard_omission
+sarker_2025_willingness_to_pay,"Grit and wellness-hotel survey (part 2), Ohio University, Sarker (2025) (Zenodo 10.5281/zenodo.17764567)",15.3333333333333,78,13,6.78,English,standard_omission
+sarker_2025_word_of_mouth,"Grit and wellness-hotel survey (part 2), Ohio University, Sarker (2025) (Zenodo 10.5281/zenodo.17764567)",18.6666666666667,101.666666666667,13,9.83052631578948,English,standard_omission
 sas_deters_2022,Schizotypal Ambivalence Scale (SAS),13.6842105263158,73.0526315789474,4.5,NA,unknown,unestablished
 SBD_Smith_2020,Managing Bipolar Disorder Scale (Original Battery); published as the Bipolar Self-Efficacy Scale (BPSES),8.90909090909091,59.7272727272727,11.9090909090909,11.2233333333333,English,standard_omission
 schafer_2016_music_effects,"Music-listening diary: effects of music listening (Schäfer, 2016)",14.3333333333333,95.6666666666667,3.5,NA,German,table
@@ -2754,6 +2792,8 @@ weatherspoon_2015_pediatricians_freq,"Physician Survey - Question 12, frequency 
 weber2026_name_knowledge,"Name-based instructor-student interaction questionnaire (pilot), Perceived Effects section",9.74576271186441,57.9661016949153,16.6,8.18,German,table
 weeldenburg_2022_targetmtpq,Mastery Teaching Perception Questionnaire (MTP-Q),1,2,7.4,-3.4,Dutch,table
 weida_2020_cesd10,"Center for Epidemiologic Studies Depression Scale, 10-item version (CES-D-10)",5.7,28.3,41,1.31333333333334,English,standard_omission
+weil_2023_covid_risk,"Scientific literacy and COVID-19 risk survey, Weil, McHugh & Castellani (2023) (Zenodo 10.5281/zenodo.7806601)",12.2,71.8,2,6.78,English,standard_omission
+weil_2023_vaccine_hesitancy,"Scientific literacy and COVID-19 risk survey, Weil, McHugh & Castellani (2023) (Zenodo 10.5281/zenodo.7806601)",8.8,54.9333333333333,2,9.74,English,standard_omission
 wen_2022_pyd,"Positive Youth Development (PYD) Scale, Chinese 5-C version (Wen et al., 2022)",1,2,2,-3.4,Chinese,table
 wesselmann_2018_distress,"Mental Health Inventory (MHI), five-item psychological distress index",5.8,30.8,4.66666666666667,3.67,English,standard_omission
 wesselmann_2018_drri,"Deployment Risk and Resilience Inventory-2 (DRRI-2), Section G: Deployment Concerns (Perceived Threat scale)",13.9166666666667,78.25,17.6,7.67166666666667,English,standard_omission
@@ -2860,6 +2900,14 @@ zeng_2025_megaproject_seap,Stakeholder Environmental Activities Participation du
 zeng_2026_gai_exploitation,"Exploitation Behavior (EB2) scale, GAI-assisted learning questionnaire (Zeng, Kang & Piaw 2026)",10.2,60.6,5.85714285714286,NA,Chinese,table
 zeng_2026_gai_inst_support,"Institutional Support (IS) scale, GAI-assisted learning questionnaire (Zeng, Kang & Piaw 2026)",12.8,82,5.85714285714286,NA,Chinese,table
 zeng_2026_gai_ttf,"Task-Technology Fit (TTF) scale, GAI-assisted learning questionnaire (Zeng, Kang & Piaw 2026)",11,64.6,5.85714285714286,NA,Chinese,table
+zhang_2019_ai_challenge_importance,"Artificial Intelligence: American Attitudes and Trends survey (YouGov, June 2018), Zhang & Dafoe (2019), Appendix B topline questionnaire",63.9230769230769,402.153846153846,17.25,14.338,English,standard_omission
+zhang_2019_ai_challenge_us,"Artificial Intelligence: American Attitudes and Trends survey (YouGov, June 2018), Zhang & Dafoe (2019), Appendix B topline questionnaire",63.9230769230769,402.153846153846,30.4285714285714,14.338,English,standard_omission
+zhang_2019_ai_challenge_world,"Artificial Intelligence: American Attitudes and Trends survey (YouGov, June 2018), Zhang & Dafoe (2019), Appendix B topline questionnaire",63.9230769230769,402.153846153846,30.4285714285714,14.338,English,standard_omission
+zhang_2019_ai_conf_develop,"Artificial Intelligence: American Attitudes and Trends survey (YouGov, June 2018), Zhang & Dafoe (2019), Appendix B topline questionnaire",3.13333333333333,23.9333333333333,22.25,16.25,English,standard_omission
+zhang_2019_ai_conf_manage,"Artificial Intelligence: American Attitudes and Trends survey (YouGov, June 2018), Zhang & Dafoe (2019), Appendix B topline questionnaire",3.69230769230769,29,22.25,13.1133333333333,English,standard_omission
+zhang_2019_ai_risk_impact,"Artificial Intelligence: American Attitudes and Trends survey (YouGov, June 2018), Zhang & Dafoe (2019), Appendix B topline questionnaire",22.8666666666667,164.6,7.6,16.17,English,standard_omission
+zhang_2019_ai_risk_likelihood,"Artificial Intelligence: American Attitudes and Trends survey (YouGov, June 2018), Zhang & Dafoe (2019), Appendix B topline questionnaire",22.8666666666667,164.6,30.4285714285714,16.17,English,standard_omission
+zhang_2019_ai_us_china_coop,"Artificial Intelligence: American Attitudes and Trends survey (YouGov, June 2018), Zhang & Dafoe (2019), Appendix B topline questionnaire",10.4,71.8,30.4285714285714,7.57,English,standard_omission
 zhang_2020_trait_creativity_mood,"12-item experience-sampling (ESM) questionnaire: state creativity and mood states (Zhang et al. 2020, PLOS ONE)",2.83333333333333,17.4166666666667,2.13861386138614,NA,Chinese,table
 zhang_2024_attractiveness,Streamer attractiveness,9.5,56.25,7.4,NA,Chinese,table
 zhang_2024_expertise,"Expertise (3-item streamer expertise scale; Zhang & Liu 2024, adapted from prior research)",1,2,7.4,-3.4,Chinese,table

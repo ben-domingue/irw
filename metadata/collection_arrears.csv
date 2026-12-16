@@ -23,6 +23,8 @@ cesd,RD_PPCSEDSOF_Afable_2023,curated-only,2026-09-28,2026-12-16
 cesd,syafrijon_2026_sdc,curated-only,2026-10-29,2026-12-16
 cesd,talukder_2024_dmss_quality_value,curated-only,2026-11-03,2026-12-16
 cesd,yamada_2021_covidistress_coping,curated-only,2026-11-10,2026-12-16
+dass21,dacorte_2025_dass_anxiety,curated-only,2026-12-16,2026-12-16
+dass21,dacorte_2025_dass_stress,curated-only,2026-12-16,2026-12-16
 depression,IJLS_Eersel_2024_Depression,tagged-subset-only,2026-09-28,2026-12-16
 erq,yang_2026_erq,curated-only,2026-09-28,2026-12-16
 fcv19s,fcv19s_hossain_2022_anxiety,curated-only,2026-09-28,2026-12-16
@@ -30,6 +32,7 @@ fcv19s,fcv19s_hossain_2022_depression,curated-only,2026-09-28,2026-12-16
 gad7,muller_2024_gad7,curated-only,2026-12-10,2026-12-16
 gad7,saleem_2021_gad7,curated-only,2026-12-01,2026-12-16
 gad7,villarreal_2026_gad7,curated-only,2026-12-14,2026-12-16
+gad7,yan_2022_anxiety,curated-only,2026-12-16,2026-12-16
 gse,heekerens_2025_gse,curated-only,2026-10-29,2026-12-16
 math,amatus_cipora_2024_amas,tagged-subset-only,2026-09-28,2026-12-16
 math,amatus_cipora_2024_fsmas_se,tagged-subset-only,2026-09-28,2026-12-16
@@ -101,14 +104,19 @@ promis,promis1wave1_social,tagged-subset-only,2026-09-28,2026-12-16
 promis,PROMISPME_Forrest_2021_Physical_Proxy,tagged-subset-only,2026-09-28,2026-12-16
 pss10,anon_2026_pss,curated-only,2026-11-29,2026-12-16
 pss10,bekova_2026_pss10,curated-only,2026-11-26,2026-12-16
+pss10,yan_2022_perceived_stress,curated-only,2026-12-16,2026-12-16
 rses,akhrani_2026_etu_rses,curated-only,2026-11-26,2026-12-16
 rses,altinsoy_2024_ol_satisfaction,curated-only,2026-10-29,2026-12-16
 rses,brudek_2026_rses,curated-only,2026-11-26,2026-12-16
 rses,chatzopoulou_2026_mv_self_efficacy,curated-only,2026-12-15,2026-12-16
+rses,dacorte_2025_resilience,curated-only,2026-12-16,2026-12-16
 rses,duplaga_2026_dcqfn,curated-only,2026-10-29,2026-12-16
 rses,ehealth_rioux_2025_rses,curated-only,2026-09-28,2026-12-16
+rses,lv_2021_forgiveness_hfs,curated-only,2026-12-16,2026-12-16
+rses,lv_2021_gratitude_gq6,curated-only,2026-12-16,2026-12-16
 rses,saade_2026_rses,curated-only,2026-11-26,2026-12-16
 swls,ashida_2021_kinki_swls,curated-only,2026-12-10,2026-12-16
+swls,dacorte_2025_swls,curated-only,2026-12-16,2026-12-16
 wellbeing,szabo_2025_wellbeing,tagged-subset-only,2026-09-28,2026-12-16
 wellbeing,wellbeing_kocar_2025_ls,tagged-subset-only,2026-10-29,2026-12-16
 wellbeing,wellbeing_kocar_2025_wb,tagged-subset-only,2026-10-29,2026-12-16
