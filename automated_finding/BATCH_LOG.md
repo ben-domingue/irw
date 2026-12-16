@@ -7,6 +7,24 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-16h — the repos monthly's two good rows built: 5 tables, 3 with item text
+
+Ben, in-session: "sure" (merge #3934 and build the two good rows of `leads/repos_leads_2026-12-16_monthly.csv`).
+
+- **huisa_2026_rosenberg, huisa_2026_physical_activity** (Zenodo 25203841, CC BY 4.0; `data/huisa_2026_arequipa.py`).
+  424 secondary students at two public schools in Arequipa, paper questionnaires, October 2026. Rosenberg 1-4 as answered
+  (the deposit's reversed copies and totals not shipped; reversal and totals re-derived exactly on every row); the
+  physical-activity items are the deposit's key-converted item scores. 8,904 responses. Item text: not shipped, the CSV and
+  LEEME.md carry codes only; wording is in Sanchez-Villena et al. 2021 (Rosenberg, Peru) and Gomez-Campos et al. 2012.
+- **tabassum_2026_mspss, _phq9, _gad7** (Zenodo 25130265, CC BY 4.0; `data/tabassum_2026_jobsearch.py`). 204 consenting
+  final-year students and recent graduates in Bangladesh, Google Forms, Sep-Nov 2026. 5,712 responses. The 63 who failed
+  the form's attention check are kept and flagged by `cov_attention_check_pass`. Job-search single items (B8, C1-C14) not
+  shipped. Item text: shipped for all three, English stems from the headers (form question numbers are the item codes);
+  MSPSS and PHQ/GAD register `ship`; MSPSS option_text blank (the export stores numbers only).
+- Gates: irw-validate upload profile passes on all 5; validate_items.R, audit_batch.R and irw-validate pass on the 3
+  item-text tables. No issues-page entries. Records: dictionary_auto, codebook/script_at_ingest, tags_auto, provenance,
+  mapping_verification. Upload folders staged (not uploaded): `~/irw-wt/upload-1216h` and `~/irw-wt/upload-1216h-items`.
+
 ## 2026-12-16g — Repos monthly discovery+triage (mode 3, scheduled, full sweep)
 
 Scheduled monthly run (trigger `trig_01NT4fqYRrf7nRemLN3fAZm4`, fired manually at 13:09 UTC to test the
