@@ -2,8 +2,8 @@
 
 ## Repos monthly good rows 2026-12-16h — 5 tables + 3 item text tables staged
 
-- [ ] Upload: 5 response tables from `~/irw-wt/upload-1216h` to the newest shard, then 3 item text tables from
-  `~/irw-wt/upload-1216h-items` to irw_text; then stamp the 3 provenance rows.
+- [x] Uploaded 2026-12-16 by Claude (Ben: "yes"): 5 tables to item_response_warehouse_12 (5/5 row-count verified),
+  3 item text tables to irw_text_4 (3/3); provenance stamped. Drafts await Ben's publish.
 
 ## Dryad with the API key — check and pilot done 2026-12-16 (BATCH_LOG 2026-12-16f)
 
