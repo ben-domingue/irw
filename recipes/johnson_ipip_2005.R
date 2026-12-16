@@ -13,7 +13,7 @@
 #          codebook, reverse-scored items were already recoded by the survey
 #          software when collected; IRW keeps them as delivered.
 
-source("irw_recipe_helpers.R")
+source("irw_recipe_helpers.R", local = TRUE)
 
 raw <- recipe_input("raw/sxeq5/ipip20993.sav",
                     sha256 = "8c5a35045175bd28fd1738caaa351faa8ffb8c82d7e28cde2a86351d6b6b72f5",

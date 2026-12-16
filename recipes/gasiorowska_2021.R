@@ -22,7 +22,7 @@
 #          Table names keep IRW's existing spelling (study2BRC, study2MAAS
 #          have no underscore).
 
-source("irw_recipe_helpers.R")
+source("irw_recipe_helpers.R", local = TRUE)
 
 raw <- recipe_input("raw/gasiorowska/Study 2.sav",
                     sha256 = "47fbabf3150e8e15776b969a2319e66ff2d55f08b7920f8b12b2f59a51a9f179",

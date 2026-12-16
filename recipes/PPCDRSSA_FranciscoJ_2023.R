@@ -10,7 +10,7 @@
 # Run:     Rscript PPCDRSSA_FranciscoJ_2023.R   (from this folder)
 # Output:  four IRW-format CSVs in the current folder.
 
-source("irw_recipe_helpers.R")
+source("irw_recipe_helpers.R", local = TRUE)
 
 raw <- recipe_input("raw/f7rp3/Data availability.sav",
                     sha256 = "8527ed309e67eb5fd057e4b55ca716cef05518d37ea49a5f4afa128c6fcb0580",

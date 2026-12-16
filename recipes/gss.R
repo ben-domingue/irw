@@ -37,7 +37,7 @@
 #   gss_trust      trust, fair, helpful: 1 and 2 the two stated options,
 #                  3 "depends" (volunteered), kept as coded
 
-source("irw_recipe_helpers.R")
+source("irw_recipe_helpers.R", local = TRUE)
 
 zip <- recipe_input("raw/gss/GSS_stata.zip",
                     sha256 = "d4fd4e5057d53d6023e55d5114685430321c3ab00ef2bc11099c2358efc65dfe",
