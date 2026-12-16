@@ -1582,6 +1582,7 @@ kuyu_2026_compulsive_buying,core,data/kuyu_2026_compulsive_buying.py,2026-11-25
 kuyu_2026_perfectionism,core,data/kuyu_2026_compulsive_buying.py,2026-11-25
 kuyu_2026_saas,core,data/kuyu_2026_compulsive_buying.py,2026-11-25
 kuyu_2026_scs,core,data/kuyu_2026_compulsive_buying.py,2026-11-25
+lacasse_2025_mask_dce,conj,data/conjoint/lacasse_2025.R,2026-12-16
 lainidi_2026_burnout,core,data/lainidi_2026_voice_silence_tpb.py,2026-11-28
 lainidi_2026_silence_attitude,core,data/lainidi_2026_voice_silence_tpb.py,2026-11-28
 lainidi_2026_silence_control,core,data/lainidi_2026_voice_silence_tpb.py,2026-11-28
