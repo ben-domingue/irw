@@ -29,6 +29,37 @@ owed, see TODO). `paper_explicit`, VERIFIED by `itemtext_verification/verify_chy
 **Uploaded 2026-12-16** by Claude (Ben: "process/upload"): table to the item_response_warehouse_12 draft (243 -> 244),
 item text to the irw_text_4 draft (368 -> 369), both row-count verified; stamped. Ben publishes.
 
+## 2026-12-16 — repos sweep (mode 3): 15 new topics x 9 languages, no tables
+
+Ben, in-session: "run a search". Reserved-source guard: `selftest` ok, all 392 triaged URLs/DOIs `check-stdin` clear.
+Worktree `~/irw-wt/sweep-1216`, branch `ben-domingue/repos-sweep-2026-12-16`; `--backlog` not passed.
+
+**Terms** (133; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean; the Chinese and Arabic for
+"e-learning satisfaction" were already logged and dropped): chatbot acceptance, corruption perception, energy saving
+behavior, muscle dysmorphia, music performance anxiety, smart home adoption, social media fatigue, water conservation,
+e-learning satisfaction, nurse job satisfaction, loot boxes, pet attachment, sports fan identification, pedestrian
+behavior, farmer technology adoption.
+
+**617 candidates; 204 triaged** with `--retriage` (the rest already in the seen ledger): 114 no_usable_file, 40
+download_failed (16 Dataverse, 15 Mendeley, 5 figshare/S3, 4 Dryad), 33 human_assistance, 8 below_min_n, 3
+not_item_response, 2 good, 2 pii_suspected, 1 file_too_large, 1 license_restricted. Step 2b: 19 recoverable_format, 10
+worth_retrying, 4 human_review (archived to `human_review/human_review_figshare_2026-12-16.csv`); 33 refined flags
+written to the seen ledger. No conjoints.
+
+**Leads:** `leads/repos_leads_2026-12-16.csv`, 74 rows: 57 unworked, 15 blocked_access (Mendeley), 2 rejected_content.
+
+**The 2 good rows** are one dataset deposited twice (Dataverse 7TSUUI and its replication twin NKVV3O, CC0; de
+Andres-Sanchez & Gene-Albesa 2024, JOCEC, chatbot acceptance in insurance): 177 respondents (58 insurance
+professionals), 13 UTAUT items on 0-10 (scale confirmed in the authors' 2023 Anales paper: "escala de 11 niveles (de 0
+a 10)"). Rejected: 40 repeated answer rows, 18 of them all-zero and the rest 19 distinct non-uniform 13-item patterns
+appearing 2-3 times each; 3 of those patterns are shared between a professional and a policyholder. The first file's
+extra sheets are a random permutation of the same 177 rows (`Case index` 0-176) and the uniform draws behind it, so
+the repeats are in the deposited data itself. Item text: not reached.
+
+**Also this session:** the repos monthly gained an old-term rotation (#3927, merged): each full run also searches the
+200 least-recently-searched hand-sweep terms. Ben triggered a manual run of `trig_01NT4fqYRrf7nRemLN3fAZm4` at
+13:09 UTC to test it.
+
 ## 2026-12-14d — repos sweep (mode 3): 15 new topics x 9 languages, 28 tables, 70,617 responses from 4 deposits; 2 item text tables
 
 Ben, in-session: "please fire an automated search", then "build the good ones when triage finishes ... just keep going".

@@ -8,6 +8,14 @@ Full write-up in `BATCH_LOG.md` (2026-12-16).
 - [ ] **One `itemtext_issues.qmd` entry owed once live** (datapages/irw): `chyltanas_2026_czytest`, IRW-written English.
   The text is the `public_note` in `itemtext_provenance.csv`.
 
+## Repos sweep 2026-12-16 (mode 3, 15 new topics x 9 languages) — no tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-16); leads in `leads/repos_leads_2026-12-16.csv`. Worktree `~/irw-wt/sweep-1216`.
+- [ ] The one `good` deposit (chatbot acceptance, Dataverse 7TSUUI / NKVV3O) was rejected on repeated answer rows; Ben may
+  overrule.
+- [ ] 57 unworked rows: 19 recoverable_format, 10 worth_retrying, 2 pii_suspected, 1 oversized (490 MB .dta, corruption
+  perception), 25 non-Mendeley download failures. 15 Mendeley rows are blocked_access (see the Mendeley item below).
+
 ## Repos sweep 2026-12-14d (mode 3, 15 new topics x 9 languages) — 28 tables + 2 item text tables on the shard 12 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-12-14d); leads in `leads/repos_leads_2026-12-14d.csv`. Worktree `~/irw-wt/sweep-1214d`.
@@ -5144,7 +5152,9 @@ do not treat the CSV's `proposed_name` column as a work list.
   fold a "review the pool" step into the routine prompt, rotate the weekly
   term list, or drop the weekly cadence and run monthly full sweeps only.
   This is a ben-domingue call, not a code fix. — **decided 2026-08-25 (ben-domingue): keep the routines as discovery+triage and work the pools locally.** The processing step stays with a person, because that is what produced ~26 scripts/day. Done as part of the decision: a daily nudge routine `IRW daily search nudge` (`trig_014YcLgR2Sa2D8P2yAkvQFTx`, cron `0 15 * * *` = 8am PT, read-only) now reads `TODO.md` and the two leads CSVs each morning and names one concrete thing to work; and the two runaway PR-watcher one-offs on #1676 / #1681 (`trig_01UfLcQ11WAtgNEgyR6Yp5WF`, `trig_0184pheJDQbsY8tBE1uPkY7S`) were disabled — they had been re-arming hourly since 2026-08-24 against PRs an agent is told never to merge.
-- [ ] **Thin the standing weekly discovery routines** — follow-on from the decision
+- [x] **Moot 2026-12-16:** no weekly discovery routine is active any more (Ben's routines page: only the
+  repos, PLOS and PMC monthlies, plus the News drafter). Original item kept below.
+  **Thin the standing weekly discovery routines** — follow-on from the decision
   above. The weekly repos/PLOS/PMC routines re-search the same 15 `HIGH_YIELD_TERMS`
   behind a seen-DOI ledger, so they are mined out by construction; and the monthly
   sweeps want a higher `--limit` (or explicit `--per-term-cap 3-5`) now that
