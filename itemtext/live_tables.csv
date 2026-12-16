@@ -1,6 +1,7 @@
 # item-text tables in the Redivis shards as of 2026-12-16
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
+# draft not listable by this token (needs data.edit) for irw_text_4; its draft rows carried forward from the snapshot taken 2026-12-16
 table,shard,status
 16_personalityfactors,irw_text,published
 360emergencymed_azami_2024,irw_text,published
@@ -135,6 +136,7 @@ allen_2025_delaydiscount,irw_text,published
 alqerem_2024_diabetic_health_literacy,irw_text_2,published
 alqerem_2024_mhls,irw_text_3,published
 alqerem_2025_gina_control,irw_text_3,published
+alqerem_2025_vaccine_attitudes,irw_text_4,published
 alsecypiamh_wu_2022_nei,irw_text,published
 alsecypiamh_wu_2022_pil,irw_text,published
 alsuhibani_2022_consp_s1,irw_text,published
@@ -236,9 +238,18 @@ baseler_2022_sensory,irw_text_4,published
 bate_2019_srq,irw_text_3,published
 baumgaertner_2018_vaccine_trust,irw_text_3,published
 bauwens_2022_autonomy,irw_text_3,published
+bauwens_2022_dli_adaptation,irw_text_4,published
+bauwens_2022_dli_adaptive_agility,irw_text_4,published
+bauwens_2022_dli_digital_skills,irw_text_4,published
+bauwens_2022_dli_leader_trust,irw_text_4,published
+bauwens_2022_dli_networked,irw_text_4,published
+bauwens_2022_dli_open,irw_text_4,published
+bauwens_2022_dli_participative,irw_text_4,published
+bauwens_2022_dli_proactive_agility,irw_text_4,published
 bauwens_2022_empowering_leadership,irw_text_3,published
 bauwens_2022_lmx,irw_text_3,published
 bauwens_2022_red_tape,irw_text_3,published
+bauwens_2022_s3_recycling,irw_text_4,published
 bauwens_2022_supervisory_support,irw_text_3,published
 bauwens_2022_technostress_inhibitors,irw_text_3,published
 bauwens_2022_work_pressure,irw_text_3,published
@@ -408,6 +419,7 @@ choi_2026_payment_motives,irw_text_4,published
 choi_2026_physician_objectivity,irw_text_4,published
 choy_2022_extraneous_events,irw_text,published
 chuemchit_2024_nonpartner_violence,irw_text,published
+chyltanas_2026_czytest,irw_text_4,published
 cinar_tanriverdi_2023_gad7,irw_text,published
 cisneros_2023_digital_competence,irw_text_3,published
 clemente_2024_attitude_father,irw_text_3,published
@@ -514,6 +526,10 @@ depue_2023_gds15,irw_text_3,published
 depue_2023_pwi,irw_text_3,published
 depue_2023_subjcog,irw_text_3,published
 derubeis_2017_arsq,irw_text,published
+dewara_2026_business_performance,irw_text_4,published
+dewara_2026_business_strategy,irw_text_4,published
+dewara_2026_competitive_advantage,irw_text_4,published
+dewara_2026_green_innovation,irw_text_4,published
 dewi_2026_digital_infrastructure,irw_text_4,published
 dewi_2026_digital_leadership,irw_text_4,published
 dewi_2026_digital_literacy,irw_text_4,published
@@ -1006,6 +1022,11 @@ hao_2025_metacognitive_regulation,irw_text_3,published
 hao_2025_social_regulation,irw_text_3,published
 hartmann_2026_ai_env_awareness,irw_text_3,published
 hartmann_2026_ai_use_intensity,irw_text_3,published
+hartmann_2026_bev_air_pollution_concern,irw_text_4,published
+hartmann_2026_bev_barriers,irw_text_4,published
+hartmann_2026_bev_climate_concern,irw_text_4,published
+hartmann_2026_bev_health_orientation,irw_text_4,published
+hartmann_2026_bev_intention,irw_text_4,published
 hartmann_2026_climate_commitment,irw_text_3,published
 hartmann_2026_food_forest_wtp,irw_text_4,published
 hartmann_2026_monoculture_health_risk,irw_text_4,published
@@ -1175,6 +1196,11 @@ jeon_2019_cbi,irw_text_2,published
 jeon_2019_cesd10,irw_text_2,published
 jian-wen-low-sepsis-and-trauma-resuscitation-2024,irw_text,published
 jiang_2021_resilience,irw_text_2,published
+jiang_2025_content_design,irw_text_4,published
+jiang_2025_intention_to_use,irw_text_4,published
+jiang_2025_metaverse_technology,irw_text_4,published
+jiang_2025_pedagogy_design,irw_text_4,published
+jiang_2025_student_preference,irw_text_4,published
 jimenezherrera_2022_moral_sensitivity,irw_text_2,published
 jo_2023_arp,irw_text_2,published
 jo_2023_cfs,irw_text_2,published
@@ -1350,6 +1376,12 @@ li_2024_vr_presence,irw_text_4,published
 li_2024_vr_usefulness,irw_text_4,published
 li_2024_vr_visit_actual_site,irw_text_4,published
 li_2025_corporate_performance,irw_text_2,published
+li_2025_hanfu_cocreation,irw_text_4,published
+li_2025_hanfu_culture,irw_text_4,published
+li_2025_hanfu_customer_service,irw_text_4,published
+li_2025_hanfu_page_design,irw_text_4,published
+li_2025_hanfu_product_quality,irw_text_4,published
+li_2025_hanfu_social_media,irw_text_4,published
 li_2025_socmedia_enjoyment,irw_text,published
 li_2025_socmedia_ewom,irw_text_2,published
 li_2025_socmedia_infoquality,irw_text_2,published
@@ -2123,6 +2155,13 @@ saragih_2026_corporate_reputation,irw_text_4,published
 saragih_2026_csr,irw_text_4,published
 saragih_2026_tech_innovation,irw_text_4,published
 sariyska_2019_food_frequency,irw_text_3,published
+sarker_2025_imp_health_safety,irw_text_4,published
+sarker_2025_imp_room_wellness,irw_text_4,published
+sarker_2025_imp_wellness_facilities,irw_text_4,published
+sarker_2025_protection_motivation,irw_text_4,published
+sarker_2025_wellness_stay_intention,irw_text_4,published
+sarker_2025_willingness_to_pay,irw_text_4,published
+sarker_2025_word_of_mouth,irw_text_4,published
 sas_deters_2022,irw_text,published
 schafer_2016_music_effects,irw_text_2,published
 schafer_2016_music_goals,irw_text_2,published
@@ -2758,6 +2797,8 @@ weatherspoon_2015_pediatricians_freq,irw_text_2,published
 weber2026_name_knowledge,irw_text,published
 weeldenburg_2022_targetmtpq,irw_text_2,published
 weida_2020_cesd10,irw_text_3,published
+weil_2023_covid_risk,irw_text_4,published
+weil_2023_vaccine_hesitancy,irw_text_4,published
 wen_2022_pyd,irw_text_2,published
 wesselmann_2018_distress,irw_text_2,published
 wesselmann_2018_drri,irw_text_2,published
@@ -2863,6 +2904,14 @@ zeng_2025_megaproject_seap,irw_text_2,published
 zeng_2026_gai_exploitation,irw_text_2,published
 zeng_2026_gai_inst_support,irw_text_2,published
 zeng_2026_gai_ttf,irw_text_2,published
+zhang_2019_ai_challenge_importance,irw_text_4,published
+zhang_2019_ai_challenge_us,irw_text_4,published
+zhang_2019_ai_challenge_world,irw_text_4,published
+zhang_2019_ai_conf_develop,irw_text_4,published
+zhang_2019_ai_conf_manage,irw_text_4,published
+zhang_2019_ai_risk_impact,irw_text_4,published
+zhang_2019_ai_risk_likelihood,irw_text_4,published
+zhang_2019_ai_us_china_coop,irw_text_4,published
 zhang_2020_trait_creativity_mood,irw_text_2,published
 zhang_2024_attractiveness,irw_text_2,published
 zhang_2024_expertise,irw_text,published
