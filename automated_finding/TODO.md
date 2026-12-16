@@ -1,5 +1,13 @@
 # IRW Automated Finding — TODO
 
+## Repos leads 2026-12-16b (the 2026-12-14 sweep's 126 unworked leads) — 150 tables staged, NOT uploaded
+
+Full write-up in `BATCH_LOG.md` (2026-12-16b). Worktree `~/irw-wt/leads-1216`, branch `ben-domingue/repos-leads-2026-12-16`.
+- [ ] Upload the 150 tables in `~/irw-wt/leads-1216/automated_finding/irw_output/` when Ben says so; stamp after.
+- [ ] Coin-flip exclusions Ben may overrule: L92 (170 x 38, within-block r 0.31), L94 (104 client-therapist dyads).
+- [ ] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934, ~1,212 respondents) waits on a licence ask.
+- [ ] Item text cheap later for most of the 24 deposits (statements are in the export headers or the paper).
+
 ## CZYTEST 2026-12-16 (single deposit, OSF dsxg4) — 1 table + 1 item text table on the shard 12 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-12-16).

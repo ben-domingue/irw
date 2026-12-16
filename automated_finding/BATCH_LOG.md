@@ -29405,3 +29405,58 @@ updated in place in both leads files.
 item_response_warehouse_11 draft (575 -> 1000, at the cap). The other 47 (15 deposits) went to the new
 item_response_warehouse_12 draft. Ben seeded shard 12 with tan_2026_rsebis, which red_up replaced in place.
 `itemtext_provenance.csv` stamped `uploaded=2026-12-09` for all 472. Ben publishes.
+
+## 2026-12-16b — the 2026-12-14 sweep's unworked leads: 150 tables, 508,565 responses from 24 deposits
+
+Leads lane (Ben, in-session: "should we work some of the old leads?" -- "yes"). Every unworked row of
+`leads/repos_leads_2026-12-14.csv` (126) was downloaded, profiled and given a status with the 2026-12-08b method
+unchanged: licence on the record (figshare through DataCite), reserved check (no hits), PII rules, pinned
+EXPECTED_DUP_ROWS with every nonzero count examined, within- and between-block correlations, `irw-validate --profile
+upload` and `irw_lint_covariates.py` clean on all 150. **Not uploaded.** Staged in the worktree
+`~/irw-wt/leads-1216/automated_finding/irw_output/` (150 CSVs); branch `ben-domingue/repos-leads-2026-12-16`.
+
+**Outcomes** (all 126 now carry a status): 24 shipped (24 scripts), 89 rejected_content, 12 skipped_pii,
+1 blocked_licence, 0 unworked.
+
+**Shipped, largest:** bauwens_2022 x24 (100,923; three Dutch digital-leadership studies stacked with cov_study, 16
+study-3 scales), elsayed_2026 x3 (71,556; phubbing / being phubbed / digital loneliness), zhang_2019_ai x8 (65,835;
+US attitudes to AI, planned missingness), widodo_2025_ev x7 (28,594), lv_2021 x4 (27,135; life satisfaction,
+gratitude, Heartland forgiveness, dual filial piety), dacorte_2025 x12 (26,960; hybrid work: WFC, SWLS, DASS stress /
+anxiety, resilience, five technostress creators), ben_2026_hotel x6 (21,000), hartmann_2026_bev x5 (18,400), run_2026
+x6 (17,306), sarker_2025 x9 (16,958), weil_2023 x3 (16,099; science knowledge, vaccine hesitancy, COVID-19 risk
+sliders), and 13 smaller deposits. Survey experiment: kriner_2021 x2 (NORC AmeriSpeak, four arms). Binary:
+song_2018_nk_health_literacy (North Korean defectors, O/X items).
+
+**Reversals:** shipped as stored and said so in each header -- lv_2021 GQ / HFS, dacorte_2025 RES _R, bauwens_2022
+study-1 TR / DS / ARE (the deposit's reversed `r` columns). kriner_2021 COR1 runs 1 = strongly agree.
+
+**Duplicate-row rejections (17):** varied rows repeated exactly -- L29 (with its twin deposit L30), L31, L37, L39,
+L43, L51, L53, L59, L62, L66, L73, L77, L78, L79, L83, L88, and L108 (runs at constant offsets 35, 31, 4); L82's
+manager file (55 of 173). Kept with pinned counts: kriner_2021 (447, short 1-7 batteries in a large sample),
+song_2018 (313, binary), zhang_2019 (50), run_2026 (27), cassandra_2026 (18), hartmann_2026 (16), saputra_2026 (13,
+one varied pair), amelia_2026 (4 adjacent respondents with the same mostly-5 answers).
+
+**PII skips (12):** respondent names (L25, L40, L42, L254), e-mail addresses (L246, L248, L249, L251), names + Gmail
++ WhatsApp numbers (L255, L256), IP addresses (L54; L253 with latitude / longitude).
+
+**Other rejections:** firm / city / county / country panels and patent data (L18, L20, L21, L41, L44-L47, L49, L52,
+L90, L95-L99, L103, L107, L109, L110, L112, L114, L116, L117, L245), bibliometric / review sheets (L22, L28, L32, L33,
+L247, L250), undefined block codes (L48, L57, L60), weak inter-item correlation (L56, L58, L61, L64, L85, L92 --
+coin flip), composites or totals only (L222, L224), rater / institution designs (L9, L27, L171), an empty item block
+(L35), supplementary tables of a deposit shipped as L91 (L38), N < 100 (L36), small or noisy (L15, L169), unreadable
+or missing files (L70, L81, L111, L121, L188, L223), and non-survey material (L24, L26, L34, L55, L65, L72, L84, L94
+dyads, L113 conjoint, L115, L167, L221, L228 third-party extracts, L244).
+
+**Blocked licence (1):** L104, Zenodo 8296934 (Charité Alarm Fatigue Questionnaire, ~1,212 respondents): no licence,
+DataCite "Restricted Access". Row in `license_blocked_candidates.csv`.
+
+**Partial ships, data left behind:** saputra_2026 (SGR undefined), cassandra_2026 (CQ, PE), farishi_2025 (PR, EV, GI,
+FC), dacorte_2025 (13 undefined blocks), lv_2021 (EMI: NA pattern disagrees with its composite), weil_2023 (15
+scientific-process multiple-choice items, no key in the deposit).
+
+**Name collisions avoided:** hartmann_2026_climate_concern, saputra_2026_supply_chain_resilience and
+bauwens_2022_engagement / _exhaustion already name other deposits' tables; these ship as hartmann_2026_bev_*,
+saputra_2026_aisc_* and bauwens_2022_s3_*.
+
+**Item text:** none built. Staged: 150 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto +
+itemtext_provenance rows; lead statuses and notes updated in place.
