@@ -7,6 +7,28 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-16 — single deposit: CZYTEST (Chyl-Tanas et al. 2026, OSF dsxg4) — 1 table + 1 item text table
+
+Ben, in-session, pointed at https://osf.io/dsxg4/ (data for 10.1007/s10936-026-10335-9, J Psycholinguist Res) and asked
+for it processed, uploaded, and the dictionary and tag rows added. Reserved guard: `selftest` ok; paper DOI, OSF URL and
+data DOI clear. OSF node public, licence CC BY 4.0 (licence object 563c1cf88c5e4a3877f9e96a). Not in data/ before.
+
+**Built:** `chyltanas_2026_czytest` (`data/chyltanas_2026_czytest.py`): 413 Polish adults x 41 scored 0/1
+functional-reading items on 12 texts; 16,836 responses with rt (s) and item_family = text. Item codes are the
+instrument's own (Yoga_0 ... Petition_40, from CZYTEST-items.pdf); per-item P(correct) reproduces the paper's Table S2
+within 0.018. All 413 shipped: the paper's 13 rapid-guesser exclusions need mice-imputed times to rebuild, so they are
+left to users. 97 skips dropped (the paper scores them wrong); one negative time on item blanked. Free-text occupation
+and school fields (employer and school names) not carried.
+
+**Item text: shipped** from CZYTEST-items.pdf: Polish stems with the four MC options numbered inside `item_text`
+(items are select-all, scored on the whole set, so no option maps to resp), the PDF's key in `correct_response`
+(blank for the 10 region-marking items), IRW's English in `item_text_translated` (machine_translation; issues-page entry
+owed, see TODO). `paper_explicit`, VERIFIED by `itemtext_verification/verify_chyltanas_2026_czytest.R`.
+
+**Staged:** dictionary_auto + codebook_at_ingest + tags_auto + itemtext_provenance + mapping_verification rows.
+**Uploaded 2026-12-16** by Claude (Ben: "process/upload"): table to the item_response_warehouse_12 draft (243 -> 244),
+item text to the irw_text_4 draft (368 -> 369), both row-count verified; stamped. Ben publishes.
+
 ## 2026-12-14d — repos sweep (mode 3): 15 new topics x 9 languages, 28 tables, 70,617 responses from 4 deposits; 2 item text tables
 
 Ben, in-session: "please fire an automated search", then "build the good ones when triage finishes ... just keep going".

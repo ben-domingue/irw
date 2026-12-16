@@ -507,6 +507,8 @@ ballondor_2024_jury,rank,none,2026-11-01
 ballondor_2025_jury,rank,none,2026-11-01
 ballou_2025_bangs,core,https://zenodo.org/records/21495794/files/0075_ballou_codebook.xlsx,2026-11-20
 ballou_2025_bpnsfs,core,https://zenodo.org/records/21495794/files/0075_ballou_codebook.xlsx,2026-11-20
+balota_2007_elp_ld,core,none,2026-12-15
+balota_2007_elp_naming,core,none,2026-12-15
 banda_2022_filibuster,conj,https://dataverse.harvard.edu/api/access/datafile/7591775,2026-10-14
 bando_2026_aaq2,core,https://osf.io/download/rw9cx/,2026-11-07
 bando_2026_ais,core,https://osf.io/download/rw9cx/,2026-11-07
@@ -1378,6 +1380,7 @@ chukwu_2026_ai_competency,core,none,2026-10-18
 chukwu_2026_ai_literacy,core,none,2026-10-18
 chukwu_2026_help_seeking_attitude,core,none,2026-10-18
 chukwu_2026_trust_in_ai,core,none,2026-10-18
+chyltanas_2026_czytest,core,https://osf.io/download/g3evf/,2026-12-16
 cisneros_2023_digital_competence,core,none,2026-10-15
 claassen_2026_democratic_backsliding_kr,conj,none,2026-10-11
 claassen_2026_democratic_backsliding_pl,conj,none,2026-10-11
@@ -2995,6 +2998,8 @@ hussain_2026_ai_self_expression,core,https://zenodo.org/records/23231886/files/N
 hussain_2026_digital_flourishing,core,https://zenodo.org/records/23231886/files/Numeric%20data.xlsx,2026-11-15
 hussain_2026_self_concept_clarity,core,https://zenodo.org/records/23231886/files/Numeric%20data.xlsx,2026-11-15
 hutchinson_2023_household_arrangements,conj,https://dataverse.harvard.edu/api/access/datafile/6384150,2026-10-07
+hutchison_2013_spp_ld,core,none,2026-12-15
+hutchison_2013_spp_naming,core,none,2026-12-15
 huwyler_2025_side_income,conj,https://dataverse.harvard.edu/api/access/datafile/11982775,2026-10-09
 ibaceta_2026_daydreaming,core,https://zenodo.org/api/records/23498072/files/Data%20Sharable.xlsx/content,2026-10-28
 ibaceta_2026_ders,core,https://zenodo.org/api/records/23498072/files/Data%20Sharable.xlsx/content,2026-10-28
@@ -8764,7 +8769,3 @@ zuniga_2026_filter_filter_use,core,none,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,none,2026-12-08
 zuniga_2026_filter_purchase_int,core,none,2026-12-08
 zuniga_2026_filter_skepticism,core,none,2026-12-08
-hutchison_2013_spp_ld,core,none,2026-12-15
-hutchison_2013_spp_naming,core,none,2026-12-15
-balota_2007_elp_ld,core,none,2026-12-15
-balota_2007_elp_naming,core,none,2026-12-15

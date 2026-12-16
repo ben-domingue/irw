@@ -1,5 +1,13 @@
 # IRW Automated Finding — TODO
 
+## CZYTEST 2026-12-16 (single deposit, OSF dsxg4) — 1 table + 1 item text table on the shard 12 / irw_text_4 drafts
+
+Full write-up in `BATCH_LOG.md` (2026-12-16).
+- [x] Uploaded 2026-12-16 by Claude: `chyltanas_2026_czytest` to item_response_warehouse_12, its item text to irw_text_4;
+  row-count verified, stamped. Ben publishes.
+- [ ] **One `itemtext_issues.qmd` entry owed once live** (datapages/irw): `chyltanas_2026_czytest`, IRW-written English.
+  The text is the `public_note` in `itemtext_provenance.csv`.
+
 ## Repos sweep 2026-12-14d (mode 3, 15 new topics x 9 languages) — 28 tables + 2 item text tables on the shard 12 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-12-14d); leads in `leads/repos_leads_2026-12-14d.csv`. Worktree `~/irw-wt/sweep-1214d`.
