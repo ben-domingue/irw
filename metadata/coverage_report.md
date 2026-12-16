@@ -1,34 +1,34 @@
 # Coverage audit -- 2026-12-16
 
-Denominator: **13833 live tables** (13795 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
+Denominator: **14089 live tables** (14051 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
 
 ## Per dimension (active tables)
 
 | dimension | applicable | covered | missing | pct |
 |---|---|---|---|---|
-| metadata_row | 13795 | 13795 | 0 | 100 |
-| biblio_row | 13795 | 13792 | 3 | 100 |
-| citation | 13795 | 13792 | 3 | 100 |
-| licence | 13795 | 13792 | 3 | 100 |
-| page | 13795 | 13792 | 3 | 100 |
-| tag_row | 11215 | 11100 | 115 | 99 |
-| script | 13795 | 13588 | 207 | 98.5 |
-| codebook_link | 8452 | 6765 | 1687 | 80 |
-| column_docs | 11019 | 8840 | 2179 | 80.2 |
-| data_note (info) | 13779 | 2142 | 11637 | 15.5 |
-| has_construct_name | 11215 | 11100 | 115 | 99 |
-| itemtext_shipped | 13795 | 2875 | 10920 | 20.8 |
+| metadata_row | 14051 | 14051 | 0 | 100 |
+| biblio_row | 14051 | 14048 | 3 | 100 |
+| citation | 14051 | 14048 | 3 | 100 |
+| licence | 14051 | 14048 | 3 | 100 |
+| page | 14051 | 14048 | 3 | 100 |
+| tag_row | 11471 | 11356 | 115 | 99 |
+| script | 14051 | 13844 | 207 | 98.5 |
+| codebook_link | 8571 | 6884 | 1687 | 80.3 |
+| column_docs | 11275 | 8925 | 2350 | 79.2 |
+| data_note (info) | 14035 | 2142 | 11893 | 15.3 |
+| has_construct_name | 11471 | 11356 | 115 | 99 |
+| itemtext_shipped | 14051 | 2923 | 11128 | 20.8 |
 
 ## Item-text status
 
 Issues against the public item-text page are the daily `itemtext-issues.yml` check, not this report.
 
-column_docs is all-or-nothing per table; the mean share of a table's columns documented is 92%.
+column_docs is all-or-nothing per table; the mean share of a table's columns documented is 91.3%.
 
 | itemtext_status | n |
 |---|---|
-| unassessed | 9764 |
-| shipped | 2875 |
+| unassessed | 9972 |
+| shipped | 2923 |
 | withdrawn | 421 |
 | excluded | 402 |
 | blocked | 312 |
@@ -41,7 +41,7 @@ column_docs is all-or-nothing per table; the mean share of a table's columns doc
 |---|---|---|---|---|---|---|
 | comp | 127 | 0 | 0 | 0 | 0 | 6 |
 | conj | 1322 | 0 | 0 | 0 | 0 | 0 |
-| core | 11019 | 0 | 3 | 3 | 59 | 169 |
+| core | 11275 | 0 | 3 | 3 | 59 | 169 |
 | nom | 196 | 0 | 0 | 0 | 56 | 32 |
 | rank | 1115 | 0 | 0 | 0 | 0 | 0 |
 | sim | 16 | 0 | 0 | 0 | 0 | 0 |
@@ -53,7 +53,7 @@ column_docs is all-or-nothing per table; the mean share of a table's columns doc
 | item_response_warehouse | 968 | 0 | 0 | 492 |
 | item_response_warehouse_10 | 1000 | 0 | 0 | 70 |
 | item_response_warehouse_11 | 1000 | 0 | 0 | 124 |
-| item_response_warehouse_12 | 243 | 3 | 3 | 27 |
+| item_response_warehouse_12 | 499 | 3 | 3 | 75 |
 | item_response_warehouse_2 | 969 | 0 | 0 | 323 |
 | item_response_warehouse_3 | 954 | 0 | 0 | 464 |
 | item_response_warehouse_4 | 976 | 0 | 0 | 456 |
