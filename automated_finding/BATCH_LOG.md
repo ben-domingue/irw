@@ -7,6 +7,101 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-16g — Repos monthly discovery+triage (mode 3, scheduled, full sweep)
+
+Scheduled monthly run (trigger `trig_01NT4fqYRrf7nRemLN3fAZm4`, fired manually at 13:09 UTC to test the
+old-term rotation added in #3927 — see this same date's "no tables" entry below), from a fresh checkout at
+`5658d8b` (`Repos monthly: also re-search 200 old hand-sweep terms per run (#3927)`). `reserved.py selftest`:
+ok. All 150 DOIs/URLs touched by this run's output (triage + retriage) cleared `check-stdin`;
+`reserved.py check-diff origin/main` was clean before pushing.
+
+**Discovery:** `irw_discover_monthly.py --mode full --sources osf dataverse zenodo dryad figshare datacite`
+(scholars_portal and surf stay dropped per the 2026-10-29 decision), 325 term rows this run (`TERM_LIST` plus
+the 200 least-recently-searched hand-sweep terms, #3927). **2,446 candidates found →
+`runs/monthly_candidates_full_2026-12-16.csv`**. All 325 terms logged to `search_terms_log.csv`.
+
+**Coverage warnings (read before trusting "0 new" from these sources next time):**
+- `dryad`: searched only 38/325 terms — the rest hit `403 Client Error: Forbidden` directly from
+  `datadryad.org`, same shape as the 2026-11-25 through 2026-12-09 runs (52 → 19 → 19 → now 38/325). **Now
+  explained, not just flagged**: the 2026-12-16f entry below confirms this run's anonymous (unauthenticated)
+  Dryad search is the cause — with the `dryad_auth.py` token, 30/30 terms completed with no 403. Ben decided
+  the cloud/scheduled routine stays anonymous, so this gap is expected going forward, not a bug to keep
+  chasing; a paced, authenticated Dryad-only pass (local, per 2026-12-16f's TODO) is the path to the terms
+  this run misses, not a change to this scheduled routine.
+- `datacite`: missed 6/325 terms — perceived stress, medication adherence, cognitive reflection test,
+  compassion scale, computational thinking test, insomnia severity index.
+- `zenodo`: missed 2/325 term-rows, both "go/no-go" / "go/no-go task" — looks like a `/` encoding issue in the
+  query rather than a transient.
+
+Watermarks for all missed terms did not advance, so a later run re-covers them.
+
+**Triage:** `irw_batch_updated.py --limit 150 --retriage --resume --backlog repo_triage_backlog.csv`.
+`preflight_deps()` installed `xlrd`, `pyreadstat`, `pyreadr` on this fresh sandbox (none were present) and
+then passed. Backlog `repo_triage_backlog.csv` had **9 row(s) triaged first** — all 9 `download_failed` again
+(now at 2 attempts each, not yet dropped). 15,783 candidates were already-seen and excluded outright.
+**Backlog `repo_triage_backlog.csv`: 488 row(s) still owed (439 past the cap, 49 to retry)** after this run's
+rewrite. No rows were dropped after 3 failed attempts this run.
+
+Flag breakdown (150 triaged):
+
+| flag | n |
+|---|---|
+| good | 2 |
+| human_assistance | 12 |
+| not_item_response | 1 |
+| no_usable_file | 85 |
+| download_failed | 48 |
+| error | 1 |
+| pii_suspected | 1 |
+
+`download_failed` by source: figshare 32, datacite 13, zenodo 2, dataverse 1.
+
+Step 2b retriage of the 12 `human_assistance` rows (`[step 2b] 12 refined flag(s) recorded in
+repo_triage_seen_keys.csv`):
+
+| refined_flag | n |
+|---|---|
+| recoverable_format | 6 |
+| aggregate_continuous | 2 |
+| human_review | 3 |
+| worth_retrying | 1 |
+| conj | 0 |
+| not_item_response | 0 |
+| wrong_file_selected | 0 |
+
+`[human_review] archived 3 row(s)` → `human_review/human_review_zenodo_2026-12-16.csv`.
+
+**The two `good` rows** (both cc-by, Zenodo):
+- "Base de datos: actividad física y autoestima en estudiantes de secundaria de dos instituciones educativas
+  públicas de Arequipa, Perú (2026)" — https://zenodo.org/records/25203841 — cc-by — 424 participants, 40
+  items.
+- "Bangladesh Job Search and Mental Well-Being Survey (2026)" — https://zenodo.org/records/25130265 — cc-by —
+  204 participants, 18 items.
+
+No fit/licence judgement beyond what the scripts computed was made on either row.
+
+**The 2 `aggregate_continuous` rows were NOT carried to leads** — neither the asphalt-mix fatigue-life dataset
+(zenodo.25085268; "fatigue" here is a materials-science hit, not a psychological-fatigue instrument) nor the
+curiosity/well-being dataset (zenodo.25251703) had its refined_reason confirm a legitimate per-item continuous
+measure (VAS/RT) rather than a composite — both say only "Confirm resp range before including." Left as a
+TODO item for a human glance rather than guessed either way.
+
+**Leads:** `leads/repos_leads_2026-12-16_monthly.csv` (renamed from the `_monthly`-less default: the date's
+plain `repos_leads_2026-12-16.csv` already exists on main from the unrelated same-day hand sweep/lead-working
+sessions below, same pattern as the 2026-12-02 monthly/hand-sweep collision) — 9 rows (2 `good`, 1
+`worth_retrying`, 6 `recoverable_format`; 0 `wrong_file_selected`), all `unworked`. The 6 `recoverable_format`
+rows are the usual two shapes: four Zenodo files where re-reading and keeping only the columns sharing one
+small-integer domain should retriage clean (Paradox Mindset/well-being, outdoor-hiking well-being, OT-student
+stress, alexithymia/CBT), and two Dataverse files (`DVN/HONWD8` "Personality traits and political trust",
+`DVN/YGPLPV` "Negative beliefs about emotions / OCD") that failed `resp_scale_mixed` — one questionnaire
+carrying several instruments on different scales, needing a human to split by instrument. The 1
+`worth_retrying` row (zenodo.25129177, "EU-27 Industrial CSRD Greenwashing/Readability/Climate
+Optimism/Hedging") failed `dup_id_item` but its 2.0x duplication ratio on 205 participants looks like a
+longitudinal/repeated-measures design rather than a true duplicate.
+
+Scope: discovery + triage only, per this run's instructions — no `data/` script written, no upload, no Google
+Sheet edit, no merge, no follow-up check-in scheduled.
+
 ## 2026-12-16f — Dryad check and Dryad-only pilot with the API key
 
 Ben, in-session: "dryad check and pilot: yes, please start". Credentials from Ben's `~/.bashrc` via `dryad_auth.py` (#3930).
