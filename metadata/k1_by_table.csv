@@ -771,6 +771,8 @@ ballou_2025_bangs,0,,1162,1,1162,0,0,0,no_qi
 ballou_2025_bpnsfs,0,,1265,1,1265,0,0,0,no_qi
 balmas2018_leader_attitudes,2,cov_age|cov_educ,2166,262,2166,53,0.0245,0.1265,ok
 balmas2018_leader_personality,2,cov_age|cov_educ,2171,264,2171,55,0.0253,0.1271,ok
+balota_2007_elp_ld,4,cov_age|cov_gender|cov_school|cov_shipley_vocab_age,814,530,814,362,0.4447,0.9017,ok
+balota_2007_elp_naming,4,cov_age|cov_gender|cov_school|cov_shipley_vocab_age,444,318,444,239,0.5383,0.9527,ok
 balparda_2021_kepaq_emotional,1,cov_age_at_diagnosis,526,44,526,5,0.0095,0.0665,ok
 balparda_2021_kepaq_functional,1,cov_age_at_diagnosis,526,44,526,5,0.0095,0.0665,ok
 balparda_2021_korq_activity_limitation,3,cov_age|cov_age_at_diagnosis|cov_sex,157,141,157,128,0.8153,1,ok
@@ -4229,6 +4231,8 @@ huo_2025_relationship_continuity,0,,230,1,230,0,0,0,no_qi
 hussain_2026_ai_self_expression,3,cov_age_band|cov_education|cov_gender,484,28,484,2,0.0041,0.0269,ok
 hussain_2026_digital_flourishing,3,cov_age_band|cov_education|cov_gender,484,28,484,2,0.0041,0.0269,ok
 hussain_2026_self_concept_clarity,3,cov_age_band|cov_education|cov_gender,484,28,484,2,0.0041,0.0269,ok
+hutchison_2013_spp_ld,4,cov_age|cov_education|cov_gender|cov_school,512,202,512,120,0.2344,0.4961,ok
+hutchison_2013_spp_naming,4,cov_age|cov_education|cov_gender|cov_school,258,133,258,80,0.3101,0.7248,ok
 hyatt_2023_aggression_aeq,5,cov_age|cov_ethnicity|cov_gender|cov_marital|cov_race,1552,762,1552,499,0.3215,0.683,ok
 hyatt_2023_aggression_cab,5,cov_age|cov_ethnicity|cov_gender|cov_marital|cov_race,657,467,657,348,0.5297,0.9498,ok
 hyatt_2023_aggression_neo,5,cov_age|cov_ethnicity|cov_gender|cov_marital|cov_race,880,467,880,348,0.3955,0.7068,ok

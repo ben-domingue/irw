@@ -781,6 +781,8 @@ ballou_2025_bangs,https://zenodo.org/records/21495794,zenodo,21495794,hit:name_c
 ballou_2025_bpnsfs,https://zenodo.org/records/21495794,zenodo,21495794,hit:name_codebook,2026-11-27
 balmas2018_leader_attitudes,https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SNLKUE,dataverse,dataverse.harvard.edu|doi:10.7910/DVN/SNLKUE,hit:dataverse_ddi+name_codebook+name_readme,2026-10-02
 balmas2018_leader_personality,https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SNLKUE,dataverse,dataverse.harvard.edu|doi:10.7910/DVN/SNLKUE,hit:dataverse_ddi+name_codebook+name_readme,2026-10-02
+balota_2007_elp_ld,https://osf.io/n63s2/,osf,n63s2,hit:name_codebook,2026-12-16
+balota_2007_elp_naming,https://osf.io/n63s2/,osf,n63s2,hit:name_codebook,2026-12-16
 balparda_2021_kepaq_emotional,https://doi.org/10.7910/DVN/LTMAHE,dataverse,dataverse.harvard.edu|doi:10.7910/DVN/LTMAHE,hit:dataverse_ddi,2026-10-02
 balparda_2021_kepaq_functional,https://doi.org/10.7910/DVN/LTMAHE,dataverse,dataverse.harvard.edu|doi:10.7910/DVN/LTMAHE,hit:dataverse_ddi,2026-10-02
 balparda_2021_korq_activity_limitation,https://doi.org/10.7910/DVN/URNE8Q,dataverse,dataverse.harvard.edu|doi:10.7910/DVN/URNE8Q,hit:dataverse_ddi,2026-10-02
@@ -4426,6 +4428,8 @@ huo_2025_relationship_continuity,https://journals.plos.org/plosone/article?id=10
 hussain_2026_ai_self_expression,https://doi.org/10.5281/zenodo.23231886,zenodo,23231886,hit:name_codebook,2026-11-16
 hussain_2026_digital_flourishing,https://doi.org/10.5281/zenodo.23231886,zenodo,23231886,hit:name_codebook,2026-11-16
 hussain_2026_self_concept_clarity,https://doi.org/10.5281/zenodo.23231886,zenodo,23231886,hit:name_codebook,2026-11-16
+hutchison_2013_spp_ld,https://www.montana.edu/attmemlab/spp.html,skip,,out_of_scope:host:montana.edu,
+hutchison_2013_spp_naming,https://www.montana.edu/attmemlab/spp.html,skip,,out_of_scope:host:montana.edu,
 hyatt_2023_aggression_aeq,https://osf.io/fuz6h/overview,osf,fuz6h,hit:doc_names_columns,2026-10-02
 hyatt_2023_aggression_cab,https://osf.io/fuz6h/overview,osf,fuz6h,hit:labelled_data,2026-11-20
 hyatt_2023_aggression_neo,https://osf.io/fuz6h/overview,osf,fuz6h,hit:labelled_data,2026-11-20

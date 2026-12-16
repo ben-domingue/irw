@@ -717,6 +717,8 @@ ballondor_2025_jury,data/rankings/ballon_dor_jury.py
 ballou_2025_bangs,data/ballou_2025_open_play_esm.py
 ballou_2025_bpnsfs,data/ballou_2025_open_play_esm.py
 balmas2018_leader_attitudes,data/balmas2018_leader_personality.py
+balota_2007_elp_ld,data/balota_2007_elp.py
+balota_2007_elp_naming,data/balota_2007_elp.py
 balparda_2021_kepaq_emotional,data/balparda_2021_kepaq.py
 balparda_2021_kepaq_functional,data/balparda_2021_kepaq.py
 balparda_2021_korq_activity_limitation,data/balparda_2021_korq.py
@@ -4325,6 +4327,8 @@ hussain_2026_ai_self_expression,data/hussain_2026_genai_self_expression.py
 hussain_2026_digital_flourishing,data/hussain_2026_genai_self_expression.py
 hussain_2026_self_concept_clarity,data/hussain_2026_genai_self_expression.py
 hutchinson_2023_household_arrangements,data/conjoint/hutchinson_2023.R
+hutchison_2013_spp_ld,data/hutchison_2013_spp_ld.py
+hutchison_2013_spp_naming,data/hutchison_2013_spp_naming.py
 huwyler_2025_side_income,data/conjoint/huwyler_2025.R
 hyatt_2023_aggression_aeq,data/hyatt_2023_aggression.py
 hyatt_2023_aggression_cab,data/hyatt_2023_aggression.py

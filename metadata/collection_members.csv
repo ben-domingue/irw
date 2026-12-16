@@ -188,6 +188,13 @@ ballou_2025_bangs,intensive_longitudinal,rule:var:date+wave
 ballou_2025_bangs,longitudinal,rule:meta:longitudinal
 ballou_2025_bpnsfs,intensive_longitudinal,rule:var:date+wave
 ballou_2025_bpnsfs,longitudinal,rule:meta:longitudinal
+balota_2007_elp_ld,lexical_decision,curated:lexical_decision #1428
+balota_2007_elp_ld,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+balota_2007_elp_ld,response_time,rule:var:rt
+balota_2007_elp_ld,trials,curated:lexical_decision #1428
+balota_2007_elp_naming,lexical_decision,curated:lexical_decision #1428
+balota_2007_elp_naming,response_time,rule:var:rt
+balota_2007_elp_naming,trials,curated:lexical_decision #1428
 bando_2026_aaq2,longitudinal,rule:meta:longitudinal
 bando_2026_ais,longitudinal,rule:meta:longitudinal
 bando_2026_dbas16,longitudinal,rule:meta:longitudinal
@@ -365,6 +372,7 @@ bringmann_2013_esm_mood,rct,rule:var:treat
 broadband_inventories,response_time,rule:var:rt
 brouwer_2026_reading_emotions,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
 brudek_2026_rses,self_esteem,rule:cname:rosenberg|self.?esteem|\brses\b
+brysbaert_2014_concreteness,missingness,rule:var:resp_miss
 brysbaert_2014_concreteness,rater_mediated,rule:var:rater
 brysbaert_2014_concreteness,stimulus_norms,curated:#2983
 brysbaert_2014_concreteness,word_norms,curated:#2983
@@ -2114,6 +2122,13 @@ hung_2026_swls,swls,name
 hung_2026_swls,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 hung_2026b_swls,swls,name
 hung_2026d_learning_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
+hutchison_2013_spp_ld,lexical_decision,curated:lexical_decision #1428
+hutchison_2013_spp_ld,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
+hutchison_2013_spp_ld,response_time,rule:var:rt
+hutchison_2013_spp_ld,trials,curated:lexical_decision #1428
+hutchison_2013_spp_naming,lexical_decision,curated:lexical_decision #1428
+hutchison_2013_spp_naming,response_time,rule:var:rt
+hutchison_2013_spp_naming,trials,curated:lexical_decision #1428
 hyatt_2023_aggression_aeq,longitudinal,rule:meta:longitudinal
 hyatt_2023_aggression_neo,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
 hyatt_2023_aggression_neo,longitudinal,rule:meta:longitudinal
