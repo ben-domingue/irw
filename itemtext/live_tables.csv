@@ -1,7 +1,6 @@
-# item-text tables in the Redivis shards as of 2026-12-15
+# item-text tables in the Redivis shards as of 2026-12-16
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
-# draft not listable by this token (needs data.edit) for irw_text_4; its draft rows carried forward from the snapshot taken 2026-12-04
 table,shard,status
 16_personalityfactors,irw_text,published
 360emergencymed_azami_2024,irw_text,published
@@ -377,6 +376,8 @@ celik_2026_tipi,irw_text_3,published
 cf_kay_2025,irw_text,published
 cfq_ruiz_2025_dass,irw_text_2,published
 charzynska_2026_iwas5,irw_text_4,published
+chatzopoulou_2026_mv_barriers,irw_text_4,published
+chatzopoulou_2026_mv_practices,irw_text_4,published
 che_mood_2024_pvhs,irw_text_2,published
 chen2022_ses,irw_text,published
 chen2022b_selfesteem,irw_text,published
