@@ -28,6 +28,7 @@ owed, see TODO). `paper_explicit`, VERIFIED by `itemtext_verification/verify_chy
 **Staged:** dictionary_auto + codebook_at_ingest + tags_auto + itemtext_provenance + mapping_verification rows.
 **Uploaded 2026-12-16** by Claude (Ben: "process/upload"): table to the item_response_warehouse_12 draft (243 -> 244),
 item text to the irw_text_4 draft (368 -> 369), both row-count verified; stamped. Ben publishes.
+
 ## 2026-12-16 — repos sweep (mode 3): 15 new topics x 9 languages, no tables
 
 Ben, in-session: "run a search". Reserved-source guard: `selftest` ok, all 392 triaged URLs/DOIs `check-stdin` clear.
