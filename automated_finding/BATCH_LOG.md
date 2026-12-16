@@ -29471,8 +29471,8 @@ Raw downloads in `~/irw-wt/raw-1216L/` dirs 602-673 (dir = 600 + row). All 23 ta
 upload` and `irw_lint_covariates.py` (0 errors, 0 warnings). **Not uploaded.** Staged in `automated_finding/irw_output/`
 beside the 2026-12-16b/c tables (255 CSVs in all).
 
-**Outcomes** (57 rows): 5 shipped (5 scripts), 39 rejected_content, 2 skipped_pii, 2 blocked_licence, 9 still unworked
-(download blocked, see below). Two of the shipped/rejected rows and four of the unworked ones are the same deposits as
+**Outcomes** (57 rows): 5 shipped (5 scripts), 37 rejected_content, 2 skipped_pii, 2 blocked_licence, 11 still unworked
+(download blocked, see below). One rejected row and three unworked ones are the same deposits as
 2026-12-14d rows (L32 = 14d L155, L42 = L91, L43 = L90, L65 = L146); rows 5 and 72 are one CSV.
 
 **Shipped:** zendle_2018_pgsi (66,798; PLOS ONE loot-box survey, 7,422 gamers, PGSI 0-3), liu_2026_genai x7 (56,871;
@@ -29501,7 +29501,7 @@ tables only (L35, L46, L48); SPSS output only (L65); measurements, reviews and h
 
 **Blocked licence (2):** L11 (OSF loot-box study, no licence), L52 (IFPRI household survey).
 
-**Still unworked (9), retried 2026-12-16:** Harvard Dataverse 403 restricted (L32, L33, L42, L43, L44, L45, L69, L71),
+**Still unworked (11), retried 2026-12-16:** Harvard Dataverse 403 restricted (L32, L33, L42, L43, L44, L45, L69, L71),
 400 guestbook (L34); DANS restricted (L41); DataverseNL restricted (L50, CC BY-NC). Every one has a note.
 
 **Item text (Ben's 2026-12-16 scope change).** None shipped. Held, register rows written: liu_2026_genai
@@ -29511,8 +29511,8 @@ existing rows: zendle (PGSI hold; English wording in the .sav labels), nimmawitt
 shipped: yulianto, lozano. One provenance row per table; no mapping_verification rows and no issues-page entries.
 
 Staged: 23 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 2 register
-rows; lead statuses and notes updated in place. Covariate labels: zendle_2018_pgsi (.sav) harvested with
-`harvest.py --commit` after this commit; `build.py` waits until the tables are live.
+rows; lead statuses and notes updated in place. Covariate labels: zendle_2018_pgsi (.sav) harvested 2026-12-16 with
+`harvest.py --commit f6a99a5f`; `build.py` waits until the tables are live.
 
 ## 2026-12-16c — the 2026-12-14d sweep's unworked leads: 82 tables, 265,323 responses from 12 deposits; 5 item text tables
 
