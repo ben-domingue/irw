@@ -1,0 +1,87 @@
+# Shared helpers for IRW "recipes": scripts that rebuild an IRW-format table
+# from a public source that IRW may link to but not redistribute.
+#
+# A recipe never ships data. It (1) fetches or locates the raw file the user
+# obtained from the source, (2) checks that file against the hash of the copy
+# IRW processed, (3) transforms it, and (4) checks the result against the
+# counts and hash of IRW's own copy, so the user knows they hold the same table.
+
+# sha256 of the file's bytes. (openssl::sha256(file()) is wrong here: file()
+# silently decompresses gzip, so .RData files hash as their decompressed bytes.)
+recipe_sha256 <- function(path) {
+  if (getRversion() >= "4.5.0") return(unname(tools::sha256sum(path)))
+  if (requireNamespace("digest", quietly = TRUE))
+    return(digest::digest(file = path, algo = "sha256"))
+  stop("Needs R >= 4.5, or the digest package, to check file hashes.", call. = FALSE)
+}
+
+# Locate the raw file. If `url` is given and the file is missing, download it
+# (only for sources that allow anonymous download). Otherwise tell the user
+# where to get it.
+recipe_input <- function(path, sha256, url = NULL, how = NULL) {
+  if (!file.exists(path)) {
+    if (!is.null(url)) {
+      dir.create(dirname(path), showWarnings = FALSE, recursive = TRUE)
+      message("Downloading ", url)
+      utils::download.file(url, path, mode = "wb", quiet = TRUE)
+    } else {
+      stop("Raw file not found: ", path, "\n", how, call. = FALSE)
+    }
+  }
+  got <- recipe_sha256(path)
+  if (!identical(got, sha256)) {
+    warning("Raw file differs from the copy IRW processed.\n  expected ", sha256,
+            "\n  got      ", got,
+            "\nThe source may have been updated; the output may not match IRW's.",
+            call. = FALSE)
+  } else {
+    message("Raw file matches the copy IRW processed (sha256 ", substr(got, 1, 12), "...)")
+  }
+  invisible(path)
+}
+
+# Put a long table in canonical form: standard column order, plain vectors,
+# rows sorted, so the same content always gives the same hash.
+recipe_canonical <- function(df) {
+  df <- as.data.frame(df, stringsAsFactors = FALSE)
+  df[] <- lapply(df, function(v) { attributes(v) <- NULL; v })
+  resp_level <- intersect(c("resp_raw", "wave", "treat", "rt", "date"), names(df))
+  rest <- setdiff(names(df), c("id", "item", "resp", resp_level))
+  df <- df[, c("id", "item", "resp", resp_level, sort(rest))]
+  ord <- do.call(order, unname(as.list(df[, intersect(c("id", "item", "date", "wave"), names(df))])))
+  df <- df[ord, ]
+  rownames(df) <- NULL
+  df
+}
+
+recipe_summary <- function(df) {
+  list(rows = nrow(df),
+       ids = length(unique(df$id)),
+       items = length(unique(df$item)),
+       resp_sum = sum(as.numeric(df$resp), na.rm = TRUE),
+       resp_na = sum(is.na(df$resp)))
+}
+
+recipe_hash <- function(df) {
+  f <- tempfile(fileext = ".csv")
+  on.exit(unlink(f))
+  utils::write.csv(df, f, row.names = FALSE, na = "")
+  recipe_sha256(f)
+}
+
+# Canonicalise, compare with IRW's copy, write the CSV.
+recipe_output <- function(df, table, expect, out_dir = ".") {
+  df <- recipe_canonical(df)
+  got <- recipe_summary(df)
+  got$sha256 <- recipe_hash(df)
+  ok <- mapply(function(a, b) isTRUE(all.equal(a, b)), got[names(expect)], expect)
+  for (k in names(expect))
+    message(sprintf("  %-8s %s  %s", k, if (ok[[k]]) "ok      " else "MISMATCH",
+                    format(got[[k]], scientific = FALSE)))
+  if (all(ok)) message(table, ": identical to IRW's copy.")
+  else warning(table, ": differs from IRW's copy (see MISMATCH above).", call. = FALSE)
+  out <- file.path(out_dir, paste0(table, ".csv"))
+  utils::write.csv(df, out, row.names = FALSE, na = "")
+  message("Wrote ", out)
+  invisible(df)
+}
