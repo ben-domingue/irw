@@ -1268,6 +1268,8 @@ huang_2026_athletestress5,cov,data/covariance/pmc_article_tables_y.py,2026-11-18
 huang_2026_familycommunication10,cov,data/covariance/pmc_article_tables_o.py,2026-11-17
 huang_2026_redmusic8,cov,data/covariance/pmc_article_tables_au.py,2026-11-19
 huertachavez_2025_anew_mexican,core,data/huertachavez_2025_anew_mexican.py,2026-12-08
+huisa_2026_physical_activity,core,data/huisa_2026_arequipa.py,2026-12-16
+huisa_2026_rosenberg,core,data/huisa_2026_arequipa.py,2026-12-16
 hung_2026_downward_comparison,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hung_2026_psmu,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hung_2026_shyness,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
@@ -2881,6 +2883,9 @@ szendeff_2026_hads,core,data/szendeff_2026_pain_coping.py,2026-11-25
 szendeff_2026_pci,core,data/szendeff_2026_pain_coping.py,2026-11-25
 szendeff_2026_pcs,core,data/szendeff_2026_pain_coping.py,2026-11-25
 szendeff_2026_woc16,core,data/szendeff_2026_pain_coping.py,2026-11-25
+tabassum_2026_gad7,core,data/tabassum_2026_jobsearch.py,2026-12-16
+tabassum_2026_mspss,core,data/tabassum_2026_jobsearch.py,2026-12-16
+tabassum_2026_phq9,core,data/tabassum_2026_jobsearch.py,2026-12-16
 takeuchi_2026_attitude_source_dest,core,data/takeuchi_2026_destination_image.py,2026-11-27
 takeuchi_2026_destination_image,core,data/takeuchi_2026_destination_image.py,2026-11-27
 takeuchi_2026_need_for_cognition,core,data/takeuchi_2026_destination_image.py,2026-11-27
