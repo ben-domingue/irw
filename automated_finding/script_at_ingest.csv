@@ -2160,6 +2160,7 @@ nguyen_2026_green_purchase_intention,core,data/nguyen_2026_eco_label.py,2026-11-
 nguyen_2026_green_trust,core,data/nguyen_2026_eco_label.py,2026-11-27
 nguyen_2026_perceived_greenwashing,core,data/nguyen_2026_eco_label.py,2026-11-27
 nguyen_2026_price_consciousness,core,data/nguyen_2026_eco_label.py,2026-11-27
+nhanes_phq9,core,data/nhanes_phq9.R,2026-12-16
 nimmawitt_2020_mbi,core,data/nimmawitt_2020_burnout.py,2026-12-16
 nimmawitt_2020_pci_avoidance,core,data/nimmawitt_2020_burnout.py,2026-12-16
 nimmawitt_2020_pci_emotional_support,core,data/nimmawitt_2020_burnout.py,2026-12-16
