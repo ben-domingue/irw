@@ -1766,6 +1766,13 @@ liu_2026_frp_intention_external,core,data/liu_2026_facial_recognition_payment.py
 liu_2026_frp_intention_mobile,core,data/liu_2026_facial_recognition_payment.py,2026-11-28
 liu_2026_frp_pc,core,data/liu_2026_facial_recognition_payment.py,2026-11-28
 liu_2026_frp_py,core,data/liu_2026_facial_recognition_payment.py,2026-11-28
+liu_2026_genai_ai_literacy,core,data/liu_2026_genai.py,2026-12-16
+liu_2026_genai_dependence,core,data/liu_2026_genai.py,2026-12-16
+liu_2026_genai_digital_literacy,core,data/liu_2026_genai.py,2026-12-16
+liu_2026_genai_echo_chamber,core,data/liu_2026_genai.py,2026-12-16
+liu_2026_genai_independent_judgment,core,data/liu_2026_genai.py,2026-12-16
+liu_2026_genai_institutional_support,core,data/liu_2026_genai.py,2026-12-16
+liu_2026_genai_use,core,data/liu_2026_genai.py,2026-12-16
 liu_2026_germane_load,core,data/liu_2026_self_explanation.py,2026-12-14
 liu_2026_intrinsic_load,core,data/liu_2026_self_explanation.py,2026-12-14
 liu_2026_peteachingstyle8,cov,data/covariance/pmc_article_tables_o.py,2026-11-17
@@ -1816,6 +1823,7 @@ losada_2026_creativity,core,data/losada_2026_genai_creativity.py,2026-12-14
 losada_2026_genai_dependency,core,data/losada_2026_genai_creativity.py,2026-12-14
 losada_2026_general_self_efficacy,core,data/losada_2026_genai_creativity.py,2026-12-14
 losada_2026_problem_solving,core,data/losada_2026_genai_creativity.py,2026-12-14
+lozano_2026_work_climate,core,data/lozano_2026_work_climate.py,2026-12-16
 luo_2024_lifesat7,cov,data/covariance/pmc_article_tables_az.py,2026-11-25
 luo_2026_ai_reliance,core,data/luo_2026_ai_reliance_iwb.py,2026-11-23
 luo_2026_cognitive_offloading,core,data/luo_2026_ai_reliance_iwb.py,2026-11-23
@@ -2150,6 +2158,11 @@ nguyen_2026_green_purchase_intention,core,data/nguyen_2026_eco_label.py,2026-11-
 nguyen_2026_green_trust,core,data/nguyen_2026_eco_label.py,2026-11-27
 nguyen_2026_perceived_greenwashing,core,data/nguyen_2026_eco_label.py,2026-11-27
 nguyen_2026_price_consciousness,core,data/nguyen_2026_eco_label.py,2026-11-27
+nimmawitt_2020_mbi,core,data/nimmawitt_2020_burnout.py,2026-12-16
+nimmawitt_2020_pci_avoidance,core,data/nimmawitt_2020_burnout.py,2026-12-16
+nimmawitt_2020_pci_emotional_support,core,data/nimmawitt_2020_burnout.py,2026-12-16
+nimmawitt_2020_pci_proactive,core,data/nimmawitt_2020_burnout.py,2026-12-16
+nimmawitt_2020_pci_strategic_planning,core,data/nimmawitt_2020_burnout.py,2026-12-16
 nohe_2015_fwcstrain4,cov,data/covariance/batch_metasem.R,2026-11-17
 nohe_2015_wfcstrain4,cov,data/covariance/batch_metasem.R,2026-11-17
 norton_2013_hads14,cov,data/covariance/batch_metasem.R,2026-11-17
@@ -3325,6 +3338,15 @@ yu_2026_srl,core,data/yu_2026_srl_genai.py,2026-12-14
 yu_2026_ss,core,data/yu_2026_knowledge_hiding.py,2026-12-08
 yu_2026_tmx,core,data/yu_2026_knowledge_hiding.py,2026-12-08
 yue_2026_selfobjectification7,cov,data/covariance/pmc_article_tables_x.py,2026-11-18
+yulianto_2026_aichat_effort_exp,core,data/yulianto_2026_ai_chatbot.py,2026-12-16
+yulianto_2026_aichat_facilitating,core,data/yulianto_2026_ai_chatbot.py,2026-12-16
+yulianto_2026_aichat_habit,core,data/yulianto_2026_ai_chatbot.py,2026-12-16
+yulianto_2026_aichat_hedonic,core,data/yulianto_2026_ai_chatbot.py,2026-12-16
+yulianto_2026_aichat_innovativeness,core,data/yulianto_2026_ai_chatbot.py,2026-12-16
+yulianto_2026_aichat_intention,core,data/yulianto_2026_ai_chatbot.py,2026-12-16
+yulianto_2026_aichat_performance_exp,core,data/yulianto_2026_ai_chatbot.py,2026-12-16
+yulianto_2026_aichat_price_value,core,data/yulianto_2026_ai_chatbot.py,2026-12-16
+yulianto_2026_aichat_social_influence,core,data/yulianto_2026_ai_chatbot.py,2026-12-16
 yuniarty_2026_dc_reconfiguring,core,data/yuniarty_2026_green_it.py,2026-12-16
 yuniarty_2026_dc_seizing,core,data/yuniarty_2026_green_it.py,2026-12-16
 yuniarty_2026_dc_sensing,core,data/yuniarty_2026_green_it.py,2026-12-16
@@ -3362,6 +3384,7 @@ zegarrajara_2026_loyalty,core,data/zegarrajara_2026_kpop_gamification.py,2026-11
 zegarrajara_2026_ux1,core,data/zegarrajara_2026_kpop_gamification.py,2026-11-28
 zegarrajara_2026_ux2,core,data/zegarrajara_2026_kpop_gamification.py,2026-11-28
 zegarrajara_2026_ux3,core,data/zegarrajara_2026_kpop_gamification.py,2026-11-28
+zendle_2018_pgsi,core,data/zendle_2018_pgsi.py,2026-12-16
 zeng_2026_chinese_attitudes,core,data/zeng_2026_language_attitudes.py,2026-12-14
 zeng_2026_chinese_motivation,core,data/zeng_2026_language_attitudes.py,2026-12-14
 zeng_2026_english_attitudes,core,data/zeng_2026_language_attitudes.py,2026-12-14

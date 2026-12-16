@@ -4213,6 +4213,13 @@ liu_2026_frp_intention_external,core,none,2026-11-28
 liu_2026_frp_intention_mobile,core,none,2026-11-28
 liu_2026_frp_pc,core,none,2026-11-28
 liu_2026_frp_py,core,none,2026-11-28
+liu_2026_genai_ai_literacy,core,https://ndownloader.figshare.com/files/72509095,2026-12-16
+liu_2026_genai_dependence,core,https://ndownloader.figshare.com/files/72509095,2026-12-16
+liu_2026_genai_digital_literacy,core,https://ndownloader.figshare.com/files/72509095,2026-12-16
+liu_2026_genai_echo_chamber,core,https://ndownloader.figshare.com/files/72509095,2026-12-16
+liu_2026_genai_independent_judgment,core,https://ndownloader.figshare.com/files/72509095,2026-12-16
+liu_2026_genai_institutional_support,core,https://ndownloader.figshare.com/files/72509095,2026-12-16
+liu_2026_genai_use,core,https://ndownloader.figshare.com/files/72509095,2026-12-16
 liu_2026_germane_load,core,none,2026-12-14
 liu_2026_instructor_identity,conj,https://dataverse.harvard.edu/api/access/datafile/13435405,2026-10-14
 liu_2026_intrinsic_load,core,none,2026-12-14
@@ -4324,6 +4331,7 @@ lotfi_bejestani_2023_moral_courage,core,none,2026-10-28
 lotfi_bejestani_2023_moral_distress,core,none,2026-10-28
 lotfi_bejestani_2023_moral_sensitivity,core,none,2026-10-28
 lotfi_bejestani_2023_org_justice,core,none,2026-10-28
+lozano_2026_work_climate,core,https://zenodo.org/api/records/24957529/files/code%20.txt/content,2026-12-16
 lu_2025_chd_motivation_s1,core,none,2026-11-09
 lu_2025_chd_motivation_s2,core,none,2026-11-09
 lu_2025_mcl_general,core,none,2026-11-09
@@ -5163,6 +5171,11 @@ nguyen_2026_urine_sanitation,conj,none,2026-11-10
 nicholson_2023_paediatric_care,conj,https://zenodo.org/api/records/6572717/files/Parent_Decision_Making_DCE_Survey.docx/content,2026-10-09
 nicholson_crotty_2021_psm,core,none,2026-10-09
 nicoli_2025_defense_union,conj,none,2026-10-07
+nimmawitt_2020_mbi,core,https://ndownloader.figshare.com/files/22372578,2026-12-16
+nimmawitt_2020_pci_avoidance,core,https://ndownloader.figshare.com/files/22372578,2026-12-16
+nimmawitt_2020_pci_emotional_support,core,https://ndownloader.figshare.com/files/22372578,2026-12-16
+nimmawitt_2020_pci_proactive,core,https://ndownloader.figshare.com/files/22372578,2026-12-16
+nimmawitt_2020_pci_strategic_planning,core,https://ndownloader.figshare.com/files/22372578,2026-12-16
 nita_2026_loyalty,core,https://zenodo.org/records/20453710,2026-10-18
 nita_2026_perceived_enjoyment,core,https://zenodo.org/records/20453710,2026-10-18
 nita_2026_perceived_risk,core,https://zenodo.org/records/20453710,2026-10-18
@@ -8744,6 +8757,15 @@ yuan_2024_contact,core,none,2026-10-04
 yuan_2024_trust,core,none,2026-10-04
 yuan_2024_ucla,core,none,2026-10-04
 yuan_2026_vr_chinese,core,none,2026-10-11
+yulianto_2026_aichat_effort_exp,core,none,2026-12-16
+yulianto_2026_aichat_facilitating,core,none,2026-12-16
+yulianto_2026_aichat_habit,core,none,2026-12-16
+yulianto_2026_aichat_hedonic,core,none,2026-12-16
+yulianto_2026_aichat_innovativeness,core,none,2026-12-16
+yulianto_2026_aichat_intention,core,none,2026-12-16
+yulianto_2026_aichat_performance_exp,core,none,2026-12-16
+yulianto_2026_aichat_price_value,core,none,2026-12-16
+yulianto_2026_aichat_social_influence,core,none,2026-12-16
 yumna_2025_customer_loyalty,core,none,2026-11-14
 yumna_2025_customer_satisfaction,core,none,2026-11-14
 yumna_2025_information_quality,core,none,2026-11-14
@@ -8797,6 +8819,7 @@ zeilinger_2020_social_distance,core,none,2026-11-07
 zemrani_2026_ai_verification_attitudes,core,none,2026-11-15
 zemrani_2026_hadith_discrimination,core,none,2026-11-15
 zemrani_2026_verification_criteria,core,none,2026-11-15
+zendle_2018_pgsi,core,none,2026-12-16
 zeng_2016_las,core,none,2026-11-09
 zeng_2016_neo_deliberation,core,none,2026-11-09
 zeng_2016_neo_dutifulness,core,none,2026-11-09

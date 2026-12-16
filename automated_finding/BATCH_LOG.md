@@ -29463,6 +29463,57 @@ itemtext_provenance rows; lead statuses and notes updated in place.
 
 **Uploaded 2026-12-16** by Claude (Ben, in-session: "go ahead and do the upload"): all 150 response tables to the item_response_warehouse_12 draft (244 -> 394 tables), 150/150 row-count verified, from the frozen copy `~/irw-wt/upload-1216b`. Ben publishes.
 
+## 2026-12-16d — the 2026-12-16 sweep's unworked leads: 23 tables, 155,870 responses from 5 deposits; no item text
+
+Leads lane, third file. Every unworked row of `leads/repos_leads_2026-12-16.csv` (57) was looked at with the
+2026-12-16b method unchanged (Mendeley `blocked_access` rows left alone; Dataverse/figshare/OSF failures retried).
+Raw downloads in `~/irw-wt/raw-1216L/` dirs 602-673 (dir = 600 + row). All 23 tables pass `irw-validate --profile
+upload` and `irw_lint_covariates.py` (0 errors, 0 warnings). **Not uploaded.** Staged in `automated_finding/irw_output/`
+beside the 2026-12-16b/c tables (255 CSVs in all).
+
+**Outcomes** (57 rows): 5 shipped (5 scripts), 39 rejected_content, 2 skipped_pii, 2 blocked_licence, 9 still unworked
+(download blocked, see below). Two of the shipped/rejected rows and four of the unworked ones are the same deposits as
+2026-12-14d rows (L32 = 14d L155, L42 = L91, L43 = L90, L65 = L146); rows 5 and 72 are one CSV.
+
+**Shipped:** zendle_2018_pgsi (66,798; PLOS ONE loot-box survey, 7,422 gamers, PGSI 0-3), liu_2026_genai x7 (56,871;
+801 Chinese master's students: generative-AI use, AI literacy, digital literacy, institutional support,
+conversational-AI dependence, echo chamber, independent judgment), lozano_2026_work_climate (14,328; 597 emergency
+department staff in Chile and Spain, 24 items), nimmawitt_2020 x5 (10,833; 226 Thai psychiatrists: Thai MBI 0-6 and
+four Thai PCI parts 1-4), yulianto_2026_aichat x9 (7,040; 220 Indonesian students, UTAUT2-style chatbot acceptance).
+
+**Judgement calls in the shipped scripts:** liu_2026 -- licence from DataCite (CC BY 4.0; the figshare API gives none);
+answers are Chinese anchor text coded from the deposit's own Codebook sheet; the eight true/false news-judgment items
+(G1-G8) are left out (no answer key). lozano -- 6 rows repeat the row directly above on all 24 items and on age, gender
+and profession and are dropped as repeat submissions (603 -> 597); the omnibus item OI41 is left out; contract code 5
+is folded into permanent, as the authors' script does. nimmawitt -- two consecutive rows identical on all 48 answers,
+the second dropped (227 -> 226); demographics sit on another sheet with no id and are not carried. zendle -- the .sav
+value labels read 1-4 but the stored values are 0-3 (PGSI scoring), kept; 5,729 straightliners and 6,975 repeated rows
+are almost all all-0 answers, expected on a gambling screener, pinned. yulianto -- 2 straightliners pinned.
+
+**Rejections, by reason:** varied rows repeated exactly (L3 62 of 100, L13, L17, L18 234 of 483); between-block r above
+within-block r (L21); no codebook naming the constructs (L22 gamblification, clean data with codes only -- coin flip;
+L24 Indonesian items with no item-to-scale key); L9 (exactly 100 SMEs, between-block r .57 vs within .67 -- coin flip);
+heterogeneous single questions (L5/L72 local-issue concern ratings, L8 course evaluation); single items, experiments,
+third-party survey re-analyses (L15, L28, L29, L30 LAPOP, L31 490 MB); N < 100 (L2, L4, L6); table images or summary
+tables only (L35, L46, L48); SPSS output only (L65); measurements, reviews and household-economics files (the rest).
+
+**PII skips (2):** L10 (OSF, CC0: the ID column is respondents' first names), L73 (Kobo export with names and phones).
+
+**Blocked licence (2):** L11 (OSF loot-box study, no licence), L52 (IFPRI household survey).
+
+**Still unworked (9), retried 2026-12-16:** Harvard Dataverse 403 restricted (L32, L33, L42, L43, L44, L45, L69, L71),
+400 guestbook (L34); DANS restricted (L41); DataverseNL restricted (L50, CC BY-NC). Every one has a note.
+
+**Item text (Ben's 2026-12-16 scope change).** None shipped. Held, register rows written: liu_2026_genai
+(LIU-2026-GENAI-BATTERY: C is the Wang, Rau & Yuan 2022 AI literacy scale, B a published generative-AI usage scale;
+Chinese wording in the deposit's Codebook sheet), nimmawitt PCI (PCI-GREENGLASS, Thai wording in S1 File); held under
+existing rows: zendle (PGSI hold; English wording in the .sav labels), nimmawitt MBI (MBI-HSS block). Codes only, not
+shipped: yulianto, lozano. One provenance row per table; no mapping_verification rows and no issues-page entries.
+
+Staged: 23 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 2 register
+rows; lead statuses and notes updated in place. Covariate labels: zendle_2018_pgsi (.sav) harvested with
+`harvest.py --commit` after this commit; `build.py` waits until the tables are live.
+
 ## 2026-12-16c — the 2026-12-14d sweep's unworked leads: 82 tables, 265,323 responses from 12 deposits; 5 item text tables
 
 Leads lane, second file (Ben, in-session: "should we work some of the old leads?" -- "yes"). Every unworked row of
