@@ -14,7 +14,7 @@
 #          (0/1); rt in seconds; date = seconds since the first day in that
 #          game's data (relative, day resolution).
 
-source("irw_recipe_helpers.R")
+source("irw_recipe_helpers.R", local = TRUE)
 
 games <- list(
   addition       = list(osf = "a9vr8", sha256 = "e95bdd7c0fad5f5aff2fd70eaf3b1bb3fa83c04128b3ec2a67947359433839ac"),

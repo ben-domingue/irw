@@ -24,7 +24,7 @@
 #
 # Written 2026-12-16 against the ESS11 e04_3 codebook (shipped in the zip).
 
-source("irw_recipe_helpers.R")
+source("irw_recipe_helpers.R", local = TRUE)
 
 edition <- "ESS11e04_3"
 raw_dir <- "raw/ess"
@@ -106,6 +106,6 @@ for (b in names(batteries)) {
     df <- recipe_canonical(long)
     s <- recipe_summary(df); s$sha256 <- recipe_hash(df)
     message(tab, " (not yet pinned): ", paste(names(s), unlist(s), sep = " = ", collapse = ", "))
-    utils::write.csv(df, paste0(tab, ".csv"), row.names = FALSE, na = "")
+    recipe_write_csv(df, paste0(tab, ".csv"))
   } else recipe_output(long, tab, expect[[b]])
 }

@@ -47,7 +47,7 @@ recipe_canonical <- function(df) {
   df[] <- lapply(df, function(v) { attributes(v) <- NULL; v })
   resp_level <- intersect(c("resp_raw", "wave", "treat", "rt", "date"), names(df))
   rest <- setdiff(names(df), c("id", "item", "resp", resp_level))
-  df <- df[, c("id", "item", "resp", resp_level, sort(rest))]
+  df <- df[, c("id", "item", "resp", resp_level, sort(rest, method = "radix"))]
   # method = "radix" sorts strings bytewise (C locale) whatever the machine's
   # locale, so the hash is the same everywhere. The default method follows
   # LC_COLLATE and gave different orders in C and en_US.UTF-8.
@@ -66,11 +66,29 @@ recipe_summary <- function(df) {
        resp_na = sum(is.na(df$resp)))
 }
 
+# The canonical CSV. Written through a binary connection so lines end in "\n"
+# on every platform: a text-mode file on Windows gets "\r\n" and a different
+# hash.
+recipe_write_csv <- function(df, path) {
+  con <- file(path, open = "wb")
+  on.exit(close(con))
+  utils::write.csv(df, con, row.names = FALSE, na = "")
+  invisible(path)
+}
+
 recipe_hash <- function(df) {
   f <- tempfile(fileext = ".csv")
   on.exit(unlink(f))
-  utils::write.csv(df, f, row.names = FALSE, na = "")
+  recipe_write_csv(df, f)
   recipe_sha256(f)
+}
+
+# The irw R package's irw_build() sets options(irw.recipe_log) to an
+# environment and collects each table from it, with whether it matched.
+recipe_log <- function(table, df, matched, got, out) {
+  log <- getOption("irw.recipe_log")
+  if (is.environment(log))
+    assign(table, list(data = df, matched = matched, got = got, path = out), envir = log)
 }
 
 # Canonicalise, compare with IRW's copy, write the CSV.
@@ -84,7 +102,8 @@ recipe_output <- function(df, table, expect, out_dir = ".") {
             paste(names(got), vapply(got, function(v) format(v, scientific = FALSE), ""),
                   sep = " = ", collapse = ", "))
     out <- file.path(out_dir, paste0(table, ".csv"))
-    utils::write.csv(df, out, row.names = FALSE, na = "")
+    recipe_write_csv(df, out)
+    recipe_log(table, df, FALSE, got, out)
     return(invisible(df))
   }
   ok <- mapply(function(a, b) isTRUE(all.equal(a, b)), got[names(expect)], expect)
@@ -94,7 +113,8 @@ recipe_output <- function(df, table, expect, out_dir = ".") {
   if (all(ok)) message(table, ": matches the published fingerprint.")
   else warning(table, ": differs from the published fingerprint (see MISMATCH above).", call. = FALSE)
   out <- file.path(out_dir, paste0(table, ".csv"))
-  utils::write.csv(df, out, row.names = FALSE, na = "")
+  recipe_write_csv(df, out)
   message("Wrote ", out)
+  recipe_log(table, df, all(ok), got, out)
   invisible(df)
 }

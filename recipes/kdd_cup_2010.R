@@ -43,7 +43,7 @@
 #          recipe uses the correct rules; ids, items and
 #          responses match IRW's copies exactly.
 
-source("irw_recipe_helpers.R")
+source("irw_recipe_helpers.R", local = TRUE)
 
 sets <- list(
   cmu_algebra_2006          = list(stem = "algebra_2005_2006", master = TRUE,
