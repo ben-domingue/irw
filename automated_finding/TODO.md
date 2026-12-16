@@ -1,5 +1,29 @@
 # IRW Automated Finding — TODO
 
+## Dryad re-mine with the API key — handoff (2026-12-16)
+
+Ben, 2026-12-16: "we should do a dryad search ... to at least get a sense". Not started; this is the handoff.
+
+- **Why now.** Authenticated Dryad works as of #3930 (`dryad_auth.py`): `DRYAD_CLIENT_ID`/`DRYAD_CLIENT_SECRET` are exported by
+  Ben's `~/.bashrc`, so any local shell gets a self-renewing token; `/api/v2/test` answered "Welcome application owner Ben
+  Domingue", and two file downloads that 401'd that morning returned real CSVs. The cloud routines stay anonymous (Ben:
+  no need to add the variables there).
+- **What has been searched so far.** Never a Dryad-only pass. The monthly logged Dryad as completed on 228 distinct terms
+  (Aug-Dec), but 403s cost it most terms from November on (19/125 on 12-09); hand sweeps don't record per-source coverage.
+  Per-file downloads have answered 401 anonymously since 2026-08-26 (BATCH_LOG 2026-08-26).
+- **The ledger.** 470 Dryad keys in `repo_triage_seen_keys.csv`, 422 triaged since 2026-08-26: 170 human_assistance, 155
+  no_usable_file, 50 below_min_n, 32 not_item_response, 10 good. First check whether those verdicts were made on file
+  contents at all (if downloads 401'd, a no_usable_file/human_assistance verdict may be an artefact); if so, drop them with
+  `seen_ledger.py drop ... --apply` and re-triage.
+- **Plan, pilot first** (feedback: pilot on ~10 before scale). (1) `python3 irw_discover_updated.py <terms> --sources dryad
+  --out runs/dryad_pilot.csv` on ~30 terms from `TERM_LIST`, then triage with `--retriage`; report hits per term, `good`
+  rate, and any 429s. (2) If it earns its keep, run `TERM_LIST` plus the last two months' sweep terms the same way, and
+  re-triage the suspect ledger keys.
+- **Rate limit.** A token raises Dryad's limit but does not remove it: eco hit 429 on everything after ~220 requests in an
+  hour (eco BATCH_LOG batch 37), anonymous and authenticated alike, and the limit resets per clock hour. Pace it.
+- **Record.** Log the terms in `search_terms_log.csv` with a note naming the Dryad-only pass; leads to
+  `leads/dryad_leads_<date>.csv`.
+
 ## Repos leads 2026-12-16b/c/d (the 2026-12-14, 2026-12-14d and 2026-12-16 sweeps' unworked leads)
 
 Full write-up in `BATCH_LOG.md` (2026-12-16b, 16c, 16d). Worktree `~/irw-wt/leads-1216`, branch `ben-domingue/repos-leads-2026-12-16`.
@@ -8,13 +32,14 @@ Full write-up in `BATCH_LOG.md` (2026-12-16b, 16c, 16d). Worktree `~/irw-wt/lead
 - [ ] `python3 metadata/covariate_labels/build.py` and committing covariate_labels.csv waits until Ben publishes the shard 12 draft and the weekly pipeline picks the tables up (build.py skips tables not in metadata/metadata.csv); covers the 16c .sav scripts below too.
 - [x] 16c: upload the 82 tables (kurniawan_2026_*, liu_lee_2025_*, tsvetkova_2026_*, hsiao_2025_sfa_*, colot_2026_*, rosli_2025_*, chandra_2026_mv_*, jiang_2025_*, elshaer_2024_*, yan_2022_*, neumann_2021_psm, mohamud_2026_*) and the 5 jiang_2025 `__items.csv` when Ben says so; stamp after. Uploaded 2026-12-16 by Claude (Ben: "yes upload those new ones"): the 82 tables to the item_response_warehouse_12 draft (394 -> 499 with 16d), row-count verified; their 5 jiang_2025 item text tables to the irw_text_4 draft (411 -> 416), verified and stamped. Ben publishes.
 - [x] 16c: covariate-label harvest for liu_lee_2025_intercultural and tsvetkova_2026_cape (.sav), 2026-12-16.
-- [ ] 16c: Ben's calls -- CAPE-2026 item text (Barrett is a deposit author: depositor-originated ship?); L162 Romania licence ask; coin-flip exclusions L38/L39 OPTIMA, L47, L71.
+- [x] 16c coin flips (L38/L39 OPTIMA, L47, L71): Ben 2026-12-16, "leave those out". L162 Romania: not a licence ask after all -- `ipaddr` holds IP addresses (2,206 of 2,567 rows, 23 distinct), a whole-candidate PII skip; reclassified skipped_pii. Still open: CAPE-2026 item text (see below).
 - [ ] 16c: Dryad L92, L93, L142 need a `DRYAD_TOKEN` (eco repo `lib/eco_common.R` download_dryad pattern); 11 Dataverse rows restricted/guestbook.
 - [x] 16d: upload the 23 tables (liu_2026_genai_*, yulianto_2026_aichat_*, lozano_2026_work_climate, zendle_2018_pgsi, nimmawitt_2020_*) when Ben says so; stamp after. No item text (all held or codes only). Uploaded 2026-12-16 by Claude (Ben: "yes upload those new ones"): the 23 tables to the item_response_warehouse_12 draft (394 -> 499 with 16d), row-count verified. Ben publishes.
 - [x] 16d: covariate-label harvest for zendle_2018_pgsi (.sav), 2026-12-16.
-- [ ] 16d: Ben's calls -- coin-flip exclusions L22 (gamblification, 377 x 29, clean but codes only, no construct names), L9 (100 SMEs); 11 restricted/guestbook Dataverse/DANS rows stay unworked.
-- [ ] Coin-flip exclusions Ben may overrule: L92 (170 x 38, within-block r 0.31), L94 (104 client-therapist dyads).
-- [ ] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934, ~1,212 respondents) waits on a licence ask.
+- [x] 16d coin flips (L22 gamblification, L9 SMEs): Ben 2026-12-16, "leave those out". 11 restricted/guestbook Dataverse/DANS rows stay unworked.
+- [x] Coin flips L92, L94: Ben 2026-12-16, "leave those out".
+- [ ] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934, ~1,212 respondents): permission ask drafted 2026-12-16 in Ben's Gmail to the corresponding author (Poncette, JMIR Hum Factors 2024, 10.2196/57658); Ben sends. Build only once permission is confirmed.
+- [ ] **CAPE-2026 item text** (tsvetkova_2026_cape_*, register row CAPE-2026 = hold): Ben to rule whether the deposit authors wrote these items. If they did, the wording is the depositor's own and ships under the deposit's licence; if any block is a published scale (the lane saw resemblance, not a match), that block stays held.
 - [x] 16e: item text pass done 2026-12-16 over the 150 16b tables (BATCH_LOG 2026-12-16e): 42 shipped, 21 held, 87 not shipped.
 - [x] 16e: uploaded 2026-12-16 by Claude (Ben: "keep going with these various things"): the 42 `__items.csv` to the irw_text_4 draft (369 -> 411), 42/42 row-count verified, from a frozen copy in `~/irw-wt/upload-1216e`; stamped. Ben publishes. Tables: bauwens_2022_dli_{networked,open,participative,adaptive_agility,proactive_agility,leader_trust,digital_skills,adaptation}, bauwens_2022_s3_recycling, hartmann_2026_bev_{climate_concern,air_pollution_concern,intention,barriers,health_orientation}, zhang_2019_ai_{risk_likelihood,risk_impact,conf_develop,conf_manage,challenge_us,challenge_world,challenge_importance,us_china_coop}, sarker_2025_{protection_motivation,imp_room_wellness,imp_wellness_facilities,imp_health_safety,wellness_stay_intention,willingness_to_pay,word_of_mouth}, weil_2023_{vaccine_hesitancy,covid_risk}, li_2025_hanfu_{culture,product_quality,customer_service,cocreation,page_design,social_media}, dewara_2026_{business_strategy,business_performance,green_innovation,competitive_advantage}, alqerem_2025_vaccine_attitudes. (The 5 jiang_2025 files in the same folder belong to 16c.)
 - [ ] 16e holds (21, `itemtext_hold_2026-12-16.csv`, files in Dropbox data/itemtext/): 15 bauwens s3 third-party batteries, sarker grit + resilience, weil science_knowledge, li purchase_intention, alqerem vl_functional + vl_interactive; plus song_2018 (KHLS, not extracted). Release only on a located grant.
