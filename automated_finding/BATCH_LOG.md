@@ -7,6 +7,32 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-16f — Dryad check and Dryad-only pilot with the API key
+
+Ben, in-session: "dryad check and pilot: yes, please start". Credentials from Ben's `~/.bashrc` via `dryad_auth.py` (#3930).
+Worktree `~/irw-wt/dryad-pilot`, branch `ben-domingue/dryad-pilot-2026-12-16`.
+
+**Check.** 16 Dryad ledger keys triaged since 2026-08-26 (5 human_assistance, 5 no_usable_file, 3 below_min_n, 2
+not_item_response, 1 good) re-triaged with the token and `--ignore-seen-keys`: 15 identical verdicts; 1 moved from
+below_min_n to human_assistance (dryad.qc297, a later reader change, not the token). The ledger's Dryad verdicts were made
+on file contents; no reset needed. Every Dryad row reports `license_unknown*`: the triage code does not read Dryad's
+licence (all Dryad deposits are CC0), a warning only.
+
+**Pilot.** 30 random `TERM_LIST` terms, `--sources dryad`, then triage with `--retriage`. Search: all 30 terms completed in
+190 s, no 403 (the monthly's anonymous Dryad searches had been failing most terms since November). 278 candidates, 204 new
+to the ledger: 69 download_failed (66 of them 429 Too Many Requests: Dryad's hourly limit, during triage), 58
+human_assistance, 51 no_usable_file, 17 below_min_n, 7 not_item_response, 2 good. Step 2b: 23 recoverable_format, 12
+worth_retrying, 8 not_item_response, 8 aggregate_continuous, 7 human_review (archived to
+`human_review/human_review_dryad_2026-12-16.csv`). Whole run 12.5 minutes.
+
+**Good rows:** dryad.sbcc2fr3g (sleep quality and hypertension in petroleum workers, 1,420 x 10) and dryad.3tx95x6dp
+(APOE genotype, 121 x 2, almost certainly not an item battery). **Leads:** `leads/dryad_leads_2026-12-16.csv`, 114 rows
+unworked (2 good, 43 Step-2b leads, 69 download failures to retry).
+
+**Read.** With the key, Dryad search is fast and complete; the binding constraint is the per-hour download limit during
+triage (as eco found). Yield is in line with other repos (1% good, ~20% Step-2b leads). A full pass needs triage paced
+for datadryad.org (a longer per-domain delay) or split across hours, and the 66 rate-limited rows retried.
+
 ## 2026-12-16 — single deposit: CZYTEST (Chyl-Tanas et al. 2026, OSF dsxg4) — 1 table + 1 item text table
 
 Ben, in-session, pointed at https://osf.io/dsxg4/ (data for 10.1007/s10936-026-10335-9, J Psycholinguist Res) and asked
