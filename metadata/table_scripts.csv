@@ -5200,6 +5200,7 @@ kuyu_2026_perfectionism,data/kuyu_2026_compulsive_buying.py
 kuyu_2026_saas,data/kuyu_2026_compulsive_buying.py
 kuyu_2026_scs,data/kuyu_2026_compulsive_buying.py
 kyrkopoulou_2026_immigrants_greece,data/conjoint/kyrkopoulou_2026.R
+lacasse_2025_mask_dce,data/conjoint/lacasse_2025.R
 lai_2023_parent_relation_father,data/lai_2023_social_adaptability.py
 lai_2023_parent_relation_mother,data/lai_2023_social_adaptability.py
 lai_2023_peer_relationship,data/lai_2023_social_adaptability.py
