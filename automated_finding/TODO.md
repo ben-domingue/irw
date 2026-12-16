@@ -1,9 +1,15 @@
 # IRW Automated Finding — TODO
 
-## Repos leads 2026-12-16b (the 2026-12-14 sweep's 126 unworked leads) — 150 tables staged, NOT uploaded
+## Repos leads 2026-12-16b/c/d (the 2026-12-14, 2026-12-14d and 2026-12-16 sweeps' unworked leads)
 
 Full write-up in `BATCH_LOG.md` (2026-12-16b). Worktree `~/irw-wt/leads-1216`, branch `ben-domingue/repos-leads-2026-12-16`.
-- [ ] Upload the 150 tables in `~/irw-wt/leads-1216/automated_finding/irw_output/` when Ben says so; stamp after.
+- [x] 16b: 150 tables uploaded 2026-12-16 by Claude to the item_response_warehouse_12 draft (244 -> 394), 150/150 row-count verified, from `~/irw-wt/upload-1216b`; Ben publishes.
+- [x] 16b: covariate-label harvest done 2026-12-16 for the 6 lane scripts that read .sav/.dta (alqerem_2025_vaccine_literacy, bauwens_2022_digital_leadership, hartmann_2026_bev_health, kriner_2021_vax_mandates, run_2026_prof_development, zhang_2019_ai_attitudes; logs in ~/.cache/irw/covariate_labels/logs).
+- [ ] `python3 metadata/covariate_labels/build.py` and committing covariate_labels.csv waits until Ben publishes the shard 12 draft and the weekly pipeline picks the tables up (build.py skips tables not in metadata/metadata.csv); covers the 16c .sav scripts below too.
+- [ ] 16c: upload the 82 tables (kurniawan_2026_*, liu_lee_2025_*, tsvetkova_2026_*, hsiao_2025_sfa_*, colot_2026_*, rosli_2025_*, chandra_2026_mv_*, jiang_2025_*, elshaer_2024_*, yan_2022_*, neumann_2021_psm, mohamud_2026_*) and the 5 jiang_2025 `__items.csv` when Ben says so; stamp after.
+- [x] 16c: covariate-label harvest for liu_lee_2025_intercultural and tsvetkova_2026_cape (.sav), 2026-12-16.
+- [ ] 16c: Ben's calls -- CAPE-2026 item text (Barrett is a deposit author: depositor-originated ship?); L162 Romania licence ask; coin-flip exclusions L38/L39 OPTIMA, L47, L71.
+- [ ] 16c: Dryad L92, L93, L142 need a `DRYAD_TOKEN` (eco repo `lib/eco_common.R` download_dryad pattern); 11 Dataverse rows restricted/guestbook.
 - [ ] Coin-flip exclusions Ben may overrule: L92 (170 x 38, within-block r 0.31), L94 (104 client-therapist dyads).
 - [ ] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934, ~1,212 respondents) waits on a licence ask.
 - [ ] Item text cheap later for most of the 24 deposits (statements are in the export headers or the paper).

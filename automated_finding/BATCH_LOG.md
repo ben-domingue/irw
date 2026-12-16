@@ -29460,3 +29460,70 @@ saputra_2026_aisc_* and bauwens_2022_s3_*.
 
 **Item text:** none built. Staged: 150 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto +
 itemtext_provenance rows; lead statuses and notes updated in place.
+
+**Uploaded 2026-12-16** by Claude (Ben, in-session: "go ahead and do the upload"): all 150 response tables to the item_response_warehouse_12 draft (244 -> 394 tables), 150/150 row-count verified, from the frozen copy `~/irw-wt/upload-1216b`. Ben publishes.
+
+## 2026-12-16c — the 2026-12-14d sweep's unworked leads: 82 tables, 265,323 responses from 12 deposits; 5 item text tables
+
+Leads lane, second file (Ben, in-session: "should we work some of the old leads?" -- "yes"). Every unworked row of
+`leads/repos_leads_2026-12-14d.csv` (119) was looked at with the 2026-12-16b method unchanged (licence on the record,
+figshare through DataCite; reserved check, no hits; PII rules; pinned EXPECTED_DUP_ROWS / EXPECTED_STRAIGHTLINERS
+with every nonzero count examined; within- and between-block correlations). Raw downloads in `~/irw-wt/raw-1216L/`
+dirs 308-473 (dir = 300 + row). All 82 tables pass `irw-validate --profile upload` and `irw_lint_covariates.py`
+(0 errors, 0 warnings). **Not uploaded.** Staged in `automated_finding/irw_output/` beside the 2026-12-16b tables.
+
+**Outcomes** (119 rows): 12 shipped (12 scripts), 83 rejected_content, 3 skipped_pii, 5 blocked_licence, 16 still
+unworked (download blocked, see below).
+
+**Shipped:** tsvetkova_2026 x12 (113,848; CAPE: 962 students in five countries, PVQ-RR personal values plus eleven
+competence / expected-participation blocks), colot_2026 x3 (25,088; Philippine city employees, PSM / job satisfaction /
+service delivery), jiang_2025 x7 (21,318; metaverse English learning), yan_2022 x4 (18,879; GAD-7 format, PSS-10 format,
+brief need for closure, academic involution), liu_lee_2025 x12 (18,720; L2 self-efficacy, L2 grit, IDLE, WTC,
+intercultural competence), elshaer_2024 x3 (14,196), mohamud_2026 x9 (13,440; hospital information-security PMT),
+rosli_2025 x11 (11,180), hsiao_2025_sfa x8 (9,641), neumann_2021_psm (8,938; Zurich app users, 12-item PSM),
+chandra_2026_mv x8 (8,151), kurniawan_2026 x4 (1,924).
+
+**Judgement calls in the shipped scripts:** tsvetkova -- q2d_22 and q2d_43 are attention checks ("please tick the 'Like
+me' box"; all 962 passed), left out, and the competence blocks ship as stored (1 = most endorsing). yan -- row 1 of the
+workbook labels both C and D "Brief need for closure scale"; C (10 items, 0-4) is taken as perceived stress from its
+format and the file's own "Perceived stress" composite; the COVID-19 perceived-risk block (A1-A7, mean inter-item r
+.07) is left out. liu_lee -- AT1-3 / AW1-3 are exact copies of Q36-38 / Q48-50 and are not shipped twice; tables are
+liu_lee_2025_* because liu_2025_willingness_communicate already names another deposit. neumann -- fetched from 4TU
+directly; the gender codes (1/2) disagree with the codebook (0/1) and are left out. Pinned repeated rows: neumann 24
+(20 straightliners repeating each other), rosli 26 (24), kurniawan 8 (8), hsiao 5 (3), elshaer 2, yan 2, liu_lee 1.
+
+**Rejections, by reason:** varied rows repeated exactly (L37, L43, L46, L49, L52, L60, L64 -- 234 of 265 --, L65, L67,
+L68, L72); between-block r above within-block r (L28 pre/post metaverse experiment, L40); weak or single blocks (L16 67
+straightliners, L50 straightliners plus fractional item values, L70, L71 -- coin flips); no multi-item scale (L21/L22,
+L25, L44, L45, L47, L61, L73, L76, L97, L160, L165); OPTIMA academic-integrity surveys L38/L39 (4,560 + institutional
+files, heterogeneous opinion statements with "don't know" -- coin flip); composites only (L63); N < 100 (L13, L20, L24,
+L29); unreadable files (L117 corrupt .XLSX, L154 truncated .sav); SPSS output / summary tables / images only (L146,
+L147, L148, L149, L156); measurements, reviews, bibliometric, stock and institutional data (the rest).
+
+**PII skips (3):** names (L26, L34), e-mail addresses (L168).
+
+**Blocked licence (5):** L137, L145, L157 (no licence, custom terms); L164 (OSF, no licence; IP addresses in the file);
+L162 (Academic Integrity Romania 2018, 2,567 students: CC0 on the record but "use upon explicit acceptance from the
+authors" -- coin flip; row in `license_blocked_candidates.csv`).
+
+**Still unworked (16), retried 2026-12-16:** Harvard Dataverse 403 restricted (L88, L90, L91, L94, L138, L139, L141,
+L153, L155) or 400 guestbook (L116 PSM twins, L140); Dryad 401 (L92, L93, L142 -- the anonymous version-zip endpoint
+now answers 401 too, so these need a `DRYAD_TOKEN` as in the eco repo's `download_dryad()`); dataverse.cirad.fr reset
+(L95); L78 over the 300 MB limit.
+
+**Item text (Ben's 2026-12-16 scope change: item text for every shipped table where the wording is reachable).**
+Shipped for 5 tables: jiang_2025_{metaverse_technology, content_design, pedagogy_design, student_preference,
+intention_to_use}, from the deposit's Questionaire.docx (study-authored, CC BY; register row JIANG-2025-OWN, ship;
+`itemtext_verification/make_itemtext_jiang_2025.py`, `verify_jiang_2025.py` -> NO_ROUTE, order within a block is
+the printed order). Gates: normalize_nulls, validate_items --resp-csv (5 PASS), audit_batch --resp-dir (report at
+`runs/itemtext_audit_report_2026-12-16c.csv`, all PASS), irw-validate (clean), check_provenance (exit 0). No
+issues-page entry: every observed resp has an option row and no stem is blank or shared.
+Held, register rows written: liu_lee (LIU-LEE-2025-BATTERY + existing L2-GRIT), tsvetkova (SCHWARTZ block for PVQ-RR;
+CAPE-2026 hold -- Barrett, who led the Council of Europe competence framework, is a deposit author, so a
+depositor-originated ship may be open: Ben's call), neumann (PSM-PERRY), rosli (ROSLI-2025-TAM). Codes only, not
+shipped: kurniawan, hsiao, colot, chandra, elshaer, mohamud (paraphrase labels), yan (GAD-7 by format: a later pass
+could take the official Chinese GAD-7), jiang ease_of_use / usefulness (not in the docx). One provenance row per table.
+
+Staged: 82 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 5
+mapping_verification rows, 5 register rows; lead statuses and notes updated in place. Covariate labels: liu_lee and
+tsvetkova (.sav) harvested with `harvest.py --commit` after this commit; `build.py` waits until the tables are live.
