@@ -48,6 +48,25 @@ Full write-up in `BATCH_LOG.md` (2026-12-16); leads in `leads/repos_leads_2026-1
 - [ ] 57 unworked rows: 19 recoverable_format, 10 worth_retrying, 2 pii_suspected, 1 oversized (490 MB .dta, corruption
   perception), 25 non-Mendeley download failures. 15 Mendeley rows are blocked_access (see the Mendeley item below).
 
+## Repos monthly discovery+triage 2026-12-16 (mode 3, scheduled, full sweep)
+
+Full write-up in `BATCH_LOG.md` (2026-12-16g); leads in `leads/repos_leads_2026-12-16_monthly.csv` (renamed
+to avoid colliding with the hand-sweep/lead-working sessions' same-day `repos_leads_2026-12-16.csv` above).
+- [ ] **9 unworked leads**: 2 `good`, 1 `worth_retrying`, 6 `recoverable_format` (4 Zenodo re-reads,
+  2 Dataverse `resp_scale_mixed` files needing a split by instrument).
+- [ ] **488 backlog rows still owed** in `repo_triage_backlog.csv` (439 past this run's cap, 49 to
+  retry) — next scheduled run's `--backlog` pass works through these first.
+- [ ] **2 `aggregate_continuous` rows left unconfirmed, not in leads**: zenodo.25085268 (asphalt-mix
+  fatigue-life — likely an off-topic hit from the "fatigue" search term, not psychological data) and
+  zenodo.25251703 (curiosity dimensions/well-being — plausibly real per-item data, refined_reason
+  didn't confirm either way). Worth a human glance before the next "fatigue"-adjacent term is run.
+- [x] **Dryad coverage degraded again this run** (38/325 terms actually searched, rest 403 Forbidden
+  from `datadryad.org` directly) — same shape as 2026-11-25 through 2026-12-09 (52 → 19 → 19 → 38).
+  Explained by the Dryad check/pilot above (this same date): anonymous search is what's failing, the
+  authenticated `dryad_auth.py` path works cleanly, and Ben's decision is to keep this scheduled
+  routine anonymous and run Dryad separately, paced, with the token. Not a bug in this routine.
+- [ ] 3 `human_review` rows archived to `human_review/human_review_zenodo_2026-12-16.csv` — unread.
+
 ## Repos sweep 2026-12-14d (mode 3, 15 new topics x 9 languages) — 28 tables + 2 item text tables on the shard 12 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-12-14d); leads in `leads/repos_leads_2026-12-14d.csv`. Worktree `~/irw-wt/sweep-1214d`.
