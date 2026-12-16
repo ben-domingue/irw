@@ -217,6 +217,11 @@ python irw_discover_updated.py "search term 1" "search term 2" --out runs/candid
   term from its own prior runs so each pass only surfaces what's new. See
   `README.md`'s `irw_discover_monthly.py` entry for details; edit its
   `TERM_LIST` before relying on it, it's a starting draft.
+  Since 2026-12-16 a full run also searches the 200 least-recently-searched
+  repo-mode terms from `search_terms_log.csv` that are not in `TERM_LIST`
+  (`--old-terms N`, 0 to turn off), so terms from hand sweeps get re-checked
+  for new deposits. They run after `TERM_LIST` and log like any other term,
+  so a rotated term goes to the back of the queue.
 
 ## Step 2 — Triage
 
