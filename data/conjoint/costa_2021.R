@@ -81,7 +81,8 @@
 ##Condition shares are unequal (both 44%, quote 22%, issue 22%, neither 12%); no source gives the probabilities.
 ##OUTCOME rating: the deposit holds approval as text in two columns (Republican and Democrat conditions, both named
 ##"approval"); combined and coded 1 = Approve strongly ... 5 = Disapprove strongly, the codebook's order and study
-##2's coding. The question wording is not in the deposit ("Approval of legislator", codebook). All answered.
+##2's coding. The question wording is not in the deposit ("Approval of legislator", codebook);
+##the author supplied it by email 2026-12-16 (design_outcomes.csv). All answered.
 ##COVARIATES: cov_party_id7, cov_ideology, cov_gender (Prefer not to say -> NA), cov_age_group, cov_race,
 ##cov_issue_rank1, cov_issue_rank3, as answer text; blank -> NA. "Not sure" stays as text.
 ##
