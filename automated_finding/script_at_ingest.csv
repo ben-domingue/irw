@@ -3792,3 +3792,5 @@ zuniga_2026_filter_filter_use,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_purchase_int,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_skepticism,core,data/zuniga_2026_beauty_filter.py,2026-12-08
+ock_2024_sd3,core,data/ock_2024_dark_triad.py,2026-12-17
+ock_2024_cwb,core,data/ock_2024_dark_triad.py,2026-12-17
