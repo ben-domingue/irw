@@ -2436,6 +2436,9 @@ proano_2026_tax_knowledge,core,data/proano_2026_tax_culture.py,2026-12-14
 proano_2026_tax_morale,core,data/proano_2026_tax_culture.py,2026-12-14
 proano_2026_tax_service,core,data/proano_2026_tax_culture.py,2026-12-14
 proano_2026_tax_transparency,core,data/proano_2026_tax_culture.py,2026-12-14
+promis1acpa_pain_behavior,core,data/promis1acpa.py,2026-12-16
+promis1acpa_pain_interference,core,data/promis1acpa.py,2026-12-16
+promis1acpa_pain_quality,core,data/promis1acpa.py,2026-12-16
 promis_fatchg_fatigue,core,data/promis_fatchg.py,2026-12-16
 promis_fatchg_sleep_8b,core,data/promis_fatchg.py,2026-12-16
 prosetta_w1_bdi2,core,data/prosetta_w1.py,2026-12-16
