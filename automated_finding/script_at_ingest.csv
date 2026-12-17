@@ -2490,6 +2490,11 @@ pilathottathil_2024_pa,core,data/pilathottathil_2024_ai_mobile_banking.py,2026-1
 pilathottathil_2024_pi,core,data/pilathottathil_2024_ai_mobile_banking.py,2026-11-28
 pilathottathil_2024_satisfaction,core,data/pilathottathil_2024_ai_mobile_banking.py,2026-11-28
 pilathottathil_2024_usefulness,core,data/pilathottathil_2024_ai_mobile_banking.py,2026-11-28
+pilkonis_2016_cesd,core,data/pilkonis_2016_promis_wave2_depression.R,2026-12-16
+pilkonis_2016_phq9,core,data/pilkonis_2016_promis_wave2_depression.R,2026-12-16
+pilkonis_2016_promis_anger,core,data/pilkonis_2016_promis_wave2_depression.R,2026-12-16
+pilkonis_2016_promis_anxiety,core,data/pilkonis_2016_promis_wave2_depression.R,2026-12-16
+pilkonis_2016_promis_depression,core,data/pilkonis_2016_promis_wave2_depression.R,2026-12-16
 pillai_2026_auditory,core,data/pillai_2026_auditory/pillai_2026_auditory.R,2026-11-25
 pimchangthong_2026_ai_technostress,core,data/pimchangthong_2026_ai_technostress.py,2026-11-25
 pimchangthong_2026_job_burnout,core,data/pimchangthong_2026_ai_technostress.py,2026-11-25
@@ -2563,6 +2568,9 @@ proano_2026_tax_knowledge,core,data/proano_2026_tax_culture.py,2026-12-14
 proano_2026_tax_morale,core,data/proano_2026_tax_culture.py,2026-12-14
 proano_2026_tax_service,core,data/proano_2026_tax_culture.py,2026-12-14
 proano_2026_tax_transparency,core,data/proano_2026_tax_culture.py,2026-12-14
+promis1acpa_pain_behavior,core,data/promis1acpa.py,2026-12-16
+promis1acpa_pain_interference,core,data/promis1acpa.py,2026-12-16
+promis1acpa_pain_quality,core,data/promis1acpa.py,2026-12-16
 promis1peds_anger,core,data/promis1_peds_supp.py,2026-12-16
 promis1peds_anger_proxy,core,data/promis1_peds_supp.py,2026-12-16
 promis1peds_anxiety,core,data/promis1_peds_supp.py,2026-12-16
@@ -2609,11 +2617,6 @@ promis_copd_social_dsa,core,data/promis_copd.py,2026-12-16
 promis_copd_social_roles,core,data/promis_copd.py,2026-12-16
 promis_fatchg_fatigue,core,data/promis_fatchg.py,2026-12-16
 promis_fatchg_sleep_8b,core,data/promis_fatchg.py,2026-12-16
-promis_sud_alcohol_sf,core,data/promis_sud.py,2026-12-16
-promis_sud_appeal,core,data/promis_sud.py,2026-12-16
-promis_sud_pmq,core,data/promis_sud.py,2026-12-16
-promis_sud_rx_abuse,core,data/promis_sud.py,2026-12-16
-promis_sud_severity,core,data/promis_sud.py,2026-12-16
 promis_moa_depression,core,data/promis_moa.py,2026-12-16
 promis_moa_fatigue,core,data/promis_moa.py,2026-12-16
 promis_moa_physfunc,core,data/promis_moa.py,2026-12-16
@@ -2623,6 +2626,11 @@ promis_sleepwake_global,core,data/promis_sleepwake.py,2026-12-16
 promis_sleepwake_psqi,core,data/promis_sleepwake.py,2026-12-16
 promis_sleepwake_sleep_dist,core,data/promis_sleepwake.py,2026-12-16
 promis_sleepwake_sleep_imp,core,data/promis_sleepwake.py,2026-12-16
+promis_sud_alcohol_sf,core,data/promis_sud.py,2026-12-16
+promis_sud_appeal,core,data/promis_sud.py,2026-12-16
+promis_sud_pmq,core,data/promis_sud.py,2026-12-16
+promis_sud_rx_abuse,core,data/promis_sud.py,2026-12-16
+promis_sud_severity,core,data/promis_sud.py,2026-12-16
 promisnp_adult_anxiety,core,data/promisnp.py,2026-12-16
 promisnp_adult_depression,core,data/promisnp.py,2026-12-16
 promisnp_adult_fatigue,core,data/promisnp.py,2026-12-16
@@ -3782,6 +3790,3 @@ zuniga_2026_filter_filter_use,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_purchase_int,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_skepticism,core,data/zuniga_2026_beauty_filter.py,2026-12-08
-promis1acpa_pain_behavior,core,data/promis1acpa.py,2026-12-16
-promis1acpa_pain_interference,core,data/promis1acpa.py,2026-12-16
-promis1acpa_pain_quality,core,data/promis1acpa.py,2026-12-16

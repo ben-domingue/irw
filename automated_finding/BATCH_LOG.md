@@ -29766,3 +29766,43 @@ and rewrote ~370 existing held files to the NA-token form (values unchanged).
 **Records:** 63 itemtext_provenance rows rewritten in place (42 shipped, 21 held) and 25 not-shipped notes refined
 (kriner, amelia, song, dacorte, lv), uploaded blank; 42 mapping_verification rows (41 data_labels NOT_NEEDED, dewara
 NO_ROUTE); 16 register rows (8 ship, 8 hold).
+
+## 2026-12-17 — HealthMeasures Dataverse round (PROMIS, Neuro-QOL, NIH Toolbox)
+
+Started from the on-request data survey (oneoff/by-request-survey-2026-12-16/). All deposits are CC0 1.0 with no
+terms of use; Ben downloaded the 12 guestbook-gated ones (guestbook 110 asks contact details and intended use only),
+checked against the Harvard Dataverse API and General Terms of Use and the Community Norms (#3958, #3960). Raw files
+live outside the repo in Dropbox `raw_healthmeasures/<DOI suffix>/`; every script takes that folder as its argument.
+All tables uploaded to the item_response_warehouse_12 draft (row counts verified); release is Ben's.
+
+| PR | deposit | prefix | tables |
+|---|---|---|---|
+| #3954 | FJCABY, WVHAGN, YF7SU1, WLFEUV, UDMFYV, BWKB4W (open) | prosetta_w1/w2/w3_, neuroqolw2_, pf_floorceiling_, promis_fatchg_ | 87 |
+| #3962 | ZDIITC Wave 2 Depression (script from #1695) | pilkonis_2016_ | 5 |
+| #3961 | EWC1YO Wave 2 Mode of Administration | promis_moa_ | 3 |
+| #3963 | IBWSUD PROMIS 1 Pediatric Supplement | promis1peds_ | 18 |
+| #3964 | CYJ7NG Wave 2 Arthritis | fries_2011_promis_w2_ra_ | 5 |
+| #3969 | VLCJUE Substance Use | promis_sud_ | 5 |
+| #3970 | RKNXL9 Social Supplement | promis1ss_ | 11 |
+| #3966 | UOQNJF Wave 2 COPD | promis_copd_ | 15 |
+| #3971 | TJ9MNM Neuropathic Pain (adult + peds) | promisnp_ | 21 |
+| #3967 | 5JAACI ACPA Supplement | promis1acpa_ | 3 |
+| #3968 | XESLRZ "PROMIS 2 Sleep Wake" (data are the PROMIS 1 sleep calibration, Buysse 2010) | promis_sleepwake_ | 6 |
+| #3972 | FF4DI7 NIH Toolbox Norming | nihtbnorm_ | 84 |
+
+**Not built:** RJ9PQC (PROMIS 2 pediatric) is byte-identical to QOO7QX, already in IRW as `forrest_2021_*`
+(and `PROMISPME_Forrest_2021_*`, a twin tracked in #3834). The 12 request-access HealthMeasures deposits
+(e.g. TOAOE8 Restore GI, #515) were not requested.
+
+**Item text:** none shipped. PROMIS, Neuro-QOL and NIH Toolbox wording is HealthMeasures' (ruling 2026-09-05);
+legacy instruments in these deposits are left for a later item-text pass.
+
+**Judgment calls flagged for review (each in its PR body):** promis1ss emotional vs informational support items
+assigned by wording (two items held); nihtbnorm emotion item-to-measure membership inferred from the deposit's
+scores; promis_copd keeps both bank and short-form copies of an item, told apart by `trial_form`; promis_sleepwake
+value labels run opposite to the data on 20 items (raw codes shipped, noted); promis_moa mode = `treat` with
+`cov_study_mode`; fries_2011 paper matched by sample size (451).
+
+**Also:** tags for all 263 tables (#3982, claude-auto); `Source via = HealthMeasures` on 314 tables including the
+older promis1wave1_, neuroqol1b_, fischer_2018_, FACIT_YOUNT_2021_, PROMISPFUE_ and evpromisi_stone_2021_ (#3984),
+with the fetch note in Rpkg#259 and Python-pkg#173.

@@ -5666,6 +5666,11 @@ pilathottathil_2024_pa,core,none,2026-11-28
 pilathottathil_2024_pi,core,none,2026-11-28
 pilathottathil_2024_satisfaction,core,none,2026-11-28
 pilathottathil_2024_usefulness,core,none,2026-11-28
+pilkonis_2016_cesd,core,https://dataverse.harvard.edu/api/access/datafile/2720638,2026-12-16
+pilkonis_2016_phq9,core,https://dataverse.harvard.edu/api/access/datafile/2720638,2026-12-16
+pilkonis_2016_promis_anger,core,https://dataverse.harvard.edu/api/access/datafile/2720638,2026-12-16
+pilkonis_2016_promis_anxiety,core,https://dataverse.harvard.edu/api/access/datafile/2720638,2026-12-16
+pilkonis_2016_promis_depression,core,https://dataverse.harvard.edu/api/access/datafile/2720638,2026-12-16
 pillai_2026_auditory,core,https://osf.io/f38ks,2026-11-25
 pimchangthong_2026_ai_technostress,core,none,2026-11-25
 pimchangthong_2026_attitude,core,none,2026-11-15
@@ -5812,6 +5817,9 @@ proano_2026_tax_morale,core,https://ndownloader.figshare.com/files/72304324,2026
 proano_2026_tax_service,core,https://ndownloader.figshare.com/files/72304324,2026-12-14
 proano_2026_tax_transparency,core,https://ndownloader.figshare.com/files/72304324,2026-12-14
 prokop_2021_digital_services,conj,https://dataverse.harvard.edu/api/access/datafile/4468009,2026-10-08
+promis1acpa_pain_behavior,core,https://dataverse.harvard.edu/api/access/datafile/2699344,2026-12-16
+promis1acpa_pain_interference,core,https://dataverse.harvard.edu/api/access/datafile/2699344,2026-12-16
+promis1acpa_pain_quality,core,https://dataverse.harvard.edu/api/access/datafile/2699344,2026-12-16
 promis1peds_anger,core,https://dataverse.harvard.edu/api/access/datafile/2721001,2026-12-16
 promis1peds_anger_proxy,core,https://dataverse.harvard.edu/api/access/datafile/2721001,2026-12-16
 promis1peds_anxiety,core,https://dataverse.harvard.edu/api/access/datafile/2721001,2026-12-16
@@ -5858,11 +5866,6 @@ promis_copd_social_dsa,core,https://dataverse.harvard.edu/api/access/datafile/29
 promis_copd_social_roles,core,https://dataverse.harvard.edu/api/access/datafile/2911723,2026-12-16
 promis_fatchg_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/4822553,2026-12-16
 promis_fatchg_sleep_8b,core,https://dataverse.harvard.edu/api/access/datafile/4822553,2026-12-16
-promis_sud_alcohol_sf,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
-promis_sud_appeal,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
-promis_sud_pmq,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
-promis_sud_rx_abuse,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
-promis_sud_severity,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
 promis_moa_depression,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
 promis_moa_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
 promis_moa_physfunc,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
@@ -5872,6 +5875,11 @@ promis_sleepwake_global,core,https://dataverse.harvard.edu/api/access/datafile/2
 promis_sleepwake_psqi,core,https://dataverse.harvard.edu/api/access/datafile/2720637,2026-12-16
 promis_sleepwake_sleep_dist,core,https://dataverse.harvard.edu/api/access/datafile/2720637,2026-12-16
 promis_sleepwake_sleep_imp,core,https://dataverse.harvard.edu/api/access/datafile/2720637,2026-12-16
+promis_sud_alcohol_sf,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
+promis_sud_appeal,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
+promis_sud_pmq,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
+promis_sud_rx_abuse,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
+promis_sud_severity,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
 promisnp_adult_anxiety,core,https://dataverse.harvard.edu/api/access/datafile/3194521,2026-12-16
 promisnp_adult_depression,core,https://dataverse.harvard.edu/api/access/datafile/3194521,2026-12-16
 promisnp_adult_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/3194521,2026-12-16
@@ -9331,6 +9339,3 @@ zuniga_2026_filter_filter_use,core,none,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,none,2026-12-08
 zuniga_2026_filter_purchase_int,core,none,2026-12-08
 zuniga_2026_filter_skepticism,core,none,2026-12-08
-promis1acpa_pain_behavior,core,https://dataverse.harvard.edu/api/access/datafile/2699344,2026-12-16
-promis1acpa_pain_interference,core,https://dataverse.harvard.edu/api/access/datafile/2699344,2026-12-16
-promis1acpa_pain_quality,core,https://dataverse.harvard.edu/api/access/datafile/2699344,2026-12-16
