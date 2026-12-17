@@ -3678,3 +3678,6 @@ zuniga_2026_filter_filter_use,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_purchase_int,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_skepticism,core,data/zuniga_2026_beauty_filter.py,2026-12-08
+promis1acpa_pain_behavior,core,data/promis1acpa.py,2026-12-16
+promis1acpa_pain_interference,core,data/promis1acpa.py,2026-12-16
+promis1acpa_pain_quality,core,data/promis1acpa.py,2026-12-16
