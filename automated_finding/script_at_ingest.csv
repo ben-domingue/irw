@@ -2518,6 +2518,11 @@ promis1ss_sf36_re,core,data/promis1_social_supp.py,2026-12-16
 promis1ss_sf36_rp,core,data/promis1_social_supp.py,2026-12-16
 promis_fatchg_fatigue,core,data/promis_fatchg.py,2026-12-16
 promis_fatchg_sleep_8b,core,data/promis_fatchg.py,2026-12-16
+promis_sud_alcohol_sf,core,data/promis_sud.py,2026-12-16
+promis_sud_appeal,core,data/promis_sud.py,2026-12-16
+promis_sud_pmq,core,data/promis_sud.py,2026-12-16
+promis_sud_rx_abuse,core,data/promis_sud.py,2026-12-16
+promis_sud_severity,core,data/promis_sud.py,2026-12-16
 promis_moa_depression,core,data/promis_moa.py,2026-12-16
 promis_moa_fatigue,core,data/promis_moa.py,2026-12-16
 promis_moa_physfunc,core,data/promis_moa.py,2026-12-16

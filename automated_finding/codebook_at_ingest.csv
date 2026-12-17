@@ -5767,6 +5767,11 @@ promis1ss_sf36_re,core,https://dataverse.harvard.edu/api/access/datafile/2710364
 promis1ss_sf36_rp,core,https://dataverse.harvard.edu/api/access/datafile/2710364,2026-12-16
 promis_fatchg_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/4822553,2026-12-16
 promis_fatchg_sleep_8b,core,https://dataverse.harvard.edu/api/access/datafile/4822553,2026-12-16
+promis_sud_alcohol_sf,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
+promis_sud_appeal,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
+promis_sud_pmq,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
+promis_sud_rx_abuse,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
+promis_sud_severity,core,https://dataverse.harvard.edu/api/access/datafile/3138367,2026-12-16
 promis_moa_depression,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
 promis_moa_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
 promis_moa_physfunc,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
