@@ -620,3 +620,154 @@ bauwens_2022_s3_inhib_literacy,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bau
 bauwens_2022_s3_inhib_tech_support,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
 bauwens_2022_s3_inhib_involvement,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
 bauwens_2022_s3_recycling,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+promis_sleepwake_eq5d3l,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_eq5d3l,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_ess,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_ess,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_global,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_global,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_psqi,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_psqi,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_dist,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_dist,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_imp,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_imp,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+bellaert_2022_bite,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_bite,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_bite,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_bdi13,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_bdi13,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_swls,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_swls,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_cas,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_cas,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_neo_hostility,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_neo_hostility,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_ssq6_number,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_ssq6_number,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_ssq6_satisfaction,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_ssq6_satisfaction,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_aq12,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_aq12,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+miyagawa_2024_cs,cov_study,1,Study 1 (CSstudy1SPSSdatasetN573shared.sav),data/miyagawa_2024_compassion.py,(set by the script from the file read),
+miyagawa_2024_cs,cov_study,2,Study 2 (CSStudy2SPSSN590datasetShared.sav),data/miyagawa_2024_compassion.py,(set by the script from the file read),
+miyagawa_2024_cs,cov_study,3,Study 3 (CSstudy3Time1N579spssdatasetShared.sav and CSstudy3TestRetestN417.sav),data/miyagawa_2024_compassion.py,(set by the script from the file read),
