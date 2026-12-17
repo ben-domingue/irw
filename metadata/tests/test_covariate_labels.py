@@ -206,6 +206,72 @@ class ManualPairsTest(unittest.TestCase):
         self.assertEqual([r["label"] for r in rows], ["hombre"])
 
 
+spec_p = importlib.util.spec_from_file_location("covlab_promote", META / "covariate_labels" / "promote_pending.py")
+pp = importlib.util.module_from_spec(spec_p)
+spec_p.loader.exec_module(pp)
+
+
+class PendingTest(unittest.TestCase):
+    """build.py --pending for not-yet-live tables, and stage 23 promoting them (#3953)."""
+
+    def test_pending_builds_only_tables_that_are_not_live(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / "data").mkdir()
+            (d / "logs").mkdir()
+            (d / "data" / "s.py").write_text(SCRIPT)
+            ev = [read({"GENERO": {"1": "hombre", "2": "mujer"}}, {"GENERO": {"1": 10, "2": 12}}),
+                  write("old", {"cov_gender": cov(["1", "2"], {"1": 4, "2": 5})}),
+                  write("new", {"cov_gender": cov(["1", "2"], {"1": 6, "2": 7})})]
+            with open(d / "logs" / "s.jsonl", "w") as f:
+                for e in ev:
+                    f.write(json.dumps(e) + "\n")
+            tables, rows, record, _ = cb.build_pending(d / "logs", ["s"], {"old"}, [], d / "data")
+            pend, pend_cov = d / "p.csv", d / "pc.csv"
+            cb.write_csv(pend, [dict(table="new", covariate="cov_x", code="1", label="stale"),
+                                dict(table="other", covariate="cov_x", code="1", label="kept")], cb.COLUMNS)
+            cb.merge_pending(tables, rows, record, pend, pend_cov)
+            got = cb.read_csv(pend)
+        self.assertEqual(tables, {"new"})
+        self.assertEqual([(r["table"], r["covariate"], r["label"]) for r in got],
+                         [("new", "cov_gender", "hombre"), ("new", "cov_gender", "mujer"), ("other", "cov_x", "kept")])
+
+    def test_promote_moves_live_tables_and_keeps_the_rest(self):
+        lab = lambda t, c, k, v: dict(table=t, covariate=c, code=k, label=v)
+        rec = lambda t, c: dict(table=t, covariate=c, script="data/s.py", source_column="X", status="included",
+                                reason="", n_codes="1", n_labelled="1", unlabelled_codes="")
+        live = {"a", "b", "new"}
+        labels = [lab("a", "cov_x", "1", "live wins")]
+        coverage = [rec("a", "cov_x")]
+        pending = [lab("a", "cov_x", "1", "pending loses"), lab("new", "cov_y", "1", "yes"),
+                   lab("later", "cov_y", "1", "wait")]
+        pending_cov = [rec("a", "cov_x"), rec("new", "cov_y"), rec("later", "cov_y")]
+        manual = [dict(table="b", covariate="cov_m", code="2", label="hand", script="data/b.py",
+                       source_file="b.sav", source_column="M")]
+        labels, coverage, pending, pending_cov, moved = pp.promote(live, labels, coverage, pending, pending_cov,
+                                                                   manual)
+        self.assertEqual(moved, {"a", "new"})
+        self.assertEqual([(r["table"], r["label"]) for r in labels],
+                         [("a", "live wins"), ("b", "hand"), ("new", "yes")])
+        self.assertEqual(sorted((r["table"], r["covariate"]) for r in coverage),
+                         [("a", "cov_x"), ("b", "cov_m"), ("new", "cov_y")])
+        self.assertEqual([r["table"] for r in pending + pending_cov], ["later", "later"])
+        # idempotent: a second run changes nothing
+        again = pp.promote(live, list(labels), list(coverage), pending, pending_cov, manual)
+        self.assertEqual(again[:4], (labels, coverage, pending, pending_cov))
+
+
+class CommittedPendingTest(unittest.TestCase):
+    """pending.csv holds only tables that are not live: stage 23 empties the rest."""
+
+    def test_pending_tables_are_not_live(self):
+        with open(META / "metadata.csv", encoding="utf-8-sig", newline="") as f:
+            live = {r["table"] for r in csv.DictReader(f)}
+        for name in ("pending.csv", "pending_coverage.csv"):
+            rows = cb.read_csv(META / "covariate_labels" / name)
+            self.assertEqual({r["table"] for r in rows} & live, set(), name)
+
+
 class CommittedTableTest(unittest.TestCase):
     """The CSV the repo ships, against the rules build.py promises."""
 

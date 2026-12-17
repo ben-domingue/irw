@@ -42,6 +42,14 @@ Rules (all ruled on #1775, 2026-10-01):
   reviewed in ``institutions.csv`` is withheld too, and reported, until
   someone adds a ``publish`` or ``withhold`` line for it.
 * **Live tables only**: tables not in metadata/metadata.csv are skipped.
+  A data PR adds tables that are not live yet, so a plain build there drops
+  them silently, and the harvest logs it needed exist only on the machine
+  that ran the harvest. ``--pending STEM ...`` builds just those scripts'
+  not-yet-live tables into the committed ``pending.csv`` and
+  ``pending_coverage.csv``; ``promote_pending.py`` (pipeline stage 23) moves
+  them into the live files once metadata.csv lists them, with no logs needed.
+  Without it the gap ratchet failed main on the first pipeline run after
+  every such release (73 tables on 2026-12-16, #3953).
 * **Hand-entered pairs** (#2789) come from ``manual.csv``, for scripts the
   harvest cannot re-run (R). Each row is one shipped code, its source label
   verbatim, and the source file and column it came from; whoever adds it has
@@ -50,6 +58,7 @@ Rules (all ruled on #1775, 2026-10-01):
 
     python3 metadata/covariate_labels/build.py               # logs from ~/.cache/irw/covariate_labels/logs
     python3 metadata/covariate_labels/build.py --logs DIR
+    python3 metadata/covariate_labels/build.py --pending <script stem> ...   # in a data PR
 """
 import argparse
 import csv
@@ -60,6 +69,10 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+PENDING = HERE / "pending.csv"
+PENDING_COVERAGE = HERE / "pending_coverage.csv"
+COVERAGE_COLUMNS = ["table", "covariate", "script", "source_column", "status",
+                    "reason", "n_codes", "n_labelled", "unlabelled_codes"]
 REPO = HERE.parents[1]
 DEFAULT_LOGS = Path.home() / ".cache" / "irw" / "covariate_labels" / "logs"
 COLUMNS = ["table", "covariate", "code", "label"]
@@ -313,10 +326,12 @@ def assess(cov, info, labels, src_counts):
     return "included", "", unlabelled
 
 
-def build(logs, live, rules, script_dir):
+def build(logs, live, rules, script_dir, only=None):
     rows, record, flagged = [], [], []
     for log in sorted(logs.glob("*.jsonl")):
         b = log.stem
+        if only is not None and b not in only:
+            continue
         script = script_dir / f"{b}.py"
         if not script.exists():
             continue
@@ -381,19 +396,66 @@ def write_csv(path, rows, cols):
         w.writerows(rows)
 
 
+def read_csv(path):
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def logged_tables(logs, stems):
+    """Tables each named script's harvest log wrote; exits if a log is missing."""
+    out = set()
+    for b in stems:
+        log = logs / f"{b}.jsonl"
+        if not log.exists():
+            sys.exit(f"no harvest log for {b} in {logs}: run harvest.py --commit HEAD {b} first")
+        out |= set(load_log(log)[1])
+    return out
+
+
+def build_pending(logs, stems, live, rules, script_dir):
+    """Rows and coverage records for the named scripts' tables that are not live yet."""
+    tables = logged_tables(logs, stems) - live
+    rows, record, flagged = build(logs, tables, rules, script_dir, only=set(stems))
+    add_manual(rows, record, read_manual(HERE / "manual.csv"), tables)
+    return tables, rows, record, flagged
+
+
+def merge_pending(tables, rows, record, pending=PENDING, pending_coverage=PENDING_COVERAGE):
+    """Replace whatever pending.csv / pending_coverage.csv held for `tables`."""
+    keep = [r for r in read_csv(pending) if r["table"] not in tables] + rows
+    keep_rec = [r for r in read_csv(pending_coverage) if r["table"] not in tables] + record
+    keep.sort(key=lambda r: (r["table"], r["covariate"], code_key(r["code"])))
+    keep_rec.sort(key=lambda r: (r["table"], r["covariate"]))
+    write_csv(pending, keep, COLUMNS)
+    write_csv(pending_coverage, keep_rec, COVERAGE_COLUMNS)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--logs", type=Path, default=DEFAULT_LOGS)
     ap.add_argument("--out", type=Path, default=REPO / "metadata" / "covariate_labels.csv")
     ap.add_argument("--coverage", type=Path, default=HERE / "coverage.csv")
+    ap.add_argument("--pending", nargs="+", metavar="STEM",
+                    help="build only these scripts' not-yet-live tables, into pending.csv and "
+                         "pending_coverage.csv (the live files are not touched)")
     a = ap.parse_args(argv)
     live = read_live(REPO / "metadata" / "metadata.csv")
     rules = read_institutions(HERE / "institutions.csv")
+    if a.pending:
+        tables, rows, record, flagged = build_pending(a.logs, a.pending, live, rules, REPO / "data")
+        merge_pending(tables, rows, record)
+        print(f"{len(tables)} not-yet-live table(s); {len(rows)} label rows and {len(record)} coverage "
+              f"rows -> {PENDING.name}, {PENDING_COVERAGE.name}")
+        for t, c in sorted(set(flagged)):
+            print(f"REVIEW: {t} {c} looks like named institutions; withheld. Add a line to institutions.csv.",
+                  file=sys.stderr)
+        return
     rows, record, flagged = build(a.logs, live, rules, REPO / "data")
     add_manual(rows, record, read_manual(HERE / "manual.csv"), live)
     write_csv(a.out, rows, COLUMNS)
-    write_csv(a.coverage, record, ["table", "covariate", "script", "source_column", "status",
-                                   "reason", "n_codes", "n_labelled", "unlabelled_codes"])
+    write_csv(a.coverage, record, COVERAGE_COLUMNS)
     pairs = {(r["table"], r["covariate"]) for r in rows}
     print(f"{len(rows)} rows, {len({t for t, _ in pairs})} tables, {len(pairs)} table x covariate pairs "
           f"-> {a.out}")

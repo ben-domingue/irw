@@ -1424,12 +1424,21 @@ columns, their value labels (1 = hombre, 2 = mujer) reach the table page only
 through `metadata/covariate_labels/`:
 
     python3 metadata/covariate_labels/harvest.py --commit HEAD <script stem>
-    python3 metadata/covariate_labels/build.py
+    python3 metadata/covariate_labels/build.py --pending <script stem>
 
 `--commit HEAD` matters: the default re-runs scripts from origin/main, where
-the new script is not yet. Commit the `covariate_labels.csv` change in the same
-PR. Nothing else re-runs it: it is a manual stage because it re-runs build
-scripts (#1775).
+the new script is not yet. `--pending` matters too: the new tables are not live
+yet, and a plain `build.py` keeps live tables only, so it silently writes
+nothing for them. `--pending` puts them in `metadata/covariate_labels/pending.csv`
+and `pending_coverage.csv`; commit both in the same PR. Pipeline stage 23 moves
+them into `covariate_labels.csv` in the run that makes the tables live. The
+harvest logs exist only on the machine that ran the harvest, so nothing later
+can rebuild them, and skipping this fails main's gap ratchet after the release
+(73 tables on 2026-12-16, #3953). It is a manual stage because it re-runs build
+scripts (#1775). If the build flags a covariate as `excluded` ("ambiguous source
+column", or a script-assigned column like `cov_study`), check the shipped code
+counts against the source in the log and add hand-checked `manual.csv` rows;
+`--pending` picks those up too.
 
 **Comps, nominal, simsyn and conjoint tables too** (#2628, #2887): add
 `--source comps`, `--source nom`, `--source sim` or `--source conj`, which
