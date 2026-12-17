@@ -56,14 +56,23 @@
 #          (the user guide says to exclude them); one out-of-range teacher
 #          cell (b_1 = 2); grade 6 vocabulary (totals only); birthdays,
 #          names of fieldworkers, questionnaires and the source's totals.
-# Note:    in grade 3 Xitsonga the source recorded all comprehension
-#          questions for almost every learner, with 0 for questions not
-#          asked, while the instrument says to ask only as far as the
-#          learner has read (the other languages follow that rule). This
-#          recipe keeps the source as published; Santiago Rivadeneira
-#          Quintero's package removed 838 such cells (comp_k beyond the
-#          words read in passage_k).
-# Verified: apart from that note, identical, cell by cell, to the package
+# Note:    grade 3 Xitsonga. The instrument says to ask comprehension
+#          questions only as far as the learner has read, and isiZulu and
+#          Sepedi follow that rule: a learner who did not attempt the
+#          passage has no comprehension cells. Xitsonga records all 8
+#          questions for almost everyone. For the 29 learner-waves with no
+#          passage reading (t5_attempted missing) its 232 cells are all 0
+#          but one; those 0s are questions not asked, and this recipe drops
+#          them (231 cells), keeping the one correct answer (studentid
+#          30369, comp_5, wave 1). It keeps the 606 cells beyond the word
+#          thresholds of the instrument (grade 3 instruments, p.74: 14, 22,
+#          30, 38, 62, 87, 94, 94 words for questions 1-8): a third of them
+#          are correct (59% for comp_5 and comp_6), so many of those
+#          questions were asked, and the 0s asked cannot be told apart from
+#          the 0s not asked. Users who want the instrument's rule applied
+#          can drop comp_k where passage words attempted < the threshold.
+# Verified: apart from the 606 cells kept under the note above, identical,
+#          cell by cell, to the package
 #          Santiago built for the IRW national exams collection (irw#3498)
 #          from DataFirst's CSV and Stata files of the same release.
 
@@ -113,8 +122,8 @@ expect <- list(
     sha256 = "79d0064e441c83d074153763faffc7d649af6d6e63b2676207c0ea7db69afe77"),
   "resep_2019_l4l_grade3_sepedi" = list(rows = 35233, ids = 135, items = 318, resp_sum = 30162, resp_na = 0,
     sha256 = "88801a11c1e3ba398e9520943406948eccc7d6c9a829134fda0210f30761ef58"),
-  "resep_2019_l4l_grade3_xitsonga" = list(rows = 30502, ids = 111, items = 333, resp_sum = 26774, resp_na = 0,
-    sha256 = "c1a065792e0a8b2570c5b411f57d3a9cc44cbdf51396e78173d5078f86a7b54f"),
+  "resep_2019_l4l_grade3_xitsonga" = list(rows = 30271, ids = 111, items = 333, resp_sum = 26774, resp_na = 0,
+    sha256 = "5990e538cb9f4bebc89ac7ddf8c8c6b0fc656e5e6ba0a5aab1ca32b30d0b7290"),
   "resep_2019_l4l_grade3_english" = list(rows = 96063, ids = 752, items = 224, resp_sum = 75832, resp_na = 0,
     sha256 = "0d242350e4725535e4807e9a81c28d2e475f2b9b89b51c60255bebb5449cef24"),
   "resep_2019_l4l_grade6_english" = list(rows = 262816, ids = 2814, items = 236, resp_sum = 169567, resp_na = 0,
@@ -146,7 +155,12 @@ for (L in names(lang)) {
               grab(g3, sprintf("^t3_([0-9]+)_af_%s$", wv), "nonwords"),
               grab(g3, sprintf("^t5_([0-9]+)_af_%s$", wv), "passage"),
               grab(g3, sprintf("^comp([0-9]+)_af_%s$", wv), "comp"))
-    melt_cols(g3, rows, cols, waves[[wv]], f3)
+    out <- melt_cols(g3, rows, cols, waves[[wv]], f3)
+    if (L == "xitsonga") {  # see Note: 0s of learners with no passage reading
+      none <- g3$studentid[rows & is.na(g3[[paste0("t5_attempted_af_", wv)]])]
+      out <- out[!(startsWith(out$item, "comp_") & out$id %in% none & out$resp == 0), ]
+    }
+    out
   }))
   emit(long, paste0("resep_2019_l4l_grade3_", L))
 }
