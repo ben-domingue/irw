@@ -1,0 +1,10 @@
+label,provider,model_id,thinking,effort,max_tokens,replicates,input_per_mtok,output_per_mtok
+haiku45,anthropic,claude-haiku-4-5,none,,512,40,1.00,5.00
+haiku55,anthropic,claude-haiku-5-5,adaptive,,2048,40,0.10,0.50
+sonnet55,anthropic,claude-sonnet-5-5,adaptive,high,2048,40,2.00,10.00
+opus55,anthropic,claude-opus-5-5,adaptive,medium,2048,40,4.00,20.00
+gemini4_hydro,gemini,gemini-4-hydrogen,low,,2048,40,1.50,7.50
+gemini4_carbon,gemini,gemini-4-carbon,low,,2048,40,4.00,20.00
+qwen4_35b,wiro,alibaba/qwen-4-35b-a3b,none,,512,40,0.06,0.36
+deepseek_v41,wiro,deepseek/v4-1-flash,none,,1024,40,0.30,1.20
+glm54,wiro,glm/5-4,none,,1024,40,1.40,4.40
