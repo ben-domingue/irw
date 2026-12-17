@@ -62,4 +62,5 @@ data/ssd12_habib_2025.R	source file local or downloaded; not checked
 data/wvs_panasiuk_2025.R	source file local or downloaded; not checked
 data/blotner_2026_people_pleasing.py	source file downloaded; plain CSV with no embedded value labels; cov_study entered in manual.csv
 data/promis1_peds_supp.py	source file guestbook-gated, read from a folder argument; covariates written as strings in the script (gender, sample, asthma), age numeric; no codes left to label
+data/nihtb_norming.py	source behind a Dataverse guestbook, read from a local folder; checked by hand: cov_gender, cov_hispanic and cov_language ship as text labels from the .sav value labels, cov_age is years
 data/promis_sleepwake.py	source file guestbook-gated (read from a local folder), so the harvest cannot re-run it; checked by hand: cov_hispanic (Socio04, 0 No / 1 Yes) entered in manual.csv; cov_sample, cov_gender and cov_education ship as text labels
