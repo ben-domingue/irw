@@ -33,11 +33,13 @@ csv.field_size_limit(min(sys.maxsize, 2**31 - 1))
 KEYS = {
     "collections.csv": ["collection"],
     "collection_members.csv": ["table", "collection"],
+    "recipe_collection_members.csv": ["table", "collection"],
 }
 
 FILES = [
     "metadata.csv", "biblio.csv", "tags.csv", "nominal_tags.csv",
     "itemtext_metadata.csv", "collections.csv", "collection_members.csv",
+    "recipe_collection_members.csv", "recipes.csv",
     "comps_metadata.csv", "nominal_metadata.csv", "simsyn_metadata.csv",
     "comps_biblio.csv", "nominal_biblio.csv", "simsyn_biblio.csv",
 ]

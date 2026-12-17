@@ -53,6 +53,11 @@ FILE_TABLE_MAP = {
     "itemtext_metadata": "itemtext_metadata",  # 08_itemtext.R, 2026-08-02
     "collections": "collections",                # 10_collections.R, issue #1633
     "collection_members": "collection_members",  # 10_collections.R, issue #1633
+    # 10_collections.R too: build-it-yourself tables' memberships, kept apart
+    # from collection_members (installed clients don't filter it to fetchable
+    # tables), and recipes/manifest.csv republished.
+    "recipe_collection_members": "recipe_collection_members",
+    "recipes": "recipes",
     # Tier-0 per-item statistics (19_item_classical.py, #1710). Unlike every
     # other entry here its CSV is NOT committed -- 1,125,820 rows and 78 MB,
     # past what git should carry -- so regenerate it before uploading:

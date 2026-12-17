@@ -1,0 +1,7 @@
+table,basis,note
+coomansaddition,"recipe; meets rule var:rt",has rt (seconds)
+coomansdivision,"recipe; meets rule var:rt",has rt (seconds)
+coomansletterchaos,"recipe; meets rule var:rt",has rt (seconds)
+coomansmultiplication,"recipe; meets rule var:rt",has rt (seconds)
+coomansset,"recipe; meets rule var:rt",has rt (seconds)
+coomanssubtraction,"recipe; meets rule var:rt",has rt (seconds)

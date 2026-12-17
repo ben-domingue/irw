@@ -65,6 +65,11 @@ also need `haven`.
    `resp_sum` and `resp_na` from the script's `expect` list. The packages read
    this file by column name, so add columns freely but never rename or remove
    one.
+5. If a table belongs in a collection (depression, math, an exact instrument
+   ...), add it to `collections/curated/<slug>.csv` with basis `recipe`. It is
+   published apart from the hosted members (`recipe_collection_members` in
+   irw_meta), so clients that can only fetch hosted tables never see it; see
+   "recipe tables" in `collections/README`.
 
 **Before opening any raw file, read the source's terms for an AI clause.**
 Some studies (for example HRS, and reportedly PSID, Add Health, SHARE and UK
