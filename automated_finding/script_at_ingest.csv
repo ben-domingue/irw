@@ -2501,6 +2501,17 @@ promis_copd_psqi,core,data/promis_copd.py,2026-12-16
 promis_copd_sgrq,core,data/promis_copd.py,2026-12-16
 promis_copd_social_dsa,core,data/promis_copd.py,2026-12-16
 promis_copd_social_roles,core,data/promis_copd.py,2026-12-16
+promis1ss_abilsr,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_companionship,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_emotional_support,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_factg_fwb,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_global,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_informational_support,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_instrumental_support,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_isolation,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_satsra,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_sf36_re,core,data/promis1_social_supp.py,2026-12-16
+promis1ss_sf36_rp,core,data/promis1_social_supp.py,2026-12-16
 promis_fatchg_fatigue,core,data/promis_fatchg.py,2026-12-16
 promis_fatchg_sleep_8b,core,data/promis_fatchg.py,2026-12-16
 promis_moa_depression,core,data/promis_moa.py,2026-12-16
