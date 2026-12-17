@@ -279,9 +279,9 @@ CONFIGS = [
     # row but no column), 1 diagonal; N = 972 (text: sample 2).
     square("PMC11258856", "Table 4", "luo_2024_ppq6", 972, PPQ, [None] + seq(1, 5), seq(1, 5) + [None], 0,
            PPQ[:5]),
-    # Ziang et al. (2024), Table 9: Pearson (text); lower triangle with a "-" diagonal,
+    # Wang et al. (2024; the JATS and Crossref metadata swap surname and given names), Table 9: Pearson (text); lower triangle with a "-" diagonal,
     # values in columns 2-5 (column 1 reads "r"); N = 2025 (text: valid questionnaires).
-    square("PMC11149260", "Table 9", "ziang_2024_religion4", 2025, URO, seq(1, 4), seq(2, 5), 0, URO),
+    square("PMC11149260", "Table 9", "wang_2024_religion4", 2025, URO, seq(1, 4), seq(2, 5), 0, URO),
     # Sun et al. (2021), Table 4: Pearson (text); lower triangle with a 1 diagonal; N = 513
     # (text: the second sample, who took the writing test, after cleaning).
     square("PMC8437130", "Table 4", "sun_2021_eflwriting5", 513, EFL, seq(1, 5), seq(1, 5), 0, EFL),
