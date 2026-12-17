@@ -1,0 +1,38 @@
+{
+  "n_splits": 200,
+  "ww_splits": 50,
+  "seed": 20261217,
+  "n_tables_analyzed": 16,
+  "n_table_dimensions": 58,
+  "english_psychnorms_1000_word_overlaps": {
+    "brysbaert_2014_concreteness": {
+      "n_unique_words": 63039,
+      "n_overlap_psychnorms_1000": 1000
+    },
+    "valence_kyrolainen_2021": {
+      "n_unique_words": 3600,
+      "n_overlap_psychnorms_1000": 326
+    },
+    "green_2025_aoa": {
+      "n_unique_words": 11074,
+      "n_overlap_psychnorms_1000": 722
+    },
+    "lynott_2020_sensorimotor": {
+      "n_unique_words": 39954,
+      "n_overlap_psychnorms_1000": 1000
+    },
+    "spelling2pronounce_edwards2023": {
+      "n_unique_words": 23282,
+      "n_overlap_psychnorms_1000": 892
+    },
+    "concretewords": {
+      "n_unique_words": 66404,
+      "n_overlap_psychnorms_1000": 8
+    },
+    "green_2026_aoa_mwe": {
+      "n_unique_words": 3999,
+      "n_overlap_psychnorms_1000": 0
+    }
+  },
+  "elapsed_seconds": 64.88
+}
