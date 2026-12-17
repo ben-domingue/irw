@@ -86,6 +86,11 @@ metadata/logs/codebook_table_names.json
 ##reads it to tell a known gap from a new one, and an ignored file
 ##would make all 674 read as new on every run.
 !metadata/covariate_labels/gaps.csv
+##Labels built in a data PR for tables not live yet (build.py --pending);
+##pipeline stage 23 moves them into covariate_labels.csv on release, so CI
+##has to see them (#3953).
+!metadata/covariate_labels/pending.csv
+!metadata/covariate_labels/pending_coverage.csv
 
 ##The dictionary union's audit trail (#1732). Tracked, unlike 03_tags.R's
 ##tags_provenance.csv, which this file excludes and the weekly runner therefore
