@@ -1,1 +1,11 @@
 table,covariate,code,label
+fries_2011_promis_w2_ra_fatigue,cov_gender,1,Male
+fries_2011_promis_w2_ra_fatigue,cov_gender,2,Female
+fries_2011_promis_w2_ra_haq,cov_gender,1,Male
+fries_2011_promis_w2_ra_haq,cov_gender,2,Female
+fries_2011_promis_w2_ra_painint,cov_gender,1,Male
+fries_2011_promis_w2_ra_painint,cov_gender,2,Female
+fries_2011_promis_w2_ra_pf,cov_gender,1,Male
+fries_2011_promis_w2_ra_pf,cov_gender,2,Female
+fries_2011_promis_w2_ra_pf10,cov_gender,1,Male
+fries_2011_promis_w2_ra_pf10,cov_gender,2,Female
