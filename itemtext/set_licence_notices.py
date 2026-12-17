@@ -29,7 +29,7 @@ so they carry no notice. emobank_buechel_2017's wording is from the EACL paper,
 not its CC BY-SA GitHub deposit.
 
 Writes go to each shard's draft only (`red_up.push.open_draft`, which opens one
-if none is open). Releasing the draft is Ben's.
+if none is open), and a draft is opened only on a shard with a notice to write. Releasing the draft is Ben's.
 """
 
 from __future__ import annotations
@@ -89,24 +89,31 @@ def main() -> int:
 
     authenticate()
     owner, _ = load_registry()
-    drafts: dict[str, object] = {}
+    import redivis
+
+    def read_view(shard: str):
+        """The shard's open draft if it has one (new tables live only there), else the published version."""
+        try:
+            ds = redivis.organization(owner).dataset(shard, version="next")
+            ds.list_tables(max_results=1)
+            return ds
+        except Exception:
+            return redivis.organization(owner).dataset(shard)
+
+    # A draft is opened only for a shard that needs a write. Opening one up front for
+    # every shard on the list left empty drafts on irw_text, _2 and _3 on 2026-12-16,
+    # when the only new notices were on irw_text_4.
+    views: dict[str, dict] = {}
+    drafts: dict[str, dict] = {}
     changed = 0
     for r in rows:
         shard = shards.get(r["table"].lower())
         if not shard:
             continue
-        if args.apply and shard not in drafts:
-            drafts[shard] = open_draft(owner, shard)
-        import redivis
-        ds = drafts.get(shard)
-        if ds is None:  # dry run: read the open draft if there is one (new tables live only there)
-            try:
-                ds = redivis.organization(owner).dataset(shard, version="next")
-                ds.list_tables(max_results=1)
-            except Exception:
-                ds = redivis.organization(owner).dataset(shard)
-        by_name = {t.name.lower(): t for t in ds.list_tables()}
-        table = by_name.get(f"{r['table']}__items".lower())
+        if shard not in views:
+            views[shard] = {t.name.lower(): t for t in read_view(shard).list_tables()}
+        key = f"{r['table']}__items".lower()
+        table = views[shard].get(key)
         if table is None:
             print(f"{r['table']}: no __items table in {shard}; skipped")
             continue
@@ -118,7 +125,9 @@ def main() -> int:
         changed += 1
         print(f"{shard}/{table.name}: {'writing' if args.apply else 'would write'} notice")
         if args.apply:
-            table.update(description=new)
+            if shard not in drafts:
+                drafts[shard] = {t.name.lower(): t for t in open_draft(owner, shard).list_tables()}
+            drafts[shard][key].update(description=new)
     print(f"{changed} table(s) {'updated in draft' if args.apply else 'to update (dry run)'}")
     return 0
 
