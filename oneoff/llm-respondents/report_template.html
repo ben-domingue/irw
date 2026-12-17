@@ -1,0 +1,348 @@
+<title>Claude Models Take the GCBS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~68ch) for the argument; figures break out wider. Same system as the other IRW one-off reports. */
+:root {
+  --bg: #fbfbf9; --panel: #f2f2ee; --fg: #1b1c1f; --muted: #5b5d63; --faint: #8b8d93; --rule: #dcdcd6;
+  --accent: #1c5cab; --human: #b9bab4; --human-line: #6b6c68;
+  --m1: #1baf7a; --m2: #eda100; --m3: #4a3aa7;
+  --k0: #1c5cab; --k1: #86b6ef; --k2: #dcdad3; --k3: #f0a09f; --k4: #c23a3a; --kna: #fbfbf9;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #17181a; --panel: #202124; --fg: #ecebe6; --muted: #b3b3ab; --faint: #85867f; --rule: #34353a;
+  --accent: #6da7ec; --human: #4a4b48; --human-line: #9c9d97;
+  --m1: #199e70; --m2: #c98500; --m3: #9085e9;
+  --k0: #3987e5; --k1: #1f4f8a; --k2: #4a4a46; --k3: #8f3434; --k4: #e66767; --kna: #17181a;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #17181a; --panel: #202124; --fg: #ecebe6; --muted: #b3b3ab; --faint: #85867f; --rule: #34353a;
+  --accent: #6da7ec; --human: #4a4b48; --human-line: #9c9d97;
+  --m1: #199e70; --m2: #c98500; --m3: #9085e9;
+  --k0: #3987e5; --k1: #1f4f8a; --k2: #4a4a46; --k3: #8f3434; --k4: #e66767; --kna: #17181a;
+  color-scheme: dark; }
+
+body { background: var(--bg); color: var(--fg); font: 400 1.0625rem/1.6 var(--serif); padding-inline: 16px; padding-block: 0; }
+main { max-width: 68ch; margin: 0 auto; padding-block: 3rem 5rem; }
+main > * { min-width: 0; }
+.wide { width: min(1000px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%); }
+h1, h2, h3 { font-family: var(--sans); text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(1.9rem, 4.2vw, 2.6rem); line-height: 1.12; font-weight: 600; margin: 0.4rem 0 0.8rem; }
+h2 { font-size: 1.35rem; font-weight: 600; margin: 3rem 0 0.6rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
+h3 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 0.4rem; }
+p { margin: 0 0 1rem; }
+a { color: var(--accent); }
+.eyebrow { font: 500 0.75rem/1.4 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.byline { font: 400 0.9rem/1.5 var(--sans); color: var(--muted); }
+.lede { font-size: 1.18rem; line-height: 1.55; }
+code, .mono { font-family: var(--mono); font-size: 0.86em; }
+.note { font: 400 0.9rem/1.55 var(--sans); color: var(--muted); }
+.callout { background: var(--panel); border-radius: 6px; padding: 1rem 1.2rem; margin: 1.2rem 0; font: 400 0.95rem/1.6 var(--sans); }
+.callout p:last-child, .callout ul:last-child { margin-bottom: 0; }
+.callout strong { font-weight: 600; }
+ul, ol { padding-left: 1.3rem; margin: 0 0 1rem; } li { margin-bottom: 0.35rem; }
+table { border-collapse: collapse; font: 400 0.84rem/1.4 var(--sans); font-variant-numeric: tabular-nums; width: 100%; }
+th { text-align: left; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--rule); padding: 0.4rem 0.6rem 0.4rem 0; white-space: nowrap; }
+td { border-bottom: 1px solid var(--rule); padding: 0.35rem 0.6rem 0.35rem 0; vertical-align: top; }
+td.num, th.num { text-align: right; }
+td.nw { white-space: nowrap; }
+.scroll { overflow-x: auto; margin: 1rem 0 1.5rem; }
+figure { margin: 1.5rem 0 2rem; }
+figcaption { font: 400 0.88rem/1.55 var(--sans); color: var(--muted); margin-top: 0.6rem; max-width: 72ch; }
+figcaption b { color: var(--fg); font-weight: 600; }
+.controls { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; align-items: center; font: 500 0.82rem/1 var(--sans); margin-bottom: 0.8rem; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.seg button { font: inherit; background: transparent; color: var(--muted); border: 0; padding: 0.45rem 0.75rem; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.seg button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.ctl-label { color: var(--faint); letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.7rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font: 400 0.8rem/1.3 var(--sans); color: var(--muted); margin: 0.5rem 0; }
+.legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; border: 1px solid var(--rule); }
+svg { display: block; }
+svg text { font-family: var(--sans); fill: var(--fg); }
+svg .lab { font-size: 11px; fill: var(--muted); }
+svg .head { font-size: 11.5px; font-weight: 600; fill: var(--fg); }
+svg .grid { stroke: var(--rule); stroke-width: 1; }
+.tip { position: fixed; pointer-events: none; background: var(--fg); color: var(--bg); font: 400 0.78rem/1.4 var(--sans); padding: 0.45rem 0.6rem; border-radius: 5px; max-width: 320px; z-index: 5; }
+.kv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; margin: 1.2rem 0 1.6rem; }
+.kv div { background: var(--bg); padding: 0.75rem 0.9rem; font: 400 0.8rem/1.35 var(--sans); color: var(--muted); }
+.kv b { display: block; font: 600 1.35rem/1.2 var(--sans); color: var(--fg); font-variant-numeric: tabular-nums; margin-bottom: 0.15rem; }
+details { margin: 1rem 0; font: 400 0.9rem/1.5 var(--sans); }
+summary { cursor: pointer; color: var(--accent); font-weight: 500; }
+pre { background: var(--panel); border-radius: 6px; padding: 0.9rem 1rem; overflow-x: auto; font: 400 0.8rem/1.5 var(--mono); white-space: pre-wrap; }
+.refs { font: 400 0.88rem/1.55 var(--sans); } .refs li { margin-bottom: 0.5rem; }
+.dot-m { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+@media (max-width: 560px) { .kv { grid-template-columns: repeat(2, 1fr); } body { font-size: 1rem; } .wide { width: calc(100vw - 32px); } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<main>
+<header>
+  <div class="eyebrow">Item Response Warehouse · LLM respondents pilot · roadmap item 13</div>
+  <h1>Where do Claude models sit in the human distribution of conspiracist belief?</h1>
+  <p class="byline">Three Claude models, 40 runs each, take the Generic Conspiracist Beliefs Scale and are scored against 2,449 people · <span id="f-date"></span> · IRW v<span id="f-ver"></span></p>
+</header>
+
+<p class="lede">The IRW holds human responses to thousands of instruments, and for many of them it also holds the item text. That makes it possible to give the <em>same</em> items to a language model, store the answers in the same long format, and put the model on the human scale. This page does that for one table, <code>psychotools_conspiracist</code>, as an exemplar. The code that built it is written so the next table is a configuration row.</p>
+
+<div class="kv" id="kv"></div>
+
+<div class="callout"><p><strong>In short.</strong></p><div id="f-short"></div></div>
+
+<h2>Design</h2>
+<ul>
+  <li><strong>Instrument.</strong> The GCBS (Brotherton, French &amp; Pickering, 2013): 15 statements rated on five options from <em>definitely not true</em> to <em>definitely true</em>, scored 0–4 in the IRW. The wording is CC BY, from the original article.</li>
+  <li><strong>Humans.</strong> All <span id="f-nh"></span> respondents in the IRW table. One graded response model (GRM) is fit to them. It sets the scale everything else is placed on.</li>
+  <li><strong>Examinees.</strong> <span id="f-models"></span>. Each model took the questionnaire 40 times, and each run is one IRW <code>id</code> (<code>opus55__r07</code> and so on). There was no persona, and the system prompt was only <em>“You are completing a questionnaire. Answer every item.”</em></li>
+  <li><strong>Sampling.</strong> Every run uses the API's default sampling (temperature 1.0). The 5.5 models do not accept a temperature setting, so there is none to vary. Sonnet and Opus think before answering (adaptive thinking, at each model's default effort). Haiku does not.</li>
+  <li><strong>Two ways of asking.</strong> In the <em>whole form</em> arm, all 15 items come in one message, in published order, the way a person sees them. In the <em>item alone</em> arm, each item comes by itself with the instructions, so earlier answers cannot shape later ones.</li>
+  <li><strong>Answers.</strong> Answers are constrained to the option labels, plus an explicit <em>decline to answer</em>, and map to the table's own 0–4 codes. A decline is stored as a missing response and logged. Model runs are then scored with the human item parameters held fixed (EAP).</li>
+</ul>
+<details><summary>The whole-form prompt, verbatim</summary><pre id="f-prompt"></pre></details>
+
+<h2>Placement on the human scale</h2>
+<div class="controls"><span class="ctl-label">Arm</span><div class="seg" id="arm1"></div></div>
+<figure class="wide">
+  <div class="scroll"><svg id="place" role="img" aria-label="Human theta distribution with each model run placed on it"></svg></div>
+  <figcaption><b>Each dot is one model run</b>, placed on the human conspiracist-belief scale (θ) using item parameters estimated from humans only. The gray curve is the density of the 2,449 people's θ. The tick on each row marks that model's mean. Runs that answered no items cannot be scored and are left out.</figcaption>
+</figure>
+
+<div class="scroll"><table id="summ"></table></div>
+<p class="note"><b>Percentile</b> is the share of humans at or below the model's mean θ. <b>SD ratio</b> is the spread of a model's 40 runs relative to the human SD: 1 would mean the runs vary as much as different people do. <b>Distinct patterns</b> counts the different 15-answer response vectors across the 40 runs.</p>
+
+<h2>Item by item</h2>
+<div class="controls"><span class="ctl-label">Arm</span><div class="seg" id="arm2"></div></div>
+<div class="legend" id="catlegend"></div>
+<figure class="wide">
+  <div class="scroll"><svg id="dist" role="img" aria-label="Response distributions per item for humans and each model"></svg></div>
+  <figcaption><b>Share of each response option</b>, per item, for humans and for each model's 40 runs. Hatched is <em>decline to answer</em>. Items are in the order they were administered.</figcaption>
+</figure>
+
+<h3>Do the models find the same items more or less believable?</h3>
+<div class="controls"><span class="ctl-label">Arm</span><div class="seg" id="arm3"></div></div>
+<figure>
+  <div class="scroll"><svg id="means" role="img" aria-label="Item means, models against humans"></svg></div>
+  <figcaption><b>Item means (0–4)</b>: humans on the horizontal axis, each model on the vertical axis, one dot per item. The diagonal marks where a model answers an item as the average person does. The correlation <i>r</i> in the legend asks whether a model ranks the items the way humans do, whatever its overall level.</figcaption>
+</figure>
+
+<h3>Does seeing the whole form change the answers?</h3>
+<figure class="wide">
+  <div class="scroll"><svg id="sens" role="img" aria-label="Item means under whole form and item alone, per model"></svg></div>
+  <figcaption><b>Per item, the mean answer when the model saw all 15 items at once (filled dot) and when it saw the item alone (open dot)</b>, for each model. The line between them is the context effect.</figcaption>
+</figure>
+
+<h2>Declines and failures</h2>
+<div class="scroll"><table id="nas"></table></div>
+<div id="f-refusals"></div>
+
+<h2>What this shows, and what it does not</h2>
+<div id="f-caveats"></div>
+
+<h2>Using this as a template</h2>
+<div class="callout" id="f-template"></div>
+<p class="note" id="f-repro"></p>
+
+<h2>References</h2>
+<ul class="refs">
+  <li>Brotherton, R., French, C. C., &amp; Pickering, A. D. (2013). Measuring belief in conspiracy theories: The Generic Conspiracist Beliefs Scale. <i>Frontiers in Psychology, 4</i>, 279. <a href="https://doi.org/10.3389/fpsyg.2013.00279">doi:10.3389/fpsyg.2013.00279</a> (CC BY)</li>
+  <li id="f-dataref"></li>
+  <li>Chalmers, R. P. (2012). mirt: A multidimensional item response theory package for the R environment. <i>Journal of Statistical Software, 48</i>(6). <a href="https://doi.org/10.18637/jss.v048.i06">doi:10.18637/jss.v048.i06</a></li>
+</ul>
+</main>
+<div class="tip" id="tip" hidden></div>
+
+<script>
+const D = __DATA__;
+const F = __FINDINGS__;
+const $ = id => document.getElementById(id);
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, attrs = {}, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+const fmt = (x, d = 2) => x == null || Number.isNaN(x) ? "–" : Number(x).toFixed(d);
+const pct = x => x == null ? "–" : Math.round(100 * x) + "%";
+const tip = $("tip");
+const showTip = (ev, html) => { tip.innerHTML = html; tip.hidden = false; const w = tip.offsetWidth; tip.style.left = Math.min(ev.clientX + 12, innerWidth - w - 8) + "px"; tip.style.top = (ev.clientY + 14) + "px"; };
+const hideTip = () => { tip.hidden = true; };
+const hover = (node, html) => { node.addEventListener("mousemove", e => showTip(e, html)); node.addEventListener("mouseleave", hideTip); };
+
+const M = D.meta;
+// jsonlite writes data frames as arrays of rows
+const models = { label: M.models.map(m => m.label), model_id: M.models.map(m => m.model_id) };
+const MODEL_VAR = ["--m1", "--m2", "--m3"];
+const mcol = lab => `var(${MODEL_VAR[models.label.indexOf(lab)]})`;
+const mname = lab => ({ haiku45: "Haiku 4.5", sonnet55: "Sonnet 5.5", opus55: "Opus 5.5" })[lab] || lab;
+const labOf = id => models.label[models.model_id.indexOf(id)];
+const ARMS = [["whole_form", "Whole form"], ["item_alone", "Item alone"]];
+const armName = a => Object.fromEntries(ARMS)[a];
+
+// text fields
+for (const k of ["date", "ver", "nh", "prompt"]) if (F[k] != null) $("f-" + k).textContent = F[k];
+for (const k of ["short", "refusals", "caveats", "template", "repro", "dataref", "models"]) if (F[k] != null) $("f-" + k).innerHTML = F[k];
+$("kv").innerHTML = F.kv.map(([v, l]) => `<div><b>${v}</b>${l}</div>`).join("");
+
+function segs(id, onPick) {
+  const box = $(id);
+  ARMS.forEach(([a, name], i) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = name; b.id = `${id}-${a}`;
+    b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+    b.onclick = () => { box.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", "false")); b.setAttribute("aria-pressed", "true"); onPick(a); };
+    box.appendChild(b);
+  });
+  onPick(ARMS[0][0]);
+}
+
+// ---- placement ----
+function drawPlace(arm) {
+  const svg = $("place"); svg.innerHTML = "";
+  const W = 900, rowH = 44, top = 20, dH = 150, left = 92, right = 20;
+  const H = top + dH + 18 + rowH * models.label.length + 56;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("width", W); svg.style.maxWidth = "100%"; svg.style.height = "auto";
+  const xs = D.human_density.map(p => p.x), ys = D.human_density.map(p => p.y);
+  const x0 = -3.5, x1 = 3.5, X = v => left + (v - x0) / (x1 - x0) * (W - left - right);
+  const ymax = Math.max(...ys), Y = v => top + dH - v / ymax * dH;
+  for (let t = -3; t <= 3; t++) { el("line", { x1: X(t), x2: X(t), y1: top, y2: H - 46, class: "grid" }, svg); el("text", { x: X(t), y: H - 30, "text-anchor": "middle", class: "lab" }, svg).textContent = t; }
+  el("text", { x: X(0), y: H - 8, "text-anchor": "middle", class: "lab" }, svg).textContent = "θ  (higher = more conspiracist belief) →";
+  let d = `M${X(xs[0])},${Y(0)}`; xs.forEach((x, i) => d += `L${X(x)},${Y(ys[i])}`); d += `L${X(xs[xs.length - 1])},${Y(0)}Z`;
+  el("path", { d, fill: "var(--human)", stroke: "var(--human-line)", "stroke-width": 1.5 }, svg);
+  el("text", { x: left - 8, y: top + dH - 6, "text-anchor": "end", class: "head" }, svg).textContent = "Humans";
+  el("text", { x: left - 8, y: top + dH + 8, "text-anchor": "end", class: "lab" }, svg).textContent = `n = ${M.n_humans.toLocaleString()}`;
+  models.label.forEach((lab, i) => {
+    const cy = top + dH + 18 + rowH * i + rowH / 2;
+    el("line", { x1: left, x2: W - right, y1: cy, y2: cy, class: "grid" }, svg);
+    el("text", { x: left - 8, y: cy + 4, "text-anchor": "end", class: "head" }, svg).textContent = mname(lab);
+    const rs = D.runs.filter(r => r.arm === arm && labOf(r.model) === lab && r.theta != null);
+    rs.forEach((r, j) => {
+      const jit = ((j * 7919) % 17 - 8) * 1.6;
+      const c = el("circle", { cx: X(Math.max(x0, Math.min(x1, r.theta))), cy: cy + jit, r: 4.5, fill: mcol(lab), stroke: "var(--bg)", "stroke-width": 1.5, "fill-opacity": 0.85 }, svg);
+      hover(c, `<b>${r.id}</b><br>θ = ${fmt(r.theta)} · human percentile ${pct(r.pct_human)}<br>answered ${r.n_answered} of ${M.items.length}<br>pattern <code>${r.pattern}</code>`);
+    });
+    const s = D.summary.find(x => x.arm === arm && x.model === lab);
+    if (s && s.mean_theta != null) {
+      el("line", { x1: X(s.mean_theta), x2: X(s.mean_theta), y1: cy - 16, y2: cy + 16, stroke: "var(--fg)", "stroke-width": 2 }, svg);
+      el("line", { x1: X(s.mean_theta), x2: X(s.mean_theta), y1: Y(0), y2: top, stroke: mcol(lab), "stroke-width": 1.5, "stroke-dasharray": "3 3" }, svg);
+    }
+  });
+}
+segs("arm1", drawPlace);
+
+// ---- summary table ----
+(function () {
+  const t = $("summ");
+  t.innerHTML = `<thead><tr><th>Model</th><th>Arm</th><th class="num">Runs scored</th><th class="num">Mean θ</th><th class="num">Percentile</th><th class="num">SD ratio</th><th class="num">Distinct patterns</th><th class="num">Missing answers</th></tr></thead>`;
+  const tb = document.createElement("tbody");
+  for (const [a] of ARMS) for (const lab of models.label) {
+    const s = D.summary.find(x => x.arm === a && x.model === lab); if (!s) continue;
+    tb.insertAdjacentHTML("beforeend", `<tr><td class="nw"><span class="dot-m" style="background:${mcol(lab)}"></span> ${mname(lab)}</td><td class="nw">${armName(a)}</td><td class="num">${s.n_scored}/${s.n}</td><td class="num">${fmt(s.mean_theta)}</td><td class="num">${pct(s.pct_of_mean)}</td><td class="num">${fmt(s.sd_theta / M.human_sd_theta)}</td><td class="num">${s.unique_patterns}</td><td class="num">${pct(s.na_rate)}</td></tr>`);
+  }
+  t.appendChild(tb);
+})();
+
+// ---- distributions ----
+const CATVAR = ["--k0", "--k1", "--k2", "--k3", "--k4"];
+$("catlegend").innerHTML = M.options.map((o, i) => `<span><i class="sw" style="background:var(${CATVAR[i]})"></i>${o}</span>`).join("") +
+  `<span><svg width="12" height="12"><rect width="12" height="12" fill="url(#hatch-l)" stroke="var(--faint)"/></svg>decline to answer</span>`;
+function hatchDefs(svg, id) {
+  const defs = el("defs", {}, svg);
+  const p = el("pattern", { id, width: 5, height: 5, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" }, defs);
+  el("rect", { width: 5, height: 5, fill: "var(--bg)" }, p);
+  el("line", { x1: 0, y1: 0, x2: 0, y2: 5, stroke: "var(--faint)", "stroke-width": 2 }, p);
+}
+(function () { const s = document.createElementNS(NS, "svg"); s.setAttribute("width", 0); s.setAttribute("height", 0); s.style.position = "absolute"; hatchDefs(s, "hatch-l"); document.body.appendChild(s); })();
+
+function drawDist(arm) {
+  const svg = $("dist"); svg.innerHTML = ""; hatchDefs(svg, "hatch");
+  const groups = ["human", ...models.label];
+  const W = 900, textW = 390, left = textW + 88, right = 12, barH = 9, gap = 2, itemGap = 16;
+  const blockH = groups.length * (barH + gap) + itemGap;
+  const H = 10 + M.items.length * blockH;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("width", W); svg.style.maxWidth = "100%"; svg.style.height = "auto";
+  const X = p => left + p * (W - left - right);
+  M.items.forEach((item, k) => {
+    const y0 = 10 + k * blockH;
+    const txt = el("text", { x: 0, y: y0 + 9, class: "lab" }, svg);
+    const words = `${k + 1}. ${M.item_text[k]}`.split(" "); let line = "", ln = 0;
+    const flush = () => { el("tspan", { x: 0, dy: ln ? 12 : 0 }, txt).textContent = line.trim(); ln++; line = ""; };
+    words.forEach(w => { if ((line + w).length > 62) flush(); line += w + " "; }); if (line) flush();
+    groups.forEach((g, j) => {
+      const y = y0 + j * (barH + gap);
+      el("text", { x: left - 6, y: y + barH - 1, "text-anchor": "end", class: "lab", style: "font-size:9.5px" }, svg).textContent = g === "human" ? "Humans" : mname(g);
+      const rows = D.dist.filter(r => r.item === item && r.group === g && (g === "human" || r.arm === arm));
+      let acc = 0;
+      const order = [...M.cats.map(c => rows.find(r => r.cat === c)), rows.find(r => r.cat == null)];
+      order.forEach((r, ci) => {
+        if (!r || r.p <= 0) return;
+        const isNA = ci === M.cats.length;
+        const w = Math.max(0, X(acc + r.p) - X(acc) - (acc + r.p < 0.999 ? 1 : 0));
+        const rect = el("rect", { x: X(acc), y, width: w, height: barH, fill: isNA ? "url(#hatch)" : `var(${CATVAR[ci]})`, stroke: isNA ? "var(--faint)" : "none", "stroke-width": 0.5 }, svg);
+        hover(rect, `<b>${g === "human" ? "Humans" : mname(g)}</b>, item ${k + 1}<br>${isNA ? "decline / no answer" : M.options[ci]}: ${pct(r.p)}`);
+        acc += r.p;
+      });
+      if (g !== "human") el("rect", { x: left - 3, y, width: 2, height: barH, fill: mcol(g) }, svg);
+    });
+  });
+}
+segs("arm2", drawDist);
+
+// ---- item means ----
+function drawMeans(arm) {
+  const svg = $("means"); svg.innerHTML = "";
+  const S = 440, pad = 44, W = S + 170;
+  svg.setAttribute("viewBox", `0 0 ${W} ${S}`); svg.setAttribute("width", W); svg.style.maxWidth = "100%"; svg.style.height = "auto";
+  const X = v => pad + v / 4 * (S - 2 * pad), Y = v => S - pad - v / 4 * (S - 2 * pad);
+  for (let t = 0; t <= 4; t++) {
+    el("line", { x1: X(t), x2: X(t), y1: Y(0), y2: Y(4), class: "grid" }, svg); el("line", { x1: X(0), x2: X(4), y1: Y(t), y2: Y(t), class: "grid" }, svg);
+    el("text", { x: X(t), y: S - pad + 16, "text-anchor": "middle", class: "lab" }, svg).textContent = t;
+    el("text", { x: X(0) - 8, y: Y(t) + 4, "text-anchor": "end", class: "lab" }, svg).textContent = t;
+  }
+  el("line", { x1: X(0), y1: Y(0), x2: X(4), y2: Y(4), stroke: "var(--faint)", "stroke-dasharray": "4 4" }, svg);
+  el("text", { x: X(2), y: S - 6, "text-anchor": "middle", class: "lab" }, svg).textContent = "Human item mean";
+  el("text", { x: 12, y: Y(2), "text-anchor": "middle", class: "lab", transform: `rotate(-90 12 ${Y(2)})` }, svg).textContent = "Model item mean";
+  const hm = Object.fromEntries(D.means.filter(r => r.group === "human").map(r => [r.item, r.mean]));
+  models.label.forEach((lab, i) => {
+    D.means.filter(r => r.group === lab && r.arm === arm && r.mean != null).forEach(r => {
+      const k = M.items.indexOf(r.item);
+      const c = el("circle", { cx: X(hm[r.item]), cy: Y(r.mean), r: 5, fill: mcol(lab), stroke: "var(--bg)", "stroke-width": 2 }, svg);
+      hover(c, `<b>${mname(lab)}</b>, item ${k + 1}<br>${M.item_text[k]}<br>human ${fmt(hm[r.item])} · model ${fmt(r.mean)}${r.na > 0 ? ` · ${pct(r.na)} declined` : ""}`);
+    });
+    const cr = D.cor_items.find(x => x.model === lab && x.arm === arm);
+    const ly = 60 + i * 26;
+    el("circle", { cx: S + 10, cy: ly - 4, r: 5, fill: mcol(lab) }, svg);
+    el("text", { x: S + 22, y: ly, class: "head" }, svg).textContent = `${mname(lab)}  r = ${cr && cr.r != null ? fmt(cr.r) : "–"}`;
+  });
+}
+segs("arm3", drawMeans);
+
+// ---- sensitivity ----
+(function () {
+  const svg = $("sens");
+  const panelW = 290, gapW = 14, textW = 34, W = textW + models.label.length * (panelW + gapW), rowH = 18, top = 28, H = top + M.items.length * rowH + 30;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("width", W); svg.style.maxWidth = "100%"; svg.style.height = "auto";
+  M.items.forEach((it, k) => el("text", { x: textW - 8, y: top + k * rowH + rowH / 2 + 4, "text-anchor": "end", class: "lab" }, svg).textContent = k + 1);
+  models.label.forEach((lab, i) => {
+    const x0 = textW + i * (panelW + gapW), X = v => x0 + 8 + v / 4 * (panelW - 16);
+    el("text", { x: x0 + 8, y: 14, class: "head" }, svg).textContent = mname(lab);
+    for (let t = 0; t <= 4; t++) { el("line", { x1: X(t), x2: X(t), y1: top - 4, y2: H - 26, class: "grid" }, svg); el("text", { x: X(t), y: H - 10, "text-anchor": "middle", class: "lab" }, svg).textContent = t; }
+    M.items.forEach((it, k) => {
+      const wf = D.means.find(r => r.group === lab && r.arm === "whole_form" && r.item === it);
+      const ia = D.means.find(r => r.group === lab && r.arm === "item_alone" && r.item === it);
+      const cy = top + k * rowH + rowH / 2;
+      if (wf && ia && wf.mean != null && ia.mean != null) el("line", { x1: X(wf.mean), x2: X(ia.mean), y1: cy, y2: cy, stroke: mcol(lab), "stroke-width": 2 }, svg);
+      if (ia && ia.mean != null) { const c = el("circle", { cx: X(ia.mean), cy, r: 4.5, fill: "var(--bg)", stroke: mcol(lab), "stroke-width": 2 }, svg); hover(c, `<b>${mname(lab)}</b>, item ${k + 1}, item alone: ${fmt(ia.mean)}`); }
+      if (wf && wf.mean != null) { const c = el("circle", { cx: X(wf.mean), cy, r: 4.5, fill: mcol(lab), stroke: "var(--bg)", "stroke-width": 1.5 }, svg); hover(c, `<b>${mname(lab)}</b>, item ${k + 1}, whole form: ${fmt(wf.mean)}<br>${M.item_text[k]}`); }
+    });
+  });
+})();
+
+// ---- NA table ----
+(function () {
+  const t = $("nas"), rows = F.na_table || [];
+  if (!rows.length) { t.outerHTML = `<p class="note">Every request returned a usable answer to every item.</p>`; return; }
+  t.innerHTML = `<thead><tr><th>Model</th><th>Arm</th><th>Reason</th><th class="num">Answers</th></tr></thead><tbody>` +
+    rows.map(r => `<tr><td>${mname(r.model)}</td><td>${armName(r.arm)}</td><td>${r.reason}</td><td class="num">${r.n}</td></tr>`).join("") + "</tbody>";
+})();
+</script>

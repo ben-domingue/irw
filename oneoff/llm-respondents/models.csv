@@ -1,0 +1,4 @@
+label,model_id,thinking,effort,replicates
+haiku45,claude-haiku-4-5,none,,40
+sonnet55,claude-sonnet-5-5,adaptive,high,40
+opus55,claude-opus-5-5,adaptive,medium,40

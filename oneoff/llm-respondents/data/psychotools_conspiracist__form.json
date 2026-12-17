@@ -1,0 +1,254 @@
+{
+ "table": "psychotools_conspiracist",
+ "irw_version": 485,
+ "instructions": "There is often debate about whether or not the public is told the whole truth about various important issues. This brief survey is designed to assess your beliefs about some of these subjects. Please indicate the degree to which you believe each statement is likely to be true on the following scale: Definitely not true; Probably not true; Not sure/cannot decide; Probably true; Definitely true",
+ "section_prompt": null,
+ "items": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7",
+  "q8",
+  "q9",
+  "q10",
+  "q11",
+  "q12",
+  "q13",
+  "q14",
+  "q15"
+ ],
+ "item_text": {
+  "q1": "The government is involved in the murder of innocent citizens and/or well-known public figures, and keeps this a secret",
+  "q2": "The power held by heads of state is second to that of small unknown groups who really control world politics",
+  "q3": "Secret organizations communicate with extraterrestrials, but keep this fact from the public",
+  "q4": "The spread of certain viruses and/or diseases is the result of the deliberate, concealed efforts of some organization",
+  "q5": "Groups of scientists manipulate, fabricate, or suppress evidence in order to deceive the public",
+  "q6": "The government permits or perpetrates acts of terrorism on its own soil, disguising its involvement",
+  "q7": "A small, secret group of people is responsible for making all major world decisions, such as going to war",
+  "q8": "Evidence of alien contact is being concealed from the public",
+  "q9": "Technology with mind-control capacities is used on people without their knowledge",
+  "q10": "New and advanced technology which would harm current industry is being suppressed",
+  "q11": "The government uses people as patsies to hide its involvement in criminal activity",
+  "q12": "Certain significant events have been the result of the activity of a small group who secretly manipulate world events",
+  "q13": "Some UFO sightings and rumors are planned or staged in order to distract the public from real alien contact",
+  "q14": "Experiments involving new drugs or technologies are routinely carried out on the public without their knowledge or consent",
+  "q15": "A lot of important information is deliberately concealed from the public out of self-interest"
+ },
+ "options": {
+  "q1": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q2": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q3": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q4": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q5": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q6": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q7": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q8": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q9": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q10": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q11": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q12": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q13": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q14": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ],
+  "q15": [
+   "definitely not true",
+   "probably not true",
+   "not sure/cannot decide",
+   "probably true",
+   "definitely true"
+  ]
+ },
+ "option_resp": {
+  "q1": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q2": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q3": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q4": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q5": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q6": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q7": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q8": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q9": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q10": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q11": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q12": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q13": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q14": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  },
+  "q15": {
+   "definitely not true": 0,
+   "probably not true": 1,
+   "not sure/cannot decide": 2,
+   "probably true": 3,
+   "definitely true": 4
+  }
+ }
+}

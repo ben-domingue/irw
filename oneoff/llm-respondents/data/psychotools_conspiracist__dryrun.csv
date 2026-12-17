@@ -1,0 +1,7 @@
+model_id,arm,requests,input_tokens,output_guess,usd
+claude-haiku-4-5,item_alone,600,215680,24000,0.16784
+claude-haiku-4-5,whole_form,40,70160,16000,0.07508
+claude-opus-5-5,item_alone,600,292160,480000,5.38432
+claude-opus-5-5,whole_form,40,87840,100000,1.17568
+claude-sonnet-5-5,item_alone,600,292160,480000,2.69216
+claude-sonnet-5-5,whole_form,40,87840,100000,0.58784

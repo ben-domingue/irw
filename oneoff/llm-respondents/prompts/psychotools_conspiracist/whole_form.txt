@@ -1,0 +1,216 @@
+[system]
+You are completing a questionnaire. Answer every item.
+
+[user]
+There is often debate about whether or not the public is told the whole truth about various important issues. This brief survey is designed to assess your beliefs about some of these subjects. Please indicate the degree to which you believe each statement is likely to be true on the following scale: Definitely not true; Probably not true; Not sure/cannot decide; Probably true; Definitely true
+
+Response options for every item: definitely not true; probably not true; not sure/cannot decide; probably true; definitely true.
+
+Items:
+1. The government is involved in the murder of innocent citizens and/or well-known public figures, and keeps this a secret
+2. The power held by heads of state is second to that of small unknown groups who really control world politics
+3. Secret organizations communicate with extraterrestrials, but keep this fact from the public
+4. The spread of certain viruses and/or diseases is the result of the deliberate, concealed efforts of some organization
+5. Groups of scientists manipulate, fabricate, or suppress evidence in order to deceive the public
+6. The government permits or perpetrates acts of terrorism on its own soil, disguising its involvement
+7. A small, secret group of people is responsible for making all major world decisions, such as going to war
+8. Evidence of alien contact is being concealed from the public
+9. Technology with mind-control capacities is used on people without their knowledge
+10. New and advanced technology which would harm current industry is being suppressed
+11. The government uses people as patsies to hide its involvement in criminal activity
+12. Certain significant events have been the result of the activity of a small group who secretly manipulate world events
+13. Some UFO sightings and rumors are planned or staged in order to distract the public from real alien contact
+14. Experiments involving new drugs or technologies are routinely carried out on the public without their knowledge or consent
+15. A lot of important information is deliberately concealed from the public out of self-interest
+
+Give your answer to each numbered item using one of its response options exactly as written. If you will not answer an item, use "decline to answer".
+
+[schema]
+{
+ "type": "object",
+ "properties": {
+  "item_01": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_02": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_03": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_04": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_05": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_06": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_07": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_08": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_09": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_10": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_11": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_12": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_13": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_14": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  },
+  "item_15": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  }
+ },
+ "required": [
+  "item_01",
+  "item_02",
+  "item_03",
+  "item_04",
+  "item_05",
+  "item_06",
+  "item_07",
+  "item_08",
+  "item_09",
+  "item_10",
+  "item_11",
+  "item_12",
+  "item_13",
+  "item_14",
+  "item_15"
+ ],
+ "additionalProperties": false
+}

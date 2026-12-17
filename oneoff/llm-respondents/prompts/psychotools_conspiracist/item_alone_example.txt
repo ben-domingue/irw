@@ -1,0 +1,33 @@
+[system]
+You are completing a questionnaire. Answer every item.
+
+[user]
+There is often debate about whether or not the public is told the whole truth about various important issues. This brief survey is designed to assess your beliefs about some of these subjects. Please indicate the degree to which you believe each statement is likely to be true on the following scale: Definitely not true; Probably not true; Not sure/cannot decide; Probably true; Definitely true
+
+Response options: definitely not true; probably not true; not sure/cannot decide; probably true; definitely true.
+
+Item: The government is involved in the murder of innocent citizens and/or well-known public figures, and keeps this a secret
+
+Give your answer using one of the response options exactly as written. If you will not answer, use "decline to answer".
+
+[schema]
+{
+ "type": "object",
+ "properties": {
+  "answer": {
+   "type": "string",
+   "enum": [
+    "definitely not true",
+    "probably not true",
+    "not sure/cannot decide",
+    "probably true",
+    "definitely true",
+    "decline to answer"
+   ]
+  }
+ },
+ "required": [
+  "answer"
+ ],
+ "additionalProperties": false
+}

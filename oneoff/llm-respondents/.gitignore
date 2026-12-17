@@ -1,0 +1,5 @@
+# Regenerable or bulky: raw API requests/results and the human response pull.
+raw/
+data/*__human.csv
+data/superseded_v1_keyorder/
+__pycache__/
