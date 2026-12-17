@@ -257,8 +257,8 @@ def svg_q5_matrix(q5_rows: list[dict[str, Any]]) -> str:
 
     models = _model_order(q5_rows)
     lookup = {(r["model_label"], r["prompt_arm"]): r for r in q5_rows}
-    cell_w, cell_h = 180, 36
-    left_pad, top_pad, right_pad, bot_pad = 140, 44, 30, 34
+    cell_w, cell_h = 240, 38
+    left_pad, top_pad, right_pad, bot_pad = 150, 44, 70, 36
     width = left_pad + 3 * cell_w + right_pad
     height = top_pad + len(models) * cell_h + bot_pad
 
@@ -338,10 +338,10 @@ def svg_covariance_and_q3(cov_rows: list[dict[str, Any]], human_cov: dict[str, A
     wf_lookup = {(r["model_label"], r["prompt_arm"]): r for r in model_rows if r["mode"] == "whole_form"}
     ia_lookup = {(r["model_label"], r["prompt_arm"]): r for r in model_rows if r["mode"] == "item_alone"}
 
-    width = 980
-    left_pad = 125
-    mid_gap = 75
-    right_pad = 25
+    width = 1020
+    left_pad = 130
+    mid_gap = 96
+    right_pad = 44
     panel_w = (width - left_pad - mid_gap - right_pad) / 2
     row_h = 44
     top_pad, bot_pad = 42, 38
@@ -522,8 +522,8 @@ def svg_brysbaert_bridge(brys: dict[str, Any] | None) -> str:
     models = list(dict.fromkeys(r["model_name"] for r in rows))
     lookup = {(r["model_name"], r["arm"]): r for r in rows}
 
-    width = 980
-    left_pad, mid_gap, right_pad = 130, 80, 35
+    width = 1020
+    left_pad, mid_gap, right_pad = 130, 90, 65
     panel_w = (width - left_pad - mid_gap - right_pad) / 2
     row_h = 44
     top_pad, bot_pad = 40, 38
@@ -538,8 +538,11 @@ def svg_brysbaert_bridge(brys: dict[str, Any] | None) -> str:
     def sx1(v: float) -> float:
         return p1_x0 + max(0.0, min(rat_lim, v)) / rat_lim * panel_w
 
+    r_min, r_max = -0.25, 0.55
+
     def sx2(v: float) -> float:
-        return p2_x0 + max(0.0, min(1.0, v)) * panel_w
+        vc = max(r_min, min(r_max, v))
+        return p2_x0 + (vc - r_min) / (r_max - r_min) * panel_w
 
     parts = [
         f'<svg viewBox="0 0 {width} {height}" width="100%" role="img" '
@@ -560,9 +563,12 @@ def svg_brysbaert_bridge(brys: dict[str, Any] | None) -> str:
             dash = ' stroke-dasharray="4 3"' if abs(t - 1.0) < 1e-6 else ""
             parts.append(f'<line x1="{x:.1f}" y1="{top_pad - 6}" x2="{x:.1f}" y2="{height - bot_pad}" class="grid"{dash}/>')
             parts.append(f'<text x="{x:.1f}" y="{height - bot_pad + 16}" text-anchor="middle" class="lab">{t:.1f}×</text>')
+
+    for t in (-0.2, 0.0, 0.2, 0.4):
         x2 = sx2(t)
-        parts.append(f'<line x1="{x2:.1f}" y1="{top_pad - 6}" x2="{x2:.1f}" y2="{height - bot_pad}" class="grid"/>')
-        parts.append(f'<text x="{x2:.1f}" y="{height - bot_pad + 16}" text-anchor="middle" class="lab">{t:.1f}</text>')
+        cls = "grid-ref" if abs(t) < 1e-6 else "grid"
+        parts.append(f'<line x1="{x2:.1f}" y1="{top_pad - 6}" x2="{x2:.1f}" y2="{height - bot_pad}" class="{cls}"/>')
+        parts.append(f'<text x="{x2:.1f}" y="{height - bot_pad + 16}" text-anchor="middle" class="lab">{t:+.1f}</text>')
 
     bar_h = 13
     for i, m in enumerate(models):
@@ -581,9 +587,15 @@ def svg_brysbaert_bridge(brys: dict[str, Any] | None) -> str:
             parts.append(f'<rect x="{p1_x0:.1f}" y="{by}" width="{bw1:.1f}" height="{bar_h}" rx="2" fill="{color}" fill-opacity="0.88"/>')
             parts.append(f'<text x="{p1_x0 + bw1 + 5:.1f}" y="{by + 10}" class="lab">{rat:.2f}×</text>')
 
-            bw2 = max(1.5, sx2(max(0.0, r_val)) - p2_x0)
-            parts.append(f'<rect x="{p2_x0:.1f}" y="{by}" width="{bw2:.1f}" height="{bar_h}" rx="2" fill="{color}" fill-opacity="0.88"/>')
-            parts.append(f'<text x="{p2_x0 + bw2 + 5:.1f}" y="{by + 10}" class="lab">r={r_val:.2f}</text>')
+            x_zero = sx2(0.0)
+            x_val = sx2(r_val)
+            bx = min(x_zero, x_val)
+            bw2 = max(1.5, abs(x_val - x_zero))
+            parts.append(f'<rect x="{bx:.1f}" y="{by}" width="{bw2:.1f}" height="{bar_h}" rx="2" fill="{color}" fill-opacity="0.88"/>')
+            if r_val < 0:
+                parts.append(f'<text x="{bx - 5:.1f}" y="{by + 10}" text-anchor="end" class="lab">{r_val:+.2f}</text>')
+            else:
+                parts.append(f'<text x="{bx + bw2 + 5:.1f}" y="{by + 10}" class="lab">{r_val:+.2f}</text>')
 
     parts.append("</svg>")
     return "".join(parts)
@@ -634,9 +646,9 @@ def _render_psychnorms_table(csv_path: Path) -> str:
         "<h3>PsychNorms (1,000 Words) vs. IRW <code>word_norms</code> Human Split-Half Ceilings</h3>",
         "<div class='wide scroll'><table><thead><tr>",
         "<th>IRW Table (item)</th><th>Dim</th><th class='num'>Overlap</th>",
-        "<th class='num'>Human r_half</th><th class='num'>Human r_sb</th>",
+        "<th class='num'>r_half</th><th class='num'>r_sb</th>",
         "<th class='num'>Ceiling √r_sb</th><th class='num'>Best LLM r</th>",
-        "<th class='num'>Disattenuated</th><th class='num'>Within-word 1−ICC(1)</th>",
+        "<th class='num'>Disatt.</th><th class='num'>1−ICC(1)</th>",
         "</tr></thead><tbody>",
     ]
     for r in rows:
@@ -723,11 +735,11 @@ def _render_brysbaert_tables(brys: dict[str, Any] | None) -> str:
     hd = brys.get("human_demographics", {})
 
     t1 = [
-        "<table><thead><tr>"
-        "<th>Model</th><th>Arm</th><th class='num'>Mean Validity r</th>"
-        "<th class='num'>Median SD_prompt</th><th class='num'>SD_prompt / Human SD</th>"
-        "<th class='num'>r(SD_prompt, SD_human)</th><th class='num'>ρ(SD_prompt, SD_human)</th>"
-        "<th class='num'>Partial r (ctrl mean²)</th><th class='num'>SD_total / Human SD</th>"
+        "<div class='wide scroll'><table><thead><tr>"
+        "<th>Model</th><th>Arm</th><th class='num'>Validity r</th>"
+        "<th class='num'>Med SD_p</th><th class='num'>SD_p / Human</th>"
+        "<th class='num'>r(SD_p, SD_h)</th><th class='num'>ρ(SD_p, SD_h)</th>"
+        "<th class='num'>Partial r (mean²)</th><th class='num'>SD_tot / Human</th>"
         "</tr></thead><tbody>"
     ]
     for r in rows:
@@ -744,11 +756,11 @@ def _render_brysbaert_tables(brys: dict[str, Any] | None) -> str:
             f"<td class='num'>{_fmt(r['sd_total_ratio_median'], 3)}×</td>"
             "</tr>"
         )
-    t1.append("</tbody></table>")
+    t1.append("</tbody></table></div>")
 
     t2 = [
         "<h3>Paired Persona vs. Placebo Comparison (1,000 Words)</h3>"
-        "<table><thead><tr>"
+        "<div class='wide scroll'><table><thead><tr>"
         "<th>Model</th><th class='num'>r(Persona)</th><th class='num'>r(Placebo)</th>"
         "<th class='num'>Δr (95% Boot CI)</th><th class='num'>Steiger z (p)</th>"
         "<th class='num'>Δρ</th><th class='num'>SD_persona / SD_placebo</th>"
@@ -767,7 +779,7 @@ def _render_brysbaert_tables(brys: dict[str, Any] | None) -> str:
             f"<td class='num'>{_fmt(c['median_sd_prompt_persona_over_placebo'], 2)}×</td>"
             "</tr>"
         )
-    t2.append("</tbody></table>")
+    t2.append("</tbody></table></div>")
 
     demo_html = ""
     if hd.get("available"):
@@ -823,6 +835,14 @@ def build_report(
         )
         + "</div>"
     )
+    legend_2arm_html = (
+        '<div class="legend">'
+        + "".join(
+            f'<span><i class="sw" style="background:{ARM_COLORS[a]};"></i>{html.escape(ARM_LABELS[a])}</span>'
+            for a in ("persona", "placebo")
+        )
+        + "</div>"
+    )
 
     wn_note = ""
     if wn:
@@ -838,7 +858,11 @@ def build_report(
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prompt-Arm Psychometrics: GCBS &amp; Word-Norm Rater Dispersion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
+*, *::before, *::after {{ box-sizing: border-box; }}
 :root {{
   --bg: #fbfbf9; --panel: #f2f2ee; --fg: #1b1c1f; --muted: #5b5d63; --faint: #8b8d93; --rule: #dcdcd6;
   --accent: #1c5cab; --human: #b9bab4; --human-line: #6b6c68;
@@ -853,42 +877,51 @@ def build_report(
     color-scheme: dark;
   }}
 }}
-body {{ background: var(--bg); color: var(--fg); font: 400 1.05rem/1.6 var(--serif); margin: 0; padding: 0 16px; }}
-main {{ max-width: 70ch; margin: 0 auto; padding: 3rem 0 5rem; }}
-.wide {{ width: min(1020px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%); }}
-h1, h2, h3 {{ font-family: var(--sans); letter-spacing: -0.01em; }}
+html, body {{ overflow-x: hidden; }}
+body {{ background: var(--bg); color: var(--fg); font: 400 1.05rem/1.6 var(--serif); margin: 0; padding: 0 20px; }}
+main {{ max-width: 1040px; margin: 0 auto; padding: 3rem 0 5rem; }}
+header, main > p, main > h2, main > h3, .callout, .kv, .legend {{
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}}
+.wide {{ width: 100%; max-width: 1020px; margin-left: auto; margin-right: auto; }}
+h1, h2, h3 {{ font-family: var(--sans); letter-spacing: -0.01em; text-wrap: balance; }}
 h1 {{ font-size: clamp(1.85rem, 4vw, 2.5rem); line-height: 1.15; font-weight: 600; margin: 0.4rem 0 0.7rem; }}
-h2 {{ font-size: 1.32rem; font-weight: 600; margin: 2.8rem 0 0.7rem; padding-top: 1.1rem; border-top: 1px solid var(--rule); }}
-h3 {{ font-size: 1.04rem; font-weight: 600; margin: 1.6rem 0 0.5rem; }}
+h2 {{ font-size: 1.32rem; font-weight: 600; margin-top: 2.8rem; margin-bottom: 0.7rem; padding-top: 1.1rem; border-top: 1px solid var(--rule); }}
+h3 {{ font-size: 1.04rem; font-weight: 600; margin-top: 1.6rem; margin-bottom: 0.5rem; }}
 .eyebrow {{ font: 500 0.75rem/1.4 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }}
 .byline {{ font: 400 0.9rem/1.5 var(--sans); color: var(--muted); }}
-.lede {{ font-size: 1.14rem; line-height: 1.55; }}
+.lede {{ font-size: 1.14rem; line-height: 1.55; margin-top: 1rem; margin-bottom: 1.2rem; }}
 code {{ font-family: var(--mono); font-size: 0.85em; }}
 .note {{ font: 400 0.88rem/1.55 var(--sans); color: var(--muted); }}
-.callout {{ background: var(--panel); border-radius: 6px; padding: 1rem 1.2rem; margin: 1.2rem 0; font: 400 0.94rem/1.58 var(--sans); }}
+.callout {{ background: var(--panel); border-radius: 6px; padding: 1rem 1.25rem; margin-top: 1.2rem; margin-bottom: 1.5rem; font: 400 0.94rem/1.58 var(--sans); }}
+.callout p:first-child {{ margin-top: 0; }}
 .callout p:last-child, .callout ul:last-child {{ margin-bottom: 0; }}
-.kv {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; margin: 1.4rem 0; }}
+.callout ul {{ padding-left: 1.25rem; margin: 0.5rem 0 0; }}
+.callout li {{ margin-bottom: 0.4rem; }}
+.kv {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; margin-top: 1.4rem; margin-bottom: 1.4rem; }}
 .kv div {{ background: var(--bg); padding: 0.75rem 0.9rem; font: 400 0.8rem/1.35 var(--sans); color: var(--muted); }}
 .kv b {{ display: block; font: 600 1.3rem/1.2 var(--sans); color: var(--fg); font-variant-numeric: tabular-nums; margin-bottom: 0.15rem; }}
-.legend {{ display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; font: 500 0.82rem/1.3 var(--sans); color: var(--muted); margin: 0.4rem 0 0.8rem; }}
+.legend {{ display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.25rem; font: 500 0.82rem/1.3 var(--sans); color: var(--muted); margin-top: 0.6rem; margin-bottom: 0.9rem; }}
 .legend span {{ display: inline-flex; align-items: center; gap: 0.4rem; }}
 .sw {{ width: 12px; height: 12px; border-radius: 3px; display: inline-block; }}
-figure {{ margin: 1.3rem 0 2rem; }}
-figcaption {{ font: 400 0.87rem/1.55 var(--sans); color: var(--muted); margin-top: 0.55rem; max-width: 78ch; }}
+figure {{ margin: 1.4rem auto 2.2rem; padding: 1rem 1rem 0.9rem; background: var(--bg); border: 1px solid var(--rule); border-radius: 8px; }}
+figcaption {{ font: 400 0.87rem/1.55 var(--sans); color: var(--muted); margin: 0.7rem auto 0; max-width: 760px; }}
 figcaption b {{ color: var(--fg); }}
-.scroll {{ overflow-x: auto; margin: 0.8rem 0 1.4rem; }}
+.scroll {{ overflow-x: auto; margin: 1rem auto 1.8rem; }}
 table {{ border-collapse: collapse; font: 400 0.82rem/1.4 var(--sans); font-variant-numeric: tabular-nums; width: 100%; }}
-th {{ text-align: left; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--rule); padding: 0.42rem 0.55rem 0.42rem 0; white-space: nowrap; }}
-td {{ border-bottom: 1px solid var(--rule); padding: 0.36rem 0.55rem 0.36rem 0; }}
+th {{ text-align: left; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--rule); padding: 0.45rem 0.6rem 0.45rem 0.2rem; white-space: nowrap; }}
+td {{ border-bottom: 1px solid var(--rule); padding: 0.38rem 0.6rem 0.38rem 0.2rem; }}
 td.num, th.num {{ text-align: right; }}
 td.nw {{ white-space: nowrap; }}
-svg {{ display: block; }}
+svg {{ display: block; margin: 0 auto; max-width: 100%; height: auto; }}
 svg text {{ font-family: var(--sans); fill: var(--fg); }}
 svg .lab {{ font-size: 11px; fill: var(--muted); }}
 svg .head {{ font-size: 11.5px; font-weight: 600; fill: var(--fg); }}
 svg .grid {{ stroke: var(--rule); stroke-width: 1; }}
 svg .grid-ref {{ stroke: var(--human-line); stroke-width: 1.5; }}
-@media (max-width: 640px) {{ .kv {{ grid-template-columns: repeat(2, 1fr); }} }}
+@media (max-width: 640px) {{ .kv {{ grid-template-columns: repeat(2, 1fr); }} figure {{ padding: 0.6rem; }} }}
 </style>
 </head>
 <body>
@@ -942,6 +975,7 @@ svg .grid-ref {{ stroke: var(--human-line); stroke-width: 1.5; }}
 
 <h2>4. Attribute-Explained Variance (Persona vs. Placebo)</h2>
 <p>If persona-induced dispersion is driven by demographic stereotyping rather than generic prompt perturbation, the 6 demographic attributes should explain a large share of θ variance in the <code>persona</code> arm while the 6 placebo attributes explain near-chance variance in the <code>placebo</code> arm.</p>
+{legend_2arm_html}
 <figure class="wide">
   {svg_attribute_r2(attr_r2, mode="whole_form")}
   <figcaption><b>Figure 5. OLS R² of replicate θ on the 6 prompt attributes (whole form).</b> Solid bars show unadjusted R²; vertical ticks mark adjusted R²; permutation p-values use 2,000 shuffles (seed {meta['seed']}).</figcaption>
@@ -950,15 +984,13 @@ svg .grid-ref {{ stroke: var(--human-line); stroke-width: 1.5; }}
 <h2>5. Word-Norms Split-Half Ceilings &amp; Rater-Dispersion Bridge (<code>brysbaert_2014_concreteness</code>)</h2>
 <p>{wn_note} Pairing Wulff &amp; Cummins's 120-prompt <code>persona</code> and <code>placebo</code> banks for all four open-weight models directly against trial-level human ratings in IRW <code>brysbaert_2014_concreteness</code> tests whether prompt-to-prompt dispersion tracks genuine human disagreement across words, and whether human demographics explain human rater disagreement in the first place.</p>
 {_render_psychnorms_table(PSYCHNORMS_CSV)}
-{legend_html}
+{legend_2arm_html}
 <figure class="wide">
   {svg_brysbaert_bridge(brys)}
   <figcaption><b>Figure 6. Concreteness rater-dispersion bridge (1,000 overlap words).</b> Left: median prompt-to-prompt SD across 120 prompts divided by median human per-word rater SD. Right: Pearson correlation between LLM prompt-to-prompt SD and human per-word rater SD across the 1,000 words.</figcaption>
 </figure>
 
-<div class="wide scroll">
-  {_render_brysbaert_tables(brys)}
-</div>
+{_render_brysbaert_tables(brys)}
 
 </main>
 </body>
