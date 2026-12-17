@@ -620,6 +620,18 @@ bauwens_2022_s3_inhib_literacy,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bau
 bauwens_2022_s3_inhib_tech_support,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
 bauwens_2022_s3_inhib_involvement,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
 bauwens_2022_s3_recycling,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+promis_sleepwake_eq5d3l,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_eq5d3l,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_ess,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_ess,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_global,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_global,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_psqi,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_psqi,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_dist,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_dist,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_imp,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_imp,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
 bellaert_2022_bite,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
 bellaert_2022_bite,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
 bellaert_2022_bite,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level

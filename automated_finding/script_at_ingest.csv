@@ -2526,6 +2526,12 @@ promis_sud_severity,core,data/promis_sud.py,2026-12-16
 promis_moa_depression,core,data/promis_moa.py,2026-12-16
 promis_moa_fatigue,core,data/promis_moa.py,2026-12-16
 promis_moa_physfunc,core,data/promis_moa.py,2026-12-16
+promis_sleepwake_eq5d3l,core,data/promis_sleepwake.py,2026-12-16
+promis_sleepwake_ess,core,data/promis_sleepwake.py,2026-12-16
+promis_sleepwake_global,core,data/promis_sleepwake.py,2026-12-16
+promis_sleepwake_psqi,core,data/promis_sleepwake.py,2026-12-16
+promis_sleepwake_sleep_dist,core,data/promis_sleepwake.py,2026-12-16
+promis_sleepwake_sleep_imp,core,data/promis_sleepwake.py,2026-12-16
 promisnp_adult_anxiety,core,data/promisnp.py,2026-12-16
 promisnp_adult_depression,core,data/promisnp.py,2026-12-16
 promisnp_adult_fatigue,core,data/promisnp.py,2026-12-16

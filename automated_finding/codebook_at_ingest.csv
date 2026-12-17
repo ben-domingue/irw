@@ -5775,6 +5775,12 @@ promis_sud_severity,core,https://dataverse.harvard.edu/api/access/datafile/31383
 promis_moa_depression,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
 promis_moa_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
 promis_moa_physfunc,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
+promis_sleepwake_eq5d3l,core,https://dataverse.harvard.edu/api/access/datafile/2720637,2026-12-16
+promis_sleepwake_ess,core,https://dataverse.harvard.edu/api/access/datafile/2720637,2026-12-16
+promis_sleepwake_global,core,https://dataverse.harvard.edu/api/access/datafile/2720637,2026-12-16
+promis_sleepwake_psqi,core,https://dataverse.harvard.edu/api/access/datafile/2720637,2026-12-16
+promis_sleepwake_sleep_dist,core,https://dataverse.harvard.edu/api/access/datafile/2720637,2026-12-16
+promis_sleepwake_sleep_imp,core,https://dataverse.harvard.edu/api/access/datafile/2720637,2026-12-16
 promisnp_adult_anxiety,core,https://dataverse.harvard.edu/api/access/datafile/3194521,2026-12-16
 promisnp_adult_depression,core,https://dataverse.harvard.edu/api/access/datafile/3194521,2026-12-16
 promisnp_adult_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/3194521,2026-12-16
