@@ -27,13 +27,14 @@ sport intentions in Mexican youth baseball (father-son dyads); a virtual-patient
 score with self-reported engagement of medical students (one row per survey); user-initiated
 support with its convergent and its criterion measures in Italian kindergarten teachers (two
 tables of one sample, built as two tables); instrumental learning approaches and daily
-practice of Turkish music students (Pearson); short-form elder-abuse subscales of older
-adults (Pearson); quality-of-life measures in the UK TONiC multiple sclerosis study
+practice of Turkish music students (Pearson); quality-of-life measures in the UK TONiC multiple sclerosis study
 (Spearman); hope for romantic relationships, commitment, control and aggression of
 Romanian adults (Pearson); and product familiarity, sense of community, online shopping
 self-efficacy, emotional closeness and willingness to disclose of Chinese Generation Z
 consumers (Pearson). The N of each is from the caption, a table note or the article text, as
-noted in matrices.csv.
+noted in matrices.csv. Short-form elder-abuse subscales of older adults (Zobdeh et al.) were
+built here too and dropped on 2026-12-17 (subscales with their total are held; README,
+Rulings).
 
 Parsing: as pmc_article_tables_am.py to pmc_article_tables_bb.py (whose build code this
 file copies unchanged). Each table is expanded
@@ -55,8 +56,8 @@ Build options kept from AX to BB: `strip`, `diag_extra`, `diag_rx`, `blank`, `ce
 `n_fn`, `diag_n` and `label_dr`, as documented in pmc_article_tables_az.py, and `pick`
 (pmc_article_tables_aw.py: a cell matching a regex, of which one group is read); here
 `diag_rx` (reliabilities printed on the diagonal of Mayle et al. and Berman and Artino,
-also read as rel rows), `strip` (the footnote letters "a"/"b" of Mayle et al., and the
-"*8" printed for "**" in two cells of Zobdeh et al.), `n_fn` (Mayle et al.: the n of each
+also read as rel rows), `strip` (the footnote letters "a"/"b" of Mayle et al.; also used for the
+"*8" printed for "**" in Zobdeh et al., dropped 2026-12-17), `n_fn` (Mayle et al.: the n of each
 cell by its footnote letter) and `pick` (Tarilonte-Castano et al. print "r *** [CI]"; the r
 is taken) are used.
 
@@ -227,7 +228,6 @@ US5 = ["User-initiated support", "Emotional exhaustion", "Depersonalization", "P
 ILA = ["Deep Motive (DM)", "Deep Strategy (DS)", "Surface Motive (SM)", "Surface Strategy (SS)",
        "Daily Practice Time (DPT)"]
 ILA_HDR = ["DM", "DS", "SM", "SS", "DPT"]
-SFD = ["Care neglect", "Financial neglect", "Physical and psychological abuse", "Ostracism", "Total"]
 QOL = ["QoL VAS", "EQ5D", "Leeds QoL", "WHOQOl-Bref total", "WHOQOl-Bref impact", "WHOQOl-Bref life satisfaction"]
 QOL_HDR = ["QoL VAS", "EQ5D", "Leeds QoL", "WHOQOl-BREF Total", "WHOQOl-BREFImpact"]
 HRR = ["Pre-supplementing", "Commitment", "Control of personal life", "Psychological Aggression", "HRR total score"]
@@ -312,11 +312,9 @@ CONFIGS = [
     # Koca et al. (2026), Table 13: Pearson (caption); lower triangle with a 1 diagonal;
     # N = 332 (text).
     square("PMC13412908", "Table 13", "koca_2026_learningapproach5", 332, ILA, seq(1, 5), seq(1, 5), 0, ILA_HDR),
-    # Zobdeh et al. (2023), Table 3: Pearson (text); lower triangle with a 1 diagonal in
-    # columns 2-6 (column 1 holds each subscale's correlation with its comprehensive-version
-    # counterpart, not built); two cells print "*8" for "**" (stripped); n = 150 (caption).
-    square("PMC10571479", "Table 3", "zobdeh_2023_elderabuse5", 150, SFD, seq(1, 5), seq(2, 6), 0, SFD,
-           strip=r"\*8$"),
+    # Zobdeh et al. (2023), Table 3 (zobdeh_2023_elderabuse5) was built here and dropped on
+    # 2026-12-17 (Ben): its only square is the four SF-DEAQ subscales with their total, which
+    # is held (README, Rulings). See held.csv.
     # Pomeroy et al. (2020), Table 5: Spearman (caption); lower triangle without a diagonal
     # (QoL VAS has no row, WHOQOL-BREF life satisfaction no column); N = 3186 (text).
     square("PMC7295715", "Table 5", "pomeroy_2020_qolms6", 3186, QOL, [None] + seq(1, 5), seq(1, 5) + [None], 0,
