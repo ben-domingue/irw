@@ -118,3 +118,26 @@ recipe_output <- function(df, table, expect, out_dir = ".") {
   recipe_log(table, df, all(ok), got, out)
   invisible(df)
 }
+
+# Wide to long for the common case: one row per person, one column per item.
+# `items` are the source column names; `item_names` (same length) what to call
+# them in the table. `covs` is a named vector: names are the cov_* names, values
+# the source columns. `extra` is a data frame of further per-person columns
+# (e.g. wave) to carry as they are. Rows with a missing response are dropped,
+# as the data standard asks.
+recipe_melt <- function(d, items, id, covs = character(), item_names = items, extra = NULL) {
+  stopifnot(length(items) == length(item_names), all(items %in% names(d)))
+  num <- function(v) as.numeric(unclass(v))
+  long <- do.call(rbind, lapply(seq_along(items), function(j) {
+    out <- data.frame(id = id, item = item_names[j], resp = num(d[[items[j]]]),
+                      stringsAsFactors = FALSE)
+    if (!is.null(extra)) out <- cbind(out, extra)
+    for (k in names(covs)) out[[k]] <- unclass(d[[covs[[k]]]])
+    out
+  }))
+  for (k in names(covs)) attributes(long[[k]]) <- NULL
+  long[!is.na(long$resp), ]
+}
+
+# Download link for an OSF file id (the 5-character id in osf.io/download/<id>/).
+osf_url <- function(file_id) paste0("https://osf.io/download/", file_id, "/")
