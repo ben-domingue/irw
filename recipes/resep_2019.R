@@ -71,7 +71,8 @@
 #          questions were asked, and the 0s asked cannot be told apart from
 #          the 0s not asked. Users who want the instrument's rule applied
 #          can drop comp_k where passage words attempted < the threshold.
-# Verified: apart from the 606 cells kept under the note above, identical,
+# Verified: apart from the 606 cells kept under the note above and
+#          30369's comp_5 (which that package dropped), identical,
 #          cell by cell, to the package
 #          Santiago built for the IRW national exams collection (irw#3498)
 #          from DataFirst's CSV and Stata files of the same release.
