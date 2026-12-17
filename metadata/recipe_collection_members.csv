@@ -1,0 +1,35 @@
+table,collection,basis
+PPCDRSSA_FranciscoJ_2023_RCADS30,anxiety,recipe
+johnson_ipip_2005,big_five,recipe
+ess_r1_11_cesd8,depression,recipe
+ess11_cesd8,depression,recipe
+PPCDRSSA_FranciscoJ_2023_RCADS30,depression,recipe
+cmu_algebra_2006,longitudinal,recipe; meets rule meta:longitudinal
+cmu_algebra_2007,longitudinal,recipe; meets rule meta:longitudinal
+cmu_algebra_2009,longitudinal,recipe; meets rule meta:longitudinal
+cmu_bridging_algebra_2007,longitudinal,recipe; meets rule meta:longitudinal
+cmu_bridging_algebra_2009,longitudinal,recipe; meets rule meta:longitudinal
+coomansaddition,longitudinal,recipe; meets rule meta:longitudinal
+coomansdivision,longitudinal,recipe; meets rule meta:longitudinal
+coomansletterchaos,longitudinal,recipe; meets rule meta:longitudinal
+coomansmultiplication,longitudinal,recipe; meets rule meta:longitudinal
+coomansset,longitudinal,recipe; meets rule meta:longitudinal
+coomanssubtraction,longitudinal,recipe; meets rule meta:longitudinal
+PVPVESQ_Gasiorowska_2021_study2_LOTR,lotr,name; full: 10/10 items (Polish)
+cmu_algebra_2006,math,recipe
+cmu_algebra_2007,math,recipe
+cmu_algebra_2009,math,recipe
+cmu_bridging_algebra_2007,math,recipe
+cmu_bridging_algebra_2009,math,recipe
+coomansaddition,math,recipe
+coomansdivision,math,recipe
+coomansmultiplication,math,recipe
+coomanssubtraction,math,recipe
+PVPVESQ_Gasiorowska_2021_study2MAAS,mindfulness,recipe
+gss_wordsum,reading_vocab,recipe
+coomansaddition,response_time,recipe; meets rule var:rt
+coomansdivision,response_time,recipe; meets rule var:rt
+coomansletterchaos,response_time,recipe; meets rule var:rt
+coomansmultiplication,response_time,recipe; meets rule var:rt
+coomansset,response_time,recipe; meets rule var:rt
+coomanssubtraction,response_time,recipe; meets rule var:rt
