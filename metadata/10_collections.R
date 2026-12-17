@@ -6,7 +6,20 @@
 ##
 ##  collections.csv         one row per collection  (the registry, plus derived
 ##                          coverage / n_tables / basis)
-##  collection_members.csv  one row per (table, collection) membership
+##  collection_members.csv  one row per (table, collection) membership, HOSTED
+##                          tables only (ones irw_fetch() can download)
+##  recipe_collection_members.csv  the same, for build-it-yourself tables:
+##                          ones IRW cannot repost but publishes a recipe for
+##                          (../recipes/manifest.csv)
+##  recipes.csv             that manifest, republished to irw_meta as `recipes`
+##
+##WHY RECIPE MEMBERS ARE A SEPARATE FILE: neither package filters
+##collection_members to live tables -- both return it as published. A recipe
+##table listed there would come back from irw_collection() in every client
+##already installed, and irw_fetch() on it would fail. Keeping it out of
+##collection_members means old clients see nothing new, and `n_tables` still
+##counts what you can download. New clients and the site read both files.
+##A curated file may name either kind of table; this script sorts them.
 ##
 ##Adding a collection is a DATA change: one line in registry.csv, optionally one
 ##file in ../collections/curated/. No code change here, and none in the R or
@@ -29,6 +42,9 @@ CURATED    <- file.path(COLL_DIR, "curated")
 OUT_COLL   <- "collections.csv"
 OUT_MEM    <- "collection_members.csv"
 OUT_REPORT <- "collections_report.txt"
+RECIPES    <- "../recipes/manifest.csv"
+OUT_RMEM   <- "recipe_collection_members.csv"
+OUT_RECIPES <- "recipes.csv"
 
 ##Rule prefixes that read metadata.csv, and so see every documented table.
 ##`cname:` reads tags.csv, which covers only part of the warehouse; `curated`
@@ -151,6 +167,21 @@ main <- function() {
     stop_if(!"construct_name" %in% names(tags), "tags.csv has no `construct name` column.")
     tags$meta_table <- unname(key[tolower(tags$table)])
 
+    ##Build-it-yourself tables. Missing manifest is an error, not "no recipes":
+    ##publishing an empty recipes table would silently unlist every one.
+    stop_if(!file.exists(RECIPES), RECIPES, " not found (run from metadata/).")
+    recipes <- read.csv(RECIPES, stringsAsFactors = FALSE, check.names = FALSE,
+                        colClasses = "character")
+    stop_if(!"table" %in% names(recipes), RECIPES, ": needs a `table` column.")
+    stop_if(anyDuplicated(tolower(recipes$table)) > 0, RECIPES, ": duplicate table(s): ",
+            paste(unique(recipes$table[duplicated(tolower(recipes$table))]), collapse = ", "))
+    ##A table is hosted or a recipe, never both: if it is both, the recipe row
+    ##is stale and the table should come off the manifest.
+    both <- recipes$table[tolower(recipes$table) %in% names(key)]
+    stop_if(length(both) > 0, "Table(s) both hosted (metadata.csv) and in ", RECIPES, ": ",
+            paste(both, collapse = ", "), ". Remove them from the manifest.")
+    rkey <- setNames(recipes$table, tolower(recipes$table))
+
     dangling <- sum(is.na(tags$meta_table))
     ##What a `cname` rule actually searches: tables whose tags row has a
     ##construct name, not every tagged table. #1704 filled the other tag columns
@@ -174,7 +205,7 @@ main <- function() {
         }
     }
 
-    members <- list(); report <- character()
+    members <- list(); rmembers <- list(); report <- character()
     for (i in seq_len(nrow(reg))) {
         slug <- reg$collection[i]; rule <- reg$rule[i]
         derived <- unique(eval_rule(rule, meta, tags))
@@ -188,9 +219,15 @@ main <- function() {
         cur_tables <- character(0); cur_basis <- character(0)
         if (!is.null(cur)) {
             mapped <- unname(key[tolower(cur$table)])
-            unknown <- cur$table[is.na(mapped)]
-            stop_if(length(unknown) > 0, slug, ": curated file names table(s) absent from metadata.csv: ",
-                    paste(unknown, collapse = ", "))
+            rmapped <- unname(rkey[tolower(cur$table)])
+            unknown <- cur$table[is.na(mapped) & is.na(rmapped)]
+            stop_if(length(unknown) > 0, slug, ": curated file names table(s) absent from metadata.csv ",
+                    "and from ", RECIPES, ": ", paste(unknown, collapse = ", "))
+            is_r <- !is.na(rmapped)
+            if (any(is_r))
+                rmembers[[slug]] <- data.frame(table = rmapped[is_r], collection = slug,
+                                               basis = cur$basis[is_r], stringsAsFactors = FALSE)
+            cur <- cur[!is_r, , drop = FALSE]; mapped <- mapped[!is_r]
             keep <- !mapped %in% derived          # rule wins; do not double-count
             cur_tables <- mapped[keep]; cur_basis <- cur$basis[keep]
         }
@@ -277,8 +314,21 @@ main <- function() {
     reg <- reg[, c("collection", "label", "kind", "definition", "rule",
                    "coverage", "basis", "n_tables", "maintainer", "added")]
 
+    ##Same shape as collection_members, written even when empty so the site
+    ##and packages can always read it.
+    rmem <- if (length(rmembers)) do.call(rbind, rmembers)
+            else data.frame(table = character(), collection = character(),
+                            basis = character(), stringsAsFactors = FALSE)
+    rmem <- rmem[order(rmem$collection, rmem$table), , drop = FALSE]
+    rownames(rmem) <- NULL
+    rdup <- duplicated(rmem[, c("table", "collection")])
+    stop_if(any(rdup), "Duplicate recipe (table, collection) row(s): ",
+            paste(sprintf("%s/%s", rmem$table[rdup], rmem$collection[rdup]), collapse = ", "))
+
     write_keeping_eol(reg, OUT_COLL)
     write_keeping_eol(mem, OUT_MEM)
+    write_keeping_eol(rmem, OUT_RMEM)
+    write_keeping_eol(recipes, OUT_RECIPES)
 
     per_table <- table(table(mem$table))
     lines <- c(
@@ -288,6 +338,8 @@ main <- function() {
         sprintf("in >1 collection       : %d", sum(per_table[as.integer(names(per_table)) > 1])),
         sprintf("tags rows w/o a table  : %d", dangling),
         sprintf("cname rules searched   : %d of %d", n_searched, nrow(meta)),
+        sprintf("recipe tables          : %d (%d membership rows, in %s)", nrow(recipes),
+                nrow(rmem), OUT_RMEM),
         "", "by coverage:",
         paste0("  ", names(table(reg$coverage)), ": ", as.integer(table(reg$coverage))),
         "", "counts by collection:",
@@ -296,7 +348,7 @@ main <- function() {
     if (length(report)) lines <- c(lines, "", "dropped (tags row names no table in metadata.csv):", report)
     writeLines(lines, OUT_REPORT)
     cat(paste(lines, collapse = "\n"), "\n")
-    cat("\nwrote", OUT_COLL, "and", OUT_MEM, "and", OUT_REPORT, "\n")
+    cat("\nwrote", OUT_COLL, OUT_MEM, OUT_RMEM, OUT_RECIPES, "and", OUT_REPORT, "\n")
 }
 
 main()

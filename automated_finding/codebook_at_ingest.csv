@@ -5705,6 +5705,9 @@ promis1peds_upper_extremity,core,https://dataverse.harvard.edu/api/access/datafi
 promis1peds_upper_extremity_proxy,core,https://dataverse.harvard.edu/api/access/datafile/2721001,2026-12-16
 promis_fatchg_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/4822553,2026-12-16
 promis_fatchg_sleep_8b,core,https://dataverse.harvard.edu/api/access/datafile/4822553,2026-12-16
+promis_moa_depression,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
+promis_moa_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
+promis_moa_physfunc,core,https://dataverse.harvard.edu/api/access/datafile/2790533,2026-12-16
 prosetta_w1_bdi2,core,https://dataverse.harvard.edu/api/access/datafile/13399915,2026-12-16
 prosetta_w1_hads,core,https://dataverse.harvard.edu/api/access/datafile/13399915,2026-12-16
 prosetta_w1_neuroqol_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/13399915,2026-12-16

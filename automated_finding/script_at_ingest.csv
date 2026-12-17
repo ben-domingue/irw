@@ -2456,6 +2456,9 @@ promis1peds_upper_extremity,core,data/promis1_peds_supp.py,2026-12-16
 promis1peds_upper_extremity_proxy,core,data/promis1_peds_supp.py,2026-12-16
 promis_fatchg_fatigue,core,data/promis_fatchg.py,2026-12-16
 promis_fatchg_sleep_8b,core,data/promis_fatchg.py,2026-12-16
+promis_moa_depression,core,data/promis_moa.py,2026-12-16
+promis_moa_fatigue,core,data/promis_moa.py,2026-12-16
+promis_moa_physfunc,core,data/promis_moa.py,2026-12-16
 prosetta_w1_bdi2,core,data/prosetta_w1.py,2026-12-16
 prosetta_w1_hads,core,data/prosetta_w1.py,2026-12-16
 prosetta_w1_neuroqol_fatigue,core,data/prosetta_w1.py,2026-12-16

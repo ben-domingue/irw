@@ -123,7 +123,9 @@ jobs:
       # table that is NEWLY in the gap, so the backlog can shrink but not grow
       # unnoticed. Known limit: a table enters the report only once it is live,
       # so a new script is caught on the first run after release rather than in
-      # the PR that adds it.
+      # the PR that adds it. The data PR closes that gap in advance with
+      # build.py --pending, which pipeline stage 23 (promote_pending.py) moves
+      # into the live files in the run that releases the tables (#3953).
       - name: covariate_labels gap auditor (#1775)
         run: python metadata/tests/test_covariate_gaps.py -v
 
