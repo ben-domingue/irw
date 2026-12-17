@@ -36,6 +36,13 @@ either silently.*
   site or an API, broadcast video, a Kaggle re-upload of someone else's data):
   **do not host**, even under a permissive licence. The re-uploader's licence
   does not clear data they did not own; the originator's terms govern.
+- **Harvard Dataverse sources**: download under Harvard Dataverse's API and
+  General Terms of Use (linked in `data/README.md`), answer any dataset
+  guestbook truthfully (e.g. "reformat and redistribute in the IRW under the
+  dataset's licence, with citation"), and put the dataset's Dataverse citation
+  (author, year, title, "[Data set]. Harvard Dataverse", DOI) in `Reference`,
+  alongside the paper if one exists, per the
+  [Dataverse Community Norms](https://dataverse.org/best-practices/dataverse-community-norms/).
 - **A README that says the data cannot be shared**: check which file it means
   before holding. "The raw data cannot be shared due to data protection laws"
   governs a raw file that is then not in the deposit; the prepared analysis
