@@ -41,6 +41,10 @@ META_TABLES = {
     "nominal_metadata", "itemtext_metadata", "collections",
     "collection_members", "covariate_labels", "conj_metadata", "conj_biblio",
     "conj_outcomes", "rank_metadata", "rank_biblio", "cov_metadata", "cov_biblio",
+    # Build-it-yourself tables (10_collections.R): their collection memberships,
+    # kept out of collection_members so installed clients never list a table
+    # irw_fetch() cannot download, and the recipe manifest itself.
+    "recipe_collection_members", "recipes",
     # Tier-0 per-item statistics (#1710, stage 19). The only irw_meta table that
     # is not keyed on `table`: it is LONG, one row per (table, item), 1.1M rows.
     "item_classical",
