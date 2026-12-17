@@ -179,9 +179,14 @@ def show(items: list[planning.Item], target: Target, owner: str,
 
 def _validate(reports, target: Target, targets, index, owner: str, enabled: bool) -> None:
     """Run the format validator on every file, supplying permitted response
-    values from item text where the table has any (#2152)."""
+    values from item text where the table has any (#2152), and preloading the
+    summary-fingerprint index once for core targets (#3834)."""
     use_items = enabled and not (target.is_itemtext or target.is_meta)
     itemtext = {t.name for t in targets if t.is_itemtext}
+    twin_index, twin_error = (None, None)
+    if enabled and target.kind == "core":
+        from .twins import load_corpus_index
+        twin_index, twin_error = load_corpus_index()
     checked = []
     for report in reports:
         context = None
@@ -193,7 +198,8 @@ def _validate(reports, target: Target, targets, index, owner: str, enabled: bool
                 checked.append(f"{report.table} <- {source}")
             elif source.startswith("could not read"):
                 report.warnings.append(f"permitted values not checked: {source}")
-        validate_for_target(report, target, enabled=enabled, context=context)
+        validate_for_target(report, target, enabled=enabled, context=context,
+                            twin_index=twin_index, twin_error=twin_error)
     if checked:
         print(f"response range checked against item-text anchors for "
               f"{len(checked)} table(s):")
