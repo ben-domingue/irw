@@ -3114,6 +3114,8 @@ sterner_2026_sds,core,data/sterner_2026_nln_simulation.py,2026-12-14
 sterner_2026_sim_satisfaction,core,data/sterner_2026_nln_simulation.py,2026-12-14
 sterner_2026_sim_self_confidence,core,data/sterner_2026_nln_simulation.py,2026-12-14
 stewart_2020_chymhanx6,cov,data/covariance/pmc_article_tables_ai.py,2026-11-18
+stuka_2016_medical,core,data/national_exams_3498/stuka_2016_medical.py,2026-12-17
+stuka_2016_medical_nom,nom,data/nominal/national_exams_3498.py,2026-12-17
 suarezpinilla_2019_videos,core,data/timing_db/timing_db.R,2026-11-25
 sucipto_2026_genai_actual_use,core,data/sucipto_2026_genai_finlit.py,2026-11-25
 sucipto_2026_genai_attitude,core,data/sucipto_2026_genai_finlit.py,2026-11-25
