@@ -43,7 +43,7 @@ from irw_validate._checks import run_qc  # noqa: E402
 RUN_DIR = REPO_ROOT / "automated_finding" / "runs" / "leads_fork_K_2026-10-16"
 OUT_DIR = Path(os.environ.get("IRW_OUT_DIR", RUN_DIR / "out"))
 RAW_ROOT = Path(os.environ.get("IRW_RAW_DIR", RUN_DIR / "raw"))
-UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) IRW-lead-check"}
+UA = {"User-Agent": "irw-batch/1.0 (research; contact itemresponsewarehouse@stanford.edu)"}
 
 
 def dv_fetch(doi: str, fname: str, raw_dir: Path, host: str = "dataverse.harvard.edu") -> Path:
