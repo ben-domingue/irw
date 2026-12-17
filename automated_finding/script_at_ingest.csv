@@ -2438,6 +2438,11 @@ proano_2026_tax_service,core,data/proano_2026_tax_culture.py,2026-12-14
 proano_2026_tax_transparency,core,data/proano_2026_tax_culture.py,2026-12-14
 promis_fatchg_fatigue,core,data/promis_fatchg.py,2026-12-16
 promis_fatchg_sleep_8b,core,data/promis_fatchg.py,2026-12-16
+promis_sud_alcohol_sf,core,data/promis_sud.py,2026-12-16
+promis_sud_appeal,core,data/promis_sud.py,2026-12-16
+promis_sud_pmq,core,data/promis_sud.py,2026-12-16
+promis_sud_rx_abuse,core,data/promis_sud.py,2026-12-16
+promis_sud_severity,core,data/promis_sud.py,2026-12-16
 prosetta_w1_bdi2,core,data/prosetta_w1.py,2026-12-16
 prosetta_w1_hads,core,data/prosetta_w1.py,2026-12-16
 prosetta_w1_neuroqol_fatigue,core,data/prosetta_w1.py,2026-12-16
