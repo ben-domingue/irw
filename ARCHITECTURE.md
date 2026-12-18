@@ -380,6 +380,7 @@ between, so a merge to `main` is the release for these:
 |---|---|
 | `metadata/version_manifest.tsv` | site, Rpkg, Python-pkg |
 | `metadata/aggregators.csv` | site, Rpkg |
+| `metadata/diff_long.csv` | Python-pkg `simu_diff()`, from itemresponsewarehouse/Python-pkg#167. A copy of `Rpkg/data/diff_long.rda`, which is the original: re-export when that changes |
 | `metadata/table_changes.csv` | site (`corrections.qmd`) |
 | `metadata/data_notes.csv` | site, MCP `get_processing_notes` |
 | `metadata/column_docs.csv`, `metadata/covariate_labels.csv`, `metadata/codebook_links.csv` | site (table-page Codebook); the first and last also MCP `describe_columns`. The Python package and MCP read value labels from irw_meta's `covariate_labels`, so that one reaches them only after a release |

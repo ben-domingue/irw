@@ -112,7 +112,6 @@ Adherence_Zissette_2018_SDB,-DOI (for paper); DOI (for data),automated,2026-11-2
 KoreanNursing_Park_2017,-DOI (for paper); DOI (for data),automated,2026-11-25
 PROMISPME_Forrest_2021_Family_Children,-DOI (for paper); DOI (for data),automated,2026-11-25
 PROMISPME_Forrest_2021_Physical_Children,-DOI (for paper); DOI (for data),automated,2026-11-25
-PROMISPME_Forrest_2021_Family_Proxy,-DOI (for paper); DOI (for data),automated,2026-11-25
 PROMISPME_Forrest_2021_Physical_Proxy,-DOI (for paper); DOI (for data),automated,2026-11-25
 PROMISPME_Forrest_2021_GHGlobal_Children,-DOI (for paper); DOI (for data),automated,2026-11-25
 PROMISPME_Forrest_2021_PosAff_Children,-DOI (for paper); DOI (for data),automated,2026-11-25
@@ -130,7 +129,7 @@ PROMISPFUE_2_0E_Gershon_2019_PROMIS,-DOI (for paper); DOI (for data),automated,2
 EMSC_Kuan-chin_2023,-DOI (for paper); DOI (for data),automated,2026-11-25
 Fh_Okcsr_Roos_2022_study1_Feeling_Heard,-DOI (for paper); DOI (for data),automated,2026-11-25
 Fh_Okcsr_Roos_2022_study2_Feeling_Heard,-DOI (for paper); DOI (for data),automated,2026-11-25
-QaSLU_Prado_2024,-DOI (for paper); DOI (for data),automated,2026-11-25
+QaSLU_Prado_2024,-DOI (for paper); DOI (for paper); DOI (for data),automated,2026-12-14
 CSE_Bayazit_2022,-DOI (for paper); DOI (for data),automated,2026-11-25
 CQTMS_Hur_2023,-DOI (for paper); DOI (for data),automated,2026-11-25
 K-PCQ_Huh_2022,-DOI (for paper); DOI (for data),automated,2026-11-25
@@ -3131,7 +3130,6 @@ vila_lopez_2023_perceived_risk,Description; URL (for data); Reference; DOI (for 
 vila_lopez_2023_purchase_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 turska_kawa_2025_conspiracy_beliefs,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
 turska_kawa_2025_religiosity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
-schaap_2025_cbi_s,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
 nguyen_2026_teacher_responsibility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
 nguyen_2026_ai_supported_learning,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
 nguyen_2026_fellow_student_collaboration,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
@@ -7661,3 +7659,452 @@ zuniga_2026_filter_authenticity,Description; URL (for data); Reference; DOI (for
 zuniga_2026_filter_engagement,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-10
 zuniga_2026_filter_purchase_int,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-10
 zuniga_2026_filter_skepticism,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-10
+green_2026_aoa_mwe,Description; URL (for data); Reference; DOI (for paper); Original License; Custom License (source); Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+hameduddin_2026_agency_reputation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+mason_2026_dog_relationship_parent,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+mason_2026_dog_relationship_teen,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+mason_2026_peer_stress_parent,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+mason_2026_peer_stress_teen,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+mason_2026_stress_response_parent,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+mason_2026_stress_response_teen,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+philidion_2026_communication_overload,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+philidion_2026_discontinuance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+philidion_2026_engagement_decrement,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+philidion_2026_feature_overload,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+philidion_2026_information_overload,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+philidion_2026_social_media_fatigue,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+philidion_2026_social_overload,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sun_2026_hiking_flow,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sun_2026_hiking_participation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sun_2026_life_satisfaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sun_2026_nature_connectedness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sun_2026_negative_affect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sun_2026_positive_affect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+alexseev_2026_state_authenticity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+alexseev_2026_state_self_esteem,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+alexseev_2026_thriving,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+anonymous_2026_ders,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+anonymous_2026_ersq,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+anonymous_2026_phq9,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+anonymous_2026_socs_s,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+anonymous_2026_wellbeing,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+battiston_2026_covid_impact,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+battiston_2026_federal_covid_policy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+battiston_2026_state_covid_policy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+battiston_2026_trust_reciprocity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+benamor_2026_genai_credibility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+benamor_2026_genai_familiarity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+benamor_2026_genai_purchase_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+benamor_2026_genai_trust,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+benamor_2026_genai_utility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+brudek_2026_attitudes_ageing,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+brudek_2026_gerotranscendence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+brudek_2026_social_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+choi_2026_conflict_of_interest,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+choi_2026_payment_motives,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+choi_2026_physician_objectivity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+choi_2026_physician_trust,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+dinh_2026_mdas,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+fan_2026_drm_affect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+fan_2026_drm_affiliation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+fan_2026_drm_dominance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+flegr_2026_mspaq,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+ismail_2026_ai_anthropomorphism,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+ismail_2026_ai_benefit,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+ismail_2026_ai_ethics_privacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+ismail_2026_ai_justice,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+ismail_2026_ai_trust,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+koc_2026_ai_acceptance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+koc_2026_psycap,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+koc_2026_work_motivation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+li_2026_l2_classroom_anxiety,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+li_2026_l2_grit,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+li_2026_l2_self_rating,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+li_2026_l2_teacher_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_agent_trust,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_coexperience,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_guidance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_it_mindfulness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_metavoicing,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_persuasiveness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_presence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_recommendation_quality,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_shared_purchase,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_usefulness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+lin_2026_aiagent_visibility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+liu_2026_critical_reading,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+liu_2026_critical_thinking,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+liu_2026_extraneous_load,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+liu_2026_germane_load,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+liu_2026_intrinsic_load,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+liu_2026_reading_prior_knowledge,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+liu_2026_rhythm_achievement_motivation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+liu_2026_rhythm_game_interest,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+liu_2026_rhythm_game_self_efficacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+losada_2026_creativity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+losada_2026_genai_dependency,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+losada_2026_general_self_efficacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+losada_2026_problem_solving,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+ma_2026_mentoring,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+ma_2026_robot_fluency,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+ma_2026_robot_trust,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+ma_2026_salary_satisfaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+proano_2026_tax_attitude,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+proano_2026_tax_compliance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+proano_2026_tax_efficiency,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+proano_2026_tax_integrity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+proano_2026_tax_knowledge,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+proano_2026_tax_morale,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+proano_2026_tax_service,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+proano_2026_tax_transparency,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+raharjo_2026_leader_ei,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+raharjo_2026_psychological_safety,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+raharjo_2026_turnover_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+serpe_2026_eating_style,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+serpe_2026_fodmap_adherence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+serpe_2026_food_quality_of_life,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+serpe_2026_ibs_severity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+serpe_2026_intuitive_eating,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+talavera_2026_coping_cae,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+talavera_2026_mbi,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+tang_2026_microdrama_ai_attitude,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+tang_2026_microdrama_authenticity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+tang_2026_microdrama_disclosure_clarity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+tang_2026_microdrama_emotional_resonance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+tang_2026_microdrama_perceived_ai,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+tang_2026_microdrama_realism,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+tang_2026_microdrama_watch_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vargas_2026_dirty_dozen,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vargas_2026_ices_father,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vargas_2026_ices_mother,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vargas_2026_xenophobia_preference,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vargas_2026_xenophobia_stereotype,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+villarreal_2026_gad7,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+villarreal_2026_phq9,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+you_2026_ipe_ib,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+you_2026_ipe_ir,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+you_2026_ipe_lo,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+you_2026_ipe_pe,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+you_2026_ipe_sr,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+yu_2026_academic_self_efficacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+yu_2026_srl,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+zeng_2026_chinese_attitudes,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+zeng_2026_chinese_motivation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+zeng_2026_english_attitudes,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+zeng_2026_english_motivation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sabaruddinsah_2026_bdac,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sabaruddinsah_2026_green_innovation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sabaruddinsah_2026_inst_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sabaruddinsah_2026_sust_performance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+akbar_2026_entrep_orientation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+akbar_2026_fnc,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+akbar_2026_gvt,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+akbar_2026_cmi,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+akbar_2026_ext,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+akbar_2026_epr,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+akbar_2026_abc,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+akbar_2026_aca,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+akbar_2026_rsc,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+callista_2026_social_belonging,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+callista_2026_perceived_risk,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+callista_2026_seller_interaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+callista_2026_trust,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+callista_2026_engagement,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vebrianti_2025_response_time,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vebrianti_2025_info_quality,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vebrianti_2025_usefulness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vebrianti_2025_ease_of_use,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vebrianti_2025_satisfaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+vebrianti_2025_loyalty,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sterner_2026_sim_satisfaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sterner_2026_sim_self_confidence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sterner_2026_sds,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+sterner_2026_epq,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-14
+buananta_2026_dependability,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+buananta_2026_efficiency,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+buananta_2026_perspicuity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+buananta_2026_security_attitude,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+buananta_2026_security_behaviour,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+buananta_2026_security_understanding,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_anxiety,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_barriers,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_civic_relevance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_demonstrability,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_ease_of_use,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_enjoyment,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_experience,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_external_control,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_image,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_output_quality,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_playfulness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_practices,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_self_efficacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_subjective_norm,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_usefulness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+chatzopoulou_2026_mv_voluntariness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+liu_2022_cs_emotional_trust,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+liu_2022_cs_leader_info_sharing,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+liu_2022_cs_public_service_motiv,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+liu_2022_cs_taking_charge,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+martin_2021_food_waste_blame,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-15
+hutchison_2013_spp_ld,Description; URL (for data); Reference; DOI (for paper); Original License; Custom License (source); Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hutchison_2013_spp_naming,Description; URL (for data); Reference; DOI (for paper); Original License; Custom License (source); Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+balota_2007_elp_ld,Description; URL (for data); Reference; DOI (for paper); Original License; Custom License (source); Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+balota_2007_elp_naming,Description; URL (for data); Reference; DOI (for paper); Original License; Custom License (source); Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+chyltanas_2026_czytest,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+alqerem_2025_vaccine_attitudes,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+alqerem_2025_vl_functional,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+alqerem_2025_vl_interactive,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+amelia_2026_ignatian_pedagogy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+amelia_2026_interpersonal_skills,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+amelia_2026_school_culture,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+amelia_2026_teacher_spirituality,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+amelia_2026_training_needs,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+amelia_2026_work_motivation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_dli_adaptation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_dli_adaptive_agility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_dli_digital_skills,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_dli_leader_trust,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_dli_networked,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_dli_open,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_dli_participative,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_dli_proactive_agility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_e_leadership,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_engagement,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_exhaustion,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_inhib_involvement,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_inhib_literacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_inhib_tech_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_laissez_faire,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_leader_effectiveness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_recycling,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_tech_ease_of_use,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_tech_usefulness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_techno_complexity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_techno_insecurity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_techno_invasion,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_techno_overload,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+bauwens_2022_s3_techno_uncertainty,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+ben_2026_hotel_belonging,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+ben_2026_hotel_career_development,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+ben_2026_hotel_inclusive_leadership,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+ben_2026_hotel_job_satisfaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+ben_2026_hotel_org_commitment,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+ben_2026_hotel_org_culture,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+cassandra_2026_ease_of_use,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+cassandra_2026_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+cassandra_2026_satisfaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+cassandra_2026_usefulness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_dass_anxiety,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_dass_stress,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_resilience,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_swls,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_techno_complexity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_techno_insecurity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_techno_invasion,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_techno_overload,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_techno_uncertainty,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_wfc_behaviour,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_wfc_strain,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dacorte_2025_wfc_time,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dewara_2026_business_performance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dewara_2026_business_strategy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dewara_2026_competitive_advantage,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+dewara_2026_green_innovation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+elsayed_2026_being_phubbed_gsbp,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+elsayed_2026_digital_literacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+elsayed_2026_phubbing_gsp,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+farishi_2025_ev_effort_expectancy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+farishi_2025_ev_hedonic_motivation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+farishi_2025_ev_performance_expectancy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+farishi_2025_ev_price_value,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+farishi_2025_ev_social_influence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hartmann_2026_bev_air_pollution_concern,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hartmann_2026_bev_barriers,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hartmann_2026_bev_climate_concern,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hartmann_2026_bev_health_orientation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hartmann_2026_bev_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jeon_2026_genai_adaptability,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jeon_2026_genai_coolness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jeon_2026_genai_empowerment,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jeon_2026_genai_humanlikeness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jeon_2026_genai_intelligence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jeon_2026_genai_quality,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jeon_2026_genai_social_influence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jeon_2026_genai_use_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+kriner_2021_mandate_venues,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+kriner_2021_vaccine_beliefs,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+li_2025_hanfu_cocreation,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+li_2025_hanfu_culture,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+li_2025_hanfu_customer_service,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+li_2025_hanfu_page_design,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+li_2025_hanfu_product_quality,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+li_2025_hanfu_purchase_intention,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+li_2025_hanfu_social_media,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+lv_2021_filial_piety_dfps,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+lv_2021_forgiveness_hfs,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+lv_2021_gratitude_gq6,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+lv_2021_life_satisfaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+run_2026_incentive_mechanism,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+run_2026_org_culture,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+run_2026_org_performance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+run_2026_prof_appraisal,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+run_2026_prof_development,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+run_2026_self_development,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+saputra_2026_aisc_ai_adoption,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+saputra_2026_aisc_ambidextrous_lead,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+saputra_2026_aisc_sc_resilience,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+sarker_2025_grit,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+sarker_2025_imp_health_safety,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+sarker_2025_imp_room_wellness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+sarker_2025_imp_wellness_facilities,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+sarker_2025_protection_motivation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+sarker_2025_resilience,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+sarker_2025_wellness_stay_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+sarker_2025_willingness_to_pay,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+sarker_2025_word_of_mouth,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+setiawati_2026_ai_readiness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+setiawati_2026_digital_belonging,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+setiawati_2026_digital_leadership,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+setiawati_2026_human_centred_ai,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+setiawati_2026_innovative_behaviour,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+song_2018_nk_health_literacy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+trisnajaya_2026_green_practices,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+trisnajaya_2026_leadership,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+trisnajaya_2026_lean_practices,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+trisnajaya_2026_org_culture,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+widodo_2025_ev_adoption,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+widodo_2025_ev_consumer_expectations,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+widodo_2025_ev_coping_appraisal,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+widodo_2025_ev_env_awareness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+widodo_2025_ev_green_brand_image,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+widodo_2025_ev_policy_incentives,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+widodo_2025_ev_threat_appraisal,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_dc_reconfiguring,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_dc_seizing,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_dc_sensing,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_eff_affordable_loss,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_eff_experimentation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_eff_flexibility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_eff_precommitment,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_git_exploitation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_git_exploration,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_green_process_innov,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yuniarty_2026_green_product_innov,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+zhang_2019_ai_challenge_importance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+zhang_2019_ai_challenge_us,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+zhang_2019_ai_challenge_world,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+zhang_2019_ai_conf_develop,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+zhang_2019_ai_conf_manage,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+zhang_2019_ai_risk_impact,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+zhang_2019_ai_risk_likelihood,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+zhang_2019_ai_us_china_coop,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+weil_2023_covid_risk,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+weil_2023_science_knowledge,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+weil_2023_vaccine_hesitancy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+chandra_2026_mv_fc,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+chandra_2026_mv_int,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+chandra_2026_mv_peou,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+chandra_2026_mv_pu,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+chandra_2026_mv_rw,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+chandra_2026_mv_see,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+chandra_2026_mv_sie,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+chandra_2026_mv_tru,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+colot_2026_job_satisfaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+colot_2026_public_service_motiv,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+colot_2026_service_delivery,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+elshaer_2024_paradoxical_leadership,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+elshaer_2024_proactive_work_behavior,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+elshaer_2024_psych_contract_fulfil,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hsiao_2025_sfa_ai,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hsiao_2025_sfa_al,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hsiao_2025_sfa_aw,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hsiao_2025_sfa_co,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hsiao_2025_sfa_in,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hsiao_2025_sfa_ms,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hsiao_2025_sfa_pr,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+hsiao_2025_sfa_re,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jiang_2025_content_design,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jiang_2025_ease_of_use,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jiang_2025_intention_to_use,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jiang_2025_metaverse_technology,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jiang_2025_pedagogy_design,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jiang_2025_student_preference,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+jiang_2025_usefulness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+kurniawan_2026_env_concern,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+kurniawan_2026_env_knowledge,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+kurniawan_2026_green_behavior,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+kurniawan_2026_social_media_env,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_grit_effort,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_grit_interest,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_ic_attitudes,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_ic_awareness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_ic_gain_skills,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_ic_knowledge_other,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_ic_knowledge_self,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_ic_mediation_skills,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_idle_productive,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_idle_receptive,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_l2_self_efficacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_lee_2025_willingness_communicate,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+mohamud_2026_compliance_behavior,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+mohamud_2026_compliance_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+mohamud_2026_infosec_awareness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+mohamud_2026_perceived_severity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+mohamud_2026_perceived_vulnerability,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+mohamud_2026_response_cost,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+mohamud_2026_response_efficacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+mohamud_2026_self_efficacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+mohamud_2026_top_mgmt_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+neumann_2021_psm,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_anticipated_benefits,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_attitude,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_behavioural_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_future_learning_intent,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_hedonic_motivation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_perceived_ease_of_use,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_perceived_enjoyment,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_perceived_usefulness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_ppc,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_technology_optimism,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+rosli_2025_technology_trust,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_adaptability,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_civic_mindedness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_civic_participation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_communication_skills,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_empathy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_illegal_protest,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_interest_cultures,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_personal_values,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_political_action_skills,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_respect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_student_participation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+tsvetkova_2026_voting_information,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yan_2022_academic_involution,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yan_2022_anxiety,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yan_2022_need_for_closure,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yan_2022_perceived_stress,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_2026_genai_ai_literacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_2026_genai_dependence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_2026_genai_digital_literacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_2026_genai_echo_chamber,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_2026_genai_independent_judgment,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_2026_genai_institutional_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+liu_2026_genai_use,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+lozano_2026_work_climate,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+nimmawitt_2020_mbi,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+nimmawitt_2020_pci_avoidance,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+nimmawitt_2020_pci_emotional_support,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+nimmawitt_2020_pci_proactive,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+nimmawitt_2020_pci_strategic_planning,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yulianto_2026_aichat_effort_exp,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yulianto_2026_aichat_facilitating,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yulianto_2026_aichat_habit,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yulianto_2026_aichat_hedonic,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yulianto_2026_aichat_innovativeness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yulianto_2026_aichat_intention,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yulianto_2026_aichat_performance_exp,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yulianto_2026_aichat_price_value,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+yulianto_2026_aichat_social_influence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+zendle_2018_pgsi,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16

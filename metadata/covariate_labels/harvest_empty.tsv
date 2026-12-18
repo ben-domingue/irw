@@ -30,7 +30,10 @@ jovanovic_2026_conscientiousness	1	yes	the raw source file was not on disk when 
 karabiyik_2020_tra_cyberloafing	0	yes	the .sav carries no value labels; cov_age and cov_gender_code ship unlabelled codes	total responses 7490
 li_2025_marketing_capability	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/raw_downloads/li_2025_pone0326329_s1data.sav does not exist!
 liu_2024_bdi2	0	yes	the .sav carries no value labels; cov_age, the one covariate shipped, is continuous	[write] liu_2024_ffmq: 25123 responses, 646 ids x 39 items
+losada_2026_genai_creativity	0	yes	the .sav has no value labels; cov_gender ships as text, and the codebook gives cov_genai_use only as 1-5	losada_2026_genai_dependency 2424 404 6
 lsbq_maleki_2025	0	yes	the raw source file was not on disk when the harvest ran	Error loading raw_data/RAW Data.LSBQ.sav: File raw_data/RAW Data.LSBQ.sav does not exist!
+ma_2026_mentoring_robot_fluency	0	yes	the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes	ma_2026_salary_satisfaction 3800 475 8
+martin_2021_food_waste_blame	0	yes	the .dta carries no value labels; the script writes every covariate as text, mapped from the codes in the authors' do-file	martin_2021_food_waste_blame 8368 1462 6
 mohammed_2021_patient_safety	1	yes	the raw source file was not on disk when the harvest ran	pyreadstat._readstat_parser.PyreadstatError: File /home/ben/irw-wt/covariate-labels-harvest/data/../automated_finding/raw_downloads/mohammed_2021_pone0245966_s1data.sav does not exist!
 moral_absolutism_goyal_2025	0	yes	unknown -- read the .out	File 'raw_data/Study 9 Data.sav' not found.
 nguyen_2026_eco_label	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	nguyen_2026_green_purchase_intention 1173 391 3

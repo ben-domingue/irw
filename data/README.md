@@ -5,6 +5,17 @@ writes IRW-format output. Read [`../datastandard.md`](../datastandard.md)
 before writing one: it owns the output schema and the naming rule
 (`authorname_year_construct`, lowercase, underscores).
 
+## Source terms
+
+Running a script downloads its source data from the original host, and the
+host's terms apply to you as the person running it. In particular, scripts that
+download from Harvard Dataverse do so under its
+[API Terms of Use](https://support.dataverse.harvard.edu/harvard-dataverse-api-terms-use)
+and [General Terms of Use](https://support.dataverse.harvard.edu/harvard-dataverse-general-terms-use);
+by running them you accept those terms, as well as the dataset's own licence and
+any guestbook it asks you to complete. Cite the dataset with the citation shown
+on its Dataverse page.
+
 ## Subfolders
 
 The first five hold the data families other than core (ARCHITECTURE.md section 2 defines

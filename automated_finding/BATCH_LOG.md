@@ -7,6 +7,408 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-16h — the repos monthly's two good rows built: 5 tables, 3 with item text
+
+Ben, in-session: "sure" (merge #3934 and build the two good rows of `leads/repos_leads_2026-12-16_monthly.csv`).
+
+- **huisa_2026_rosenberg, huisa_2026_physical_activity** (Zenodo 25203841, CC BY 4.0; `data/huisa_2026_arequipa.py`).
+  424 secondary students at two public schools in Arequipa, paper questionnaires, October 2026. Rosenberg 1-4 as answered
+  (the deposit's reversed copies and totals not shipped; reversal and totals re-derived exactly on every row); the
+  physical-activity items are the deposit's key-converted item scores. 8,904 responses. Item text: not shipped, the CSV and
+  LEEME.md carry codes only; wording is in Sanchez-Villena et al. 2021 (Rosenberg, Peru) and Gomez-Campos et al. 2012.
+- **tabassum_2026_mspss, _phq9, _gad7** (Zenodo 25130265, CC BY 4.0; `data/tabassum_2026_jobsearch.py`). 204 consenting
+  final-year students and recent graduates in Bangladesh, Google Forms, Sep-Nov 2026. 5,712 responses. The 63 who failed
+  the form's attention check are kept and flagged by `cov_attention_check_pass`. Job-search single items (B8, C1-C14) not
+  shipped. Item text: shipped for all three, English stems from the headers (form question numbers are the item codes);
+  MSPSS and PHQ/GAD register `ship`; MSPSS option_text blank (the export stores numbers only).
+- Gates: irw-validate upload profile passes on all 5; validate_items.R, audit_batch.R and irw-validate pass on the 3
+  item-text tables. No issues-page entries. Records: dictionary_auto, codebook/script_at_ingest, tags_auto, provenance,
+  mapping_verification. Upload folders staged (not uploaded): `~/irw-wt/upload-1216h` and `~/irw-wt/upload-1216h-items`.
+
+## 2026-12-16g — Repos monthly discovery+triage (mode 3, scheduled, full sweep)
+
+Scheduled monthly run (trigger `trig_01NT4fqYRrf7nRemLN3fAZm4`, fired manually at 13:09 UTC to test the
+old-term rotation added in #3927 — see this same date's "no tables" entry below), from a fresh checkout at
+`5658d8b` (`Repos monthly: also re-search 200 old hand-sweep terms per run (#3927)`). `reserved.py selftest`:
+ok. All 150 DOIs/URLs touched by this run's output (triage + retriage) cleared `check-stdin`;
+`reserved.py check-diff origin/main` was clean before pushing.
+
+**Discovery:** `irw_discover_monthly.py --mode full --sources osf dataverse zenodo dryad figshare datacite`
+(scholars_portal and surf stay dropped per the 2026-10-29 decision), 325 term rows this run (`TERM_LIST` plus
+the 200 least-recently-searched hand-sweep terms, #3927). **2,446 candidates found →
+`runs/monthly_candidates_full_2026-12-16.csv`**. All 325 terms logged to `search_terms_log.csv`.
+
+**Coverage warnings (read before trusting "0 new" from these sources next time):**
+- `dryad`: searched only 38/325 terms — the rest hit `403 Client Error: Forbidden` directly from
+  `datadryad.org`, same shape as the 2026-11-25 through 2026-12-09 runs (52 → 19 → 19 → now 38/325). **Now
+  explained, not just flagged**: the 2026-12-16f entry below confirms this run's anonymous (unauthenticated)
+  Dryad search is the cause — with the `dryad_auth.py` token, 30/30 terms completed with no 403. Ben decided
+  the cloud/scheduled routine stays anonymous, so this gap is expected going forward, not a bug to keep
+  chasing; a paced, authenticated Dryad-only pass (local, per 2026-12-16f's TODO) is the path to the terms
+  this run misses, not a change to this scheduled routine.
+- `datacite`: missed 6/325 terms — perceived stress, medication adherence, cognitive reflection test,
+  compassion scale, computational thinking test, insomnia severity index.
+- `zenodo`: missed 2/325 term-rows, both "go/no-go" / "go/no-go task" — looks like a `/` encoding issue in the
+  query rather than a transient.
+
+Watermarks for all missed terms did not advance, so a later run re-covers them.
+
+**Triage:** `irw_batch_updated.py --limit 150 --retriage --resume --backlog repo_triage_backlog.csv`.
+`preflight_deps()` installed `xlrd`, `pyreadstat`, `pyreadr` on this fresh sandbox (none were present) and
+then passed. Backlog `repo_triage_backlog.csv` had **9 row(s) triaged first** — all 9 `download_failed` again
+(now at 2 attempts each, not yet dropped). 15,783 candidates were already-seen and excluded outright.
+**Backlog `repo_triage_backlog.csv`: 488 row(s) still owed (439 past the cap, 49 to retry)** after this run's
+rewrite. No rows were dropped after 3 failed attempts this run.
+
+Flag breakdown (150 triaged):
+
+| flag | n |
+|---|---|
+| good | 2 |
+| human_assistance | 12 |
+| not_item_response | 1 |
+| no_usable_file | 85 |
+| download_failed | 48 |
+| error | 1 |
+| pii_suspected | 1 |
+
+`download_failed` by source: figshare 32, datacite 13, zenodo 2, dataverse 1.
+
+Step 2b retriage of the 12 `human_assistance` rows (`[step 2b] 12 refined flag(s) recorded in
+repo_triage_seen_keys.csv`):
+
+| refined_flag | n |
+|---|---|
+| recoverable_format | 6 |
+| aggregate_continuous | 2 |
+| human_review | 3 |
+| worth_retrying | 1 |
+| conj | 0 |
+| not_item_response | 0 |
+| wrong_file_selected | 0 |
+
+`[human_review] archived 3 row(s)` → `human_review/human_review_zenodo_2026-12-16.csv`.
+
+**The two `good` rows** (both cc-by, Zenodo):
+- "Base de datos: actividad física y autoestima en estudiantes de secundaria de dos instituciones educativas
+  públicas de Arequipa, Perú (2026)" — https://zenodo.org/records/25203841 — cc-by — 424 participants, 40
+  items.
+- "Bangladesh Job Search and Mental Well-Being Survey (2026)" — https://zenodo.org/records/25130265 — cc-by —
+  204 participants, 18 items.
+
+No fit/licence judgement beyond what the scripts computed was made on either row.
+
+**The 2 `aggregate_continuous` rows were NOT carried to leads** — neither the asphalt-mix fatigue-life dataset
+(zenodo.25085268; "fatigue" here is a materials-science hit, not a psychological-fatigue instrument) nor the
+curiosity/well-being dataset (zenodo.25251703) had its refined_reason confirm a legitimate per-item continuous
+measure (VAS/RT) rather than a composite — both say only "Confirm resp range before including." Left as a
+TODO item for a human glance rather than guessed either way.
+
+**Leads:** `leads/repos_leads_2026-12-16_monthly.csv` (renamed from the `_monthly`-less default: the date's
+plain `repos_leads_2026-12-16.csv` already exists on main from the unrelated same-day hand sweep/lead-working
+sessions below, same pattern as the 2026-12-02 monthly/hand-sweep collision) — 9 rows (2 `good`, 1
+`worth_retrying`, 6 `recoverable_format`; 0 `wrong_file_selected`), all `unworked`. The 6 `recoverable_format`
+rows are the usual two shapes: four Zenodo files where re-reading and keeping only the columns sharing one
+small-integer domain should retriage clean (Paradox Mindset/well-being, outdoor-hiking well-being, OT-student
+stress, alexithymia/CBT), and two Dataverse files (`DVN/HONWD8` "Personality traits and political trust",
+`DVN/YGPLPV` "Negative beliefs about emotions / OCD") that failed `resp_scale_mixed` — one questionnaire
+carrying several instruments on different scales, needing a human to split by instrument. The 1
+`worth_retrying` row (zenodo.25129177, "EU-27 Industrial CSRD Greenwashing/Readability/Climate
+Optimism/Hedging") failed `dup_id_item` but its 2.0x duplication ratio on 205 participants looks like a
+longitudinal/repeated-measures design rather than a true duplicate.
+
+Scope: discovery + triage only, per this run's instructions — no `data/` script written, no upload, no Google
+Sheet edit, no merge, no follow-up check-in scheduled.
+
+## 2026-12-16f — Dryad check and Dryad-only pilot with the API key
+
+Ben, in-session: "dryad check and pilot: yes, please start". Credentials from Ben's `~/.bashrc` via `dryad_auth.py` (#3930).
+Worktree `~/irw-wt/dryad-pilot`, branch `ben-domingue/dryad-pilot-2026-12-16`.
+
+**Check.** 16 Dryad ledger keys triaged since 2026-08-26 (5 human_assistance, 5 no_usable_file, 3 below_min_n, 2
+not_item_response, 1 good) re-triaged with the token and `--ignore-seen-keys`: 15 identical verdicts; 1 moved from
+below_min_n to human_assistance (dryad.qc297, a later reader change, not the token). The ledger's Dryad verdicts were made
+on file contents; no reset needed. Every Dryad row reports `license_unknown*`: the triage code does not read Dryad's
+licence (all Dryad deposits are CC0), a warning only.
+
+**Pilot.** 30 random `TERM_LIST` terms, `--sources dryad`, then triage with `--retriage`. Search: all 30 terms completed in
+190 s, no 403 (the monthly's anonymous Dryad searches had been failing most terms since November). 278 candidates, 204 new
+to the ledger: 69 download_failed (66 of them 429 Too Many Requests: Dryad's hourly limit, during triage), 58
+human_assistance, 51 no_usable_file, 17 below_min_n, 7 not_item_response, 2 good. Step 2b: 23 recoverable_format, 12
+worth_retrying, 8 not_item_response, 8 aggregate_continuous, 7 human_review (archived to
+`human_review/human_review_dryad_2026-12-16.csv`). Whole run 12.5 minutes.
+
+**Good rows:** dryad.sbcc2fr3g (sleep quality and hypertension in petroleum workers, 1,420 x 10) and dryad.3tx95x6dp
+(APOE genotype, 121 x 2, almost certainly not an item battery). **Leads:** `leads/dryad_leads_2026-12-16.csv`, 114 rows
+unworked (2 good, 43 Step-2b leads, 69 download failures to retry).
+
+**Read.** With the key, Dryad search is fast and complete; the binding constraint is the per-hour download limit during
+triage (as eco found). Yield is in line with other repos (1% good, ~20% Step-2b leads). A full pass needs triage paced
+for datadryad.org (a longer per-domain delay) or split across hours, and the 66 rate-limited rows retried.
+
+## 2026-12-16 — single deposit: CZYTEST (Chyl-Tanas et al. 2026, OSF dsxg4) — 1 table + 1 item text table
+
+Ben, in-session, pointed at https://osf.io/dsxg4/ (data for 10.1007/s10936-026-10335-9, J Psycholinguist Res) and asked
+for it processed, uploaded, and the dictionary and tag rows added. Reserved guard: `selftest` ok; paper DOI, OSF URL and
+data DOI clear. OSF node public, licence CC BY 4.0 (licence object 563c1cf88c5e4a3877f9e96a). Not in data/ before.
+
+**Built:** `chyltanas_2026_czytest` (`data/chyltanas_2026_czytest.py`): 413 Polish adults x 41 scored 0/1
+functional-reading items on 12 texts; 16,836 responses with rt (s) and item_family = text. Item codes are the
+instrument's own (Yoga_0 ... Petition_40, from CZYTEST-items.pdf); per-item P(correct) reproduces the paper's Table S2
+within 0.018. All 413 shipped: the paper's 13 rapid-guesser exclusions need mice-imputed times to rebuild, so they are
+left to users. 97 skips dropped (the paper scores them wrong); one negative time on item blanked. Free-text occupation
+and school fields (employer and school names) not carried.
+
+**Item text: shipped** from CZYTEST-items.pdf: Polish stems with the four MC options numbered inside `item_text`
+(items are select-all, scored on the whole set, so no option maps to resp), the PDF's key in `correct_response`
+(blank for the 10 region-marking items), IRW's English in `item_text_translated` (machine_translation; issues-page entry
+owed, see TODO). `paper_explicit`, VERIFIED by `itemtext_verification/verify_chyltanas_2026_czytest.R`.
+
+**Staged:** dictionary_auto + codebook_at_ingest + tags_auto + itemtext_provenance + mapping_verification rows.
+**Uploaded 2026-12-16** by Claude (Ben: "process/upload"): table to the item_response_warehouse_12 draft (243 -> 244),
+item text to the irw_text_4 draft (368 -> 369), both row-count verified; stamped. Ben publishes.
+
+## 2026-12-16 — repos sweep (mode 3): 15 new topics x 9 languages, no tables
+
+Ben, in-session: "run a search". Reserved-source guard: `selftest` ok, all 392 triaged URLs/DOIs `check-stdin` clear.
+Worktree `~/irw-wt/sweep-1216`, branch `ben-domingue/repos-sweep-2026-12-16`; `--backlog` not passed.
+
+**Terms** (133; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean; the Chinese and Arabic for
+"e-learning satisfaction" were already logged and dropped): chatbot acceptance, corruption perception, energy saving
+behavior, muscle dysmorphia, music performance anxiety, smart home adoption, social media fatigue, water conservation,
+e-learning satisfaction, nurse job satisfaction, loot boxes, pet attachment, sports fan identification, pedestrian
+behavior, farmer technology adoption.
+
+**617 candidates; 204 triaged** with `--retriage` (the rest already in the seen ledger): 114 no_usable_file, 40
+download_failed (16 Dataverse, 15 Mendeley, 5 figshare/S3, 4 Dryad), 33 human_assistance, 8 below_min_n, 3
+not_item_response, 2 good, 2 pii_suspected, 1 file_too_large, 1 license_restricted. Step 2b: 19 recoverable_format, 10
+worth_retrying, 4 human_review (archived to `human_review/human_review_figshare_2026-12-16.csv`); 33 refined flags
+written to the seen ledger. No conjoints.
+
+**Leads:** `leads/repos_leads_2026-12-16.csv`, 74 rows: 57 unworked, 15 blocked_access (Mendeley), 2 rejected_content.
+
+**The 2 good rows** are one dataset deposited twice (Dataverse 7TSUUI and its replication twin NKVV3O, CC0; de
+Andres-Sanchez & Gene-Albesa 2024, JOCEC, chatbot acceptance in insurance): 177 respondents (58 insurance
+professionals), 13 UTAUT items on 0-10 (scale confirmed in the authors' 2023 Anales paper: "escala de 11 niveles (de 0
+a 10)"). Rejected: 40 repeated answer rows, 18 of them all-zero and the rest 19 distinct non-uniform 13-item patterns
+appearing 2-3 times each; 3 of those patterns are shared between a professional and a policyholder. The first file's
+extra sheets are a random permutation of the same 177 rows (`Case index` 0-176) and the uniform draws behind it, so
+the repeats are in the deposited data itself. Item text: not reached.
+
+**Also this session:** the repos monthly gained an old-term rotation (#3927, merged): each full run also searches the
+200 least-recently-searched hand-sweep terms. Ben triggered a manual run of `trig_01NT4fqYRrf7nRemLN3fAZm4` at
+13:09 UTC to test it.
+
+## 2026-12-14d — repos sweep (mode 3): 15 new topics x 9 languages, 28 tables, 70,617 responses from 4 deposits; 2 item text tables
+
+Ben, in-session: "please fire an automated search", then "build the good ones when triage finishes ... just keep going".
+Reserved-source guard: `selftest` ok, all 529 triaged URLs/DOIs `check-stdin` clear. Worktree `~/irw-wt/sweep-1214d`,
+branch `ben-domingue/repos-sweep-2026-12-14d`; `--backlog` not passed (the backlog belongs to the scheduled run).
+
+**Terms** (133; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean; "STEM attitudes" and
+"interkulturelle Kompetenz" were already logged and dropped): language learning strategies, academic integrity, dementia
+knowledge, environmental knowledge, food waste, public service motivation, metaverse, information security awareness,
+STEM attitudes, mathematics self-efficacy, occupational safety, psychological contract, memorable tourism experience,
+intercultural competence, tuberculosis knowledge. DataCite timed out on 2 queries and once for the Mendeley lookup.
+
+**966 candidates; 529 triaged** with `--retriage` (the rest already in the seen ledger): 265 no_usable_file, 108
+human_assistance, 81 download_failed, 26 not_item_response, 21 below_min_n, 13 pii_suspected, 8 good, 5
+license_restricted, 1 file_too_large, 1 error. Step 2b: 32 recoverable_format, 30 worth_retrying, 29 human_review (27 new
+rows archived to `human_review/human_review_zenodo_2026-12-14.csv`), 9 not_item_response, 8 aggregate_continuous; 108
+refined flags written to the seen ledger.
+
+**Mendeley still blocked:** 47 Mendeley files 403 behind the Cloudflare challenge (rechecked on 4vrmr6d86g before the
+run). Other download failures: 12 Dataverse 403 (restricted), 4 Dataverse 400, 7 Dryad 401, 3 figshare/S3 404.
+
+**Leads:** `leads/repos_leads_2026-12-14d.csv`, 174 rows: 119 unworked (32 recoverable_format, 30 worth_retrying, 8
+aggregate_continuous, 13 pii_suspected, the non-Mendeley download failures, 1 error, 1 oversized), 47 blocked_access,
+4 shipped, 4 rejected_content.
+
+**The 8 good rows, screened** (repeated and near-repeated answer rows, straightliners, within- and between-block
+correlations, timestamps where present):
+
+Shipped (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors / 0 warnings;
+duplicate-row and straightliner counts pinned, every repeated row examined; columns balanced):
+- chatzopoulou_2026_mv_* x17 (Zenodo 22763861, CC BY; 603 respondents, 94 pilot + 509 main; extended-TAM3 constructs
+  one table each, plus 19 civic practices and 10 barriers rated for importance). 8 repeated rows, all uniform strings
+  except one pair answering 5 throughout and 1 on the four anxiety items. Read from the JSON twin; the CSV is
+  semicolon-delimited with embedded line breaks. USE (single question) dropped.
+- liu_2022_cs_* x4 (Frontiers Data Sheet 2, figshare 21687062, CC BY; 200 Chinese civil servants). Every item is stored
+  1/3/5/7/9 and ships as stored. The 10th leader item's header is a second copy of item 9's stem; shipped as lisb_10.
+  Demographics are unlabelled codes and not carried.
+- buananta_2026_* x6 (Zenodo 19720263, CC BY; 216 Indonesian cloud-storage users). P/E/D take UEQ's scale names but are
+  agreement statements; SU/SA/SB named from the stems. `irw-validate` WARNs rights_register on P1-P5: the
+  Honarvar-KAP row's code pattern matches any `P<n>`. These codes are not wording, so the WARN is a false positive.
+- martin_2021_food_waste_blame (Dataverse LI00AP, CC0; 1,462 of 1,506 respondents placed at least one stakeholder). Six
+  stakeholders sorted into primarily / somewhat / not to blame, shipped with the authors' do-file recode (3 = primarily).
+  Age, income, region and household size are not carried: their codes appear nowhere in the deposit.
+
+Rejected:
+- Dataverse AOK08J (graduate students, generative AI and academic integrity): the deposit holds SmartPLS output and a
+  file named `pls_sem_synthetic_dataset_450.xlsx`, which triage read; no raw responses.
+- figshare 30999862 (metaverse tourism, 412 x 53): the Age column runs "18-27 (Zoomer/Gen-Z)", "18-28", ... "18-438",
+  one value per row. No straightliners, no near-repeated rows, between-block r mean .11 (within .68-.75).
+- Zenodo 19154411 (metaverse music, 435 x 33; same depositor as 30999862): no straightliners, no near-repeated rows,
+  within-block r .66-.77, between-block r mean .15, with one block (TA) negative against every other.
+- Zenodo 23650266 (online food delivery food-waste prevention, 528 x 50): no straightliners, no near-repeated rows,
+  within-block r .45-.68, between-block r mean .12 with negatives among the model's predictors (attitude vs perceived
+  value -.16, vs AC -.16). The deposited R script is QCA calibration only.
+  For comparison, the four shipped deposits show between-block r .33-.63, 8-38 straightliners each, and repeated
+  uniform rows. The last two rejections rest on that contrast alone; err-on-exclusion call, logged for review.
+
+**Item text:** chatzopoulou_2026_mv_practices and _mv_barriers shipped (codebook.xlsx labels, `data_labels` +
+`study_materials`, English as administered; `itemtext_verification/make_itemtext_repos_2026-12-14d.py`). All gates PASS
+(normalize_nulls, validate_items --resp-csv, audit_batch --resp-dir, irw-validate). Register rows
+CHATZOPOULOU-2026-LISTS (ship; two stems searched verbatim, no hits) and CHATZOPOULOU-2026-TAM3 (hold: the 15 construct
+blocks are TAM3 reworded for civic metaverse use, the DAVIS / VENKATESH / TAM-ewallet precedent). Not shipped: liu_2022
+(English headers, but adapted PSM / taking-charge scales, rights not checked), buananta_2026 (Indonesian headers; cheap
+later with an English _translated column), martin_2021 (question and boxes quoted in the do-file comments; cheap later).
+**Covariate labels:** no harvest owed. martin_2021 reads a .dta, but the file carries no value labels, and the script
+writes the do-file's labels out as text.
+
+Staged: 28 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 2
+mapping_verification rows, 2 register rows. Tables in the worktree's `irw_output/` (28) and `itemtext_output/` (2).
+
+**Uploaded 2026-12-14** by Claude (Ben: "go ahead and finish this off"): 28 response tables to the
+item_response_warehouse_12 draft (211 -> 239), 28/28 row-count verified by `red_up` (the first pass hit Redivis 429s
+after 2 tables; re-run with `--jobs 1`, which replaces in place); then 2 item text tables to the irw_text_4 draft
+(366 -> 368), 2/2 verified. Provenance and mapping_verification rows stamped. Ben publishes both drafts.
+
+## 2026-12-14c — repos sweep (mode 3): 15 new topics x 9 languages, 28 tables, 43,374 responses from 5 deposits; 5 item text tables
+
+Ben, in-session: "fire an automated search". Reserved-source guard: `selftest` ok, every triaged URL/DOI `check-stdin`
+clear. Worktree `~/irw-wt/sweep-1214`, branch `ben-domingue/repos-sweep-2026-12-14`. The scheduled run's 10 leads and the
+triage backlog belonged to the parallel leads-1214 session; `--backlog` was not passed here.
+
+**Terms** (135; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously logged):
+green innovation, supply chain resilience, live streaming commerce, customer engagement, cultural intelligence, work from
+home, electric vehicle adoption, smart farming adoption, student satisfaction, digital leadership, menstrual hygiene
+knowledge, vaccine literacy, palliative care knowledge, psychological empowerment, organizational culture. One query
+failed (Zenodo 502 on the Korean palliative-care term) and was re-run clean, 0 hits.
+
+**1,183 candidates**; 657 already in the seen ledger and 1 in the parallel session's leads; **526 triaged** with
+`--retriage`: 216 no_usable_file, 126 download_failed, 123 human_assistance, 18 good, 14 below_min_n, 12
+not_item_response, 12 pii_suspected, 4 license_restricted, 1 error. Step 2b: 69 recoverable_format, 26 worth_retrying,
+19 human_review (archived to `human_review/human_review_zenodo_2026-12-14.csv`), 5 aggregate_continuous, 4
+not_item_response.
+
+**Mendeley downloads are blocked.** All 83 Mendeley deposits with a tabular file (plus one reached via DataCite) failed
+with 403: `data.mendeley.com/public-files/...` now answers with a Cloudflare browser challenge (`cf-mitigated:
+challenge`). 4vrmr6d86g, downloaded by the 2026-12-02 sweep, is refused too, so this is not about these deposits. The
+listing API still works, so file names, sizes and licences are in the leads notes. The challenge was not worked around.
+Until this is solved every sweep loses Mendeley, usually one of its best sources.
+
+**Other failures, each checked through the Dataverse API:** 21 files restricted by the depositor, 8 that need a guestbook
+response, 2 Dryad files behind a bearer token (401). DataverseNL/DANS refusals are among the restricted ones. The rest are
+parse errors and Zenodo timeouts, left unworked.
+
+**Leads:** `leads/repos_leads_2026-12-14.csv`, 257 rows: 126 unworked, 115 blocked_access, 8 rejected_content, 5
+shipped, 2 blocked_licence, 1 skipped_pii. The 18 good rows were opened and profiled (shape, repeated rows, straightlining, licence);
+8 closed at that point: 20839600 (names column), 4977096 (species-level counts), 16436802
+(expert-rated rules), 30511274 (second deposit of 30511292), 32412729 (78 of 308 varied rows repeat another row) and
+18276396 (61 of 300), both with repeats concentrated at a few row offsets; no licence on 15743110 and 23940093.
+
+**Re-deposits worth using:** two blocked Mendeley deposits have same-title copies elsewhere, so far matched on title only:
+rgysk7vcg8 = zenodo 20513791, r6spgvk73g = figshare 35102167.
+
+**Build (Ben: "yes, build those 8 and push the PR").** Eight good deposits taken to a decision: 5 shipped, 3 rejected on
+the closer look. Shipped (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors;
+straightliner counts pinned in every script, and columns balanced):
+
+- sabaruddinsah_2026 x4 (Zenodo 24341903; 250 MSME owners/managers). Two single global items and unlabelled firm
+  size/age codes not carried.
+- akbar_2026 x9 (figshare 32815121; 246 livestock farm businesses). INV/PRO/RST ship as entrepreneurial orientation; the
+  other eight prefixes are not expanded in the deposit and keep their codes.
+- callista_2026 x5 (Zenodo 21723777; 150 proxy-buying users). No constructs named; blocks read from the stems.
+- vebrianti_2025 x6 (figshare 28832330; 380 chatbot users). **The last 20 of 400 rows are dropped**: timestamps 5-17
+  December 2025, after the deposit's only version (2025-04-21).
+- sterner_2026 x4 (figshare 35131585; Swedish SSSCL as two subscales, SDS, EPQ; N 135 / 111 / 164). Missing answers are
+  stored as a blank character in one file; counts match the README (8 / 16 / 43).
+
+**Rejected at build:**
+- figshare 30298804 (nurses, advance care planning): the headers do not describe the columns. The column headed item 5
+  equals the job-title column in all 843 rows; the one headed item 6 takes 28 values.
+- figshare 30511292 (family firms, 398 x 24): 9 of 15 consecutive submissions on 2025-09-12 are within 2 of 24 answers of
+  another, with different age, gender, position and sector; 4 more around 2025-09-04; 2 exact adjacent repeats.
+
+**Excluded (Ben, in-session: "drop the Lima deposit"):** Zenodo 24013003 (Lima hospital, 255 x 108; Denison, MLQ-5X, IWPQ; CC BY). 29 rows agree with another
+row on at least 98 of 108 answers. 11 are uniform responding (90% or more one answer once reverse-keyed items are turned),
+which is fine. The other 18, all nurses, form six groups with nearly the same irregular answer string: 119/120/195/220/221,
+116/118/190/219, 177/179/194, 182/183, 207/241, 215/216 (2 to 11 answers differ within a group). Demographics mostly match
+within a group, so they may be repeat records of one respondent, but they are not exact copies and the deposit does not explain them.
+
+**Item text:** callista_2026 x5 shipped (`itemtext_verification/make_itemtext_repos_2026-12-14.py`; headers are the stems,
+`data_labels` + `study_materials`; language left unstated because one other header is Indonesian). All gates PASS.
+Register rows CALLISTA-2026-PROXY (ship) and NLN-SIM (hold). Not shipped: sabaruddinsah, akbar, vebrianti (codes only, no
+article located), sterner (National League for Nursing instruments; wording is in the article's Supporting File 1).
+
+Staged: 28 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 5
+mapping_verification rows, 2 register rows. Tables are in the worktree's `irw_output/` (28) and `itemtext_output/` (5).
+
+**Uploaded 2026-12-14** by Claude (Ben: "upload the tables"): 28 response tables to the item_response_warehouse_12 draft
+(183 -> 211), 28/28 row-count verified by `red_up`; then 5 item text tables to the irw_text_4 draft (361 -> 366), 5/5
+verified. Provenance and mapping_verification rows stamped. Both drafts published by Ben 2026-12-14.
+
+## 2026-12-14b — The 47 backlog leads worked: 112 tables from 27 deposits
+
+Local run, worktree `~/irw-wt/leads-1214`, branch `ben-domingue/repos-leads-2026-12-14b`. Reserved guard ok. Every lead in
+`leads/repos_backlog_leads_2026-12-14.csv` now has a verdict and a note. The 20 tables of the entry below were uploaded the
+same day (20/20 row-count verified, shard 12 draft; Ben publishes).
+
+**Built (27 deposits, 112 tables, 2,073,254 responses),** one `data/*.py` each:
+you_2026_ipe_experiment (5); zeng_2026_language_attitudes (4); lin_2026_joint_purchase (11); li_2026_l2_grit_anxiety
+(4); vargas_2026_dark_triad_xenophobia (5); dinh_2026_mdas (1); yu_2026_srl_genai (2); proano_2026_tax_culture (8);
+ma_2026_mentoring_robot_fluency (4); raharjo_2026_genz_turnover (3); fan_2026_drm_interactions (3);
+losada_2026_genai_creativity (4); tang_2026_microdrama (7); villarreal_2026_phq9_gad7 (2); liu_2026_rhythm_learning (3);
+liu_2026_self_explanation (6); benamor_2026_genai_purchase (5); brudek_2026_gerotranscendence (3);
+alexseev_2026_authenticity (3); talavera_2026_burnout_coping (2); koc_2026_ai_psycap (3); serpe_2026_ibs_eating (5);
+anonymous_2026_inpatient_battery (5); flegr_2026_mspaq (1); choi_2026_physician_payments (4);
+battiston_2026_covid_coping (4); ismail_2026_ai_trust (5).
+
+**Rejected (20):**
+- https://osf.io/gyfjc/: scripts and word lexicons only, no person-level data
+- 10.6084/m9.figshare.35146480.v1: no codebook; item codes unexplained
+- 10.5281/zenodo.24832774: N=107; the PSS items all correlate positively with no record of reversal, and the coping
+  items are coded 0-4 where the questionnaire says 1-5
+- 10.6084/m9.figshare.35143861.v1: no authors and no description of the samples
+- 10.25381/cput.34899051: 143 of 211 rows duplicate another row (68 distinct)
+- 10.7910/dvn/o9brqk: re-deposit of DVN/ZA15RI, live as galindo_2026_* (same 951 adolescents)
+- 10.7910/dvn/ltgc9x: MIDUS extract (third-party survey)
+- 10.6084/m9.figshare.35220997.v1: 169 of 330 respondents use only 3 distinct values; 9 full-row repeats
+- 10.6084/m9.figshare.35252044.v1: items within each scale are uncorrelated at every wave (alpha -0.2 to 0.1), and T0
+  and T2 do not correlate
+- 10.6084/m9.figshare.35150086.v1: the codebook gives a 7-point scale, the data hold only 1-5
+- 10.6084/m9.figshare.35231716.v1: 63 of 130 respondents share an identical 12-item pattern with another respondent
+- 10.6084/m9.figshare.35202592.v1: rows are coded text passages, not respondents
+- 10.7910/dvn/ahybir: composite scores only
+- 10.7910/dvn/i45o5g: composite scores only
+- 10.6084/m9.figshare.35203270.v1: HRS extract (third-party survey)
+- 10.7910/dvn/nrwdhz: composite scores only
+- 10.7910/dvn/zgauzd: composite scores only
+- 10.7910/dvn/pr01mt: the survey data are not in the deposit
+- 10.6084/m9.figshare.32054640.v1: N=34 fish
+- 10.6084/m9.figshare.35241559.v1: N=51
+
+**Partial ships.** you_2026: undocumented construct codes kept (you_2026_ipe_ib/lo/ir). liu_2026_rhythm leaves out two
+unexplained blocks (Ga, Lv). serpe_2026 leaves out the PSS-4 (already reversed, undocumented). villarreal_2026 leaves out
+clinical-history columns. choi_2026 leaves out Web Appendix C (rows of two other studies). Undocumented covariate codes
+(lin, dinh, ma, benamor, liu conditions) ship as codes.
+
+**Gates.** irw-validate upload profile: 112 pass; WARNs are observed-range, concentration and item-code matches to the
+rights register (item codes only, no wording ships there). irw_lint_covariates: 1 false positive (fan_2026_drm_affect item
+`pa_satisfied` is momentary satisfaction, not a job satisfaction covariate).
+
+**Item text.** Shipped for 15 tables: 8 proano_2026_tax_* (codebook sheet, Spanish) and 7 tang_2026_microdrama_*
+(dictionary sheet, Chinese, with the authors' English). The other 97 have a provenance row saying where the text is.
+Then 3 more from choi_2026 (motives, conflict, objectivity; SPSS labels), so 18 in all; its trust scale is held (Morgan &
+Hunt 1994). villarreal_2026
+PHQ-9/GAD-7 built afterwards from the official Spanish for Peru forms (mapping PARTIAL: marker items 8, 9 and GAD 5). 9 holds added to the rights register.
+
+**Uploaded 2026-12-14** by Claude (Ben: "yes"): 112/112 to the item_response_warehouse_12 draft, 20/20 item text to the
+irw_text_4 draft, row-count verified, stamped. Ben publishes.
+
+**Closed:** `dursun_2026_ohq_short` stays. Its items 1 and 7 are stored reversed and match the published reverse-keyed items.
+
 ## 2026-12-14 — Repos leads 2026-12-09 worked, and the backlog drained (218 rows, 59 leads)
 
 Local run, worktree `~/irw-wt/leads-1214`, branch `ben-domingue/repos-leads-2026-12-14`. Reserved guard ok.
@@ -29142,3 +29544,265 @@ updated in place in both leads files.
 item_response_warehouse_11 draft (575 -> 1000, at the cap). The other 47 (15 deposits) went to the new
 item_response_warehouse_12 draft. Ben seeded shard 12 with tan_2026_rsebis, which red_up replaced in place.
 `itemtext_provenance.csv` stamped `uploaded=2026-12-09` for all 472. Ben publishes.
+
+## 2026-12-16b — the 2026-12-14 sweep's unworked leads: 150 tables, 508,565 responses from 24 deposits
+
+Leads lane (Ben, in-session: "should we work some of the old leads?" -- "yes"). Every unworked row of
+`leads/repos_leads_2026-12-14.csv` (126) was downloaded, profiled and given a status with the 2026-12-08b method
+unchanged: licence on the record (figshare through DataCite), reserved check (no hits), PII rules, pinned
+EXPECTED_DUP_ROWS with every nonzero count examined, within- and between-block correlations, `irw-validate --profile
+upload` and `irw_lint_covariates.py` clean on all 150. **Not uploaded.** Staged in the worktree
+`~/irw-wt/leads-1216/automated_finding/irw_output/` (150 CSVs); branch `ben-domingue/repos-leads-2026-12-16`.
+
+**Outcomes** (all 126 now carry a status): 24 shipped (24 scripts), 89 rejected_content, 12 skipped_pii,
+1 blocked_licence, 0 unworked.
+
+**Shipped, largest:** bauwens_2022 x24 (100,923; three Dutch digital-leadership studies stacked with cov_study, 16
+study-3 scales), elsayed_2026 x3 (71,556; phubbing / being phubbed / digital loneliness), zhang_2019_ai x8 (65,835;
+US attitudes to AI, planned missingness), widodo_2025_ev x7 (28,594), lv_2021 x4 (27,135; life satisfaction,
+gratitude, Heartland forgiveness, dual filial piety), dacorte_2025 x12 (26,960; hybrid work: WFC, SWLS, DASS stress /
+anxiety, resilience, five technostress creators), ben_2026_hotel x6 (21,000), hartmann_2026_bev x5 (18,400), run_2026
+x6 (17,306), sarker_2025 x9 (16,958), weil_2023 x3 (16,099; science knowledge, vaccine hesitancy, COVID-19 risk
+sliders), and 13 smaller deposits. Survey experiment: kriner_2021 x2 (NORC AmeriSpeak, four arms). Binary:
+song_2018_nk_health_literacy (North Korean defectors, O/X items).
+
+**Reversals:** shipped as stored and said so in each header -- lv_2021 GQ / HFS, dacorte_2025 RES _R, bauwens_2022
+study-1 TR / DS / ARE (the deposit's reversed `r` columns). kriner_2021 COR1 runs 1 = strongly agree.
+
+**Duplicate-row rejections (17):** varied rows repeated exactly -- L29 (with its twin deposit L30), L31, L37, L39,
+L43, L51, L53, L59, L62, L66, L73, L77, L78, L79, L83, L88, and L108 (runs at constant offsets 35, 31, 4); L82's
+manager file (55 of 173). Kept with pinned counts: kriner_2021 (447, short 1-7 batteries in a large sample),
+song_2018 (313, binary), zhang_2019 (50), run_2026 (27), cassandra_2026 (18), hartmann_2026 (16), saputra_2026 (13,
+one varied pair), amelia_2026 (4 adjacent respondents with the same mostly-5 answers).
+
+**PII skips (12):** respondent names (L25, L40, L42, L254), e-mail addresses (L246, L248, L249, L251), names + Gmail
++ WhatsApp numbers (L255, L256), IP addresses (L54; L253 with latitude / longitude).
+
+**Other rejections:** firm / city / county / country panels and patent data (L18, L20, L21, L41, L44-L47, L49, L52,
+L90, L95-L99, L103, L107, L109, L110, L112, L114, L116, L117, L245), bibliometric / review sheets (L22, L28, L32, L33,
+L247, L250), undefined block codes (L48, L57, L60), weak inter-item correlation (L56, L58, L61, L64, L85, L92 --
+coin flip), composites or totals only (L222, L224), rater / institution designs (L9, L27, L171), an empty item block
+(L35), supplementary tables of a deposit shipped as L91 (L38), N < 100 (L36), small or noisy (L15, L169), unreadable
+or missing files (L70, L81, L111, L121, L188, L223), and non-survey material (L24, L26, L34, L55, L65, L72, L84, L94
+dyads, L113 conjoint, L115, L167, L221, L228 third-party extracts, L244).
+
+**Blocked licence (1):** L104, Zenodo 8296934 (Charité Alarm Fatigue Questionnaire, ~1,212 respondents): no licence,
+DataCite "Restricted Access". Row in `license_blocked_candidates.csv`.
+
+**Partial ships, data left behind:** saputra_2026 (SGR undefined), cassandra_2026 (CQ, PE), farishi_2025 (PR, EV, GI,
+FC), dacorte_2025 (13 undefined blocks), lv_2021 (EMI: NA pattern disagrees with its composite), weil_2023 (15
+scientific-process multiple-choice items, no key in the deposit).
+
+**Name collisions avoided:** hartmann_2026_climate_concern, saputra_2026_supply_chain_resilience and
+bauwens_2022_engagement / _exhaustion already name other deposits' tables; these ship as hartmann_2026_bev_*,
+saputra_2026_aisc_* and bauwens_2022_s3_*.
+
+**Item text:** none built. Staged: 150 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto +
+itemtext_provenance rows; lead statuses and notes updated in place.
+
+**Uploaded 2026-12-16** by Claude (Ben, in-session: "go ahead and do the upload"): all 150 response tables to the item_response_warehouse_12 draft (244 -> 394 tables), 150/150 row-count verified, from the frozen copy `~/irw-wt/upload-1216b`. Ben publishes.
+
+## 2026-12-16d — the 2026-12-16 sweep's unworked leads: 23 tables, 155,870 responses from 5 deposits; no item text
+
+Leads lane, third file. Every unworked row of `leads/repos_leads_2026-12-16.csv` (57) was looked at with the
+2026-12-16b method unchanged (Mendeley `blocked_access` rows left alone; Dataverse/figshare/OSF failures retried).
+Raw downloads in `~/irw-wt/raw-1216L/` dirs 602-673 (dir = 600 + row). All 23 tables pass `irw-validate --profile
+upload` and `irw_lint_covariates.py` (0 errors, 0 warnings). **Not uploaded.** Staged in `automated_finding/irw_output/`
+beside the 2026-12-16b/c tables (255 CSVs in all).
+
+**Outcomes** (57 rows): 5 shipped (5 scripts), 37 rejected_content, 2 skipped_pii, 2 blocked_licence, 11 still unworked
+(download blocked, see below). One rejected row and three unworked ones are the same deposits as
+2026-12-14d rows (L32 = 14d L155, L42 = L91, L43 = L90, L65 = L146); rows 5 and 72 are one CSV.
+
+**Shipped:** zendle_2018_pgsi (66,798; PLOS ONE loot-box survey, 7,422 gamers, PGSI 0-3), liu_2026_genai x7 (56,871;
+801 Chinese master's students: generative-AI use, AI literacy, digital literacy, institutional support,
+conversational-AI dependence, echo chamber, independent judgment), lozano_2026_work_climate (14,328; 597 emergency
+department staff in Chile and Spain, 24 items), nimmawitt_2020 x5 (10,833; 226 Thai psychiatrists: Thai MBI 0-6 and
+four Thai PCI parts 1-4), yulianto_2026_aichat x9 (7,040; 220 Indonesian students, UTAUT2-style chatbot acceptance).
+
+**Judgement calls in the shipped scripts:** liu_2026 -- licence from DataCite (CC BY 4.0; the figshare API gives none);
+answers are Chinese anchor text coded from the deposit's own Codebook sheet; the eight true/false news-judgment items
+(G1-G8) are left out (no answer key). lozano -- 6 rows repeat the row directly above on all 24 items and on age, gender
+and profession and are dropped as repeat submissions (603 -> 597); the omnibus item OI41 is left out; contract code 5
+is folded into permanent, as the authors' script does. nimmawitt -- two consecutive rows identical on all 48 answers,
+the second dropped (227 -> 226); demographics sit on another sheet with no id and are not carried. zendle -- the .sav
+value labels read 1-4 but the stored values are 0-3 (PGSI scoring), kept; 5,729 straightliners and 6,975 repeated rows
+are almost all all-0 answers, expected on a gambling screener, pinned. yulianto -- 2 straightliners pinned.
+
+**Rejections, by reason:** varied rows repeated exactly (L3 62 of 100, L13, L17, L18 234 of 483); between-block r above
+within-block r (L21); no codebook naming the constructs (L22 gamblification, clean data with codes only -- coin flip;
+L24 Indonesian items with no item-to-scale key); L9 (exactly 100 SMEs, between-block r .57 vs within .67 -- coin flip);
+heterogeneous single questions (L5/L72 local-issue concern ratings, L8 course evaluation); single items, experiments,
+third-party survey re-analyses (L15, L28, L29, L30 LAPOP, L31 490 MB); N < 100 (L2, L4, L6); table images or summary
+tables only (L35, L46, L48); SPSS output only (L65); measurements, reviews and household-economics files (the rest).
+
+**PII skips (2):** L10 (OSF, CC0: the ID column is respondents' first names), L73 (Kobo export with names and phones).
+
+**Blocked licence (2):** L11 (OSF loot-box study, no licence), L52 (IFPRI household survey).
+
+**Still unworked (11), retried 2026-12-16:** Harvard Dataverse 403 restricted (L32, L33, L42, L43, L44, L45, L69, L71),
+400 guestbook (L34); DANS restricted (L41); DataverseNL restricted (L50, CC BY-NC). Every one has a note.
+
+**Item text (Ben's 2026-12-16 scope change).** None shipped. Held, register rows written: liu_2026_genai
+(LIU-2026-GENAI-BATTERY: C is the Wang, Rau & Yuan 2022 AI literacy scale, B a published generative-AI usage scale;
+Chinese wording in the deposit's Codebook sheet), nimmawitt PCI (PCI-GREENGLASS, Thai wording in S1 File); held under
+existing rows: zendle (PGSI hold; English wording in the .sav labels), nimmawitt MBI (MBI-HSS block). Codes only, not
+shipped: yulianto, lozano. One provenance row per table; no mapping_verification rows and no issues-page entries.
+
+Staged: 23 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 2 register
+rows; lead statuses and notes updated in place. Covariate labels: zendle_2018_pgsi (.sav) harvested 2026-12-16 with
+`harvest.py --commit f6a99a5f`; `build.py` waits until the tables are live.
+
+## 2026-12-16c — the 2026-12-14d sweep's unworked leads: 82 tables, 265,323 responses from 12 deposits; 5 item text tables
+
+Leads lane, second file (Ben, in-session: "should we work some of the old leads?" -- "yes"). Every unworked row of
+`leads/repos_leads_2026-12-14d.csv` (119) was looked at with the 2026-12-16b method unchanged (licence on the record,
+figshare through DataCite; reserved check, no hits; PII rules; pinned EXPECTED_DUP_ROWS / EXPECTED_STRAIGHTLINERS
+with every nonzero count examined; within- and between-block correlations). Raw downloads in `~/irw-wt/raw-1216L/`
+dirs 308-473 (dir = 300 + row). All 82 tables pass `irw-validate --profile upload` and `irw_lint_covariates.py`
+(0 errors, 0 warnings). **Not uploaded.** Staged in `automated_finding/irw_output/` beside the 2026-12-16b tables.
+
+**Outcomes** (119 rows): 12 shipped (12 scripts), 83 rejected_content, 3 skipped_pii, 5 blocked_licence, 16 still
+unworked (download blocked, see below).
+
+**Shipped:** tsvetkova_2026 x12 (113,848; CAPE: 962 students in five countries, PVQ-RR personal values plus eleven
+competence / expected-participation blocks), colot_2026 x3 (25,088; Philippine city employees, PSM / job satisfaction /
+service delivery), jiang_2025 x7 (21,318; metaverse English learning), yan_2022 x4 (18,879; GAD-7 format, PSS-10 format,
+brief need for closure, academic involution), liu_lee_2025 x12 (18,720; L2 self-efficacy, L2 grit, IDLE, WTC,
+intercultural competence), elshaer_2024 x3 (14,196), mohamud_2026 x9 (13,440; hospital information-security PMT),
+rosli_2025 x11 (11,180), hsiao_2025_sfa x8 (9,641), neumann_2021_psm (8,938; Zurich app users, 12-item PSM),
+chandra_2026_mv x8 (8,151), kurniawan_2026 x4 (1,924).
+
+**Judgement calls in the shipped scripts:** tsvetkova -- q2d_22 and q2d_43 are attention checks ("please tick the 'Like
+me' box"; all 962 passed), left out, and the competence blocks ship as stored (1 = most endorsing). yan -- row 1 of the
+workbook labels both C and D "Brief need for closure scale"; C (10 items, 0-4) is taken as perceived stress from its
+format and the file's own "Perceived stress" composite; the COVID-19 perceived-risk block (A1-A7, mean inter-item r
+.07) is left out. liu_lee -- AT1-3 / AW1-3 are exact copies of Q36-38 / Q48-50 and are not shipped twice; tables are
+liu_lee_2025_* because liu_2025_willingness_communicate already names another deposit. neumann -- fetched from 4TU
+directly; the gender codes (1/2) disagree with the codebook (0/1) and are left out. Pinned repeated rows: neumann 24
+(20 straightliners repeating each other), rosli 26 (24), kurniawan 8 (8), hsiao 5 (3), elshaer 2, yan 2, liu_lee 1.
+
+**Rejections, by reason:** varied rows repeated exactly (L37, L43, L46, L49, L52, L60, L64 -- 234 of 265 --, L65, L67,
+L68, L72); between-block r above within-block r (L28 pre/post metaverse experiment, L40); weak or single blocks (L16 67
+straightliners, L50 straightliners plus fractional item values, L70, L71 -- coin flips); no multi-item scale (L21/L22,
+L25, L44, L45, L47, L61, L73, L76, L97, L160, L165); OPTIMA academic-integrity surveys L38/L39 (4,560 + institutional
+files, heterogeneous opinion statements with "don't know" -- coin flip); composites only (L63); N < 100 (L13, L20, L24,
+L29); unreadable files (L117 corrupt .XLSX, L154 truncated .sav); SPSS output / summary tables / images only (L146,
+L147, L148, L149, L156); measurements, reviews, bibliometric, stock and institutional data (the rest).
+
+**PII skips (3):** names (L26, L34), e-mail addresses (L168).
+
+**Blocked licence (5):** L137, L145, L157 (no licence, custom terms); L164 (OSF, no licence; IP addresses in the file);
+L162 (Academic Integrity Romania 2018, 2,567 students: CC0 on the record but "use upon explicit acceptance from the
+authors" -- coin flip; row in `license_blocked_candidates.csv`).
+
+**Still unworked (16), retried 2026-12-16:** Harvard Dataverse 403 restricted (L88, L90, L91, L94, L138, L139, L141,
+L153, L155) or 400 guestbook (L116 PSM twins, L140); Dryad 401 (L92, L93, L142 -- the anonymous version-zip endpoint
+now answers 401 too, so these need a `DRYAD_TOKEN` as in the eco repo's `download_dryad()`); dataverse.cirad.fr reset
+(L95); L78 over the 300 MB limit.
+
+**Item text (Ben's 2026-12-16 scope change: item text for every shipped table where the wording is reachable).**
+Shipped for 5 tables: jiang_2025_{metaverse_technology, content_design, pedagogy_design, student_preference,
+intention_to_use}, from the deposit's Questionaire.docx (study-authored, CC BY; register row JIANG-2025-OWN, ship;
+`itemtext_verification/make_itemtext_jiang_2025.py`, `verify_jiang_2025.py` -> NO_ROUTE, order within a block is
+the printed order). Gates: normalize_nulls, validate_items --resp-csv (5 PASS), audit_batch --resp-dir (report at
+`runs/itemtext_audit_report_2026-12-16c.csv`, all PASS), irw-validate (clean), check_provenance (exit 0). No
+issues-page entry: every observed resp has an option row and no stem is blank or shared.
+Held, register rows written: liu_lee (LIU-LEE-2025-BATTERY + existing L2-GRIT), tsvetkova (SCHWARTZ block for PVQ-RR;
+CAPE-2026 hold -- Barrett, who led the Council of Europe competence framework, is a deposit author, so a
+depositor-originated ship may be open: Ben's call), neumann (PSM-PERRY), rosli (ROSLI-2025-TAM). Codes only, not
+shipped: kurniawan, hsiao, colot, chandra, elshaer, mohamud (paraphrase labels), yan (GAD-7 by format: a later pass
+could take the official Chinese GAD-7), jiang ease_of_use / usefulness (not in the docx). One provenance row per table.
+
+Staged: 82 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 5
+mapping_verification rows, 5 register rows; lead statuses and notes updated in place. Covariate labels: liu_lee and
+tsvetkova (.sav) harvested with `harvest.py --commit` after this commit; `build.py` waits until the tables are live.
+
+## 2026-12-16e — item text for the 2026-12-16b lane: 42 tables
+
+Item text pass over the 150 tables of the 2026-12-16b lane (commit 0d815186; uploaded to the item_response_warehouse_12
+draft and row-count verified). Generator `automated_finding/itemtext_verification/make_itemtext_2026-12-16e.py <raw>
+<resp_dir> <held_dir>`, run against the frozen upload copy `~/irw-wt/upload-1216b` so every `item` and `resp` is checked
+against what was uploaded; records written by `records_2026-12-16e.py` in the same folder. Raw deposits in
+`~/irw-wt/raw-1216L/` (kriner's original .dta added as `101o/`, song's S1/S2 supplements as `song_supp/`).
+
+**Outcome over the 150 tables:** 42 shipped, 21 held, 87 not shipped.
+
+**Shipped (42, `itemtext_output/`):** bauwens_2022 x9 (the 8 Digital Leadership Inventory tables + s3_recycling; SPSS
+labels, study 1's code system), hartmann_2026_bev x5 (SPSS labels, unlabelled midpoints NA), zhang_2019_ai x8 (each Q*_k
+pinned by the YouGov codebook's description of that variable, wording from the report's Appendix B topline
+questionnaire), sarker_2025 x7 (Qualtrics question-text row; protection motivation, hotel wellness importance x3, stay
+intention, willingness to pay, word of mouth), weil_2023 x2 (vaccine hesitancy, no anchors in the deposit; COVID risk
+0-100 sliders, every observed value unlabelled), li_2025_hanfu x6 (column headers = PLOS Table 9), dewara_2026 x4 (the
+only `paper_order` mapping: BS/BP/GI/CA 1-6 against the Operationalization Table's printed order; NO_ROUTE),
+alqerem_2025_vaccine_attitudes (SPSS labels; v4/v5's reversed value labels carried per item). All study-authored under
+the deposit licence: one `*-OWN` ship register row per deposit (8), each with its verbatim stem searches recorded.
+
+**Held (21, files in Dropbox `data/itemtext/`, list `automated_finding/itemtext_hold_2026-12-16.csv`):** bauwens s3 x15
+(Roman et al. 2019 e-leadership; leader effectiveness + MLQ-style laissez-faire; UWES-3 = block; MBI-GS exhaustion =
+block; TAM PU/PEOU; Tarafdar et al. 2007 technostress creators x5; Ragu-Nathan et al. 2008 inhibitors x3), sarker grit
+(Grit-S = block) and resilience (CD-RISC-10 = block), weil science knowledge (Oxford scale = hold), li purchase intention
+(the paper says those items come from cited scales), alqerem vl_functional / vl_interactive (HLVa-IT, Biasio et al.).
+New hold register rows: HLVA, E-LEADERSHIP-ROMAN, TECHNOSTRESS-CREATORS, TECHNOSTRESS-INHIBITORS, BAUWENS-2022-LEF-LAF,
+TAM-BAUWENS-2022, LI-2025-HANFU-PI, KHLS.
+
+**Not shipped (87), provenance says where the text is:** kriner_2021 x2 (original Stata labels cut at 80 characters;
+COR1 is the Vaccine Confidence Index trio, needs NORC's questionnaire); amelia_2026 x6 (the deposit has construct names
+and codes only, no statements); song_2018 (Korean Health Literacy Scale short form, English item sheets in PLOS S2;
+named instrument, no grant: held, not extracted, register row KHLS); dacorte_2025 x12 (codes only, no article; DASS-21
+ship but which DASS-21 item each column is cannot be pinned; SWLS block, BRS hold, Carlson WFC and technostress would
+hold); lv_2021 x4 (codes only; SWLS and HFS block, DFPS would hold, GQ-6 ship but language unstated and items stored
+reversed); ben_2026, cassandra_2026, elsayed_2026, farishi_2025, jeon_2026, run_2026, saputra_2026, setiawati_2026,
+trisnajaya_2026, widodo_2025, yuniarty_2026 (62 tables: codes only, no article with item wording; provenance unchanged).
+
+**Gates:** `validate_items.R --resp-csv` PASS on all 42 (item and resp sets exact); `normalize_nulls.R` applied;
+`irw-validate` ok on all 42 shipped and the 21 held files; `audit_batch.R --resp-dir ~/irw-wt/upload-1216b` (report kept
+outside itemtext_output) raises only expected row-count WARNs: bauwens items asked in study 1 alone (ADA/PRA/DS/OP) and
+zhang Q1_8/Q2_8 (random five-of-fifteen assignment). Issues page: no text-vs-table mismatches, no entries. One wording
+note in provenance: the codebook titles zhang challenge 5 "Make autonomous vehicles safe", the report "Make sure
+autonomous vehicles are safe" (report text kept). Side effect: `normalize_nulls.R` was pointed at the Dropbox held store
+and rewrote ~370 existing held files to the NA-token form (values unchanged).
+
+**Records:** 63 itemtext_provenance rows rewritten in place (42 shipped, 21 held) and 25 not-shipped notes refined
+(kriner, amelia, song, dacorte, lv), uploaded blank; 42 mapping_verification rows (41 data_labels NOT_NEEDED, dewara
+NO_ROUTE); 16 register rows (8 ship, 8 hold).
+
+## 2026-12-17 — HealthMeasures Dataverse round (PROMIS, Neuro-QOL, NIH Toolbox)
+
+Started from the on-request data survey (oneoff/by-request-survey-2026-12-16/). All deposits are CC0 1.0 with no
+terms of use; Ben downloaded the 12 guestbook-gated ones (guestbook 110 asks contact details and intended use only),
+checked against the Harvard Dataverse API and General Terms of Use and the Community Norms (#3958, #3960). Raw files
+live outside the repo in Dropbox `raw_healthmeasures/<DOI suffix>/`; every script takes that folder as its argument.
+All tables uploaded to the item_response_warehouse_12 draft (row counts verified); release is Ben's.
+
+| PR | deposit | prefix | tables |
+|---|---|---|---|
+| #3954 | FJCABY, WVHAGN, YF7SU1, WLFEUV, UDMFYV, BWKB4W (open) | prosetta_w1/w2/w3_, neuroqolw2_, pf_floorceiling_, promis_fatchg_ | 87 |
+| #3962 | ZDIITC Wave 2 Depression (script from #1695) | pilkonis_2016_ | 5 |
+| #3961 | EWC1YO Wave 2 Mode of Administration | promis_moa_ | 3 |
+| #3963 | IBWSUD PROMIS 1 Pediatric Supplement | promis1peds_ | 18 |
+| #3964 | CYJ7NG Wave 2 Arthritis | fries_2011_promis_w2_ra_ | 5 |
+| #3969 | VLCJUE Substance Use | promis_sud_ | 5 |
+| #3970 | RKNXL9 Social Supplement | promis1ss_ | 11 |
+| #3966 | UOQNJF Wave 2 COPD | promis_copd_ | 15 |
+| #3971 | TJ9MNM Neuropathic Pain (adult + peds) | promisnp_ | 21 |
+| #3967 | 5JAACI ACPA Supplement | promis1acpa_ | 3 |
+| #3968 | XESLRZ "PROMIS 2 Sleep Wake" (data are the PROMIS 1 sleep calibration, Buysse 2010) | promis_sleepwake_ | 6 |
+| #3972 | FF4DI7 NIH Toolbox Norming | nihtbnorm_ | 84 |
+
+**Not built:** RJ9PQC (PROMIS 2 pediatric) is byte-identical to QOO7QX, already in IRW as `forrest_2021_*`
+(and `PROMISPME_Forrest_2021_*`, a twin tracked in #3834). The 12 request-access HealthMeasures deposits
+(e.g. TOAOE8 Restore GI, #515) were not requested.
+
+**Item text:** none shipped. PROMIS, Neuro-QOL and NIH Toolbox wording is HealthMeasures' (ruling 2026-09-05);
+legacy instruments in these deposits are left for a later item-text pass.
+
+**Judgment calls flagged for review (each in its PR body):** promis1ss emotional vs informational support items
+assigned by wording (two items held); nihtbnorm emotion item-to-measure membership inferred from the deposit's
+scores; promis_copd keeps both bank and short-form copies of an item, told apart by `trial_form`; promis_sleepwake
+value labels run opposite to the data on 20 items (raw codes shipped, noted); promis_moa mode = `treat` with
+`cov_study_mode`; fries_2011 paper matched by sample size (451).
+
+**Also:** tags for all 263 tables (#3982, claude-auto); `Source via = HealthMeasures` on 314 tables including the
+older promis1wave1_, neuroqol1b_, fischer_2018_, FACIT_YOUNT_2021_, PROMISPFUE_ and evpromisi_stone_2021_ (#3984),
+with the fetch note in Rpkg#259 and Python-pkg#173.

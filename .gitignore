@@ -44,6 +44,10 @@ metadata/**/*.txt
 !metadata/itemtext_metadata.csv
 !metadata/collections.csv
 !metadata/collection_members.csv
+##build-it-yourself tables (10_collections.R): their memberships and the
+##recipe manifest, both uploaded to irw_meta.
+!metadata/recipe_collection_members.csv
+!metadata/recipes.csv
 ##the arrears queue (#3225): one row per table that names a collection's own
 ##instrument and is not in it, with the date it first did. Tracked because the
 ##committed diff IS the nag -- additions are work arriving, deletions work done.
@@ -73,6 +77,10 @@ metadata/logs/codebook_readme_text.json
 metadata/logs/codebook_table_names.json
 # Aggregator registry (openESM, ...) keyed by the dictionary's `Source via` (#2421).
 !metadata/aggregators.csv
+# The R package's built-in `diff_long` (item difficulties and SEs), exported as
+# CSV for the Python package's simu_diff() (itemresponsewarehouse/Python-pkg#25).
+# Static: it changes only if Rpkg/data/diff_long.rda does.
+!metadata/diff_long.csv
 # Covariate value labels (#1775): the irw_meta table and the generator's
 # hand-reviewed institution list and coverage record. Manual, not weekly.
 !metadata/covariate_labels.csv
@@ -82,6 +90,11 @@ metadata/logs/codebook_table_names.json
 ##reads it to tell a known gap from a new one, and an ignored file
 ##would make all 674 read as new on every run.
 !metadata/covariate_labels/gaps.csv
+##Labels built in a data PR for tables not live yet (build.py --pending);
+##pipeline stage 23 moves them into covariate_labels.csv on release, so CI
+##has to see them (#3953).
+!metadata/covariate_labels/pending.csv
+!metadata/covariate_labels/pending_coverage.csv
 
 ##The dictionary union's audit trail (#1732). Tracked, unlike 03_tags.R's
 ##tags_provenance.csv, which this file excludes and the weekly runner therefore

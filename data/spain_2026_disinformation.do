@@ -77,6 +77,9 @@ drop if missing(item) | item == ""
 drop if missing(resp)
 sort id item
 drop p1 desinfor_1 desinfor_2 desinfor_3 desinfor_4 p12_1 p12_2 p12_3 p12_4 p12_5
+* The uploaded spain_2026_disinformation_concern also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty). It is built by
+* tools/repairs/spain_cis_resp_miss.py; rebuilding from this block alone loses it.
 export delimited using "spain_2026_disinformation_concern.csv", replace
 
 **# Table 2: hostility

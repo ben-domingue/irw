@@ -429,3 +429,345 @@ alamri_2026_tpk,cov_bl_effectiveness,1,Yes,data/alamri_2026_teacher_blended_se.p
 alamri_2026_tpk,cov_bl_effectiveness,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 10,Effectiveness
 alamri_2026_tpk,cov_bl_training,1,Yes,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
 alamri_2026_tpk,cov_bl_training,2,No,data/alamri_2026_teacher_blended_se.py,Alamri 2024 EDUSOHAG 117:213-247 Table 11,Training
+hartmann_2026_bev_climate_concern,cov_education_code,1,Completed some high school or less,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_climate_concern,cov_education_code,2,High school graduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_climate_concern,cov_education_code,3,Completed some college / Technical school / Associates Degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_climate_concern,cov_education_code,4,College degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_climate_concern,cov_education_code,5,Completed some postgraduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_climate_concern,cov_education_code,6,Masters or professional degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_climate_concern,cov_education_code,7,"Doctorate, law or professional degree",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_climate_concern,cov_income_code,1,"Less than $10,000",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,2,"$10,000 - $14,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,3,"$15,000 - $24,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,4,"$25,000 - $34,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,5,"$35,000 - $44,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,6,"$45,000 - $64,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,7,"$65,000 - $79,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,8,"$80,000 - $99,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,9,"$100,000 - $124,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,10,"$125,000 - $149,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,11,"$150,000 - $174,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,12,"$175,000 - $199,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,13,"$200,000 - $249,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_climate_concern,cov_income_code,14,"$250,000 or over",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_education_code,1,Completed some high school or less,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_air_pollution_concern,cov_education_code,2,High school graduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_air_pollution_concern,cov_education_code,3,Completed some college / Technical school / Associates Degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_air_pollution_concern,cov_education_code,4,College degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_air_pollution_concern,cov_education_code,5,Completed some postgraduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_air_pollution_concern,cov_education_code,6,Masters or professional degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_air_pollution_concern,cov_education_code,7,"Doctorate, law or professional degree",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_air_pollution_concern,cov_income_code,1,"Less than $10,000",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,2,"$10,000 - $14,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,3,"$15,000 - $24,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,4,"$25,000 - $34,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,5,"$35,000 - $44,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,6,"$45,000 - $64,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,7,"$65,000 - $79,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,8,"$80,000 - $99,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,9,"$100,000 - $124,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,10,"$125,000 - $149,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,11,"$150,000 - $174,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,12,"$175,000 - $199,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,13,"$200,000 - $249,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_air_pollution_concern,cov_income_code,14,"$250,000 or over",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_education_code,1,Completed some high school or less,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_intention,cov_education_code,2,High school graduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_intention,cov_education_code,3,Completed some college / Technical school / Associates Degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_intention,cov_education_code,4,College degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_intention,cov_education_code,5,Completed some postgraduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_intention,cov_education_code,6,Masters or professional degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_intention,cov_education_code,7,"Doctorate, law or professional degree",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_intention,cov_income_code,1,"Less than $10,000",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,2,"$10,000 - $14,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,3,"$15,000 - $24,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,4,"$25,000 - $34,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,5,"$35,000 - $44,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,6,"$45,000 - $64,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,7,"$65,000 - $79,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,8,"$80,000 - $99,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,9,"$100,000 - $124,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,10,"$125,000 - $149,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,11,"$150,000 - $174,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,12,"$175,000 - $199,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,13,"$200,000 - $249,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_intention,cov_income_code,14,"$250,000 or over",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_education_code,1,Completed some high school or less,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_barriers,cov_education_code,2,High school graduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_barriers,cov_education_code,3,Completed some college / Technical school / Associates Degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_barriers,cov_education_code,4,College degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_barriers,cov_education_code,5,Completed some postgraduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_barriers,cov_education_code,6,Masters or professional degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_barriers,cov_education_code,7,"Doctorate, law or professional degree",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_barriers,cov_income_code,1,"Less than $10,000",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,2,"$10,000 - $14,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,3,"$15,000 - $24,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,4,"$25,000 - $34,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,5,"$35,000 - $44,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,6,"$45,000 - $64,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,7,"$65,000 - $79,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,8,"$80,000 - $99,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,9,"$100,000 - $124,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,10,"$125,000 - $149,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,11,"$150,000 - $174,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,12,"$175,000 - $199,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,13,"$200,000 - $249,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_barriers,cov_income_code,14,"$250,000 or over",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_education_code,1,Completed some high school or less,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_health_orientation,cov_education_code,2,High school graduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_health_orientation,cov_education_code,3,Completed some college / Technical school / Associates Degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_health_orientation,cov_education_code,4,College degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_health_orientation,cov_education_code,5,Completed some postgraduate,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_health_orientation,cov_education_code,6,Masters or professional degree,data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_health_orientation,cov_education_code,7,"Doctorate, law or professional degree",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P21
+hartmann_2026_bev_health_orientation,cov_income_code,1,"Less than $10,000",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,2,"$10,000 - $14,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,3,"$15,000 - $24,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,4,"$25,000 - $34,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,5,"$35,000 - $44,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,6,"$45,000 - $64,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,7,"$65,000 - $79,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,8,"$80,000 - $99,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,9,"$100,000 - $124,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,10,"$125,000 - $149,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,11,"$150,000 - $174,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,12,"$175,000 - $199,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,13,"$200,000 - $249,999",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+hartmann_2026_bev_health_orientation,cov_income_code,14,"$250,000 or over",data/hartmann_2026_bev_health.py,26 BEV health claims.sav,P22
+liu_lee_2025_l2_self_efficacy,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_l2_self_efficacy,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_l2_self_efficacy,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_l2_self_efficacy,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_grit_effort,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_grit_effort,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_grit_effort,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_grit_effort,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_grit_interest,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_grit_interest,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_grit_interest,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_grit_interest,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_idle_receptive,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_idle_receptive,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_idle_receptive,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_idle_receptive,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_idle_productive,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_idle_productive,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_idle_productive,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_idle_productive,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_willingness_communicate,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_willingness_communicate,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_willingness_communicate,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_willingness_communicate,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_knowledge_self,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_knowledge_self,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_knowledge_self,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_knowledge_self,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_knowledge_other,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_knowledge_other,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_knowledge_other,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_knowledge_other,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_attitudes,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_attitudes,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_attitudes,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_attitudes,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_mediation_skills,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_mediation_skills,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_mediation_skills,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_mediation_skills,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_gain_skills,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_gain_skills,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_gain_skills,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_gain_skills,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_awareness,cov_grade,1,grade 1 一年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_awareness,cov_grade,2,grade 2 二年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_awareness,cov_grade,3,grade 3 三年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+liu_lee_2025_ic_awareness,cov_grade,4,grade 4 四年级,data/liu_lee_2025_intercultural.py,416.sav,Q2
+bauwens_2022_dli_networked,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_networked,cov_study,2,study 2 (Study2_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_networked,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_open,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_open,cov_study,2,study 2 (Study2_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_open,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_participative,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_participative,cov_study,2,study 2 (Study2_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_participative,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_adaptive_agility,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_adaptive_agility,cov_study,2,study 2 (Study2_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_adaptive_agility,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_proactive_agility,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_proactive_agility,cov_study,2,study 2 (Study2_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_proactive_agility,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_leader_trust,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_leader_trust,cov_study,2,study 2 (Study2_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_leader_trust,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_digital_skills,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_digital_skills,cov_study,2,study 2 (Study2_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_digital_skills,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_dli_adaptation,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_e_leadership,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_leader_effectiveness,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_laissez_faire,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_engagement,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_exhaustion,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_tech_usefulness,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_tech_ease_of_use,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_techno_overload,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_techno_invasion,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_techno_complexity,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_techno_insecurity,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_techno_uncertainty,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_inhib_literacy,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_inhib_tech_support,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_inhib_involvement,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+bauwens_2022_s3_recycling,cov_study,3,study 3 (Study3_DLI_raw.sav),data/bauwens_2022_digital_leadership.py,ScaleConstruction_B_Raw.sav; Study2_DLI_raw.sav; Study3_DLI_raw.sav,study (set by the script from the file read)
+promis_sleepwake_eq5d3l,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_eq5d3l,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_ess,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_ess,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_global,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_global,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_psqi,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_psqi,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_dist,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_dist,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_imp,cov_hispanic,0,No,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+promis_sleepwake_sleep_imp,cov_hispanic,1,Yes,data/promis_sleepwake.py,All_SleepWake_for_SCC_022311.sav,Socio04
+bellaert_2022_bite,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_bite,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_bite,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bite,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bite,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_bdi13,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_bdi13,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_bdi13,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_bdi13,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_swls,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_swls,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_swls,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_swls,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_cas,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_cas,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_cas,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_cas,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_neo_hostility,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_neo_hostility,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_neo_hostility,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_neo_hostility,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_ssq6_number,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_ssq6_number,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_number,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_number,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_ssq6_satisfaction,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_ssq6_satisfaction,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_ssq6_satisfaction,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_ssq6_satisfaction,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_gender,1,Men,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_aq12,cov_gender,2,Women,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Gender
+bellaert_2022_aq12,cov_education,1,Primary school,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,2,High school (three first years),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,3,High school (degree),data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,4,Bachelor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,5,Master,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_education,6,PhD,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Education_level
+bellaert_2022_aq12,cov_professional_status,1,Farmer,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,2,"Craftsman, trader or business leader",data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,3,Manager and higher intellectual professions,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,4,Intermediate profession,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,5,Employee,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,6,Labor,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,7,Retired,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,8,Unemployed,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+bellaert_2022_aq12,cov_professional_status,9,Student,data/bellaert_2022_bite.py,Open_Data_FrenchValidation.xlsx (sheet Variables),Professional_status
+miyagawa_2024_cs,cov_study,1,Study 1 (CSstudy1SPSSdatasetN573shared.sav),data/miyagawa_2024_compassion.py,(set by the script from the file read),
+miyagawa_2024_cs,cov_study,2,Study 2 (CSStudy2SPSSN590datasetShared.sav),data/miyagawa_2024_compassion.py,(set by the script from the file read),
+miyagawa_2024_cs,cov_study,3,Study 3 (CSstudy3Time1N579spssdatasetShared.sav and CSstudy3TestRetestN417.sav),data/miyagawa_2024_compassion.py,(set by the script from the file read),

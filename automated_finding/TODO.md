@@ -1,15 +1,106 @@
 # IRW Automated Finding — TODO
 
+## Repos monthly good rows 2026-12-16h — 5 tables + 3 item text tables staged
+
+- [x] Uploaded 2026-12-16 by Claude (Ben: "yes"): 5 tables to item_response_warehouse_12 (5/5 row-count verified),
+  3 item text tables to irw_text_4 (3/3); provenance stamped. Drafts await Ben's publish.
+
+## Dryad with the API key — check and pilot done 2026-12-16 (BATCH_LOG 2026-12-16f)
+
+- [x] Check: the ledger's Dryad verdicts stand (15/16 identical with the token). No reset.
+- [x] Pilot: 30 terms, search complete in 190 s with no 403; 204 new candidates triaged, 2 good, 43 Step-2b leads;
+  `leads/dryad_leads_2026-12-16.csv` (114 unworked).
+- [ ] 66 pilot rows failed on 429 (Dryad hourly limit): retry them in a paced run (they stayed out of the seen ledger).
+- [ ] Before a full Dryad pass: pace datadryad.org in `irw_batch_updated.py` (per-domain delay) or split triage across
+  clock hours; then run `TERM_LIST` plus recent sweep terms with `--sources dryad`.
+- [ ] Triage reads every Dryad licence as `unknown` (all Dryad deposits are CC0): small fix in the licence parsing.
+- [ ] Work the 2 good rows and the Step-2b leads in `leads/dryad_leads_2026-12-16.csv`.
+
+## Repos leads 2026-12-16b/c/d (the 2026-12-14, 2026-12-14d and 2026-12-16 sweeps' unworked leads)
+
+Full write-up in `BATCH_LOG.md` (2026-12-16b, 16c, 16d). Worktree `~/irw-wt/leads-1216`, branch `ben-domingue/repos-leads-2026-12-16`.
+- [x] 16b: 150 tables uploaded 2026-12-16 by Claude to the item_response_warehouse_12 draft (244 -> 394), 150/150 row-count verified, from `~/irw-wt/upload-1216b`; Ben publishes.
+- [x] 16b: covariate-label harvest done 2026-12-16 for the 6 lane scripts that read .sav/.dta (alqerem_2025_vaccine_literacy, bauwens_2022_digital_leadership, hartmann_2026_bev_health, kriner_2021_vax_mandates, run_2026_prof_development, zhang_2019_ai_attitudes; logs in ~/.cache/irw/covariate_labels/logs).
+- [ ] `python3 metadata/covariate_labels/build.py` and committing covariate_labels.csv waits until Ben publishes the shard 12 draft and the weekly pipeline picks the tables up (build.py skips tables not in metadata/metadata.csv); covers the 16c .sav scripts below too.
+- [x] 16c: upload the 82 tables (kurniawan_2026_*, liu_lee_2025_*, tsvetkova_2026_*, hsiao_2025_sfa_*, colot_2026_*, rosli_2025_*, chandra_2026_mv_*, jiang_2025_*, elshaer_2024_*, yan_2022_*, neumann_2021_psm, mohamud_2026_*) and the 5 jiang_2025 `__items.csv` when Ben says so; stamp after. Uploaded 2026-12-16 by Claude (Ben: "yes upload those new ones"): the 82 tables to the item_response_warehouse_12 draft (394 -> 499 with 16d), row-count verified; their 5 jiang_2025 item text tables to the irw_text_4 draft (411 -> 416), verified and stamped. Ben publishes.
+- [x] 16c: covariate-label harvest for liu_lee_2025_intercultural and tsvetkova_2026_cape (.sav), 2026-12-16.
+- [x] 16c coin flips (L38/L39 OPTIMA, L47, L71): Ben 2026-12-16, "leave those out". L162 Romania: not a licence ask after all -- `ipaddr` holds IP addresses (2,206 of 2,567 rows, 23 distinct), a whole-candidate PII skip; reclassified skipped_pii. Still open: CAPE-2026 item text (see below).
+- [ ] 16c: Dryad L92, L93, L142 need a `DRYAD_TOKEN` (eco repo `lib/eco_common.R` download_dryad pattern); 11 Dataverse rows restricted/guestbook.
+- [x] 16d: upload the 23 tables (liu_2026_genai_*, yulianto_2026_aichat_*, lozano_2026_work_climate, zendle_2018_pgsi, nimmawitt_2020_*) when Ben says so; stamp after. No item text (all held or codes only). Uploaded 2026-12-16 by Claude (Ben: "yes upload those new ones"): the 23 tables to the item_response_warehouse_12 draft (394 -> 499 with 16d), row-count verified. Ben publishes.
+- [x] 16d: covariate-label harvest for zendle_2018_pgsi (.sav), 2026-12-16.
+- [x] 16d coin flips (L22 gamblification, L9 SMEs): Ben 2026-12-16, "leave those out". 11 restricted/guestbook Dataverse/DANS rows stay unworked.
+- [x] Coin flips L92, L94: Ben 2026-12-16, "leave those out".
+- [ ] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934, ~1,212 respondents): permission ask sent 2026-12-16 by Ben to the corresponding author (Poncette, JMIR Hum Factors 2024, 10.2196/57658); awaiting a reply. Build only once permission is confirmed.
+- [x] **CAPE-2026 item text** (tsvetkova_2026_cape_*): Ben 2026-12-16, "sounds like a block". Register row CAPE-2026 set to block; the response tables stay, the wording does not ship.
+- [x] 16e: item text pass done 2026-12-16 over the 150 16b tables (BATCH_LOG 2026-12-16e): 42 shipped, 21 held, 87 not shipped.
+- [x] 16e: uploaded 2026-12-16 by Claude (Ben: "keep going with these various things"): the 42 `__items.csv` to the irw_text_4 draft (369 -> 411), 42/42 row-count verified, from a frozen copy in `~/irw-wt/upload-1216e`; stamped. Ben publishes. Tables: bauwens_2022_dli_{networked,open,participative,adaptive_agility,proactive_agility,leader_trust,digital_skills,adaptation}, bauwens_2022_s3_recycling, hartmann_2026_bev_{climate_concern,air_pollution_concern,intention,barriers,health_orientation}, zhang_2019_ai_{risk_likelihood,risk_impact,conf_develop,conf_manage,challenge_us,challenge_world,challenge_importance,us_china_coop}, sarker_2025_{protection_motivation,imp_room_wellness,imp_wellness_facilities,imp_health_safety,wellness_stay_intention,willingness_to_pay,word_of_mouth}, weil_2023_{vaccine_hesitancy,covid_risk}, li_2025_hanfu_{culture,product_quality,customer_service,cocreation,page_design,social_media}, dewara_2026_{business_strategy,business_performance,green_innovation,competitive_advantage}, alqerem_2025_vaccine_attitudes. (The 5 jiang_2025 files in the same folder belong to 16c.)
+- [ ] 16e holds (21, `itemtext_hold_2026-12-16.csv`, files in Dropbox data/itemtext/): 15 bauwens s3 third-party batteries, sarker grit + resilience, weil science_knowledge, li purchase_intention, alqerem vl_functional + vl_interactive; plus song_2018 (KHLS, not extracted). Release only on a located grant.
+- [ ] 16e: no issues-page entries (no text-vs-table mismatches). kriner_2021 x2 would ship with NORC's questionnaire text (labels truncated at 80 chars); amelia_2026 x6 needs the questionnaire.
+
+## CZYTEST 2026-12-16 (single deposit, OSF dsxg4) — 1 table + 1 item text table on the shard 12 / irw_text_4 drafts
+
+Full write-up in `BATCH_LOG.md` (2026-12-16).
+- [x] Uploaded 2026-12-16 by Claude: `chyltanas_2026_czytest` to item_response_warehouse_12, its item text to irw_text_4;
+  row-count verified, stamped. Ben publishes.
+- [ ] **One `itemtext_issues.qmd` entry owed once live** (datapages/irw): `chyltanas_2026_czytest`, IRW-written English.
+  The text is the `public_note` in `itemtext_provenance.csv`.
+
+## Repos sweep 2026-12-16 (mode 3, 15 new topics x 9 languages) — no tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-16); leads in `leads/repos_leads_2026-12-16.csv`. Worktree `~/irw-wt/sweep-1216`.
+- [ ] The one `good` deposit (chatbot acceptance, Dataverse 7TSUUI / NKVV3O) was rejected on repeated answer rows; Ben may
+  overrule.
+- [ ] 57 unworked rows: 19 recoverable_format, 10 worth_retrying, 2 pii_suspected, 1 oversized (490 MB .dta, corruption
+  perception), 25 non-Mendeley download failures. 15 Mendeley rows are blocked_access (see the Mendeley item below).
+
+## Repos monthly discovery+triage 2026-12-16 (mode 3, scheduled, full sweep)
+
+Full write-up in `BATCH_LOG.md` (2026-12-16g); leads in `leads/repos_leads_2026-12-16_monthly.csv` (renamed
+to avoid colliding with the hand-sweep/lead-working sessions' same-day `repos_leads_2026-12-16.csv` above).
+- [ ] **9 unworked leads**: 2 `good`, 1 `worth_retrying`, 6 `recoverable_format` (4 Zenodo re-reads,
+  2 Dataverse `resp_scale_mixed` files needing a split by instrument).
+- [ ] **488 backlog rows still owed** in `repo_triage_backlog.csv` (439 past this run's cap, 49 to
+  retry) — next scheduled run's `--backlog` pass works through these first.
+- [ ] **2 `aggregate_continuous` rows left unconfirmed, not in leads**: zenodo.25085268 (asphalt-mix
+  fatigue-life — likely an off-topic hit from the "fatigue" search term, not psychological data) and
+  zenodo.25251703 (curiosity dimensions/well-being — plausibly real per-item data, refined_reason
+  didn't confirm either way). Worth a human glance before the next "fatigue"-adjacent term is run.
+- [x] **Dryad coverage degraded again this run** (38/325 terms actually searched, rest 403 Forbidden
+  from `datadryad.org` directly) — same shape as 2026-11-25 through 2026-12-09 (52 → 19 → 19 → 38).
+  Explained by the Dryad check/pilot above (this same date): anonymous search is what's failing, the
+  authenticated `dryad_auth.py` path works cleanly, and Ben's decision is to keep this scheduled
+  routine anonymous and run Dryad separately, paced, with the token. Not a bug in this routine.
+- [ ] 3 `human_review` rows archived to `human_review/human_review_zenodo_2026-12-16.csv` — unread.
+
+## Repos sweep 2026-12-14d (mode 3, 15 new topics x 9 languages) — 28 tables + 2 item text tables on the shard 12 / irw_text_4 drafts
+
+Full write-up in `BATCH_LOG.md` (2026-12-14d); leads in `leads/repos_leads_2026-12-14d.csv`. Worktree `~/irw-wt/sweep-1214d`.
+- [x] Uploaded 2026-12-14 by Claude (Ben: "finish this off"): 28 tables to the item_response_warehouse_12 draft (211 -> 239)
+  and 2 item text tables to the irw_text_4 draft (366 -> 368), all row-count verified; stamped. Ben publishes.
+- [ ] 2 rejections rest only on the correlation/straightliner contrast (Zenodo 19154411, 23650266); Ben may overrule.
+- [ ] 119 unworked rows: 32 recoverable_format, 30 worth_retrying, 8 aggregate_continuous, 13 pii_suspected, 34 other
+  download/parse failures. 47 more Mendeley rows are blocked_access (see the Mendeley item below).
+
+## Repos sweep 2026-12-14 (mode 3, 15 new topics x 9 languages) — 28 tables + 5 item text tables on the shard 12 / irw_text_4 drafts
+
+Full write-up in `BATCH_LOG.md` (2026-12-14c); leads in `leads/repos_leads_2026-12-14.csv`.
+
+- [ ] **Mendeley file downloads are behind a Cloudflare challenge** (every file, since at least 2026-12-14). Needs an
+  authenticated route (Mendeley's registered-app API) or hand downloads; 84 deposits are waiting as `blocked_access`.
+- [ ] 2 weak `good` deposits not built: Zenodo 17170442 (134 x 10, 58 straightliners) and 23423101 (110 universities).
+- [ ] 124 other unworked rows: 100 from Step 2b, 12 `pii_suspected`, 12 parse errors or timeouts.
+- [ ] 8 Dataverse deposits need a guestbook response before download.
+
 ## Repos leads + backlog drain 2026-12-14
 
 Full write-up in `BATCH_LOG.md` (2026-12-14).
-- [ ] Upload the 20 staged tables (`~/irw-wt/leads-1214/automated_finding/irw_output/`: philidion_2026_* x7, sun_2026_* x6,
-  mason_2026_* x6, hameduddin_2026_agency_reputation). No item text. Then stamp.
-- [ ] **47 unworked leads in `leads/repos_backlog_leads_2026-12-14.csv`.** Largest person-level ones: figshare 32504685
-  (sociopolitical attitudes, N=5,986), DVN/NRWDHZ (social trust, 4,069), DVN/O9BRQK (adolescent happiness and AI, 951),
-  figshare 35172358 (language attitudes, 906), figshare 35252044 (career education trial, 804).
-- [ ] `dursun_2026_ohq_short` (live): every item correlates positively although the Oxford short form has reverse-keyed
-  items, so it looks already reversed, with no record of which items. Check against the pre-scored-reversal rule.
+- [x] Uploaded 2026-12-14 by Claude (Ben: "yes"): 20 tables to the item_response_warehouse_12 draft (48 -> 68), 20/20 row-count
+  verified; stamped. Ben publishes.
+- [x] 47 backlog leads worked 2026-12-14: 27 deposits built, 20 rejected (`BATCH_LOG.md`, 2026-12-14b).
+- [x] Uploaded 2026-12-14 by Claude (Ben: "yes"): 112 tables to the item_response_warehouse_12 draft (68 -> 180) and 20 item text
+  tables to the irw_text_4 draft (341 -> 361), all row-count verified; stamped. Ben publishes.
+- [x] `dursun_2026_ohq_short` (live) checked 2026-12-14: items 1 and 7 are stored reversed, and they are the two reverse-keyed
+  items of the published Turkish form (Dogan & Akinci Cotok 2011, Table 2). Documented in the description; table stays.
 
 ## Repos monthly discovery+triage 2026-12-09 (mode 3, scheduled, full sweep)
 
@@ -5117,7 +5208,9 @@ do not treat the CSV's `proposed_name` column as a work list.
   fold a "review the pool" step into the routine prompt, rotate the weekly
   term list, or drop the weekly cadence and run monthly full sweeps only.
   This is a ben-domingue call, not a code fix. — **decided 2026-08-25 (ben-domingue): keep the routines as discovery+triage and work the pools locally.** The processing step stays with a person, because that is what produced ~26 scripts/day. Done as part of the decision: a daily nudge routine `IRW daily search nudge` (`trig_014YcLgR2Sa2D8P2yAkvQFTx`, cron `0 15 * * *` = 8am PT, read-only) now reads `TODO.md` and the two leads CSVs each morning and names one concrete thing to work; and the two runaway PR-watcher one-offs on #1676 / #1681 (`trig_01UfLcQ11WAtgNEgyR6Yp5WF`, `trig_0184pheJDQbsY8tBE1uPkY7S`) were disabled — they had been re-arming hourly since 2026-08-24 against PRs an agent is told never to merge.
-- [ ] **Thin the standing weekly discovery routines** — follow-on from the decision
+- [x] **Moot 2026-12-16:** no weekly discovery routine is active any more (Ben's routines page: only the
+  repos, PLOS and PMC monthlies, plus the News drafter). Original item kept below.
+  **Thin the standing weekly discovery routines** — follow-on from the decision
   above. The weekly repos/PLOS/PMC routines re-search the same 15 `HIGH_YIELD_TERMS`
   behind a seen-DOI ledger, so they are mined out by construction; and the monthly
   sweeps want a higher `--limit` (or explicit `--per-term-cap 3-5`) now that

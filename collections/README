@@ -19,6 +19,8 @@ registry.csv          The spec. One row per collection, version controlled.
 curated/<slug>.csv    Hand-picked members for <slug>. Columns: table, basis,
                       note. Optional for rule-based collections (members are
                       unioned in); REQUIRED when rule = curated.
+                      May also name build-it-yourself tables from
+                      ../recipes/manifest.csv: see "recipe tables" below.
 curated/*.review.csv  Staging only. Candidates a human has not promoted yet.
                       Never read by the pipeline -- purely a worklist.
 
@@ -121,7 +123,8 @@ How membership was built, and how to redo it:
        with a reason on every row). Rows the rules leave open get a hand call, with its
        reason, in curated/instruments_overrides.csv.
   3. A human reviews the presort; the ACCEPT rows become curated/<slug>.csv (table, basis,
-     note). A table absent from metadata.csv can't be a member (10_collections.R stops).
+     note). A table absent from metadata.csv (and from recipes/manifest.csv) can't be a
+     member (10_collections.R stops).
      That cuts both ways: WITHDRAWING a table that a curated file names makes the next pipeline
      run stop at this stage. When a table is withdrawn, remove it from every curated/*.csv
      (grep -l <table> collections/curated/*.csv) in the same PR. saha_2026_cesd was the first case.
@@ -164,3 +167,22 @@ Two calls in this batch stretch the rules and are recorded as such:
    guarantee, not a convention. Do not "improve" the stage by reading the sheet
    directly -- any script that needs column 4 has to justify itself separately,
    and this one does not need it at all.
+
+---------------------------------------------------------------- recipe tables
+
+Build-it-yourself tables (../recipes/manifest.csv: IRW publishes code that
+rebuilds them, not the data) can be collection members too. List them in
+curated/<slug>.csv like any table, with basis `recipe` (or, for an exact-
+instrument collection, the usual wording/supplied/name basis). Their rule can't
+reach them: they have no metadata.csv or tags rows.
+
+10_collections.R writes them to recipe_collection_members.csv (same columns),
+NEVER to collection_members.csv, and republishes the manifest as recipes.csv;
+both go to irw_meta. The split is deliberate: neither package filters
+collection_members to fetchable tables, so a recipe row there would come back
+from irw_collection() in every installed client and irw_fetch() would fail on
+it. Consequences:
+  - n_tables and coverage count hosted tables only; recipe tables are extra.
+  - a table may not be both hosted and in the manifest (the script stops).
+  - a curated collection whose file names only recipe tables still has zero
+    hosted members, and the script still refuses to publish it.

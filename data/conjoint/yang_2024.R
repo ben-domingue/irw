@@ -44,6 +44,11 @@
 ##(familiar, 1-10), cov_familiar_charity, cov_trust_charity, cov_trust (generalized trust 1-10).
 ##Dropped: the authors' dummies (field1-4, public1-2, ..., third1-3), religion recodes, other
 ##attitude items. No survey weight.
+##Choice and rating agree (irw#3547): in every task with both profiles rated and a choice, the chosen
+##profile is rated at least as high as the other, never lower; ties are common, and the choice is kept
+##as recorded. So the two were linked, either by the survey (e.g. a consistency check) or by deriving
+##one from the other; the deposit does not say which. Do not treat them as independent outcomes.
+##Counts: yang_2024_charity_regulation: 3,924 tasks with both rated, 443 ties.
 library(haven); library(data.table)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 x <- read_dta(file.path(raw, "data for analysis.dta"))

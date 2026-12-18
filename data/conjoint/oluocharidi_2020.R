@@ -51,6 +51,10 @@
 ##row added, binary attributes coded 1 = worse level, cost linear, opt-out constant) gives attitude
 ##-1.18, equipment -1.08, quality -0.80, distance -0.47, referral -0.26, cost 0.00003; the article
 ##reports 1.184, 1.073, 0.826, 0.457, 0.266, 0.000018 (close, not exact; model details differ).
+##Refitting the article's model (irw#3547): the opt-out has no row here. To fit the three-alternative
+##model (A / B / none, with an opt-out constant), add one row per task for the opt-out, chosen when
+##neither profile is (trial_optout = 1), with every attribute dummy 0 and cost 0, as in
+##the deposit's alt 3 rows.
 library(data.table); library(readxl)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 x <- as.data.table(suppressMessages(read_excel(file.path(raw, "BMJOPEN_Datafor_DRYAD.xlsx"), sheet = "Naivasha database")))

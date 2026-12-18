@@ -78,7 +78,11 @@ def main() -> None:
     assert kept <= set(df.rater), "all_data.csv has raters not in the raw files"
     df["cov_in_norms"] = df.rater.isin(kept).astype(int)
 
-    cols = ["id", "item", "resp", "dontknow", "trial_list", "trial_session",
+    # resp_miss (datastandard.md, "Recording why a response is missing"): the rater
+    # was shown the word and said they did not know it. `dontknow` is kept as it was.
+    df["resp_miss"] = pd.Series(pd.NA, index=df.index, dtype="string")
+    df.loc[df["dontknow"].eq(1).fillna(False).astype(bool), "resp_miss"] = "dont_know"
+    cols = ["id", "item", "resp", "dontknow", "resp_miss", "trial_list", "trial_session",
             "cov_l2", "cov_in_norms", "rater"]
     df = df[cols].sort_values(["id", "rater", "trial_list", "trial_session"]).reset_index(drop=True)
     assert not df.duplicated(["id", "rater", "trial_list", "trial_session"]).any()

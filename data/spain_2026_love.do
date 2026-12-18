@@ -166,6 +166,9 @@ drop if missing(item) | item == ""
 drop if missing(resp)
 sort id item
 drop p4_1 p4_2 p4_3 p4_4 p4_5 p4_6 p4_7 p4_8
+* The uploaded spain_2026_love_attitudes also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty). It is built by
+* tools/repairs/spain_cis_resp_miss.py; rebuilding from this block alone loses it.
 export delimited using "spain_2026_love_attitudes.csv", replace
 
 **# Bookmark 4: apps
@@ -208,6 +211,9 @@ drop if missing(item) | item == ""
 drop if missing(resp)
 sort id item
 drop p16_1 p16_2 p16_3 p16_4 p16_5 p16_6 p16_7
+* The uploaded spain_2026_love_apps also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty). It is built by
+* tools/repairs/spain_cis_resp_miss.py; rebuilding from this block alone loses it.
 export delimited using "spain_2026_love_apps.csv", replace
 
 **# Bookmark 5: gestures

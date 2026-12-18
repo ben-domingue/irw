@@ -1,0 +1,4 @@
+# Raw downloads and built tables never go into the repo.
+raw/
+*.csv
+!manifest.csv

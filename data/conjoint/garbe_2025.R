@@ -13,6 +13,9 @@
 ##Sample as in the authors' code: consent == 1 and Status == "Approved" (other rows are interviews the
 ##survey firm rejected: incomplete, too-short conjoint, not interviewed, ...), first row of the one
 ##duplicated instanceID: 2,072 respondents = article.
+##Keep-all rebuild NOT done (irw#3547, ruled 2026-12-15): Status is the survey firm's back-check, and some
+##rejections (coached, wrong respondent, not interviewed) may be checks on fabricated interviews, so rejected
+##rows stay out.
 ##3 rounds (tasks) x 2 digital-ID policies (Policy 1/2 = rd_rand_a/_b = profile 1/2), 5 binary
 ##attributes shown on showcards with pictures, read out by the enumerator. Level text = showcard
 ##wording (WP appendix "Conjoint Attributes"; the article's Figure 1 prints it as an image): code 1

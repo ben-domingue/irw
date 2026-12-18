@@ -82,7 +82,11 @@ def main() -> None:
     c["cov_age"] = pd.to_numeric(c.cov_age)
     c["cov_gender_scale"] = pd.to_numeric(c.cov_gender_scale.replace("NA", None))
     df = df.merge(c, left_on="rater", right_on="subject", how="left").drop(columns="subject")
-    cols = ["id", "item", "resp", "dontknow", "cov_age", "cov_gender", "cov_gender_scale", "rater"]
+    # resp_miss (datastandard.md, "Recording why a response is missing"): the rater
+    # was shown the word and said they did not know it. `dontknow` is kept as it was.
+    df["resp_miss"] = pd.Series(pd.NA, index=df.index, dtype="string")
+    df.loc[df["dontknow"].eq(1).fillna(False).astype(bool), "resp_miss"] = "dont_know"
+    cols = ["id", "item", "resp", "dontknow", "resp_miss", "cov_age", "cov_gender", "cov_gender_scale", "rater"]
     df = df[cols].sort_values(["id", "item", "rater"]).reset_index(drop=True)
     assert not df.duplicated(["id", "item", "rater"]).any()
 

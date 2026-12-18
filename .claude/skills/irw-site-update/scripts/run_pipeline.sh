@@ -191,7 +191,8 @@ declare -A STAGE_SCRIPT=( [01]=01_metadata.R [02]=02_biblio.R [03]=03_tags.R
                           [15]=15_codebook_links.py [16]=16_conjoint.R
                           [17]=17_coverage.R [18]=18_rankings.R
                           [19]=19_item_classical.py [20]=20_k1.py
-                          [21]=collection_recall.py [22]=22_cov.R )
+                          [21]=collection_recall.py [22]=22_cov.R
+                          [23]=covariate_labels/promote_pending.py )
 
 # Stages whose non-zero exit is a FINDING, not a failure. 12 exits 1 when a
 # table has been stuck for several runs -- that is the report doing its job, and
@@ -224,7 +225,7 @@ declare -A STAGE_OUTPUTS=(
   [06]="nominal_metadata.csv"
   [07]="simsyn_metadata.csv"
   [08]="itemtext_metadata.csv"
-  [10]="collections.csv collection_members.csv"
+  [10]="collections.csv collection_members.csv recipe_collection_members.csv recipes.csv"
   [21]="collection_arrears.csv"
   [11]=""   # writes status.json + status_history.tsv -- reported separately below
   [12]=""   # writes straggler_watch.tsv -- reported separately below
@@ -235,6 +236,9 @@ declare -A STAGE_OUTPUTS=(
   [17]="coverage_matrix.csv"   # + coverage_report.md, not diffed (prose)
   [18]="rank_metadata.csv rank_refresh_stamps.csv"
   [22]="cov_metadata.csv"
+  [23]=""   # moves rows into covariate_labels.csv and coverage.csv and prints its
+            # own summary. Not listed: canonicalize_csv.py would rewrite build.py's
+            # LF file to CRLF, flipping all ~19k lines on every run.
   [19]=""   # item_classical.csv and its stamps are gitignored (78 MB, see
             # .gitignore) and metadata.csv was snapshotted before stage 01, so
             # diffing it again here would only reprint 01's diff. The stage
@@ -261,7 +265,11 @@ declare -A STAGE_OUTPUTS=(
 # did not author, so neither can drop the other's.
 # 22 (covariance matrices) runs with 16 and 18, before 02: cov_metadata.csv is
 # 02's liveness oracle for cov_biblio.
-DEFAULT_ORDER=(01 19 20 05 06 07 16 18 22 02 03 08 10 21 11 12 13 14 15 17)
+# 23 (covariate labels, #1775) runs after 01/19/20 for the same reason: it reads
+# metadata.csv to see which pending tables went live this run, and moves their
+# labels out of covariate_labels/pending.csv. It must run in the same pipeline
+# run that makes them live, or the gap ratchet fails main on the merge (#3953).
+DEFAULT_ORDER=(01 19 20 23 05 06 07 16 18 22 02 03 08 10 21 11 12 13 14 15 17)
 
 # Join key for the diff, per output file. Everything is keyed on `table` except
 # the two collections outputs (issue #1633): the registry is one row per
@@ -270,6 +278,7 @@ DEFAULT_ORDER=(01 19 20 05 06 07 16 18 22 02 03 08 10 21 11 12 13 14 15 17)
 declare -A DIFF_KEY=(
   [collections.csv]="collection"
   [collection_members.csv]="table,collection"
+  [recipe_collection_members.csv]="table,collection"
   [collection_arrears.csv]="collection,table"
   [column_docs.csv]="table,column"
   [codebook_links.csv]="table,url"

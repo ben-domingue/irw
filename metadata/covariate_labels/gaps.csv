@@ -29,6 +29,12 @@ makransky_2016_self_efficacy,data/makransky_2016_virtual_lab_sim.py,considered_n
 perez_hernandez_2021_cesd7,data/perez_hernandez_2021_encovid.py,considered_none_kept,shipped as label text; nothing to label
 perez_hernandez_2021_elcsa,data/perez_hernandez_2021_encovid.py,considered_none_kept,shipped as label text; nothing to label
 perez_hernandez_2021_gad7,data/perez_hernandez_2021_encovid.py,considered_none_kept,shipped as label text; nothing to label
+run_2026_incentive_mechanism,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_org_culture,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_org_performance,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_prof_appraisal,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_prof_development,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_self_development,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
 sahin_2026_ai_attitudes,data/sahin_2026_pmas_ai.py,considered_none_kept,"ambiguous source column: cinsiyet_gender,edu,egitim_educatıon,gelir_ıncome,ıncome"
 sahin_2026_conspiracy,data/sahin_2026_pmas_ai.py,considered_none_kept,"ambiguous source column: cinsiyet_gender,edu,egitim_educatıon,gelir_ıncome,ıncome"
 sahin_2026_life_satisfaction,data/sahin_2026_pmas_ai.py,considered_none_kept,"ambiguous source column: cinsiyet_gender,edu,egitim_educatıon,gelir_ıncome,ıncome"
@@ -190,6 +196,15 @@ li_2025_policy_environment,data/li_2025_marketing_capability.py,harvest_empty,th
 liu_2024_cses,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
 liu_2024_ffmq,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
 liu_2024_rcbs,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
+losada_2026_creativity,data/losada_2026_genai_creativity.py,harvest_empty,"the .sav has no value labels; cov_gender ships as text, and the codebook gives cov_genai_use only as 1-5"
+losada_2026_genai_dependency,data/losada_2026_genai_creativity.py,harvest_empty,"the .sav has no value labels; cov_gender ships as text, and the codebook gives cov_genai_use only as 1-5"
+losada_2026_general_self_efficacy,data/losada_2026_genai_creativity.py,harvest_empty,"the .sav has no value labels; cov_gender ships as text, and the codebook gives cov_genai_use only as 1-5"
+losada_2026_problem_solving,data/losada_2026_genai_creativity.py,harvest_empty,"the .sav has no value labels; cov_gender ships as text, and the codebook gives cov_genai_use only as 1-5"
+ma_2026_mentoring,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
+ma_2026_robot_fluency,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
+ma_2026_robot_trust,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
+ma_2026_salary_satisfaction,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
+martin_2021_food_waste_blame,data/martin_2021_food_waste_blame.py,harvest_empty,"the .dta carries no value labels; the script writes every covariate as text, mapped from the codes in the authors' do-file"
 mohammed_2021_job_satisfaction,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
 mohammed_2021_patient_safety_culture,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
 nguyen_2026_consumer_effectiveness,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
