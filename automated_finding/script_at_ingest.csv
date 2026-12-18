@@ -1212,6 +1212,9 @@ hettich_2022_eurohisqol8,cov,data/covariance/pmc_article_tables_ap.py,2026-11-19
 hidayat_2018_achievement_goals,core,data/hidayat_2018_mathematical_modeling.py,2026-11-28
 hidayat_2018_metacognition,core,data/hidayat_2018_mathematical_modeling.py,2026-11-28
 hidayat_2018_modeling_competency,core,data/hidayat_2018_mathematical_modeling.py,2026-11-28
+himmelstein_2025_bin_probability,core,data/himmelstein_2025_probability_forecasts.py,2026-12-14
+himmelstein_2025_binary_probability,core,data/himmelstein_2025_probability_forecasts.py,2026-12-14
+himmelstein_2025_quantile_forecasts,core,data/himmelstein_2025_quantile_forecasts.py,2026-12-14
 hindarwati_2025_iwb,core,data/hindarwati_2025_innovative_work.py,2026-11-23
 hindarwati_2025_ks,core,data/hindarwati_2025_innovative_work.py,2026-11-23
 hindarwati_2025_tl,core,data/hindarwati_2025_innovative_work.py,2026-11-23
