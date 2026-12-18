@@ -1,4 +1,4 @@
-# item-text tables in the Redivis shards as of 2026-12-16
+# item-text tables in the Redivis shards as of 2026-12-18
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
 table,shard,status
@@ -1286,10 +1286,10 @@ kim_2023_phq9,irw_text_2,published
 kiraly_2024_perinatal_mh_freq,irw_text_2,published
 kiraly_2024_perinatal_mh_symptoms,irw_text_2,published
 kitayama_2022_hweat,irw_text_2,published
-kloft_2024_conscientiousness_drs,irw_text_4,draft
-kloft_2024_conscientiousness_vas,irw_text_4,draft
-kloft_2024_extraversion_drs,irw_text_4,draft
-kloft_2024_extraversion_vas,irw_text_4,draft
+kloft_2024_conscientiousness_drs,irw_text_4,published
+kloft_2024_conscientiousness_vas,irw_text_4,published
+kloft_2024_extraversion_drs,irw_text_4,published
+kloft_2024_extraversion_vas,irw_text_4,published
 knight_2026_crt,irw_text_2,published
 kohlmann_2016_phq9,irw_text_3,published
 koirala_2024_brief_cope,irw_text_2,published
@@ -1403,9 +1403,9 @@ li_2026_pev,irw_text_3,published
 li_2026_psmus,irw_text_3,published
 li_2026_sas_sv,irw_text_3,published
 liem_2024_customer_pressure,irw_text_3,published
-lin_2023_ias,irw_text_4,draft
-lin_2023_iats,irw_text_4,draft
-lin_2023_phq9,irw_text_4,draft
+lin_2023_ias,irw_text_4,published
+lin_2023_iats,irw_text_4,published
+lin_2023_phq9,irw_text_4,published
 lindstrom2021_collective_narcissism,irw_text_2,published
 lindstrom2021_team_identification,irw_text,published
 lindstrom2021_violent_intentions,irw_text,published
@@ -1420,7 +1420,7 @@ liu_2023_adherence_barrier,irw_text_2,published
 liu_2023_adherence_factors,irw_text_3,published
 liu_2023_adherence_tools,irw_text_2,published
 liu_2023_attitude,irw_text,published
-liu_2023_bisbas,irw_text_4,draft
+liu_2023_bisbas,irw_text_4,published
 liu_2023_brand_trust,irw_text,published
 liu_2023_improve_adherence,irw_text_2,published
 liu_2023_poor_adherence,irw_text_2,published
@@ -1673,9 +1673,9 @@ minozzo_2026_sensory_cues,irw_text_4,published
 minozzo_2026_sustainability,irw_text_4,published
 minozzo_2026_wtp,irw_text_4,published
 mironshatz_2015_happiness_beliefs,irw_text_3,published
-miyagawa_2024_maas,irw_text_4,draft
-miyagawa_2024_scs,irw_text_4,draft
-miyagawa_2024_scs_sf,irw_text_4,draft
+miyagawa_2024_maas,irw_text_4,published
+miyagawa_2024_scs,irw_text_4,published
+miyagawa_2024_scs_sf,irw_text_4,published
 modzelewska_2021_emo_neg,irw_text_3,published
 modzelewska_2021_emo_pos,irw_text_3,published
 modzelewska_2021_hbeliefs,irw_text_3,published
@@ -2596,9 +2596,9 @@ szameitat_2015_occupation_multitask,irw_text_2,published
 szigeti_2022_bpq,irw_text_3,published
 szigeti_2022_cesd,irw_text_3,published
 szigeti_2022_eri_oc,irw_text_3,published
-tabassum_2026_gad7,irw_text_4,draft
-tabassum_2026_mspss,irw_text_4,draft
-tabassum_2026_phq9,irw_text_4,draft
+tabassum_2026_gad7,irw_text_4,published
+tabassum_2026_mspss,irw_text_4,published
+tabassum_2026_phq9,irw_text_4,published
 takacs_2026_aces,irw_text_3,published
 takacs_2026_gad7,irw_text_3,published
 takacs_2026_maas,irw_text_3,published
