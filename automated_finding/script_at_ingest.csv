@@ -3910,3 +3910,11 @@ gerges_2023_inpatient7,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 fabian_2024_rqlq11,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 mcmahon_2024_covidanxiety12,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 chen_2022_hotel11,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
+tate_2023_rise_tz_kiswahili,core,data/national_exams_3498/tate_2023_rise_tz.py,2026-12-18
+tate_2023_rise_tz_english,core,data/national_exams_3498/tate_2023_rise_tz.py,2026-12-18
+tate_2023_rise_tz_math,core,data/national_exams_3498/tate_2023_rise_tz.py,2026-12-18
+tate_2023_rise_tz_other_subjects,core,data/national_exams_3498/tate_2023_rise_tz.py,2026-12-18
+thai_2022_rise_vn_literature,core,data/national_exams_3498/thai_2022_rise_vn.py,2026-12-18
+thai_2022_rise_vn_math,core,data/national_exams_3498/thai_2022_rise_vn.py,2026-12-18
+thai_2022_rise_vn_literature_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
+thai_2022_rise_vn_math_nom,nom,data/nominal/national_exams_3498.py,2026-12-18

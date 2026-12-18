@@ -9,6 +9,8 @@ Core tables and their scripts (data/national_exams_3498/):
   cabrerapommiez_2023_lecdis          cabrerapommiez_2023_lecdis.py
   berry_2020_cce_{hindi,math}         berry_2020_cce.py
   stuka_2016_medical                  stuka_2016_medical.py
+  thai_2022_rise_vn_{literature,math} thai_2022_rise_vn.py (round 1 has no option, so
+                                      its items drop out as not multiple choice)
 Source, licence and every coding decision are in the core script's header; the
 licence of each nominal table is the core table's.
 
@@ -62,7 +64,7 @@ LITHUANIA = (["lithuania_2012_nssa_g04_" + s for s in ("mat", "sk")]
 EQAO = (["canada_eqao_g%s_%s" % (g, s) for g in ("03", "06") for s in ("read", "write", "math")]
         + ["canada_eqao_g09_math_academic", "canada_eqao_g09_math_applied", "canada_eqao_g10_osslt"])
 OTHER = ["cabrerapommiez_2023_lecdis", "berry_2020_cce_hindi", "berry_2020_cce_math",
-         "stuka_2016_medical"]
+         "stuka_2016_medical", "thai_2022_rise_vn_literature", "thai_2022_rise_vn_math"]
 CORE = CHILE + LITHUANIA + EQAO + OTHER
 
 ## tables whose core resp_raw is empty for a documented reason, and the category it becomes
