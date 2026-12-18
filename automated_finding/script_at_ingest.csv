@@ -3910,3 +3910,5 @@ gerges_2023_inpatient7,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 fabian_2024_rqlq11,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 mcmahon_2024_covidanxiety12,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 chen_2022_hotel11,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
+enamed_2025,core,data/national_exams_3498/enamed_2025.py,2026-12-18
+enamed_2025_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
