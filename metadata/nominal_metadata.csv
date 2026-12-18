@@ -189,6 +189,7 @@ n_responses,n_participants,n_items,responses_per_participant,n_categories,table
 23257,1509,16,15.4121935056329,8,psychtools_ability_nom
 10768,3026,195,3.55849306014541,5,semeval2013_scientsbank_nom
 3164,452,7,7,3,sirota_2018_crt_nom
+239200,2392,100,100,16,stuka_2016_medical_nom
 6658,431,85,15.4477958236659,306,suarez_2026_statistics_nom
 543002,12173,75,44.6070812453791,668,vocabulary_iq_nom
 2298,121,21,18.9917355371901,53,voropaeva_2026_health_media_nom

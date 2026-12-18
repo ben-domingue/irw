@@ -9,15 +9,15 @@ parental_text_intervention,-DOI (for paper); DOI (for data),automated,2026-11-25
 sapa_personality,-DOI (for paper); DOI (for data),automated,2026-11-25
 spanishmegastudy,-DOI (for paper); DOI (for data),automated,2026-11-25
 western_reserve_project,-DOI (for paper); DOI (for data),automated,2026-11-25
-promis1wave1_anger,-DOI (for paper); DOI (for data),automated,2026-11-25
-promis1wave1_cesd,-DOI (for paper); DOI (for data),automated,2026-11-25
-promis1wave1_fatigue,-DOI (for paper); DOI (for data),automated,2026-11-25
-promis1wave1_pain,-DOI (for paper); DOI (for data),automated,2026-11-25
-promis1wave1_social,-DOI (for paper); DOI (for data),automated,2026-11-25
-promis1wave1_anxiety,-DOI (for paper); DOI (for data),automated,2026-11-25
-promis1wave1_depression,-DOI (for paper); DOI (for data),automated,2026-11-25
-promis1wave1_haq,-DOI (for paper); DOI (for data),automated,2026-11-25
-promis1wave1_physicalfunction,-DOI (for paper); DOI (for data),automated,2026-11-25
+promis1wave1_anger,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+promis1wave1_cesd,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+promis1wave1_fatigue,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+promis1wave1_pain,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+promis1wave1_social,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+promis1wave1_anxiety,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+promis1wave1_depression,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+promis1wave1_haq,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+promis1wave1_physicalfunction,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
 bhs_floreskanter2021,-DOI (for paper); DOI (for data),automated,2026-11-25
 BAFACALO_Golino_2013_BVPS,-DOI (for paper); DOI (for data),automated,2026-11-25
 BAFACALO_Golino_2013_CIS,-DOI (for paper); DOI (for data),automated,2026-11-25
@@ -104,10 +104,10 @@ movac_pakpour2022,-DOI (for paper); DOI (for data),automated,2026-11-25
 RD_PpSL7as_Ghasemy_2024_SL,-DOI (for paper); DOI (for data),automated,2026-11-25
 PPPSSAPIS_Figlova_2021_PSS10,-DOI (for paper); DOI (for data),automated,2026-11-25
 OSCE_Hejri_2017,-DOI (for paper); DOI (for data),automated,2026-11-25
-FACIT_YOUNT_2021_clinic10,-DOI (for paper); DOI (for data),automated,2026-11-25
-FACIT_YOUNT_2021_hadsx,-DOI (for paper); DOI (for data),automated,2026-11-25
-FACIT_YOUNT_2021_crqsasx,-DOI (for paper); DOI (for data),automated,2026-11-25
-FACIT_YOUNT_2021_limitations,-DOI (for paper); DOI (for data),automated,2026-11-25
+FACIT_YOUNT_2021_clinic10,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+FACIT_YOUNT_2021_hadsx,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+FACIT_YOUNT_2021_crqsasx,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
+FACIT_YOUNT_2021_limitations,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
 Adherence_Zissette_2018_SDB,-DOI (for paper); DOI (for data),automated,2026-11-25
 KoreanNursing_Park_2017,-DOI (for paper); DOI (for data),automated,2026-11-25
 PROMISPME_Forrest_2021_Family_Children,-DOI (for paper); DOI (for data),automated,2026-11-25
@@ -125,7 +125,7 @@ PROMISPME_Forrest_2021_MP_Children,-DOI (for paper); DOI (for data),automated,20
 PROMISPME_Forrest_2021_Strength_Children,-DOI (for paper); DOI (for data),automated,2026-11-25
 PROMISPME_Forrest_2021_MP_Proxy,-DOI (for paper); DOI (for data),automated,2026-11-25
 PROMISPME_Forrest_2021_Strength_Proxy,-DOI (for paper); DOI (for data),automated,2026-11-25
-PROMISPFUE_2_0E_Gershon_2019_PROMIS,-DOI (for paper); DOI (for data),automated,2026-11-25
+PROMISPFUE_2_0E_Gershon_2019_PROMIS,-DOI (for paper); DOI (for data); Source via,automated,2026-12-18
 EMSC_Kuan-chin_2023,-DOI (for paper); DOI (for data),automated,2026-11-25
 Fh_Okcsr_Roos_2022_study1_Feeling_Heard,-DOI (for paper); DOI (for data),automated,2026-11-25
 Fh_Okcsr_Roos_2022_study2_Feeling_Heard,-DOI (for paper); DOI (for data),automated,2026-11-25
@@ -1049,6 +1049,11 @@ imos_2014,Reference; Notes,automated,2026-11-25
 imos_2015,Reference; Notes,automated,2026-11-25
 imos_2016,Reference; Notes,automated,2026-11-25
 imos_2017,Reference; Notes,automated,2026-11-25
+evpromisi_stone_2021_cdiag,DOI (for data); Source via,automated,2026-12-18
+evpromisi_stone_2021_ddeddep,DOI (for data); Source via,automated,2026-12-18
+evpromisi_stone_2021_global,DOI (for data); Source via,automated,2026-12-18
+evpromisi_stone_2021_ddedanx,DOI (for data); Source via,automated,2026-12-18
+evpromisi_stone_2021_ddpainin,DOI (for data); Source via,automated,2026-12-18
 neurips_2020_task34,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 mironshatz_2015_swls,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Contributor; Date,automated,2026-11-25
 mironshatz_2015_mood_yesterday,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Contributor; Date,automated,2026-11-25
@@ -1271,30 +1276,30 @@ vinasvelazquez_2022_vsabhc,Description; URL (for data); Reference; DOI (for pape
 silvia_2021_bicb,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 robie_2022_hexaco60,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 robie_2022_cab,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_anxiety_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_anxiety_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_cognition_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_cognition_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_depression_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_depression_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_lower_extremity_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_lower_extremity_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_ped_emotional_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_ped_emotional_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_ped_lower_extremity_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_ped_lower_extremity_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_ped_social_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_ped_social_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_ped_upper_extremity_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_ped_upper_extremity_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_positive_affect_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_positive_affect_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_social_roles_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_social_roles_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_social_satisfaction_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_social_satisfaction_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_upper_extremity_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-neuroqol1b_upper_extremity_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
+neuroqol1b_anxiety_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_anxiety_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_cognition_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_cognition_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_depression_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_depression_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_lower_extremity_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_lower_extremity_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_ped_emotional_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_ped_emotional_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_ped_lower_extremity_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_ped_lower_extremity_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_ped_social_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_ped_social_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_ped_upper_extremity_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_ped_upper_extremity_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_positive_affect_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_positive_affect_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_social_roles_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_social_roles_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_social_satisfaction_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_social_satisfaction_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_upper_extremity_eng,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqol1b_upper_extremity_spa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
 ha_2026_aspire_affect,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 zorowitz_2023_marsib,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 bailon_2020_covidaffect,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Date; Source via,automated,2026-11-25
@@ -2088,14 +2093,14 @@ khan_2023_perceived_purpose,Description; URL (for data); Reference; DOI (for dat
 garcia_ull_2026_measure_agreement,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 garcia_ull_2026_perceived_surveil,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 garcia_ull_2026_compliance,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-fischer_2018_promis29_physfunc,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-fischer_2018_promis29_anxiety,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-fischer_2018_promis29_depression,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-fischer_2018_promis29_fatigue,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-fischer_2018_promis29_sleep,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-fischer_2018_promis29_social,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-fischer_2018_promis29_pain,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-fischer_2018_eq5d5l,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
+fischer_2018_promis29_physfunc,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fischer_2018_promis29_anxiety,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fischer_2018_promis29_depression,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fischer_2018_promis29_fatigue,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fischer_2018_promis29_sleep,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fischer_2018_promis29_social,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fischer_2018_promis29_pain,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fischer_2018_eq5d5l,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
 wolbers_2017_listening,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 wolbers_2017_speaking,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 wolbers_2017_conversation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
@@ -8108,3 +8113,333 @@ yulianto_2026_aichat_performance_exp,Description; URL (for data); Reference; DOI
 yulianto_2026_aichat_price_value,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
 yulianto_2026_aichat_social_influence,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
 zendle_2018_pgsi,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-16
+huisa_2026_rosenberg,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-18
+huisa_2026_physical_activity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-18
+tabassum_2026_mspss,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-18
+tabassum_2026_phq9,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-18
+tabassum_2026_gad7,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-18
+nhanes_phq9,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+neuroqolw2_anxiety,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_assistive_devices,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_barthel,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_cognition,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_depression,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_dyscontrol,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_eq5d,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_fams,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_fatigue,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_iadl,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_laep,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_lower_extremity,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_pdq39,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_cognition,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_cognition_proxy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_eq5d,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_eq5d_proxy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_fatigue,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_fatigue_proxy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_pain,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_pain_proxy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_promis_global,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_promis_global_proxy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_social,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_social_proxy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_stigma,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_stigma_proxy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_upper_extremity,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_ped_upper_extremity_proxy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_phq9,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_positive_affect,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_promis_global,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_qolie31,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_sleep,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_social_roles,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_social_satisfaction,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_stigma,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+neuroqolw2_upper_extremity,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+pf_floorceiling_promis_pf,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+pf_floorceiling_sf36_pf10,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_fatchg_fatigue,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_fatchg_sleep_8b,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_bdi2,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_hads,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_neuroqol_fatigue,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_panas_na,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_abilsr_sf4,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_anxiety,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_depression,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_fatigue,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_global,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_painint_sf4,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_pf_sf4,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_satsr2_sf4,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_satsr_sf4,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_promis_sleep_sf4,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w1_sf36_vitality,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_fact_swb,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_factcog_pca,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_factcog_pci,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_neuroqol_abilsr,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_neuroqol_cog_ef,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_neuroqol_cog_gc,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_neuroqol_posaffect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_neuroqol_satsr,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_neuroqol_sleep,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_nihtb_lifesat,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_nihtb_meaning,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_nihtb_posaffect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_peds_pcf_sf,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_promis_abilsr,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_promis_cog_abil,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_promis_cog_gc,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_promis_global,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_promis_satdsa,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_promis_satsr_v1,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_promis_satsra_v2,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_promis_sleep_dist,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_promis_sleep_imp,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w2_vr12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w3_facit_ped_fatigue,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w3_neuroqol_ped_cog_gc,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w3_neuroqol_ped_peers,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w3_peds_global,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w3_peds_pcf,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w3_promis_ped_fatigue,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+prosetta_w3_promis_ped_peer,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sud_severity,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sud_appeal,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sud_rx_abuse,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sud_pmq,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sud_alcohol_sf,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_physical_function,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_fatigue,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_anxiety,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_depression,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_anger,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_pain_impact,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_pain_behavior,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_social_dsa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_social_roles,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_global,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_facit_dyspnea,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_facit_limitations,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_sgrq,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_psqi,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_copd_exact,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fries_2011_promis_w2_ra_pf,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fries_2011_promis_w2_ra_fatigue,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fries_2011_promis_w2_ra_painint,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fries_2011_promis_w2_ra_haq,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+fries_2011_promis_w2_ra_pf10,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_anger,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_anger_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_anxiety,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_anxiety_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_asthma,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_asthma_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_depression,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_depression_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_fatigue,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_fatigue_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_mobility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_mobility_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_pain_interference,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_pain_interference_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_peer_relationships,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_peer_relationships_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_upper_extremity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1peds_upper_extremity_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_moa_physfunc,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_moa_fatigue,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_moa_depression,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+pilkonis_2016_promis_depression,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+pilkonis_2016_promis_anxiety,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+pilkonis_2016_promis_anger,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+pilkonis_2016_cesd,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+pilkonis_2016_phq9,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+bellaert_2022_bite,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+bellaert_2022_bdi13,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+bellaert_2022_swls,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+bellaert_2022_cas,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+bellaert_2022_neo_hostility,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+bellaert_2022_ssq6_number,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+bellaert_2022_ssq6_satisfaction,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+bellaert_2022_aq12,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+benz_2021_pbi_mother,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+benz_2021_pbi_father,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+benz_2021_ctq_sf,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+liu_2023_hsc,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+liu_2023_hsc_caregiver,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+liu_2023_eatq,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+liu_2023_bisbas,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+liu_2023_big_five,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_cs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_scs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_fcs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_ceas,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_srs18,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_panas,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_swls,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_ihs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_pwb,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_scs_sf,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_iri,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_altruism,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_forgiveness,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_maas,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_goals,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+miyagawa_2024_bidr,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+nihtbnorm_anger_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_anger_affect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_anger_hostility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_anger_phys_aggression,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_anger_proxy_3_7,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_anger_proxy_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_apathy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_applied_cog_abilities,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_applied_cog_concerns,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_dccs,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_emotion_control_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_emotion_control_proxy_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_emotional_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_emotional_support_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_empathic_behavior_proxy_3_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_fear_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_fear_affect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_fear_overanxious_proxy_3_7,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_fear_proxy_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_fear_separation_proxy_3_7,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_fear_somatic,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_flanker,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_friendship,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_friendship_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_hearing_handicap,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_iadl,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_instrumental_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_life_satisfaction,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_life_satisfaction_13_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_life_satisfaction_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_life_satisfaction_proxy_3_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_loneliness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_loneliness_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_maternal_relation_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_meaning,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_neg_parent_rel_proxy_3_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_odor_id,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_paternal_relation_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_pattern_comparison,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_ped_cognition,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_ped_cognition_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_ped_fatigue,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_ped_fatigue_proxy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_ped_mobility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_ped_upper_extremity,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_peer_rejection_proxy_3_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_perceived_hostility,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_perceived_hostility_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_perceived_rejection,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_perceived_rejection_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_perceived_stress,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_perceived_stress_13_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_perceived_stress_proxy_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_pos_parent_rel_proxy_3_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_pos_peer_interact_proxy_3_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_positive_affect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_positive_affect_13_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_positive_affect_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_positive_affect_proxy_3_7,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_positive_affect_proxy_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_promis29_anxiety,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_promis29_depression,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_promis29_fatigue,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_promis29_pain_interf,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_promis29_physfunc,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_promis29_sleep,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_promis29_social,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_reading_english,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_reading_spanish,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_sadness,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_sadness_8_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_sadness_proxy_3_7,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_sadness_proxy_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_self_efficacy,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_self_efficacy_13_17,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_self_efficacy_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_self_efficacy_proxy_8_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_sibling_rejection_proxy_3_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_social_withdrawal_proxy_3_12,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_tactile_discrim,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_test_anxiety,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_upsit,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_vocab_english,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+nihtbnorm_vocab_spanish,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sleepwake_sleep_dist,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sleepwake_sleep_imp,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sleepwake_global,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sleepwake_ess,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sleepwake_psqi,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis_sleepwake_eq5d3l,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1acpa_pain_interference,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1acpa_pain_behavior,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1acpa_pain_quality,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_global,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_pf,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_anxiety,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_depression,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_fatigue,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_sleep,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_satsr,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_painint,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_painbeh,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_painintens,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_painqual,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_adult_painqual_affect,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_peds_painint,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_peds_depression,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_peds_fatigue,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_peds_painbeh,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_peds_pcs,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_peds_painnrs,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_peds_painintens,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_peds_painqual,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promisnp_peds_painqual_affect,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_abilsr,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_satsra,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_companionship,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_emotional_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_informational_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_instrumental_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_isolation,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_global,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_factg_fwb,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_sf36_rp,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+promis1ss_sf36_re,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor; Source via,automated,2026-12-18
+kloft_2024_extraversion_vas,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+kloft_2024_extraversion_drs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+kloft_2024_conscientiousness_vas,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+kloft_2024_conscientiousness_drs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+ueno_2020_speq,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+ueno_2020_srbq,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+ueno_2020_res_personal_understand,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+ueno_2020_res_personal_utilize,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+ueno_2020_res_environment_understand,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+ueno_2020_res_environment_utilize,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+ueno_2020_pwbs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+stuka_2016_medical,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+ock_2024_sd3,Description; URL (for data); Reference; DOI (for paper); Original License; Custom License (source); Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+ock_2024_cwb,Description; URL (for data); Reference; DOI (for paper); Original License; Custom License (source); Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+canada_2022_ccs_assist,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2024_ccs_assist,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2024_ccs_sds,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2023_csus_assist_cannabis,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2025_csus_assist_alcohol,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2025_csus_assist_cannabis,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2025_csus_assist_opioids,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2025_csus_assist_stimulants,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2025_csus_assist_sedatives,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2025_csus_assist_psychedelics,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2025_csus_assist_dissociatives,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+canada_2025_csus_assist_inhalants,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Custom License (derived); Notes; Contributor,automated,2026-12-18
+himmelstein_2025_quantile_forecasts,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+himmelstein_2025_bin_probability,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
+himmelstein_2025_binary_probability,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-18
