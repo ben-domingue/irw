@@ -14,6 +14,7 @@ Core tables and their scripts (data/national_exams_3498/):
   rossiter_2025_wassce_{english,math} rossiter_2025_wassce.py
   thai_2022_rise_vn_{literature,math} thai_2022_rise_vn.py (round 1 has no option, so
                                       its items drop out as not multiple choice)
+  enamed_2025                         enamed_2025.py
 Source, licence and every coding decision are in the core script's header; the
 licence of each nominal table is the core table's.
 
@@ -72,7 +73,8 @@ OTHER = ["cabrerapommiez_2023_lecdis", "berry_2020_cce_hindi", "berry_2020_cce_m
          "stuka_2016_medical"] + AICAL + [
          "dimaro_2024_angola_portuguese", "dimaro_2024_angola_math",
          "rossiter_2025_wassce_english", "rossiter_2025_wassce_math",
-         "thai_2022_rise_vn_literature", "thai_2022_rise_vn_math"]
+         "thai_2022_rise_vn_literature", "thai_2022_rise_vn_math",
+         "enamed_2025"]
 CORE = CHILE + LITHUANIA + EQAO + OTHER
 
 ## tables whose core resp_raw is empty for a documented reason, and the category it becomes

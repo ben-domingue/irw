@@ -3935,3 +3935,5 @@ thai_2022_rise_vn_literature,core,data/national_exams_3498/thai_2022_rise_vn.py,
 thai_2022_rise_vn_math,core,data/national_exams_3498/thai_2022_rise_vn.py,2026-12-18
 thai_2022_rise_vn_literature_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
 thai_2022_rise_vn_math_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
+enamed_2025,core,data/national_exams_3498/enamed_2025.py,2026-12-18
+enamed_2025_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
