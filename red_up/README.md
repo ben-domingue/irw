@@ -194,6 +194,18 @@ Three things worth knowing:
   which tables were checked and against what. If a rebuild deliberately changes a
   scale, stage the matching item text beside it so the check reads the new anchors.
   See `permitted.py`.
+- **Core response tables get a non-blocking summary-fingerprint check**
+  (#3834). Each incoming core table's six `metadata/metadata.csv` summary
+  columns (`n_responses`, `n_participants`, `n_items`, `mean_item_rest_r`,
+  `mean_abs_item_rest_r`, `difficulty_spread`, at 4 decimals) are compared
+  against existing tables in `metadata/metadata.csv`. A match emits a
+  `twin_candidate` warning naming the matching table(s) and never blocks the
+  upload, since matching on summary statistics can flag either an exact
+  duplicate or two versions of one dataset (for example with different
+  covariates). A table's own name is excluded so re-uploads do not match
+  themselves; a missing/unreadable `metadata.csv` or a file above the 512 MB
+  cap logs a skip warning and proceeds. Also runnable offline on its own via
+  `python3 -m red_up.twins FILE`. See `twins.py`.
 
 ## Drafts, and the one-week window
 
