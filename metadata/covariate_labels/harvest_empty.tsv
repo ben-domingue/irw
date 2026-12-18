@@ -57,3 +57,4 @@ wang_2026_pmpu_diary		no	the raw source file was not on disk when the harvest ra
 xu_2026_influencer_motivation	0	yes	the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest	xu_2026_community_immersion 2232 186 3
 xue_2024_covid_study	0	yes	the raw source file was not on disk when the harvest ran	No COVID data found. Place CSV(s) in covid/Data/ or Full-dataset and coding.xlsx in covid/.
 yan_2025_supervisor_support_voice	0	yes	the .sav carries no value labels; cov_org is an organisation number	total responses 6877
+promis_copd	0	yes	the .sav carries no value labels; covariates are codes checked against the PDF dictionary	promis_copd_social_roles.csv: rows=6116 ids=184 items=14
