@@ -1467,6 +1467,7 @@ kruse_2025_expected_contribution,rating,rating,How much do you think this partic
 kuecuekbalaban_2017_selftest,rating,rating,Would you make use of a test that is conducted as described in the situation above? (translated),,1,100,certainly not,most certainly,,
 kustov_2026_populism_mobilization,choice,choice,"Which candidate would you vote for in this pair (or abstain)? (paraphrase; rep.Rmd: voted = voted for either candidate, 0 = abstained)",yes,,,,,,
 kyrkopoulou_2026_immigrants_greece,choice,choice,Choice between Individual A and Individual B (paraphrase; wording not in deposit),no,,,,,,
+lacasse_2025_mask_dce,choice,choice,In which scenario are you most likely to wear a mask?,no,,,,,,
 landgrave_2025_pac_contributions,rating_donate,rating,Donation likelihood (paraphrase),,1,7,Very Likely,Very Unlikely,,
 landgrave_2025_pac_contributions,rating_trust,rating,Candidate trustworthiness (paraphrase),,1,7,Very Trustworthy,Very Untrustworthy,,
 landgrave_2025_pac_contributions,rating_vote,rating,Vote likelihood (paraphrase),,1,7,Very Likely,Very Unlikely,,

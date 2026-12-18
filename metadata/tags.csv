@@ -962,6 +962,14 @@ bekteshi_2024_eri_overcommitment,Adult (18+),NA,"General/non-specific, Workplace
 bekteshi_2024_eri_reward,Adult (18+),NA,"General/non-specific, Workplace","Affective/mental health, Opinion/attitude",Survey/questionnaire,Likert Scale/selected response,alb,Effort-reward imbalance: reward (ERI)
 belita_2022_eidm_competence,Adult (18+),NA,Workplace,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Evidence-informed decision-making competence
 belita_2022_eidm_org_factors,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Organizational commitment to evidence-informed decision-making
+bellaert_2022_aq12,Mixed,NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,fre,Buss-Perry Aggression Questionnaire short form
+bellaert_2022_bdi13,Mixed,NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,fre,Beck Depression Inventory short form (13 items)
+bellaert_2022_bite,Mixed,NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,fre,"Brief Irritability Test (BITe), French version"
+bellaert_2022_cas,Mixed,NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,fre,Clinical Anger Scale
+bellaert_2022_neo_hostility,Mixed,NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,fre,NEO PI-R angry hostility facet
+bellaert_2022_ssq6_number,Mixed,NA,General/non-specific,NA,Survey/questionnaire,Likert Scale/selected response,fre,"Social Support Questionnaire (SSQ-6), number of supports"
+bellaert_2022_ssq6_satisfaction,Mixed,NA,General/non-specific,NA,Survey/questionnaire,Likert Scale/selected response,fre,"Social Support Questionnaire (SSQ-6), satisfaction"
+bellaert_2022_swls,Mixed,NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,fre,Satisfaction With Life Scale
 bellettini_2022_bebras_giga,Child (<18y),Adolescent (12-18y),"Educational, General/non-specific",Cognitive/educational,Test,NA,ita,"Bebras computational thinking challenge, Italy 2021 (giga category)"
 bellettini_2022_bebras_kilo,Child (<18y),Child (6-12y),"Educational, General/non-specific",Cognitive/educational,Test,NA,ita,"Bebras computational thinking challenge, Italy 2021 (kilo category)"
 bellettini_2022_bebras_mega,Child (<18y),"Child (6-12y), Adolescent (12-18y)","Educational, General/non-specific",Cognitive/educational,Test,NA,ita,"Bebras computational thinking challenge, Italy 2021 (mega category)"
@@ -986,6 +994,9 @@ benesova_2026_dsr,Adult (18+),NA,General/non-specific,Personality,Survey/questio
 benesova_2026_tdds,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,cze,Disgust sensitivity (TDDS)
 benitezsillero_2021_bullying,Child (<18y),Adolescent (12-18y),Educational,NA,Survey/questionnaire,Likert Scale/selected response,spa,NA
 bentall_2021_over_purchasing,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,eng,NA
+benz_2021_ctq_sf,Adult (18+),NA,General/non-specific,NA,Survey/questionnaire,Likert Scale/selected response,ger,Childhood Trauma Questionnaire Short Form (CTQ-SF)
+benz_2021_pbi_father,Adult (18+),NA,General/non-specific,NA,Survey/questionnaire,Likert Scale/selected response,ger,"Parental Bonding Instrument, German version (PBI-dt), father"
+benz_2021_pbi_mother,Adult (18+),NA,General/non-specific,NA,Survey/questionnaire,Likert Scale/selected response,ger,"Parental Bonding Instrument, German version (PBI-dt), mother"
 berg_2025_tamilnadu_ef,Child (<18y),"Early (<6y), Child (6-12y)",Targeted/specific,Cognitive/educational,Test,NA,tam,Executive function
 berg_2025_tamilnadu_math,Child (<18y),"Early (<6y), Child (6-12y)",Targeted/specific,Cognitive/educational,Test,NA,tam,Foundational mathematics
 berg_2025_tamilnadu_tamil,Child (<18y),"Early (<6y), Child (6-12y)",Targeted/specific,Cognitive/educational,Test,NA,tam,Foundational Tamil literacy
@@ -3116,6 +3127,11 @@ fredborg_2018_tms,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/sele
 fredrickson_2015_mhcsf,NA,NA,NA,NA,Survey/questionnaire,Likert Scale/selected response,eng,NA
 friedman_2018_risks_discrimination,Mixed,NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Discrimination
 friedman_2018_risks_government,Mixed,NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Appropriate
+fries_2011_promis_w2_ra_fatigue,NA,NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Fatigue short form 7a
+fries_2011_promis_w2_ra_haq,NA,NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Legacy HAQ Disability Index
+fries_2011_promis_w2_ra_painint,NA,NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pain Interference short form 6b
+fries_2011_promis_w2_ra_pf,NA,NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Physical Function bank items
+fries_2011_promis_w2_ra_pf10,NA,NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Legacy SF-36 physical functioning (PF-10)
 frikha_2023_pe_acrs,Adult (18+),NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,ara,NA
 frikha_2023_pe_ms,Adult (18+),NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,ara,NA
 frochte_2024_selaq_ideal,Adult (18+),NA,Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ger,SELAQ: ideal expectations
@@ -4219,6 +4235,8 @@ huertachavez_2025_anew_mexican,Not applicable (non-person),NA,Non-person unit,Ot
 hui_2024_gbfs,NA,NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 hui_2024_pss10,NA,NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 hui_2024_who5,NA,NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
+huisa_2026_physical_activity,Child (<18y),Adolescent (12-18y),Educational,Behavioral,Survey/questionnaire,Likert Scale/selected response,spa,Physical activity
+huisa_2026_rosenberg,Child (<18y),Adolescent (12-18y),Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,spa,Self-esteem (Rosenberg)
 humayun_2026_collab_crafting,Adult (18+),NA,Workplace,Behavioral,Survey/questionnaire,Likert Scale/selected response,NA,Collaborative job crafting
 humayun_2026_living_calling,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,NA,Living a calling
 humayun_2026_team_performance,Adult (18+),NA,Workplace,Behavioral,Survey/questionnaire,Likert Scale/selected response,NA,Team performance
@@ -4663,6 +4681,7 @@ johansson_2020_hads,NA,NA,Clinical,Affective/mental health,Survey/questionnaire,
 johansson_2020_hn35,NA,NA,Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,swe,EORTC QLQ-H&N35
 johnhenderson_2020_disinfection_behavior,Adult (18+),NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,hin,NA
 johnhenderson_2020_health_mindset,Adult (18+),NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,hin,NA
+johnson_ipip_2005,Adult (18+),NA,General/non-specific,Personality,Test,Likert Scale/selected response,eng,IPIP Personality Test – Johnson 2005 Study
 johnston_2024_csi,Adult (18+),NA,"Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,Central Sensitisation Inventory (CSI)
 johnston_2024_satq,Adult (18+),NA,"Clinical, Targeted/specific","Behavioral, Personality",Survey/questionnaire,Likert Scale/selected response,eng,Subthreshold Autism Traits Questionnaire (SATQ)
 johnston_2024_spsq,Adult (18+),NA,"Clinical, Targeted/specific",Personality,Survey/questionnaire,Likert Scale/selected response,eng,"Sensory Processing Sensitivity Questionnaire (SPSQ, parts a and b)"
@@ -5015,6 +5034,10 @@ kitayama_2022_hweat,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selecte
 kitayama_2022_hweat_retest,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,jpn,NA
 klatt_2016_speed_estimation,NA,NA,NA,NA,Test,Constructed Response,ger,NA
 klippel_irw,Adult (18+),NA,Targeted/specific,Other,Observational rating,Slider/continuous,eng,Perceived gender quality of singing voice
+kloft_2024_conscientiousness_drs,Adult (18+),NA,Educational,Personality,Survey/questionnaire,Slider/continuous,ger,"IPIP Conscientiousness adjectives, dual-range slider (interval responses)"
+kloft_2024_conscientiousness_vas,Adult (18+),NA,Educational,Personality,Survey/questionnaire,Slider/continuous,ger,"IPIP Conscientiousness adjectives, visual analogue scale"
+kloft_2024_extraversion_drs,Adult (18+),NA,Educational,Personality,Survey/questionnaire,Slider/continuous,ger,"IPIP Extraversion adjectives, dual-range slider (interval responses)"
+kloft_2024_extraversion_vas,Adult (18+),NA,Educational,Personality,Survey/questionnaire,Slider/continuous,ger,"IPIP Extraversion adjectives, visual analogue scale"
 knedlikova_2024_rsq_coping,Adult (18+),NA,Targeted/specific,"Affective/mental health, Behavioral",Survey/questionnaire,Likert Scale/selected response,cze,"Responses to Stress Questionnaire, COVID-19 adult self-report: coping and involuntary responses"
 knedlikova_2024_rsq_stressors,Adult (18+),NA,Targeted/specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,cze,"Responses to Stress Questionnaire, COVID-19 adult self-report: stressors"
 knight_2026_crt,NA,NA,Program-based,NA,Test,Constructed Response,NA,NA
@@ -5551,10 +5574,17 @@ lin_2019_nccs,Adult (18+),NA,Clinical,Cognitive/educational,Survey/questionnaire
 lin_2022_cis_gad7,Adult (18+),NA,"Educational, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,Generalized Anxiety Disorder-7 (GAD-7)
 lin_2022_cis_isi,Adult (18+),NA,"Educational, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,Insomnia Severity Index (ISI)
 lin_2022_cis_phq9,Adult (18+),NA,"Educational, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,Patient Health Questionnaire-9 (PHQ-9)
+lin_2023_bpqa,Adult (18+),NA,Internet-based,Personality,Survey/questionnaire,Likert Scale/selected response,chi,"Body awareness (Body Perception Questionnaire, Awareness subscale)"
 lin_2023_depression,Child (<18y),Adolescent (12-18y),"Educational, General/non-specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,Symptom Checklist-90 depression subscale
+lin_2023_edi_ia,Adult (18+),NA,Internet-based,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,"Interoceptive awareness (Eating Disorder Inventory, Interoceptive Awareness subscale)"
 lin_2023_exp_avoidance,Child (<18y),Adolescent (12-18y),"Educational, General/non-specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,"Acceptance and Action Questionnaire-II (AAQ-II), experiential avoidance"
 lin_2023_harsh_parenting,Child (<18y),Adolescent (12-18y),"Educational, General/non-specific",Behavioral,Survey/questionnaire,Likert Scale/selected response,chi,Harsh parenting (harsh discipline scale)
+lin_2023_ias,Adult (18+),NA,Internet-based,Personality,Survey/questionnaire,Likert Scale/selected response,chi,"Subjective interoceptive accuracy (Chinese Interoceptive Accuracy Scale, IAS)"
+lin_2023_iats,Adult (18+),NA,Internet-based,Personality,Survey/questionnaire,Likert Scale/selected response,chi,"Subjective interoceptive attention (Chinese Interoceptive Attention Scale, IATS)"
+lin_2023_phq15,Adult (18+),NA,Internet-based,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,Somatic symptoms (Patient Health Questionnaire-15)
+lin_2023_phq9,Adult (18+),NA,Internet-based,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,Depressive symptoms (Patient Health Questionnaire-9)
 lin_2023_smartphone_addiction,Child (<18y),Adolescent (12-18y),"Educational, General/non-specific",Behavioral,Survey/questionnaire,Likert Scale/selected response,chi,Smartphone Addiction Scale-Short Version (SAS-SV)
+lin_2023_tas,Adult (18+),NA,Internet-based,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,chi,Alexithymia: difficulty identifying and describing feelings (Toronto Alexithymia Scale-20)
 lin_2024_escooter_comfort,Adult (18+),NA,Targeted/specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,Comfort (shared e-scooters)
 lin_2024_escooter_convenience,Adult (18+),NA,Targeted/specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,Convenience of use (shared e-scooters)
 lin_2024_escooter_ease_of_use,Adult (18+),NA,Targeted/specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,Perceived ease of use (shared e-scooters)
@@ -5641,7 +5671,12 @@ liu_2023_adherence_barrier,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/
 liu_2023_adherence_factors,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 liu_2023_adherence_tools,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 liu_2023_attitude,NA,NA,NA,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
+liu_2023_big_five,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Educational,Personality,Survey/questionnaire,Likert Scale/selected response,chi,Chinese Big Five personality inventory for children
+liu_2023_bisbas,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Educational,Personality,Survey/questionnaire,Likert Scale/selected response,chi,BIS/BAS scales for children
 liu_2023_brand_trust,NA,NA,NA,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
+liu_2023_eatq,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Educational,Personality,Survey/questionnaire,Likert Scale/selected response,chi,Early Adolescent Temperament Questionnaire-Revised (EATQ-R)
+liu_2023_hsc,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Educational,Personality,Survey/questionnaire,Likert Scale/selected response,chi,"Highly Sensitive Child Scale (HSC), Chinese version"
+liu_2023_hsc_caregiver,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Educational,Personality,Survey/questionnaire,Likert Scale/selected response,chi,"Highly Sensitive Child Scale (HSC), Chinese version, caregiver report"
 liu_2023_improve_adherence,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 liu_2023_perceived_control,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 liu_2023_poor_adherence,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
@@ -6489,6 +6524,22 @@ mistry_2022_hardship,NA,NA,Program-based,NA,Survey/questionnaire,Likert Scale/se
 mitchell_2024_isd_paq,Adult (18+),NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng; chi; spa; dut; ita,ISO 12913-2 perceived affective quality
 mitchell_2024_isd_sound_sources,Adult (18+),NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng; chi; spa; dut; ita,Perceived sound-source dominance
 mitchell_2024_isd_who5,Adult (18+),NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng; chi; spa; dut; ita,WHO-5 Well-Being Index
+miyagawa_2024_altruism,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,"Altruism scale (family, friends, strangers)"
+miyagawa_2024_bidr,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Balanced Inventory of Desirable Responding
+miyagawa_2024_ceas,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Compassionate Engagement and Action Scales
+miyagawa_2024_cs,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,"Compassion Scale, Japanese version (CS-J)"
+miyagawa_2024_fcs,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,jpn,Fears of Compassion Scales
+miyagawa_2024_forgiveness,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,"Forgiveness of self, situations and others"
+miyagawa_2024_goals,Adult (18+),NA,General/non-specific,NA,Survey/questionnaire,Likert Scale/selected response,jpn,Compassionate goals and self-image goals
+miyagawa_2024_ihs,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,jpn,Interdependent Happiness Scale
+miyagawa_2024_iri,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Empathic concern and perspective taking
+miyagawa_2024_maas,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Mindful Attention Awareness Scale (MAAS)
+miyagawa_2024_panas,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,jpn,Positive and Negative Affect Schedule (PANAS)
+miyagawa_2024_pwb,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,jpn,Psychological well-being scale
+miyagawa_2024_scs,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Self-Compassion Scale
+miyagawa_2024_scs_sf,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Self-Compassion Scale Short Form
+miyagawa_2024_srs18,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,jpn,Stress Response Scale-18
+miyagawa_2024_swls,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,jpn,Satisfaction With Life Scale
 ml_harper_2015,Mixed,NA,"Internet-based, Representative","Behavioral, Opinion/attitude",Survey/questionnaire,Constructed Response,eng,MovieLens Dataset
 mmf_solis_2020,NA,NA,NA,NA,NA,NA,NA,Replication Data for: Measuring Media Freedom: An Item Response Theory Analysis of Existing Indicators
 mo_2026_sft_attitude,Adult (18+),NA,Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,Attitude toward special-forces-style tourism
@@ -6858,6 +6909,44 @@ neuroqol1b_social_satisfaction_eng,NA,NA,Internet-based,NA,Survey/questionnaire,
 neuroqol1b_social_satisfaction_spa,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,spa,NA
 neuroqol1b_upper_extremity_eng,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,eng,NA
 neuroqol1b_upper_extremity_spa,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,spa,NA
+neuroqolw2_anxiety,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Anxiety
+neuroqolw2_assistive_devices,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL mobility with assistive devices block
+neuroqolw2_barthel,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Observational rating,Likert Scale/selected response,eng,Barthel Index
+neuroqolw2_cognition,Adult (18+),NA,"Clinical, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Cognitive Function
+neuroqolw2_depression,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Depression
+neuroqolw2_dyscontrol,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Emotional and Behavioral Dyscontrol
+neuroqolw2_eq5d,Adult (18+),NA,"Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,EQ-5D descriptive system
+neuroqolw2_fams,Adult (18+),NA,"Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,Functional Assessment of Multiple Sclerosis
+neuroqolw2_fatigue,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Fatigue
+neuroqolw2_iadl,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Observational rating,Likert Scale/selected response,eng,Lawton IADL
+neuroqolw2_laep,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Liverpool Adverse Events Profile
+neuroqolw2_lower_extremity,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Lower Extremity Function (Mobility)
+neuroqolw2_pdq39,Adult (18+),NA,"Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PDQ-39
+neuroqolw2_ped_cognition,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Cognitive Function
+neuroqolw2_ped_cognition_proxy,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Cognitive Function
+neuroqolw2_ped_eq5d,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,EQ-5D descriptive system
+neuroqolw2_ped_eq5d_proxy,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,EQ-5D descriptive system
+neuroqolw2_ped_fatigue,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Fatigue
+neuroqolw2_ped_fatigue_proxy,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Fatigue
+neuroqolw2_ped_pain,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Pain
+neuroqolw2_ped_pain_proxy,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Pain
+neuroqolw2_ped_promis_global,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Global Health
+neuroqolw2_ped_promis_global_proxy,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Global Health
+neuroqolw2_ped_social,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Other,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Social Relations with peers
+neuroqolw2_ped_social_proxy,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Other,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Social Relations with peers
+neuroqolw2_ped_stigma,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Stigma
+neuroqolw2_ped_stigma_proxy,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Stigma
+neuroqolw2_ped_upper_extremity,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Upper Extremity Function
+neuroqolw2_ped_upper_extremity_proxy,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Upper Extremity Function
+neuroqolw2_phq9,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PHQ-9 incl. the difficulty question
+neuroqolw2_positive_affect,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Positive Affect and Well-Being
+neuroqolw2_promis_global,Adult (18+),NA,"Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Global Health
+neuroqolw2_qolie31,Adult (18+),NA,"Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,QOLIE-31
+neuroqolw2_sleep,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Sleep Disturbance
+neuroqolw2_social_roles,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Ability to Participate in Social Roles and Activities
+neuroqolw2_social_satisfaction,Adult (18+),NA,"Clinical, Targeted/specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Satisfaction with Social Roles and Activities
+neuroqolw2_stigma,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Stigma
+neuroqolw2_upper_extremity,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Upper Extremity Function
 nfc_kay_2025,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Need for Chaos Scale
 nflverse_kicks,NA,NA,Workplace,Behavioral,Observational rating,NA,NA,NFL field goal and extra point success
 nflverse_passes,NA,NA,Workplace,Behavioral,Observational rating,NA,NA,NFL pass completion by target zone
@@ -6978,6 +7067,90 @@ niazi_2020_mfq_stereotype,Adult (18+),NA,Educational,NA,Survey/questionnaire,Lik
 nicholson_crotty_2021_psm,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Public Service Motivation (PSM; Kim et al. 2013 international scale)
 nicoletti_correct_irw,NA,NA,NA,NA,NA,NA,NA,Identification of singer position
 nicoletti_omni_irw,NA,NA,NA,NA,NA,NA,NA,Vocal effort scale
+nihtbnorm_anger_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Anger
+nihtbnorm_anger_affect,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Anger-Affect (CAT)
+nihtbnorm_anger_hostility,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Anger-Hostility
+nihtbnorm_anger_phys_aggression,Adult (18+),NA,General/non-specific,Behavioral,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Anger-Physical Aggression
+nihtbnorm_anger_proxy_3_7,Child (<18y),"Early (<6y),Child (6-12y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Anger, parent report"
+nihtbnorm_anger_proxy_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,"NIH Toolbox Anger, parent report"
+nihtbnorm_apathy,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Apathy
+nihtbnorm_applied_cog_abilities,Adult (18+),NA,General/non-specific,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,"eng, spa",PROMIS Applied Cognition - Abilities (CAT)
+nihtbnorm_applied_cog_concerns,Adult (18+),NA,General/non-specific,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,"eng, spa",PROMIS Applied Cognition - General Concerns (CAT)
+nihtbnorm_dccs,Mixed,"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,"eng, spa",NIH Toolbox Dimensional Change Card Sort
+nihtbnorm_emotion_control_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Emotional Control
+nihtbnorm_emotion_control_proxy_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,"NIH Toolbox Emotional Control, parent report"
+nihtbnorm_emotional_support,Adult (18+),NA,General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Emotional Support
+nihtbnorm_emotional_support_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Emotional Support
+nihtbnorm_empathic_behavior_proxy_3_12,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Behavioral,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Empathic Behaviors, parent report"
+nihtbnorm_fear_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Fear
+nihtbnorm_fear_affect,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Fear-Affect (CAT)
+nihtbnorm_fear_overanxious_proxy_3_7,Child (<18y),"Early (<6y),Child (6-12y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Fear (over-anxious), parent report"
+nihtbnorm_fear_proxy_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,"NIH Toolbox Fear, parent report"
+nihtbnorm_fear_separation_proxy_3_7,Child (<18y),"Early (<6y),Child (6-12y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Fear (separation anxiety), parent report"
+nihtbnorm_fear_somatic,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Fear-Somatic Arousal
+nihtbnorm_flanker,Mixed,"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,"eng, spa",NIH Toolbox Flanker Inhibitory Control and Attention
+nihtbnorm_friendship,Adult (18+),NA,General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Friendship
+nihtbnorm_friendship_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Friendship
+nihtbnorm_hearing_handicap,Adult (18+),NA,General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,"eng, spa",Hearing Handicap Inventory
+nihtbnorm_iadl,Adult (18+),NA,General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,"eng, spa",Instrumental Activities of Daily Living (adults)
+nihtbnorm_instrumental_support,Adult (18+),NA,General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Instrumental Support
+nihtbnorm_life_satisfaction,Adult (18+),NA,General/non-specific,"Affective/mental health, Opinion/attitude",Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox General Life Satisfaction
+nihtbnorm_life_satisfaction_13_17,Child (<18y),Adolescent (12-18y),General/non-specific,"Affective/mental health, Opinion/attitude",Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox General Life Satisfaction
+nihtbnorm_life_satisfaction_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,"Affective/mental health, Opinion/attitude",Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox General Life Satisfaction
+nihtbnorm_life_satisfaction_proxy_3_12,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,"Affective/mental health, Opinion/attitude",Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox General Life Satisfaction, parent report"
+nihtbnorm_loneliness,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Loneliness
+nihtbnorm_loneliness_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Loneliness
+nihtbnorm_maternal_relation_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Maternal Relationship
+nihtbnorm_meaning,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Meaning and Purpose
+nihtbnorm_neg_parent_rel_proxy_3_12,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Negative Parental Relationship, parent report"
+nihtbnorm_odor_id,Mixed,"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Physical health/functioning,Test,Likert Scale/selected response,"eng, spa",NIH Toolbox Odor Identification
+nihtbnorm_paternal_relation_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Paternal Relationship
+nihtbnorm_pattern_comparison,Mixed,"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,"eng, spa",NIH Toolbox Pattern Comparison Processing Speed
+nihtbnorm_ped_cognition,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QoL Pediatric Cognitive Function
+nihtbnorm_ped_cognition_proxy,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,"Neuro-QoL Pediatric Cognitive Function, parent report"
+nihtbnorm_ped_fatigue,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Pediatric FACIT-F
+nihtbnorm_ped_fatigue_proxy,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,"Pediatric FACIT-F, parent report"
+nihtbnorm_ped_mobility,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pediatric Physical Function - Mobility (CAT)
+nihtbnorm_ped_upper_extremity,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pediatric Upper Extremity (CAT)
+nihtbnorm_peer_rejection_proxy_3_12,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Peer Rejection, parent report"
+nihtbnorm_perceived_hostility,Adult (18+),NA,General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Perceived Hostility
+nihtbnorm_perceived_hostility_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Perceived Hostility
+nihtbnorm_perceived_rejection,Adult (18+),NA,General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Perceived Rejection
+nihtbnorm_perceived_rejection_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Perceived Rejection
+nihtbnorm_perceived_stress,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Perceived Stress
+nihtbnorm_perceived_stress_13_17,Child (<18y),Adolescent (12-18y),General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Perceived Stress
+nihtbnorm_perceived_stress_proxy_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,"NIH Toolbox Perceived Stress, parent report"
+nihtbnorm_pos_parent_rel_proxy_3_12,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Positive Parental Relationship, parent report"
+nihtbnorm_pos_peer_interact_proxy_3_12,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Positive Peer Interactions, parent report"
+nihtbnorm_positive_affect,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Positive Affect (CAT)
+nihtbnorm_positive_affect_13_17,Child (<18y),Adolescent (12-18y),General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Positive Affect
+nihtbnorm_positive_affect_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Positive Affect
+nihtbnorm_positive_affect_proxy_3_7,Child (<18y),"Early (<6y),Child (6-12y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Positive Affect, parent report"
+nihtbnorm_positive_affect_proxy_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,"NIH Toolbox Positive Affect, parent report"
+nihtbnorm_promis29_anxiety,Mixed,Adolescent (12-18y),General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",PROMIS-29 Anxiety
+nihtbnorm_promis29_depression,Mixed,Adolescent (12-18y),General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",PROMIS-29 Depression
+nihtbnorm_promis29_fatigue,Mixed,Adolescent (12-18y),General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,"eng, spa",PROMIS-29 Fatigue
+nihtbnorm_promis29_pain_interf,Mixed,Adolescent (12-18y),General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,"eng, spa",PROMIS-29 Pain Interference
+nihtbnorm_promis29_physfunc,Mixed,Adolescent (12-18y),General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,"eng, spa",PROMIS-29 Physical Function
+nihtbnorm_promis29_sleep,Mixed,Adolescent (12-18y),General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,"eng, spa",PROMIS-29 Sleep Disturbance
+nihtbnorm_promis29_social,Mixed,Adolescent (12-18y),General/non-specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,"eng, spa",PROMIS-29 Ability to Participate in Social Roles
+nihtbnorm_reading_english,Mixed,"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Cognitive/educational,Test,Constructed Response,eng,"NIH Toolbox Oral Reading Recognition, English"
+nihtbnorm_reading_spanish,Mixed,"Early (<6y),Child (6-12y)",General/non-specific,Cognitive/educational,Test,Constructed Response,spa,"NIH Toolbox Oral Reading Recognition, Spanish"
+nihtbnorm_sadness,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Sadness (CAT)
+nihtbnorm_sadness_8_17,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Sadness
+nihtbnorm_sadness_proxy_3_7,Child (<18y),"Early (<6y),Child (6-12y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Sadness, parent report"
+nihtbnorm_sadness_proxy_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,"NIH Toolbox Sadness, parent report"
+nihtbnorm_self_efficacy,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, spa",NIH Toolbox Self-Efficacy
+nihtbnorm_self_efficacy_13_17,Child (<18y),Adolescent (12-18y),General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Self-Efficacy
+nihtbnorm_self_efficacy_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Self-Efficacy
+nihtbnorm_self_efficacy_proxy_8_12,Child (<18y),"Child (6-12y),Adolescent (12-18y)",General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,"NIH Toolbox Self-Efficacy, parent report"
+nihtbnorm_sibling_rejection_proxy_3_12,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Other,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Sibling Rejection, parent report"
+nihtbnorm_social_withdrawal_proxy_3_12,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Behavioral,Survey/questionnaire,Likert Scale/selected response,"eng, spa","NIH Toolbox Social Withdrawal, parent report"
+nihtbnorm_tactile_discrim,Mixed,"Child (6-12y),Adolescent (12-18y)",General/non-specific,Physical health/functioning,Test,Likert Scale/selected response,"eng, spa",NIH Toolbox tactile discrimination
+nihtbnorm_test_anxiety,Mixed,Adolescent (12-18y),General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Test Anxiety Scale
+nihtbnorm_upsit,Mixed,"Child (6-12y),Adolescent (12-18y)",General/non-specific,Physical health/functioning,Test,Likert Scale/selected response,eng,University of Pennsylvania Smell Identification Test
+nihtbnorm_vocab_english,Mixed,"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,eng,"NIH Toolbox Picture Vocabulary, English"
+nihtbnorm_vocab_spanish,Mixed,"Early (<6y),Child (6-12y),Adolescent (12-18y)",General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,spa,"NIH Toolbox Picture Vocabulary, Spanish"
 nimmawitt_2020_mbi,Adult (18+),NA,Workplace,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,tha,"Burnout (Thai MBI: emotional exhaustion, depersonalisation, personal accomplishment)"
 nimmawitt_2020_pci_avoidance,Adult (18+),NA,Workplace,Personality,Survey/questionnaire,Likert Scale/selected response,tha,Proactive coping: avoidance
 nimmawitt_2020_pci_emotional_support,Adult (18+),NA,Workplace,Personality,Survey/questionnaire,Likert Scale/selected response,tha,Proactive coping: emotional support seeking
@@ -7454,6 +7627,8 @@ pezzuti_2025_coolpeople_secure,Adult (18+),NA,"General/non-specific, Internet-ba
 pezzuti_2025_coolpeople_single-items,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,"eng, spa, ger, chi, kor, tur",Single-item Attributes
 pezzuti_2025_coolpeople_traditional,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,"eng, spa, ger, chi, kor, tur",Tradition
 pezzuti_2025_coolpeople_warm,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,"eng, spa, ger, chi, kor, tur",Warmth
+pf_floorceiling_promis_pf,Adult (18+),NA,Targeted/specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Physical Function items
+pf_floorceiling_sf36_pf10,Adult (18+),NA,Targeted/specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,SF-36 physical functioning (PF-10)
 pham_2026_ai_usefulness,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,NA,Perceived usefulness of AI at work
 pham_2026_bsgt,NA,NA,NA,NA,Survey/questionnaire,Likert Scale/selected response,vie,NA
 pham_2026_bsth,NA,NA,NA,NA,Survey/questionnaire,Likert Scale/selected response,vie,NA
@@ -7537,6 +7712,11 @@ pilch_2021_personality_ipip20,Adult (18+),NA,Internet-based,NA,Survey/questionna
 pilch_2021_preventive_behavior,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,pol,NA
 pilch_2021_preventive_vas,NA,NA,Internet-based,NA,Survey/questionnaire,Slider/continuous,pol,NA
 pilch_2021_protection_motivation,Adult (18+),NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,pol,NA
+pilkonis_2016_cesd,NA,NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,CES-D
+pilkonis_2016_phq9,NA,NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PHQ-9
+pilkonis_2016_promis_anger,NA,NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Anger item bank (CAT)
+pilkonis_2016_promis_anxiety,NA,NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Anxiety item bank (CAT)
+pilkonis_2016_promis_depression,NA,NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Depression item bank (CAT)
 pillai_2026_auditory,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,eng,Perceptual decision: auditory discrimination
 pimchangthong_2026_ai_technostress,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,AI-induced technostress
 pimchangthong_2026_attitude,Adult (18+),NA,Targeted/specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,Attitude toward smart hotel technology
@@ -7652,6 +7832,10 @@ powell_2018_memory,Adult (18+),NA,"Educational, Workplace",NA,Test,Likert Scale/
 powell_2018_qcae,Adult (18+),NA,"Educational, Workplace",NA,Survey/questionnaire,Likert Scale/selected response,eng,NA
 powell_2018_trust,Adult (18+),NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,eng,NA
 poza2026_hlseu,Adult (18+),NA,Program-based,NA,Survey/questionnaire,Likert Scale/selected response,spa,NA
+ppcdrssa_franciscoj_2023_cdrisc,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,spa,Connor-Davidson Resilience Scale (CD-RISC)
+ppcdrssa_franciscoj_2023_kids,Child (<18y),"Child (6-12y), Adolescent (12-18y)",General/non-specific,"Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,spa,KIDSCREEN–10
+ppcdrssa_franciscoj_2023_rcads30,Child (<18y),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,spa,Revised Child Anxiety and Depression Scale–30 (RCADS-30)
+ppcdrssa_franciscoj_2023_sdq,Child (<18y),"Child (6-12y), Adolescent (12-18y), Early (<6y)",General/non-specific,"Affective/mental health, Behavioral, Developmental",Survey/questionnaire,Likert Scale/selected response,spa,Strengths and Difficulties Questionnaire (SDQ)
 pppasbpnssedaisw_pedro_2022_ebsv,Child (<18y),Adolescent (12-18y),Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,por,The Brief Multidimensional Student’s Life Satisfaction Scale (BMSLSS)
 pppasbpnssedaisw_pedro_2022_npbe,Child (<18y),Adolescent (12-18y),Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"por, eng",The Adolescent Student Basic Psychological Need Satisfaction Scale
 pppasbpnssedaisw_pedro_2022_panas,Child (<18y),Adolescent (12-18y),Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,por,The Positive and Negative Affect Schedule(PANAS)
@@ -7766,6 +7950,38 @@ project_kids_wj_spell_wave,Child (<18y),Child (6-12y),"Educational, Program-base
 project_kids_wj_wa_grade,Child (<18y),Child (6-12y),Educational,"Behavioral, Cognitive/educational",Test,Likert Scale/selected response,eng,Woodcock-Johnson Word attack subtest
 project_kids_wj_wa_wave,Child (<18y),Child (6-12y),"Educational, Program-based","Behavioral, Cognitive/educational, Developmental",Test,Mixed,eng,Cognitive and Language Development Constructs in Children
 project_kids_wj_wf,Child (<18y),"Early (<6y), Child (6-12y)","Educational, Program-based","Behavioral, Cognitive/educational, Developmental",Test,Mixed,eng,Cognitive and Language Development Constructs in Children
+promis1acpa_pain_behavior,Adult (18+),NA,"Clinical, Targeted/specific","Behavioral, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pain Behavior candidate bank
+promis1acpa_pain_interference,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pain Interference candidate bank
+promis1acpa_pain_quality,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pain Quality candidate items
+promis1peds_anger,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Anger
+promis1peds_anger_proxy,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Anger proxy
+promis1peds_anxiety,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Anxiety
+promis1peds_anxiety_proxy,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Anxiety proxy
+promis1peds_asthma,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Asthma Impact
+promis1peds_asthma_proxy,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Asthma Impact proxy
+promis1peds_depression,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Depressive Symptoms
+promis1peds_depression_proxy,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Depressive Symptoms proxy
+promis1peds_fatigue,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Fatigue
+promis1peds_fatigue_proxy,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Fatigue proxy
+promis1peds_mobility,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Physical Function - Mobility
+promis1peds_mobility_proxy,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Physical Function - Mobility proxy
+promis1peds_pain_interference,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Pain Interference
+promis1peds_pain_interference_proxy,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Pain Interference proxy
+promis1peds_peer_relationships,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Clinical,Other,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Peer Relationships
+promis1peds_peer_relationships_proxy,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",Clinical,Other,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Peer Relationships proxy
+promis1peds_upper_extremity,Child (<18y),"Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Physical Function - Upper Extremity
+promis1peds_upper_extremity_proxy,Child (<18y),"Early (<6y),Child (6-12y),Adolescent (12-18y)",Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Physical Function - Upper Extremity proxy
+promis1ss_abilsr,Adult (18+),NA,"Clinical, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Ability to Participate in Social Roles and Activities item pool
+promis1ss_companionship,Adult (18+),NA,"Clinical, Internet-based",Other,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Companionship item pool
+promis1ss_emotional_support,Adult (18+),NA,"Clinical, Internet-based",Other,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Emotional Support item pool
+promis1ss_factg_fwb,Adult (18+),NA,"Clinical, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,FACT-G functional well-being subscale
+promis1ss_global,Adult (18+),NA,"Clinical, Internet-based","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Global Health
+promis1ss_informational_support,Adult (18+),NA,"Clinical, Internet-based",Other,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Informational Support item pool
+promis1ss_instrumental_support,Adult (18+),NA,"Clinical, Internet-based",Other,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Instrumental Support item pool
+promis1ss_isolation,Adult (18+),NA,"Clinical, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Social Isolation item pool
+promis1ss_satsra,Adult (18+),NA,"Clinical, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Satisfaction with Social Roles and Activities item pool
+promis1ss_sf36_re,Adult (18+),NA,"Clinical, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,SF-36 v2 role-emotional
+promis1ss_sf36_rp,Adult (18+),NA,"Clinical, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,SF-36 v2 role-physical
 promis1wave1_anger,Adult (18+),NA,Clinical,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS 1 Wave 1
 promis1wave1_anxiety,Adult (18+),NA,"Clinical, Educational, General/non-specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,anxiety
 promis1wave1_cesd,Adult (18+),NA,"Clinical, Educational, General/non-specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,CESD Scale
@@ -7776,6 +7992,58 @@ promis1wave1_pain,Adult (18+),NA,"Clinical, Educational, General/non-specific",P
 promis1wave1_physicalfunction,Adult (18+),NA,"Clinical, Educational, General/non-specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Physical function
 promis1wave1_social,Adult (18+),NA,"Clinical, Educational, General/non-specific",Other,Survey/questionnaire,Likert Scale/selected response,eng,social roles & social activities
 promis_brummerhoffman_2021,Adult (18+),NA,Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, por","Depression and anxiety question framing: The impact of asking about symptom's frequency, context, duration, ability and botherement - PROMIS anxiety and depression scales"
+promis_copd_anger,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Anger v1.0 bank
+promis_copd_anxiety,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Anxiety v1.0 bank
+promis_copd_depression,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Depression v1.0 bank
+promis_copd_exact,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,EXACT-PRO daily diary
+promis_copd_facit_dyspnea,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,FACIT-Dyspnea severity items
+promis_copd_facit_limitations,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,FACIT-Dyspnea functional limitation items
+promis_copd_fatigue,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Fatigue v1.0 bank
+promis_copd_global,Adult (18+),NA,"Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Global Health items
+promis_copd_pain_behavior,Adult (18+),NA,"Clinical, Targeted/specific","Behavioral, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pain Behavior v1.0 bank
+promis_copd_pain_impact,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pain Impact (Interference) v1.0 bank
+promis_copd_physical_function,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Physical Function v1.0 bank
+promis_copd_psqi,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Pittsburgh Sleep Quality Index frequency and rating items
+promis_copd_sgrq,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,St George's Respiratory Questionnaire
+promis_copd_social_dsa,Adult (18+),NA,"Clinical, Targeted/specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Satisfaction with Discretionary Social Activities v1.0 bank
+promis_copd_social_roles,Adult (18+),NA,"Clinical, Targeted/specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Satisfaction with Social Roles v1.0 bank
+promis_fatchg_fatigue,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Fatigue item bank v1.0
+promis_fatchg_sleep_8b,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Sleep Disturbance short form 8b
+promis_moa_depression,Adult (18+),NA,"Clinical, Internet-based, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Depression bank
+promis_moa_fatigue,Adult (18+),NA,"Clinical, Internet-based, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Fatigue bank
+promis_moa_physfunc,Adult (18+),NA,"Clinical, Internet-based, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Physical Function bank
+promis_sleepwake_eq5d3l,Adult (18+),NA,"Clinical, Internet-based","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,EQ-5D-3L descriptive system
+promis_sleepwake_ess,Adult (18+),NA,"Clinical, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Epworth Sleepiness Scale
+promis_sleepwake_global,Adult (18+),NA,"Clinical, Internet-based","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Global Health items Global01-Global10
+promis_sleepwake_psqi,Adult (18+),NA,"Clinical, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Pittsburgh Sleep Quality Index rated items PSQI5-PSQI17
+promis_sleepwake_sleep_dist,Adult (18+),NA,"Clinical, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Sleep Disturbance item bank v1.0
+promis_sleepwake_sleep_imp,Adult (18+),NA,"Clinical, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Sleep-Related Impairment item bank v1.0
+promis_sud_alcohol_sf,Adult (18+),NA,"Clinical, Internet-based, Targeted/specific",Behavioral,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Alcohol Use short form
+promis_sud_appeal,Adult (18+),NA,"Clinical, Internet-based, Targeted/specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Positive Appeal of Substance Use item bank
+promis_sud_pmq,Adult (18+),NA,"Clinical, Internet-based, Targeted/specific",Behavioral,Survey/questionnaire,Likert Scale/selected response,eng,Pain Medication Questionnaire (PMQ)
+promis_sud_rx_abuse,Adult (18+),NA,"Clinical, Internet-based, Targeted/specific",Behavioral,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Prescription Pain Medication Misuse item bank
+promis_sud_severity,Adult (18+),NA,"Clinical, Internet-based, Targeted/specific",Behavioral,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Severity of Substance Use item bank
+promisnp_adult_anxiety,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS-29 anxiety
+promisnp_adult_depression,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS-29 depression
+promisnp_adult_fatigue,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS-29 fatigue
+promisnp_adult_global,Adult (18+),NA,"Clinical, Targeted/specific","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Global Health v1.1
+promisnp_adult_painbeh,Adult (18+),NA,"Clinical, Targeted/specific","Behavioral, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pain behavior bank (CAT and short form 7a)
+promisnp_adult_painint,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pain interference bank
+promisnp_adult_painintens,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pain intensity short form 3a
+promisnp_adult_painqual,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS v2 candidate pain quality (sensory) pool
+promisnp_adult_painqual_affect,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS affective pain quality items
+promisnp_adult_pf,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS-29 physical function
+promisnp_adult_satsr,Adult (18+),NA,"Clinical, Targeted/specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS-29 satisfaction with social roles
+promisnp_adult_sleep,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS-29 sleep disturbance
+promisnp_peds_depression,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric depression short form 8a
+promisnp_peds_fatigue,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric fatigue short form 10a
+promisnp_peds_painbeh,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific","Behavioral, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric pain behavior items
+promisnp_peds_painint,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric pain interference short form items
+promisnp_peds_painintens,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric verbal pain intensity ratings
+promisnp_peds_painnrs,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,0-10 numeric pain intensity ratings
+promisnp_peds_painqual,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric pain quality (sensory) items
+promisnp_peds_painqual_affect,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric affective pain quality items
+promisnp_peds_pcs,Mixed,"Child (6-12y),Adolescent (12-18y)","Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Pain Catastrophizing Scale for Children (PCS-C)
 promispfue_2_0e_gershon_2019_promis,Adult (18+),NA,"Clinical, Targeted/specific",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Physical Function Upper Extremity v2.0 Extension
 promispme_forrest_2021_family_children,Child (<18y),"Child (6-12y), Adolescent (12-18y)","Clinical, Educational, Internet-based","Opinion/attitude, Other",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pediatric Family Relationship Measures(Family Belonging + Family Involvement)
 promispme_forrest_2021_ghglobal_children,Child (<18y),"Child (6-12y), Adolescent (12-18y)","Clinical, Educational, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pediatric Global Health (PGH-7)
@@ -7792,6 +8060,51 @@ promispme_forrest_2021_psych_children,Child (<18y),"Child (6-12y), Adolescent (1
 promispme_forrest_2021_psych_proxy,Adult (18+),NA,"Clinical, Educational, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,"PROMIS Pediatric Psychological Stress Experiences, proxy respondent"
 promispme_forrest_2021_strength_children,Child (<18y),"Child (6-12y), Adolescent (12-18y)","Clinical, Educational, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pediatric Strength Impact
 promispme_forrest_2021_strength_proxy,Adult (18+),NA,"Clinical, Educational, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,"PROMIS Pediatric Strength Impact, proxy respondent"
+prosetta_w1_bdi2,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,BDI-II
+prosetta_w1_hads,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,HADS
+prosetta_w1_neuroqol_fatigue,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Fatigue
+prosetta_w1_panas_na,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PANAS negative affect items
+prosetta_w1_promis_abilsr_sf4,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Ability to Participate in Social Roles 4-item short form
+prosetta_w1_promis_anxiety,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Anxiety items
+prosetta_w1_promis_depression,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Depression items
+prosetta_w1_promis_fatigue,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Fatigue items
+prosetta_w1_promis_global,Adult (18+),NA,"General/non-specific, Internet-based","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Global Health
+prosetta_w1_promis_painint_sf4,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Pain Interference 4-item short form
+prosetta_w1_promis_pf_sf4,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Physical Function 4-item short form
+prosetta_w1_promis_satsr2_sf4,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Satisfaction with Social Roles v2 4-item short form
+prosetta_w1_promis_satsr_sf4,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Satisfaction with Social Role 4-item short form
+prosetta_w1_promis_sleep_sf4,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Sleep Disturbance 4-item short form
+prosetta_w1_sf36_vitality,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,SF-36 vitality scale
+prosetta_w2_fact_swb,Adult (18+),NA,"General/non-specific, Internet-based",Other,Survey/questionnaire,Likert Scale/selected response,eng,FACT Social Well-Being subscale
+prosetta_w2_factcog_pca,Adult (18+),NA,"General/non-specific, Internet-based",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,FACT-Cog Perceived Cognitive Abilities
+prosetta_w2_factcog_pci,Adult (18+),NA,"General/non-specific, Internet-based",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,FACT-Cog Perceived Cognitive Impairments
+prosetta_w2_neuroqol_abilsr,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Ability to Participate in Social Roles and Activities
+prosetta_w2_neuroqol_cog_ef,Adult (18+),NA,"General/non-specific, Internet-based",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Applied Cognition - Executive Function
+prosetta_w2_neuroqol_cog_gc,Adult (18+),NA,"General/non-specific, Internet-based",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Applied Cognition - General Concerns
+prosetta_w2_neuroqol_posaffect,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Positive Affect and Well-Being
+prosetta_w2_neuroqol_satsr,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Satisfaction with Social Roles and Activities
+prosetta_w2_neuroqol_sleep,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL Sleep Disturbance
+prosetta_w2_nihtb_lifesat,Adult (18+),NA,"General/non-specific, Internet-based","Affective/mental health, Opinion/attitude",Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Life Satisfaction
+prosetta_w2_nihtb_meaning,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Meaning and Purpose
+prosetta_w2_nihtb_posaffect,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,NIH Toolbox Positive Affect
+prosetta_w2_peds_pcf_sf,Adult (18+),NA,"General/non-specific, Internet-based",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,pediatric Perceived Cognitive Function short form
+prosetta_w2_promis_abilsr,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Ability to Participate in Social Roles and Activities v2.0
+prosetta_w2_promis_cog_abil,Adult (18+),NA,"General/non-specific, Internet-based",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Applied Cognition - Abilities
+prosetta_w2_promis_cog_gc,Adult (18+),NA,"General/non-specific, Internet-based",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Applied Cognition - General Concerns
+prosetta_w2_promis_global,Adult (18+),NA,"General/non-specific, Internet-based","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Global Health
+prosetta_w2_promis_satdsa,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Satisfaction with Participation in Discretionary Social Activities v1.0
+prosetta_w2_promis_satsr_v1,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Satisfaction with Participation in Social Roles v1.0
+prosetta_w2_promis_satsra_v2,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Satisfaction with Social Roles and Activities v2.0
+prosetta_w2_promis_sleep_dist,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Sleep Disturbance
+prosetta_w2_promis_sleep_imp,Adult (18+),NA,"General/non-specific, Internet-based",Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS Sleep-Related Impairment
+prosetta_w2_vr12,Adult (18+),NA,"General/non-specific, Internet-based","Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,VR-12
+prosetta_w3_facit_ped_fatigue,Child (<18y),"Child (6-12y),Adolescent (12-18y)",NA,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,pediatric FACIT Fatigue
+prosetta_w3_neuroqol_ped_cog_gc,Child (<18y),"Child (6-12y),Adolescent (12-18y)",NA,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Applied Cognition - General Concerns
+prosetta_w3_neuroqol_ped_peers,Child (<18y),"Child (6-12y),Adolescent (12-18y)",NA,Other,Survey/questionnaire,Likert Scale/selected response,eng,Neuro-QOL pediatric Social Interaction with Peers
+prosetta_w3_peds_global,Child (<18y),"Child (6-12y),Adolescent (12-18y)",NA,"Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Global Health
+prosetta_w3_peds_pcf,Child (<18y),"Child (6-12y),Adolescent (12-18y)",NA,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,pediatric Perceived Cognitive Function items
+prosetta_w3_promis_ped_fatigue,Child (<18y),"Child (6-12y),Adolescent (12-18y)",NA,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Fatigue
+prosetta_w3_promis_ped_peer,Child (<18y),"Child (6-12y),Adolescent (12-18y)",NA,Other,Survey/questionnaire,Likert Scale/selected response,eng,PROMIS pediatric Peer Relationships
 protestant_workethic,Adult (18+),NA,Targeted/specific,Behavioral,Test,Likert Scale/selected response,eng,Protestant Work Ethic Scale
 przybylski_2016_igd,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,"eng, ger",NA
 psa001_jones_2021_face_traits,Not applicable (non-person),NA,Non-person unit,Other,Observational rating,Likert Scale/selected response,NA,Face trait ratings (Chicago Face Database stimuli)
@@ -9528,6 +9841,9 @@ szigeti_2022_mbi_es,Adult (18+),NA,"Educational, Workplace",Affective/mental hea
 szymanska_2017_child_representation,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,pol,NA
 szymanska_2017_parent_stress_coping,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,pol,NA
 szymanska_2017_parenting_difficulty,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,pol,NA
+tabassum_2026_gad7,Adult (18+),NA,Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"ben, eng",Anxiety symptoms (GAD-7)
+tabassum_2026_mspss,Adult (18+),NA,Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"ben, eng",Perceived social support (MSPSS)
+tabassum_2026_phq9,Adult (18+),NA,Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"ben, eng",Depressive symptoms (PHQ-9)
 tabordabarata_2024_asthma_knowledge,Adult (18+),NA,Clinical,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,por,Asthma self-knowledge
 tabordabarata_2024_bsi,Adult (18+),NA,Clinical,"Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,por,Psychological symptoms (Brief Symptom Inventory)
 tabordabarata_2024_hls_eu_q47,Adult (18+),NA,Clinical,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,por,Health literacy (HLS-EU-Q47)
@@ -10010,6 +10326,13 @@ twod_rotation_mather2023,Mixed,Adolescent (12-18y),Internet-based,Cognitive/educ
 ucarer_2026_meq,Adult (18+),NA,Educational,Behavioral,Survey/questionnaire,Likert Scale/selected response,tur,Meq
 ucarer_2026_scs_sf,Adult (18+),NA,Educational,Personality,Survey/questionnaire,Likert Scale/selected response,tur,Self-compassion (SCS-SF)
 ucla_brummerhoffman_2021,Adult (18+),NA,Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,"eng, por","Depression and anxiety question framing: The impact of asking about symptom's frequency, context, duration, ability and botherement - UCLA loneliness scale"
+ueno_2020_pwbs,Adult (18+),NA,Internet-based,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,jpn,Brief Psychological Well-Being Scale (brief PWBS)
+ueno_2020_res_environment_understand,Adult (18+),NA,Internet-based,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Resilience: understanding of environmental resources
+ueno_2020_res_environment_utilize,Adult (18+),NA,Internet-based,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Resilience: utilization of environmental resources
+ueno_2020_res_personal_understand,Adult (18+),NA,Internet-based,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Resilience: understanding of personal resources
+ueno_2020_res_personal_utilize,Adult (18+),NA,Internet-based,Personality,Survey/questionnaire,Likert Scale/selected response,jpn,Resilience: utilization of personal resources
+ueno_2020_speq,Adult (18+),NA,Internet-based,Behavioral,Survey/questionnaire,Likert Scale/selected response,jpn,Shikohin Products Experience Questionnaire (SPEQ)
+ueno_2020_srbq,Adult (18+),NA,Internet-based,Behavioral,Survey/questionnaire,Likert Scale/selected response,jpn,Shikohin-Related Behavior Questionnaire (SRBQ)
 uffler_2017_lecture_seating,NA,NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,fre,NA
 uffler_2017_seat_reasons,NA,NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,fre,NA
 uhm_2024_pemt_difficulty,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,kor,Paramedic/EMT task difficulty (job analysis)

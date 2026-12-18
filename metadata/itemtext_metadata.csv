@@ -1261,6 +1261,10 @@ kim_2023_phq9,Patient Health Questionnaire-9 (PHQ-9),1,2,15.25,-3.4,Korean,table
 kiraly_2024_perinatal_mh_freq,"Perinatal mental health identification and support practices survey (Kiraly, Boyle-Duke & Shklarski, 2024) - behavioral frequency items",14.625,86.4375,11.6,9.55607142857143,English,standard_omission
 kiraly_2024_perinatal_mh_symptoms,"Perinatal mental health identification and support practices survey (Kiraly, Boyle-Duke & Shklarski, 2024) - symptom identification checklist",4.26315789473684,27.0526315789474,2.5,8.79,English,standard_omission
 kitayama_2022_hweat,Japanese version of the Healthy Work Environment Assessment Tool (HWE-AT-J),26.1666666666667,179.388888888889,2,14.9809090909091,Japanese,table
+kloft_2024_conscientiousness_drs,"Conscientiousness adjectives from the IPIP 360-PDA/525-PDA (Goldberg, 1999), German translation by Kloft, Snijder & Heck; dual-range slider",1,9.58198903680501,2,20.2,German,table
+kloft_2024_conscientiousness_vas,"Conscientiousness adjectives from the IPIP 360-PDA/525-PDA (Goldberg, 1999), German translation by Kloft, Snijder & Heck; visual analogue scale",1,9.56726938400245,2,20.2,German,table
+kloft_2024_extraversion_drs,"Extraversion adjectives from the IPIP 360-PDA/525-PDA (Goldberg, 1999), German translation by Kloft, Snijder & Heck; dual-range slider",1.09311740890688,8.87719298245614,2,14.69,German,table
+kloft_2024_extraversion_vas,"Extraversion adjectives from the IPIP 360-PDA/525-PDA (Goldberg, 1999), German translation by Kloft, Snijder & Heck; visual analogue scale",1.09374114981592,8.87623902577174,2,14.69,German,table
 knight_2026_crt,Cognitive Reflection Test (7-item),33.4285714285714,165.428571428571,8,4.68222222222222,English,standard_omission
 kohlmann_2016_phq9,"Gesundheitsfragebogen für Patienten (PHQ-D), 9-item depression module (PHQ-9), German version",12,69.2222222222222,20.25,7.81888888888889,German,table
 koirala_2024_brief_cope,"Brief COPE (Carver, 1997)",10.1071428571429,56.6071428571429,21,6.00166666666667,English,standard_omission
@@ -1375,6 +1379,9 @@ li_2026_pev,Perceived emotional venting (PEV),12.25,71.5,5.85714285714286,9.2908
 li_2026_psmus,Problematic Social Media Use Scale (PSMUS),1,2,13.25,-3.4,Chinese,table
 li_2026_sas_sv,Smartphone Addiction Scale-Short Version (SAS-SV),1,2,6.5,-3.4,Chinese,table
 liem_2024_customer_pressure,"Customer pressure (adapted from Chu, Yang, Lee & Park, 2017)",1,2,7.4,-3.4,Vietnamese,table
+lin_2023_ias,"Interoceptive Accuracy Scale (IAS; Murphy et al., 2020), Simplified Chinese translation (Lin et al., 2023)",11.35,58.5,4.4,6.90568181818182,Chinese,table
+lin_2023_iats,"Interoceptive Attention Scale (IATS; Gabriele et al., 2022), Simplified Chinese translation (Lin et al., 2023)",11.3,61.65,4.4,9.29461538461539,Chinese,table
+lin_2023_phq9,"Patient Health Questionnaire-9 (PHQ-9), items 1-8 (item 9 not deposited)",11.625,68.25,15.25,NA,Chinese,table
 lindstrom2021_collective_narcissism,"Collective Narcissism Scale (7 items adapted to Hammarby Football Club; Golec de Zavala et al., 2009)",10.7142857142857,63.7142857142857,19.7142857142857,9.74,Swedish,table
 lindstrom2021_team_identification,"Social (Hammarby football) identification scale (3 items; adapted from Doosje et al., 1995)",9.66666666666667,57.3333333333333,19.7142857142857,8.75666666666667,Swedish,table
 lindstrom2021_violent_intentions,"Violent behavioural intention (towards rival soccer supporters) scale (7 items; adapted from Doosje et al., 2013, and Obaidi et al., 2019)",13,70.4285714285714,19.7142857142857,8.37,Swedish,table
@@ -1389,6 +1396,7 @@ liu_2023_adherence_barrier,"Hypertension doctors' medication adherence questionn
 liu_2023_adherence_factors,"Hypertension doctors' medication adherence questionnaire (Liu et al., 2023), Q15: importance of factors affecting patient medication adherence",2,16.25,3.4,14.69,Chinese,table
 liu_2023_adherence_tools,"Hypertension doctors' medication adherence questionnaire (Liu et al., 2023), Q13: awareness of medication-adherence assessment tools",4,30,3.8,21.37,Chinese,table
 liu_2023_attitude,"Attitudes toward agricultural products’ regional public brand (Liu & Wang, 2023)",1,2,7.4,-3.4,Chinese,table
+liu_2023_bisbas,"BIS/BAS scales for children (adapted from Carver & White, 1994), Chinese version",11.55,57.15,2,NA,Chinese,table
 liu_2023_brand_trust,"Brand trust toward agricultural products’ regional public brand (Liu & Wang, 2023)",1,2,7.4,-3.4,Chinese,table
 liu_2023_improve_adherence,"Hypertension doctors' medication adherence questionnaire (Liu et al., 2023), Q19: interventions used to improve patient medication adherence",6.28571428571429,47.2857142857143,2,9.57,Chinese,table
 liu_2023_poor_adherence,"Hypertension doctors' medication adherence questionnaire (Liu et al., 2023), Q16 poor-adherence situations checklist",4,29.5,3,15.8633333333333,Chinese,table
@@ -1642,6 +1650,9 @@ minozzo_2026_sensory_cues,"Seafood consumer survey: sensory cues (study-authored
 minozzo_2026_sustainability,"Seafood consumer survey: sustainability (study-authored items, Minozzo Giordani 2026)",11,71.5,6.85714285714286,12.3983333333333,Portuguese,table
 minozzo_2026_wtp,"Seafood consumer survey: wtp (study-authored items, Minozzo Giordani 2026)",8.5,48,6.85714285714286,4.96277777777778,Portuguese,table
 mironshatz_2015_happiness_beliefs,"General attitudes and values: beliefs about happiness and pleasure (Columbus, Ohio Day Reconstruction Method survey)",13.7142857142857,68.2857142857143,2,5.19666666666667,English,standard_omission
+miyagawa_2024_maas,"Mindful Attention Awareness Scale (MAAS; Brown & Ryan, 2003), Japanese version",14.3333333333333,78.2666666666667,2,NA,Japanese,table
+miyagawa_2024_scs,"Self-Compassion Scale (SCS; Neff, 2003), Japanese version",14.7307692307692,78.2307692307692,2,NA,Japanese,table
+miyagawa_2024_scs_sf,"Self-Compassion Scale Short Form (SCS-SF; Raes, Pommier, Neff & Van Gucht, 2011), Japanese version",15,80.4166666666667,2,NA,Japanese,table
 modzelewska_2021_emo_neg,"Assessment of experienced emotions (Modzelewska & Imbir, 2021): negative emotions, automatic and reflective",1,8.2,7.14285714285714,14.3,Polish,table
 modzelewska_2021_emo_pos,"Assessment of experienced emotions (Modzelewska & Imbir, 2021): positive emotions, automatic and reflective",1,9.1,7.14285714285714,20.2,Polish,table
 modzelewska_2021_hbeliefs,"Reaction to the Current Coronavirus Epidemic - Beliefs About Health and Body (Modzelewska & Imbir, 2021): list of negative beliefs about health and the body",10.7,57.8,8.8,6.75857142857143,Polish,table
@@ -2578,6 +2589,9 @@ szameitat_2015_occupation_multitask,"Szameitat et al. (2015) multitasking belief
 szigeti_2022_bpq,Kiégés Folyamat Kérdőív (Burnout Process Questionnaire),11.3846153846154,56.7692307692308,2,4.80712121212121,Hungarian,table
 szigeti_2022_cesd,"CES-D (Center for Epidemiologic Studies Depression Scale), Hungarian",6.4,31.2,2,1.89833333333334,Hungarian,table
 szigeti_2022_eri_oc,"Effort-Reward Imbalance questionnaire, overcommitment scale, Hungarian",13.5,64.8333333333333,2,4.10082417582418,Hungarian,table
+tabassum_2026_gad7,"Generalized Anxiety Disorder-7 (GAD-7), Spitzer, Kroenke, Williams & Lowe (2006)",6.42857142857143,39,15.25,6.705,English,standard_omission
+tabassum_2026_mspss,"Multidimensional Scale of Perceived Social Support (MSPSS), Zimet, Dahlem, Zimet & Farley (1988)",10.75,51.5833333333333,2,4.10082417582418,English,standard_omission
+tabassum_2026_phq9,"Patient Health Questionnaire-9 (PHQ-9), Kroenke, Spitzer & Williams (2001)",11.5555555555556,68,15.25,7.81888888888889,English,standard_omission
 takacs_2026_aces,Adverse Childhood Experience Questionnaire for Adults,17.1,91.1,2.5,NA,Hungarian,table
 takacs_2026_gad7,Generalized Anxiety Disorder Scale (GAD-7),6.28571428571429,37.7142857142857,15.25,NA,Hungarian,table
 takacs_2026_maas,The Mindful Attention Awareness Scale (MAAS),14.3333333333333,78.2666666666667,11.8333333333333,NA,Hungarian,table
