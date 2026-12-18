@@ -3910,3 +3910,6 @@ gerges_2023_inpatient7,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 fabian_2024_rqlq11,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 mcmahon_2024_covidanxiety12,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 chen_2022_hotel11,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
+usaid_2018_lpt_wolof,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
+usaid_2018_lpt_pulaar,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
+usaid_2018_lpt_seereer,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
