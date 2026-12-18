@@ -3927,3 +3927,11 @@ dimaro_2024_angola_portuguese_nom,nom,data/nominal/national_exams_3498.py,2026-1
 dimaro_2024_angola_math_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
 rossiter_2025_wassce_english_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
 rossiter_2025_wassce_math_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
+tate_2023_rise_tz_kiswahili,core,data/national_exams_3498/tate_2023_rise_tz.py,2026-12-18
+tate_2023_rise_tz_english,core,data/national_exams_3498/tate_2023_rise_tz.py,2026-12-18
+tate_2023_rise_tz_math,core,data/national_exams_3498/tate_2023_rise_tz.py,2026-12-18
+tate_2023_rise_tz_other_subjects,core,data/national_exams_3498/tate_2023_rise_tz.py,2026-12-18
+thai_2022_rise_vn_literature,core,data/national_exams_3498/thai_2022_rise_vn.py,2026-12-18
+thai_2022_rise_vn_math,core,data/national_exams_3498/thai_2022_rise_vn.py,2026-12-18
+thai_2022_rise_vn_literature_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
+thai_2022_rise_vn_math_nom,nom,data/nominal/national_exams_3498.py,2026-12-18

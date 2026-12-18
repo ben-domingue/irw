@@ -12,6 +12,8 @@ Core tables and their scripts (data/national_exams_3498/):
   ma_2026_aical_math_g{4,5,6}         ma_2026_aical.py
   dimaro_2024_angola_{portuguese,math} dimaro_2024_angola.py
   rossiter_2025_wassce_{english,math} rossiter_2025_wassce.py
+  thai_2022_rise_vn_{literature,math} thai_2022_rise_vn.py (round 1 has no option, so
+                                      its items drop out as not multiple choice)
 Source, licence and every coding decision are in the core script's header; the
 licence of each nominal table is the core table's.
 
@@ -69,7 +71,8 @@ AICAL = ["ma_2026_aical_math_g%d" % g for g in (4, 5, 6)]
 OTHER = ["cabrerapommiez_2023_lecdis", "berry_2020_cce_hindi", "berry_2020_cce_math",
          "stuka_2016_medical"] + AICAL + [
          "dimaro_2024_angola_portuguese", "dimaro_2024_angola_math",
-         "rossiter_2025_wassce_english", "rossiter_2025_wassce_math"]
+         "rossiter_2025_wassce_english", "rossiter_2025_wassce_math",
+         "thai_2022_rise_vn_literature", "thai_2022_rise_vn_math"]
 CORE = CHILE + LITHUANIA + EQAO + OTHER
 
 ## tables whose core resp_raw is empty for a documented reason, and the category it becomes
