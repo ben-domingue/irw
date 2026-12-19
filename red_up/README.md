@@ -33,7 +33,8 @@ shard, unless `ITEMTEXT_DEFAULT` in `targets.py` pins one (currently none, so
 new item text goes to `irw_text_4`, registered 2026-10-30 with `irw_text_3` at
 954 tables; before that `irw_text_3`, from 2026-09-25); otherwise the core shard pinned by `CORE_DEFAULT`, or
 the newest core shard when that is `None` (currently
-`None`, so new response data goes to `item_response_warehouse_12`, registered
+`None`, so new response data goes to `item_response_warehouse_13`, released
+2026-12-19 with shard 12 at 966 tables; before that `item_response_warehouse_12`, registered
 2026-12-09 and the default since 2026-12-14, when shard 11 was at the 1000-table
 cap; before that, unpinned 2026-10-15 with shards 5
 and 6 both near the cap, shard 8 registered 2026-10-21 with shard 7 at
