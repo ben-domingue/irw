@@ -3972,3 +3972,11 @@ encceja_2017_em_lc,core,data/national_exams_3498/encceja_2013_2017.py,2026-12-18
 encceja_2017_em_lc_nom,nom,data/national_exams_3498/encceja_2013_2017.py,2026-12-18
 encceja_2017_em_mt,core,data/national_exams_3498/encceja_2013_2017.py,2026-12-18
 encceja_2017_em_mt_nom,nom,data/national_exams_3498/encceja_2013_2017.py,2026-12-18
+udir_2022_np_g05_reading,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g05_numeracy,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g05_english,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g08_reading,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g08_numeracy,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g08_english,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g09_reading,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g09_numeracy,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
