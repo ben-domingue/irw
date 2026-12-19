@@ -17,6 +17,7 @@ Core tables and their scripts (data/national_exams_3498/):
   enamed_2025                         enamed_2025.py
   sme_{2017,2018}_psp_*, sme_2013_provinha_* sme_sao_paulo.py
   sedu_*                              sedu_espirito_santo.py
+  inep_2025_pnd_*                     inep_2025_pnd.py
 Source, licence and every coding decision are in the core script's header; the
 licence of each nominal table is the core table's.
 
@@ -71,6 +72,9 @@ LITHUANIA = (["lithuania_2012_nssa_g04_" + s for s in ("mat", "sk")]
 EQAO = (["canada_eqao_g%s_%s" % (g, s) for g in ("03", "06") for s in ("read", "write", "math")]
         + ["canada_eqao_g09_math_academic", "canada_eqao_g09_math_applied", "canada_eqao_g10_osslt"])
 AICAL = ["ma_2026_aical_math_g%d" % g for g in (4, 5, 6)]
+PND = ["inep_2025_pnd_%s" % c for c in (
+    "fg", "cg1402", "cg1502", "cg1602", "cg2001", "cg2402", "cg2501", "cg3002", "cg3202",
+    "cg3502", "cg4005", "cg4301", "cg5402", "cg6407", "cg702", "cg904", "cg905", "cg906")]
 ESPIRITO_SANTO = [
     "sedu_2023_esdiag_g03_lp",
     "sedu_2023_esdiag_g03_mt",
@@ -141,7 +145,7 @@ OTHER = ["cabrerapommiez_2023_lecdis", "berry_2020_cce_hindi", "berry_2020_cce_m
          "dimaro_2024_angola_portuguese", "dimaro_2024_angola_math",
          "rossiter_2025_wassce_english", "rossiter_2025_wassce_math",
          "thai_2022_rise_vn_literature", "thai_2022_rise_vn_math",
-         "enamed_2025"] + SAO_PAULO + ESPIRITO_SANTO
+         "enamed_2025"] + SAO_PAULO + ESPIRITO_SANTO + PND
 CORE = CHILE + LITHUANIA + EQAO + OTHER
 
 ## tables whose core resp_raw is empty for a documented reason, and the category it becomes
