@@ -3940,3 +3940,11 @@ enamed_2025_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
 usaid_2018_lpt_wolof,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
 usaid_2018_lpt_pulaar,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
 usaid_2018_lpt_seereer,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
+udir_2022_np_g05_reading,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g05_numeracy,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g05_english,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g08_reading,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g08_numeracy,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g08_english,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g09_reading,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
+udir_2022_np_g09_numeracy,core,data/national_exams_3498/udir_2022_np.py,2026-12-18
