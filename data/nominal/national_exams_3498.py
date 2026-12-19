@@ -15,6 +15,7 @@ Core tables and their scripts (data/national_exams_3498/):
   thai_2022_rise_vn_{literature,math} thai_2022_rise_vn.py (round 1 has no option, so
                                       its items drop out as not multiple choice)
   enamed_2025                         enamed_2025.py
+  sme_{2017,2018}_psp_*, sme_2013_provinha_* sme_sao_paulo.py
 Source, licence and every coding decision are in the core script's header; the
 licence of each nominal table is the core table's.
 
@@ -69,12 +70,16 @@ LITHUANIA = (["lithuania_2012_nssa_g04_" + s for s in ("mat", "sk")]
 EQAO = (["canada_eqao_g%s_%s" % (g, s) for g in ("03", "06") for s in ("read", "write", "math")]
         + ["canada_eqao_g09_math_academic", "canada_eqao_g09_math_applied", "canada_eqao_g10_osslt"])
 AICAL = ["ma_2026_aical_math_g%d" % g for g in (4, 5, 6)]
+SAO_PAULO = (["sme_2018_psp_g02_%s" % s for s in ("portuguese", "math")]
+             + ["sme_2017_psp_g%02d_%s" % (g, s) for g in range(3, 10)
+                for s in ("portuguese", "math", "science")]
+             + ["sme_2013_provinha_g02_%s" % s for s in ("portuguese", "math")])
 OTHER = ["cabrerapommiez_2023_lecdis", "berry_2020_cce_hindi", "berry_2020_cce_math",
          "stuka_2016_medical"] + AICAL + [
          "dimaro_2024_angola_portuguese", "dimaro_2024_angola_math",
          "rossiter_2025_wassce_english", "rossiter_2025_wassce_math",
          "thai_2022_rise_vn_literature", "thai_2022_rise_vn_math",
-         "enamed_2025"]
+         "enamed_2025"] + SAO_PAULO
 CORE = CHILE + LITHUANIA + EQAO + OTHER
 
 ## tables whose core resp_raw is empty for a documented reason, and the category it becomes
