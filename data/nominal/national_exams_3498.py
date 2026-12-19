@@ -16,6 +16,7 @@ Core tables and their scripts (data/national_exams_3498/):
                                       its items drop out as not multiple choice)
   enamed_2025                         enamed_2025.py
   sme_{2017,2018}_psp_*, sme_2013_provinha_* sme_sao_paulo.py
+  sedu_*                              sedu_espirito_santo.py
 Source, licence and every coding decision are in the core script's header; the
 licence of each nominal table is the core table's.
 
@@ -70,6 +71,67 @@ LITHUANIA = (["lithuania_2012_nssa_g04_" + s for s in ("mat", "sk")]
 EQAO = (["canada_eqao_g%s_%s" % (g, s) for g in ("03", "06") for s in ("read", "write", "math")]
         + ["canada_eqao_g09_math_academic", "canada_eqao_g09_math_applied", "canada_eqao_g10_osslt"])
 AICAL = ["ma_2026_aical_math_g%d" % g for g in (4, 5, 6)]
+ESPIRITO_SANTO = [
+    "sedu_2023_esdiag_g03_lp",
+    "sedu_2023_esdiag_g03_mt",
+    "sedu_2023_esdiag_g04_lp",
+    "sedu_2023_esdiag_g04_mt",
+    "sedu_2023_esdiag_g05_lp",
+    "sedu_2023_esdiag_g05_mt",
+    "sedu_2023_esdiag_g06_cn",
+    "sedu_2023_esdiag_g06_geo",
+    "sedu_2023_esdiag_g06_his",
+    "sedu_2023_esdiag_g06_lp",
+    "sedu_2023_esdiag_g06_mt",
+    "sedu_2023_esdiag_g07_cn",
+    "sedu_2023_esdiag_g07_geo",
+    "sedu_2023_esdiag_g07_his",
+    "sedu_2023_esdiag_g07_lp",
+    "sedu_2023_esdiag_g07_mt",
+    "sedu_2023_esdiag_g08_cn",
+    "sedu_2023_esdiag_g08_geo",
+    "sedu_2023_esdiag_g08_his",
+    "sedu_2023_esdiag_g08_lp",
+    "sedu_2023_esdiag_g08_mt",
+    "sedu_2023_esdiag_g09_cn",
+    "sedu_2023_esdiag_g09_geo",
+    "sedu_2023_esdiag_g09_his",
+    "sedu_2023_esdiag_g09_lp",
+    "sedu_2023_esdiag_g09_mt",
+    "sedu_2023_esdiag_g10_bio",
+    "sedu_2023_esdiag_g10_fis",
+    "sedu_2023_esdiag_g10_geo",
+    "sedu_2023_esdiag_g10_his",
+    "sedu_2023_esdiag_g10_lp",
+    "sedu_2023_esdiag_g10_mt",
+    "sedu_2023_esdiag_g10_qui",
+    "sedu_2023_esdiag_g11_bio",
+    "sedu_2023_esdiag_g11_fis",
+    "sedu_2023_esdiag_g11_geo",
+    "sedu_2023_esdiag_g11_his",
+    "sedu_2023_esdiag_g11_lp",
+    "sedu_2023_esdiag_g11_mt",
+    "sedu_2023_esdiag_g11_qui",
+    "sedu_2023_esdiag_g12_bio",
+    "sedu_2023_esdiag_g12_fis",
+    "sedu_2023_esdiag_g12_geo",
+    "sedu_2023_esdiag_g12_his",
+    "sedu_2023_esdiag_g12_lp",
+    "sedu_2023_esdiag_g12_mt",
+    "sedu_2023_esdiag_g12_qui",
+    "sedu_2025_paebes_g05_lp",
+    "sedu_2025_paebes_g05_mt",
+    "sedu_2025_paebes_g09_cn",
+    "sedu_2025_paebes_g09_lp",
+    "sedu_2025_paebes_g09_mt",
+    "sedu_2025_paebes_g12_bio",
+    "sedu_2025_paebes_g12_fis",
+    "sedu_2025_paebes_g12_lp",
+    "sedu_2025_paebes_g12_mt",
+    "sedu_2025_paebes_g12_qui",
+    "sedu_2025_paebesalfa_g02_lp",
+    "sedu_2025_paebesalfa_g02_mt",
+]
 SAO_PAULO = (["sme_2018_psp_g02_%s" % s for s in ("portuguese", "math")]
              + ["sme_2017_psp_g%02d_%s" % (g, s) for g in range(3, 10)
                 for s in ("portuguese", "math", "science")]
@@ -79,7 +141,7 @@ OTHER = ["cabrerapommiez_2023_lecdis", "berry_2020_cce_hindi", "berry_2020_cce_m
          "dimaro_2024_angola_portuguese", "dimaro_2024_angola_math",
          "rossiter_2025_wassce_english", "rossiter_2025_wassce_math",
          "thai_2022_rise_vn_literature", "thai_2022_rise_vn_math",
-         "enamed_2025"] + SAO_PAULO
+         "enamed_2025"] + SAO_PAULO + ESPIRITO_SANTO
 CORE = CHILE + LITHUANIA + EQAO + OTHER
 
 ## tables whose core resp_raw is empty for a documented reason, and the category it becomes
