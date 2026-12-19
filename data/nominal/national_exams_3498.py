@@ -18,6 +18,7 @@ Core tables and their scripts (data/national_exams_3498/):
   sme_{2017,2018}_psp_*, sme_2013_provinha_* sme_sao_paulo.py
   sedu_*                              sedu_espirito_santo.py
   inep_2025_pnd_*                     inep_2025_pnd.py
+  invalsi_2013_g*                     invalsi_italia.py
 Source, licence and every coding decision are in the core script's header; the
 licence of each nominal table is the core table's.
 
@@ -42,6 +43,10 @@ open questions in one table:
    becomes "omitted", and so do the ma_2026_aical tables, whose blank (scored 0) does
    not separate omitted from not reached. Every other
    table must have resp_raw on every row of a kept item; the script asserts it.
+3. The INVALSI tables (Italy) leave resp_raw empty on 2,858 multiple-choice cells
+   of 2014 whose option is missing from INVALSI's recoded matrix while the 0/1
+   matrix scores them (1,727 as correct). No option was recorded, so those rows
+   are left out of the companion rather than given a category.
 
 Codes for blank and multiple marks are kept as the core table spells them (see
 each core header), never mapped to missing.
@@ -140,18 +145,22 @@ SAO_PAULO = (["sme_2018_psp_g02_%s" % s for s in ("portuguese", "math")]
              + ["sme_2017_psp_g%02d_%s" % (g, s) for g in range(3, 10)
                 for s in ("portuguese", "math", "science")]
              + ["sme_2013_provinha_g02_%s" % s for s in ("portuguese", "math")])
+ITALIA = ["invalsi_2013_g%s_%s" % (g, s) for g in ("02", "05", "08", "10")
+          for s in ("italian", "math")]
 OTHER = ["cabrerapommiez_2023_lecdis", "berry_2020_cce_hindi", "berry_2020_cce_math",
          "stuka_2016_medical"] + AICAL + [
          "dimaro_2024_angola_portuguese", "dimaro_2024_angola_math",
          "rossiter_2025_wassce_english", "rossiter_2025_wassce_math",
          "thai_2022_rise_vn_literature", "thai_2022_rise_vn_math",
-         "enamed_2025"] + SAO_PAULO + ESPIRITO_SANTO + PND
+         "enamed_2025"] + SAO_PAULO + ESPIRITO_SANTO + PND + ITALIA
 CORE = CHILE + LITHUANIA + EQAO + OTHER
 
 ## tables whose core resp_raw is empty for a documented reason, and the category it becomes
 EMPTY_MEANS = {t: "omitted_or_invalid" for t in CHILE if t.startswith("chile_2010_")}
 EMPTY_MEANS["stuka_2016_medical"] = "omitted"
 EMPTY_MEANS.update({t: "omitted" for t in AICAL})
+## tables whose empty resp_raw means no option was recorded: those rows are left out
+EMPTY_DROPPED = set(ITALIA)
 
 
 CHUNK = 2_000_000
@@ -209,6 +218,8 @@ def to_nominal(core, name, keyed):
     if name in EMPTY_MEANS:
         assert (df.loc[empty, "resp"].isin(["0", "0.0"])).all(), name
         df.loc[empty, "text"] = EMPTY_MEANS[name]
+    elif name in EMPTY_DROPPED:
+        df = df.loc[~empty]
     else:
         assert not empty.any(), (name, int(empty.sum()))
     ## kept rows are the core rows, in core order, unchanged but for the rename
@@ -247,17 +258,22 @@ def main():
         ids, items, text = set(), set(), {}
         ## a wave of a big table is checked on its own; the id x item key never spans
         ## waves there, since year is in both id and item
-        for i, core in enumerate(parts(name, core_dir)):
+        first = True
+        for core in parts(name, core_dir):
             df, e = to_nominal(core, name, keyed)
+            n_core += len(core); n_empty += e
+            if df.empty:  ## a wave with no multiple-choice item (INVALSI 2019 grade 2 Italian)
+                continue
             check(df, name)
-            df.to_csv(out, index=False, mode="w" if i == 0 else "a", header=(i == 0))
-            n_core += len(core); n_rows += len(df); n_empty += e
+            df.to_csv(out, index=False, mode="w" if first else "a", header=first)
+            first = False
+            n_rows += len(df)
             ids.update(df["id"].unique()); items.update(df["item"].unique())
             for k, v in df["text"].value_counts().items():
                 text[k] = text.get(k, 0) + v
         assert items == keyed, name
         print(f"{nom}: rows {n_rows} of {n_core}, ids {len(ids)}, items {len(items)} kept / "
-              f"{len(dropped)} dropped, filled {n_empty}, text {text}")
+              f"{len(dropped)} dropped, empty resp_raw {n_empty} (filled or left out), text {text}")
         if dropped:
             print("   dropped:", " ".join(dropped))
 
