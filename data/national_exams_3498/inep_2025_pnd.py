@@ -8,7 +8,8 @@
 # Tables (one per subject, linked by id; wave = sitting):
 #   inep_2025_pnd_fg           the common general-teaching items, everyone who sat them
 #   inep_2025_pnd_cg<CO_GRUPO> the field items of one field (17 tables), named by INEP's area code
-#                              CO_GRUPO (e.g. cg2001); the package does not give field names.
+#                              CO_GRUPO (e.g. cg2001). Field names (in the dictionary descriptions)
+#                              come from Santiago's code list of 2026-12-19 (INEP's data dictionary).
 #
 # Source data: INEP, Microdados da Prova Nacional Docente 2025,
 #   https://download.inep.gov.br/microdados/microdados_pnd_2025.rar, linked from
