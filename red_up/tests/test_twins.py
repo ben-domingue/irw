@@ -269,16 +269,16 @@ class TestRedUpIntegration(unittest.TestCase):
         return meta
 
     def test_matching_table_emits_warning_only_and_stays_ok(self):
-        self._set_meta([{"table": "dussel_2022_hads14", **self.valid_fp}])
-        path = self._write_csv("dussel_2022_hads.csv", self.valid_df)
-        report, = checks.check_all([(path, "dussel_2022_hads")])
+        self._set_meta([{"table": "smith_2025_scale_a", **self.valid_fp}])
+        path = self._write_csv("smith_2025_scale_b.csv", self.valid_df)
+        report, = checks.check_all([(path, "smith_2025_scale_b")])
         checks.validate_for_target(report, self.CORE)
 
         self.assertTrue(report.ok, report.errors)
         self.assertEqual(report.errors, [])
         twin_warns = [w for w in report.warnings if w.startswith("twin_candidate:")]
         self.assertEqual(len(twin_warns), 1, report.warnings)
-        self.assertIn("dussel_2022_hads14", twin_warns[0])
+        self.assertIn("smith_2025_scale_a", twin_warns[0])
         self.assertIn("exact duplicates or two versions of one dataset", twin_warns[0])
 
     def test_self_update_does_not_warn_against_itself(self):
@@ -426,6 +426,35 @@ class TestRedUpIntegration(unittest.TestCase):
         self.assertTrue(path.is_file(), f"expected repo metadata.csv at {path}")
         self.assertEqual(path.name, "metadata.csv")
 
+    def test_known_version_pairs_suppressed_but_third_table_warns(self):
+        meta = self._set_meta([
+            {"table": "dussel_2022_hads14", **self.valid_fp},
+            {"table": "dussel_2022_pcl17", **self.valid_fp},
+        ])
+        hads = self._write_csv("dussel_2022_hads.csv", self.valid_df)
+        pcl = self._write_csv("dussel_2022_pcl.csv", self.valid_df)
+        third = self._write_csv("other_2026_scale.csv", self.valid_df)
+
+        # Known partner is excluded, while an unrelated table with the same
+        # fingerprint still flags both live tables.
+        self.assertEqual(
+            twins.check_file(hads, "dussel_2022_hads", metadata_csv=meta),
+            [twins.format_twin_warning(["dussel_2022_pcl17"])],
+        )
+        self.assertEqual(
+            twins.check_file(pcl, "dussel_2022_pcl", metadata_csv=meta),
+            [twins.format_twin_warning(["dussel_2022_hads14"])],
+        )
+        # With only its own known partner in metadata.csv, no warning fires.
+        meta_single = self._set_meta([{"table": "dussel_2022_hads14", **self.valid_fp}])
+        self.assertEqual(
+            twins.check_file(hads, "dussel_2022_hads", metadata_csv=meta_single),
+            [],
+        )
+        third_warnings = twins.check_file(third, "other_2026_scale", metadata_csv=meta_single)
+        self.assertEqual(len(third_warnings), 1)
+        self.assertIn("dussel_2022_hads14", third_warnings[0])
+
     def test_cli_end_to_end_warns_and_exits_zero_without_blocking(self):
         self._set_meta([{"table": "dussel_2022_hads14", **self.valid_fp}])
         batch = self.dir / "batch"
@@ -463,6 +492,8 @@ class TestRedUpIntegration(unittest.TestCase):
         # metadata.csv was loaded once per cli.main run (2 runs total), not once per file (4).
         self.assertEqual(load_spy.call_count, 2)
         printed = out.getvalue()
+        # dussel_2022_hads is a known version pair with dussel_2022_hads14 so it
+        # does not warn, while other_2026_scale still triggers twin_candidate.
         self.assertIn("twin_candidate:", printed)
         self.assertIn("dussel_2022_hads14", printed)
 
@@ -471,7 +502,9 @@ class TestRedUpIntegration(unittest.TestCase):
         patcher.start()
         self.addCleanup(patcher.stop)
 
-        path = self._write_csv("fresh_2026_scale.csv", self.valid_df)
+        batch = self.dir / "batch"
+        batch.mkdir()
+        path = self._write_csv("batch/fresh_2026_scale.csv", self.valid_df)
         out = io.StringIO()
         with mock.patch.object(cli, "load_registry", return_value=("datapages", [self.CORE])), \
                 mock.patch.object(cli, "authenticate"), \

@@ -47,6 +47,27 @@ READABLE = {".csv", ".tsv", ".txt"}
 #: rather than loading them into pandas, and records the skip as a warning.
 MAX_BYTES = 512 * 1024 ** 2
 
+#: Verified pairs of distinct versions of one dataset kept intentionally
+#: (e.g. identical responses with different covariate sets, #3834). Checking
+#: either table in a pair will not warn against its known partner.
+KNOWN_VERSION_PAIRS: tuple[frozenset[str], ...] = (
+    frozenset({"dussel_2022_hads", "dussel_2022_hads14"}),
+    frozenset({"dussel_2022_pcl", "dussel_2022_pcl17"}),
+)
+
+
+def known_partners(
+    table: str,
+    pairs: tuple[frozenset[str], ...] = KNOWN_VERSION_PAIRS,
+) -> set[str]:
+    """Other table names intentionally paired with `table` in `pairs`."""
+    partners: set[str] = set()
+    for pair in pairs:
+        if table in pair:
+            partners.update(pair)
+    partners.discard(table)
+    return partners
+
 
 def default_metadata_csv(start: Path | None = None) -> Path:
     """Locate `metadata/metadata.csv`, honoring `IRW_METADATA_CSV` for tests.
@@ -311,6 +332,7 @@ def check_file(
     index: dict[tuple[float, ...], list[str]] | None = None,
     metadata_csv: Path | str | None = None,
     max_bytes: int = MAX_BYTES,
+    known_pairs: tuple[frozenset[str], ...] = KNOWN_VERSION_PAIRS,
 ) -> list[str]:
     """Non-blocking intake check for one candidate file. Returns warnings only.
 
@@ -346,7 +368,8 @@ def check_file(
         return [f"twin_check: skipped (missing required column(s): {', '.join(missing)})"]
 
     try:
-        hits = find_candidate_twins(df, index, exclude=[table])
+        exclude = {table} | known_partners(table, known_pairs)
+        hits = find_candidate_twins(df, index, exclude=exclude)
     except Exception as exc:
         return [f"twin_check: skipped (fingerprint failed for {path.name}: {exc})"]
 
@@ -389,7 +412,8 @@ def main(argv: list[str] | None = None) -> int:
         except Exception as exc:
             print(f"error {raw_path}: {exc}", file=sys.stderr)
             return 2
-        hits = find_candidate_twins(df, index, exclude=[path.stem])
+        exclude = {path.stem} | known_partners(path.stem)
+        hits = find_candidate_twins(df, index, exclude=exclude)
         if hits:
             print(f"WARN  {raw_path}: {format_twin_warning(hits)}")
         else:

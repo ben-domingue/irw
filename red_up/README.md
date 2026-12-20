@@ -202,8 +202,10 @@ Three things worth knowing:
   `twin_candidate` warning naming the matching table(s) and never blocks the
   upload, since matching on summary statistics can flag either an exact
   duplicate or two versions of one dataset (for example with different
-  covariates). A table's own name is excluded so re-uploads do not match
-  themselves; a missing/unreadable `metadata.csv` or a file above the 512 MB
+  covariates). A table's own name and any verified version partner in
+  `twins.KNOWN_VERSION_PAIRS` (e.g. `dussel_2022_hads`/`dussel_2022_hads14` and
+  `dussel_2022_pcl`/`dussel_2022_pcl17`) are excluded so re-uploads and known
+  version pairs do not keep warning against each other; a missing/unreadable `metadata.csv` or a file above the 512 MB
   cap logs a skip warning and proceeds. Also runnable offline on its own via
   `python3 -m red_up.twins FILE`. See `twins.py`.
 
