@@ -29839,3 +29839,32 @@ items. Register row CAFQA-OWN (ship), NC licence row in `itemtext/itemtext_licen
 **Uploaded 2026-12-21 by Claude (Ben: "yes merge and upload"):** the table to the item_response_warehouse_13
 draft (198 -> 199) and its item text to the irw_text_4 draft (430 -> 431), both row-count verified by `red_up`;
 the CC BY-NC 4.0 notice is on the item text table (`set_licence_notices.py --apply`). Ben publishes.
+
+## 2026-12-21 — E-LSRP Brazil (OSF rfyqs) built on the depositor's permission: 1 table, 52,092 responses; no item text
+
+Not a pipeline lead: an unanswered 2024 licence ask that Ben re-sent on 2026-12-17. The depositor and first author
+replied on 2026-12-21 that the dataset may go into IRW on the same terms as her 2024 grant (`idas_machado2024`),
+leaving out the clinical history questions. The OSF project still has no licence, so the table is recorded as
+Permission via Email, derived CC BY 4.0.
+
+**Built:** `machado_2024_elsrp` (`data/machado_2024_elsrp.py`): the 36 E-LSRP items, 1,447 respondents, 52,092
+responses, resp 1-4 as deposited (not reverse scored), `cov_age` and `cov_sample`. Passes `run_qc` and
+`irw-validate`; the one warning (three items with over 60% of answers at 1) is the expected floor on psychopathy
+items.
+
+**Not built, and why.** The .sav has no variable or value labels and the deposit has no codebook; its only
+documentation is the E-LSRP item sheet and an analysis script. The paper (Deviant Behavior, 10.1080/01639625.2024.2371584)
+is not open access and was not read.
+- Jeitinho1-19 (0-10; samples 2 and 3, 466 people), ACME01-36 (1-5; samples 1 and 5, 802), CAB01-16 (0/1; samples 1
+  and 4, 807), QT01-09 (1/2; sample 1, 628; instrument not identified): no wording or response labels in the deposit.
+- TriPM: `Tripm*` (39 items, 0-3; samples 2 and 3) and `TRIPM*` (19 boldness items; coded 1-4 in sample 1 and 0-3
+  in sample 4, which the script's recodes do not reconcile).
+- ELSRP10o, 12o, 13o, 19o, 22o, 24o, 25o: seven undocumented extra columns.
+- Sexo, Escolaridade, EstadoCivil, Etnia, regiao: unlabelled codes, not shipped as covariates.
+- Clinical history columns: left out by agreement, in no form.
+
+**Item text:** not shipped. The Brazilian wording is in the deposit ("E-LSRP - Brazilian Portuguese.docx"), but the
+E-LSRP is a named instrument with no located grant; register row ELSRP-BR (hold).
+
+**Uploaded 2026-12-21 by Claude (Ben: "yes"):** to the item_response_warehouse_13 draft (199 -> 200), row-count
+verified by `red_up`. Ben publishes.

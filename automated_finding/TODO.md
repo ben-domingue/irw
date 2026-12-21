@@ -1,5 +1,13 @@
 # IRW Automated Finding — TODO
 
+## E-LSRP Brazil 2026-12-21 (OSF rfyqs, permission via email) — 1 table on the shard 13 draft
+
+Full write-up in `BATCH_LOG.md` (2026-12-21).
+- [x] Uploaded 2026-12-21 by Claude (Ben: "yes"): `machado_2024_elsrp` to the item_response_warehouse_13 draft
+  (199 -> 200), row-count verified. No item text (held, register row ELSRP-BR). Ben publishes.
+- [ ] The rest of the file (Jeitinho, TriPM, CAB, ACME, QT, the seven `ELSRP*o` columns, the demographic codes)
+  waits on a codebook from the depositor or a reading of the paper (not open access).
+
 ## CAFQa 2026-12-21 (Zenodo 8296934, licence ask granted) — 1 table + 1 item text table on the shard 13 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-12-21). Worktree `~/irw-wt/cafqa-1221`.
