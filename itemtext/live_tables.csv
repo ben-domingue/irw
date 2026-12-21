@@ -1,4 +1,4 @@
-# item-text tables in the Redivis shards as of 2026-12-18
+# item-text tables in the Redivis shards as of 2026-12-21
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
 table,shard,status
@@ -2843,6 +2843,7 @@ wu2026_novel,irw_text_2,published
 wu2026_typical,irw_text_2,published
 wu_2015_bsrs5,irw_text_3,published
 wu_2015_cias,irw_text_3,published
+wunderlich_2024_cafqa,irw_text_4,draft
 wunn_2026_cognitive_load,irw_text_3,published
 wunn_2026_imi,irw_text_3,published
 wunn_2026_research_competence,irw_text_3,published

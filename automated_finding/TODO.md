@@ -7,13 +7,13 @@ Full write-up in `BATCH_LOG.md` (2026-12-21).
 - [ ] The rest of the file (Jeitinho, TriPM, CAB, ACME, QT, the seven `ELSRP*o` columns, the demographic codes)
   waits on a codebook from the depositor or a reading of the paper (not open access).
 
-## CAFQa 2026-12-21 (Zenodo 8296934, licence ask granted) — 1 table + 1 item text table staged
+## CAFQa 2026-12-21 (Zenodo 8296934, licence ask granted) — 1 table + 1 item text table on the shard 13 / irw_text_4 drafts
 
 Full write-up in `BATCH_LOG.md` (2026-12-21). Worktree `~/irw-wt/cafqa-1221`.
-- [ ] Upload `wunderlich_2024_cafqa` (shard draft) and `wunderlich_2024_cafqa__items.csv` (irw_text draft) when Ben
-  says so; stamp `uploaded` in `itemtext_provenance.csv` after.
-- [ ] After the item text upload: `python3 itemtext/set_licence_notices.py` (CC BY-NC 4.0 notice, row already in
-  `itemtext/itemtext_licences.csv`).
+- [x] Uploaded 2026-12-21 by Claude (Ben: "yes merge and upload"): `wunderlich_2024_cafqa` to the
+  item_response_warehouse_13 draft (198 -> 199) and its item text to the irw_text_4 draft (430 -> 431), both
+  row-count verified; provenance stamped; CC BY-NC 4.0 notice written with `set_licence_notices.py --apply`.
+  Ben publishes.
 - [ ] **One `itemtext_issues.qmd` entry owed once live** (datapages/irw): `wunderlich_2024_cafqa`, German
   administration with the authors' English wording. The text is the `public_note` in `itemtext_provenance.csv`.
 
