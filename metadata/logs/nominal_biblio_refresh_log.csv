@@ -1,4 +1,23 @@
 table,column,kind,was,now
+dimaro_2024_angola_math_nom,Original_License,fill,NA,CC0 1.0
+dimaro_2024_angola_portuguese_nom,Original_License,fill,NA,CC0 1.0
+enamed_2025_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2013_ef_ci_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2013_ef_hg_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2013_ef_lp_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2013_ef_ma_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2014_ef_ci_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2014_ef_hg_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2014_ef_lp_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2014_ef_ma_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2017_ef_ci_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2017_ef_hg_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2017_ef_lp_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2017_ef_ma_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2017_em_ch_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2017_em_cn_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2017_em_lc_nom,Original_License,fill,NA,CC BY-ND 3.0
+encceja_2017_em_mt_nom,Original_License,fill,NA,CC BY-ND 3.0
 encceja_2018_ef_ci_nom,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
 encceja_2018_ef_ci_nom,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 encceja_2018_ef_hg_nom,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
@@ -216,6 +235,260 @@ enem_2025_1mil_lc_nom,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 enem_2025_1mil_mt_nom,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
 enem_2025_1mil_mt_nom,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 experimental_iq_nom,Original_License,conflict,Permission via Email,Missing (NA)
+inep_2004_enade_cg12_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg17_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg19_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg23_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg27_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg28_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg35_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg36_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg38_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg5_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg51_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg52_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_cg6_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2004_enade_fg_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg14_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg15_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg16_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg20_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg21_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg24_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg30_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg32_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg40_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg54_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg57_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg58_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg59_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg60_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg61_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg62_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg63_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg64_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg7_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2005_enade_cg9_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg1_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg13_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg18_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg2_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg22_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg26_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg29_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg39_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg43_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg55_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg65_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg66_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg67_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg68_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2006_enade_cg8_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2007_enade_cg69_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2007_enade_cg70_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg71_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg72_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg73_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg74_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg75_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg76_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg77_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg78_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg79_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2008_enade_cg80_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2009_enade_cg81_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2009_enade_cg82_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2009_enade_cg83_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2009_enade_cg84_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2009_enade_cg85_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2009_enade_cg86_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2009_enade_cg87_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2009_enade_cg88_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2009_enade_cg89_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2010_enade_cg90_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2010_enade_cg91_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2010_enade_cg92_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg1401_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg1402_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg1501_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg1502_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg1503_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg1601_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg1602_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg2001_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg2401_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg2402_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg2501_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg3001_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg3002_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg3201_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg3202_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg3501_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg4004_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg4005_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg4006_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg4007_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg4301_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg5401_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg5402_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg5710_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg5901_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg5902_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg6008_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg6009_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg6208_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg6209_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg6214_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg6306_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg6307_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg6310_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg6405_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg701_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg702_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg901_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2011_enade_cg902_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2012_enade_cg803_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2012_enade_cg804_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2012_enade_cg93_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2012_enade_cg94_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2014_enade_cg3502_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2014_enade_cg5806_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2014_enade_cg5809_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2014_enade_cg5814_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2014_enade_cg903_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2014_enade_cg904_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2014_enade_cg905_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2014_enade_cg906_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2015_enade_cg100_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2015_enade_cg101_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2015_enade_cg102_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2015_enade_cg103_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2015_enade_cg104_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2015_enade_cg105_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2015_enade_cg106_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2016_enade_cg95_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2017_enade_cg4003_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2017_enade_cg6002_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2017_enade_cg6407_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2017_enade_cg6409_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2019_enade_cg6410_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2023_enade_cg6411_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg1402_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg1502_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg1602_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg2001_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg2402_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg2501_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg3002_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg3202_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg3502_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg4005_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg4301_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg5402_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg6407_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg702_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg904_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg905_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_cg906_nom,Original_License,fill,NA,CC BY-ND 3.0
+inep_2025_pnd_fg_nom,Original_License,fill,NA,CC BY-ND 3.0
+invalsi_2013_g02_italian_nom,Original_License,fill,NA,CC BY 4.0
+invalsi_2013_g02_math_nom,Original_License,fill,NA,CC BY 4.0
+invalsi_2013_g05_italian_nom,Original_License,fill,NA,CC BY 4.0
+invalsi_2013_g05_math_nom,Original_License,fill,NA,CC BY 4.0
+invalsi_2013_g08_italian_nom,Original_License,fill,NA,CC BY 4.0
+invalsi_2013_g08_math_nom,Original_License,fill,NA,CC BY 4.0
+invalsi_2013_g10_italian_nom,Original_License,fill,NA,CC BY 4.0
+invalsi_2013_g10_math_nom,Original_License,fill,NA,CC BY 4.0
+ma_2026_aical_math_g4_nom,Original_License,fill,NA,CC0 1.0
+ma_2026_aical_math_g5_nom,Original_License,fill,NA,CC0 1.0
+ma_2026_aical_math_g6_nom,Original_License,fill,NA,CC0 1.0
 preference_inventory_nom,Original_License,conflict,Permission via Email,Missing (NA)
-stuka_2016_medical_nom,Original_License,fill,NA,GPL-3.0
+rossiter_2025_wassce_english_nom,Original_License,fill,NA,CC0 1.0
+rossiter_2025_wassce_math_nom,Original_License,fill,NA,CC0 1.0
+sedu_2023_esdiag_g03_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g03_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g04_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g04_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g05_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g05_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g06_cn_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g06_geo_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g06_his_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g06_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g06_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g07_cn_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g07_geo_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g07_his_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g07_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g07_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g08_cn_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g08_geo_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g08_his_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g08_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g08_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g09_cn_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g09_geo_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g09_his_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g09_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g09_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g10_bio_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g10_fis_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g10_geo_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g10_his_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g10_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g10_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g10_qui_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g11_bio_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g11_fis_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g11_geo_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g11_his_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g11_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g11_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g11_qui_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g12_bio_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g12_fis_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g12_geo_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g12_his_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g12_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g12_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2023_esdiag_g12_qui_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g05_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g05_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g09_cn_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g09_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g09_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g12_bio_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g12_fis_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g12_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g12_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebes_g12_qui_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebesalfa_g02_lp_nom,Original_License,fill,NA,CC-BY (unspecified)
+sedu_2025_paebesalfa_g02_mt_nom,Original_License,fill,NA,CC-BY (unspecified)
+sme_2013_provinha_g02_math_nom,Original_License,fill,NA,CC0 1.0
+sme_2013_provinha_g02_portuguese_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g03_math_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g03_portuguese_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g03_science_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g04_math_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g04_portuguese_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g04_science_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g05_math_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g05_portuguese_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g05_science_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g06_math_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g06_portuguese_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g06_science_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g07_math_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g07_portuguese_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g07_science_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g08_math_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g08_portuguese_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g08_science_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g09_math_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g09_portuguese_nom,Original_License,fill,NA,CC0 1.0
+sme_2017_psp_g09_science_nom,Original_License,fill,NA,CC0 1.0
+sme_2018_psp_g02_math_nom,Original_License,fill,NA,CC0 1.0
+sme_2018_psp_g02_portuguese_nom,Original_License,fill,NA,CC0 1.0
+thai_2022_rise_vn_literature_nom,Original_License,fill,NA,CC BY 4.0
+thai_2022_rise_vn_math_nom,Original_License,fill,NA,CC BY 4.0
 vocabulary_iq_nom,Original_License,conflict,Permission via Email,Missing (NA)

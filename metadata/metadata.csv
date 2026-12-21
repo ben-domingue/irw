@@ -844,6 +844,8 @@ baqy_2024_me,1985,6,397,5,5,397,1,id| item| resp,item_response_warehouse_10,FALS
 baqy_2024_personalization,1588,6,397,4,4,397,1,id| item| resp,item_response_warehouse_10,FALSE,0.0076,0.727,0.727,0,0,0
 baqy_2024_security,1985,6,397,5,5,397,1,id| item| resp,item_response_warehouse_10,FALSE,0.0202,0.7451,0.7451,0,0,0
 baqy_2024_st,1985,6,397,5,5,397,1,id| item| resp,item_response_warehouse_10,FALSE,0.003,0.7425,0.7425,0,0,0
+barreraosorio_2022_pprs_language,164789,2,10986,15,14.9999089750592,10985.9333333333,0.999993931670611,id| item| resp| treat| cluster_id| cov_arm| cov_age| cov_female| cov_home_language| cov_author_sample,item_response_warehouse_12,FALSE,0.2693,0.5588,0.5588,0,0.0002,2
+barreraosorio_2022_pprs_math,263111,2,10963,24,23.9999087840919,10962.9583333333,0.999996199337165,id| item| resp| treat| cluster_id| cov_arm| cov_age| cov_female| cov_home_language| cov_author_sample,item_response_warehouse_12,FALSE,0.3786,0.5474,0.5474,0,0.0002,2
 barretto_garcia_2023_numerosity,13756,2,64,47,214.9375,292.68085106383,4.57313829787234,id| item| resp| rt| trial_chose_second| trial_number| trial_run| itemcov_log_ratio| itemcov_n1| itemcov_n2,item_response_warehouse_9,FALSE,0.497,0.0946,0.1088,0.4894,0,0
 bartoli_2022_badge_notifications,15135,2,1009,15,15,1009,1,id| item| resp| cov_group| cov_age| cov_gender,item_response_warehouse_3,FALSE,0.3984,-1,1,0.6667,0,2
 baruah_2026_qfi,2260,5,226,10,10,226,1,id| item| resp| cov_gender| cov_course_level| cov_annual_income| cov_social_media_frequency| cov_fake_news_victim| cov_how_encountered| cov_emotion_duration| cov_would_feel_again,item_response_warehouse_7,FALSE,0.1018,0.7887,0.7887,0,0,1
@@ -2365,6 +2367,8 @@ dika_2026_ai_transport_pe,1515,3,303,5,5,303,1,id| item| resp,item_response_ware
 dika_2026_ai_transport_peou,1515,4,303,5,5,303,1,id| item| resp,item_response_warehouse_10,FALSE,0.3443,0.0603,0.0988,0,0,0
 dika_2026_ai_transport_pu,1515,4,303,5,5,303,1,id| item| resp,item_response_warehouse_10,FALSE,0.0836,0.0631,0.0831,0,0,0
 dika_2026_ai_transport_tr,1515,3,303,5,5,303,1,id| item| resp,item_response_warehouse_10,FALSE,0.137,0.1184,0.1248,0,0,0
+dimaro_2024_angola_math,412865,2,39143,54,10.5476074904836,7645.64814814815,0.195326064638585,id| item| resp| resp_raw| treat| cluster_id| cov_arm| cov_year| cov_grade,item_response_warehouse_12,FALSE,0.6977,0.3102,0.3102,0,0,1
+dimaro_2024_angola_portuguese,396400,2,39640,50,10,7928,0.2,id| item| resp| resp_raw| treat| cluster_id| cov_arm| cov_year| cov_grade,item_response_warehouse_12,FALSE,0.7313,0.4363,0.4363,0,0,1
 ding_2014_eri,21121,5,1243,17,16.9919549477072,1242.41176470588,0.999526761629833,id| item| resp| cov_marital| cov_work_years| cov_weekly_hours,item_response_warehouse_8,FALSE,0.3821,0.5871,0.5871,0,0.0217,2
 ding_2014_mbi,18554,7,1238,15,14.9870759289176,1236.93333333333,0.999138395261174,id| item| resp| cov_marital| cov_work_years| cov_weekly_hours,item_response_warehouse_8,FALSE,0.5007,0.4689,0.4689,0,0.0218,2
 ding_2014_overcommitment,7458,4,1243,6,6,1243,1,id| item| resp| cov_marital| cov_work_years| cov_weekly_hours,item_response_warehouse_8,FALSE,0.1604,0.4506,0.4506,0,0.0217,2
@@ -2690,6 +2694,23 @@ emobank_buechel_2017,318519,5,10548,6,30.1970989761092,53086.5,5.03284982935154,
 emoji_scheffler_2024,16370,101,107,5,152.990654205607,3274,30.5981308411215,id| rt| item| rater| resp,item_response_warehouse_2,FALSE,0.1397,0.245,0.245,0,0,0
 emotion_pcmrs,16256,5,2032,8,8,2032,1,resp| item| id,item_response_warehouse,FALSE,0.351,0.497,0.497,0,0,0
 EMSC_Kuan-chin_2023,685,5,99,7,6.91919191919192,97.8571428571429,0.988455988455988,id| item| resp,item_response_warehouse,FALSE,0.2104,0.6988,0.6988,0,0,0
+enamed_2025,8011980,2,89022,90,90,89022,1,id| item| resp| resp_raw| cov_group| cov_booklet,item_response_warehouse_12,FALSE,0.8707,0.2399,0.2399,0.0444,0,0
+encceja_2013_ef_ci,946908,2,32652,29,29,32652,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.8027,0.219,0.2195,0,0,0
+encceja_2013_ef_hg,974313,2,33597,29,29,33597,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.754,0.2849,0.2861,0,0,0
+encceja_2013_ef_lp,936387,2,34681,27,27,34681,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.5594,0.2285,0.2285,0,0,0
+encceja_2013_ef_ma,1016640,2,33888,30,30,33888,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.811,0.1943,0.195,0,0,0
+encceja_2014_ef_ci,1008180,2,33606,30,30,33606,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.7904,0.2176,0.2195,0,0,0
+encceja_2014_ef_hg,1043970,2,34799,30,30,34799,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.7846,0.2306,0.2366,0,0,0
+encceja_2014_ef_lp,1153020,2,38434,30,30,38434,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.5971,0.1994,0.2074,0,0,0
+encceja_2014_ef_ma,1051770,2,35059,30,30,35059,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.5846,0.1495,0.1522,0,0,0
+encceja_2017_ef_ci,2418540,2,80618,30,30,80618,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.7992,0.2241,0.2241,0,0,0
+encceja_2017_ef_hg,2466780,2,82226,30,30,82226,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.6984,0.3034,0.3091,0,0,0
+encceja_2017_ef_lp,2472630,2,82421,30,30,82421,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.6764,0.2491,0.2527,0,0,0
+encceja_2017_ef_ma,2408940,2,80298,30,30,80298,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.6546,0.1615,0.1689,0,0,0
+encceja_2017_em_ch,12938640,2,431288,30,30,431288,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.6586,0.3074,0.3074,0,0,0
+encceja_2017_em_cn,13280550,2,442685,30,30,442685,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.8893,0.1741,0.1783,0,0,0
+encceja_2017_em_lc,12865170,2,428839,30,30,428839,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.6994,0.2161,0.217,0,0,0
+encceja_2017_em_mt,12453450,2,415115,30,30,415115,1,id| item| resp| resp_raw| resp_miss| position| booklet,item_response_warehouse_12,FALSE,0.7335,0.1627,0.1627,0,0,0
 encceja_2018_ef_ci,3475140,2,115838,30,30,115838,1,id| item| resp| resp_raw| position| booklet,item_response_warehouse_6,FALSE,0.7511,0.1921,0.2011,0,0,0
 encceja_2018_ef_hg,3440190,2,114673,30,30,114673,1,id| item| resp| resp_raw| position| booklet,item_response_warehouse_6,FALSE,0.6337,0.189,0.1962,0,0,0
 encceja_2018_ef_lp,3656130,2,121871,30,30,121871,1,id| item| resp| resp_raw| position| booklet,item_response_warehouse_6,FALSE,0.7764,0.1531,0.1573,0,0,0
@@ -3507,6 +3528,7 @@ gilbert_meta_96,1032,7,86,6,12,172,2,id| treat| cov_male| cov_repeat_year| item|
 gilbert_meta_97,180471,6,8609,12,20.9630619119526,15039.25,1.74692182599605,id| treat| cov_age| cov_sex| cov_eth| cov_nationality| cov_language| item| resp| wave,item_response_warehouse,TRUE,0.1899,0.5036,0.5036,0,0.0811,4
 gilbert_meta_98,90204,6,8608,6,10.4790892193309,15034,1.74651486988848,id| treat| cov_age| cov_sex| cov_eth| cov_nationality| cov_language| item| resp| wave,item_response_warehouse,TRUE,0.1997,0.4329,0.4329,0,0.0811,4
 gilbert_meta_99,99825,4,6737,7,14.8174261540745,14260.7142857143,2.11677516486779,id| cluster_id| treat| wave| cov_female| cov_12_or_younger| item| resp,item_response_warehouse,TRUE,0.8916,0.1337,0.1337,0.1429,0,1
+gilligan_2022_triage_math,576077,3,10915,67,52.7784699954192,8598.16417910448,0.787738358140584,id| item| resp| wave| cov_form| cov_female,item_response_warehouse_12,TRUE,0.9837,0.2292,0.2292,0.1642,0,1
 gillman_2023_appraisals,6468,6,405,16,15.9703703703704,404.25,0.998148148148148,id| item| resp| cov_age| cov_sex,item_response_warehouse_3,FALSE,0.2921,0.3446,0.3446,0,0.037,2
 gillman_2023_pss,4040,5,404,10,10,404,1,id| item| resp| cov_age| cov_sex,item_response_warehouse_3,FALSE,0.3137,0.3149,0.3805,0,0.0371,2
 gimenez_espert_2026_aco,2298,5,193,12,11.9067357512953,191.5,0.992227979274611,id| item| resp,item_response_warehouse_5,FALSE,0.8041,0.3703,0.3703,0,0,0
@@ -4517,8 +4539,206 @@ inciso_2026_euia_cp,1608,5,402,4,4,402,1,id| item| resp,item_response_warehouse_
 inciso_2026_euia_fu,1608,7,402,4,4,402,1,id| item| resp,item_response_warehouse_10,FALSE,0.2799,0.4733,0.4733,0,0,0
 inciso_2026_euia_mo,2412,7,402,6,6,402,1,id| item| resp,item_response_warehouse_10,FALSE,0.1206,0.735,0.735,0,0,0
 inciso_2026_euia_pdc,2412,7,402,6,6,402,1,id| item| resp,item_response_warehouse_10,FALSE,0.1198,0.751,0.751,0,0,0
+inee_2005_excale_g06_ee,193920,2,4848,40,40,4848,1,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.763,0.3848,0.3848,0.025,0,1
+inee_2005_excale_g06_esp,2724288,2,92598,486,29.4205922374133,5605.53086419753,0.060536198019369,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.7574,0.2837,0.2839,0,0,1
+inee_2005_excale_g06_mat,2618304,2,93123,563,28.1166199542541,4650.62877442274,0.0499407103983198,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.8192,0.3463,0.3484,0,0,1
+inee_2005_excale_g09_ee,503280,3,11701,86,43.0117084009914,5852.09302325581,0.500136144197574,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.4732,0.3076,0.3076,0.1163,0,1
+inee_2005_excale_g09_esp,3787063,2,103355,353,36.6413139180494,10728.223796034,0.103799756141783,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.7561,0.2515,0.2527,0,0,1
+inee_2005_excale_g09_mat,3917957,2,103227,428,37.9547695854767,9154.10514018692,0.0886793681903661,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.8819,0.2168,0.2199,0.0023,0,1
+inee_2006_excale_g03_civ,278102,2,12290,46,22.6283157038242,6045.69565217391,0.491919906604875,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.5334,0.3369,0.3369,0,0,1
+inee_2006_excale_g03_cn,1200898,2,35152,152,34.1630063723259,7900.6447368421,0.224756620870565,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.5792,0.3338,0.3338,0,0,1
+inee_2006_excale_g03_ee,111277,2,3793,30,29.3374637490113,3709.23333333333,0.977915458300378,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.8749,0.3545,0.3545,0.1,0,1
+inee_2006_excale_g03_esp,1793996,2,46130,364,38.8900065033601,4928.56043956044,0.106840677207033,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.7483,0.2923,0.2923,0,0,1
+inee_2006_excale_g03_geog,194452,2,8223,32,23.6473306579107,6076.625,0.738979083059711,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.5004,0.3415,0.3415,0,0,1
+inee_2006_excale_g03_hist,312513,2,14147,52,22.0904078603237,6009.86538461538,0.424815535775457,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.479,0.2657,0.2657,0,0,1
+inee_2006_excale_g03_mat,1608248,2,51593,248,31.1718256352606,6484.87096774194,0.12569284530347,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6883,0.352,0.352,0,0,1
+inee_2007_excale_g00_lc,216435,3,11713,74,18.4781866302399,2924.7972972973,0.249705224732972,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6433,0.3821,0.3821,0,0,1
+inee_2007_excale_g00_pm,404649,3,12848,126,31.495096513076,3211.5,0.249961083437111,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.8066,0.369,0.369,0.0079,0,1
+inee_2008_excale_g09_bio,889677,2,11887,100,74.8445360477833,8896.77,0.748445360477833,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.7984,0.2518,0.2546,0,0,1
+inee_2008_excale_g09_fce,1962626,2,34934,225,56.1809698288201,8722.78222222222,0.2496931992392,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.8001,0.2862,0.2869,0,0,1
+inee_2009_excale_g06_civ,662195,2,12050,55,54.9539419087137,12039.9090909091,0.999162580158431,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6625,0.3254,0.3254,0,0,1
+inee_2009_excale_g06_cn,1413015,2,28202,117,50.103361463726,12077.0512820513,0.428233858664325,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6163,0.3176,0.3187,0,0,1
+inee_2010_excale_g03_fce,964329,2,20993,145,45.9357404849235,6650.54482758621,0.316798210240852,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.4971,0.3932,0.3932,0,0,1
+inee_2010_excale_g12_ee,190269,4,6561,29,29,6561,1,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.4617,0.432,0.432,0.1724,0,1
+inee_2010_excale_g12_fc,340964,2,6557,52,52,6557,1,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6634,0.2964,0.2964,0,0,1
+inee_2012_excale_g09_cn,717534,2,19947,72,35.9720258685517,9965.75,0.499611470396551,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.7096,0.2365,0.2369,0,0,1
+inee_2013_excale_g06_fce,547012,2,10326,106,52.9742397830719,5160.49056603774,0.499756979085584,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6862,0.3527,0.3537,0,0,1
+inee_2015_planea_g06_lc,9585751,2,203060,284,47.206495617059,33752.6443661972,0.166220054989644,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6602,0.3042,0.3042,0,0,1
+inee_2015_planea_g06_mat,10005873,2,204284,294,48.9802089248301,34033.5816326531,0.166599350084456,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6977,0.3476,0.3476,0,0,1
+inee_2015_planea_g09_lc,12459929,2,264024,284,47.1924105384359,43872.9894366197,0.16617045964238,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.7139,0.2848,0.2856,0,0,1
+inee_2015_planea_g09_mat,12714269,2,267910,285,47.4572393714307,44611.4701754386,0.166516629373441,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.5945,0.2839,0.2839,0,0,1
+inee_2017_planea_g12_lc,5736015,2,116271,148,49.3331527207988,38756.8581081081,0.333332112978371,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.713,0.2773,0.2773,0,0,1
+inee_2017_planea_g12_mat,5468532,2,110848,148,49.3336099884527,36949.5405405405,0.33333520262468,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6596,0.3117,0.3117,0,0,1
+inee_2018_planea_g00_lc,55000,3,2199,50,25.0113688040018,1100,0.500227376080036,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.6987,0.3779,0.3779,0,0,1
+inee_2018_planea_g00_pm,27858,3,2177,32,12.7965089572807,870.5625,0.399890904915021,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.4991,0.3514,0.3514,0,0,1
+inee_2018_planea_g06_ee,237030,3,7901,30,30,7901,1,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.5824,0.3631,0.3631,0.0333,0,1
+inee_2018_planea_g06_fce,4509678,2,93992,96,47.9793812239339,46975.8125,0.499785221082645,id| item| resp| wave| cov_year| cov_form| cov_female,item_response_warehouse_13,TRUE,0.4438,0.4464,0.4464,0,0,1
+inep_2004_enade_cg12,3033805,2,128267,160,23.6522644171923,18961.28125,0.147826652607452,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8184,0.2312,0.2312,0.0187,0,0
+inep_2004_enade_cg17,1835272,2,77930,170,23.5502630565892,10795.7176470588,0.138530959156407,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7092,0.2411,0.2411,0,0,0
+inep_2004_enade_cg19,2827018,2,125477,156,22.5301688755708,18121.9102564103,0.144424159458787,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.732,0.1954,0.1954,0,0,0
+inep_2004_enade_cg23,5971765,2,268369,153,22.2520671165448,39031.1437908497,0.145438347166959,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7926,0.1869,0.1869,0,0,0
+inep_2004_enade_cg27,465134,2,16404,188,28.3549134357474,2474.1170212766,0.150824007636954,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8516,0.2314,0.2314,0.0213,0,0
+inep_2004_enade_cg28,2313740,2,106264,153,21.7735074907777,15122.4836601307,0.142310506475671,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7264,0.2004,0.2004,0,0,0
+inep_2004_enade_cg35,1948714,2,90311,84,21.5778144412087,23198.9761904762,0.256878743347723,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.789,0.2224,0.2224,0,0,0
+inep_2004_enade_cg36,3382954,2,141369,166,23.9299563553537,20379.2409638554,0.144156363586468,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8753,0.1705,0.1705,0.012,0,0
+inep_2004_enade_cg38,3610089,2,159272,165,22.6661874026822,21879.3272727273,0.137370832743529,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.737,0.2515,0.2518,0,0,0
+inep_2004_enade_cg5,1685864,2,75460,157,22.3411608799364,10737.9872611465,0.142300387770295,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8041,0.1883,0.1883,0,0,0
+inep_2004_enade_cg51,487165,2,21170,164,23.0120453471894,2970.51829268293,0.140317349677984,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7578,0.2127,0.2127,0,0,0
+inep_2004_enade_cg52,178874,2,5118,104,34.9499804611176,1719.94230769231,0.336057504433823,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8333,0.2228,0.2228,0,0,0
+inep_2004_enade_cg6,2251237,2,98154,160,22.9357642072661,14070.23125,0.143348526295413,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7781,0.2169,0.2169,0,0,0
+inep_2004_enade_fg,53069543,2,6812766,150,7.78972050412417,353796.953333333,0.0519314700274945,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8647,0.1713,0.1721,0,0,0
+inep_2005_enade_cg14,218685,2,8838,113,24.7437202987101,1935.26548672566,0.21897097609478,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.7333,0.1953,0.2194,0,0,0
+inep_2005_enade_cg15,314432,2,18496,34,17,9248,0.5,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.38,0.1201,0.1201,0,0,0
+inep_2005_enade_cg16,1210426,2,53621,119,22.5737304414315,10171.6470588235,0.189695213793542,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.7197,0.1569,0.167,0,0,0
+inep_2005_enade_cg20,3236688,2,124488,52,26,62244,0.5,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8122,0.242,0.242,0,0,0
+inep_2005_enade_cg21,2631359,2,111875,161,23.5205273743017,16343.8447204969,0.14609023213852,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7458,0.2129,0.2129,0,0,0
+inep_2005_enade_cg24,870237,2,35427,49,24.5642306715217,17759.9387755102,0.501310830031055,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5789,0.2524,0.2524,0,0,0
+inep_2005_enade_cg30,582460,2,24502,48,23.7719369847359,12134.5833333333,0.495248687181999,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6013,0.1955,0.1955,0,0,0
+inep_2005_enade_cg32,185720,2,9735,39,19.0775552131484,4762.05128205128,0.489168082388421,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5906,0.2081,0.2081,0,0,0
+inep_2005_enade_cg40,1615388,2,67158,127,24.0535453706185,12719.5905511811,0.18939799504424,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.6133,0.1415,0.1438,0,0,0
+inep_2005_enade_cg54,172464,2,6658,52,25.9032742565335,3316.61538461538,0.498139889548721,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6558,0.3614,0.3614,0,0,0
+inep_2005_enade_cg57,516248,2,20857,248,24.7517859711368,2081.64516129032,0.0998055885932935,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.9003,0.1635,0.1699,0.004,0,0
+inep_2005_enade_cg58,742416,2,35698,149,20.7971314919603,4982.6577181208,0.139578063704432,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.7742,0.1309,0.1327,0,0,0
+inep_2005_enade_cg59,285396,2,12981,46,21.9856713658424,6204.26086956522,0.477949377518313,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7778,0.1823,0.1824,0,0,0
+inep_2005_enade_cg60,251704,2,11784,116,21.3598099117447,2169.86206896552,0.184136292342627,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.8535,0.1805,0.1867,0,0,0
+inep_2005_enade_cg61,57864,2,2654,59,21.802562170309,980.745762711864,0.369534952039135,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7753,0.202,0.2075,0,0,0
+inep_2005_enade_cg62,308960,2,20092,57,15.3772645829186,5420.35087719298,0.26977657163015,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7695,0.2092,0.212,0,0,0
+inep_2005_enade_cg63,208107,2,10258,123,20.2872879703646,1691.92682926829,0.16493730057207,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.792,0.1555,0.1661,0,0,0
+inep_2005_enade_cg64,112286,2,5139,91,21.8497762210547,1233.91208791209,0.240107431000601,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.7163,0.1905,0.1945,0,0,0
+inep_2005_enade_cg7,987068,2,38787,102,25.4484234408436,9677.13725490196,0.249494347459251,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.5994,0.2152,0.2222,0,0,0
+inep_2005_enade_cg9,2084245,2,84269,123,24.7332352347838,16945.081300813,0.201083213290926,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.7111,0.2032,0.2047,0,0,0
+inep_2006_enade_cg1,16473731,2,810110,124,20.3351779387984,132852.669354839,0.163993370474181,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7087,0.2101,0.2101,0,0,0
+inep_2006_enade_cg13,1236754,2,59501,129,20.7854321776105,9587.24031007752,0.161127381221787,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6196,0.1968,0.1968,0,0,0
+inep_2006_enade_cg18,4033011,2,183115,130,22.0244709608716,31023.1615384615,0.16941900739132,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7223,0.2251,0.2251,0,0,0
+inep_2006_enade_cg2,14877507,2,708247,129,21.006099566959,115329.511627907,0.162837981139217,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.652,0.2364,0.2364,0,0,0
+inep_2006_enade_cg22,5621843,2,317326,108,17.7163012170449,52054.1018518519,0.164039826083749,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7647,0.1411,0.1411,0,0,0
+inep_2006_enade_cg26,903040,2,46543,121,19.402273166749,7463.14049586777,0.160349365014455,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.745,0.1953,0.1953,0,0,0
+inep_2006_enade_cg29,907204,2,42938,125,21.1282314034189,7257.632,0.169025851227351,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7567,0.2411,0.2411,0,0,0
+inep_2006_enade_cg39,80649,2,3646,45,22.1198573779484,1792.2,0.491552386176632,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6252,0.268,0.268,0,0,0
+inep_2006_enade_cg43,164878,2,7372,45,22.3654367878459,3663.95555555556,0.497009706396576,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5988,0.2549,0.2549,0,0,0
+inep_2006_enade_cg55,1246771,2,59703,144,20.8828869571043,8658.13194444445,0.145020048313225,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7799,0.1878,0.1878,0,0,0
+inep_2006_enade_cg65,31017,2,1283,48,24.1753702260327,646.1875,0.503653546375682,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.791,0.1958,0.1958,0.0208,0,0
+inep_2006_enade_cg66,99327,2,4677,43,21.2373316228351,2309.93023255814,0.493891433089189,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.701,0.1896,0.1909,0,0,0
+inep_2006_enade_cg67,302183,2,13901,134,21.7382202719229,2255.09701492537,0.162225524417335,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7479,0.197,0.197,0,0,0
+inep_2006_enade_cg68,457116,2,20778,22,22,20778,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6194,0.203,0.203,0,0,0
+inep_2006_enade_cg8,1958773,2,95274,128,20.5593656191616,15302.9140625,0.1606200438997,id| item| resp| resp_raw| wave| cov_group| cov_year| cov_track,item_response_warehouse_13,TRUE,0.6778,0.248,0.248,0,0,0
+inep_2007_enade_cg69,378307,2,18482,125,20.4689427551131,3026.456,0.163751542040905,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7056,0.1751,0.1751,0,0,0
+inep_2007_enade_cg70,19510,2,898,42,21.7260579064588,464.52380952381,0.517287093010924,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5883,0.2086,0.2086,0,0,0
+inep_2008_enade_cg71,42872,2,2066,41,20.7512100677638,1045.65853658537,0.506127074823507,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6583,0.194,0.194,0,0,0
+inep_2008_enade_cg72,1081176,2,55287,96,19.5557002550328,11262.25,0.203705210989925,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5922,0.1836,0.1836,0,0,0
+inep_2008_enade_cg73,131181,2,5872,66,22.3400885558583,1987.59090909091,0.338486190240277,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7658,0.1965,0.1965,0,0,0
+inep_2008_enade_cg74,24613,2,1091,45,22.5600366636114,546.955555555556,0.501334148080253,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5779,0.1913,0.1913,0,0,0
+inep_2008_enade_cg75,43822,2,2069,42,21.1802803286612,1043.38095238095,0.504292388777647,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7632,0.1633,0.1633,0,0,0
+inep_2008_enade_cg76,125372,2,7057,70,17.7656227858864,1791.02857142857,0.253794611226948,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6074,0.1681,0.1681,0,0,0
+inep_2008_enade_cg77,20676,2,1004,41,20.593625498008,504.292682926829,0.502283548731902,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6947,0.1808,0.1808,0,0,0
+inep_2008_enade_cg78,19068,2,1197,31,15.9298245614035,615.096774193548,0.513865308432371,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6117,0.1563,0.1563,0,0,0
+inep_2008_enade_cg79,357404,2,18280,97,19.5516411378556,3684.57731958763,0.201563310699542,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8148,0.1575,0.1575,0,0,0
+inep_2008_enade_cg80,23120,2,1094,42,21.1334552102377,550.47619047619,0.503177505005659,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7668,0.1883,0.1883,0,0,0
+inep_2009_enade_cg81,505739,2,23335,108,21.6729805013928,4682.76851851852,0.200675745383266,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7891,0.2281,0.2281,0,0,0
+inep_2009_enade_cg82,26128,2,1136,23,23,1136,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.3732,0.2112,0.2112,0,0,0
+inep_2009_enade_cg83,186567,2,8047,96,23.1846650925811,1943.40625,0.24150692804772,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7325,0.2114,0.2114,0,0,0
+inep_2009_enade_cg84,878815,2,43161,105,20.3613215634485,8369.66666666667,0.193917348223319,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6756,0.2161,0.2161,0,0,0
+inep_2009_enade_cg85,1305420,2,66190,105,19.7223145490255,12432.5714285714,0.187831567133576,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.652,0.1873,0.1873,0,0,0
+inep_2009_enade_cg86,2580655,2,135051,95,19.1087441040792,27164.7894736842,0.201144674779781,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7507,0.1721,0.1721,0,0,0
+inep_2009_enade_cg87,703217,2,36823,98,19.0972218450425,7175.68367346939,0.194869610663699,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6605,0.2123,0.2123,0,0,0
+inep_2009_enade_cg88,383662,2,18478,85,20.7631778330988,4513.67058823529,0.244272680389398,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7811,0.2046,0.2046,0,0,0
+inep_2009_enade_cg89,33741,2,1467,23,23,1467,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5958,0.2276,0.2276,0,0,0
+inep_2010_enade_cg90,152945,2,7535,101,20.2979429329794,1514.30693069307,0.200969732009697,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6985,0.1878,0.1878,0,0,0
+inep_2010_enade_cg91,169982,2,7697,108,22.0841886449266,1573.90740740741,0.204483228193765,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7021,0.1643,0.1643,0,0,0
+inep_2010_enade_cg92,719414,2,34273,107,20.9906923817582,6723.4953271028,0.196174695156619,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.637,0.1591,0.1591,0,0,0
+inep_2011_enade_cg1401,38395,2,1756,66,21.8650341685649,581.742424242424,0.331288396493408,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6476,0.2266,0.2266,0,0,0
+inep_2011_enade_cg1402,240233,2,11284,85,21.2897022332506,2826.27058823529,0.250467085097066,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.633,0.2218,0.2218,0,0,0
+inep_2011_enade_cg1501,235749,2,10956,86,21.5177984665936,2741.26744186047,0.25020695891388,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7766,0.1781,0.1781,0,0,0
+inep_2011_enade_cg1502,407975,2,19717,83,20.6915352234113,4915.36144578313,0.249295605101341,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6888,0.1847,0.1847,0,0,0
+inep_2011_enade_cg1503,5170,2,235,22,22,235,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7362,0.2289,0.2289,0,0,0
+inep_2011_enade_cg1601,538252,2,25066,86,21.4733902497407,6258.74418604651,0.24969058429931,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7607,0.1848,0.1848,0,0,0
+inep_2011_enade_cg1602,1192118,2,57675,83,20.6695795405288,14362.8674698795,0.249031078801552,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6292,0.2068,0.2068,0,0,0
+inep_2011_enade_cg2001,10640504,2,459927,93,23.1352018907348,114414.021505376,0.248765611728332,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7348,0.2511,0.2511,0,0,0
+inep_2011_enade_cg2401,124378,2,5024,100,24.7567675159236,1243.78,0.247567675159236,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7722,0.2795,0.2795,0,0,0
+inep_2011_enade_cg2402,1307952,2,57005,93,22.9445136391545,14064,0.246715200421016,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5381,0.247,0.247,0,0,0
+inep_2011_enade_cg2501,322811,2,14647,89,22.039393732505,3627.08988764045,0.247633637443876,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6669,0.2712,0.2712,0,0,0
+inep_2011_enade_cg3001,205204,2,8275,99,24.7980664652568,2072.76767676768,0.250485519851079,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6825,0.2412,0.2413,0,0,0
+inep_2011_enade_cg3002,840872,2,36104,94,23.2902725459783,8945.44680851064,0.247768856872109,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6365,0.2258,0.2258,0,0,0
+inep_2011_enade_cg3201,110770,2,4541,97,24.3933054393305,1141.9587628866,0.251477375663201,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6369,0.2694,0.2694,0,0,0
+inep_2011_enade_cg3202,316089,2,13743,92,23,3435.75,0.25,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6628,0.2495,0.2495,0,0,0
+inep_2011_enade_cg3501,2476974,2,112681,109,21.9821797818621,22724.5321100917,0.201671374145524,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7187,0.2295,0.2295,0,0,0
+inep_2011_enade_cg4004,770659,2,36438,85,21.1498710137768,9066.57647058824,0.248822011926786,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6549,0.2008,0.2008,0,0,0
+inep_2011_enade_cg4005,103916,2,5044,82,20.6019032513878,1267.26829268293,0.2512427225779,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6889,0.1802,0.1802,0,0,0
+inep_2011_enade_cg4006,883266,2,44243,80,19.9639717017381,11040.825,0.249549646271727,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7577,0.1619,0.1619,0,0,0
+inep_2011_enade_cg4007,36414,2,1734,21,21,1734,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.4666,0.175,0.175,0,0,0
+inep_2011_enade_cg4301,238919,2,9471,99,25.2263752507655,2413.32323232323,0.254811871219853,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7455,0.227,0.227,0,0,0
+inep_2011_enade_cg5401,190476,2,7950,96,23.9592452830189,1984.125,0.249575471698113,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7217,0.2476,0.2476,0,0,0
+inep_2011_enade_cg5402,222120,2,9373,96,23.6978555425157,2313.75,0.246852661901206,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5953,0.2434,0.2442,0,0,0
+inep_2011_enade_cg5710,2985003,2,152307,96,19.598593629971,31093.78125,0.204152016978865,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7587,0.1875,0.1875,0,0,0
+inep_2011_enade_cg5901,10320,2,516,20,20,516,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.531,0.1792,0.1792,0,0,0
+inep_2011_enade_cg5902,1365586,2,65212,104,20.9407164325584,13130.6346153846,0.201353042620754,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7767,0.1931,0.1931,0,0,0
+inep_2011_enade_cg6008,567074,2,25759,111,22.0145968399394,5108.77477477477,0.198329701260716,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7622,0.1768,0.1768,0,0,0
+inep_2011_enade_cg6009,61645,2,2748,45,22.4326783114993,1369.88888888889,0.498503962477762,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6938,0.153,0.153,0,0,0
+inep_2011_enade_cg6208,1868285,2,84373,108,22.1431619119861,17298.9351851852,0.205029276962834,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7497,0.2084,0.2084,0,0,0
+inep_2011_enade_cg6209,14976,2,832,18,18,832,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7716,0.1266,0.1266,0,0,0
+inep_2011_enade_cg6214,2646,2,147,18,18,147,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7483,0.1378,0.1378,0,0,0
+inep_2011_enade_cg6306,273102,2,12443,59,21.9482439926063,4628.84745762712,0.372004135467903,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7266,0.175,0.1781,0,0,0
+inep_2011_enade_cg6307,592889,2,28998,103,20.4458583350576,5756.20388349515,0.198503478981142,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7713,0.1842,0.1842,0,0,0
+inep_2011_enade_cg6310,11476,2,604,19,19,604,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5894,0.1937,0.1937,0,0,0
+inep_2011_enade_cg6405,190796,2,8570,112,22.263243873979,1703.53571428571,0.198778963160527,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7148,0.1928,0.1928,0,0,0
+inep_2011_enade_cg701,24343,2,986,73,24.6886409736308,333.465753424658,0.338200561282614,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6386,0.3273,0.3273,0,0,0
+inep_2011_enade_cg702,1048333,2,49257,85,21.2829242544207,12333.3294117647,0.250387344169655,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6063,0.1877,0.1877,0,0,0
+inep_2011_enade_cg901,19866,2,903,22,22,903,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.4341,0.3089,0.3089,0,0,0
+inep_2011_enade_cg902,627576,2,26149,24,24,26149,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5761,0.2771,0.2771,0,0,0
+inep_2012_enade_cg803,884189,2,36278,97,24.3725949611335,9115.35051546392,0.251263865578696,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6798,0.2332,0.2332,0,0,0
+inep_2012_enade_cg804,1183740,2,53072,89,22.3044166415436,13300.4494382022,0.250611422938692,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7641,0.2408,0.2408,0,0,0
+inep_2012_enade_cg93,454095,2,22143,83,20.5073838233302,5471.02409638554,0.247076913534098,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.693,0.2176,0.2176,0,0,0
+inep_2012_enade_cg94,1123345,2,53389,85,21.0407574594017,13215.8235294118,0.247538323051785,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.654,0.1778,0.1778,0,0,0
+inep_2014_enade_cg3502,1523938,2,70518,64,21.6106242377833,23811.53125,0.337666003715364,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7091,0.2307,0.2307,0,0,0
+inep_2014_enade_cg5806,1134090,2,52994,87,21.400347209118,13035.5172413793,0.245981002403655,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7383,0.1792,0.1792,0,0,0
+inep_2014_enade_cg5809,43632,2,2424,18,18,2424,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6469,0.2092,0.2092,0,0,0
+inep_2014_enade_cg5814,395045,2,16654,96,23.7207277530924,4115.05208333333,0.247090914094712,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7605,0.2191,0.2191,0,0,0
+inep_2014_enade_cg903,29067,2,1205,48,24.1219917012448,605.5625,0.502541493775934,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6731,0.2146,0.2146,0,0,0
+inep_2014_enade_cg904,854292,2,36671,70,23.2961195495078,12204.1714285714,0.332801707850111,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5927,0.2395,0.2395,0,0,0
+inep_2014_enade_cg905,546220,2,22745,72,24.0149483402946,7586.38888888889,0.333540949170758,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6317,0.246,0.246,0,0,0
+inep_2014_enade_cg906,163615,2,7387,67,22.149045620685,2442.01492537313,0.330582770457985,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5352,0.246,0.246,0,0,0
+inep_2015_enade_cg100,206578,2,9350,66,22.0939037433155,3129.9696969697,0.334756117322962,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7059,0.2457,0.2457,0,0,0
+inep_2015_enade_cg101,302206,2,12604,72,23.9769914312917,4197.30555555556,0.333013769879051,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6092,0.2721,0.2721,0,0,0
+inep_2015_enade_cg102,126734,2,5655,67,22.4109637488948,1891.55223880597,0.334491996252161,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6016,0.1947,0.1947,0,0,0
+inep_2015_enade_cg103,159077,2,7145,67,22.2641007697691,2374.28358208955,0.332300011489091,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7445,0.1699,0.1699,0,0,0
+inep_2015_enade_cg104,165208,2,7699,65,21.4583712170412,2541.66153846154,0.33012878795448,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7707,0.2111,0.2111,0,0,0
+inep_2015_enade_cg105,116197,2,5949,59,19.5321902840814,1969.4406779661,0.331054072611549,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7097,0.171,0.171,0,0,0
+inep_2015_enade_cg106,317554,2,15147,64,20.9648115138311,4961.78125,0.327575179903611,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7076,0.248,0.248,0,0,0
+inep_2016_enade_cg95,388063,2,16775,69,23.1334128166915,5624.10144927536,0.335266852415819,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8334,0.1829,0.1829,0.0145,0,0
+inep_2017_enade_cg4003,142175,2,7665,37,18.5485975212003,3842.56756756757,0.501313446518926,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5381,0.2153,0.2153,0,0,0
+inep_2017_enade_cg6002,118778,2,5241,68,22.663232207594,1746.73529411765,0.333282826582264,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.8318,0.1671,0.1671,0,0,0
+inep_2017_enade_cg6407,127224,2,5301,48,24,2650.5,0.5,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.6002,0.3155,0.3155,0,0,0
+inep_2017_enade_cg6409,160496,2,7260,44,22.1068870523416,3647.63636363636,0.502429251189582,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.5669,0.195,0.195,0,0,0
+inep_2019_enade_cg6410,36560,2,1565,45,23.3610223642173,812.444444444444,0.519133830315939,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.7682,0.178,0.178,0,0,0
+inep_2023_enade_cg6411,101664,2,4236,24,24,4236,1,id| item| resp| resp_raw| wave| cov_group| cov_year,item_response_warehouse_13,TRUE,0.577,0.2313,0.2313,0,0,0
+inep_2025_pnd_cg1402,527400,2,10548,100,50,5274,0.5,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.7205,0.3112,0.3204,0,0,0
+inep_2025_pnd_cg1502,730050,2,14601,100,50,7300.5,0.5,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.8485,0.337,0.3412,0,0,0
+inep_2025_pnd_cg1602,2135000,2,42700,100,50,21350,0.5,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.7563,0.2577,0.2592,0,0,0
+inep_2025_pnd_cg2001,18833638,2,392242,98,48.0153527669143,192179.979591837,0.489952579254227,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.8256,0.2985,0.3038,0,0,0
+inep_2025_pnd_cg2402,2273659,2,46397,99,49.0044399422376,22966.2525252525,0.494994342850885,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.6914,0.3509,0.3509,0,0,0
+inep_2025_pnd_cg2501,798213,2,16288,99,49.0062008840864,8062.75757575758,0.495012130142287,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.707,0.2779,0.2825,0,0,0
+inep_2025_pnd_cg3002,1556050,2,31753,99,49.0048184423519,15717.6767676768,0.494998166084363,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.5971,0.3636,0.3636,0,0,0
+inep_2025_pnd_cg3202,406550,2,8131,100,50,4065.5,0.5,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.8519,0.2697,0.2884,0.02,0,0
+inep_2025_pnd_cg3502,1939756,2,44063,94,44.0223316614847,20635.7021276596,0.468322677249837,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.8077,0.2316,0.2332,0,0,0
+inep_2025_pnd_cg4005,115414,2,2509,46,46,2509,1,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.6983,0.2602,0.2602,0,0,0
+inep_2025_pnd_cg4301,198536,2,4316,46,46,4316,1,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.7375,0.2316,0.2316,0,0,0
+inep_2025_pnd_cg5402,374389,2,7964,97,47.0101707684581,3859.68041237113,0.4846409357573,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.9259,0.2794,0.3003,0.0309,0,0
+inep_2025_pnd_cg6407,566416,2,11559,99,49.0021628168527,5721.37373737374,0.49497134158437,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.76,0.2718,0.2957,0,0,0
+inep_2025_pnd_cg702,2463849,2,50279,99,49.0035402454305,24887.3636363636,0.494985255004348,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.6292,0.2249,0.2295,0,0,0
+inep_2025_pnd_cg904,2525083,2,51529,99,49.0031438607386,25505.8888888889,0.494981251118572,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.6749,0.3549,0.3605,0,0,0
+inep_2025_pnd_cg905,863419,2,17619,99,49.0049946080935,8721.40404040404,0.494999945536298,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.7177,0.2729,0.282,0,0,0
+inep_2025_pnd_cg906,279697,2,5951,47,47,5951,1,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.6048,0.3023,0.3023,0,0,0
+inep_2025_pnd_fg,20499762,2,758755,57,27.0176301968356,359644.947368421,0.473993512225186,id| item| resp| resp_raw| wave| cov_group| cov_booklet,item_response_warehouse_13,TRUE,0.7517,0.2978,0.2978,0.0175,0,0
 inshrah_2026_fintech_privacy,11550,5,350,33,33,350,1,id| item| resp,item_response_warehouse_7,FALSE,0.1014,0.6276,0.6276,0,0,0
 introversion_extroversion,654108,5,7188,91,91,7188,1,id| item| resp| rt,item_response_warehouse,FALSE,0.5452,0.0929,0.1032,0,0,0
+invalsi_2013_g02_italian,5963820,2,265824,277,22.4352202961358,21530.036101083,0.0809935750763025,id| item| resp| resp_raw| wave| cov_year| cov_female,item_response_warehouse_13,TRUE,0.7562,0.3857,0.3857,0,0,1
+invalsi_2013_g02_math,7699220,2,268758,372,28.647407705073,20696.8279569892,0.077009160497508,id| item| resp| resp_raw| wave| cov_year| cov_female,item_response_warehouse_13,TRUE,0.8401,0.3761,0.3761,0,0,1
+invalsi_2013_g05_italian,11819307,2,273233,546,43.2572456474877,21647.0824175824,0.0792257246290983,id| item| resp| resp_raw| wave| cov_year| cov_female,item_response_warehouse_13,TRUE,0.846,0.3674,0.3674,0.0018,0,1
+invalsi_2013_g05_math,11103452,2,273238,523,40.6365586045865,21230.309751434,0.0776989648271252,id| item| resp| resp_raw| wave| cov_year| cov_female,item_response_warehouse_13,TRUE,0.8951,0.3875,0.3879,0.0019,0,1
+invalsi_2013_g08_italian,7971335,2,140835,283,56.6005254375688,28167.2614840989,0.200001856669854,id| item| resp| resp_raw| wave| cov_year| cov_female,item_response_warehouse_13,TRUE,0.8386,0.3398,0.3398,0.0035,0,1
+invalsi_2013_g08_math,6078776,2,140761,216,43.185086778298,28142.4814814815,0.199930957306935,id| item| resp| resp_raw| wave| cov_year| cov_female,item_response_warehouse_13,TRUE,0.8784,0.3553,0.3553,0.0046,0,1
+invalsi_2013_g10_italian,12011873,2,175538,339,68.4289042828333,35433.2536873156,0.201855174875615,id| item| resp| resp_raw| wave| cov_year| cov_female,item_response_warehouse_13,TRUE,0.8232,0.3416,0.3422,0.0088,0,1
+invalsi_2013_g10_math,7953038,2,175012,226,45.4428153498046,35190.4336283186,0.201074404202675,id| item| resp| resp_raw| wave| cov_year| cov_female,item_response_warehouse_13,TRUE,0.867,0.3867,0.3888,0,0,1
 iowa_gambling_task,66525,4,617,345,107.820097244733,192.826086956522,0.312522020999225,id| item| resp,item_response_warehouse,FALSE,0.6667,0.2805,0.304,0,0,0
 ipip_openpsychometrics_ad,9977,5,1000,10,9.977,997.7,0.9977,id| cov_age| cov_gender| item| resp,item_response_warehouse,FALSE,0.608,0.1395,0.265,0,0.017,2
 ipip_openpsychometrics_as,9988,5,1004,10,9.94820717131474,998.8,0.994820717131474,id| cov_age| cov_gender| item| resp,item_response_warehouse,FALSE,0.5077,0.1124,0.2804,0,0.0169,2
@@ -6019,6 +6239,9 @@ ma_2025_digital_intelligence,1795,5,359,5,5,359,1,id| item| resp,item_response_w
 ma_2025_innovation_capability,1795,5,359,5,5,359,1,id| item| resp,item_response_warehouse_9,FALSE,0.0223,0.7168,0.7168,0,0,0
 ma_2025_response_capability,1077,5,359,3,3,359,1,id| item| resp,item_response_warehouse_9,FALSE,0.0397,0.7997,0.7997,0,0,0
 ma_2025_restorative_capability,1077,5,359,3,3,359,1,id| item| resp,item_response_warehouse_9,FALSE,0.0077,0.7162,0.7162,0,0,0
+ma_2026_aical_math_g4,222589,2,2758,82,80.7066715010877,2714.5,0.984227701232777,id| item| resp| resp_raw| wave| treat| cluster_id| block_id| cov_arm| cov_female,item_response_warehouse_12,TRUE,0.9189,0.2698,0.2783,0.0244,0,1
+ma_2026_aical_math_g5,233216,2,2911,81,80.1154242528341,2879.20987654321,0.989079311763384,id| item| resp| resp_raw| wave| treat| cluster_id| block_id| cov_arm| cov_female,item_response_warehouse_12,TRUE,0.7225,0.3167,0.3191,0.037,0,1
+ma_2026_aical_math_g6,250614,2,3090,82,81.104854368932,3056.26829268293,0.989083589865025,id| item| resp| resp_raw| wave| treat| cluster_id| block_id| cov_arm| cov_female,item_response_warehouse_12,TRUE,0.7852,0.3183,0.3257,0.0244,0.0003,1
 ma_2026_mentoring,7125,5,475,15,15,475,1,id| item| resp| cov_gender| cov_age_group| cov_education| cov_tenure| cov_job_level,item_response_warehouse_12,FALSE,0.0321,0.7953,0.7953,0,0.0042,3
 ma_2026_psec,2845,7,569,5,5,569,1,id| item| resp| cov_gender| cov_teach_years| cov_school_location| cov_school_type| cov_title| cov_head_teacher,item_response_warehouse_7,FALSE,0.01,0.7008,0.7008,0,0,1
 ma_2026_robot_fluency,1425,5,475,3,3,475,1,id| item| resp| cov_gender| cov_age_group| cov_education| cov_tenure| cov_job_level,item_response_warehouse_12,FALSE,0.0116,0.7485,0.7485,0,0.0042,3
@@ -6029,6 +6252,7 @@ ma_2026_tpi,7397,7,569,13,13,569,1,id| item| resp| cov_gender| cov_teach_years| 
 maass_2019_mci_reproduction,7080,0,59,3,120,2360,40,id| item| resp| trial_block| trial_number| cov_mci| itemcov_duration,item_response_warehouse_10,FALSE,0.0235,0.6166,0.6166,0,0,0
 maass_2019_reproduction,57120,0,138,7,413.913043478261,8160,59.1304347826087,id| item| resp| trial_block| trial_number| cov_instruction| cov_pitch| itemcov_duration,item_response_warehouse_10,FALSE,0.025,0.3225,0.3225,0.5714,0,0
 machado_2020_cat_separation,1561,2,223,7,7,223,1,id| item| resp| cov_cat_sex| cov_cat_age| cov_breed| cov_time_with_owner,item_response_warehouse_3,FALSE,0.2197,0.3132,0.3132,0.1429,0.0807,1
+machado_2024_elsrp,52092,4,1447,36,36,1447,1,id| item| resp| cov_age| cov_sample,item_response_warehouse_13,FALSE,0.6042,0.2835,0.2842,0,0.0035,1
 machivallianism_test_main,1469720,5,73486,20,20,73486,1,id| cov_country| cov_education| cov_urban| cov_gender| cov_engnat| cov_age| cov_hand| cov_religion| cov_orientation| cov_race| cov_voted| cov_married| cov_familysize| cov_major| item| resp| rt,item_response_warehouse,FALSE,0.6476,0.0614,0.0845,0,0.8597,10
 machivallianism_test_tipi,728729,7,73264,10,9.94661771129067,72872.9,0.994661771129067,id| cov_country| cov_education| cov_urban| cov_gender| cov_engnat| cov_age| cov_hand| cov_religion| cov_orientation| cov_race| cov_voted| cov_married| cov_familysize| cov_major| item| resp,item_response_warehouse,FALSE,0.502,-0.1004,0.1039,0,0.8597,10
 machivallianism_test_vcl,1175824,2,73489,16,16,73489,1,id| cov_country| cov_education| cov_urban| cov_gender| cov_engnat| cov_age| cov_hand| cov_religion| cov_orientation| cov_race| cov_voted| cov_married| cov_familysize| cov_major| item| resp,item_response_warehouse,FALSE,0.8893,0.4032,0.4032,0.0625,0.8597,10
@@ -8408,8 +8632,6 @@ rezandrea_2026_sustainable_practices,1320,5,165,8,8,165,1,id| item| resp| cov_ge
 rfq8_wozniakprus_2022,4304,7,538,8,8,538,1,id| cov_gender| cov_age| item| resp,item_response_warehouse_2,FALSE,0.1574,0.3207,0.414,0,0.0149,2
 rfq_wozniakprus_2021,4304,7,538,8,8,538,1,id| item| resp| cov_gender| cov_age| cov_area_of_study| cov_nationality,item_response_warehouse_2,FALSE,0.1574,0.3207,0.414,0,0.0688,3
 riasec,10760653,8,145828,74,73.790033464081,145414.22972973,0.997162614379473,id| item| resp,item_response_warehouse,FALSE,0.8162,0.2833,0.2865,0.0946,0,0
-ribar_2026_bfi2,9360,5,156,60,60,156,1,id| item| resp| cov_age,item_response_warehouse_9,FALSE,0.6955,0.0169,0.1242,0,0,1
-ribar_2026_delta,3120,5,156,20,20,156,1,id| item| resp| cov_age,item_response_warehouse_9,FALSE,0.3686,0.5174,0.5174,0,0,1
 ribeiro_2019_academic_motivation,33553,7,1157,29,29,1157,1,id| item| resp| cov_study,item_response_warehouse_5,FALSE,0.6749,0.372,0.372,0,0,0
 ribeiro_2024_msk_hq,2660,5,190,14,14,190,1,id| item| resp| cov_age| cov_gender| cov_bmi| cov_symptom_duration,item_response_warehouse_3,FALSE,0.3684,0.5654,0.5654,0,1,3
 rifelin_2026_c,655,5,131,5,5,131,1,id| item| resp,item_response_warehouse_11,FALSE,0.0897,0.6929,0.6929,0,0,0
@@ -8571,6 +8793,8 @@ rosman_2022_meti_s2,8232,7,588,14,14,588,1,id| item| resp| cov_study| cov_sex| c
 rosman_2022_trust_factors_general,15262,7,1091,14,13.9890009165903,1090.14285714286,0.99921435118502,id| item| resp| cov_study| cov_sex| cov_age_range| cov_education| cov_exp_funding| cov_exp_osp,item_response_warehouse_8,FALSE,0.3287,0.3516,0.3516,0,0.0046,3
 rosman_2022_trust_factors_scientist,15273,7,1091,14,13.9990834097159,1090.92857142857,0.999934529265418,id| item| resp| cov_study| cov_sex| cov_age_range| cov_education| cov_exp_funding| cov_exp_osp,item_response_warehouse_8,FALSE,0.6526,0.2946,0.2946,0,0.0046,3
 rosman_2022_trust_science,8396,6,1092,5,7.68864468864469,1679.2,1.53772893772894,id| item| resp| wave| cov_study| cov_sex| cov_age_range| cov_education| cov_exp_funding| cov_exp_osp,item_response_warehouse_8,TRUE,0.355,0.0671,0.1958,0,0.0046,3
+rossiter_2025_wassce_english,259312,2,4326,510,59.9426722145169,508.454901960784,0.117534651401013,id| item| resp| resp_raw| cov_booklet,item_response_warehouse_12,FALSE,0.9302,0.2993,0.3079,0.0039,0,0
+rossiter_2025_wassce_math,122876,2,3916,471,31.3779366700715,260.883227176221,0.0666198230787081,id| item| resp| resp_raw| cov_booklet,item_response_warehouse_12,FALSE,0.8414,0.2879,0.2927,0.0021,0,0
 rosyid_2025_academic_citizenship,1886,5,189,10,9.97883597883598,188.6,0.997883597883598,id| item| resp| cov_sex| cov_grade| cov_age| cov_part_time_work,item_response_warehouse_4,FALSE,0.2723,0.5465,0.5465,0,0.0265,3
 rosyid_2025_ethical_leadership,1882,5,189,10,9.95767195767196,188.2,0.995767195767196,id| item| resp| cov_sex| cov_grade| cov_age| cov_part_time_work,item_response_warehouse_4,FALSE,0.1516,0.7095,0.7095,0,0.0265,3
 rosyid_2025_prosocial_motivation,942,5,189,5,4.98412698412698,188.4,0.996825396825397,id| item| resp| cov_sex| cov_grade| cov_age| cov_part_time_work,item_response_warehouse_4,FALSE,0.0984,0.4756,0.4756,0,0.0265,3
@@ -8967,6 +9191,65 @@ sebayang_2025_perceived_ease_of_use,800,5,200,4,4,200,1,id| item| resp,item_resp
 sebayang_2025_perceived_usefulness,800,5,200,4,4,200,1,id| item| resp,item_response_warehouse_9,FALSE,0.0825,0.7239,0.7239,0,0,0
 sebayang_2025_privacy_risk,600,5,200,3,3,200,1,id| item| resp,item_response_warehouse_9,FALSE,0.085,0.6661,0.6661,0,0,0
 sebayang_2025_social_influence,800,5,200,4,4,200,1,id| item| resp,item_response_warehouse_9,FALSE,0.075,0.7213,0.7213,0,0,0
+sedu_2023_esdiag_g03_lp,115620,2,10298,40,11.2274228005438,2890.5,0.280685570013595,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.4276,0.3795,0.3795,0,0,1
+sedu_2023_esdiag_g03_mt,115355,2,10277,40,11.2245791573416,2883.875,0.280614478933541,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6411,0.366,0.366,0.05,0,1
+sedu_2023_esdiag_g04_lp,121135,2,10867,40,11.1470507039661,3028.375,0.278676267599153,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5075,0.368,0.368,0,0,1
+sedu_2023_esdiag_g04_mt,120935,2,10851,40,11.1450557552299,3023.375,0.278626393880748,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6457,0.365,0.365,0,0,1
+sedu_2023_esdiag_g05_lp,137240,2,12334,40,11.12696610994,3431,0.2781741527485,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7071,0.2646,0.2689,0,0,1
+sedu_2023_esdiag_g05_mt,136320,2,12272,40,11.1082138200782,3408,0.277705345501956,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.8455,0.2876,0.2905,0,0,1
+sedu_2023_esdiag_g06_cn,438991,2,49308,34,8.90303804656445,12911.5,0.261854060193072,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7842,0.1823,0.185,0,0,1
+sedu_2023_esdiag_g06_geo,361724,2,49250,28,7.34464974619289,12918.7142857143,0.262308919506889,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6465,0.2909,0.2909,0,0,1
+sedu_2023_esdiag_g06_his,360966,2,49176,28,7.34028794533919,12891.6428571429,0.262153140904971,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6169,0.2912,0.2912,0,0,1
+sedu_2023_esdiag_g06_lp,681492,2,49350,52,13.8093617021277,13105.6153846154,0.26556464811784,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6663,0.3451,0.3458,0,0,1
+sedu_2023_esdiag_g06_mt,681294,2,49338,52,13.8087072844461,13101.8076923077,0.265552063162424,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7225,0.2556,0.2556,0,0,1
+sedu_2023_esdiag_g07_cn,600642,2,54132,42,11.0958767457327,14301,0.264187541565063,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7172,0.2001,0.2026,0,0,1
+sedu_2023_esdiag_g07_geo,596490,2,53842,42,11.0785260577245,14202.1428571429,0.26377442994582,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6349,0.2656,0.2761,0,0,1
+sedu_2023_esdiag_g07_his,597840,2,53938,42,11.0838369980348,14234.2857142857,0.26390088090559,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5746,0.2161,0.2161,0,0,1
+sedu_2023_esdiag_g07_lp,756746,2,54288,52,13.9394709696434,14552.8076923077,0.268066749416219,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6225,0.3246,0.3259,0,0,1
+sedu_2023_esdiag_g07_mt,754248,2,54154,52,13.9278354322857,14504.7692307692,0.267842989082417,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.73,0.2674,0.2677,0,0,1
+sedu_2023_esdiag_g08_cn,627654,2,57254,42,10.9626226988507,14944.1428571429,0.261014826163113,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7042,0.2106,0.2112,0,0,1
+sedu_2023_esdiag_g08_geo,624579,2,57034,42,10.950994143844,14870.9285714286,0.26073795580581,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5838,0.2881,0.2887,0,0,1
+sedu_2023_esdiag_g08_his,624429,2,57033,42,10.9485560991005,14867.3571428571,0.260679907121441,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6405,0.2783,0.2786,0,0,1
+sedu_2023_esdiag_g08_lp,789038,2,57444,52,13.7357774528236,15173.8076923077,0.264149566400454,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.683,0.3007,0.3007,0,0,1
+sedu_2023_esdiag_g08_mt,784462,2,57211,52,13.7117337574942,15085.8076923077,0.263687187644119,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6893,0.2456,0.2475,0,0,1
+sedu_2023_esdiag_g09_cn,669714,2,61435,42,10.9011801090584,15945.5714285714,0.259551907358532,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6813,0.2283,0.2283,0,0,1
+sedu_2023_esdiag_g09_geo,665502,2,61138,42,10.8852432202558,15845.2857142857,0.259172457625138,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7034,0.269,0.273,0,0,1
+sedu_2023_esdiag_g09_his,664956,2,61107,42,10.8818302322156,15832.2857142857,0.259091196005134,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5644,0.2443,0.2492,0,0,1
+sedu_2023_esdiag_g09_lp,838268,2,61505,52,13.6292659133404,16120.5384615385,0.262101267564238,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6407,0.3562,0.3562,0,0,1
+sedu_2023_esdiag_g09_mt,836564,2,61417,52,13.6210495465425,16087.7692307692,0.261943260510432,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6756,0.2719,0.2719,0,0,1
+sedu_2023_esdiag_g10_bio,286292,2,71573,8,4,35786.5,0.5,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7043,0.1621,0.1665,0,0,1
+sedu_2023_esdiag_g10_fis,1366353,2,144053,38,9.48507146675182,35956.6578947368,0.24960714386189,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6371,0.2453,0.2497,0,0,1
+sedu_2023_esdiag_g10_geo,314715,2,73902,38,4.25854510026792,8281.97368421053,0.11206697632284,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.585,0.271,0.2713,0,0,1
+sedu_2023_esdiag_g10_his,315201,2,73974,38,4.26097007056533,8294.76315789474,0.112130791330667,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.469,0.3484,0.3484,0,0,1
+sedu_2023_esdiag_g10_lp,2169910,2,144697,60,14.9962335086422,36165.1666666667,0.249937225144037,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5726,0.3588,0.3588,0,0,1
+sedu_2023_esdiag_g10_mt,2162710,2,144305,60,14.9870759848931,36045.1666666667,0.249784599748218,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5491,0.2249,0.2249,0,0,1
+sedu_2023_esdiag_g10_qui,1361634,2,143712,38,9.4747411489646,35832.4736842105,0.249335293393805,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5795,0.2459,0.2459,0,0,1
+sedu_2023_esdiag_g11_bio,1168222,2,126500,38,9.23495652173913,30742.6842105263,0.243025171624714,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5918,0.3047,0.3047,0,0,1
+sedu_2023_esdiag_g11_fis,1160630,2,126032,38,9.20901041005459,30542.8947368421,0.242342379211963,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7734,0.2621,0.2621,0,0,1
+sedu_2023_esdiag_g11_geo,1158240,2,125858,68,9.20275230815681,17032.9411764706,0.135334592767012,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6788,0.3361,0.3361,0,0,1
+sedu_2023_esdiag_g11_his,1159919,2,125989,68,9.2065100921509,17057.6323529412,0.135389854296337,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6482,0.3792,0.3817,0,0,1
+sedu_2023_esdiag_g11_lp,1840068,2,126755,59,14.5167291231115,31187.593220339,0.246046256323924,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.735,0.3223,0.3284,0,0,1
+sedu_2023_esdiag_g11_mt,1864160,2,126433,60,14.7442518962613,31069.3333333333,0.245737531604354,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5404,0.2428,0.2428,0,0,1
+sedu_2023_esdiag_g11_qui,1152396,2,125464,38,9.18507300899063,30326.2105263158,0.241712447605017,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5721,0.2267,0.2273,0,0,1
+sedu_2023_esdiag_g12_bio,776420,2,92949,38,8.35318292827249,20432.1052631579,0.219820603375592,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6217,0.3337,0.3354,0,0,1
+sedu_2023_esdiag_g12_fis,803903,2,93305,38,8.61586195809442,21155.3421052632,0.226733209423537,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6337,0.3417,0.3417,0,0,1
+sedu_2023_esdiag_g12_geo,808447,2,93561,38,8.64085462959994,21274.9210526316,0.227390911305262,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6218,0.3978,0.3978,0,0,1
+sedu_2023_esdiag_g12_his,813486,2,95434,38,8.52406899008739,21407.5263157895,0.2243176050023,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.4491,0.3966,0.3966,0,0,1
+sedu_2023_esdiag_g12_lp,1503570,2,103362,60,14.5466418993441,25059.5,0.242444031655734,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.677,0.4039,0.405,0,0,1
+sedu_2023_esdiag_g12_mt,1500050,2,103157,60,14.5414271450314,25000.8333333333,0.242357119083856,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6797,0.318,0.3197,0,0,1
+sedu_2023_esdiag_g12_qui,797732,2,92876,38,8.58921572849821,20992.9473684211,0.226031992855216,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6506,0.2806,0.2806,0,0,1
+sedu_2025_paebes_g05_lp,1076306,2,48923,77,22,13978,0.285714285714286,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5837,0.3966,0.3966,0,0,1
+sedu_2025_paebes_g05_mt,1075976,2,48908,77,22,13973.7142857143,0.285714285714286,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.8455,0.382,0.382,0,0,1
+sedu_2025_paebes_g09_cn,1420704,2,39464,84,36,16913.1428571429,0.428571428571429,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.76,0.2561,0.2564,0,0,1
+sedu_2025_paebes_g09_lp,1035164,2,39814,91,26,11375.4285714286,0.285714285714286,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6412,0.4,0.4,0,0,1
+sedu_2025_paebes_g09_mt,1035034,2,39809,91,26,11374,0.285714285714286,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6614,0.321,0.321,0,0,1
+sedu_2025_paebes_g12_bio,422256,2,26391,64,16,6597.75,0.25,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5914,0.2475,0.2507,0,0,1
+sedu_2025_paebes_g12_fis,422224,2,26389,64,16,6597.25,0.25,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7369,0.2895,0.2895,0,0,1
+sedu_2025_paebes_g12_lp,692172,2,26622,91,26,7606.28571428571,0.285714285714286,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7383,0.3676,0.3676,0,0,1
+sedu_2025_paebes_g12_mt,692198,2,26623,91,26,7606.57142857143,0.285714285714286,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.7955,0.2883,0.2883,0,0,1
+sedu_2025_paebes_g12_qui,422256,2,26391,64,16,6597.75,0.25,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6175,0.3033,0.3033,0,0,1
+sedu_2025_paebesalfa_g02_lp,750035,2,46879,52,15.9993813861217,14423.75,0.307680411271572,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5822,0.3724,0.3724,0.1346,0,1
+sedu_2025_paebesalfa_g02_mt,844776,2,46932,63,18,13409.1428571429,0.285714285714286,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6283,0.3569,0.3569,0.0794,0,1
 sejna_2025_academic_self_concept,6642,5,740,9,8.97567567567568,738,0.997297297297297,id| item| resp| cov_sex| cov_grade,item_response_warehouse_5,FALSE,0.3042,0.5201,0.5201,0,0,2
 sejna_2025_saqc,5912,4,740,8,7.98918918918919,739,0.998648648648649,id| item| resp| cov_sex| cov_grade,item_response_warehouse_5,FALSE,0.2463,0.689,0.689,0,0,2
 sejna_2025_social_integration,7351,5,736,10,9.98777173913044,735.1,0.998777173913043,id| item| resp| cov_sex| cov_grade,item_response_warehouse_5,FALSE,0.2836,0.6006,0.6006,0,0.0014,2
@@ -9244,6 +9527,31 @@ skrzypek_2020_svs,21830,9,390,56,55.974358974359,389.821428571429,0.999542124542
 skurvydas_2024_vigour,4560,5,1140,4,4,1140,1,id| item| resp| cov_gender| cov_age| cov_bmi| cov_education| cov_training_experience| cov_residence| cov_subjective_health,item_response_warehouse_4,FALSE,0.0925,0.7504,0.7504,0,0.9719,5
 sleboda_2021_risk_benefit,258240,11,3228,80,80,3228,1,id| item| resp| cov_gender| cov_education| cov_income| cov_age| cov_location,item_response_warehouse_3,FALSE,0.3485,0.4768,0.4768,0,0.5524,5
 smacof_pvq40,6023,6,151,40,39.887417218543,150.575,0.997185430463576,id| item| resp,item_response_warehouse,FALSE,0.5067,0.3488,0.3488,0,0,0
+sme_2013_provinha_g02_math,4387004,2,148185,100,29.6049127779465,43870.04,0.296049127779465,id| item| resp| resp_raw| wave| cov_year| cov_sitting| cov_booklet,item_response_warehouse_12,TRUE,0.7819,0.2393,0.2393,0.16,0,0
+sme_2013_provinha_g02_portuguese,4444127,2,147680,100,30.0929509750813,44441.27,0.300929509750813,id| item| resp| resp_raw| wave| cov_year| cov_sitting| cov_booklet,item_response_warehouse_12,TRUE,0.6536,0.2791,0.2791,0.06,0,0
+sme_2017_psp_g03_math,6795419,2,288349,374,23.5666466677533,18169.5695187166,0.0630124242453297,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.9225,0.3919,0.3922,0.0027,0,0
+sme_2017_psp_g03_portuguese,6697952,2,285905,381,23.4271943477729,17579.9265091864,0.0614886990755193,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8295,0.3727,0.3728,0.0026,0,0
+sme_2017_psp_g03_science,6663558,2,281221,376,23.695093894126,17722.2287234043,0.0630188667396967,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.7506,0.2974,0.2983,0,0,0
+sme_2017_psp_g04_math,8160840,2,271752,655,30.0304689569902,12459.2977099237,0.0458480442091453,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.7999,0.3752,0.3758,0,0,0
+sme_2017_psp_g04_portuguese,8053286,2,268236,660,30.0231363426237,12201.9484848485,0.0454896005191268,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8105,0.3837,0.3838,0,0,0
+sme_2017_psp_g04_science,8055238,2,266681,666,30.2055189533563,12094.951951952,0.0453536320620965,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8089,0.2619,0.2642,0,0,0
+sme_2017_psp_g05_math,8866272,2,302527,678,29.3073742178384,13077.0973451327,0.0432262156605286,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.885,0.3494,0.3531,0,0,0
+sme_2017_psp_g05_portuguese,8802437,2,300671,683,29.2759760668638,12887.9019033675,0.0428638009763745,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.7979,0.3598,0.3602,0.0044,0,0
+sme_2017_psp_g05_science,8738925,2,294534,694,29.6703436615128,12592.1109510086,0.042752656572785,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8416,0.2542,0.2559,0,0,0
+sme_2017_psp_g06_math,7999524,2,268998,671,29.7382285370151,11921.7943368107,0.0443192675663415,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8657,0.2687,0.2718,0,0,0
+sme_2017_psp_g06_portuguese,7973449,2,266425,607,29.92755559726,13135.8303130148,0.0493040454650083,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8761,0.3267,0.328,0.0099,0,0
+sme_2017_psp_g06_science,7902566,2,261581,682,30.2107798349268,11587.3401759531,0.0442973311362564,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8792,0.2264,0.23,0,0,0
+sme_2017_psp_g07_math,8594214,2,290374,686,29.5970507001316,12528.0087463557,0.043144388775702,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8689,0.2226,0.2283,0,0,0
+sme_2017_psp_g07_portuguese,8653084,2,289691,694,29.8700477405235,12468.4207492795,0.0430404146117054,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8547,0.3254,0.3283,0.0029,0,0
+sme_2017_psp_g07_science,8562626,2,285282,705,30.014603094482,12145.5687943262,0.042573905098556,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8535,0.2339,0.2387,0,0,0
+sme_2017_psp_g08_math,7554626,2,254045,678,29.7373536184534,11142.5162241888,0.0438604035670404,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8785,0.2291,0.2313,0,0,0
+sme_2017_psp_g08_portuguese,7696551,2,255986,689,30.066296594345,11170.611030479,0.0436375857682801,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.9022,0.3153,0.3169,0.0044,0,0
+sme_2017_psp_g08_science,7642787,2,251392,696,30.4018703856925,10981.0158045977,0.0436808482553053,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.7437,0.2293,0.2342,0,0,0
+sme_2017_psp_g09_math,7135814,2,237524,683,30.0424967582223,10447.7510980966,0.0439860860296081,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8358,0.2131,0.2159,0.0015,0,0
+sme_2017_psp_g09_portuguese,7077773,2,236245,690,29.9594615759064,10257.6420289855,0.0434195095302991,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.8493,0.3215,0.3233,0.0043,0,0
+sme_2017_psp_g09_science,7000603,2,228662,697,30.6155067304581,10043.9067431851,0.0439246868442727,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.7927,0.2282,0.2335,0,0,0
+sme_2018_psp_g02_math,5602648,2,236535,316,23.6863381740546,17729.8987341772,0.0749567663735904,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.9729,0.3714,0.3762,0.0253,0,0
+sme_2018_psp_g02_portuguese,5521815,2,231465,318,23.8559393428812,17364.1981132075,0.0750186771788717,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.7571,0.3798,0.3798,0,0,0
 smirnov_2025_enrollment_motives,13937,2,1267,11,11,1267,1,id| item| resp| cov_gender| cov_marital_status| cov_field_of_study| cov_study_form| cov_funding| cov_leading_university| cov_trajectory| cov_employment_status| cov_career_aspirations| cov_satisfaction,item_response_warehouse_5,FALSE,0.8279,0.183,0.2173,0.0909,0,3
 smith_2022_expressive_partisan,10747,5,1374,8,7.8216885007278,1343.375,0.977711062590975,id| item| resp| cov_age| cov_female| cov_race_ethnicity| cov_region| cov_educ| cov_income| cov_party_id,item_response_warehouse_5,FALSE,0.2758,0.6857,0.6857,0,0.3326,5
 smith_2022_negative_partisan,6345,5,1313,5,4.83244478293983,1269,0.966488956587967,id| item| resp| cov_age| cov_female| cov_race_ethnicity| cov_region| cov_educ| cov_income| cov_party_id,item_response_warehouse_5,FALSE,0.0925,0.6876,0.6876,0,0.342,5
@@ -10031,6 +10339,10 @@ tasic_2020_bf2,20871,5,302,70,69.1092715231788,298.157142857143,0.98727530747398
 tasic_2020_mbigs,4805,7,302,16,15.9105960264901,300.3125,0.994412251655629,id| item| resp| cluster_id| cov_age| cov_years_service| cov_qualification| cov_executive_position| cov_ses,item_response_warehouse_8,FALSE,0.8631,0.3553,0.3679,0,0.1093,2
 tatala_2023_religious_experience,3400,5,200,17,17,200,1,id| item| resp| cov_residence_poland| cov_marital_status| cov_living_arrangement| cov_time_abroad| cov_english_level| cov_religious_community| cov_church_access,item_response_warehouse_6,FALSE,0.2537,0.5625,0.5633,0,0,2
 tatala_2023_ucla_loneliness,4000,4,200,20,20,200,1,id| item| resp| cov_residence_poland| cov_marital_status| cov_living_arrangement| cov_time_abroad| cov_english_level| cov_religious_community| cov_church_access,item_response_warehouse_6,FALSE,0.3383,0.4608,0.4608,0,0,2
+tate_2023_rise_tz_english,442523,4,9255,190,47.8144786601837,2329.06842105263,0.251655150843072,id| item| resp| resp_raw| wave| cov_level| cov_female,item_response_warehouse_12,TRUE,0.4061,0.5285,0.5285,0.2105,0,1
+tate_2023_rise_tz_kiswahili,846270,4,13718,365,61.6904796617583,2318.54794520548,0.16901501277194,id| item| resp| resp_raw| wave| cov_level| cov_female,item_response_warehouse_12,TRUE,0.754,0.5608,0.5608,0,0,1
+tate_2023_rise_tz_math,688666,2,13718,312,50.201632891092,2207.26282051282,0.160902669522731,id| item| resp| resp_raw| wave| cov_level| cov_female,item_response_warehouse_12,TRUE,0.9841,0.4327,0.4327,0.0769,0,1
+tate_2023_rise_tz_other_subjects,476426,2,13718,174,34.7299897944307,2738.08045977011,0.199597642496728,id| item| resp| resp_raw| wave| cov_level| cov_female,item_response_warehouse_12,TRUE,0.8577,0.2555,0.2555,0.092,0,1
 tavares_da_silva_2024_fcv19s,3227,5,461,7,7,461,1,id| item| resp| cov_age,item_response_warehouse_9,FALSE,0.3839,0.6024,0.6024,0,0.0087,1
 tavares_da_silva_2024_lifestyle,9216,5,461,20,19.9913232104121,460.8,0.999566160520607,id| item| resp| cov_age,item_response_warehouse_9,FALSE,0.2017,0.1988,0.1988,0,0.0087,1
 tavolacci_2017_audit,9242,5,1129,10,8.18600531443755,924.2,0.818600531443756,id| item| resp| cov_city| cov_age| cov_gender| cov_marital_status| cov_curriculum| cov_study_years| cov_job| cov_grant_holder| cov_accommodation| cov_financial_difficulties| cov_smoking| cov_cannabis_ever| cov_cannabis_12m| cov_cannabis_user| cov_binge_drinking| cov_sport,item_response_warehouse_5,FALSE,0.336,0.455,0.455,0.4,0.0514,5
@@ -10090,6 +10402,8 @@ thai_2021_perceived_ease_of_use,500,4,100,5,5,100,1,id| item| resp,item_response
 thai_2021_perceived_risk,500,5,100,5,5,100,1,id| item| resp,item_response_warehouse_2,FALSE,0.1575,0.6439,0.6439,0,0,0
 thai_2021_perceived_usefulness,400,5,100,4,4,100,1,id| item| resp,item_response_warehouse_2,FALSE,0.0175,0.7528,0.7528,0,0,0
 thai_2021_social_influence,400,4,100,4,4,100,1,id| item| resp,item_response_warehouse_2,FALSE,0.1733,0.5744,0.5744,0,0,0
+thai_2022_rise_vn_literature,1250925,2,13310,265,93.9838467317806,4720.47169811321,0.354656025402946,id| item| resp| resp_raw| wave| cov_grade| cov_female,item_response_warehouse_12,TRUE,0.8304,0.3502,0.3513,0,0,2
+thai_2022_rise_vn_math,1218480,2,13289,261,91.6908721498984,4668.50574712644,0.351306023562829,id| item| resp| resp_raw| wave| cov_grade| cov_female,item_response_warehouse_12,TRUE,0.8405,0.2788,0.2847,0.0038,0,2
 thanh_2025_attitude,2035,5,407,5,5,407,1,id| item| resp,item_response_warehouse_3,FALSE,0.1775,0.2535,0.2535,0,0,0
 thanh_2025_environ_concern,2442,5,407,6,6,407,1,id| item| resp,item_response_warehouse_3,FALSE,0.2076,0.6228,0.6228,0,0,0
 thanh_2025_green_behavior,3256,5,407,8,8,407,1,id| item| resp,item_response_warehouse_3,FALSE,0.1069,0.3421,0.3498,0,0,0
@@ -10396,6 +10710,14 @@ twod_rotation_mather2023,1905487,2,1020195,304,1.86776743661751,6268.04934210526
 ucarer_2026_meq,16770,5,559,30,30,559,1,id| item| resp,item_response_warehouse_10,FALSE,0.4826,0.2957,0.3082,0,0,0
 ucarer_2026_scs_sf,6149,5,559,11,11,559,1,id| item| resp,item_response_warehouse_11,FALSE,0.2558,0.4391,0.4391,0,0,0
 ucla_BrummerHoffman_2021,5484,3,1828,3,3,1828,1,id| group| date| age| item| resp,item_response_warehouse,TRUE,0.1556,0.699,0.699,0,0,0
+udir_2022_np_g05_english,9349924,5,283912,190,32.9324720335879,49210.1263157895,0.173328800176778,id| item| resp| wave| cov_year| cov_female,item_response_warehouse_12,TRUE,0.4831,0.5034,0.5034,0.0158,0,1
+udir_2022_np_g05_numeracy,9617876,2,282890,204,33.9986425819223,47146.4509803922,0.166660012656482,id| item| resp| wave| cov_year| cov_female,item_response_warehouse_12,TRUE,0.8872,0.4258,0.4258,0.0049,0,1
+udir_2022_np_g05_reading,8640853,3,282076,207,30.6330669748578,41743.2512077295,0.147985830796415,id| item| resp| wave| cov_year| cov_female,item_response_warehouse_12,TRUE,0.5209,0.3933,0.3933,0,0,1
+udir_2022_np_g08_english,10145561,4,299452,195,33.8804249095014,52028.5179487179,0.173745768766674,id| item| resp| wave| cov_year| cov_female,item_response_warehouse_12,TRUE,0.5929,0.4528,0.4528,0.0359,0,1
+udir_2022_np_g08_numeracy,11702106,2,300054,226,39,51779.2300884956,0.172566371681416,id| item| resp| wave| cov_year| cov_female,item_response_warehouse_12,TRUE,0.8622,0.4339,0.4339,0,0,1
+udir_2022_np_g08_reading,12337810,3,299466,276,41.1993682087449,44702.2101449275,0.14927307322009,id| item| resp| wave| cov_year| cov_female,item_response_warehouse_12,TRUE,0.5722,0.4093,0.4093,0,0,1
+udir_2022_np_g09_numeracy,11328218,2,298111,190,38,59622.2,0.2,id| item| resp| wave| cov_year| cov_female,item_response_warehouse_12,TRUE,0.846,0.443,0.443,0,0,1
+udir_2022_np_g09_reading,12263684,3,299122,205,40.9989368886274,59822.8487804878,0.199994814090865,id| item| resp| wave| cov_year| cov_female,item_response_warehouse_12,TRUE,0.5875,0.4442,0.4442,0,0,1
 ueno_2020_pwbs,45120,6,2820,16,16,2820,1,id| item| resp| cov_shikohin| cov_sex| cov_age_band| itemcov_subscale| itemcov_reverse,item_response_warehouse_12,FALSE,0.1799,0.463,0.4948,0,0,2
 ueno_2020_res_environment_understand,56400,5,2820,20,20,2820,1,id| item| resp| cov_shikohin| cov_sex| cov_age_band| itemcov_reverse,item_response_warehouse_12,FALSE,0.3033,0.6848,0.6848,0,0,2
 ueno_2020_res_environment_utilize,84600,5,2820,30,30,2820,1,id| item| resp| cov_shikohin| cov_sex| cov_age_band| itemcov_reverse,item_response_warehouse_12,FALSE,0.3026,0.6124,0.6205,0,0,2
@@ -10444,6 +10766,9 @@ uruguay_2023_aristas_g03_lec,99822,3,5855,137,17.0490179333903,728.627737226277,
 uruguay_2023_aristas_g03_mat,146174,3,5892,200,24.8088934147997,730.87,0.124044467073999,id| item| resp| cov_booklet| cov_female| item_family,item_response_warehouse_10,FALSE,0.3971,0.3608,0.3608,0,0,1
 uruguay_2023_aristas_g06_lec,137359,3,6099,158,22.5215609116249,869.360759493671,0.142541524757119,id| item| resp| cov_booklet| cov_female| item_family,item_response_warehouse_10,FALSE,0.7126,0.359,0.359,0.0063,0,1
 uruguay_2023_aristas_g06_mat,180186,3,6046,210,29.8025140588819,858.028571428571,0.141916733613723,id| item| resp| cov_booklet| cov_female| item_family,item_response_warehouse_10,FALSE,0.4855,0.3476,0.3476,0,0,1
+usaid_2018_lpt_pulaar,39590,2,656,100,60.3506097560976,395.9,0.603506097560976,id| item| resp| cov_subtask| cov_female,item_response_warehouse_12,FALSE,0.8366,0.4918,0.4918,0,0,1
+usaid_2018_lpt_seereer,33198,2,553,104,60.0325497287523,319.211538461538,0.577236055084156,id| item| resp| cov_subtask| cov_female,item_response_warehouse_12,FALSE,0.8527,0.4883,0.4883,0.0192,0,1
+usaid_2018_lpt_wolof,61502,2,957,103,64.2654127481714,597.106796116505,0.623936046098751,id| item| resp| cov_subtask| cov_female,item_response_warehouse_12,FALSE,0.7257,0.5025,0.5025,0.0388,0,1
 usc_2026_gasa,238532,5,34076,7,7,34076,1,id| item| resp| cov_gender| cov_age| cov_grade| cov_cycle| cov_repeated_grade| cov_gaming_freq,item_response_warehouse_6,FALSE,0.2517,0.6571,0.6571,0,0.0004,3
 usc_2026_phq9,306682,4,34076,9,8.99994130766522,34075.7777777778,0.999993478629469,id| item| resp| cov_gender| cov_age| cov_grade| cov_cycle| cov_repeated_grade| cov_gaming_freq,item_response_warehouse_6,FALSE,0.2579,0.6034,0.6034,0,0.0004,3
 usc_2026_relsat,170379,11,34076,5,4.99997065383261,34075.8,0.999994130766522,id| item| resp| cov_gender| cov_age| cov_grade| cov_cycle| cov_repeated_grade| cov_gaming_freq,item_response_warehouse_6,FALSE,0.179,0.534,0.534,0,0.0004,3
@@ -10998,6 +11323,7 @@ wu_2025_streaming_perceived_value,4048,7,506,8,8,506,1,id| item| resp| cov_age| 
 wu_2025_streaming_performance_exp,4554,7,506,9,9,506,1,id| item| resp| cov_age| cov_education| cov_employment_status| cov_gender| cov_monthly_income,item_response_warehouse_8,FALSE,0.024,0.7543,0.7543,0,0.0178,4
 wu_2025_streaming_social_influence,4048,7,506,8,8,506,1,id| item| resp| cov_age| cov_education| cov_employment_status| cov_gender| cov_monthly_income,item_response_warehouse_8,FALSE,0.0181,0.7479,0.7479,0,0.0178,4
 wu_2025_streaming_subscription_intent,4048,7,506,8,8,506,1,id| item| resp| cov_age| cov_education| cov_employment_status| cov_gender| cov_monthly_income,item_response_warehouse_8,FALSE,0.0138,0.7565,0.7565,0,0.0178,4
+wunderlich_2024_cafqa,13517,5,1545,9,8.74886731391586,1501.88888888889,0.972096368212873,id| item| resp| cov_study| cov_self_reported_af| cov_estimated_false_alarms| cov_monthly_time_on_icu| cov_icu_experience| cov_profession,item_response_warehouse_13,FALSE,0.3566,0.3854,0.3854,0,0,1
 wunn_2026_cognitive_load,1248,5,156,8,8,156,1,id| item| resp| treat| cov_age| cov_sex,item_response_warehouse_5,FALSE,0.5208,0.2417,0.2655,0,0.0321,2
 wunn_2026_imi,1872,5,156,12,12,156,1,id| item| resp| treat| cov_age| cov_sex,item_response_warehouse_5,FALSE,0.609,0.3791,0.3791,0,0.0321,2
 wunn_2026_research_competence,8806,4,170,27,51.8,326.148148148148,1.91851851851852,id| item| resp| wave| treat| cov_age| cov_sex,item_response_warehouse_5,TRUE,0.2117,0.4008,0.4008,0,0.0294,2
