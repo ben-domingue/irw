@@ -1069,6 +1069,39 @@ DESCRIPTION_OVERRIDES <- list(
         ##SSF2 was a friends item and moved to jeilani_2024_social_support;
         ##SSF2_001, dropped before as an "aggregate", is the fourth family item.
         why = "family quartet by file position and correlation; SSF1's .sav label is MSPSS item 4"
+    ),
+    ##Not a correction of a wrong instrument: a cross-note appended to a sheet
+    ##Description that is right as far as it goes (#3834). These two tables are
+    ##sheet rows, so the note cannot live in dictionary_auto.csv the way it does
+    ##for their twins dussel_2022_hads and dussel_2022_pcl, and the refresh
+    ##would strip it from biblio.csv on every run. Same guard, same disarming.
+    list(
+        table      = "dussel_2022_hads14",
+        issue      = "#3834",
+        superseded = "14-item Hospital Anxiety and Depression Scale (HADS-14, 0-3 scale, anxiety and depression subscales combined), from a survey of N=780 French hospital workers during the first COVID-19 wave.",
+        corrected  = paste("14-item Hospital Anxiety and Depression Scale (HADS-14, 0-3 scale, anxiety and depression subscales combined), from a survey of N=780 French hospital workers during the first COVID-19 wave.",
+                           "Same 780 respondents and responses as dussel_2022_hads, which was built from",
+                           "the Frontiers workbook (figshare 36142158); this table was built from",
+                           "the PLOS ONE deposit (pone.0267032.s003). This version has work location",
+                           "and a 6-level profession grouping; the twin has years in service, years",
+                           "since diploma, depression history, hospital site and the 21-level",
+                           "profession variable. Anyone pooling across tables should use only one of",
+                           "each pair."),
+        why = "kept as a version pair with dussel_2022_hads (Ben, 2026-12-18); same ids, 0 differing resp"
+    ),
+    list(
+        table      = "dussel_2022_pcl17",
+        issue      = "#3834",
+        superseded = "17-item PTSD Checklist (PCL-17, 1-5 scale), from a survey of N=780 French hospital workers during the first COVID-19 wave.",
+        corrected  = paste("17-item PTSD Checklist (PCL-17, 1-5 scale), from a survey of N=780 French hospital workers during the first COVID-19 wave.",
+                           "Same 780 respondents and responses as dussel_2022_pcl, which was built from",
+                           "the Frontiers workbook (figshare 36142158); this table was built from",
+                           "the PLOS ONE deposit (pone.0267032.s003). This version has work location",
+                           "and a 6-level profession grouping; the twin has years in service, years",
+                           "since diploma, depression history, hospital site and the 21-level",
+                           "profession variable. Anyone pooling across tables should use only one of",
+                           "each pair."),
+        why = "kept as a version pair with dussel_2022_pcl (Ben, 2026-12-18); same ids, 0 differing resp"
     )
 )
 
