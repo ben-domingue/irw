@@ -29836,5 +29836,6 @@ The CAFQa is the depositors' own instrument, developed and administered in Germa
 items. Register row CAFQA-OWN (ship), NC licence row in `itemtext/itemtext_licences.csv`. Gates
 (`validate_items.R`, `audit_batch.R`, `irw-validate`) pass.
 
-**Not uploaded.** Staged files are in the worktree `~/irw-wt/cafqa-1221` (`automated_finding/irw_output/`,
-`itemtext_output/`).
+**Uploaded 2026-12-21 by Claude (Ben: "yes merge and upload"):** the table to the item_response_warehouse_13
+draft (198 -> 199) and its item text to the irw_text_4 draft (430 -> 431), both row-count verified by `red_up`;
+the CC BY-NC 4.0 notice is on the item text table (`set_licence_notices.py --apply`). Ben publishes.
