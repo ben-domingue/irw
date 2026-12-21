@@ -47,6 +47,8 @@ from dataclasses import dataclass, asdict
 
 import requests
 
+from dryad_auth import dryad_headers
+
 from doi_hygiene import is_article_object, strip_supplement_suffix
 
 UA = {"User-Agent": "irw-discovery-scout/1.0 (research; contact itemresponsewarehouse@stanford.edu)"}
@@ -524,7 +526,7 @@ def from_dryad(query: str, max_pages: int = 5, per: int = 50):
             r = requests.get(
                 "https://datadryad.org/api/v2/search",
                 params={"q": query, "per_page": per, "page": page},
-                headers=UA, timeout=30)
+                headers=dryad_headers(UA), timeout=30)
             r.raise_for_status()
             sets = r.json().get("_embedded", {}).get("stash:datasets", [])
         except Exception as e:

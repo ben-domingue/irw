@@ -1595,6 +1595,180 @@ basinska_2023_work_overload,cov_province,13,Świętokrzyskie
 basinska_2023_work_overload,cov_province,14,Warmińsko-Mazurskie
 basinska_2023_work_overload,cov_province,15,Wielkopolskie
 basinska_2023_work_overload,cov_province,16,Zachodniopomorskie
+bauwens_2022_dli_adaptation,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav)
+bauwens_2022_dli_adaptive_agility,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav)
+bauwens_2022_dli_adaptive_agility,cov_study,2,study 2 (Study2_DLI_raw.sav)
+bauwens_2022_dli_adaptive_agility,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_dli_digital_skills,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav)
+bauwens_2022_dli_digital_skills,cov_study,2,study 2 (Study2_DLI_raw.sav)
+bauwens_2022_dli_digital_skills,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_dli_leader_trust,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav)
+bauwens_2022_dli_leader_trust,cov_study,2,study 2 (Study2_DLI_raw.sav)
+bauwens_2022_dli_leader_trust,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_dli_networked,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav)
+bauwens_2022_dli_networked,cov_study,2,study 2 (Study2_DLI_raw.sav)
+bauwens_2022_dli_networked,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_dli_open,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav)
+bauwens_2022_dli_open,cov_study,2,study 2 (Study2_DLI_raw.sav)
+bauwens_2022_dli_open,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_dli_participative,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav)
+bauwens_2022_dli_participative,cov_study,2,study 2 (Study2_DLI_raw.sav)
+bauwens_2022_dli_participative,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_dli_proactive_agility,cov_study,1,study 1 (ScaleConstruction_B_Raw.sav)
+bauwens_2022_dli_proactive_agility,cov_study,2,study 2 (Study2_DLI_raw.sav)
+bauwens_2022_dli_proactive_agility,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_e_leadership,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_engagement,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_exhaustion,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_inhib_involvement,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_inhib_literacy,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_inhib_tech_support,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_laissez_faire,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_leader_effectiveness,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_recycling,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_tech_ease_of_use,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_tech_usefulness,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_techno_complexity,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_techno_insecurity,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_techno_invasion,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_techno_overload,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bauwens_2022_s3_techno_uncertainty,cov_study,3,study 3 (Study3_DLI_raw.sav)
+bellaert_2022_aq12,cov_education,1,Primary school
+bellaert_2022_aq12,cov_education,2,High school (three first years)
+bellaert_2022_aq12,cov_education,3,High school (degree)
+bellaert_2022_aq12,cov_education,4,Bachelor
+bellaert_2022_aq12,cov_education,5,Master
+bellaert_2022_aq12,cov_education,6,PhD
+bellaert_2022_aq12,cov_gender,1,Men
+bellaert_2022_aq12,cov_gender,2,Women
+bellaert_2022_aq12,cov_professional_status,1,Farmer
+bellaert_2022_aq12,cov_professional_status,2,"Craftsman, trader or business leader"
+bellaert_2022_aq12,cov_professional_status,3,Manager and higher intellectual professions
+bellaert_2022_aq12,cov_professional_status,4,Intermediate profession
+bellaert_2022_aq12,cov_professional_status,5,Employee
+bellaert_2022_aq12,cov_professional_status,6,Labor
+bellaert_2022_aq12,cov_professional_status,7,Retired
+bellaert_2022_aq12,cov_professional_status,8,Unemployed
+bellaert_2022_aq12,cov_professional_status,9,Student
+bellaert_2022_bdi13,cov_education,1,Primary school
+bellaert_2022_bdi13,cov_education,2,High school (three first years)
+bellaert_2022_bdi13,cov_education,3,High school (degree)
+bellaert_2022_bdi13,cov_education,4,Bachelor
+bellaert_2022_bdi13,cov_education,5,Master
+bellaert_2022_bdi13,cov_education,6,PhD
+bellaert_2022_bdi13,cov_gender,1,Men
+bellaert_2022_bdi13,cov_gender,2,Women
+bellaert_2022_bdi13,cov_professional_status,1,Farmer
+bellaert_2022_bdi13,cov_professional_status,2,"Craftsman, trader or business leader"
+bellaert_2022_bdi13,cov_professional_status,3,Manager and higher intellectual professions
+bellaert_2022_bdi13,cov_professional_status,4,Intermediate profession
+bellaert_2022_bdi13,cov_professional_status,5,Employee
+bellaert_2022_bdi13,cov_professional_status,6,Labor
+bellaert_2022_bdi13,cov_professional_status,7,Retired
+bellaert_2022_bdi13,cov_professional_status,8,Unemployed
+bellaert_2022_bdi13,cov_professional_status,9,Student
+bellaert_2022_bite,cov_education,1,Primary school
+bellaert_2022_bite,cov_education,2,High school (three first years)
+bellaert_2022_bite,cov_education,3,High school (degree)
+bellaert_2022_bite,cov_education,4,Bachelor
+bellaert_2022_bite,cov_education,5,Master
+bellaert_2022_bite,cov_education,6,PhD
+bellaert_2022_bite,cov_gender,1,Men
+bellaert_2022_bite,cov_gender,2,Women
+bellaert_2022_bite,cov_professional_status,1,Farmer
+bellaert_2022_bite,cov_professional_status,2,"Craftsman, trader or business leader"
+bellaert_2022_bite,cov_professional_status,3,Manager and higher intellectual professions
+bellaert_2022_bite,cov_professional_status,4,Intermediate profession
+bellaert_2022_bite,cov_professional_status,5,Employee
+bellaert_2022_bite,cov_professional_status,6,Labor
+bellaert_2022_bite,cov_professional_status,7,Retired
+bellaert_2022_bite,cov_professional_status,8,Unemployed
+bellaert_2022_bite,cov_professional_status,9,Student
+bellaert_2022_cas,cov_education,1,Primary school
+bellaert_2022_cas,cov_education,2,High school (three first years)
+bellaert_2022_cas,cov_education,3,High school (degree)
+bellaert_2022_cas,cov_education,4,Bachelor
+bellaert_2022_cas,cov_education,5,Master
+bellaert_2022_cas,cov_education,6,PhD
+bellaert_2022_cas,cov_gender,1,Men
+bellaert_2022_cas,cov_gender,2,Women
+bellaert_2022_cas,cov_professional_status,1,Farmer
+bellaert_2022_cas,cov_professional_status,2,"Craftsman, trader or business leader"
+bellaert_2022_cas,cov_professional_status,3,Manager and higher intellectual professions
+bellaert_2022_cas,cov_professional_status,4,Intermediate profession
+bellaert_2022_cas,cov_professional_status,5,Employee
+bellaert_2022_cas,cov_professional_status,6,Labor
+bellaert_2022_cas,cov_professional_status,7,Retired
+bellaert_2022_cas,cov_professional_status,8,Unemployed
+bellaert_2022_cas,cov_professional_status,9,Student
+bellaert_2022_neo_hostility,cov_education,1,Primary school
+bellaert_2022_neo_hostility,cov_education,2,High school (three first years)
+bellaert_2022_neo_hostility,cov_education,3,High school (degree)
+bellaert_2022_neo_hostility,cov_education,4,Bachelor
+bellaert_2022_neo_hostility,cov_education,5,Master
+bellaert_2022_neo_hostility,cov_education,6,PhD
+bellaert_2022_neo_hostility,cov_gender,1,Men
+bellaert_2022_neo_hostility,cov_gender,2,Women
+bellaert_2022_neo_hostility,cov_professional_status,1,Farmer
+bellaert_2022_neo_hostility,cov_professional_status,2,"Craftsman, trader or business leader"
+bellaert_2022_neo_hostility,cov_professional_status,3,Manager and higher intellectual professions
+bellaert_2022_neo_hostility,cov_professional_status,4,Intermediate profession
+bellaert_2022_neo_hostility,cov_professional_status,5,Employee
+bellaert_2022_neo_hostility,cov_professional_status,6,Labor
+bellaert_2022_neo_hostility,cov_professional_status,7,Retired
+bellaert_2022_neo_hostility,cov_professional_status,8,Unemployed
+bellaert_2022_neo_hostility,cov_professional_status,9,Student
+bellaert_2022_ssq6_number,cov_education,1,Primary school
+bellaert_2022_ssq6_number,cov_education,2,High school (three first years)
+bellaert_2022_ssq6_number,cov_education,3,High school (degree)
+bellaert_2022_ssq6_number,cov_education,4,Bachelor
+bellaert_2022_ssq6_number,cov_education,5,Master
+bellaert_2022_ssq6_number,cov_education,6,PhD
+bellaert_2022_ssq6_number,cov_gender,1,Men
+bellaert_2022_ssq6_number,cov_gender,2,Women
+bellaert_2022_ssq6_number,cov_professional_status,1,Farmer
+bellaert_2022_ssq6_number,cov_professional_status,2,"Craftsman, trader or business leader"
+bellaert_2022_ssq6_number,cov_professional_status,3,Manager and higher intellectual professions
+bellaert_2022_ssq6_number,cov_professional_status,4,Intermediate profession
+bellaert_2022_ssq6_number,cov_professional_status,5,Employee
+bellaert_2022_ssq6_number,cov_professional_status,6,Labor
+bellaert_2022_ssq6_number,cov_professional_status,7,Retired
+bellaert_2022_ssq6_number,cov_professional_status,8,Unemployed
+bellaert_2022_ssq6_number,cov_professional_status,9,Student
+bellaert_2022_ssq6_satisfaction,cov_education,1,Primary school
+bellaert_2022_ssq6_satisfaction,cov_education,2,High school (three first years)
+bellaert_2022_ssq6_satisfaction,cov_education,3,High school (degree)
+bellaert_2022_ssq6_satisfaction,cov_education,4,Bachelor
+bellaert_2022_ssq6_satisfaction,cov_education,5,Master
+bellaert_2022_ssq6_satisfaction,cov_education,6,PhD
+bellaert_2022_ssq6_satisfaction,cov_gender,1,Men
+bellaert_2022_ssq6_satisfaction,cov_gender,2,Women
+bellaert_2022_ssq6_satisfaction,cov_professional_status,1,Farmer
+bellaert_2022_ssq6_satisfaction,cov_professional_status,2,"Craftsman, trader or business leader"
+bellaert_2022_ssq6_satisfaction,cov_professional_status,3,Manager and higher intellectual professions
+bellaert_2022_ssq6_satisfaction,cov_professional_status,4,Intermediate profession
+bellaert_2022_ssq6_satisfaction,cov_professional_status,5,Employee
+bellaert_2022_ssq6_satisfaction,cov_professional_status,6,Labor
+bellaert_2022_ssq6_satisfaction,cov_professional_status,7,Retired
+bellaert_2022_ssq6_satisfaction,cov_professional_status,8,Unemployed
+bellaert_2022_ssq6_satisfaction,cov_professional_status,9,Student
+bellaert_2022_swls,cov_education,1,Primary school
+bellaert_2022_swls,cov_education,2,High school (three first years)
+bellaert_2022_swls,cov_education,3,High school (degree)
+bellaert_2022_swls,cov_education,4,Bachelor
+bellaert_2022_swls,cov_education,5,Master
+bellaert_2022_swls,cov_education,6,PhD
+bellaert_2022_swls,cov_gender,1,Men
+bellaert_2022_swls,cov_gender,2,Women
+bellaert_2022_swls,cov_professional_status,1,Farmer
+bellaert_2022_swls,cov_professional_status,2,"Craftsman, trader or business leader"
+bellaert_2022_swls,cov_professional_status,3,Manager and higher intellectual professions
+bellaert_2022_swls,cov_professional_status,4,Intermediate profession
+bellaert_2022_swls,cov_professional_status,5,Employee
+bellaert_2022_swls,cov_professional_status,6,Labor
+bellaert_2022_swls,cov_professional_status,7,Retired
+bellaert_2022_swls,cov_professional_status,8,Unemployed
+bellaert_2022_swls,cov_professional_status,9,Student
 benchelbi_2021_mtq48,cov_athlete,1,Athlete
 benchelbi_2021_mtq48,cov_athlete,2,Non athlete
 benchelbi_2021_mtq48,cov_gender,1,Homme
@@ -5943,6 +6117,16 @@ frantz_2021_mood,cov_political_orientation,4,Neither
 frantz_2021_mood,cov_political_orientation,5,&nbsp;
 frantz_2021_mood,cov_political_orientation,6,&nbsp;
 frantz_2021_mood,cov_political_orientation,7,Conservative
+fries_2011_promis_w2_ra_fatigue,cov_gender,1,Male
+fries_2011_promis_w2_ra_fatigue,cov_gender,2,Female
+fries_2011_promis_w2_ra_haq,cov_gender,1,Male
+fries_2011_promis_w2_ra_haq,cov_gender,2,Female
+fries_2011_promis_w2_ra_painint,cov_gender,1,Male
+fries_2011_promis_w2_ra_painint,cov_gender,2,Female
+fries_2011_promis_w2_ra_pf,cov_gender,1,Male
+fries_2011_promis_w2_ra_pf,cov_gender,2,Female
+fries_2011_promis_w2_ra_pf10,cov_gender,1,Male
+fries_2011_promis_w2_ra_pf10,cov_gender,2,Female
 galanis_2025_conspiracy,cov_education,3,high school
 galanis_2025_conspiracy,cov_education,4,university
 galanis_2025_conspiracy,cov_education,5,msc
@@ -6910,6 +7094,8 @@ hahn_2025_sqc,cov_school_type,4,high school
 hahn_2025_sqc,cov_school_type,5,comprehensive school
 hahn_2025_sqc,cov_school_type,6,school for special education
 hahn_2025_sqc,cov_school_type,7,other
+hameduddin_2026_agency_reputation,cov_sample_split,1,S1
+hameduddin_2026_agency_reputation,cov_sample_split,2,S2
 hartmann_2026_ai_env_awareness,cov_education,1,Completed some high school or less
 hartmann_2026_ai_env_awareness,cov_education,2,High school graduate
 hartmann_2026_ai_env_awareness,cov_education,3,Completed some college/technical school/associate degree
@@ -6964,6 +7150,111 @@ hartmann_2026_ai_use_intensity,cov_region,1,Northeast
 hartmann_2026_ai_use_intensity,cov_region,2,Midwest
 hartmann_2026_ai_use_intensity,cov_region,3,South
 hartmann_2026_ai_use_intensity,cov_region,4,West
+hartmann_2026_bev_air_pollution_concern,cov_education_code,1,Completed some high school or less
+hartmann_2026_bev_air_pollution_concern,cov_education_code,2,High school graduate
+hartmann_2026_bev_air_pollution_concern,cov_education_code,3,Completed some college / Technical school / Associates Degree
+hartmann_2026_bev_air_pollution_concern,cov_education_code,4,College degree
+hartmann_2026_bev_air_pollution_concern,cov_education_code,5,Completed some postgraduate
+hartmann_2026_bev_air_pollution_concern,cov_education_code,6,Masters or professional degree
+hartmann_2026_bev_air_pollution_concern,cov_education_code,7,"Doctorate, law or professional degree"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,1,"Less than $10,000"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,2,"$10,000 - $14,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,3,"$15,000 - $24,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,4,"$25,000 - $34,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,5,"$35,000 - $44,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,6,"$45,000 - $64,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,7,"$65,000 - $79,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,8,"$80,000 - $99,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,9,"$100,000 - $124,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,10,"$125,000 - $149,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,11,"$150,000 - $174,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,12,"$175,000 - $199,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,13,"$200,000 - $249,999"
+hartmann_2026_bev_air_pollution_concern,cov_income_code,14,"$250,000 or over"
+hartmann_2026_bev_barriers,cov_education_code,1,Completed some high school or less
+hartmann_2026_bev_barriers,cov_education_code,2,High school graduate
+hartmann_2026_bev_barriers,cov_education_code,3,Completed some college / Technical school / Associates Degree
+hartmann_2026_bev_barriers,cov_education_code,4,College degree
+hartmann_2026_bev_barriers,cov_education_code,5,Completed some postgraduate
+hartmann_2026_bev_barriers,cov_education_code,6,Masters or professional degree
+hartmann_2026_bev_barriers,cov_education_code,7,"Doctorate, law or professional degree"
+hartmann_2026_bev_barriers,cov_income_code,1,"Less than $10,000"
+hartmann_2026_bev_barriers,cov_income_code,2,"$10,000 - $14,999"
+hartmann_2026_bev_barriers,cov_income_code,3,"$15,000 - $24,999"
+hartmann_2026_bev_barriers,cov_income_code,4,"$25,000 - $34,999"
+hartmann_2026_bev_barriers,cov_income_code,5,"$35,000 - $44,999"
+hartmann_2026_bev_barriers,cov_income_code,6,"$45,000 - $64,999"
+hartmann_2026_bev_barriers,cov_income_code,7,"$65,000 - $79,999"
+hartmann_2026_bev_barriers,cov_income_code,8,"$80,000 - $99,999"
+hartmann_2026_bev_barriers,cov_income_code,9,"$100,000 - $124,999"
+hartmann_2026_bev_barriers,cov_income_code,10,"$125,000 - $149,999"
+hartmann_2026_bev_barriers,cov_income_code,11,"$150,000 - $174,999"
+hartmann_2026_bev_barriers,cov_income_code,12,"$175,000 - $199,999"
+hartmann_2026_bev_barriers,cov_income_code,13,"$200,000 - $249,999"
+hartmann_2026_bev_barriers,cov_income_code,14,"$250,000 or over"
+hartmann_2026_bev_climate_concern,cov_education_code,1,Completed some high school or less
+hartmann_2026_bev_climate_concern,cov_education_code,2,High school graduate
+hartmann_2026_bev_climate_concern,cov_education_code,3,Completed some college / Technical school / Associates Degree
+hartmann_2026_bev_climate_concern,cov_education_code,4,College degree
+hartmann_2026_bev_climate_concern,cov_education_code,5,Completed some postgraduate
+hartmann_2026_bev_climate_concern,cov_education_code,6,Masters or professional degree
+hartmann_2026_bev_climate_concern,cov_education_code,7,"Doctorate, law or professional degree"
+hartmann_2026_bev_climate_concern,cov_income_code,1,"Less than $10,000"
+hartmann_2026_bev_climate_concern,cov_income_code,2,"$10,000 - $14,999"
+hartmann_2026_bev_climate_concern,cov_income_code,3,"$15,000 - $24,999"
+hartmann_2026_bev_climate_concern,cov_income_code,4,"$25,000 - $34,999"
+hartmann_2026_bev_climate_concern,cov_income_code,5,"$35,000 - $44,999"
+hartmann_2026_bev_climate_concern,cov_income_code,6,"$45,000 - $64,999"
+hartmann_2026_bev_climate_concern,cov_income_code,7,"$65,000 - $79,999"
+hartmann_2026_bev_climate_concern,cov_income_code,8,"$80,000 - $99,999"
+hartmann_2026_bev_climate_concern,cov_income_code,9,"$100,000 - $124,999"
+hartmann_2026_bev_climate_concern,cov_income_code,10,"$125,000 - $149,999"
+hartmann_2026_bev_climate_concern,cov_income_code,11,"$150,000 - $174,999"
+hartmann_2026_bev_climate_concern,cov_income_code,12,"$175,000 - $199,999"
+hartmann_2026_bev_climate_concern,cov_income_code,13,"$200,000 - $249,999"
+hartmann_2026_bev_climate_concern,cov_income_code,14,"$250,000 or over"
+hartmann_2026_bev_health_orientation,cov_education_code,1,Completed some high school or less
+hartmann_2026_bev_health_orientation,cov_education_code,2,High school graduate
+hartmann_2026_bev_health_orientation,cov_education_code,3,Completed some college / Technical school / Associates Degree
+hartmann_2026_bev_health_orientation,cov_education_code,4,College degree
+hartmann_2026_bev_health_orientation,cov_education_code,5,Completed some postgraduate
+hartmann_2026_bev_health_orientation,cov_education_code,6,Masters or professional degree
+hartmann_2026_bev_health_orientation,cov_education_code,7,"Doctorate, law or professional degree"
+hartmann_2026_bev_health_orientation,cov_income_code,1,"Less than $10,000"
+hartmann_2026_bev_health_orientation,cov_income_code,2,"$10,000 - $14,999"
+hartmann_2026_bev_health_orientation,cov_income_code,3,"$15,000 - $24,999"
+hartmann_2026_bev_health_orientation,cov_income_code,4,"$25,000 - $34,999"
+hartmann_2026_bev_health_orientation,cov_income_code,5,"$35,000 - $44,999"
+hartmann_2026_bev_health_orientation,cov_income_code,6,"$45,000 - $64,999"
+hartmann_2026_bev_health_orientation,cov_income_code,7,"$65,000 - $79,999"
+hartmann_2026_bev_health_orientation,cov_income_code,8,"$80,000 - $99,999"
+hartmann_2026_bev_health_orientation,cov_income_code,9,"$100,000 - $124,999"
+hartmann_2026_bev_health_orientation,cov_income_code,10,"$125,000 - $149,999"
+hartmann_2026_bev_health_orientation,cov_income_code,11,"$150,000 - $174,999"
+hartmann_2026_bev_health_orientation,cov_income_code,12,"$175,000 - $199,999"
+hartmann_2026_bev_health_orientation,cov_income_code,13,"$200,000 - $249,999"
+hartmann_2026_bev_health_orientation,cov_income_code,14,"$250,000 or over"
+hartmann_2026_bev_intention,cov_education_code,1,Completed some high school or less
+hartmann_2026_bev_intention,cov_education_code,2,High school graduate
+hartmann_2026_bev_intention,cov_education_code,3,Completed some college / Technical school / Associates Degree
+hartmann_2026_bev_intention,cov_education_code,4,College degree
+hartmann_2026_bev_intention,cov_education_code,5,Completed some postgraduate
+hartmann_2026_bev_intention,cov_education_code,6,Masters or professional degree
+hartmann_2026_bev_intention,cov_education_code,7,"Doctorate, law or professional degree"
+hartmann_2026_bev_intention,cov_income_code,1,"Less than $10,000"
+hartmann_2026_bev_intention,cov_income_code,2,"$10,000 - $14,999"
+hartmann_2026_bev_intention,cov_income_code,3,"$15,000 - $24,999"
+hartmann_2026_bev_intention,cov_income_code,4,"$25,000 - $34,999"
+hartmann_2026_bev_intention,cov_income_code,5,"$35,000 - $44,999"
+hartmann_2026_bev_intention,cov_income_code,6,"$45,000 - $64,999"
+hartmann_2026_bev_intention,cov_income_code,7,"$65,000 - $79,999"
+hartmann_2026_bev_intention,cov_income_code,8,"$80,000 - $99,999"
+hartmann_2026_bev_intention,cov_income_code,9,"$100,000 - $124,999"
+hartmann_2026_bev_intention,cov_income_code,10,"$125,000 - $149,999"
+hartmann_2026_bev_intention,cov_income_code,11,"$150,000 - $174,999"
+hartmann_2026_bev_intention,cov_income_code,12,"$175,000 - $199,999"
+hartmann_2026_bev_intention,cov_income_code,13,"$200,000 - $249,999"
+hartmann_2026_bev_intention,cov_income_code,14,"$250,000 or over"
 hartmann_2026_climate_anxiety,cov_education,1,Completed some high school or less
 hartmann_2026_climate_anxiety,cov_education,2,High school graduate
 hartmann_2026_climate_anxiety,cov_education,3,Completed some college/technical school/associate degree
@@ -10973,6 +11264,93 @@ lischer_2021_phq4,cov_worry_own_mental_health,1,trifft nicht zu
 lischer_2021_phq4,cov_worry_own_mental_health,2,trifft eher nicht zu
 lischer_2021_phq4,cov_worry_own_mental_health,3,trifft eher zu
 lischer_2021_phq4,cov_worry_own_mental_health,4,trifft zu
+liu_2023_big_five,cov_father_education,1,No schooling
+liu_2023_big_five,cov_father_education,2,Elementary school
+liu_2023_big_five,cov_father_education,3,Junior high school
+liu_2023_big_five,cov_father_education,4,High school
+liu_2023_big_five,cov_father_education,5,Specialized subject in college
+liu_2023_big_five,cov_father_education,6,Undergraduate
+liu_2023_big_five,cov_father_education,7,Graduate
+liu_2023_big_five,cov_gender,0,female
+liu_2023_big_five,cov_gender,1,male
+liu_2023_big_five,cov_mother_education,1,No schooling
+liu_2023_big_five,cov_mother_education,2,Elementary school
+liu_2023_big_five,cov_mother_education,3,Junior high school
+liu_2023_big_five,cov_mother_education,4,High school
+liu_2023_big_five,cov_mother_education,5,Specialized subject in college
+liu_2023_big_five,cov_mother_education,6,Undergraduate
+liu_2023_big_five,cov_mother_education,7,Graduate
+liu_2023_bisbas,cov_father_education,1,No schooling
+liu_2023_bisbas,cov_father_education,2,Elementary school
+liu_2023_bisbas,cov_father_education,3,Junior high school
+liu_2023_bisbas,cov_father_education,4,High school
+liu_2023_bisbas,cov_father_education,5,Specialized subject in college
+liu_2023_bisbas,cov_father_education,6,Undergraduate
+liu_2023_bisbas,cov_father_education,7,Graduate
+liu_2023_bisbas,cov_gender,0,female
+liu_2023_bisbas,cov_gender,1,male
+liu_2023_bisbas,cov_mother_education,1,No schooling
+liu_2023_bisbas,cov_mother_education,2,Elementary school
+liu_2023_bisbas,cov_mother_education,3,Junior high school
+liu_2023_bisbas,cov_mother_education,4,High school
+liu_2023_bisbas,cov_mother_education,5,Specialized subject in college
+liu_2023_bisbas,cov_mother_education,6,Undergraduate
+liu_2023_bisbas,cov_mother_education,7,Graduate
+liu_2023_eatq,cov_father_education,1,No schooling
+liu_2023_eatq,cov_father_education,2,Elementary school
+liu_2023_eatq,cov_father_education,3,Junior high school
+liu_2023_eatq,cov_father_education,4,High school
+liu_2023_eatq,cov_father_education,5,Specialized subject in college
+liu_2023_eatq,cov_father_education,6,Undergraduate
+liu_2023_eatq,cov_father_education,7,Graduate
+liu_2023_eatq,cov_gender,0,female
+liu_2023_eatq,cov_gender,1,male
+liu_2023_eatq,cov_mother_education,1,No schooling
+liu_2023_eatq,cov_mother_education,2,Elementary school
+liu_2023_eatq,cov_mother_education,3,Junior high school
+liu_2023_eatq,cov_mother_education,4,High school
+liu_2023_eatq,cov_mother_education,5,Specialized subject in college
+liu_2023_eatq,cov_mother_education,6,Undergraduate
+liu_2023_eatq,cov_mother_education,7,Graduate
+liu_2023_hsc,cov_father_education,1,No schooling
+liu_2023_hsc,cov_father_education,2,Elementary school
+liu_2023_hsc,cov_father_education,3,Junior high school
+liu_2023_hsc,cov_father_education,4,High school
+liu_2023_hsc,cov_father_education,5,Specialized subject in college
+liu_2023_hsc,cov_father_education,6,Undergraduate
+liu_2023_hsc,cov_father_education,7,Graduate
+liu_2023_hsc,cov_gender,0,female
+liu_2023_hsc,cov_gender,1,male
+liu_2023_hsc,cov_mother_education,1,No schooling
+liu_2023_hsc,cov_mother_education,2,Elementary school
+liu_2023_hsc,cov_mother_education,3,Junior high school
+liu_2023_hsc,cov_mother_education,4,High school
+liu_2023_hsc,cov_mother_education,5,Specialized subject in college
+liu_2023_hsc,cov_mother_education,6,Undergraduate
+liu_2023_hsc,cov_mother_education,7,Graduate
+liu_2023_hsc_caregiver,cov_caregiver_control_valid,0,invalid(incorrect answer)
+liu_2023_hsc_caregiver,cov_caregiver_control_valid,1,valid(correct answer)
+liu_2023_hsc_caregiver,cov_caregiver_reporter,1,dad
+liu_2023_hsc_caregiver,cov_caregiver_reporter,2,mom
+liu_2023_hsc_caregiver,cov_caregiver_reporter,3,others
+liu_2023_hsc_caregiver,cov_caregiver_time_valid,0,invalid
+liu_2023_hsc_caregiver,cov_caregiver_time_valid,1,vaild
+liu_2023_hsc_caregiver,cov_father_education,1,No schooling
+liu_2023_hsc_caregiver,cov_father_education,2,Elementary school
+liu_2023_hsc_caregiver,cov_father_education,3,Junior high school
+liu_2023_hsc_caregiver,cov_father_education,4,High school
+liu_2023_hsc_caregiver,cov_father_education,5,Specialized subject in college
+liu_2023_hsc_caregiver,cov_father_education,6,Undergraduate
+liu_2023_hsc_caregiver,cov_father_education,7,Graduate
+liu_2023_hsc_caregiver,cov_gender,0,female
+liu_2023_hsc_caregiver,cov_gender,1,male
+liu_2023_hsc_caregiver,cov_mother_education,1,No schooling
+liu_2023_hsc_caregiver,cov_mother_education,2,Elementary school
+liu_2023_hsc_caregiver,cov_mother_education,3,Junior high school
+liu_2023_hsc_caregiver,cov_mother_education,4,High school
+liu_2023_hsc_caregiver,cov_mother_education,5,Specialized subject in college
+liu_2023_hsc_caregiver,cov_mother_education,6,Undergraduate
+liu_2023_hsc_caregiver,cov_mother_education,7,Graduate
 liu_2024_teacher_grit,cov_age_group,1,30岁以下
 liu_2024_teacher_grit,cov_age_group,2,30-40岁
 liu_2024_teacher_grit,cov_age_group,3,41-50岁
@@ -10981,6 +11359,54 @@ liu_2024_teacher_grit,cov_education,1,本科以下
 liu_2024_teacher_grit,cov_education,2,本科以上
 liu_2024_teacher_grit,cov_gender,1,男
 liu_2024_teacher_grit,cov_gender,2,女
+liu_lee_2025_grit_effort,cov_grade,1,grade 1 一年级
+liu_lee_2025_grit_effort,cov_grade,2,grade 2 二年级
+liu_lee_2025_grit_effort,cov_grade,3,grade 3 三年级
+liu_lee_2025_grit_effort,cov_grade,4,grade 4 四年级
+liu_lee_2025_grit_interest,cov_grade,1,grade 1 一年级
+liu_lee_2025_grit_interest,cov_grade,2,grade 2 二年级
+liu_lee_2025_grit_interest,cov_grade,3,grade 3 三年级
+liu_lee_2025_grit_interest,cov_grade,4,grade 4 四年级
+liu_lee_2025_ic_attitudes,cov_grade,1,grade 1 一年级
+liu_lee_2025_ic_attitudes,cov_grade,2,grade 2 二年级
+liu_lee_2025_ic_attitudes,cov_grade,3,grade 3 三年级
+liu_lee_2025_ic_attitudes,cov_grade,4,grade 4 四年级
+liu_lee_2025_ic_awareness,cov_grade,1,grade 1 一年级
+liu_lee_2025_ic_awareness,cov_grade,2,grade 2 二年级
+liu_lee_2025_ic_awareness,cov_grade,3,grade 3 三年级
+liu_lee_2025_ic_awareness,cov_grade,4,grade 4 四年级
+liu_lee_2025_ic_gain_skills,cov_grade,1,grade 1 一年级
+liu_lee_2025_ic_gain_skills,cov_grade,2,grade 2 二年级
+liu_lee_2025_ic_gain_skills,cov_grade,3,grade 3 三年级
+liu_lee_2025_ic_gain_skills,cov_grade,4,grade 4 四年级
+liu_lee_2025_ic_knowledge_other,cov_grade,1,grade 1 一年级
+liu_lee_2025_ic_knowledge_other,cov_grade,2,grade 2 二年级
+liu_lee_2025_ic_knowledge_other,cov_grade,3,grade 3 三年级
+liu_lee_2025_ic_knowledge_other,cov_grade,4,grade 4 四年级
+liu_lee_2025_ic_knowledge_self,cov_grade,1,grade 1 一年级
+liu_lee_2025_ic_knowledge_self,cov_grade,2,grade 2 二年级
+liu_lee_2025_ic_knowledge_self,cov_grade,3,grade 3 三年级
+liu_lee_2025_ic_knowledge_self,cov_grade,4,grade 4 四年级
+liu_lee_2025_ic_mediation_skills,cov_grade,1,grade 1 一年级
+liu_lee_2025_ic_mediation_skills,cov_grade,2,grade 2 二年级
+liu_lee_2025_ic_mediation_skills,cov_grade,3,grade 3 三年级
+liu_lee_2025_ic_mediation_skills,cov_grade,4,grade 4 四年级
+liu_lee_2025_idle_productive,cov_grade,1,grade 1 一年级
+liu_lee_2025_idle_productive,cov_grade,2,grade 2 二年级
+liu_lee_2025_idle_productive,cov_grade,3,grade 3 三年级
+liu_lee_2025_idle_productive,cov_grade,4,grade 4 四年级
+liu_lee_2025_idle_receptive,cov_grade,1,grade 1 一年级
+liu_lee_2025_idle_receptive,cov_grade,2,grade 2 二年级
+liu_lee_2025_idle_receptive,cov_grade,3,grade 3 三年级
+liu_lee_2025_idle_receptive,cov_grade,4,grade 4 四年级
+liu_lee_2025_l2_self_efficacy,cov_grade,1,grade 1 一年级
+liu_lee_2025_l2_self_efficacy,cov_grade,2,grade 2 二年级
+liu_lee_2025_l2_self_efficacy,cov_grade,3,grade 3 三年级
+liu_lee_2025_l2_self_efficacy,cov_grade,4,grade 4 四年级
+liu_lee_2025_willingness_communicate,cov_grade,1,grade 1 一年级
+liu_lee_2025_willingness_communicate,cov_grade,2,grade 2 二年级
+liu_lee_2025_willingness_communicate,cov_grade,3,grade 3 三年级
+liu_lee_2025_willingness_communicate,cov_grade,4,grade 4 四年级
 loi_2018_exchange_ideology,cov_currently_teaching,1,Yes
 loi_2018_exchange_ideology,cov_currently_teaching,2,No
 loi_2018_exchange_ideology,cov_employer,1,Department of Education and Communities (DEC) - formerly DET
@@ -11641,6 +12067,9 @@ mistry_2022_hardship,cov_survey_round,1,1st round
 mistry_2022_hardship,cov_survey_round,2,2nd round
 mistry_2022_hardship,cov_urban_rural,1,Urban
 mistry_2022_hardship,cov_urban_rural,2,Rural
+miyagawa_2024_cs,cov_study,1,Study 1 (CSstudy1SPSSdatasetN573shared.sav)
+miyagawa_2024_cs,cov_study,2,Study 2 (CSStudy2SPSSN590datasetShared.sav)
+miyagawa_2024_cs,cov_study,3,Study 3 (CSstudy3Time1N579spssdatasetShared.sav and CSstudy3TestRetestN417.sav)
 modzelewska_2021_emo_neg,cov_chronic_illness,1,yes
 modzelewska_2021_emo_neg,cov_chronic_illness,2,no
 modzelewska_2021_emo_neg,cov_education,2,elementary
@@ -13562,6 +13991,18 @@ premkumar_2020_olife,cov_gender,2,Female
 premkumar_2020_olife,cov_marital_status,1,Single
 premkumar_2020_olife,cov_marital_status,2,Married
 premkumar_2020_olife,cov_marital_status,3,Cohabiting
+promis_sleepwake_eq5d3l,cov_hispanic,0,No
+promis_sleepwake_eq5d3l,cov_hispanic,1,Yes
+promis_sleepwake_ess,cov_hispanic,0,No
+promis_sleepwake_ess,cov_hispanic,1,Yes
+promis_sleepwake_global,cov_hispanic,0,No
+promis_sleepwake_global,cov_hispanic,1,Yes
+promis_sleepwake_psqi,cov_hispanic,0,No
+promis_sleepwake_psqi,cov_hispanic,1,Yes
+promis_sleepwake_sleep_dist,cov_hispanic,0,No
+promis_sleepwake_sleep_dist,cov_hispanic,1,Yes
+promis_sleepwake_sleep_imp,cov_hispanic,0,No
+promis_sleepwake_sleep_imp,cov_hispanic,1,Yes
 rafii_2024_lead_knowledge,cov_asd,0,TD Children
 rafii_2024_lead_knowledge,cov_asd,1,ASD Children
 rafii_2024_lead_knowledge,cov_child_sex,1,Male

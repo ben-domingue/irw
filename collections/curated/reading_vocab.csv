@@ -1,0 +1,7 @@
+table,basis,note
+gss_wordsum,recipe,GSS Wordsum vocabulary test
+bls_1980_nlsy79_asvab_wk,recipe,"ASVAB word knowledge, NLSY79"
+bls_1980_nlsy79_asvab_pc,recipe,"ASVAB paragraph comprehension, NLSY79"
+bls_1986_nlscya_piat_rc,recipe,"PIAT Reading Comprehension, Children of the NLSY79"
+bls_1986_nlscya_piat_rr,recipe,"PIAT Reading Recognition, Children of the NLSY79"
+bls_1986_nlscya_ppvt,recipe,"PPVT-R Form L vocabulary, Children of the NLSY79"

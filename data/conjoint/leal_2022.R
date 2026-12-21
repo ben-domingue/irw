@@ -81,7 +81,10 @@
 ##No survey weight. No attention item beyond the authors' straight-lining rule. No repeated task.
 ##The deposit's CCES 2018 module experiment (CCES18_UMB_STATA13Trimmed) is a one-factor survey
 ##experiment, not a conjoint; not built.
-##N: 1,233 respondents x 5 tasks x 2 profiles = 12,330 rows, as in the analysis file.
+##N: 1,233 respondents x 5 tasks x 2 profiles = 12,330 rows, as in the analysis file. The article's models
+##report 12,290 (1,229 respondents): Stata drops the 4 respondents with a missing covariate (gender or
+##partisanship as the authors code them);
+##the same listwise deletion here gives 12,290 (irw#3547).
 library(data.table); library(haven)
 a <- commandArgs(TRUE); raw <- a[1]; out <- a[2]
 k <- as.data.table(read_dta(file.path(raw, "TheCyber2019AnalysisData.dta")))

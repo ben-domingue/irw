@@ -2,6 +2,13 @@ table,claimed,cited_was,cited_now,outcome
 aslec_insomnia_wang2025,10.1177/183449092413107,NA,NA,kept
 foundationalassist_worden_2026,10.48550/arxiv.2602.0007,NA,NA,kept
 isi_insomnia_wang2025,10.1177/183449092413107,NA,NA,kept
+lin_2023_bpqa,10.1016/j.jpsychores.2023.111541,NA,10.1016/j.jpsychores.2023.111541,refetched
+lin_2023_edi_ia,10.1016/j.jpsychores.2023.111541,NA,10.1016/j.jpsychores.2023.111541,refetched
+lin_2023_ias,10.1016/j.jpsychores.2023.111541,NA,10.1016/j.jpsychores.2023.111541,refetched
+lin_2023_iats,10.1016/j.jpsychores.2023.111541,NA,10.1016/j.jpsychores.2023.111541,refetched
+lin_2023_phq15,10.1016/j.jpsychores.2023.111541,NA,10.1016/j.jpsychores.2023.111541,refetched
+lin_2023_phq9,10.1016/j.jpsychores.2023.111541,NA,10.1016/j.jpsychores.2023.111541,refetched
+lin_2023_tas,10.1016/j.jpsychores.2023.111541,NA,10.1016/j.jpsychores.2023.111541,refetched
 morgan_2026_music_personality_bfi,10.1027/1614-,NA,NA,kept
 morgan_2026_music_personality_music_activity,10.1027/1614-,NA,NA,kept
 morgan_2026_music_personality_pvq,10.1027/1614-,NA,NA,kept

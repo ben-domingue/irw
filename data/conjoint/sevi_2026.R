@@ -40,6 +40,8 @@
 ##LINMIN = Liberal minority; Q30 likely 0-10, Q31 like 0-10).
 ##Dropped (PII / platform): IPAddress, LocationLatitude/Longitude, ResponseId, PID (panel id),
 ##Recipient* and ExternalReference (empty), timestamps, consent Q1.
+##Keep-all rebuild NOT done (irw#3547, ruled 2026-12-15): the consent text says that closing the browser means
+##"no data will be collected", so respondents who left before finishing are treated as withdrawn and stay out.
 ##N: 2,487 respondents (EN 2,018, FR-CA 469). The authors' good-case rule leaves 2,015, the same
 ##count as the panel's goodcase = yes; the article was not read, so its reported N is unchecked.
 library(data.table)

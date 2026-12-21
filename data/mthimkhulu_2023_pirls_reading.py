@@ -53,7 +53,9 @@ Coding notes
   PIRLS's own calibration scoring and the datastandard's "omitted vs not
   reached" exception (irw#2513, 2026-09-28): an **omitted** item is scored
   `resp = 0` with `resp_raw = "9"`; a **not-reached** item was never
-  administered and its row is dropped. The .sav declares both as SPSS
+  administered, so it has no score: its row is kept with `resp` empty (it was
+  dropped before the 2026-12-14 missingness collection). `resp_miss` labels
+  both (`omitted`, `not_reached`). The .sav declares both as SPSS
   user-missing, so the file is read with `user_missing=True` (without it
   pyreadstat returns NaN and both codes vanish). They are common: 3,107
   omitted and 4,032 not-reached cells across the 15 items among the 1,894
@@ -114,7 +116,6 @@ def main():
         id_vars=["id"] + cov_cols, value_vars=items,
         var_name="item", value_name="code")
     raw = raw.dropna(subset=["code"])              # booklet did not carry the item
-    raw = raw[raw["code"] != NOT_REACHED].copy()   # never administered: no response
     n_mc = 0
     raw["resp"] = raw["code"]
     for c in items:
@@ -124,14 +125,22 @@ def main():
             raw.loc[m, "resp"] = (raw.loc[m, "code"] == key).astype(float)
             n_mc += 1
     raw.loc[raw["code"] == OMITTED, "resp"] = 0    # omitted: scored incorrect
+    # Not reached: never administered, so no score. The row is kept with resp
+    # empty and resp_miss saying why (datastandard.md, "Recording why a response
+    # is missing"); dropping empty-resp rows gives the IEA-scored table as before.
+    raw.loc[raw["code"] == NOT_REACHED, "resp"] = pd.NA
+    raw["resp_miss"] = pd.Series(pd.NA, index=raw.index, dtype="string")
+    raw.loc[raw["code"] == OMITTED, "resp_miss"] = "omitted"   # PIRLS 9 also pools "invalid"
+    raw.loc[raw["code"] == NOT_REACHED, "resp_miss"] = "not_reached"
     raw["resp_raw"] = raw["code"].astype(int).astype(str)
 
     long = raw
-    long["resp"] = long["resp"].astype(int)
+    long["resp"] = long["resp"].astype("Int64")
     long["id"] = long["id"].astype(int)
-    long = long[["id", "item", "resp", "resp_raw"] + cov_cols]
+    long = long[["id", "item", "resp", "resp_raw", "resp_miss"] + cov_cols]
 
-    assert long["resp"].between(0, 3).all()
+    assert long["resp"].dropna().between(0, 3).all()
+    assert long["resp"].isna().eq(long["resp_miss"].eq("not_reached").fillna(False)).all()
     assert long.groupby("item")["resp"].nunique().min() > 1
     assert not long.duplicated(["id", "item"]).any()
 

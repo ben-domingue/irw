@@ -244,6 +244,8 @@ def newest_shard(targets: list[Target]) -> Target:
 #: done for shard 11, until Ben says to start filling 12.
 #: 2026-12-14: shard 11 is at the 1000-table cap; unpinned at Ben's request, so
 #: new tables go to the newest shard, item_response_warehouse_12.
+#: 2026-12-19: item_response_warehouse_13 (f79t) released (v1.0, 52 tables)
+#: with shard 12 at 966; left unpinned, so new tables go to shard 13.
 CORE_DEFAULT: str | None = None
 
 

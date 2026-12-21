@@ -135,8 +135,11 @@ Family_Parent_df <- rbind(FIPARENT_df, FBPARENT_df)
 
 save(Family_Child_df, file="PROMISPME_Forrest_2021_Family_Children.Rdata")
 write.csv(Family_Child_df, "PROMISPME_Forrest_2021_Family_Children.csv", row.names=FALSE)
-save(Family_Child_df, file="PROMISPME_Forrest_2021_Family_Proxy.Rdata")
-write.csv(Family_Child_df, "PROMISPME_Forrest_2021_Family_Proxy.csv", row.names=FALSE)
+# PROMISPME_Forrest_2021_Family_Proxy is retired (irw#3834). These lines used to write
+# Family_Child_df under the proxy name, so the published table held the child data.
+# Family_Parent_df is not written instead because the same responses are already live,
+# with covariates, as forrest_2021_family_belonging_proxy and
+# forrest_2021_family_involve_proxy.
 
 #-------- Process  Pediatric Global Health-7 Dataset ------
 GHGlobal_CHILD_df <- GH_CHILD_df |>

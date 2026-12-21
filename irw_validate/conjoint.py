@@ -178,6 +178,15 @@ def validate_conjoint_frame(df, *, label: str = "", opt_out: dict | None = None)
         if dup:
             out.append(_f("conj_duplicates", "error",
                           f"[J2] {dup} duplicated id-task-profile rows", table))
+        # J2: profile is the position within the task, counted from 1 (1 = left or first).
+        # A 0-based or negative index shifts every position by one (weaver_2021, #3547).
+        import pandas as pd
+        prof = pd.to_numeric(df["profile"], errors="coerce")
+        bad = int(((prof < 1) | (prof % 1 != 0)).sum())
+        if bad:
+            out.append(_f("conj_duplicates", "error",
+                          f"[J2] {bad} rows with a profile index that is not a whole number from 1 "
+                          "(1 = left or first profile)", table))
         pt = df.groupby(["id", "task"]).size().value_counts().sort_index()
         report.stats["profiles_per_task"] = {int(k): int(v) for k, v in pt.items()}
 

@@ -1,0 +1,32 @@
+table,collection,basis
+cmu_algebra_2006,longitudinal,recipe; meets rule meta:longitudinal
+cmu_algebra_2006,math,recipe
+cmu_algebra_2007,longitudinal,recipe; meets rule meta:longitudinal
+cmu_algebra_2007,math,recipe
+cmu_algebra_2009,longitudinal,recipe; meets rule meta:longitudinal
+cmu_algebra_2009,math,recipe
+cmu_bridging_algebra_2007,longitudinal,recipe; meets rule meta:longitudinal
+cmu_bridging_algebra_2007,math,recipe
+cmu_bridging_algebra_2009,longitudinal,recipe; meets rule meta:longitudinal
+cmu_bridging_algebra_2009,math,recipe
+coomansaddition,longitudinal,recipe; meets rule meta:longitudinal
+coomansaddition,math,recipe
+coomansaddition,response_time,recipe; meets rule var:rt
+coomansdivision,longitudinal,recipe; meets rule meta:longitudinal
+coomansdivision,math,recipe
+coomansdivision,response_time,recipe; meets rule var:rt
+coomansletterchaos,longitudinal,recipe; meets rule meta:longitudinal
+coomansletterchaos,response_time,recipe; meets rule var:rt
+coomansmultiplication,longitudinal,recipe; meets rule meta:longitudinal
+coomansmultiplication,math,recipe
+coomansmultiplication,response_time,recipe; meets rule var:rt
+coomansset,longitudinal,recipe; meets rule meta:longitudinal
+coomansset,response_time,recipe; meets rule var:rt
+coomanssubtraction,longitudinal,recipe; meets rule meta:longitudinal
+coomanssubtraction,math,recipe
+coomanssubtraction,response_time,recipe; meets rule var:rt
+ess11_cesd8,depression,recipe
+ess_r1_11_cesd8,depression,recipe
+gss_wordsum,reading_vocab,recipe
+PVPVESQ_Gasiorowska_2021_study2_LOTR,lotr,name; full: 10/10 items (Polish)
+PVPVESQ_Gasiorowska_2021_study2MAAS,mindfulness,recipe

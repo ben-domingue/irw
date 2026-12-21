@@ -26,9 +26,65 @@ lv_2026_social_trust,data/lv_2026_social_mobility.py,considered_none_kept,shippe
 makransky_2016_mcq_correct,data/makransky_2016_virtual_lab_sim.py,considered_none_kept,shipped as label text; nothing to label
 makransky_2016_motivation,data/makransky_2016_virtual_lab_sim.py,considered_none_kept,shipped as label text; nothing to label
 makransky_2016_self_efficacy,data/makransky_2016_virtual_lab_sim.py,considered_none_kept,shipped as label text; nothing to label
+miyagawa_2024_altruism,data/miyagawa_2024_compassion.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+miyagawa_2024_bidr,data/miyagawa_2024_compassion.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+miyagawa_2024_ceas,data/miyagawa_2024_compassion.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+miyagawa_2024_fcs,data/miyagawa_2024_compassion.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+miyagawa_2024_forgiveness,data/miyagawa_2024_compassion.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+miyagawa_2024_goals,data/miyagawa_2024_compassion.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+miyagawa_2024_ihs,data/miyagawa_2024_compassion.py,considered_none_kept,"the script also feeds sex into cov_sex, and it is not labelled like SEX"
+miyagawa_2024_iri,data/miyagawa_2024_compassion.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+miyagawa_2024_maas,data/miyagawa_2024_compassion.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+miyagawa_2024_panas,data/miyagawa_2024_compassion.py,considered_none_kept,"the script also feeds sex into cov_sex, and it is not labelled like SEX"
+miyagawa_2024_pwb,data/miyagawa_2024_compassion.py,considered_none_kept,"the script also feeds sex into cov_sex, and it is not labelled like SEX"
+miyagawa_2024_scs,data/miyagawa_2024_compassion.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+miyagawa_2024_scs_sf,data/miyagawa_2024_compassion.py,considered_none_kept,"the script also feeds sex into cov_sex, and it is not labelled like SEX"
+miyagawa_2024_srs18,data/miyagawa_2024_compassion.py,considered_none_kept,"the script also feeds sex into cov_sex, and it is not labelled like SEX"
+miyagawa_2024_swls,data/miyagawa_2024_compassion.py,considered_none_kept,"the script also feeds sex into cov_sex, and it is not labelled like SEX"
+neuroqolw2_anxiety,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_assistive_devices,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_barthel,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_cognition,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_depression,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_dyscontrol,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_eq5d,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_fams,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_fatigue,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_iadl,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_laep,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_lower_extremity,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_pdq39,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_ped_cognition,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_ped_eq5d,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_ped_fatigue,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_ped_pain,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_ped_promis_global,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_ped_social,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_ped_stigma,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_ped_upper_extremity,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_phq9,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_positive_affect,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_promis_global,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_qolie31,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_sleep,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_social_roles,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_social_satisfaction,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_stigma,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+neuroqolw2_upper_extremity,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
 perez_hernandez_2021_cesd7,data/perez_hernandez_2021_encovid.py,considered_none_kept,shipped as label text; nothing to label
 perez_hernandez_2021_elcsa,data/perez_hernandez_2021_encovid.py,considered_none_kept,shipped as label text; nothing to label
 perez_hernandez_2021_gad7,data/perez_hernandez_2021_encovid.py,considered_none_kept,shipped as label text; nothing to label
+promis_sud_alcohol_sf,data/promis_sud.py,considered_none_kept,"ambiguous source column: SOCIOR1,SOCIOR12"
+promis_sud_appeal,data/promis_sud.py,considered_none_kept,"ambiguous source column: SOCIOR1,SOCIOR12"
+promis_sud_pmq,data/promis_sud.py,considered_none_kept,"ambiguous source column: SOCIOR1,SOCIOR12"
+promis_sud_rx_abuse,data/promis_sud.py,considered_none_kept,"ambiguous source column: SOCIOR1,SOCIOR12"
+promis_sud_severity,data/promis_sud.py,considered_none_kept,"ambiguous source column: SOCIOR1,SOCIOR12"
+run_2026_incentive_mechanism,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_org_culture,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_org_performance,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_prof_appraisal,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_prof_development,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
+run_2026_self_development,data/run_2026_prof_development.py,considered_none_kept,"ambiguous source column: IM1,IM2,IM3,IM4,IM5"
 sahin_2026_ai_attitudes,data/sahin_2026_pmas_ai.py,considered_none_kept,"ambiguous source column: cinsiyet_gender,edu,egitim_educatıon,gelir_ıncome,ıncome"
 sahin_2026_conspiracy,data/sahin_2026_pmas_ai.py,considered_none_kept,"ambiguous source column: cinsiyet_gender,edu,egitim_educatıon,gelir_ıncome,ıncome"
 sahin_2026_life_satisfaction,data/sahin_2026_pmas_ai.py,considered_none_kept,"ambiguous source column: cinsiyet_gender,edu,egitim_educatıon,gelir_ıncome,ıncome"
@@ -190,6 +246,15 @@ li_2025_policy_environment,data/li_2025_marketing_capability.py,harvest_empty,th
 liu_2024_cses,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
 liu_2024_ffmq,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
 liu_2024_rcbs,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
+losada_2026_creativity,data/losada_2026_genai_creativity.py,harvest_empty,"the .sav has no value labels; cov_gender ships as text, and the codebook gives cov_genai_use only as 1-5"
+losada_2026_genai_dependency,data/losada_2026_genai_creativity.py,harvest_empty,"the .sav has no value labels; cov_gender ships as text, and the codebook gives cov_genai_use only as 1-5"
+losada_2026_general_self_efficacy,data/losada_2026_genai_creativity.py,harvest_empty,"the .sav has no value labels; cov_gender ships as text, and the codebook gives cov_genai_use only as 1-5"
+losada_2026_problem_solving,data/losada_2026_genai_creativity.py,harvest_empty,"the .sav has no value labels; cov_gender ships as text, and the codebook gives cov_genai_use only as 1-5"
+ma_2026_mentoring,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
+ma_2026_robot_fluency,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
+ma_2026_robot_trust,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
+ma_2026_salary_satisfaction,data/ma_2026_mentoring_robot_fluency.py,harvest_empty,the .sav carries no value labels and the deposit has no codebook; all five covariates ship unlabelled codes
+martin_2021_food_waste_blame,data/martin_2021_food_waste_blame.py,harvest_empty,"the .dta carries no value labels; the script writes every covariate as text, mapped from the codes in the authors' do-file"
 mohammed_2021_job_satisfaction,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
 mohammed_2021_patient_safety_culture,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
 nguyen_2026_consumer_effectiveness,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
@@ -220,6 +285,21 @@ parentalempathy_gonzalez_2021_pareqs_tripleF,data/parentalempathy.py,harvest_emp
 parentalempathy_gonzalez_2021_parycsupport_tripleF,data/parentalempathy.py,harvest_empty,the raw source file was not on disk when the harvest ran
 parentalempathy_gonzalez_2021_pem_tripleF,data/parentalempathy.py,harvest_empty,the raw source file was not on disk when the harvest ran
 parentalempathy_gonzalez_2021_reacctcompliance_tripleF,data/parentalempathy.py,harvest_empty,the raw source file was not on disk when the harvest ran
+promis_copd_anger,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_anxiety,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_depression,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_exact,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_facit_dyspnea,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_facit_limitations,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_fatigue,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_global,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_pain_behavior,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_pain_impact,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_physical_function,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_psqi,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_sgrq,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_social_dsa,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
+promis_copd_social_roles,data/promis_copd.py,harvest_empty,the .sav carries no value labels; covariates are codes checked against the PDF dictionary
 sorokowska_2024_cfns_parent_report,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 sorokowska_2024_cfpq,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 sorokowska_2024_cgn_caregiver,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
@@ -1167,6 +1247,7 @@ nas_rogoza_2024_study1,data/nas_rogoza_2024.R,r_script,harvest.py cannot re-run 
 nas_rogoza_2024_study2_nas,data/nas_rogoza_2024.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 nas_rogoza_2024_study2_ngs,data/nas_rogoza_2024.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 nas_rogoza_2024_study2_nvs,data/nas_rogoza_2024.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
+nhanes_phq9,data/nhanes_phq9.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 oxfordcovid_xue_2024_at,data/oxfordcovid_xue_2024.r,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 oxfordcovid_xue_2024_bfi,data/oxfordcovid_xue_2024.r,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 oxfordcovid_xue_2024_brs,data/oxfordcovid_xue_2024.r,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
@@ -1188,6 +1269,11 @@ paampsmartsud_saba_2023_amps,data/paampsmartsud_saba_2023.r,r_script,harvest.py 
 paampsmartsud_saba_2023_attendance,data/paampsmartsud_saba_2023.r,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 pcl5_xiong_2025,data/ders16_xiong_2025.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 phq9_xiong_2025,data/ders16_xiong_2025.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
+pilkonis_2016_cesd,data/pilkonis_2016_promis_wave2_depression.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
+pilkonis_2016_phq9,data/pilkonis_2016_promis_wave2_depression.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
+pilkonis_2016_promis_anger,data/pilkonis_2016_promis_wave2_depression.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
+pilkonis_2016_promis_anxiety,data/pilkonis_2016_promis_wave2_depression.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
+pilkonis_2016_promis_depression,data/pilkonis_2016_promis_wave2_depression.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 quopl2_forster_2021_quop,data/quopl2_forster_2021.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 scs_2025_cfaclinic,data/scs_2025.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row
 scs_2025_cfanonclinic,data/scs_2025.R,r_script,harvest.py cannot re-run R; needs a hand-checked manual.csv row

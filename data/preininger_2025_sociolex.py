@@ -84,7 +84,11 @@ def build(ratings, demo, table, unknown, out, images):
     for col in set(COVS.values()) - set(NUMERIC_COVS):
         c[col] = c[col].replace("NA", None)
     df = df.merge(c, left_on="rater", right_on="Response_ID", how="left").drop(columns="Response_ID")
-    cols = ["id", "item", "resp", "dontknow"] + list(COVS.values()) + ["rater"]
+    # resp_miss (datastandard.md, "Recording why a response is missing"): the rater
+    # was shown the word and said they did not know it. `dontknow` is kept as it was.
+    df["resp_miss"] = pd.Series(pd.NA, index=df.index, dtype="string")
+    df.loc[df["dontknow"].eq(1).fillna(False).astype(bool), "resp_miss"] = "dont_know"
+    cols = ["id", "item", "resp", "dontknow", "resp_miss"] + list(COVS.values()) + ["rater"]
     df = df[cols].sort_values(["id", "item", "rater"]).reset_index(drop=True)
     assert not df.duplicated(["id", "item", "rater"]).any()
 

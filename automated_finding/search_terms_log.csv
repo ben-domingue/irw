@@ -14032,3 +14032,760 @@ date,query,output_file,notes
 2026-12-09,youth development,runs/monthly_candidates_full_2026-12-09.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-12-02"
 2026-12-09,employability skills,runs/monthly_candidates_full_2026-12-09.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
 2026-12-09,[full] 125 terms x journals=plosone,runs/plos_monthly_candidates_full_2026-12-09.csv,"plos monthly-script automated run; mode=full; 0 candidates triaged; 125/125 terms visited (0 hit per-term cap 1, 0 out of attempts)"
+2026-12-14,green innovation,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,innovación verde,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,grüne Innovation,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,innovation verte,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,绿色创新,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,グリーンイノベーション,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,الابتكار الأخضر,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,groene innovatie,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,녹색혁신,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,supply chain resilience,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,resiliencia de la cadena de suministro,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Resilienz der Lieferkette,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,résilience de la chaîne d'approvisionnement,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,供应链韧性,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,サプライチェーンのレジリエンス,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,مرونة سلسلة التوريد,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,veerkracht van de toeleveringsketen,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,공급망 회복탄력성,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,live streaming commerce,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,comercio por transmisión en vivo,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Livestream-Shopping,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,commerce en direct,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,直播带货,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,ライブコマース,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,التسوق عبر البث المباشر,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,livestream winkelen,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,라이브 커머스,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,customer engagement,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,compromiso del cliente,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Kundenengagement,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,engagement client,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,顾客契合,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,顧客エンゲージメント,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,تفاعل العملاء,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,klantbetrokkenheid,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,고객 참여,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,cultural intelligence,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,inteligencia cultural,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,kulturelle Intelligenz,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,intelligence culturelle,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,文化智力,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,文化的知能,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,الذكاء الثقافي,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,culturele intelligentie,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,문화지능,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,work from home,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,trabajo desde casa,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Arbeiten im Homeoffice,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,travail à domicile,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,居家办公,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,在宅勤務,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,العمل من المنزل,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,thuiswerken,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,재택근무,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,electric vehicle adoption,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,adopción de vehículos eléctricos,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Akzeptanz von Elektroautos,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,adoption des véhicules électriques,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,电动汽车购买意愿,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,電気自動車の受容,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,تبني السيارات الكهربائية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,acceptatie van elektrische auto's,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,전기차 수용,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,smart farming adoption,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,adopción de agricultura inteligente,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Akzeptanz digitaler Landwirtschaft,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,adoption de l'agriculture intelligente,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,智慧农业采纳,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,スマート農業の受容,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,تبني الزراعة الذكية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,acceptatie van slimme landbouw,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,스마트 농업 수용,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,student satisfaction,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,satisfacción estudiantil,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Studierendenzufriedenheit,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,satisfaction des étudiants,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,学生满意度,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,学生満足度,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,رضا الطلاب,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,studenttevredenheid,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,학생 만족도,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,digital leadership,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,liderazgo digital,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,digitale Führung,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,leadership numérique,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,数字化领导力,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,デジタルリーダーシップ,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,القيادة الرقمية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,digitaal leiderschap,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,디지털 리더십,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,menstrual hygiene knowledge,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,conocimientos sobre higiene menstrual,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Wissen über Menstruationshygiene,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,connaissances sur l'hygiène menstruelle,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,经期卫生知识,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,月経衛生の知識,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,المعرفة بالنظافة الشهرية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,kennis menstruele hygiëne,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,월경 위생 지식,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,vaccine literacy,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,alfabetización en vacunas,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Impfkompetenz,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,littératie vaccinale,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,疫苗素养,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,ワクチンリテラシー,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,الثقافة اللقاحية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,vaccingeletterdheid,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,백신 리터러시,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,palliative care knowledge,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,conocimientos sobre cuidados paliativos,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Wissen über Palliativversorgung,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,connaissances en soins palliatifs,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,安宁疗护知识,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,緩和ケアの知識,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,المعرفة بالرعاية التلطيفية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,kennis palliatieve zorg,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,완화의료 지식,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,psychological empowerment,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,empoderamiento psicológico,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,psychologisches Empowerment,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,habilitation psychologique,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,心理授权,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,心理的エンパワーメント,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,التمكين النفسي,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,psychologische empowerment,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,심리적 임파워먼트,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,organizational culture,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,cultura organizacional,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,Organisationskultur,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,culture organisationnelle,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,组织文化,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,組織文化,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,الثقافة التنظيمية,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,organisatiecultuur,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,조직문화,runs/candidates_2026-12-14.csv,repos sweep (mode 3); 15 topics x 9 languages; all default sources
+2026-12-14,language learning strategies,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,estrategias de aprendizaje de lenguas,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Sprachlernstrategien,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,stratégies d'apprentissage des langues,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,语言学习策略,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,言語学習ストラテジー,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,استراتيجيات تعلم اللغة,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,taalleerstrategieën,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,언어 학습 전략,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,academic integrity,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,integridad académica,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,akademische Integrität,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,intégrité académique,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,学术诚信,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,学問的誠実性,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,النزاهة الأكاديمية,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,academische integriteit,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,학문적 진실성,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,dementia knowledge,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,conocimientos sobre demencia,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Demenzwissen,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,connaissances sur la démence,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,痴呆知识,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,認知症の知識,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,المعرفة بالخرف,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,kennis over dementie,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,치매 지식,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,environmental knowledge,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,conocimiento ambiental,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Umweltwissen,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,connaissances environnementales,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,环境知识,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,環境知識,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,المعرفة البيئية,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,milieukennis,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,환경 지식,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,food waste,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,desperdicio de alimentos,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Lebensmittelverschwendung,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,gaspillage alimentaire,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,食物浪费,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,食品ロス,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,هدر الطعام,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,voedselverspilling,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,음식물 쓰레기,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,public service motivation,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,motivación de servicio público,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Gemeinwohlmotivation,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,motivation de service public,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,公共服务动机,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,公共サービス動機づけ,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,دافعية الخدمة العامة,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,motivatie voor de publieke dienst,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,공공봉사동기,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,metaverse,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,metaverso,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Metaversum,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,métavers,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,元宇宙,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,メタバース,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,الميتافيرس,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,metaversum onderwijs,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,메타버스,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,information security awareness,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,concienciación sobre seguridad de la información,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Informationssicherheitsbewusstsein,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,sensibilisation à la sécurité de l'information,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,信息安全意识,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,情報セキュリティ意識,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,الوعي بأمن المعلومات,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,informatiebeveiligingsbewustzijn,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,정보보안 인식,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,actitudes hacia STEM,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Einstellungen zu MINT,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,attitudes envers les STIM,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,STEM态度,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,STEMに対する態度,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,الاتجاهات نحو STEM,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,houding ten opzichte van STEM,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,STEM 태도,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,mathematics self-efficacy,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,autoeficacia matemática,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,mathematische Selbstwirksamkeit,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,auto-efficacité en mathématiques,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,数学自我效能感,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,数学自己効力感,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,الكفاءة الذاتية في الرياضيات,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,wiskundige zelfeffectiviteit,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,수학 자기효능감,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,occupational safety,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,seguridad laboral,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Arbeitssicherheit,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,sécurité au travail,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,职业安全,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,労働安全,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,السلامة المهنية,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,arbeidsveiligheid,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,산업안전,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,psychological contract,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,contrato psicológico,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,psychologischer Vertrag,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,contrat psychologique,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,心理契约,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,心理的契約,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,العقد النفسي,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,psychologisch contract,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,심리적 계약,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,memorable tourism experience,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,experiencia turística memorable,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,unvergessliches Reiseerlebnis,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,expérience touristique mémorable,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,难忘旅游体验,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,記憶に残る観光体験,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,تجربة سياحية لا تنسى,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,memorabele toeristische ervaring,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,기억에 남는 관광 경험,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,intercultural competence,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,competencia intercultural,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,compétence interculturelle,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,跨文化能力,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,異文化間能力,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,الكفاءة بين الثقافات,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,interculturele competentie,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,문화간 역량,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,tuberculosis knowledge,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,conocimientos sobre tuberculosis,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,Tuberkulose-Wissen,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,connaissances sur la tuberculose,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,结核病知识,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,結核の知識,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,المعرفة بمرض السل,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,kennis over tuberculose,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-14,결핵 지식,runs/candidates_2026-12-14d.csv,repos sweep (mode 3) 2026-12-14d; 15 topics x 9 languages; all default sources
+2026-12-16,chatbot acceptance,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,aceptación de chatbots,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Chatbot-Akzeptanz,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,acceptation des chatbots,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,聊天机器人接受度,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,チャットボットの受容,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,تقبل روبوتات الدردشة,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,acceptatie van chatbots,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,챗봇 수용,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,corruption perception,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,percepción de la corrupción,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Korruptionswahrnehmung,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,perception de la corruption,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,腐败感知,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,汚職の認識,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,إدراك الفساد,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,perceptie van corruptie,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,부패 인식,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,energy saving behavior,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,comportamiento de ahorro energético,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Energiesparverhalten,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,comportement d'économie d'énergie,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,节能行为,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,省エネ行動,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,سلوك توفير الطاقة,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,energiebesparend gedrag,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,에너지 절약 행동,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,muscle dysmorphia,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,dismorfia muscular,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Muskeldysmorphie,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,dysmorphie musculaire,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,肌肉上瘾症,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,筋肉醜形恐怖,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,خلل التشوه العضلي,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,spierdysmorfie,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,근육이형증,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,music performance anxiety,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,ansiedad escénica musical,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,musikalische Aufführungsangst,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,anxiété de performance musicale,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,音乐表演焦虑,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,音楽演奏不安,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,قلق الأداء الموسيقي,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,podiumangst musici,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,음악 연주 불안,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,smart home adoption,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,adopción de hogar inteligente,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Smart-Home-Akzeptanz,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,adoption de la maison intelligente,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,智能家居采纳,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,スマートホームの導入,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,تبني المنزل الذكي,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,adoptie van slimme woningen,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,스마트홈 수용,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,social media fatigue,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,fatiga de redes sociales,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Social-Media-Müdigkeit,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,fatigue des réseaux sociaux,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,社交媒体倦怠,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,ソーシャルメディア疲労,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,إرهاق وسائل التواصل الاجتماعي,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,vermoeidheid door sociale media,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,소셜미디어 피로,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,water conservation,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,conservación del agua,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Wassersparen,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,conservation de l'eau,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,节水行为,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,節水行動,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,ترشيد استهلاك المياه,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,waterbesparing,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,물 절약 행동,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,e-learning satisfaction,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,satisfacción con el e-learning,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,E-Learning-Zufriedenheit,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,satisfaction e-learning,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,eラーニング満足度,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,tevredenheid e-learning,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,이러닝 만족도,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,nurse job satisfaction,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,satisfacción laboral de enfermería,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Arbeitszufriedenheit Pflegekräfte,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,satisfaction au travail des infirmières,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,护士工作满意度,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,看護師の職務満足度,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,الرضا الوظيفي للممرضين,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,werktevredenheid verpleegkundigen,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,간호사 직무만족,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,loot boxes,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,cajas de botín,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Lootboxen,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,coffres à butin,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,游戏开箱,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,ルートボックス,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,صناديق الغنائم,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,lootboxen,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,확률형 아이템,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,pet attachment,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,apego a las mascotas,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Bindung an Haustiere,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,attachement aux animaux de compagnie,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,宠物依恋,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,ペットへの愛着,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,التعلق بالحيوانات الأليفة,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,hechting aan huisdieren,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,반려동물 애착,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,sports fan identification,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,identificación con el equipo deportivo,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Fanidentifikation Sport,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,identification des supporters,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,体育迷认同,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,スポーツファンの同一視,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,هوية مشجعي الرياضة,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,identificatie van sportfans,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,스포츠 팬 동일시,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,pedestrian behavior,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,comportamiento peatonal,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Fußgängerverhalten,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,comportement des piétons,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,行人行为,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,歩行者行動,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,سلوك المشاة,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,gedrag van voetgangers,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,보행자 행동,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,farmer technology adoption,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,adopción de tecnología agrícola,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,Technologieakzeptanz Landwirte,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,adoption des technologies agricoles,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,农户技术采纳,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,農家の技術採用,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,تبني المزارعين للتكنولوجيا,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,technologieadoptie door boeren,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,농민 기술 수용,runs/candidates_2026-12-16.csv,repos sweep (mode 3) 2026-12-16; 15 topics x 9 languages; all default sources
+2026-12-16,sleep quality,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,conspiracy beliefs,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,vaccine trust,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,dissociation,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,vitality,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,eating disorder,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,relationship satisfaction,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,personality,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,hope,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,multiple choice exam,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,workplace incivility,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,risk perception,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,phobia,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,substance use,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,organizational justice,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,insomnia,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,self-esteem,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,health anxiety,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,math anxiety,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,numeracy,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,quality of life,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,microaggressions,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,creativity,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,delay discounting,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,prospective memory,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,impostor syndrome,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,grit,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,spatial ability,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,vocabulary test,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,gaming disorder,runs/dryad_pilot_candidates.csv,dryad-only pilot with API token (dryad_auth); sources=dryad
+2026-12-16,personality,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 22 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,self-esteem,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,grit,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,self-efficacy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,emotion regulation,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 25 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,resilience,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 33 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,procrastination,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 14 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,perfectionism,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,narcissism,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,dark triad,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,locus of control,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,self-control,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,optimism,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 12 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,attachment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,social desirability,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,alexithymia,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,shyness,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,authenticity,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 16 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,creativity,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 19 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,curiosity,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,rumination,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,depression,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 19 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,anxiety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 24 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,burnout,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 13 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,perceived stress,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 9 candidates; sources=osf,dataverse,zenodo,figshare; since=2026-11-02; not_searched=datacite,dryad"
+2026-12-16,loneliness,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,post-traumatic stress,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,childhood trauma,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,insomnia,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,eating disorder,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,substance use,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,internet addiction,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,gaming disorder,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,phobia,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,obsessive-compulsive,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 15 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,suicide risk,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,dissociation,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,health anxiety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 11 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-11-02"
+2026-12-16,math anxiety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,impostor syndrome,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,well-being,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 15 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,life satisfaction,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,quality of life,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,health literacy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,illness perception,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,fatigue,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 32 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,sleep quality,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,medication adherence,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,dryad,figshare; since=2026-12-09; not_searched=datacite"
+2026-12-16,body image,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,eating behavior,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,flourishing,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-12-09"
+2026-12-16,happiness,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-11-25"
+2026-12-16,hope,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,vitality,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,positive affect,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,gratitude,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,social support,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,relationship satisfaction,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,empathy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 11 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,trust,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 26 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,conspiracy beliefs,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,vaccine trust,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,academic motivation,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,working memory,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 28 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,executive function,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,test anxiety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 21 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,self-regulated learning,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,growth mindset,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,academic buoyancy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 0 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-12-02"
+2026-12-16,learning motivation,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,meaning in life,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,stroop,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 29 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,flanker,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,simon task,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,go/no-go,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 4 candidates; sources=osf,dataverse,figshare,datacite; since=2026-09-02; not_searched=dryad,zenodo"
+2026-12-16,stop signal,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,task switching,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,prospective memory,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 15 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,job crafting,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,work engagement,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,psychological capital,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,organizational justice,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,psychological safety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 13 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,job satisfaction,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,workplace incivility,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,microaggressions,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,turnover intention,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,abusive supervision,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,surface acting,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,coping,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 11 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,financial literacy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-12-02"
+2026-12-16,risk perception,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,science literacy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 12 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,purchase intention,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,technology acceptance,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,delay discounting,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,sport motivation,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,physical activity enjoyment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,reading comprehension,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 13 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,listening comprehension,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-25; not_searched=dryad"
+2026-12-16,vocabulary test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,spelling test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,literacy assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,mathematics achievement,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 11 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,numeracy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,science achievement,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,achievement test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,student assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,classroom assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,multiple choice exam,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,essay scoring,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-12-02"
+2026-12-16,knowledge test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,language proficiency,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,concept inventory,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-12-02"
+2026-12-16,reasoning test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,spatial ability,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,cognitive ability,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 12 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,emotion recognition accuracy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,rasch analysis,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-11-02; not_searched=dryad"
+2026-12-16,item bank,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,differential item functioning,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,test equating,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 3 candidates; sources=osf,dataverse,figshare,datacite; since=2026-11-02; not_searched=dryad,zenodo"
+2026-12-16,computerized adaptive testing,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,youth development,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-09; not_searched=dryad"
+2026-12-16,employability skills,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-12-02; not_searched=dryad"
+2026-12-16,adaptabilidad profesional,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-06-12"
+2026-12-16,besoin de cognition,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-06-12"
+2026-12-16,caregiver burnout,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,employee engagement,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 21 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,health behaviour,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,intimate partner violence,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 14 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,jalousie romantique,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,marital satisfaction,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,media literacy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 39 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,moralische Verletzung,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,problematic internet use,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,problematisch smartphonegebruik,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,problematische Smartphone-Nutzung,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,relationship commitment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,romantische jaloezie,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-06-12"
+2026-12-16,servant leadership,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,spatial reasoning,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,team cohesion,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,temperamento infantil,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,transactional leadership,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,transformationeel leiderschap,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,workplace bullying,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 12 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-12; not_searched=dryad"
+2026-12-16,alcohol expectancies,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,algebra readiness,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,animal attitudes,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,body dissatisfaction,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-06-22"
+2026-12-16,cannabis use,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 14 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,careless responding,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,competitive anxiety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 32 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,cooperative learning,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,cross-cultural adaptation,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 23 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,eating pathology,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,ecological momentary assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 23 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,emotional labor,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,eudaimonic wellbeing,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 39 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,fraction knowledge,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,intolerance of uncertainty,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 14 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,nicotine dependence,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,patient-reported outcome measures,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,peer acceptance,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,print awareness,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-06-22"
+2026-12-16,proactive aggression,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-06-22"
+2026-12-16,professional identity,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 22 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,psychological wellbeing,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 39 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,public goods game,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,reactive aggression,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,reading motivation,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 32 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,risk taking,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,STEM career interest,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,stereotype threat,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,sustained attention,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 13 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,trust game,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,voice behavior,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,work meaningfulness,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-22; not_searched=dryad"
+2026-12-16,coping strategies,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 24 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-24; not_searched=dryad"
+2026-12-16,croyances religieuses,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-24; not_searched=dryad"
+2026-12-16,douleur chronique,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-06-24"
+2026-12-16,intergroup contact,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-24; not_searched=dryad"
+2026-12-16,raciale vooroordelen,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-24; not_searched=dryad"
+2026-12-16,right-wing authoritarianism,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-24; not_searched=dryad"
+2026-12-16,satisfaction du patient,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-24; not_searched=dryad"
+2026-12-16,social dominance orientation,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-24; not_searched=dryad"
+2026-12-16,symptom checklist,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 11 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-24; not_searched=dryad"
+2026-12-16,teacher self-efficacy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 22 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-06-24; not_searched=dryad"
+2026-12-16,grit scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-12; not_searched=dryad"
+2026-12-16,aggression scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,Ausgrenzung am Arbeitsplatz,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,authentic leadership,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,climate anxiety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 23 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,comportement pro-environnemental,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,financial anxiety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 21 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,gravedad del insomnio,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,job insecurity,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,moral disengagement,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 13 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,screen time,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,stress parental,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,workplace ostracism,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-13; not_searched=dryad"
+2026-12-16,alcohol use,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-14; not_searched=dryad"
+2026-12-16,dominance sociale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-14; not_searched=dryad"
+2026-12-16,gender role,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-14; not_searched=dryad"
+2026-12-16,rumination (fr),runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-14; not_searched=dryad"
+2026-12-16,sociale dominantie,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-07-14"
+2026-12-16,adaptation au conflit,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-17; not_searched=dryad"
+2026-12-16,dot-probe taak,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-17; not_searched=dryad"
+2026-12-16,effet de congruence,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-17; not_searched=dryad"
+2026-12-16,emotionaler Stroop,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 20 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-17; not_searched=dryad"
+2026-12-16,tarea de rendimiento continuo,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-17; not_searched=dryad"
+2026-12-16,Barratt impulsiviteitsschaal,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-07-26"
+2026-12-16,Corsi block-tapping task,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-26; not_searched=dryad"
+2026-12-16,digit span task,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 15 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-26; not_searched=dryad"
+2026-12-16,tarea de amplitud lectora,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-26; not_searched=dryad"
+2026-12-16,UCLA Loneliness Scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-07-26; not_searched=dryad"
+2026-12-16,visuele zoektaak,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-07-26"
+2026-12-16,lectura a ritmo propio,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-13"
+2026-12-16,response time,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-13; not_searched=dryad"
+2026-12-16,cognitive test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 20 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-25; not_searched=dryad"
+2026-12-16,reading comprehension test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 28 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-25; not_searched=dryad"
+2026-12-16,test de raisonnement,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-25; not_searched=dryad"
+2026-12-16,academic entitlement,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,acculturation scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,adhd rating scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,alexithymia scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,algebra assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,aphasia battery,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,athlete burnout questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,attachment style questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 11 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,attitudes toward science,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,attitudes toward statistics,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,authoritarianism scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,barratt impulsiveness,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,behavioral inhibition system,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,biology concept inventory,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,body appreciation scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,body image questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,brand loyalty scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,bullying victimization questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 12 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,career adaptability scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,career decision making self-efficacy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,chemistry concept inventory,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,child behavior checklist,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,chronic pain acceptance,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,classroom climate questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,climate change belief scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,cognitive ability battery,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 12 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,cognitive reflection test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,dryad,figshare; since=2026-08-27; not_searched=datacite"
+2026-12-16,compassion scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,figshare; since=2026-08-27; not_searched=datacite,dryad"
+2026-12-16,computational thinking test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare; since=2026-08-27; not_searched=datacite,dryad"
+2026-12-16,computer self-efficacy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,conners rating scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,consumer ethnocentrism,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,covid anxiety scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 16 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,critical thinking test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,customer satisfaction questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,cyberbullying scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,death anxiety scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 21 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,delay discounting questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 16 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,dementia rating scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,developmental screening questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,difficulties in emotion regulation,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 23 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,digit span,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 13 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,digital literacy scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 21 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,domain specific risk taking,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,dyadic adjustment scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,eating attitudes test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,emotion regulation questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 26 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,empathy quotient,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,entrepreneurial intention questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 14 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,environmental attitudes scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,exercise motivation scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 14 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,family functioning scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,fatigue severity scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,financial literacy test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 18 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,five facet mindfulness,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,flanker task accuracy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,food neophobia scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,force concept inventory,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,foreign language anxiety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 18 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,forgiveness scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,fraction knowledge assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,gaming disorder scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,genetics concept assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,geometry test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,go/no-go task,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 10 candidates; sources=osf,dataverse,figshare,datacite; since=2026-08-27; not_searched=dryad,zenodo"
+2026-12-16,grammar test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,gratitude questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 14 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,health belief model questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 6 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,health literacy questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 19 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,implicit association test data,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,impulsivity scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,insomnia severity index,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare; since=2026-08-27; not_searched=datacite,dryad"
+2026-12-16,intergroup contact scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,interpersonal reactivity index,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,job insecurity scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,job satisfaction survey,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,listening test toefl,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,locus of control scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,machiavellianism scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 7 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,marital satisfaction scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,marlowe-crowne,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,mathematics anxiety,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 27 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,matrix reasoning,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,medication adherence scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 1 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,mental rotation test,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,metacognitive awareness inventory,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,mindfulness attention awareness,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,mini-mental state examination,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 10 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,montreal cognitive assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 17 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,moral foundations questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 9 candidates; sources=osf,dataverse,zenodo,dryad,figshare,datacite; since=2026-08-27"
+2026-12-16,motor skills assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,n-back accuracy,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 3 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,narcissistic personality inventory,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 13 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,national identity scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,nature of science questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 4 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,new ecological paradigm,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,nomophobia questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 14 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,number sense assessment,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 0 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,numeracy scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 8 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,organizational commitment questionnaire,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 14 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,pain catastrophizing scale,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 5 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,parenting stress index,runs/monthly_candidates_full_2026-12-16.csv,"monthly automated run; old-term rotation; 2 candidates; sources=osf,dataverse,zenodo,figshare,datacite; since=2026-08-27; not_searched=dryad"
+2026-12-16,"[full] 125 terms x journals=peerj,screports,jofintelligence,mbr,behavsci,apm,bmcmrm,jopd,bmcpubhealth,heliyon,psychometrika",runs/pmc_monthly_candidates_full_2026-12-16.csv,"pmc monthly-script automated run; mode=full; 0 candidates triaged; 7/125 terms visited (0 hit per-term cap 1, 0 out of attempts); term offset 100; stopped at --max-minutes=90.0"

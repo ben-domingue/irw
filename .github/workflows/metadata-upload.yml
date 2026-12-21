@@ -56,6 +56,8 @@ on:
       - "metadata/itemtext_metadata.csv"
       - "metadata/collections.csv"
       - "metadata/collection_members.csv"
+      - "metadata/recipe_collection_members.csv"
+      - "metadata/recipes.csv"
       - "metadata/covariate_labels.csv"
   workflow_dispatch:
 

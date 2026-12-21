@@ -1,0 +1,14 @@
+table,basis,note
+cmu_algebra_2006,recipe,"algebra tutor log, KDD Cup 2010"
+cmu_algebra_2007,recipe,"algebra tutor log, KDD Cup 2010"
+cmu_bridging_algebra_2007,recipe,"algebra tutor log, KDD Cup 2010"
+cmu_algebra_2009,recipe,"algebra tutor log, KDD Cup 2010"
+cmu_bridging_algebra_2009,recipe,"algebra tutor log, KDD Cup 2010"
+coomansaddition,recipe,Math Garden arithmetic game
+coomanssubtraction,recipe,Math Garden arithmetic game
+coomansmultiplication,recipe,Math Garden arithmetic game
+coomansdivision,recipe,Math Garden arithmetic game
+bls_1980_nlsy79_asvab_ar,recipe,"ASVAB arithmetic reasoning, NLSY79"
+bls_1980_nlsy79_asvab_mk,recipe,"ASVAB mathematics knowledge, NLSY79"
+bls_1997_nlsy97_piat_math,recipe,"PIAT-R Mathematics, NLSY97"
+bls_1986_nlscya_piat_math,recipe,"PIAT Mathematics, Children of the NLSY79"

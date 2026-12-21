@@ -1,6 +1,6 @@
 """The conjoint design records (data/conjoint/design_tables.csv, design_outcomes.csv),
-the attribute crosswalk (data/conjoint/crosswalk.csv) and the topic tags
-(data/conjoint/tags.csv).
+the attribute crosswalk (data/conjoint/crosswalk.csv), the attribute concepts
+(data/conjoint/attribute_concepts.csv) and the topic tags (data/conjoint/tags.csv).
 
 Offline. Checks the codes each column may hold, that keys are unique, and that
 every table the ledger (data/conjoint/candidates.csv) marks built or uploaded
@@ -31,7 +31,7 @@ DOMAINS = {"candidate_choice", "immigration_asylum", "climate_energy_environment
 CHOICE_OBJECTS = {"person", "policy", "scenario", "product_service", "place", "organisation",
                   "message"}
 OUTCOME_COLS = ["table", "outcome", "type", "question", "opt_out", "scale_min", "scale_max",
-                "low_anchor", "high_anchor", "rescaled_from", "evidence"]
+                "low_anchor", "high_anchor", "rescaled_from", "linked_to", "evidence"]
 SOURCE = {"recorded", "inferred", "unknown"}
 #: README "Design records": where a repeated task's levels and positions come from.
 REPEAT_SOURCE = {"none", "recorded", "copied", "inferred_from_answers", "unknown"}
@@ -127,6 +127,18 @@ class OutcomesFile(unittest.TestCase):
                 self.assertLess(lo, hi, k)
                 self.assertTrue(r["low_anchor"] and r["high_anchor"], k)
 
+    def test_linked_to(self):
+        """linked_to names another outcome of the same table, and the link is recorded both ways."""
+        have = {(r["table"], r["outcome"]): r["linked_to"] for r in self.rows}
+        for (t, o), v in have.items():
+            if not v:
+                continue
+            k = f"{t}:{o}"
+            for w in v.split(";"):
+                self.assertNotEqual(w, o, k)
+                self.assertIn((t, w), have, f"{k}: linked_to {w} is not an outcome of the table")
+                self.assertIn(o, have[(t, w)].split(";"), f"{k}: {t}:{w} does not link back")
+
 
 class TagsFile(unittest.TestCase):
     def setUp(self):
@@ -155,9 +167,16 @@ class TagsFile(unittest.TestCase):
         self.assertFalse(missing, f"design tables with no topic tags: {sorted(missing)}")
 
 
-#: concept -> the harmonized values it may take. A new concept is added here
-#: with its values, and documented in data/conjoint/README.md.
-CONCEPTS = {"profile_gender": {"female", "male"}}
+#: concept -> the harmonized values it may take: a set, or a test a value must pass.
+#: A new concept is added here with its values, and documented in data/conjoint/README.md.
+YEARS = re.compile(r"^\d{1,3}(\.5)?$")
+CONCEPTS = {"profile_gender": {"female", "male"},
+            "profile_age": lambda v: bool(YEARS.match(v)) and 18 <= float(v) <= 110}
+#: data/conjoint/README.md, "Attribute concepts": which attribute of a table carries an idea,
+#: without harmonizing its levels. Gender is in crosswalk.csv instead.
+ATTRIBUTE_CONCEPTS = {"profile_age", "profile_party", "profile_ideology", "profile_experience",
+                      "profile_race_ethnicity", "profile_education", "profile_occupation",
+                      "profile_religion", "profile_family"}
 CROSSWALK_COLS = ["concept", "table", "attribute", "level", "value", "signal", "evidence"]
 
 
@@ -197,7 +216,8 @@ class CrosswalkFile(unittest.TestCase):
         for r in self.rows:
             k = f'{r["concept"]}:{r["table"]}:{r["attribute"]}:{r["level"]}'
             self.assertIn(r["concept"], CONCEPTS, k)
-            self.assertIn(r["value"], CONCEPTS[r["concept"]], k)
+            ok = CONCEPTS[r["concept"]]
+            self.assertTrue(ok(r["value"]) if callable(ok) else r["value"] in ok, f'{k}: value {r["value"]}')
             self.assertIn(r["signal"], {"explicit", "name", "photo"}, k)
             self.assertTrue(r["attribute"].startswith("attr_"), k)
             # attr_<name>_code holds codes with no displayed text (#3474): nothing to map
@@ -219,6 +239,36 @@ class CrosswalkFile(unittest.TestCase):
             vals.setdefault((r["concept"], r["table"]), set()).add(r["value"])
         flat = sorted(k for k, v in vals.items() if len(v) < 2)
         self.assertFalse(flat, f"no contrast: {flat}")
+
+
+class AttributeConceptsFile(unittest.TestCase):
+    def setUp(self):
+        self.cols, self.rows = read("attribute_concepts.csv")
+        _, tabs = read("design_tables.csv")
+        self.tables = {r["table"] for r in tabs}
+
+    def test_columns(self):
+        self.assertEqual(self.cols, ["concept", "table", "attribute", "evidence"])
+
+    def test_rows(self):
+        keys = [(r["concept"], r["table"], r["attribute"]) for r in self.rows]
+        self.assertEqual(len(keys), len(set(keys)))
+        for r in self.rows:
+            k = f'{r["concept"]}:{r["table"]}:{r["attribute"]}'
+            self.assertIn(r["concept"], ATTRIBUTE_CONCEPTS, k)
+            self.assertTrue(r["attribute"].startswith("attr_"), k)
+            self.assertFalse(r["attribute"].endswith("_code"), f"{k}: codes carry no displayed text")
+            self.assertTrue(r["evidence"].strip(), k)
+            self.assertIn(r["table"], self.tables, f"{k}: table has no design record")
+
+    def test_crosswalk_agrees(self):
+        """An attribute harmonized in crosswalk.csv carries the same concept here."""
+        _, xw = read("crosswalk.csv")
+        tagged = {(r["concept"], r["table"], r["attribute"]) for r in self.rows}
+        for r in xw:
+            if r["concept"] in ATTRIBUTE_CONCEPTS:
+                k = (r["concept"], r["table"], r["attribute"])
+                self.assertIn(k, tagged, f"{k} is in crosswalk.csv but not attribute_concepts.csv")
 
 
 if __name__ == "__main__":

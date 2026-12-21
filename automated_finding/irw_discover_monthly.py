@@ -43,7 +43,8 @@ hit counts) and BATCH_LOG.md (which batches such terms fed) before trusting
 it as-is.
 
 Run:
-    python irw_discover_monthly.py                      # full run (~100 terms), osf+dataverse
+    python irw_discover_monthly.py                      # full run: TERM_LIST + 200 rotated old terms
+    python irw_discover_monthly.py --old-terms 0         # TERM_LIST only
     python irw_discover_monthly.py --mode weekly         # HIGH_YIELD_TERMS subset (~15 terms)
     python irw_discover_monthly.py --dry-run             # show since-dates only, no queries
     python irw_discover_monthly.py --sources osf dataverse zenodo figshare
@@ -351,6 +352,72 @@ def append_log_rows(rows: list[dict], log_path: str = LOG_PATH) -> None:
         writer.writerows(rows)
 
 
+
+# ---------------------------------------------------------------------------
+# Old-term rotation (added 2026-12-16)
+# ---------------------------------------------------------------------------
+# TERM_LIST is ~125 terms; search_terms_log.csv holds ~6,400 more from hand
+# sweeps that no routine ever re-ran, so a deposit published under one of them
+# after its single hand run was never looked for. Each full run therefore also
+# takes the --old-terms least-recently-searched of those (repo mode only), and
+# searches them since their last repo-mode run. Its log rows carry OUT_PREFIX
+# like every other row this script writes, so a rotated term moves to the back
+# of the queue and its next turn uses last_run_date() like any TERM_LIST term.
+
+_ARTICLE_MODE_MARKERS = ("plos", "pmc")
+
+
+def _is_repo_mode_row(row: dict) -> bool:
+    """A log row that was a repository-connector search (mode 3), not a PLOS/PMC
+    journal search and not a bookkeeping summary row ("[full] 125 terms x ...")."""
+    q = row.get("query", "").strip()
+    if not q or q.startswith("["):
+        return False
+    text = (row.get("output_file", "") + " " + row.get("notes", "")).lower()
+    return not any(m in text for m in _ARTICLE_MODE_MARKERS)
+
+
+def select_old_terms(n: int, exclude: set[str], log_path: str = LOG_PATH
+                     ) -> list[tuple[str, str]]:
+    """The n repo-mode terms in the log, outside `exclude` (case-insensitive),
+    whose most recent repo-mode search is oldest. Returns (term, last_date)
+    pairs, oldest first; ties broken by term so the order is reproducible.
+    The term keeps the spelling of its most recent row."""
+    if n <= 0:
+        return []
+    excl = {t.strip().lower() for t in exclude}
+    latest: dict[str, tuple[str, str]] = {}
+    try:
+        with open(log_path, newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                if not _is_repo_mode_row(row):
+                    continue
+                term = row["query"].strip()
+                key = term.lower()
+                if key in excl:
+                    continue
+                d = row.get("date", "").strip()
+                if key not in latest or d >= latest[key][0]:
+                    latest[key] = (d, term)
+    except FileNotFoundError:
+        return []
+    ranked = sorted(latest.items(), key=lambda kv: (kv[1][0], kv[0]))
+    return [(term, d) for _, (d, term) in ranked[:n]]
+
+
+def old_term_since(term: str, last_any: str, active_sources: set[str],
+                   fallback_since: str, log_path: str = LOG_PATH) -> str:
+    """--since for a rotated term. A prior run of this script against a covering
+    source set is a real watermark (see last_run_date). Failing that, the hand
+    run's date is only trusted as far back as the default lookback: a hand run
+    may have queried other sources than this one, so the earlier of the two is
+    used, which only ever searches more."""
+    prior = last_run_date(term, active_sources, log_path)
+    if prior:
+        return prior
+    return min(d for d in (last_any, fallback_since) if d)
+
+
 from irw_triage_updated import preflight_deps
 
 
@@ -379,6 +446,10 @@ def main():
                           "For re-covering a window a previous run lost -- a term "
                           "not in the mode's list is still accepted (it just gets "
                           "the default lookback, having no prior run to read).")
+    ap.add_argument("--old-terms", type=int, default=None, metavar="N",
+                     help="also search the N least-recently-searched repo-mode terms "
+                          "from search_terms_log.csv that are not in TERM_LIST "
+                          "(default: 200 in full mode, 0 in weekly mode or with --terms)")
     args = ap.parse_args()
     note_suffix = f" -- {args.note.strip()}" if args.note.strip() else ""
 
@@ -405,10 +476,30 @@ def main():
         prior = last_run_date(term, active_sources_set)
         since_by_term[term] = prior if prior else fallback_since
 
+    n_old = args.old_terms
+    if n_old is None:
+        n_old = 200 if (args.mode == "full" and not args.terms) else 0
+    old_terms = set()
+    if n_old > 0:
+        picked = select_old_terms(n_old, set(TERM_LIST) | set(HIGH_YIELD_TERMS) | set(terms))
+        for term, last_any in picked:
+            since_by_term[term] = old_term_since(term, last_any, active_sources_set,
+                                                 fallback_since)
+            old_terms.add(term)
+        if picked:
+            print(f"[old terms] +{len(picked)} rotated terms, last searched "
+                  f"{picked[0][1]} .. {picked[-1][1]}")
+        terms = list(terms) + [t for t, _ in picked]
+
     if args.dry_run:
         print(f"Mode: {args.mode} ({len(terms)} terms). Sources: {', '.join(args.sources)}")
         for term, since in since_by_term.items():
-            origin = "prior monthly run (same source set)" if last_run_date(term, active_sources_set) else f"first run at this source set, {args.default_lookback_days}d lookback"
+            if last_run_date(term, active_sources_set):
+                origin = "prior monthly run (same source set)"
+            elif term in old_terms:
+                origin = "rotated old term, hand run's date capped at the default lookback"
+            else:
+                origin = f"first run at this source set, {args.default_lookback_days}d lookback"
             print(f"  {term!r}: since={since} ({origin})")
         return
 
@@ -478,7 +569,8 @@ def main():
             "date": today,
             "query": term,
             "output_file": out_path,
-            "notes": f"monthly automated run; {hits_by_term[term]} candidates; "
+            "notes": f"monthly automated run{'; old-term rotation' if term in old_terms else ''}; "
+                     f"{hits_by_term[term]} candidates; "
                      f"sources={','.join(searched)}; "
                      f"since={since}{miss_note}{note_suffix}",
         }])

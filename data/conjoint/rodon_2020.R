@@ -40,6 +40,8 @@
 ##cov_duration_sec (129 under 300 s). 12 kept respondents have no Prolific profile row (covariates NA).
 ##Count check: 1,577 respondents x 5 tables x 2 = 15,770 rows; the article reports 1,567 respondents
 ##and 15,670 observations, which is the subset that matches the Prolific file (the authors' merge).
+##The appendix model without covariates reports 15,750 (1,575 respondents), 20 rows fewer than here; not
+##reconciled (irw#3547).
 ##Spot check (lm, SE clustered by id, mobility wordings pooled): wealth from family connections
 ##-1.20 (SE 0.06) vs people's talent, matching the article's "one point less fair"; mean rating 5.80.
 library(readxl); library(data.table)

@@ -68,7 +68,11 @@ def main() -> None:
     df["item"] = "expected_utility"
     df["dontknow"] = (df.v == 0).astype(int)
     df["resp"] = df.v.where(df.v > 0).astype("Int64")
-    cols = ["id", "item", "resp", "dontknow", "trial_list", "trial_position", "rater"]
+    # resp_miss (datastandard.md, "Recording why a response is missing"): the rater
+    # was shown the word and said they did not know it. `dontknow` is kept as it was.
+    df["resp_miss"] = pd.Series(pd.NA, index=df.index, dtype="string")
+    df.loc[df["dontknow"].eq(1).fillna(False).astype(bool), "resp_miss"] = "dont_know"
+    cols = ["id", "item", "resp", "dontknow", "resp_miss", "trial_list", "trial_position", "rater"]
     df = df[cols].sort_values(["id", "trial_list", "trial_position", "rater"]).reset_index(drop=True)
     assert not df.duplicated(["id", "rater", "trial_position"]).any()
 

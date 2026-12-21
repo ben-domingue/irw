@@ -33,7 +33,8 @@ shard, unless `ITEMTEXT_DEFAULT` in `targets.py` pins one (currently none, so
 new item text goes to `irw_text_4`, registered 2026-10-30 with `irw_text_3` at
 954 tables; before that `irw_text_3`, from 2026-09-25); otherwise the core shard pinned by `CORE_DEFAULT`, or
 the newest core shard when that is `None` (currently
-`None`, so new response data goes to `item_response_warehouse_12`, registered
+`None`, so new response data goes to `item_response_warehouse_13`, released
+2026-12-19 with shard 12 at 966 tables; before that `item_response_warehouse_12`, registered
 2026-12-09 and the default since 2026-12-14, when shard 11 was at the 1000-table
 cap; before that, unpinned 2026-10-15 with shards 5
 and 6 both near the cap, shard 8 registered 2026-10-21 with shard 7 at
@@ -194,6 +195,20 @@ Three things worth knowing:
   which tables were checked and against what. If a rebuild deliberately changes a
   scale, stage the matching item text beside it so the check reads the new anchors.
   See `permitted.py`.
+- **Core response tables get a non-blocking summary-fingerprint check**
+  (#3834). Each incoming core table's six `metadata/metadata.csv` summary
+  columns (`n_responses`, `n_participants`, `n_items`, `mean_item_rest_r`,
+  `mean_abs_item_rest_r`, `difficulty_spread`, at 4 decimals) are compared
+  against existing tables in `metadata/metadata.csv`. A match emits a
+  `twin_candidate` warning naming the matching table(s) and never blocks the
+  upload, since matching on summary statistics can flag either an exact
+  duplicate or two versions of one dataset (for example with different
+  covariates). A table's own name and any verified version partner in
+  `twins.KNOWN_VERSION_PAIRS` (e.g. `dussel_2022_hads`/`dussel_2022_hads14` and
+  `dussel_2022_pcl`/`dussel_2022_pcl17`) are excluded so re-uploads and known
+  version pairs do not keep warning against each other; a missing/unreadable `metadata.csv` or a file above the 512 MB
+  cap logs a skip warning and proceeds. Also runnable offline on its own via
+  `python3 -m red_up.twins FILE`. See `twins.py`.
 
 ## Drafts, and the one-week window
 

@@ -93,6 +93,7 @@ Other rules:
 - **A processing note** in `metadata/data_notes.csv`. When at least a quarter of respondents have fewer tasks than most, the note says so and why, if a source says (design blocks, dropout, skipped tasks); otherwise that the reason is unknown.
 - **A row in `candidates.csv`,** the ledger of every deposit considered. Its status is `todo`, `built`, `uploaded`, or `held: <reason>`.
 - **A design record:** one row in `design_tables.csv` and one row per outcome column in `design_outcomes.csv` (below). `metadata/tests/test_conj_design.py` fails if a built or uploaded table has none. `red_up` refuses to upload a conjoint table with no `design_tables.csv` row, with an outcome column that has no `design_outcomes.csv` row, or with no `tags.csv` row. It warns when a gender attribute has no rows in `crosswalk.csv`.
+- **The source version:** `source_versions.py` records, for each deposit, the version current on the date it was read (`automated_finding/codebook_at_ingest.csv`) and whether a later version has been released since, in `source_versions.csv` (below).
 - **Topic tags:** one row in `tags.csv` (below): what the study is about and what a profile represents. `metadata/tests/test_conj_design.py` fails if a design table has none, and `red_up` refuses to upload a table without one.
 
 ## Design records
@@ -127,6 +128,7 @@ The tables share one layout but not one meaning: `choice` is "vote for" in one t
 | `opt_out` | choice rows only: `yes` if respondents could choose neither profile, otherwise `no` |
 | `scale_min`, `scale_max`, `low_anchor`, `high_anchor` | rating rows only: the stored range and the labels of its two ends |
 | `rescaled_from` | rating rows only: when the deposit holds the authors' transformation of the answers (a 0-10 item divided by 10, a 1-7 item mapped to 0-1), the scale respondents answered on and the mapping, e.g. `0-10, divided by 10`; blank when the stored values are the answers. The stored range is still `scale_min`/`scale_max`. |
+| `linked_to` | the other outcome(s) of the same table that this one is not independent of, `;`-joined; blank otherwise. Set when the deposit shows the two were linked (for example, the chosen profile is never rated below the other, so one was derived from the other or checked against it) but does not say which came first, so no direction is recorded. Recorded on both rows. Analyses that pool outcomes should not count a linked pair as two answers (irw#3547). |
 
 ## Attribute crosswalk
 
@@ -134,13 +136,42 @@ Attribute columns keep the text respondents saw, so the same idea arrives under 
 
 | column | |
 |---|---|
-| `concept` | the shared idea. So far only `profile_gender`: the gender of the person a profile describes. |
+| `concept` | the shared idea: `profile_gender`, the gender of the person a profile describes; `profile_age`, that person's age |
 | `table`, `attribute`, `level` | the stored level text, exactly as in the table |
-| `value` | the harmonized value. For `profile_gender` this is `female` or `male`. |
+| `value` | the harmonized value. For `profile_gender` this is `female` or `male`. For `profile_age` it is the age in years; a band ("in den 40ern", "Aged between 30 and 40 years") gets its midpoint, and the `evidence` says so (`band 40-49, midpoint`), as it does for an open band (lower bound) or an approximate age. |
 | `signal` | `explicit` when the attribute states the concept; `name` when it is carried by a gendered first name and the authors' own coding says which names are which; `photo` when it is shown only in a photograph and the authors' own coding of the photo says which |
 | `evidence` | where the mapping comes from |
 
 Every displayed level of a mapped attribute has a row (`(not shown)` has none, since nothing was shown), and each concept maps to at most one attribute per table. A `name` signal carries other things too: Pedersen's names also mark ethnicity (majority versus Turkish), so a gender contrast there is within the names the authors chose. A gender-named attribute that is not a profile's gender (a committee's composition, a policy stance), or that cannot map because a profile describes two people, goes in `crosswalk_exempt.csv` (`table`, `attribute`, `reason`) instead; the pipeline and `red_up` treat it as covered. A new concept is added with its allowed values in `metadata/tests/test_conj_design.py` (`CONCEPTS`) and a line here.
+
+`profile_age` covers the candidate-choice tables (`domain` includes `candidate_choice` in `tags.csv`) so far: 131 attributes in as many tables, every level checked against the released table on 2026-12-15. Ages in other domains (immigrants, job applicants) can be added the same way.
+
+## Attribute concepts
+
+Most attributes cannot be given one shared coding without a judgment about every level: a party means something only within its country, and race and ethnicity categories differ by country. `attribute_concepts.csv` records instead **which attribute** of a table carries an idea, so that a user can find, say, every candidate table that varies party, and harmonize the levels for their own question. It changes nothing in the tables. Gender is not listed here: it is fully mapped in `crosswalk.csv`. An attribute that is also in `crosswalk.csv` (so far, age) carries the same concept in both files, and the test checks that.
+
+| column | |
+|---|---|
+| `concept` | `profile_age`, `profile_party` (party, party leaning or membership), `profile_ideology` (left-right or liberal-conservative position), `profile_experience` (political or office experience, incumbency, tenure), `profile_race_ethnicity` (race, ethnicity, caste, migration background), `profile_education`, `profile_occupation` (occupation or non-political career), `profile_religion`, `profile_family` (marital status, children) |
+| `table`, `attribute` | the attribute column, exactly as in the table; a concept may have more than one attribute in a table (marital status and children) |
+| `evidence` | how the call was made: the attribute name and its level text, or what the level text shows when the name does not |
+
+The concept applies to the person a profile describes, not to an opponent, endorser or appointing official, and an attribute that mixes several traits (a "characteristic" that is sometimes a race and sometimes a class) is left out. Policy positions are not listed: they are too varied to share a concept. Coverage so far: the 268 candidate-choice tables in the released datasets on 2026-12-15 (660 attributes in 231 tables); the five `teele_2018_double_bind_*` tables were not yet released and are to be added.
+
+## Source versions
+
+Authors revise their deposits, so a table may not match a deposit's current files. `source_versions.csv` says which version of each deposit a table was built from, and whether the deposit has changed since. `source_versions.py` writes it from the repositories' public APIs (Dataverse installations, Zenodo, figshare and figshare-based portals, 4TU.ResearchData, Dryad, Mendeley Data, OSF); rerun it to refresh `changed_since_read`. One row per built or uploaded deposit in `candidates.csv`.
+
+| column | |
+|---|---|
+| `doi`, `tables` | the deposit and the tables built from it, as in `candidates.csv` |
+| `repository`, `host` | `dataverse`, `zenodo`, `figshare`, `4tu`, `dryad`, `mendeley`, `osf`, or `other` (not checked), and the server |
+| `read_date` | when the deposit was read, from `automated_finding/codebook_at_ingest.csv` (the latest date among its tables) |
+| `doi_pins_version` | `yes` when the DOI names one version (Zenodo record, Mendeley `.N`, figshare `.vN`); the version read is then that one |
+| `version_read`, `version_read_date` | the version current on `read_date` (or pinned by the DOI) and its release date |
+| `latest_version`, `latest_version_date`, `n_versions` | the newest released version when `checked`, and how many there are |
+| `changed_since_read` | `yes` if a version was released after `read_date`: compare the table with the new version before relying on it; `no`; or `unknown` (repository not checked, lookup failed, or an OSF project that has no versions and was modified later) |
+| `checked`, `note` | when the APIs were queried, and anything unusual (a deaccessioned version, a failed lookup) |
 
 ## Topic tags
 
