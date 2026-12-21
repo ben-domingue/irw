@@ -1,34 +1,34 @@
-# Coverage audit -- 2026-12-18
+# Coverage audit -- 2026-12-21
 
-Denominator: **14430 live tables** (14392 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
+Denominator: **15030 live tables** (14992 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
 
 ## Per dimension (active tables)
 
 | dimension | applicable | covered | missing | pct |
 |---|---|---|---|---|
-| metadata_row | 14392 | 14392 | 0 | 100 |
-| biblio_row | 14392 | 14392 | 0 | 100 |
-| citation | 14392 | 14392 | 0 | 100 |
-| licence | 14392 | 14392 | 0 | 100 |
-| page | 14392 | 14392 | 0 | 100 |
-| tag_row | 11811 | 11679 | 132 | 98.9 |
-| script | 14392 | 14188 | 204 | 98.6 |
-| codebook_link | 8903 | 7219 | 1684 | 81.1 |
-| column_docs | 11614 | 9169 | 2445 | 78.9 |
-| data_note (info) | 14376 | 2148 | 12228 | 14.9 |
-| has_construct_name | 11811 | 11679 | 132 | 98.9 |
-| itemtext_shipped | 14392 | 2937 | 11455 | 20.4 |
+| metadata_row | 14992 | 14992 | 0 | 100 |
+| biblio_row | 14992 | 14992 | 0 | 100 |
+| citation | 14992 | 14992 | 0 | 100 |
+| licence | 14992 | 14992 | 0 | 100 |
+| page | 14992 | 14992 | 0 | 100 |
+| tag_row | 12411 | 11677 | 734 | 94.1 |
+| script | 14992 | 14788 | 204 | 98.6 |
+| codebook_link | 9504 | 7820 | 1684 | 82.3 |
+| column_docs | 11940 | 9168 | 2772 | 76.8 |
+| data_note (info) | 14976 | 2148 | 12828 | 14.3 |
+| has_construct_name | 12411 | 11677 | 734 | 94.1 |
+| itemtext_shipped | 14992 | 2938 | 12054 | 19.6 |
 
 ## Item-text status
 
 Issues against the public item-text page are the daily `itemtext-issues.yml` check, not this report.
 
-column_docs is all-or-nothing per table; the mean share of a table's columns documented is 91.3%.
+column_docs is all-or-nothing per table; the mean share of a table's columns documented is 90.6%.
 
 | itemtext_status | n |
 |---|---|
-| unassessed | 10299 |
-| shipped | 2937 |
+| unassessed | 10898 |
+| shipped | 2938 |
 | withdrawn | 421 |
 | excluded | 402 |
 | blocked | 312 |
@@ -41,8 +41,8 @@ column_docs is all-or-nothing per table; the mean share of a table's columns doc
 |---|---|---|---|---|---|---|
 | comp | 127 | 0 | 0 | 0 | 0 | 6 |
 | conj | 1323 | 0 | 0 | 0 | 0 | 0 |
-| core | 11614 | 0 | 0 | 0 | 75 | 166 |
-| nom | 197 | 0 | 0 | 0 | 57 | 32 |
+| core | 11940 | 0 | 0 | 0 | 403 | 166 |
+| nom | 471 | 0 | 0 | 0 | 331 | 32 |
 | rank | 1115 | 0 | 0 | 0 | 0 | 0 |
 | sim | 16 | 0 | 0 | 0 | 0 | 0 |
 
@@ -53,7 +53,8 @@ column_docs is all-or-nothing per table; the mean share of a table's columns doc
 | item_response_warehouse | 968 | 0 | 0 | 492 |
 | item_response_warehouse_10 | 1000 | 0 | 0 | 70 |
 | item_response_warehouse_11 | 1000 | 0 | 0 | 124 |
-| item_response_warehouse_12 | 838 | 0 | 19 | 89 |
+| item_response_warehouse_12 | 966 | 0 | 147 | 89 |
+| item_response_warehouse_13 | 200 | 0 | 200 | 1 |
 | item_response_warehouse_2 | 969 | 0 | 0 | 323 |
 | item_response_warehouse_3 | 954 | 0 | 0 | 464 |
 | item_response_warehouse_4 | 976 | 0 | 0 | 456 |
@@ -61,7 +62,7 @@ column_docs is all-or-nothing per table; the mean share of a table's columns doc
 | item_response_warehouse_6 | 977 | 0 | 56 | 285 |
 | item_response_warehouse_7 | 980 | 0 | 0 | 155 |
 | item_response_warehouse_8 | 995 | 0 | 0 | 183 |
-| item_response_warehouse_9 | 995 | 0 | 0 | 21 |
+| item_response_warehouse_9 | 993 | 0 | 0 | 21 |
 
 ## Worst 20 tables (by n_gaps)
 
@@ -69,6 +70,8 @@ Excludes the 0 live tables with no metadata row yet (stage 01's rolling throttle
 
 | table | source | n_gaps | missing |
 |---|---|---|---|
+| barreraosorio_2022_pprs_language | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
+| barreraosorio_2022_pprs_math | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
 | canada_2022_ccs_assist | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
 | canada_2023_csus_assist_cannabis | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
 | canada_2024_ccs_assist | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
@@ -81,12 +84,10 @@ Excludes the 0 live tables with no metadata row yet (stage 01's rolling throttle
 | canada_2025_csus_assist_psychedelics | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
 | canada_2025_csus_assist_sedatives | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
 | canada_2025_csus_assist_stimulants | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
-| encceja_2018_ef_ci | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
-| encceja_2018_ef_hg | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
-| encceja_2018_ef_lp | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
-| encceja_2018_ef_ma | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
-| encceja_2018_em_ch | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
-| encceja_2018_em_cn | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
-| encceja_2018_em_lc | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
-| encceja_2018_em_mt | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
+| dimaro_2024_angola_math | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
+| dimaro_2024_angola_portuguese | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
+| enamed_2025 | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
+| encceja_2013_ef_ci | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
+| encceja_2013_ef_hg | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
+| encceja_2013_ef_lp | core | 7 | tag_row tag_age_range tag_sample tag_measurement_tool tag_item_format tag_primary_language column_docs |
 
