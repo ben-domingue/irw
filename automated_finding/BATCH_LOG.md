@@ -29806,3 +29806,35 @@ value labels run opposite to the data on 20 items (raw codes shipped, noted); pr
 **Also:** tags for all 263 tables (#3982, claude-auto); `Source via = HealthMeasures` on 314 tables including the
 older promis1wave1_, neuroqol1b_, fischer_2018_, FACIT_YOUNT_2021_, PROMISPFUE_ and evpromisi_stone_2021_ (#3984),
 with the fetch note in Rpkg#259 and Python-pkg#173.
+
+## 2026-12-21 — L104 CAFQa (Zenodo 8296934) built after the licence ask was granted: 1 table, 13,517 responses; 1 item text table
+
+The 2026-12-16b lead blocked on licence. Ben's ask of 2026-12-16 was answered on 2026-12-21: the depositors set
+the record to CC BY-NC 4.0 (checked on the Zenodo API, version 2.0.0) and the first author confirmed by email that
+IRW may reformat and share all files, the derived data to be CC BY-NC 4.0, citing the Zenodo record and the paper
+(JMIR Hum Factors 2024, 10.2196/57658). Ben: NC is fine.
+
+**Built:** `wunderlich_2024_cafqa` (`data/wunderlich_2024_cafqa.py`): 9 items, 1,545 respondents (273 study 1,
+1,272 study 2, `cov_study`), 13,517 responses, resp -2..2. Passes `run_qc` and `irw-validate`.
+
+**Judgment calls:**
+- Built from the two RAW files, not the analysed ones. The paper imputed missing answers with predictive mean
+  matching (mice), and the analysed files have no missing item value where the raw files do (6 respondents in
+  study 1, 54 in study 2). The raw files also hold 68 respondents the paper left out for stopping early; they are
+  kept (their answers are real). Rows with no CAFQa answer are dropped.
+- One table for both studies: the paper says the questionnaire was identical. No respondent id in the deposit, so
+  id is the raw file's row number, study 2 offset by 10000.
+- Four items (the alarm coping scale) are reverse scored in the deposit, raw files included (paper Table 1 footnote;
+  its item means match the files; positive correlations with the other five). Shipped as deposited, said in the
+  script header and the dictionary row.
+- The two percentage questions (self-estimated alarm fatigue, perceived false alarm rate) ship as covariates.
+
+**Item text:** shipped. The record description lists each variable name beside its item (the authors' English).
+The CAFQa is the depositors' own instrument, developed and administered in German (Sci Rep 2023,
+10.1038/s41598-023-40290-7); no German wording is in the deposit, so the English ships as the fallback
+(language=German, translated_substitute, study_supplied). Option rows are reversed on the four reverse-scored
+items. Register row CAFQA-OWN (ship), NC licence row in `itemtext/itemtext_licences.csv`. Gates
+(`validate_items.R`, `audit_batch.R`, `irw-validate`) pass.
+
+**Not uploaded.** Staged files are in the worktree `~/irw-wt/cafqa-1221` (`automated_finding/irw_output/`,
+`itemtext_output/`).

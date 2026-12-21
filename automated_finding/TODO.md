@@ -1,5 +1,15 @@
 # IRW Automated Finding — TODO
 
+## CAFQa 2026-12-21 (Zenodo 8296934, licence ask granted) — 1 table + 1 item text table staged
+
+Full write-up in `BATCH_LOG.md` (2026-12-21). Worktree `~/irw-wt/cafqa-1221`.
+- [ ] Upload `wunderlich_2024_cafqa` (shard draft) and `wunderlich_2024_cafqa__items.csv` (irw_text draft) when Ben
+  says so; stamp `uploaded` in `itemtext_provenance.csv` after.
+- [ ] After the item text upload: `python3 itemtext/set_licence_notices.py` (CC BY-NC 4.0 notice, row already in
+  `itemtext/itemtext_licences.csv`).
+- [ ] **One `itemtext_issues.qmd` entry owed once live** (datapages/irw): `wunderlich_2024_cafqa`, German
+  administration with the authors' English wording. The text is the `public_note` in `itemtext_provenance.csv`.
+
 ## Repos monthly good rows 2026-12-16h — 5 tables + 3 item text tables staged
 
 - [x] Uploaded 2026-12-16 by Claude (Ben: "yes"): 5 tables to item_response_warehouse_12 (5/5 row-count verified),
@@ -30,7 +40,7 @@ Full write-up in `BATCH_LOG.md` (2026-12-16b, 16c, 16d). Worktree `~/irw-wt/lead
 - [x] 16d: covariate-label harvest for zendle_2018_pgsi (.sav), 2026-12-16.
 - [x] 16d coin flips (L22 gamblification, L9 SMEs): Ben 2026-12-16, "leave those out". 11 restricted/guestbook Dataverse/DANS rows stay unworked.
 - [x] Coin flips L92, L94: Ben 2026-12-16, "leave those out".
-- [ ] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934, ~1,212 respondents): permission ask sent 2026-12-16 by Ben to the corresponding author (Poncette, JMIR Hum Factors 2024, 10.2196/57658); awaiting a reply. Build only once permission is confirmed.
+- [x] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934): granted 2026-12-21 (record now CC BY-NC 4.0, first author's email); built as `wunderlich_2024_cafqa`, see the 2026-12-21 section above.
 - [x] **CAPE-2026 item text** (tsvetkova_2026_cape_*): Ben 2026-12-16, "sounds like a block". Register row CAPE-2026 set to block; the response tables stay, the wording does not ship.
 - [x] 16e: item text pass done 2026-12-16 over the 150 16b tables (BATCH_LOG 2026-12-16e): 42 shipped, 21 held, 87 not shipped.
 - [x] 16e: uploaded 2026-12-16 by Claude (Ben: "keep going with these various things"): the 42 `__items.csv` to the irw_text_4 draft (369 -> 411), 42/42 row-count verified, from a frozen copy in `~/irw-wt/upload-1216e`; stamped. Ben publishes. Tables: bauwens_2022_dli_{networked,open,participative,adaptive_agility,proactive_agility,leader_trust,digital_skills,adaptation}, bauwens_2022_s3_recycling, hartmann_2026_bev_{climate_concern,air_pollution_concern,intention,barriers,health_orientation}, zhang_2019_ai_{risk_likelihood,risk_impact,conf_develop,conf_manage,challenge_us,challenge_world,challenge_importance,us_china_coop}, sarker_2025_{protection_motivation,imp_room_wellness,imp_wellness_facilities,imp_health_safety,wellness_stay_intention,willingness_to_pay,word_of_mouth}, weil_2023_{vaccine_hesitancy,covid_risk}, li_2025_hanfu_{culture,product_quality,customer_service,cocreation,page_design,social_media}, dewara_2026_{business_strategy,business_performance,green_innovation,competitive_advantage}, alqerem_2025_vaccine_attitudes. (The 5 jiang_2025 files in the same folder belong to 16c.)
