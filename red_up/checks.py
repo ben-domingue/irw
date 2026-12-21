@@ -383,8 +383,24 @@ def check_rank_design(report: FileReport) -> tuple[list[str], list[str]]:
     return ([], [])
 
 
+def check_twins(report: FileReport, metadata_csv: Path | None = None,
+                index: dict | None = None) -> list[str]:
+    """Warning-only summary-fingerprint check against `metadata/metadata.csv` (#3834).
+
+    Never returns errors and never blocks an upload: summary matches can be
+    either exact duplicates or two versions of one dataset (e.g. different
+    covariate sets). Missing or unreadable metadata yields a skip warning
+    rather than failing the upload.
+    """
+    from . import twins
+    return twins.check_file(report.path, report.table,
+                            index=index, metadata_csv=metadata_csv)
+
+
 def validate_for_target(report: FileReport, target: Target,
-                        enabled: bool = True, context: dict | None = None) -> None:
+                        enabled: bool = True, context: dict | None = None,
+                        twin_index: dict | None = None,
+                        twin_error: str | None = None) -> None:
     """Run the full IRW format validator, where the target expects that format.
 
     This has to happen HERE, next to check_schema, and not in check_all --
@@ -401,6 +417,8 @@ def validate_for_target(report: FileReport, target: Target,
 
     `context` is passed through to the validator; the CLI supplies
     `permitted_values` from the table's item text (#2152, see permitted.py).
+    For core response targets, a passing table also gets the non-blocking
+    summary-fingerprint check against `metadata/metadata.csv` (#3834).
     """
     if not enabled or not required_columns(target):
         return
@@ -433,6 +451,11 @@ def validate_for_target(report: FileReport, target: Target,
     errors, warnings = run_validator(report.path, context)
     report.errors.extend(errors)
     report.warnings.extend(warnings)
+    if target.kind == "core" and report.ok and not report.table.endswith("__items"):
+        if twin_error is not None:
+            report.warnings.append(f"twin_check: skipped ({twin_error})")
+        else:
+            report.warnings.extend(check_twins(report, index=twin_index))
 
 
 #: A directory holding this file is a record of an extraction, not a place
