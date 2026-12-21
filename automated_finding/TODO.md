@@ -1,9 +1,10 @@
 # IRW Automated Finding — TODO
 
-## E-LSRP Brazil 2026-12-21 (OSF rfyqs, permission via email) — 1 table staged
+## E-LSRP Brazil 2026-12-21 (OSF rfyqs, permission via email) — 1 table on the shard 13 draft
 
 Full write-up in `BATCH_LOG.md` (2026-12-21).
-- [ ] Upload `machado_2024_elsrp` when Ben says so (no item text: held, register row ELSRP-BR).
+- [x] Uploaded 2026-12-21 by Claude (Ben: "yes"): `machado_2024_elsrp` to the item_response_warehouse_13 draft
+  (199 -> 200), row-count verified. No item text (held, register row ELSRP-BR). Ben publishes.
 - [ ] The rest of the file (Jeitinho, TriPM, CAB, ACME, QT, the seven `ELSRP*o` columns, the demographic codes)
   waits on a codebook from the depositor or a reading of the paper (not open access).
 

@@ -29866,4 +29866,5 @@ is not open access and was not read.
 **Item text:** not shipped. The Brazilian wording is in the deposit ("E-LSRP - Brazilian Portuguese.docx"), but the
 E-LSRP is a named instrument with no located grant; register row ELSRP-BR (hold).
 
-**Not uploaded.**
+**Uploaded 2026-12-21 by Claude (Ben: "yes"):** to the item_response_warehouse_13 draft (199 -> 200), row-count
+verified by `red_up`. Ben publishes.
