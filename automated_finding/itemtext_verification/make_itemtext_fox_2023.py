@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Item text for fox_2023_bct and fox_2023_gad7 (OSF sfuz9, doi 10.17605/OSF.IO/SFUZ9;
-paper 10.12688/routledgeopenres.17925.2). English administration (Australia / New Zealand).
+paper 10.12688/routledgeopenres.17925.2). English administration (Study 1 Australia / New Zealand,
+Study 2 USA).
 
 Cheap case: the deposit's "Study 1 Data Dictionary.csv" / "Study 2 Data Dictionary.csv"
 give, per variable, the question text (`description`) and the response levels (`levels`,
