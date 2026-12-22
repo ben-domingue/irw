@@ -773,10 +773,10 @@ miyagawa_2024_cs,cov_study,2,Study 2 (CSStudy2SPSSN590datasetShared.sav),data/mi
 miyagawa_2024_cs,cov_study,3,Study 3 (CSstudy3Time1N579spssdatasetShared.sav and CSstudy3TestRetestN417.sav),data/miyagawa_2024_compassion.py,(set by the script from the file read),
 fox_2023_bct,cov_country,1,Australia,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
 fox_2023_bct,cov_country,2,New Zealand,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
-fox_2023_bct,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Survey Materials.docx,Country
+fox_2023_bct,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Survey Materials.docx,Country (1 = USA in the source; the script recodes it to 4)
 fox_2023_gad7,cov_country,1,Australia,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
 fox_2023_gad7,cov_country,2,New Zealand,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
-fox_2023_gad7,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Survey Materials.docx,Country
+fox_2023_gad7,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Survey Materials.docx,Country (1 = USA in the source; the script recodes it to 4)
 fox_2023_pss10,cov_country,1,Australia,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
 fox_2023_pss10,cov_country,2,New Zealand,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
-fox_2023_pss10,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Survey Materials.docx,Country
+fox_2023_pss10,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Survey Materials.docx,Country (1 = USA in the source; the script recodes it to 4)
