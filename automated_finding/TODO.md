@@ -1,5 +1,20 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-22 (mode 3, 15 new topics x 9 languages) — 36 tables staged, no item text
+
+Full write-up in `BATCH_LOG.md` (2026-12-22); leads in `leads/repos_leads_2026-12-22.csv`. Worktree `~/irw-wt/sweep-1222`.
+- [ ] Upload the 36 tables (UPLOAD_STATUS)
+- [ ] **Dataverse leg owed**: Harvard Dataverse was down for the whole run (403 from its status page), so none of the
+  134 terms reached it. Re-run them with `--sources dataverse` (terms: this date's rows in `search_terms_log.csv`).
+- [ ] `hollis_2021_*` x4 are CC BY-NC 4.0: run `set_licence_notices.py --apply` once they are on the draft.
+- [ ] 25 unworked rows: 6 recoverable_format, 3 worth_retrying, 4 aggregate_continuous, 12 non-Mendeley download
+  failures. 15 more Mendeley rows are blocked_access (see the Mendeley item below).
+- [ ] 5 rejections rest on response-pattern screens (Zenodo 15948622, 20173736, 23795980; figshare 33854306,
+  31036990); Ben may overrule.
+- [ ] 6 `human_review` rows archived to `human_review/human_review_zenodo_2026-12-22.csv`, unread.
+- [ ] The figshare API returned empty licence objects on 2026-12-22; if that persists, triage will read every
+  figshare.com deposit as unlicensed. Recheck before the next sweep.
+
 ## E-LSRP Brazil 2026-12-21 (OSF rfyqs, permission via email) — 1 table on the shard 13 draft
 
 Full write-up in `BATCH_LOG.md` (2026-12-21).
