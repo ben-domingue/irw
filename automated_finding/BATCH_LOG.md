@@ -29868,3 +29868,99 @@ E-LSRP is a named instrument with no located grant; register row ELSRP-BR (hold)
 
 **Uploaded 2026-12-21 by Claude (Ben: "yes"):** to the item_response_warehouse_13 draft (199 -> 200), row-count
 verified by `red_up`. Ben publishes.
+
+## 2026-12-22 — repos sweep (mode 3): 15 new topics x 9 languages, 36 tables, 1,150,096 responses from 10 deposits; no item text
+
+Ben, in-session: "run a complete search (find, process, prepare all related materials, upload, merge)".
+Reserved-source guard: `selftest` ok, all 383 triaged URLs/DOIs `check-stdin` clear, `check-diff` clear. Worktree
+`~/irw-wt/sweep-1222`, branch `ben-domingue/repos-sweep-2026-12-22`; `--backlog` not passed (the backlog belongs to the
+scheduled run).
+
+**Terms** (134; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously logged;
+the Dutch "hiv-stigma" equals the German term and was dropped): mobile payment adoption, sleep hygiene, breastfeeding
+self-efficacy, critical thinking disposition, hypertension knowledge, HIV stigma, hotel service quality, pesticide
+knowledge, flood risk perception, public transport satisfaction, ageism, interprofessional collaboration, statistics
+anxiety, whistleblowing intention, employee green behavior.
+
+**Harvard Dataverse was not searched.** Every one of the 134 Dataverse queries failed: the API redirected to
+`support.dataverse.harvard.edu/status`, which answered 403, for the whole session (rechecked four times over about
+five hours). The other seven sources ran; DataCite timed out on 6 queries, Zenodo on 5, the Mendeley lookup on 6.
+The terms are logged with that note and the Dataverse leg is owed (TODO).
+
+**484 candidates; 205 triaged** with `--retriage` (the rest already in the seen ledger): 114 no_usable_file, 44
+human_assistance, 28 download_failed, 6 below_min_n, 5 not_item_response, 4 license_restricted (all CC BY-NC-ND), 2
+good, 1 error, 1 pii_suspected. Step 2b: 24 recoverable_format, 6 human_review (archived to
+`human_review/human_review_zenodo_2026-12-22.csv`), 5 not_item_response, 5 worth_retrying, 4 aggregate_continuous; 44
+refined flags written to the seen ledger. No conjoint routed.
+
+**Mendeley still blocked:** 15 Mendeley files 403 behind the Cloudflare challenge. The figshare API returned an empty
+licence object for every figshare.com deposit this session (including one shipped on 2026-12-14 as CC BY); licences
+for those were read from the DOI's DataCite record instead and the script headers say so.
+
+**Leads:** `leads/repos_leads_2026-12-22.csv`, 68 rows: 13 shipped (10 deposits; three rows are second versions or
+URLs of a shipped deposit, one was already in IRW), 10 rejected_content, 1 skipped_pii, 4 blocked_licence, 15
+blocked_access, 25 unworked (6 recoverable_format, 3 worth_retrying, 4 aggregate_continuous, 12 non-Mendeley download
+failures).
+
+**Both good rows were rejected** (Zenodo 21648886: 180 AI-generated images coded by the authors; Zenodo 25144257: a
+pre/post study whose data file holds one unmarked administration). The tables come from the Step 2b leads, each
+opened, profiled and screened (repeated and near-repeated answer rows, straightliners, within- and between-block
+correlations, item means, timestamps where present).
+
+Shipped (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors / 0 warnings;
+repeated-row and straightliner counts pinned in every script; columns balanced):
+- bratt_2026_discrimination_experiences (Zenodo 17659645, CC BY; UK Beyond Us and Them panel, 14,590 respondents with
+  an answer, panel waves 1-4 and 7 in `wave`). 11 grounds of experienced discrimination on 0-4. The deposit stores
+  expdiscr9-11 on 1-5; they ship minus 1, as its Quarto file does for the other eight. Items carry the
+  questionnaire's names expdiscr1-11, because the deposit's renamed columns (`age`, `sex`, `race`) tripped the
+  covariate lint.
+- yglesias_2026_* x3 (figshare 32670012, CC BY; 1,195 students in Trujillo, Peru): metacognition 12, critical thinking
+  disposition 11, academic engagement 17 (stored 1-7).
+- fanetya_2025_pt_app_* x8 (Zenodo 15490553, CC BY; 378 JakLingko app users in Greater Jakarta; UTAUT2 blocks of five
+  on 1-6). Read from the raw CSV; 20 respondents routed past the items are dropped.
+- iskandar_2026_* x3 (figshare 33136064, CC BY; 3,630 university students in 24 countries). Palmore FAQ statements
+  shipped as answered (1 = True), not scored; 28 attitude statements; 17 ageist behaviours. 12 submissions that repeat
+  an earlier one in every answer including demographics are dropped. 239 respondents give one answer to all 28
+  attitude statements; left in.
+- casas_2026_math_anxiety, casas_2026_math_self_efficacy (Zenodo 24653444 v2, CC BY; 484 pre-university students).
+- ogunfowokan_2023_wb_stu_* x3 and _wb_staff_* x3 (Zenodo 10019951, CC BY; 21,567 students and 3,094 staff in 18
+  Nigerian institutions; attitude, subjective norm, expected consequences, three categories each). 370 student and
+  14 staff records that equal an earlier record in every column except the id are dropped as double entry. The clerk
+  initials column (`Dataclerk` / `NAME`) is dropped. The nine vignette ratings have no value labels and are not built.
+- khan_2022_* x3 (Frontiers Data Sheet 1, figshare 20186360, CC BY; 224 hotel employees).
+- caruso_2026_aitcs_* x3 (figshare 33106577, CC BY; 445 faculty in Italy and Albania; AITCS-II by subscale).
+- hollis_2021_* x4 (UCL 10.5522/04/14743347, CC BY-NC 4.0; 335 adults): Author Recognition Test (200 names), IRI
+  fantasy items, CTDS, epistemological orientation. NC propagates to `Derived License`; the licence notice is owed.
+- khan_2025_flood_* x3 (figshare 28545959, CC BY; 780 US adults on Prolific; severity, self-efficacy, response
+  efficacy on 1-10). The Prolific id is replaced by the row index.
+
+Rejected (observations only):
+- Zenodo 15948622 (older adults, perceived ageism, 484 x 8): mean inter-item r .13 among the five negative items and
+  .16 among the three positive; 454 of 484 rows are within 2 answers of another row.
+- T&F figshare 33854306 ("Curse of 35", 610 x 54): every item mean within 4.27-4.52 (one block 3.5-3.65), every
+  within-block inter-item r within .59-.66; the file has a column named `Random`.
+- figshare 31036990 (green HPWS, 257 x 32): every item mean within 2.89-3.02, within-block r .58-.68, no
+  straightliners, no repeated rows.
+- Zenodo 20173736 (BAI, 224 cancer patients): 17 irregular 21-answer strings with totals 6-25 are each shared by two or
+  three patients of different age, sex and diagnosis, all in rows 121-217.
+- Zenodo 23795980 (allied health interns, 300 x 33): 32 rows repeat another exactly, 46 within 2 answers; the sheet
+  opens with consecutive identical records.
+- figshare 20198669 (153 students): blocks of three items and single ratings.
+- figshare 29573621: an NHANES analysis extract. Zenodo 11078032: totals only.
+- Zenodo 18038479 (Doz & Stemberger, statistics anxiety): the same 194-respondent survey is already in IRW from the
+  authors' other deposit (Zenodo 15692867, `doz_2025_*`). Caught only when the new script's name collided with the
+  existing `data/doz_2025_statistics_research.py`; the DOI grep cannot catch a second deposit of one study.
+- Zenodo 20685262: `Email Address` column, whole-candidate PII skip.
+
+**Item text:** none shipped. Not shipped, and where the text is: bratt (manuscript supplement; three labels in the
+.sav), yglesias (Supplementary_Material_S1.docx, Spanish, adapted third-party scales), fanetya (headers are the
+Indonesian stems, UTAUT2 domain swap, held by precedent), iskandar (headers are the stems; Palmore FAQ1, ROPE and
+Fraboni items, register row ISKANDAR-2026-AGEISM, hold), casas (codes only), ogunfowokan (the deposit's instruments
+PDF; cheap later), khan_2022 (article), caruso (AITCS-II, third party), hollis (four named third-party instruments),
+khan_2025 (field list paraphrases the stems).
+**Covariate labels:** harvest run for the three scripts that read .sav and ship coded covariates (bratt_2026,
+ogunfowokan students and staff); `pending.csv` / `pending_coverage.csv` committed.
+
+Staged: 36 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 1 register
+row. `stage_dict_row.py` re-sorted `script_at_ingest.csv` (0 rows lost, 36 added, checked as a multiset). Tables in
+the worktree's `irw_output/` (36).
