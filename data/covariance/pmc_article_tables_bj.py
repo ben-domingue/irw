@@ -21,8 +21,8 @@ consciousness in sport, social justice and anti-racism efficacy of Brazilian stu
 tables of mother-father-adolescent triads in Chilean dual-earner families (work-to-family
 enrichment and food monitoring; work-to-family conflict and family meals; parental
 modeling and diet quality; partner support and work-life balance), each with satisfaction
-with food-related life; AI-related conditions and AI disclosure silence of marketing
-employees; the 4-item and 8-item Parenting Scale with the SDQ of German parents (cells with
+with food-related life (AI disclosure silence of marketing employees, Mizrak & Karakaya
+2026, was built here too and dropped on 2026-12-22, see held.csv); the 4-item and 8-item Parenting Scale with the SDQ of German parents (cells with
 a raw and an overlap-adjusted value); stress reactivity, anxiety and depressive symptoms of
 German managers at three time points (three Ns); identity exploration, resilience and
 adaptation of Chinese first-year students in three waves; stress, emotional and peer
@@ -330,13 +330,14 @@ CONFIGS = [
            label_rx=DOTNUM, diag_extra=MINUS,
            moments=msd("TABLE 2", MOD, seq(2, 9), 1, 0, "M (SD)", MSD_M, MSD_SD, label_rx=DOTNUM)),
     # --- the AP screened-only row (19 articles), in the order of that row ---
-    # Mizrak & Karakaya (2026), Table 9: lower triangle with a 1 diagonal, composite scores
-    # (table note); N = 635 matched two-wave responses with no missing values (text, Table 6);
-    # mean and SD from Table 4, Cronbach's alpha from Table 7.
-    square("PMC13295997", "Table 9", "mizrak_2026_aidisclosure9", 635, AID, seq(1, 9), seq(1, 9), 0, NUMS(1, 9),
-           label_rx=DOTNUM,
-           moments=mom("mean", "Table 4", AID, seq(1, 9), 2, 0, "Mean") + mom("sd", "Table 4", AID, seq(1, 9), 3, 0, "SD")
-           + mom("rel", "Table 7", AID, seq(2, 9) + [1], 3, 0, "Cronbach\u2019s \u03b1")),
+    # Mizrak & Karakaya (2026), Table 9, PMC13295997: built here as mizrak_2026_aidisclosure9 and
+    # dropped on 2026-12-22 before release (deleted from the irw_cov draft; the reported
+    # statistics do not look like survey data, see held.csv). Kept commented out so the batch
+    # does not rebuild it.
+    # square("PMC13295997", "Table 9", "mizrak_2026_aidisclosure9", 635, AID, seq(1, 9), seq(1, 9), 0, NUMS(1, 9),
+    #        label_rx=DOTNUM,
+    #        moments=mom("mean", "Table 4", AID, seq(1, 9), 2, 0, "Mean") + mom("sd", "Table 4", AID, seq(1, 9), 3, 0, "SD")
+    #        + mom("rel", "Table 7", AID, seq(2, 9) + [1], 3, 0, "Cronbach\u2019s \u03b1")),
     # Schmalbach et al. (2026), Table 2 (Sample 2): lower triangle with Cronbach's alpha on the
     # diagonal; the two cells between a 4-item scale and its 8-item parent print the raw value
     # and one adjusted for item overlap ("0.847/0.790+"): the raw value is read; N = 3133 (text).
