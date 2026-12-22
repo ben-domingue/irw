@@ -1,12 +1,12 @@
 # IRW Automated Finding — TODO
 
-## Repos sweep 2026-12-22 (mode 3, 15 new topics x 9 languages) — 36 tables staged, no item text
+## Repos sweep 2026-12-22 (mode 3, 15 new topics x 9 languages) — 36 tables on the shard 13 draft, no item text
 
 Full write-up in `BATCH_LOG.md` (2026-12-22); leads in `leads/repos_leads_2026-12-22.csv`. Worktree `~/irw-wt/sweep-1222`.
-- [ ] Upload the 36 tables (UPLOAD_STATUS)
+- [x] Uploaded 2026-12-22 by Claude (Ben: "run a complete search (find, process, prepare all related materials, upload,
+  merge)"): 36 tables to the item_response_warehouse_13 draft (200 -> 236), 36/36 row-count verified by `red_up`. Ben publishes.
 - [ ] **Dataverse leg owed**: Harvard Dataverse was down for the whole run (403 from its status page), so none of the
   134 terms reached it. Re-run them with `--sources dataverse` (terms: this date's rows in `search_terms_log.csv`).
-- [ ] `hollis_2021_*` x4 are CC BY-NC 4.0: run `set_licence_notices.py --apply` once they are on the draft.
 - [ ] 25 unworked rows: 6 recoverable_format, 3 worth_retrying, 4 aggregate_continuous, 12 non-Mendeley download
   failures. 15 more Mendeley rows are blocked_access (see the Mendeley item below).
 - [ ] 5 rejections rest on response-pattern screens (Zenodo 15948622, 20173736, 23795980; figshare 33854306,

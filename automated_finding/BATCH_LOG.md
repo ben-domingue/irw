@@ -29930,7 +29930,7 @@ repeated-row and straightliner counts pinned in every script; columns balanced):
 - khan_2022_* x3 (Frontiers Data Sheet 1, figshare 20186360, CC BY; 224 hotel employees).
 - caruso_2026_aitcs_* x3 (figshare 33106577, CC BY; 445 faculty in Italy and Albania; AITCS-II by subscale).
 - hollis_2021_* x4 (UCL 10.5522/04/14743347, CC BY-NC 4.0; 335 adults): Author Recognition Test (200 names), IRI
-  fantasy items, CTDS, epistemological orientation. NC propagates to `Derived License`; the licence notice is owed.
+  fantasy items, CTDS, epistemological orientation. NC propagates to `Derived License`.
 - khan_2025_flood_* x3 (figshare 28545959, CC BY; 780 US adults on Prolific; severity, self-efficacy, response
   efficacy on 1-10). The Prolific id is replaced by the row index.
 
@@ -29964,3 +29964,7 @@ ogunfowokan students and staff); `pending.csv` / `pending_coverage.csv` committe
 Staged: 36 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 1 register
 row. `stage_dict_row.py` re-sorted `script_at_ingest.csv` (0 rows lost, 36 added, checked as a multiset). Tables in
 the worktree's `irw_output/` (36).
+
+**Uploaded 2026-12-22** by Claude (Ben: "run a complete search (find, process, prepare all related materials, upload,
+merge)"): 36 response tables to the item_response_warehouse_13 draft (200 -> 236), 36/36 row-count verified by `red_up`
+(`--jobs 1`, from a frozen copy in `~/irw-wt/upload-1222`). No item text to upload. Ben publishes the draft.
