@@ -28,8 +28,8 @@ gaze shifts and emotion recognition of English youths with callous-unemotional t
 job and family satisfaction of Chilean mothers, fathers and adolescents (one family per
 case); mindfulness, self-compassion and affect of Dutch adults; the Life Skills Scale
 dimensions of Portuguese adolescents (Spearman); the compassion fatigue domains of Indian
-nurses; scene design, visual attention, immersion and narrative cognition in a viewing
-experiment; dysfunctional social support, stressors, strain and attitudes of Swiss employees
+nurses (a scene-design viewing experiment, Shen 2026, was built here too and dropped on
+2026-12-22, see held.csv); dysfunctional social support, stressors, strain and attitudes of Swiss employees
 (two panels, reliabilities on the diagonal); vitality, job resources and work outcomes of
 two samples of employed adults; attachment, sadness regulation and depressive symptoms of
 German students at two time points (unreported cells blank); English vocabulary and word
@@ -404,12 +404,13 @@ CONFIGS = [
     square("PMC12344833", "Table 5", "sharma_2025_compfatigue10", 200, CFS, seq(1, 10), seq(1, 10), 0, CFS,
            part_kw=dict(lower_only=True, asym=[])),
 ] + [
-    # Shen (2026), Table 5: correlations, lower triangle with a 1.000 diagonal; N = 360 (text);
-    # M and SD from Table 3.
-    square("PMC13730926", "Table 5", "shen_2026_scenedesign10", 360, SHE, seq(1, 10), seq(1, 10), 0, NUMS(1, 10),
-           label_rx=DOTNUM,
-           moments=mom("mean", "Table 3", SHE, SHE_T3, 3, 0, "Mean (M)")
-           + mom("sd", "Table 3", SHE, SHE_T3, 4, 0, "Standard deviation (SD)")),
+    # Shen (2026), Table 5, PMC13730926: built here as shen_2026_scenedesign10 and dropped on
+    # 2026-12-22 before release (Ben deleted it from the irw_cov draft; the matrix looks
+    # implausible as data, see held.csv). Kept commented out so the batch does not rebuild it.
+    # square("PMC13730926", "Table 5", "shen_2026_scenedesign10", 360, SHE, seq(1, 10), seq(1, 10), 0, NUMS(1, 10),
+    #        label_rx=DOTNUM,
+    #        moments=mom("mean", "Table 3", SHE, SHE_T3, 3, 0, "Mean (M)")
+    #        + mom("sd", "Table 3", SHE, SHE_T3, 4, 0, "Standard deviation (SD)")),
 ] + [
     # Semmer et al. (2025), Table 1: lower triangle printed in two panels (columns 1-8, then
     # 9-17), with a reliability in parentheses on the diagonal (rel rows; "--" for language and
