@@ -19,10 +19,11 @@ Tables built (CONFIGS below), from the vetting pass over the older screened-only
 data/covariance/held.csv: the row "Other inter-item matrix candidates found but not vetted
 (time)" (13 articles left in it), the STOP-D row, the weaned-pigs row, the I-Score /
 lumbar-lordosis row, the "pending: check" row of caption-screened articles (9 left) and
-the row of 73 articles from the caption scan of 2026-11-17. 19 articles are built as 26
-tables / 30 matrices. Most are inter-item matrices of one instrument: four scales of
-Chinese college students (teachers' emotional leadership, achievement emotions, emotional
-susceptibility, learning engagement) with their scale-level matrix; the Arabic Decisional
+the row of 73 articles from the caption scan of 2026-11-17. 19 articles were built as 26
+tables / 30 matrices; the five tables of one article (Wang et al. 2024, four scales of
+Chinese college students and their scale-level matrix) were dropped on 2026-12-22 before
+release (see held.csv), leaving 18 articles, 21 tables and 25 matrices. Most are
+inter-item matrices of one instrument: the Arabic Decisional
 Conflict Scale; the AMICO scale (Spearman); the Arabic Simplified Diabetes Knowledge
 Scale; the Turkish ObsQoR-11 (whole cohort, elective and emergency caesarean delivery);
 the Arabic Dyspnea Index; 14 items of the Organizational Health Behavior Index (Pearson);
@@ -281,17 +282,21 @@ CONFIGS = [
     # scale (the correlations between items of different scales are not printed, so four tables);
     # N = 1034 (text; Tables 3 and 4). Item means from Tables A1, A3, A5 and A7; their second column is
     # headed "SE" and is not read.
-] + [
-    square("PMC11429133", f"Table A{2 * i}", table, 1034, names, seq(1, len(names)), seq(1, len(names)), 0, names,
-           part_kw=FULL,
-           moments=mom("mean", f"Table A{2 * i - 1}", names, seq(1, len(names)), 1, 0, "Mean"))
-    for i, (table, names) in enumerate([("wang_2024_teachemolead7", TEL), ("wang_2024_achieveemotion32", AE),
-                                        ("wang_2024_emosuscept13", ES), ("wang_2024_learnengage14", LE)], 1)
-] + [
+    # All five Wang tables were built here and dropped on 2026-12-22 before release (deleted from
+    # the irw_cov draft at Ben's word; the data look implausible, see held.csv). Kept commented out
+    # so the batch does not rebuild them.
+    # ] + [
+    #     square("PMC11429133", f"Table A{2 * i}", table, 1034, names, seq(1, len(names)), seq(1, len(names)), 0, names,
+    #            part_kw=FULL,
+    #            moments=mom("mean", f"Table A{2 * i - 1}", names, seq(1, len(names)), 1, 0, "Mean"))
+    #     for i, (table, names) in enumerate([("wang_2024_teachemolead7", TEL), ("wang_2024_achieveemotion32", AE),
+    #                                         ("wang_2024_emosuscept13", ES), ("wang_2024_learnengage14", LE)], 1)
+    # ] + [
     # Wang et al. (2024), Table 2: the four scale scores, lower triangle with a 1 diagonal, M and SD
     # columns; Pearson (text); N = 1034.
-    square("PMC11429133", "Table 2", "wang_2024_emoleadengage4", 1034, WANG4, seq(1, 4), seq(3, 6), 0, WANG4,
-           moments=mom("mean", "Table 2", WANG4, seq(1, 4), 1, 0, "M") + mom("sd", "Table 2", WANG4, seq(1, 4), 2, 0, "SD")),
+    #     square("PMC11429133", "Table 2", "wang_2024_emoleadengage4", 1034, WANG4, seq(1, 4), seq(3, 6), 0, WANG4,
+    #            moments=mom("mean", "Table 2", WANG4, seq(1, 4), 1, 0, "M") + mom("sd", "Table 2", WANG4, seq(1, 4), 2, 0, "SD")),
+] + [
     # Iyer et al. (2025), Table 4: full square with a 1.00 diagonal; the header rows print the item
     # codes Q1-Q16 and each item's subscale. 76 patients enrolled (text).
     square("PMC11843180", "Table 4", "iyer_2025_dcs16", 76, QS, seq(3, 18), seq(1, 16), 1, QS, part_kw=FULL),
