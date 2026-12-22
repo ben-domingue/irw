@@ -69,6 +69,12 @@ UA = {"User-Agent": "irw-batch/1.0 (research; contact itemresponsewarehouse@stan
 TABULAR_EXT = (".csv", ".tsv", ".tab", ".xlsx", ".xls",
                ".sav", ".dta", ".sas7bdat", ".rdata", ".rda", ".rds")
 PER_DOMAIN_DELAY = 1.5          # seconds between hits to the same domain
+# Dryad limits requests per hour even with a token: the 2026-12-16 pilot lost
+# 66 of 204 candidates to 429 inside 12 minutes at the default pace. A longer
+# gap for that one domain, and a bounded wait on 429, keep a Dryad-only pass
+# inside the limit. IRW_DRYAD_DELAY overrides the gap (seconds).
+DOMAIN_DELAY = {"datadryad.org": float(os.environ.get("IRW_DRYAD_DELAY", "12"))}
+MAX_429_WAIT = 20 * 60          # longest single wait on a 429, seconds
 CHECKPOINT = "irw_batch_checkpoint.jsonl"
 
 # Files over this size are flagged file_too_large instead of downloaded.
@@ -123,6 +129,9 @@ _OPEN_LICENSES    = {"cc0", "cc-pddc", "cc-by", "cc-by-sa", "public-domain",
 def _norm_license(raw: str) -> str:
     s = raw.lower().strip()
     s = re.sub(r"\s+", "-", s)
+    # SPDX licence pages, which is how Dryad reports its licence
+    # ("https://spdx.org/licenses/CC0-1.0.html").
+    s = re.sub(r"^https?://spdx\.org/licenses/([^/]+?)(?:\.html)?/?$", r"\1", s)
     s = re.sub(r"[-_]?\d+\.\d+$", "", s)   # strip version (e.g. cc-by-4.0 -> cc-by)
     s = re.sub(r"https?://.*creativecommons\.org/licenses/([^/]+).*", r"cc-\1", s)
     s = re.sub(r"https?://.*creativecommons\.org/publicdomain/zero.*", "cc0", s)
@@ -221,23 +230,62 @@ def _figshare_files(url: str) -> tuple:
     return out, license_raw, oversized
 
 
+def _wait_for_domain(dom: str) -> None:
+    """Sleep until DOM may be hit again (its own gap, or PER_DOMAIN_DELAY)."""
+    wait = DOMAIN_DELAY.get(dom, PER_DOMAIN_DELAY) - (time.time() - _last_hit[dom])
+    if wait > 0:
+        time.sleep(wait)
+
+
+def _retry_after(resp, attempt: int) -> float:
+    """Seconds to wait after a 429: Retry-After if given, else a growing gap."""
+    try:
+        ra = float(getattr(resp, "headers", {}).get("Retry-After") or 0)
+    except (TypeError, ValueError):
+        ra = 0.0
+    return min(ra or 120 * (attempt + 1), MAX_429_WAIT)
+
+
+def _dryad_api_get(url: str) -> "requests.Response":
+    """GET a Dryad API URL, paced with the downloads and patient on 429.
+
+    The metadata calls count against the same hourly limit as the file
+    downloads, so they share datadryad.org's gap."""
+    dom = "datadryad.org"
+    for attempt in range(4):
+        _wait_for_domain(dom)
+        r = requests.get(url, headers=dryad_headers(UA), timeout=30)
+        _last_hit[dom] = time.time()
+        if getattr(r, "status_code", 200) != 429 or attempt == 3:
+            r.raise_for_status()
+            return r
+        time.sleep(_retry_after(r, attempt))
+    return r
+
+
 def _dryad_files(doi: str) -> tuple:
     if not doi:
         return [], "", []
     enc = requests.utils.quote(f"doi:{doi}", safe="")
     base = "https://datadryad.org/api/v2"
-    r = requests.get(f"{base}/datasets/{enc}/versions", headers=dryad_headers(UA), timeout=30)
-    r.raise_for_status()
+    r = _dryad_api_get(f"{base}/datasets/{enc}/versions")
     versions = r.json().get("_embedded", {}).get("stash:versions", [])
     if not versions:
         return [], "", []
     latest_ver = versions[-1]
+    # The licence is a field of the dataset, not of its versions: reading it
+    # off the version gave "" for every Dryad deposit, so each one was flagged
+    # license_unknown (BATCH_LOG 2026-12-16f).
     license_raw = latest_ver.get("license", "")
+    if not license_raw:
+        try:
+            license_raw = _dryad_api_get(f"{base}/datasets/{enc}").json().get("license") or ""
+        except Exception:
+            license_raw = ""
     files_link = latest_ver.get("_links", {}).get("stash:files", {}).get("href", "")
     if not files_link:
         return [], license_raw, []
-    r2 = requests.get(f"https://datadryad.org{files_link}", headers=dryad_headers(UA), timeout=30)
-    r2.raise_for_status()
+    r2 = _dryad_api_get(f"https://datadryad.org{files_link}")
     out, oversized = [], []
     for f in r2.json().get("_embedded", {}).get("stash:files", []):
         name = f.get("path", "")
@@ -886,13 +934,17 @@ def polite_get(url: str, max_bytes: int = MAX_FILE_BYTES) -> requests.Response:
     download_failed."""
     dom = urlparse(url).netloc
     for attempt in range(3):
-        wait = PER_DOMAIN_DELAY - (time.time() - _last_hit[dom])
-        if wait > 0:
-            time.sleep(wait)
+        _wait_for_domain(dom)
         try:
             hdrs = dryad_headers(UA) if is_dryad(url) else UA
             resp = requests.get(url, headers=hdrs, timeout=120, stream=True)
             _last_hit[dom] = time.time()
+            # A 429 from Dryad is the hourly limit, not a dead link: wait and
+            # try again instead of recording download_failed.
+            if (attempt < 2 and is_dryad(url)
+                    and getattr(resp, "status_code", 200) == 429):
+                time.sleep(_retry_after(resp, attempt))
+                continue
             resp.raise_for_status()
             break
         except (requests.exceptions.ConnectionError,
