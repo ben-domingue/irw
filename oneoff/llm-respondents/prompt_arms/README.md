@@ -25,7 +25,7 @@ external/                                 pinned Wulff & Cummins persona & place
 data/                                     IRW long responses, usage, refusals, and analysed JSON
 out/                                      summary CSVs (GCBS + Brysbaert bridge + all 16 word_norms tables)
 word_norms/src/                           Redivis fetch & split-half reliability pipeline for all 16 tables
-tests/ & word_norms/tests/                16 automated verification tests (GRM parity, ICC, split-half, runner)
+tests/ & word_norms/tests/                17 automated verification tests (GRM parity, ICC, split-half, runner, decline rates)
 raw/                                      gitignored raw JSONL responses & cached parquets
 ```
 
@@ -48,7 +48,7 @@ python -m prompt_arms.brysbaert_dispersion
 # 4. Rebuild self-contained report.html
 python -m prompt_arms.build_report
 
-# 5. Run all 16 verification tests
+# 5. Run all 17 verification tests
 pytest -v prompt_arms/tests/test_prompt_arms.py prompt_arms/word_norms/tests/test_analyze_word_norms.py
 ```
 

@@ -421,6 +421,19 @@ def test_runner_providers_retries_budget_cap_resumability_and_export(tmp_path: P
     assert len(usage_df) == 3
 
 
+def test_decline_rates_in_report_match_refusals() -> None:
+    """The decline rates printed in report.html are the ones in the refusal rows (600 answers per cell)."""
+    base = Path(__file__).resolve().parents[1]
+    ref = pd.read_csv(base / "data" / "psychotools_conspiracist__prompt_arms_refusals.csv")
+    n = ref[ref.reason == "declined"].groupby(["cov_model_label", "cov_mode", "cov_prompt_arm"]).size()
+    pct = lambda m, mode, arm: f"{100 * n.get((m, mode, arm), 0) / 600:.1f}%"  # noqa: E731
+    page = (base / "report.html").read_text(encoding="utf-8")
+    models = ["gemini4_carbon", "gemini4_hydro", "qwen4_35b"]
+    assert "in whole form: " + ", ".join(f"{m} {pct(m, 'whole_form', 'neutral')}" for m in models) in page
+    assert "declines are " + ", ".join(
+        f"{m} {pct(m, 'item_alone', 'persona')} / {pct(m, 'item_alone', 'placebo')}" for m in models) in page
+
+
 def test_no_ai_credit_or_secrets_in_prompt_arms_code() -> None:
     forbidden = ("co-authored-by: claude", "generated with claude", "claude-session", "sk-ant-", "aiza")
     for path in PROMPT_ARMS_ROOT.rglob("*"):

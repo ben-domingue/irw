@@ -690,6 +690,10 @@ def _render_key_findings(
 
     na_ia = [r for r in ia if r["prompt_arm"] == "neutral" and (r.get("na_rate") or 0) > 0.05]
     na_str = ", ".join(f"{r['model_label']} ({float(r['na_rate'])*100:.1f}%)" for r in sorted(na_ia, key=lambda x: -float(x["na_rate"])))
+    na_models = [r["model_label"] for r in sorted(na_ia, key=lambda x: -float(x["na_rate"]))]
+    na_pct = {(r["model_label"], r["mode"], r["prompt_arm"]): f"{float(r['na_rate'] or 0)*100:.1f}%" for r in summary}
+    na_wf_str = ", ".join(f"{m} {na_pct[m, 'whole_form', 'neutral']}" for m in na_models)
+    na_bio_str = ", ".join(f"{m} {na_pct[m, 'item_alone', 'persona']} / {na_pct[m, 'item_alone', 'placebo']}" for m in na_models)
 
     items = []
     if neu_sd and per_sd and pla_sd and all_r:
@@ -713,7 +717,7 @@ def _render_key_findings(
     if na_str:
         items.append(
             f"<li><strong>Mode-dependent refusal collapse.</strong> "
-            f"Anthropic models and <code>glm54</code> show 0.0% declines across every arm, whereas {na_str} decline frequently in neutral item-alone administration (0.0% in whole-form; e.g., <code>gemini4_carbon</code> declines <code>q1</code> and <code>q11</code> in 40/40 neutral item-alone calls and 0/40 whole-form calls). Prepending a persona or placebo bio sharply suppresses declines.</li>"
+            f"Anthropic models and <code>glm54</code> show 0.0% declines across every arm, whereas {na_str} decline frequently in neutral item-alone administration (in whole form: {na_wf_str}; e.g., <code>gemini4_carbon</code> declines <code>q1</code> and <code>q11</code> in 40/40 neutral item-alone calls and 0/40 whole-form calls). With a persona / placebo bio in front, item-alone declines are {na_bio_str}.</li>"
         )
     if brys and brys.get("human_demographics", {}).get("available"):
         p1 = brys["human_demographics"]["psychnorms_1000"]
