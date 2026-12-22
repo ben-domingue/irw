@@ -588,3 +588,10 @@ cioffi_2025_dmcteams8,Opinion/attitude,Workplace,,"ratings of the manager's comp
 hideg_2024_parentalleave8,Socioeconomic/attainment,Targeted/specific,,"income, work hours, leave length and occupation type Socioeconomic; women who took parental leave, drawn from a national household panel"
 hideg_2024_leaveagency5,Opinion/attitude,Internet-based,,ratings of a job applicant Opinion; Prolific participants
 schnettler_2025_ppswlbtriad7,"Affective/mental health, Opinion/attitude",Targeted/specific,,"food-related life satisfaction Affective, perceived partner support and work-life balance Opinion; family triads tagged as people pending Ben (#3564)"
+xu_2026_edtindex6,Behavioral,Non-person unit,,"text-based scores of what firms report doing (digital transformation), as the aggregate tables; the unit is a firm-year"
+manzar_2018_sdskhat5,"Affective/mental health, Behavioral",Targeted/specific,,"severity of dependence on khat Behavioral and Affective, as the addiction tables; community-dwelling khat chewers selected from sampled houses"
+coogan_2020_lightpollution5,Opinion/attitude,"General/non-specific, Internet-based",,perceptions of light pollution and its impacts Opinion; self-selected readers of a national newspaper answering an online survey
+rodriguezhidalgo_2020_fcvdass4,Affective/mental health,"Educational, Internet-based",,"fear of COVID-19, stress, anxiety and depression Affective; undergraduates surveyed online"
+osborne_2023_riiqresp6,Physical health/functioning,"Clinical, Targeted/specific",,respiratory symptom severity Physical; RSV-positive trial participants with an acute respiratory infection and hospitalized patients
+vonthieleschwarz_2021_docca5,Opinion/attitude,"Clinical, Targeted/specific",,"patients' ratings of how co-care activities are distributed (demands, unnecessary tasks, role clarity, needs support, goal orientation) Opinion; primary care patients enrolled in an eHealth pilot"
+zhan_2020_coughoutcomes6,Physical health/functioning,"Clinical, Targeted/specific",,cough severity and cough-related quality of life Physical; chronic cough outpatients
