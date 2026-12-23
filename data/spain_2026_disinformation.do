@@ -159,6 +159,10 @@ drop if missing(item) | item == ""
 drop if missing(resp)
 sort id item
 drop p3 p4 p5 p6
+* The uploaded spain_2026_disinformation_regulation also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty, volunteered answers included: irw#3564,
+* 2026-12-22). It is built by tools/repairs/spain_cis_resp_miss.py; rebuilding from this block
+* alone loses it.
 export delimited using "spain_2026_disinformation_regulation.csv", replace
 
 **# Table 4: memes
@@ -319,6 +323,10 @@ drop if missing(item) | item == ""
 drop if missing(resp)
 sort id item
 drop p13 p24
+* The uploaded spain_2026_disinformation_humorlimits also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty, volunteered answers included: irw#3564,
+* 2026-12-22). It is built by tools/repairs/spain_cis_resp_miss.py; rebuilding from this block
+* alone loses it.
 export delimited using "spain_2026_disinformation_humorlimits.csv", replace
 
 **# Table 8: humorclimate

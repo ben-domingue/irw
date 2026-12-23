@@ -30,7 +30,7 @@ the families); the rest are groups inside core.
 | `rankings/` | The rankings family, `irw_rank` (ranked-choice ballots, jury rankings and survey ranking questions: `resp` is a position; see its README) |
 | `trials/` | Trial-level sports tables (shots, kicks, passes) |
 | `gilbert_hte/` | The IL-HTE `gilbert_meta_*` series. File names carry the dataset numbers (`il_hte_07_08.R` builds `gilbert_meta_7` and `_8`); `il_hte_00_setup.R` is shared by the series |
-| `pisa/` | PISA builds |
+| `pisa/` | PISA builds. The 2018 tables are built by `pisa2018.py`, which keeps not-reached and no-response rows in `resp_miss` |
 | `tests/` | CI checks for helpers used by `data/` scripts (run by `.github/workflows/tests.yml`) |
 
 Everything else sits at the top level.
@@ -51,6 +51,14 @@ The `spain_*` scripts read CIS microdata. Three coding traps, found on
   middle answer and is kept. Check the label in each study's `ES<study>`
   file: in `spain_2013_services` p27c, 3 is a status ("still being
   processed"), not an answer. See `tools/repairs/spain_cis_code3_2864.py`.
+
+Tables in the `missingness` collection keep the rows a `.do` recodes to missing,
+with `resp` empty and the reason in `resp_miss`. They are built by
+`tools/repairs/spain_cis_resp_miss.py`, which labels each recoded code from the
+study's `.sav` and stops on a label it does not know. Where a `.do` recodes a
+volunteered "(NO LEER)" answer to missing, the answer stays missing:
+`not_applicable` for "I have never done this", `missing` for the others
+(irw#3564, 2026-12-22).
 
 ## Older names
 
