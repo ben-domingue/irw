@@ -77,9 +77,17 @@ auto_cells <- list()
 
 ##A tag cell with nothing in it. The Sheet stores an empty cell as the literal
 ##string "NA" as often as as a true NA, and both mean "not filled in" (#1863).
+##
+##A cell holding a tagger's note that it found nothing is also not filled in
+##(#4043): `mhscdc_fried_2020_se` had "missing description" typed in its
+##language cell, which kept the automated value out for good. Exact notes only,
+##matched whole and case-blind, so a real value is never taken for one. These
+##cells are blank for the merge only: with no automated value they publish as
+##typed, as before.
+PLACEHOLDER_NOTES <- c("missing description")
 blank_tag <- function(x) {
     x <- trimws(as.character(x))
-    is.na(x) | x == "" | x == "NA"
+    is.na(x) | x == "" | x == "NA" | tolower(x) %in% PLACEHOLDER_NOTES
 }
 
 ##Column-level human-wins merge (#1863). #1723's rule is that a human value
