@@ -333,7 +333,7 @@ morgan_2026_prenatalconflict5,"Affective/mental health, Behavioral, Opinion/atti
 muis_2024_vaxemotion8,"Affective/mental health, Opinion/attitude","Internet-based, Targeted/specific",,MTurk and Facebook; unvaccinated as restricted frame
 nakirikanti_2026_schizotypy7,"Affective/mental health, Cognitive/educational, Personality","Educational, General/non-specific",,schizotypy as Personality and Affective
 newton_2024_napbeliefs7,Opinion/attitude,"Internet-based, Targeted/specific",,caregivers of 1-5-year-olds via Qualtrics panels
-nothel_2023_albs10,"Affective/mental health, Behavioral, Opinion/attitude","Internet-based, Targeted/specific",,dyads tagged as people pending Ben (#3564)
+nothel_2023_albs10,"Affective/mental health, Behavioral, Opinion/attitude","Internet-based, Targeted/specific",,dyads tagged as people (ruled 2026-12-22, #3564)
 okorn_2024_workresume9,"Affective/mental health, Opinion/attitude","Internet-based, Targeted/specific",,"mothers returned to work after childbirth, via social media"
 ornaghi_2026_teacherstress7,"Affective/mental health, Opinion/attitude","Program-based, Workplace",,teachers in an online wellbeing intervention study
 oviedo_2023_panama9,"Affective/mental health, Opinion/attitude","General/non-specific, Internet-based",,social media; residency in Panama matches the study population
@@ -345,7 +345,7 @@ pedley_2019_ipqo12,Opinion/attitude,"Clinical, Internet-based, Targeted/specific
 peel_2021_relsabotage7,"Behavioral, Opinion/attitude, Personality","Educational, General/non-specific, Internet-based",,"sabotage and self-handicapping as Personality, relationship quality and attachment as Opinion"
 pellizzoni_2020_efmath11,Cognitive/educational,"Educational, Targeted/specific",,three groups of one study: refugee/IDP camp children (restricted) and Italian preschoolers
 perezfuentes_2019_creativity10,"Affective/mental health, Personality",Educational,,self-expressive digital creativity read as Behavioral; EI and self-esteem
-pirchio_2018_prejudice7,"Behavioral, Opinion/attitude","Educational, General/non-specific",,mother-child dyads tagged as people pending Ben (#3564)
+pirchio_2018_prejudice7,"Behavioral, Opinion/attitude","Educational, General/non-specific",,mother-child dyads tagged as people (ruled 2026-12-22, #3564)
 pisanti_2016_jobburnout14,"Affective/mental health, Opinion/attitude",Workplace,,"named population, recruitment not described: frame blank (11-18 ruling)"
 prem_2016_thriving7,"Affective/mental health, Opinion/attitude",Targeted/specific,,"knowledge workers via private networks, occupation as restricted frame"
 pretorius_2022_coherence7,Affective/mental health,"General/non-specific, Internet-based, Workplace",,teachers via Facebook groups
@@ -361,7 +361,7 @@ sariraei_2024_burnoutmgr8,"Affective/mental health, Behavioral, Opinion/attitude
 schmalbach_2019_sharedreality18,"Affective/mental health, Opinion/attitude, Personality","Educational, General/non-specific, Internet-based",,"state self-esteem and STADI as Affective; Facebook groups, campus and student boards"
 schneider_2022_genderpaygap8,"Cognitive/educational, Socioeconomic/attainment",Targeted/specific,,"income, education, occupation; reasoning as Cognitive; NEPS subset to employed adults, so Representative dropped; not a status-attainment model"
 schnell_2023_maps7,"Affective/mental health, Opinion/attitude","General/non-specific, Internet-based",,"quota panel, not a probability claim (shek_2023 precedent)"
-schnettler_2024_ftowcdyad6,"Affective/mental health, Opinion/attitude",Targeted/specific,,couple dyads tagged as people pending Ben (#3564)
+schnettler_2024_ftowcdyad6,"Affective/mental health, Opinion/attitude",Targeted/specific,,couple dyads tagged as people (ruled 2026-12-22, #3564)
 scott_2016_actchange8,"Affective/mental health, Behavioral, Physical health/functioning","Clinical, Program-based, Targeted/specific",,change scores tagged by construct; committed action Behavioral (adjudicated)
 selvi_2026_alexithymia9,"Affective/mental health, Behavioral, Personality","Educational, General/non-specific",,"alexithymia as Personality, coping as Behavioral"
 servidio_2021_darktriad7,"Affective/mental health, Behavioral, Personality","General/non-specific, Internet-based",,"problematic smartphone use (ruling), social media hours; online snowball"
@@ -382,7 +382,7 @@ villanueva_2022_secel7,"Affective/mental health, Physical health/functioning","C
 vonpeter_2022_nept11,Opinion/attitude,"Clinical, Program-based",,service users' experiences of treatment; PsychCare evaluation of treatment models
 waddimba_2020_autonomysupp6,Opinion/attitude,Workplace,,primary care physicians; random derivation half
 walker_2023_impostor13,"Affective/mental health, Personality","Educational, General/non-specific",,participant pool and mass email
-wang_2021_attachexplore12,"Affective/mental health, Behavioral, Opinion/attitude",Targeted/specific,,couple dyads tagged as people pending Ben (#3564)
+wang_2021_attachexplore12,"Affective/mental health, Behavioral, Opinion/attitude",Targeted/specific,,couple dyads tagged as people (ruled 2026-12-22, #3564)
 wang_2026_copdadherence9,"Affective/mental health, Behavioral, Cognitive/educational, Opinion/attitude, Socioeconomic/attainment","Clinical, Targeted/specific",,"economic toxicity as Socioeconomic; single 'health beliefs' score, not the HBM constructs, so no framework; high-risk adults referred for diagnosis"
 wang_2026_proactivehl10,"Behavioral, Cognitive/educational, Physical health/functioning",,,"smoking, drinking, diet as Behavioral; self-rated health as Physical; health literacy as Cognitive; recruitment not described"
 williams_2017_hrvrumination6,"Affective/mental health, Physical health/functioning","Educational, General/non-specific",,HRV read as Physical (psychophysiology); research pool and paid recruits
@@ -528,7 +528,7 @@ burro_2021_pldq8,"Personality, Affective/mental health",Educational,,positive li
 wardenaar_2018_dass3,Affective/mental health,Internet-based,,"depression, anxiety and stress Affective; Dutch adults recruited online"
 hopf_2024_contbonds12,"Affective/mental health, Personality","Internet-based, Targeted/specific",,"grief, continuing bonds and posttraumatic growth Affective, attachment style Personality; bereaved adults recruited online"
 kehoe_2021_bilingual12,Cognitive/educational,Targeted/specific,,"phonology, vocabulary and grammar Cognitive; bilingual toddlers"
-schnettler_2024_foodtriad10,"Affective/mental health, Behavioral, Opinion/attitude",Targeted/specific,,"food-related life satisfaction Affective, diet quality Behavioral, perceived support Opinion; family triads tagged as people pending Ben (#3564)"
+schnettler_2024_foodtriad10,"Affective/mental health, Behavioral, Opinion/attitude",Targeted/specific,,"food-related life satisfaction Affective, diet quality Behavioral, perceived support Opinion; family triads tagged as people (ruled 2026-12-22, #3564)"
 gerges_2023_inpatient7,Affective/mental health,Clinical,,"anxiety, depression, social support and spiritual well-being Affective; hospital inpatients"
 fabian_2024_rqlq11,"Physical health/functioning, Affective/mental health",Clinical,,"disease-specific quality of life and pain Physical, depression, anxiety and stress Affective; Raynaud's patients"
 mcmahon_2024_covidanxiety12,Affective/mental health,Internet-based,,psychological distress and COVID-19 anxiety Affective; adolescents
@@ -540,7 +540,7 @@ wang_2025_petinteraction10,"Affective/mental health, Behavioral, Opinion/attitud
 kwon_2022_hrvders10,"Affective/mental health, Behavioral, Physical health/functioning",Educational,,"emotion regulation difficulties Affective, drug use Behavioral, heart rate variability and BMI Physical; university students; groups are men and women"
 munozcentifanti_2021_gazeshift11,"Behavioral, Affective/mental health, Personality","Educational, Targeted/specific",,"reflexive gaze shifts Behavioral, anxiety Affective, callous-unemotional traits Personality; youths in schools for emotional and behavioural difficulties"
 munozcentifanti_2021_emorecog11,"Cognitive/educational, Affective/mental health, Personality","Educational, Targeted/specific",,"emotion recognition Cognitive, anxiety Affective, callous-unemotional traits Personality; youths in schools for emotional and behavioural difficulties"
-schnettler_2025_wtofctriad9,"Affective/mental health, Opinion/attitude",Targeted/specific,,"family life satisfaction Affective, workload, work-to-family conflict and job satisfaction Opinion; family triads tagged as people pending Ben (#3564)"
+schnettler_2025_wtofctriad9,"Affective/mental health, Opinion/attitude",Targeted/specific,,"family life satisfaction Affective, workload, work-to-family conflict and job satisfaction Opinion; family triads tagged as people (ruled 2026-12-22, #3564)"
 lopez_2016_mindfulaffect10,"Affective/mental health, Personality",Representative,,"depressive symptoms, affect and self-compassion Affective, mindfulness Personality; register sample matching the Dutch population in age and gender"
 rocha_2026_lifeskills10,"Affective/mental health, Behavioral, Personality","Educational, General/non-specific",,"self-reported life skills: coping, self-esteem and self-awareness Affective, interpersonal and thinking skills Behavioral, empathy Personality; secondary school students"
 sharma_2025_compfatigue10,Affective/mental health,Workplace,,compassion fatigue domains Affective; hospital nurses
@@ -559,9 +559,9 @@ possidonio_2019_animalimages11,Opinion/attitude,Internet-based,,evaluative ratin
 tillman_2018_moraldiseng10,"Affective/mental health, Opinion/attitude, Personality",Educational,,"state guilt and shame Affective, moral disengagement Opinion, guilt and shame proneness and moral persona Personality; business students"
 cervin_2022_ocdbeliefs10,Affective/mental health,Clinical,,OCD symptom dimensions and obsessive and metacognitive beliefs Affective; youths in a treatment trial
 peixoto_2025_critconsc8,Opinion/attitude,"Educational, Internet-based",,"critical consciousness, social justice attitudes and anti-racism self-efficacy Opinion; psychology and physical education students surveyed online"
-schnettler_2022_wtofemonitor8,"Affective/mental health, Behavioral, Opinion/attitude",Targeted/specific,,"food-related life satisfaction Affective, parental monitoring of food intake Behavioral, work-to-family enrichment Opinion; family triads tagged as people pending Ben (#3564)"
-schnettler_2021_wtofcmeals8,"Affective/mental health, Opinion/attitude",Targeted/specific,,"food-related life satisfaction Affective, work-to-family conflict and atmosphere of family meals Opinion; family triads tagged as people pending Ben (#3564)"
-schnettler_2022_modelingdiet8,"Affective/mental health, Behavioral",Targeted/specific,,"food-related life satisfaction Affective, parental modeling and diet quality Behavioral; family triads tagged as people pending Ben (#3564)"
+schnettler_2022_wtofemonitor8,"Affective/mental health, Behavioral, Opinion/attitude",Targeted/specific,,"food-related life satisfaction Affective, parental monitoring of food intake Behavioral, work-to-family enrichment Opinion; family triads tagged as people (ruled 2026-12-22, #3564)"
+schnettler_2021_wtofcmeals8,"Affective/mental health, Opinion/attitude",Targeted/specific,,"food-related life satisfaction Affective, work-to-family conflict and atmosphere of family meals Opinion; family triads tagged as people (ruled 2026-12-22, #3564)"
+schnettler_2022_modelingdiet8,"Affective/mental health, Behavioral",Targeted/specific,,"food-related life satisfaction Affective, parental modeling and diet quality Behavioral; family triads tagged as people (ruled 2026-12-22, #3564)"
 schmalbach_2026_parentingsdq9,"Affective/mental health, Behavioral",Representative,,"child emotional symptoms Affective, parenting behaviour and child conduct, hyperactivity, peer and prosocial behaviour Behavioral; parents in a survey described as representative of fourth graders in Lower Saxony"
 hofmann_2026_stresstraining9,Affective/mental health,"Program-based, Workplace",,"stress reactivity, anxiety and depressive symptoms Affective; managers enrolled in a stress management trial"
 chen_2026_identityexplor9,"Affective/mental health, Personality",Educational,,"college adaptation Affective, identity exploration and resilience Personality; first-year students of one university"
@@ -586,7 +586,7 @@ cioffi_2025_dmcworkers6,Opinion/attitude,Workplace,,ratings of the manager's com
 cioffi_2025_dmcteams8,Opinion/attitude,Workplace,,"ratings of the manager's competencies and of psychosocial work factors Opinion; unit is a manager-team dyad, tagged as people like the dyad tables (#3564)"
 hideg_2024_parentalleave8,Socioeconomic/attainment,Targeted/specific,,"income, work hours, leave length and occupation type Socioeconomic; women who took parental leave, drawn from a national household panel"
 hideg_2024_leaveagency5,Opinion/attitude,Internet-based,,ratings of a job applicant Opinion; Prolific participants
-schnettler_2025_ppswlbtriad7,"Affective/mental health, Opinion/attitude",Targeted/specific,,"food-related life satisfaction Affective, perceived partner support and work-life balance Opinion; family triads tagged as people pending Ben (#3564)"
+schnettler_2025_ppswlbtriad7,"Affective/mental health, Opinion/attitude",Targeted/specific,,"food-related life satisfaction Affective, perceived partner support and work-life balance Opinion; family triads tagged as people (ruled 2026-12-22, #3564)"
 xu_2026_edtindex6,Behavioral,Non-person unit,,"text-based scores of what firms report doing (digital transformation), as the aggregate tables; the unit is a firm-year"
 manzar_2018_sdskhat5,"Affective/mental health, Behavioral",Targeted/specific,,"severity of dependence on khat Behavioral and Affective, as the addiction tables; community-dwelling khat chewers selected from sampled houses"
 coogan_2020_lightpollution5,Opinion/attitude,"General/non-specific, Internet-based",,perceptions of light pollution and its impacts Opinion; self-selected readers of a national newspaper answering an online survey
@@ -649,3 +649,10 @@ zhang_2026_needsatisfaction8,"Affective/mental health, Opinion/attitude",Workpla
 macgregor_2020_injurycovariates7,Physical health/functioning,"Clinical, Targeted/specific",,injury and service characteristics from clinical records Physical; injured military personnel
 zhang_2026_shortvideo5,"Affective/mental health, Behavioral","Educational, Internet-based",,"problematic short-video use, bedtime procrastination, self-control, executive function and emotional distress Behavioral and Affective; university students answering an online questionnaire"
 bok_2026_rescuefantasy8,"Affective/mental health, Behavioral, Opinion/attitude","Internet-based, General/non-specific",,"beliefs that a relationship will rescue one from life's difficulties, relational expectations and compulsive buying Opinion and Behavioral; CloudResearch panel"
+chen_2026_hivstigma24,"Affective/mental health, Opinion/attitude","Clinical, Targeted/specific",,"perceived HIV stigma (personalized stigma, disclosure concerns, negative self-image, public attitudes) Opinion and Affective; pregnant women with HIV recruited at an antenatal clinic"
+benichel_2023_qodd18,"Opinion/attitude, Physical health/functioning","Clinical, Targeted/specific",,family members' ratings of the quality of a relative's dying and death in intensive care Opinion and Physical; relatives of patients who died in three ICUs
+mazya_2023_tfi15,"Affective/mental health, Physical health/functioning","Clinical, Targeted/specific",,"frailty (physical, psychological and social components) Physical and Affective; older people with multimorbidity followed in a geriatric care trial"
+foster_2019_ncq16,Opinion/attitude,"Clinical, Targeted/specific",,"importance children give to their needs in hospital (activities, information, relationships, caring) Opinion; hospitalised school-aged children"
+pivetti_2022_ontoroma6,Opinion/attitude,General/non-specific,,"human, animal and automata attributes ascribed to the Roma target (ontologization) Opinion; convenience sample recruited through the researchers' contacts, half students (online is the mode, not the channel); same people as the other two pivetti_2022 tables"
+pivetti_2022_ontochinese6,Opinion/attitude,General/non-specific,,"human, animal and automata attributes ascribed to the Chinese target (ontologization) Opinion; convenience sample recruited through the researchers' contacts, half students (online is the mode, not the channel); same people as the other two pivetti_2022 tables"
+pivetti_2022_ontoitalians6,Opinion/attitude,General/non-specific,,"human, animal and automata attributes ascribed to the Italian target (ontologization) Opinion; convenience sample recruited through the researchers' contacts, half students (online is the mode, not the channel); same people as the other two pivetti_2022 tables"
