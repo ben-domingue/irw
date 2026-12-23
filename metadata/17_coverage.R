@@ -65,8 +65,13 @@
 #                    value labels count as documentation (Ben, 2026-11-20).
 #   data_note        in data_notes.csv -- INFO ONLY, never a gap: most tables
 #                    legitimately carry no caveat.
-#   itemtext_shipped in itemtext_metadata.csv and not withdrawn from irw_text*
+#   itemtext_shipped in itemtext_metadata.csv and not withdrawn from irw_text*.
+#                    Core only; blank (n/a) for the other families.
 #   itemtext_status  one string, first match wins:
+#                      not_applicable -- not a core table. Item text is a core
+#                                     product, so the denominator is core
+#                                     tables only (ruled 2026-12-22, #3564);
+#                                     before that these counted as unassessed.
 #                      withdrawn   -- an irw_text* withdrawal (kind=whole)
 #                      shipped     -- itemtext_shipped
 #                      blocked     -- in itemtext/blocked_wording_tables.csv
@@ -286,6 +291,10 @@ build <- function(src) {
                        ifelse(in_file(k, bw) %in% TRUE, "blocked",
                        ifelse(qs %in% "done", "done_not_shipped",
                        ifelse(qs %in% c("blocked", "excluded", "failed"), qs, "unassessed")))))
+  if (src != "core") {
+    m$itemtext_shipped <- NA
+    m$itemtext_status <- "not_applicable"
+  }
 
   ## source-level n/a: an input with no row for any of this source's tables
   ## is a catalogue that does not cover the source, not a source missing it all
@@ -348,7 +357,7 @@ by_shard <- active %>% filter(source == "core") %>%
   mutate(dataset = ifelse(is.na(dataset) | dataset == "", "(no metadata row)", dataset)) %>%
   group_by(dataset) %>%
   summarise(live = n(), no_page = sum(page %in% FALSE), untagged = sum(tag_row %in% FALSE),
-            text_shipped = sum(itemtext_shipped), .groups = "drop")
+            text_shipped = sum(itemtext_shipped %in% TRUE), .groups = "drop")
 ## Tables with no metadata row are last week's arrivals waiting for stage 01's
 ## throttle (and stage 12's business once they persist). They would otherwise
 ## head this list every run with 13 gaps each and bury everything else.
@@ -361,6 +370,17 @@ missing_of <- function(i) {
     v <- r[[cn]]; if (cn == "column_docs") !is.na(v) && v < 1 else isTRUE(v == FALSE) }, logical(1))]
   paste(miss, collapse = " ")
 }
+
+## One line for the top of the pipeline PR body (#3564). The workflow lifts the
+## stdout line that starts "Coverage headline: ".
+n_3gaps <- sum(active$n_gaps >= 3 & !(active$metadata_row %in% FALSE))
+pct_of <- function(cn) {
+  p <- dims$pct[dims$dimension == cn]
+  if (length(p) && !is.na(p)) paste0(p, "%") else "n/a"
+}
+headline <- sprintf(
+  "script %s, column docs %s, codebook link %s, item text %s of core tables, %d tables with >= 3 gaps",
+  pct_of("script"), pct_of("column_docs"), pct_of("codebook_link"), pct_of("itemtext_shipped"), n_3gaps)
 
 fmt_tbl <- function(df) {
   df[] <- lapply(df, function(x) ifelse(is.na(x), "", as.character(x)))
@@ -375,11 +395,14 @@ md_out <- c(
          sum(mat$withdrawn), " withdrawn). Definitions in the header of `metadata/17_coverage.R`;",
          " per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically."),
   "",
+  paste0("**Headline:** ", headline, "."),
+  "",
   "## Per dimension (active tables)", "", fmt_tbl(dims), "",
   "## Item-text status", "",
   "Issues against the public item-text page are the daily `itemtext-issues.yml` check, not this report.",
   "", paste0("column_docs is all-or-nothing per table; the mean share of a table's columns documented is ",
              cd_mean, "%."),
+  "", "Item text is counted over core tables only; the other families are `not_applicable`.",
   "", fmt_tbl(status_counts), "",
   "## Per source", "", fmt_tbl(by_source), "",
   "## Core, per shard", "", fmt_tbl(by_shard), "",
@@ -396,6 +419,7 @@ writeLines(md_out, file.path(dir_path, "coverage_report.md"))
 ## ---- 6. stdout (bracketed into the PR body by run_pipeline.sh) ----------
 cat(sprintf("Coverage audit: %d live tables, %d active (%d withdrawn)\n",
             nrow(mat), nrow(active), sum(mat$withdrawn)))
+cat("Coverage headline: ", headline, "\n", sep = "")
 cat(sprintf("  %-20s %6s %8s %8s %6s\n", "dimension", "applic", "covered", "missing", "pct"))
 for (i in seq_len(nrow(dims))) cat(sprintf("  %-20s %6d %8d %8d %6s\n", dims$dimension[i],
     dims$applicable[i], dims$covered[i], dims$missing[i], ifelse(is.na(dims$pct[i]), "", dims$pct[i])))
@@ -403,6 +427,6 @@ cat(sprintf("  column_docs: mean share of a table's columns documented %s%%\n", 
 cat("  item text:", paste(sprintf("%s=%d", status_counts$itemtext_status, status_counts$n), collapse = ", "), "\n")
 cat(sprintf("  no metadata row yet (arrivals, see stage 12): %d\n", nrow(arrivals)))
 cat(sprintf("  tables with >= 3 gaps: %d; worst %d (arrivals excluded) in coverage_report.md\n",
-            sum(active$n_gaps >= 3 & !(active$metadata_row %in% FALSE)), nrow(worst)))
+            n_3gaps, nrow(worst)))
 for (i in seq_len(min(nrow(worst), 10))) cat(sprintf("    %-50s %d  %s\n", worst$table[i], worst$n_gaps[i], missing_of(i)))
 quit(save = "no", status = 0)

@@ -199,6 +199,11 @@ jobs:
                   -e 'install.packages(pkgs)' \
                   -e 'invisible(lapply(pkgs, library, character.only = TRUE))'
 
+      # The item-text gate's documented-gap exit (#3564). Here, not in the
+      # itemtext step above, because it runs the two R gate scripts.
+      - name: itemtext gate, documented-gap exit
+        run: python -m unittest itemtext.tests.rtest_documented_gap -v
+
       - name: validate_irw.R still parses
         run: Rscript misc/tests/smoke_validate_irw.R
 
@@ -226,6 +231,13 @@ jobs:
       - name: itemtext_metadata prune guard
         working-directory: metadata
         run: Rscript tests/test_itemtext_prune.R
+
+      # Stage 17 on a synthetic corpus (--live-from, no Redivis): item text is
+      # counted over core tables only, and the headline line the pipeline PR
+      # body lifts is there (#3564).
+      - name: coverage audit (stage 17)
+        working-directory: metadata
+        run: Rscript tests/test_coverage.R
 
       # The dictionary union (#1732). Runs offline -- dict_union.R touches no
       # network -- so the merge rule is checked on every PR rather than only

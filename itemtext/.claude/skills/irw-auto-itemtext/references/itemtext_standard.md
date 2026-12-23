@@ -168,6 +168,9 @@ approximately:
 - `unique(items_csv$item)` == `unique(irw::irw_fetch(table)$item)`
 - `unique(items_csv$resp)` == `unique(irw::irw_fetch(table)$resp)` (only when a real
   `resp` column, not `raw_resp`, is populated — see `validate_items.R`)
+- Option rows with `option_text` but no `resp` and no `raw_resp` fail the gate, unless the
+  table's `public_note` says so, in which case they are a WARN (the documented-gap exit,
+  ruled 2026-12-22, irw#3564). Filler score rows are never the fix.
 
 `item` must always be drawn from the existing response data's item values — never
 invented. Same for `resp`. If the source paper discloses a different item count than the

@@ -1,4 +1,9 @@
 # Usage: Rscript audit_batch.R <batch_dir> [output_csv] [--resp-dir <dir>]
+#            [--provenance <csv>]
+#
+# --provenance names the CSV holding each table's `public_note` (default:
+# <batch_dir>/provenance.csv, when there is one). Read only for the
+# documented-gap exit (documented_gap.R).
 #
 # --resp-dir audits against local IRW response CSVs (<dir>/<table>.csv)
 # instead of live Redivis data, for tables that are not published yet -- the
@@ -51,8 +56,16 @@ if (!is.na(i)) {
     if (!dir.exists(resp_dir)) stop("--resp-dir not a directory: ", resp_dir)
 }
 
+provenance_csv <- NA_character_
+i <- match("--provenance", args)
+if (!is.na(i)) {
+    if (length(args) < i + 1) stop("--provenance needs a path")
+    provenance_csv <- args[i + 1]
+    args <- args[-c(i, i + 1)]
+}
+
 if (length(args) < 1) {
-    stop("Usage: Rscript audit_batch.R <batch_dir> [output_csv] [--resp-dir <dir>]")
+    stop("Usage: Rscript audit_batch.R <batch_dir> [output_csv] [--resp-dir <dir>] [--provenance <csv>]")
 }
 batch_dir <- sub("/$", "", args[1])
 out_path <- if (length(args) >= 2) args[2] else file.path(batch_dir, "audit_report.csv")
@@ -64,6 +77,7 @@ script_dir <- {
     if (length(f)) dirname(normalizePath(f[1])) else "."
 }
 source(file.path(script_dir, "fetch_resp.R"))
+source(file.path(script_dir, "documented_gap.R"))
 
 files <- list.files(batch_dir, pattern = "__items\\.csv$", full.names = TRUE)
 if (length(files) == 0) stop("No *__items.csv files found in ", batch_dir)
@@ -223,8 +237,15 @@ audit_one <- function(path) {
                 " extra=", paste(utils::head(extra_resp, 10), collapse = ";")))
         }
     } else if (is.na(raw_resp_col)) {
-        status <- "FAIL"
-        notes <- c(notes, "no resp or raw_resp/resp_raw column with any values")
+        # Documented-gap exit (irw#3564): see documented_gap.R.
+        prov <- if (is.na(provenance_csv)) default_provenance(path) else provenance_csv
+        if (has_unscored_options(items) && !is.na(gap_public_note(table, prov))) {
+            status <- if (status == "PASS") "WARN" else status
+            notes <- c(notes, "option_text with no resp or raw_resp -- documented gap (public_note)")
+        } else {
+            status <- "FAIL"
+            notes <- c(notes, "no resp or raw_resp/resp_raw column with any values")
+        }
     } else {
         notes <- c(notes, paste0("using ", raw_resp_col, " (no scoring key recoverable) -- resp-set check skipped by design"))
     }

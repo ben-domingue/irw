@@ -7,6 +7,61 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-22c — stale `no_usable_file` reset (#3564): tool added, no keys dropped
+
+The 2026-12-22 ruling on #3564 was to reset only the `no_usable_file` keys in the not-yet-re-mined pools (zenodo 511,
+mendeley 179, figshare 117, dryad 86, osf 21), not all 2,639 dated before 2026-10-18. Checked against the ledger and the
+`leads/repos_ledger_remine_2026-10-18_*` files, that set is empty, so **nothing was dropped**.
+
+- The pool figures are `human_assistance` keys, not `no_usable_file` keys. They come from #3076 and #3083, written
+  before the re-mine: the ledger today holds exactly zenodo 632 (511 + the 121 sampled), mendeley 179, figshare 117,
+  dryad 86, osf 21 `human_assistance` keys dated before 2026-10-18.
+- The `no_usable_file` keys dated before 2026-10-18 are zenodo 836, figshare 142, dryad 85, mendeley 73, osf 58, dataverse
+  301, article DOIs 441, other portals 703 (2,639). Every zenodo, figshare, dryad, mendeley and osf key among them has a
+  row in a `nuf_*` re-mine file (2026-10-18g: 2,311 keys, 10 leads, "do not reopen").
+- The `human_assistance` pools were re-mined the same day. The keys with no row in a re-mine file are zenodo 111 (the
+  number `shipcheck` removed as already answered), mendeley 90, figshare 54, osf 0, and dryad 86.
+- Outside the five named sources, 344 `no_usable_file` keys dated before 2026-10-18 have no row in any re-mine file:
+  DataverseNL (10.34894) 232 and Borealis (10.5683) 112. Not in the ruling's scope, so left alone; whether the re-mine
+  covered them under another file is not established.
+- Dryad is the one pool the 10-18 re-mine could not reach (171 keys, both flags; the 85 `nuf_dryad` rows read "licence
+  unknown", the defect fixed on 12-22). The 12-16 check re-ran 16 of them with the token, 15 came back the same, and the
+  call then was no reset.
+
+**Code.** `seen_ledger.py drop` takes `--key-contains TEXT` (repeatable) and `--keys-file PATH`, so a drop can be scoped
+to a source or to a list of keys. Tests in `tests/test_seen_ledger.py`. If the Dryad keys are to be re-triaged with the
+paced, authenticated resolver: `python seen_ledger.py drop repo_triage_seen_keys.csv --flag no_usable_file --before
+2026-10-18 --key-contains dryad` (85 keys; `--flag human_assistance` for the other 86). Not run.
+
+## 2026-12-22b — Dryad-only pass with the API key, paced (#3888)
+
+Handoff queue item ("Dryad search from this machine"; the scheduled sweep stays anonymous and fails most Dryad terms).
+Worktree `~/irw-wt/dryad-pass`, branch `ben-domingue/dryad-pass-2026-12-22`.
+
+**Code.** `irw_batch_updated.py`: a per-domain delay for datadryad.org (`DOMAIN_DELAY`, 12 s, `IRW_DRYAD_DELAY` to
+change), a wait-and-retry on 429 for Dryad API calls and downloads (honours `Retry-After`, up to 20 minutes), the Dryad
+licence read from the dataset record when the version has none, and SPDX licence URLs normalised (Dryad rows now read
+`cc0`, not `unknown`). Tests in `tests/test_dryad_pacing.py`.
+
+**Search.** `irw_discover_updated.py --sources dryad`, the 125 `TERM_LIST` terms: all 125 completed, no 403, 1,015
+candidates, 639 new to the ledger (the 68 pilot rows that had failed on 429 among them).
+
+**Triage.** `--retriage --resume`, about nine hours at the paced rate, no 429 at all. 639 rows: 317 human_assistance, 144
+no_usable_file, 76 not_item_response, 66 below_min_n, 13 download_failed (unreadable formats and two server timeouts, none
+rate-limited), 9 pii_suspected, 8 good, 5 error, 1 file_too_large. Step 2b on the 317: 121 recoverable_format, 69
+worth_retrying, 62 human_review (archived to `human_review/human_review_dryad_2026-12-22.csv`), 54 aggregate_continuous,
+11 not_item_response. Licence: 637 cc0, 2 blank. Of the pilot's 68 retried rows: 49 human_assistance, 10
+not_item_response, 3 below_min_n, 3 pii_suspected, 3 download_failed.
+
+**Read.** Dryad is mostly ecology and evolution, and terms such as resilience, personality, depression (inbreeding) and
+coping pull in non-human deposits. A title keyword screen (in the leads file's `note`, a sorting aid only, it misfires
+both ways) marks 49 of the 217 lead rows as likely human-subject, 33 unclear, 135 likely non-human. Of the 8 good rows,
+one is plainly a questionnaire (dryad.0rxwdbs1b, white coat and the doctor-patient relationship, 286 x 30); the others
+are ecological counts or 4-5 column files and need a look before any build.
+
+**Leads:** `leads/dryad_leads_2026-12-22.csv`, 217 rows unworked (8 good, 190 Step-2b leads, 13 download failures, 5
+errors, 1 oversized), likely-human rows first. Nothing built in this run.
+
 ## 2026-12-16h — the repos monthly's two good rows built: 5 tables, 3 with item text
 
 Ben, in-session: "sure" (merge #3934 and build the two good rows of `leads/repos_leads_2026-12-16_monthly.csv`).
@@ -29839,3 +29894,184 @@ items. Register row CAFQA-OWN (ship), NC licence row in `itemtext/itemtext_licen
 **Uploaded 2026-12-21 by Claude (Ben: "yes merge and upload"):** the table to the item_response_warehouse_13
 draft (198 -> 199) and its item text to the irw_text_4 draft (430 -> 431), both row-count verified by `red_up`;
 the CC BY-NC 4.0 notice is on the item text table (`set_licence_notices.py --apply`). Ben publishes.
+
+## 2026-12-21 — E-LSRP Brazil (OSF rfyqs) built on the depositor's permission: 1 table, 52,092 responses; no item text
+
+Not a pipeline lead: an unanswered 2024 licence ask that Ben re-sent on 2026-12-17. The depositor and first author
+replied on 2026-12-21 that the dataset may go into IRW on the same terms as her 2024 grant (`idas_machado2024`),
+leaving out the clinical history questions. The OSF project still has no licence, so the table is recorded as
+Permission via Email, derived CC BY 4.0.
+
+**Built:** `machado_2024_elsrp` (`data/machado_2024_elsrp.py`): the 36 E-LSRP items, 1,447 respondents, 52,092
+responses, resp 1-4 as deposited (not reverse scored), `cov_age` and `cov_sample`. Passes `run_qc` and
+`irw-validate`; the one warning (three items with over 60% of answers at 1) is the expected floor on psychopathy
+items.
+
+**Not built, and why.** The .sav has no variable or value labels and the deposit has no codebook; its only
+documentation is the E-LSRP item sheet and an analysis script. The paper (Deviant Behavior, 10.1080/01639625.2024.2371584)
+is not open access and was not read.
+- Jeitinho1-19 (0-10; samples 2 and 3, 466 people), ACME01-36 (1-5; samples 1 and 5, 802), CAB01-16 (0/1; samples 1
+  and 4, 807), QT01-09 (1/2; sample 1, 628; instrument not identified): no wording or response labels in the deposit.
+- TriPM: `Tripm*` (39 items, 0-3; samples 2 and 3) and `TRIPM*` (19 boldness items; coded 1-4 in sample 1 and 0-3
+  in sample 4, which the script's recodes do not reconcile).
+- ELSRP10o, 12o, 13o, 19o, 22o, 24o, 25o: seven undocumented extra columns.
+- Sexo, Escolaridade, EstadoCivil, Etnia, regiao: unlabelled codes, not shipped as covariates.
+- Clinical history columns: left out by agreement, in no form.
+
+**Item text:** not shipped. The Brazilian wording is in the deposit ("E-LSRP - Brazilian Portuguese.docx"), but the
+E-LSRP is a named instrument with no located grant; register row ELSRP-BR (hold).
+
+**Uploaded 2026-12-21 by Claude (Ben: "yes"):** to the item_response_warehouse_13 draft (199 -> 200), row-count
+verified by `red_up`. Ben publishes.
+
+## 2026-12-22 — repos sweep (mode 3): 15 new topics x 9 languages, 36 tables, 1,150,096 responses from 10 deposits; no item text
+
+Ben, in-session: "run a complete search (find, process, prepare all related materials, upload, merge)".
+Reserved-source guard: `selftest` ok, all 383 triaged URLs/DOIs `check-stdin` clear, `check-diff` clear. Worktree
+`~/irw-wt/sweep-1222`, branch `ben-domingue/repos-sweep-2026-12-22`; `--backlog` not passed (the backlog belongs to the
+scheduled run).
+
+**Terms** (134; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously logged;
+the Dutch "hiv-stigma" equals the German term and was dropped): mobile payment adoption, sleep hygiene, breastfeeding
+self-efficacy, critical thinking disposition, hypertension knowledge, HIV stigma, hotel service quality, pesticide
+knowledge, flood risk perception, public transport satisfaction, ageism, interprofessional collaboration, statistics
+anxiety, whistleblowing intention, employee green behavior.
+
+**Harvard Dataverse was not searched.** Every one of the 134 Dataverse queries failed: the API redirected to
+`support.dataverse.harvard.edu/status`, which answered 403, for the whole session (rechecked four times over about
+five hours). The other seven sources ran; DataCite timed out on 6 queries, Zenodo on 5, the Mendeley lookup on 6.
+The terms are logged with that note and the Dataverse leg is owed (TODO).
+
+**484 candidates; 205 triaged** with `--retriage` (the rest already in the seen ledger): 114 no_usable_file, 44
+human_assistance, 28 download_failed, 6 below_min_n, 5 not_item_response, 4 license_restricted (all CC BY-NC-ND), 2
+good, 1 error, 1 pii_suspected. Step 2b: 24 recoverable_format, 6 human_review (archived to
+`human_review/human_review_zenodo_2026-12-22.csv`), 5 not_item_response, 5 worth_retrying, 4 aggregate_continuous; 44
+refined flags written to the seen ledger. No conjoint routed.
+
+**Mendeley still blocked:** 15 Mendeley files 403 behind the Cloudflare challenge. The figshare API returned an empty
+licence object for every figshare.com deposit this session (including one shipped on 2026-12-14 as CC BY); licences
+for those were read from the DOI's DataCite record instead and the script headers say so.
+
+**Leads:** `leads/repos_leads_2026-12-22.csv`, 68 rows: 13 shipped (10 deposits; three rows are second versions or
+URLs of a shipped deposit, one was already in IRW), 10 rejected_content, 1 skipped_pii, 4 blocked_licence, 15
+blocked_access, 25 unworked (6 recoverable_format, 3 worth_retrying, 4 aggregate_continuous, 12 non-Mendeley download
+failures).
+
+**Both good rows were rejected** (Zenodo 21648886: 180 AI-generated images coded by the authors; Zenodo 25144257: a
+pre/post study whose data file holds one unmarked administration). The tables come from the Step 2b leads, each
+opened, profiled and screened (repeated and near-repeated answer rows, straightliners, within- and between-block
+correlations, item means, timestamps where present).
+
+Shipped (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors / 0 warnings;
+repeated-row and straightliner counts pinned in every script; columns balanced):
+- bratt_2026_discrimination_experiences (Zenodo 17659645, CC BY; UK Beyond Us and Them panel, 14,590 respondents with
+  an answer, panel waves 1-4 and 7 in `wave`). 11 grounds of experienced discrimination on 0-4. The deposit stores
+  expdiscr9-11 on 1-5; they ship minus 1, as its Quarto file does for the other eight. Items carry the
+  questionnaire's names expdiscr1-11, because the deposit's renamed columns (`age`, `sex`, `race`) tripped the
+  covariate lint.
+- yglesias_2026_* x3 (figshare 32670012, CC BY; 1,195 students in Trujillo, Peru): metacognition 12, critical thinking
+  disposition 11, academic engagement 17 (stored 1-7).
+- fanetya_2025_pt_app_* x8 (Zenodo 15490553, CC BY; 378 JakLingko app users in Greater Jakarta; UTAUT2 blocks of five
+  on 1-6). Read from the raw CSV; 20 respondents routed past the items are dropped.
+- iskandar_2026_* x3 (figshare 33136064, CC BY; 3,630 university students in 24 countries). Palmore FAQ statements
+  shipped as answered (1 = True), not scored; 28 attitude statements; 17 ageist behaviours. 12 submissions that repeat
+  an earlier one in every answer including demographics are dropped. 239 respondents give one answer to all 28
+  attitude statements; left in.
+- casas_2026_math_anxiety, casas_2026_math_self_efficacy (Zenodo 24653444 v2, CC BY; 484 pre-university students).
+- ogunfowokan_2023_wb_stu_* x3 and _wb_staff_* x3 (Zenodo 10019951, CC BY; 21,567 students and 3,094 staff in 18
+  Nigerian institutions; attitude, subjective norm, expected consequences, three categories each). 370 student and
+  14 staff records that equal an earlier record in every column except the id are dropped as double entry. The clerk
+  initials column (`Dataclerk` / `NAME`) is dropped. The nine vignette ratings have no value labels and are not built.
+- khan_2022_* x3 (Frontiers Data Sheet 1, figshare 20186360, CC BY; 224 hotel employees).
+- caruso_2026_aitcs_* x3 (figshare 33106577, CC BY; 445 faculty in Italy and Albania; AITCS-II by subscale).
+- hollis_2021_* x4 (UCL 10.5522/04/14743347, CC BY-NC 4.0; 335 adults): Author Recognition Test (200 names), IRI
+  fantasy items, CTDS, epistemological orientation. NC propagates to `Derived License`.
+- khan_2025_flood_* x3 (figshare 28545959, CC BY; 780 US adults on Prolific; severity, self-efficacy, response
+  efficacy on 1-10). The Prolific id is replaced by the row index.
+
+Rejected (observations only):
+- Zenodo 15948622 (older adults, perceived ageism, 484 x 8): mean inter-item r .13 among the five negative items and
+  .16 among the three positive; 454 of 484 rows are within 2 answers of another row.
+- T&F figshare 33854306 ("Curse of 35", 610 x 54): every item mean within 4.27-4.52 (one block 3.5-3.65), every
+  within-block inter-item r within .59-.66; the file has a column named `Random`.
+- figshare 31036990 (green HPWS, 257 x 32): every item mean within 2.89-3.02, within-block r .58-.68, no
+  straightliners, no repeated rows.
+- Zenodo 20173736 (BAI, 224 cancer patients): 17 irregular 21-answer strings with totals 6-25 are each shared by two or
+  three patients of different age, sex and diagnosis, all in rows 121-217.
+- Zenodo 23795980 (allied health interns, 300 x 33): 32 rows repeat another exactly, 46 within 2 answers; the sheet
+  opens with consecutive identical records.
+- figshare 20198669 (153 students): blocks of three items and single ratings.
+- figshare 29573621: an NHANES analysis extract. Zenodo 11078032: totals only.
+- Zenodo 18038479 (Doz & Stemberger, statistics anxiety): the same 194-respondent survey is already in IRW from the
+  authors' other deposit (Zenodo 15692867, `doz_2025_*`). Caught only when the new script's name collided with the
+  existing `data/doz_2025_statistics_research.py`; the DOI grep cannot catch a second deposit of one study.
+- Zenodo 20685262: `Email Address` column, whole-candidate PII skip.
+
+**Item text:** none shipped. Not shipped, and where the text is: bratt (manuscript supplement; three labels in the
+.sav), yglesias (Supplementary_Material_S1.docx, Spanish, adapted third-party scales), fanetya (headers are the
+Indonesian stems, UTAUT2 domain swap, held by precedent), iskandar (headers are the stems; Palmore FAQ1, ROPE and
+Fraboni items, register row ISKANDAR-2026-AGEISM, hold), casas (codes only), ogunfowokan (the deposit's instruments
+PDF; cheap later), khan_2022 (article), caruso (AITCS-II, third party), hollis (four named third-party instruments),
+khan_2025 (field list paraphrases the stems).
+**Covariate labels:** harvest run for the three scripts that read .sav and ship coded covariates (bratt_2026,
+ogunfowokan students and staff); `pending.csv` / `pending_coverage.csv` committed.
+
+Staged: 36 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows, 1 register
+row. `stage_dict_row.py` re-sorted `script_at_ingest.csv` (0 rows lost, 36 added, checked as a multiset). Tables in
+the worktree's `irw_output/` (36).
+
+**Uploaded 2026-12-22** by Claude (Ben: "run a complete search (find, process, prepare all related materials, upload,
+merge)"): 36 response tables to the item_response_warehouse_13 draft (200 -> 236), 36/36 row-count verified by `red_up`
+(`--jobs 1`, from a frozen copy in `~/irw-wt/upload-1222`). No item text to upload. Ben publishes the draft.
+
+## 2026-12-22d — Keller & Vosshall 2016 odour ratings built (#3564 ruling, #3686): 1 table, 1,045,936 rows; no item text
+
+Not a pipeline lead: a psychophysics-wing source (#3686) held on #3564 since 2026-11-25. Ruled in scope on 2026-12-22
+under the stimulus-norming rule (molecule = `id`, participant = `rater`), subject to a licence check at build time.
+
+**Licence check: passes.** The article (BMC Neuroscience 17:55, 10.1186/s12868-016-0287-2) is "distributed under the
+terms of the Creative Commons Attribution 4.0 International License" and adds "The Creative Commons Public Domain
+Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this
+article, unless otherwise stated" (licence statement read from the PMC full text, PMC4977894; the publisher page blocks
+scripted reading). Its data statement: "All data supporting the results of this article are included within the
+article and in Additional file 1." Nothing states otherwise. The Pyrfume archive (github.com/pyrfume/pyrfume-data,
+MIT for the repository) carries the same file byte for byte under `keller_2016/`; its manifest names no licence of its
+own for this dataset. Recorded as CC BY 4.0, the stricter of the article's two statements.
+
+**Built:** `keller_2016_odor_ratings` (`data/keller_2016_odor_ratings.py`) from Additional file 1 as published.
+960 stimuli (480 molecules x 2 dilutions) as `id`, 25 judgements as `item`, 55 raters, 1,045,936 rows.
+- `id` = `cid<PubChem CID>_1e-<k>`. Dilution is part of the stimulus: it is a physical parameter of what was smelled,
+  and which two of the four dilutions a molecule got varies by molecule.
+- `item`: `detected` (0/1, every trial: 55,000 rows), `known` (0/1), `intensity`, `pleasantness`, `familiarity` and 20
+  descriptors (0-100), the last 24 only on the 41,289 trials where something was smelled, since nothing else was asked
+  otherwise. The paper's stimulus means count an undetected trial as intensity 0; the table does not, and `detected`
+  lets a user do so.
+- A descriptor left blank on a smelled trial is `resp` 0. The descriptor sliders started at 0 and need not be moved,
+  and the file has no 0 in those columns, only blanks.
+- Repeats: 20 molecules were presented in a second vial at both dilutions. Both vials share the `id`;
+  `trial_replicate` (1, 2) and `trial_vial` (1-1000) tell the rows apart. The file has no presentation order.
+- `cov_age`, `cov_gender` for the rater (as in the word-norm tables); `cov_stim_cid`, `cov_stim_name`,
+  `cov_stim_log10_dilution` for the stimulus. Race and ethnicity are in the file and were left out (55 people at one
+  clinic); so were the free-text smell descriptions and the DREAM-challenge subject numbers.
+- Two molecules carry their C.A.S. number in the CID column; CIDs filled from PubChem (isobutyl acetate 8038,
+  geranylacetone 1549778), as Pyrfume does. The file's C.A.S. for isobutyl acetate, 109-19-0, is not a valid number
+  (110-19-0 is).
+
+**Floor.** The standard sets no rater floor for stimulus-norming tables; the 100 floor counts `id`, here 960 stimuli.
+55 raters would also clear the 50-person psychophysics floor if it were applied to people.
+
+**Checked against the paper** (asserted in the script): 55 people, 33 women, median age 35; 41,289 smelled trials
+(the N of Figs 2 and 7), 70% of them "don't know"; 437 vials at 1/1,000; water intensity 14.45 (paper: 14.44) and 778
+stimuli above it; the five most intense 1/1,000 stimuli in the paper's order; "fish" never used by 3 people and used
+505 times by one; "chemical" used 80 to 798 times. Not reproduced: descriptors applied per person (file: 555 to
+10,181, median 2,245; paper: 508 to 9,678, median 1,900), which the paper does not define closely enough to match.
+
+**Validator:** `irw-validate` passes (standard and upload gate). Three warnings, all expected: 101 distinct `resp`
+values (sliders); one value over 60% of responses in 22 items (descriptor 0s; `fish` is 0 on 94% of smelled trials);
+nested ranges 0-1 / 0-99 / 0-100 (two yes/no items beside sliders; no descriptor reached 100).
+
+**Item text:** none shipped. The descriptors are single plain words from the paper and the prompts are the file's
+own column headers ("HOW STRONG IS THE SMELL?"); nothing is a named instrument.
+
+**Not uploaded.** Built CSV: `~/Dropbox/projects/irw/worktrees/keller-odour-scratch/out/`. Collection membership
+(`stimulus_norms`, and `psychophysics` if Ben wants it there) is owed after release.

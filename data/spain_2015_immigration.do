@@ -445,6 +445,10 @@ drop if missing(resp)
 sort id item
 keep id cov_* item resp
 label values resp .
+* The uploaded spain_2015_immigration_distance also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty, volunteered answers included: irw#3564,
+* 2026-12-22). It is built by tools/repairs/spain_cis_resp_miss.py; rebuilding from this block
+* alone loses it.
 export delimited using "spain_2015_immigration_distance.csv", replace
 
 **# Bookmark 10: roma
@@ -490,6 +494,10 @@ drop if missing(resp)
 sort id item
 keep id cov_* item resp
 label values resp .
+* The uploaded spain_2015_immigration_roma also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty, volunteered answers included: irw#3564,
+* 2026-12-22). It is built by tools/repairs/spain_cis_resp_miss.py; rebuilding from this block
+* alone loses it.
 export delimited using "spain_2015_immigration_roma.csv", replace
 
 **# Bookmark 11: contact
@@ -614,4 +622,8 @@ drop if missing(resp)
 sort id item
 keep id cov_* item resp
 label values resp .
+* The uploaded spain_2015_immigration_punishment also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty, volunteered answers included: irw#3564,
+* 2026-12-22). It is built by tools/repairs/spain_cis_resp_miss.py; rebuilding from this block
+* alone loses it.
 export delimited using "spain_2015_immigration_punishment.csv", replace

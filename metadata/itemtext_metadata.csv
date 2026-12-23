@@ -2840,6 +2840,7 @@ wu2026_novel,"Single-item novelty rating of ceramic vase stimuli (Blijlevens et 
 wu2026_typical,Typicality single-item measure adopted from Blijlevens et al.'s Aesthetic Pleasure in Design (APiD) study; ratings of 10 ceramic vase stimuli,1,2,5.85714285714286,-3.4,Chinese,table
 wu_2015_bsrs5,Brief Symptom Rating Scale (BSRS-5) with added suicide-ideation item,1,2,10.4,-3.4,Chinese,table
 wu_2015_cias,Chen Internet Addiction Scale-Revised (CIAS-R),1,2,31.75,-3.4,Chinese,table
+wunderlich_2024_cafqa,"Charité Alarm Fatigue Questionnaire (CAFQa), Wunderlich et al. 2023",1,2,14.8,-3.4,German,table
 wunn_2026_cognitive_load,"Cognitive load scale (intrinsic, germane, extraneous; 8 items)",11.375,69.75,2,8.42757575757576,German,table
 wunn_2026_imi,"Intrinsic Motivation Inventory, short form (12 items)",13.6666666666667,77.4166666666667,2,8.47444444444444,German,table
 wunn_2026_research_competence,"Research competence self-assessment (27 items, study-specific)",13.1111111111111,76.7037037037037,2,9.44923076923077,German,table

@@ -74,6 +74,10 @@ drop if missing(item) | item == ""
 drop if missing(resp)
 sort id item
 drop p1 p2
+* The uploaded spain_2025_ageism_problems also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty, volunteered answers included: irw#3564,
+* 2026-12-22). It is built by tools/repairs/spain_cis_resp_miss.py; rebuilding from this block
+* alone loses it.
 export delimited using "spain_2025_ageism_problems.csv", replace
 
 **# Bookmark 2: agreement
@@ -112,6 +116,10 @@ drop if missing(item) | item == ""
 drop if missing(resp)
 sort id item
 drop p5_1 p5_2 p5_3 p5_4
+* The uploaded spain_2025_ageism_agreement also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty, volunteered answers included: irw#3564,
+* 2026-12-22). It is built by tools/repairs/spain_cis_resp_miss.py; rebuilding from this block
+* alone loses it.
 export delimited using "spain_2025_ageism_agreement.csv", replace
 
 **# Bookmark 3: elderpriority
@@ -231,6 +239,10 @@ drop if missing(item) | item == ""
 drop if missing(resp)
 sort id item
 drop p8 p9 p10
+* The uploaded spain_2025_ageism_comparison also carries resp_miss (why a response is missing; the rows
+* recoded to missing above are kept with resp empty, volunteered answers included: irw#3564,
+* 2026-12-22). It is built by tools/repairs/spain_cis_resp_miss.py; rebuilding from this block
+* alone loses it.
 export delimited using "spain_2025_ageism_comparison.csv", replace
 
 **# Bookmark 6: bureaucracy
