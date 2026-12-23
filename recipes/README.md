@@ -65,6 +65,12 @@ also need `haven`.
    `resp_sum` and `resp_na` from the script's `expect` list. The packages read
    this file by column name, so add columns freely but never rename or remove
    one.
+   Three optional columns give the table its own page on the site, under
+   `/tables/<name>/`, in place of a row on the recipes page alone:
+   `description` (what the table holds, as on a hosted table's page),
+   `citation` and `variables` (the output columns, separated by `; `). A row
+   with a `description` gets a page; fill all three for a table IRW used to
+   host, so that its old address leads to the recipe.
 5. If a table belongs in a collection (depression, math, an exact instrument
    ...), add it to `collections/curated/<slug>.csv` with basis `recipe`. It is
    published apart from the hosted members (`recipe_collection_members` in
