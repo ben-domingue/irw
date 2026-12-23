@@ -1,5 +1,14 @@
 # IRW Automated Finding — TODO
 
+## Keller & Vosshall 2016 odour ratings 2026-12-22 (#3564 ruling, #3686) — 1 table staged
+
+Full write-up in `BATCH_LOG.md` (2026-12-22d). Built CSV in `~/Dropbox/projects/irw/worktrees/keller-odour-scratch/out/`.
+- [ ] Upload `keller_2016_odor_ratings` when Ben says so (no item text).
+- [ ] After release: add it to `collections/curated/stimulus_norms.csv`, and to `psychophysics.csv` if Ben wants it
+  there (item is a judgement, not a stimulus level; the dilution is in `id`).
+- [ ] Ben to confirm or change: race and ethnicity left out; licence recorded as CC BY 4.0 though the article's CC0
+  waiver covers the data.
+
 ## Dryad pass 2026-12-22 (paced, with the API key; BATCH_LOG 2026-12-22b, #3888)
 
 - [x] Pacing and 429 wait for datadryad.org in `irw_batch_updated.py`; Dryad licence now read as `cc0`.

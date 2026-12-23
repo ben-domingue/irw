@@ -30023,3 +30023,55 @@ the worktree's `irw_output/` (36).
 **Uploaded 2026-12-22** by Claude (Ben: "run a complete search (find, process, prepare all related materials, upload,
 merge)"): 36 response tables to the item_response_warehouse_13 draft (200 -> 236), 36/36 row-count verified by `red_up`
 (`--jobs 1`, from a frozen copy in `~/irw-wt/upload-1222`). No item text to upload. Ben publishes the draft.
+
+## 2026-12-22d — Keller & Vosshall 2016 odour ratings built (#3564 ruling, #3686): 1 table, 1,045,936 rows; no item text
+
+Not a pipeline lead: a psychophysics-wing source (#3686) held on #3564 since 2026-11-25. Ruled in scope on 2026-12-22
+under the stimulus-norming rule (molecule = `id`, participant = `rater`), subject to a licence check at build time.
+
+**Licence check: passes.** The article (BMC Neuroscience 17:55, 10.1186/s12868-016-0287-2) is "distributed under the
+terms of the Creative Commons Attribution 4.0 International License" and adds "The Creative Commons Public Domain
+Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this
+article, unless otherwise stated" (licence statement read from the PMC full text, PMC4977894; the publisher page blocks
+scripted reading). Its data statement: "All data supporting the results of this article are included within the
+article and in Additional file 1." Nothing states otherwise. The Pyrfume archive (github.com/pyrfume/pyrfume-data,
+MIT for the repository) carries the same file byte for byte under `keller_2016/`; its manifest names no licence of its
+own for this dataset. Recorded as CC BY 4.0, the stricter of the article's two statements.
+
+**Built:** `keller_2016_odor_ratings` (`data/keller_2016_odor_ratings.py`) from Additional file 1 as published.
+960 stimuli (480 molecules x 2 dilutions) as `id`, 25 judgements as `item`, 55 raters, 1,045,936 rows.
+- `id` = `cid<PubChem CID>_1e-<k>`. Dilution is part of the stimulus: it is a physical parameter of what was smelled,
+  and which two of the four dilutions a molecule got varies by molecule.
+- `item`: `detected` (0/1, every trial: 55,000 rows), `known` (0/1), `intensity`, `pleasantness`, `familiarity` and 20
+  descriptors (0-100), the last 24 only on the 41,289 trials where something was smelled, since nothing else was asked
+  otherwise. The paper's stimulus means count an undetected trial as intensity 0; the table does not, and `detected`
+  lets a user do so.
+- A descriptor left blank on a smelled trial is `resp` 0. The descriptor sliders started at 0 and need not be moved,
+  and the file has no 0 in those columns, only blanks.
+- Repeats: 20 molecules were presented in a second vial at both dilutions. Both vials share the `id`;
+  `trial_replicate` (1, 2) and `trial_vial` (1-1000) tell the rows apart. The file has no presentation order.
+- `cov_age`, `cov_gender` for the rater (as in the word-norm tables); `cov_stim_cid`, `cov_stim_name`,
+  `cov_stim_log10_dilution` for the stimulus. Race and ethnicity are in the file and were left out (55 people at one
+  clinic); so were the free-text smell descriptions and the DREAM-challenge subject numbers.
+- Two molecules carry their C.A.S. number in the CID column; CIDs filled from PubChem (isobutyl acetate 8038,
+  geranylacetone 1549778), as Pyrfume does. The file's C.A.S. for isobutyl acetate, 109-19-0, is not a valid number
+  (110-19-0 is).
+
+**Floor.** The standard sets no rater floor for stimulus-norming tables; the 100 floor counts `id`, here 960 stimuli.
+55 raters would also clear the 50-person psychophysics floor if it were applied to people.
+
+**Checked against the paper** (asserted in the script): 55 people, 33 women, median age 35; 41,289 smelled trials
+(the N of Figs 2 and 7), 70% of them "don't know"; 437 vials at 1/1,000; water intensity 14.45 (paper: 14.44) and 778
+stimuli above it; the five most intense 1/1,000 stimuli in the paper's order; "fish" never used by 3 people and used
+505 times by one; "chemical" used 80 to 798 times. Not reproduced: descriptors applied per person (file: 555 to
+10,181, median 2,245; paper: 508 to 9,678, median 1,900), which the paper does not define closely enough to match.
+
+**Validator:** `irw-validate` passes (standard and upload gate). Three warnings, all expected: 101 distinct `resp`
+values (sliders); one value over 60% of responses in 22 items (descriptor 0s; `fish` is 0 on 94% of smelled trials);
+nested ranges 0-1 / 0-99 / 0-100 (two yes/no items beside sliders; no descriptor reached 100).
+
+**Item text:** none shipped. The descriptors are single plain words from the paper and the prompts are the file's
+own column headers ("HOW STRONG IS THE SMELL?"); nothing is a named instrument.
+
+**Not uploaded.** Built CSV: `~/Dropbox/projects/irw/worktrees/keller-odour-scratch/out/`. Collection membership
+(`stimulus_norms`, and `psychophysics` if Ben wants it there) is owed after release.
