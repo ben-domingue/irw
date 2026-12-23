@@ -175,6 +175,71 @@ class SeesAGap(unittest.TestCase):
         self.assertIn("manual.csv", out)
 
 
+class LiteralCovariates(unittest.TestCase):
+    """A cov_* column set by literal string assignment is its own label, so
+    the table is not a gap, whatever the script language (#3250, #3564)."""
+
+    R_LITERAL = SAV_R + 'a$ gender <- "Women sample"\nb$gender <- "Men sample"\n'
+    PY_LITERAL = ("import pyreadstat\n"
+                  "df['cov_gender'] = 'Women sample'\n"
+                  'df2 = df2.assign(cov_gender="Men sample")\n')
+
+    def setUp(self):
+        self.tmp = Path(__file__).parent / "_tmp_literal"
+        if self.tmp.exists():
+            import shutil
+            shutil.rmtree(self.tmp)
+        self.fx = Fixture(self.tmp)
+
+    def tearDown(self):
+        import shutil
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def gaps(self, name, body):
+        self.fx.script_file(name, body)
+        self.fx.build(tables=["a_1"], cov_tables=["a_1"],
+                      scripts_for={"a_1": "data/" + name})
+        return sum(self.fx.counts().values())
+
+    def test_an_r_literal_is_not_a_gap(self):
+        self.assertEqual(self.gaps("a.R", self.R_LITERAL), 0)
+        self.assertIn("literal string assignment", self.fx.run().stdout)
+
+    def test_a_python_literal_is_not_a_gap(self):
+        self.assertEqual(self.gaps("a.py", self.PY_LITERAL), 0)
+
+    def test_an_r_column_also_assigned_from_data_is_a_gap(self):
+        body = self.R_LITERAL + "c$gender <- raw$SEX\n"
+        self.assertEqual(self.gaps("a.R", body), 1)
+
+    def test_a_python_column_also_assigned_from_data_is_a_gap(self):
+        body = self.PY_LITERAL + "df3['cov_gender'] = raw['SEX']\n"
+        self.assertEqual(self.gaps("a.py", body), 1)
+
+    def test_a_rename_onto_the_column_is_a_gap(self):
+        body = self.PY_LITERAL + "df4 = raw.rename(columns={'SEX': 'cov_gender'})\n"
+        self.assertEqual(self.gaps("a.py", body), 1)
+        body = self.R_LITERAL + "d <- dplyr::rename(raw, cov_gender = SEX)\n"
+        self.assertEqual(self.gaps("b.R", body), 1)
+
+    def test_a_comparison_is_not_an_assignment(self):
+        body = self.R_LITERAL + 'w <- d[d$gender == "Women sample", ]\n'
+        self.assertEqual(self.gaps("a.R", body), 0)
+        self.assertEqual(self.gaps("b.R", SAV_R + 'w <- d[d$gender == "x", ]\n'), 1)
+
+    def test_a_literal_built_into_an_expression_is_a_gap(self):
+        body = SAV_R + 'a$gender <- "s" + raw$SEX\n'
+        self.assertEqual(self.gaps("a.R", body), 1)
+
+    def test_every_covariate_must_be_literal(self):
+        self.fx.script_file("a.R", self.R_LITERAL)
+        self.fx.build(tables=["a_1"], cov_tables=["a_1"],
+                      scripts_for={"a_1": "data/a.R"})
+        m = self.tmp / "metadata" / "column_docs.csv"
+        m.write_text(m.read_text() + "a_1,cov_age\n")
+        self.assertEqual(self.fx.counts()["r_script"], 1)
+
+
 class Ratchet(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(__file__).parent / "_tmp_ratchet"

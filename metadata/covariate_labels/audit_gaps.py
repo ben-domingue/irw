@@ -35,6 +35,13 @@ its codes carry labels), but every one of those reasons is RECORDED IN
 `coverage.csv`. Silence in both files means no one has looked, and that is the
 only state this script treats as a defect.
 
+One case is settled without a harvest (#3250, ruled 2026-12-22 on #3564): a
+table whose every `cov_*` column the script sets by literal string assignment
+(`df$group <- "WebRecruit"`, `df["cov_study"] = "pilot"`). The value is already
+its own label, so there is nothing to harvest. The check reads the script text
+and is the same for R and Python; any assignment of the column that is not a
+string literal keeps the table in the report.
+
 Classes reported, because they need different actions:
 
   never_examined      no harvest log was ever built for this script.
@@ -102,6 +109,36 @@ def script_reads_labelled(rel: str) -> bool:
     return bool(pat.search(text))
 
 
+_STR = r"""(?:"[^"\n]*"|'[^'\n]*')"""
+# What may follow a literal for it to be the whole right-hand side.
+_END = r"\s*(?=$|[,;)\]}#])"
+
+
+def literal_only(col: str, text: str) -> bool:
+    """True when `text` assigns `col` at least once and only ever a string
+    literal. `col` is tried with and without its `cov_` prefix, because many
+    scripts build `group` and it reaches the table as `cov_group`."""
+    names = "|".join(re.escape(n) for n in {col, col.removeprefix("cov_")})
+    # df$col, df[["col"]], df["col"], df.loc[:, "col"], and col= inside
+    # mutate()/assign()/data.frame(). `=` must not be part of ==, <=, >=, !=.
+    lhs = (rf"(?:\$\s*(?:{names})\b"
+           rf"|\[[^\[\]\n]*[\"'](?:{names})[\"']\s*\]\]?"
+           rf"|(?<![\w$.\"'])(?:{names})\b)"
+           rf"\s*(?:<-|(?<![=!<>])=(?!=))\s*")
+    n_literal = len(re.findall(lhs + _STR + _END, text, flags=re.M))
+    n_any = len(re.findall(lhs, text, flags=re.M))
+    # A rename onto the column ({"grp": "cov_group"}) is not a literal either.
+    renamed = re.search(rf":\s*[\"'](?:{names})[\"']", text)
+    return n_literal > 0 and n_any == n_literal and not renamed
+
+
+def all_cov_literal(cols, scripts) -> bool:
+    """True when every cov_* column in `cols` is literal_only in the scripts."""
+    text = "\n".join((REPO / s).read_text(errors="replace")
+                     for s in scripts if (REPO / s).exists())
+    return bool(cols) and all(literal_only(c, text) for c in cols)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--strict", action="store_true",
@@ -115,9 +152,11 @@ def main() -> int:
 
     live = {r["table"] for r in read_csv(REPO / "metadata" / "metadata.csv")}
     ships_cov = set()
+    cov_cols = {}
     for r in read_csv(REPO / "metadata" / "column_docs.csv"):
         if r["column"].startswith("cov_"):
             ships_cov.add(r["table"])
+            cov_cols.setdefault(r["table"], set()).add(r["column"])
     scripts_for = {}
     for r in read_csv(REPO / "metadata" / "table_scripts.csv"):
         scripts_for[r["table"]] = [s.strip() for s in
@@ -137,6 +176,7 @@ def main() -> int:
                                 delimiter="\t")}
 
     rows = []
+    literal = []
     for table in sorted(live):
         if table not in ships_cov:
             continue                      # no covariates: none to label
@@ -156,6 +196,9 @@ def main() -> int:
             rows.append(dict(table=table, scripts=";".join(rel),
                              klass="considered_none_kept",
                              detail=(why[0][:160] if why else "")))
+            continue
+        if all_cov_literal(cov_cols[table], scripts_for[table]):
+            literal.append(table)         # literal strings: nothing to label
             continue
         if any(Path(s).suffix.lower() == ".r" for s in rel):
             rows.append(dict(table=table, scripts=";".join(rel),
@@ -193,6 +236,9 @@ def main() -> int:
         if n > 6:
             print(f"      ... and {n - 6} more (see --write / gaps.csv)")
     print()
+    if literal:
+        print(f"{len(literal)} more table(s) left out: every cov_* column is "
+              "set by literal string assignment in the script.\n")
 
     if a.write:
         out = HERE / "gaps.csv"
