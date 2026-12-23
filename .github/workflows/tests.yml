@@ -199,6 +199,11 @@ jobs:
                   -e 'install.packages(pkgs)' \
                   -e 'invisible(lapply(pkgs, library, character.only = TRUE))'
 
+      # The item-text gate's documented-gap exit (#3564). Here, not in the
+      # itemtext step above, because it runs the two R gate scripts.
+      - name: itemtext gate, documented-gap exit
+        run: python -m unittest itemtext.tests.rtest_documented_gap -v
+
       - name: validate_irw.R still parses
         run: Rscript misc/tests/smoke_validate_irw.R
 
