@@ -43,7 +43,8 @@ reshaped one item at a time.
 
 Before uploading, compare each table with live: without the rows that have resp_miss
 set and without the column, it must be the live table cell for cell. pisa2018_read is
-over 512 MB, where irw-validate checks the name only; validate it in slices of id.
+over 512 MB, where irw-validate and red_up check the name only; the script runs the upload
+gate itself before it writes, in slices of id.
 
 The item lists are read from pisa2018.ipynb, next to this file, so there is one copy.
 """
@@ -58,6 +59,10 @@ import pyarrow.parquet as pq
 import pyreadstat
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", ".."))
+import irw_validate  # noqa: E402
+
+VALIDATE_ROWS = 5_000_000      # validate in slices of id about this big, to bound memory
 CHUNK = 50000
 MAIN = ["CNT", "CNTSCHID", "CNTSTUID"]
 TABLE = {"math": "pisa2018_math", "read": "pisa2018_read", "sci": "pisa2018_science", "gc": "pisa2018_gc"}
@@ -217,6 +222,14 @@ def build(dom, work, out_dir, ns):
     assert (df.loc[df.resp_miss == "omitted", "resp"] == 0).all()
     assert df.loc[df.resp_miss == "not_reached", "resp"].isna().all()
     df = df.sort_values(["id", "item"], kind="stable")
+    # the upload gate, on whole students, a slice of id at a time
+    k = -(-len(df) // VALIDATE_ROWS)
+    for i in range(k):
+        part = df[df["id"] % k == i].astype({"CNT": str, "item": str, "resp_miss": object})
+        report = irw_validate.validate_frame(part, label=TABLE[dom], profile="upload")
+        assert report.conforms and not report.errors, \
+            (TABLE[dom], [(f.check, f.message) for f in report.errors])
+        del part
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, TABLE[dom] + ".csv")
     df.to_csv(path, index=False)
