@@ -154,7 +154,7 @@ Data acquisition is tracked in #3582. Everything else lives here until the famil
 **Standard decisions still open.**
 
 - [x] Matrices printed with blank cells: allowed as an empty `value` (V4), with `complete = TRUE` in the packages (Ben, 2026-11-18; #3594).
-- [ ] Variable order and labels: the `variables` record field (Ben, 2026-11-18; #3594). Spec, checks and package support are in; backfill for the built tables is pending (irw-7b).
+- [x] Variable order and labels: the `variables` record field (Ben, 2026-11-18; #3594). Every built table carries it (650 of 650 on 2026-12-22; 533 with descriptions, the rest names alone, which the spec allows).
 - [x] Overlapping matrices: the `overlaps` record field, with a note on fetch (Ben, 2026-11-18; replaces the free-text note of 2026-11-17, #3594).
 
 **Later.**

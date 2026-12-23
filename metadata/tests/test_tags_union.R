@@ -450,6 +450,20 @@ expect_error(normalize_multiselect(c("Animal, Educational", "Clinical"), "sample
 expect_error(normalize_multiselect("Non-human", "sample"),
              '"Non-human"', "the retired Non-human atom is refused")
 
+##A tagger's "found nothing" note counts as a blank cell (#4043).
+check(identical(blank_tag(c("missing description", " Missing Description ", "eng",
+                            "description missing here", NA, "NA")),
+                c(TRUE, TRUE, FALSE, FALSE, TRUE, TRUE)),
+      "a placeholder note is blank for the merge; real values and longer text are not")
+local({
+    tag <- data.frame(table = "t1", a = "missing description", b = "human",
+                      stringsAsFactors = FALSE)
+    auto <- data.frame(table = "t1", a = "eng", b = "auto", stringsAsFactors = FALSE)
+    m <- merge_auto_tags(tag, auto)
+    check(identical(m$tag$a, "eng") && identical(m$tag$b, "human"),
+          "the automated value replaces a placeholder note and never a human value")
+})
+
 cat("\n")
 if (failures > 0L) { cat(failures, "FAILURE(S)\n"); quit(status = 1L) }
 cat("all tests passed\n")
