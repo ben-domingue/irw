@@ -227,6 +227,13 @@ jobs:
         working-directory: metadata
         run: Rscript tests/test_itemtext_prune.R
 
+      # Stage 17 on a synthetic corpus (--live-from, no Redivis): item text is
+      # counted over core tables only, and the headline line the pipeline PR
+      # body lifts is there (#3564).
+      - name: coverage audit (stage 17)
+        working-directory: metadata
+        run: Rscript tests/test_coverage.R
+
       # The dictionary union (#1732). Runs offline -- dict_union.R touches no
       # network -- so the merge rule is checked on every PR rather than only
       # when someone remembers to run it. Its load-bearing assertion is that a
