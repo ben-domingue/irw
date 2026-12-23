@@ -8279,6 +8279,16 @@ brandao_2025_sniffin_sticks,10.7717/peerj.19733,10.5281/zenodo.15384922,"de Paul
 ",
 braniecka_2022_bdi,10.1038/s41598-022-11515-y,10.17632/9rc79r8nyw.1,"Braniecka A, Wołkowicz I, Orylska A, Antosik-Wójcińska AZ, Chrzczonowicz-Stępień A, Bolek E (2022) Differential effects of stress-related and stress-unrelated humor in remitted depression. Scientific Reports 12: 7946. https://doi.org/10.1038/s41598-022-11515-y",https://data.mendeley.com/datasets/9rc79r8nyw/1,CC BY 4.0,CC BY 4.0,NA,"Beck Depression Inventory-II (Polish), 21 items, 0-3. 122 outpatients in full or partial remission from depression, Poland. The deposit's stored total disagrees with the item sum in 20 rows; items ship as deposited. Covariates: gender, age, experimental condition, remission type, comorbidity, depressive episodes, age at first depression, hospitalisations, medication, education, employment."," @article{Braniecka_2022, title={Differential effects of stress-related and stress-unrelated humor in remitted depression}, volume={12}, ISSN={2045-2322}, url={http://dx.doi.org/10.1038/s41598-022-11515-y}, DOI={10.1038/s41598-022-11515-y}, number={1}, journal={Scientific Reports}, publisher={Springer Science and Business Media LLC}, author={Braniecka, Anna and Wołkowicz, Iwona and Orylska, Anna and Antosik-Wójcińska, Anna Z. and Chrzczonowicz-Stępień, Agnieszka and Bolek, Ewelina}, year={2022}, month=May }
 ",
+bratt_2026_discrimination_experiences,NA,10.5281/zenodo.17659645,"Bratt, C., Abrams, D., & Lalot, F. (2026). Data and analysis code for Bratt, Abrams, and Lalot (2026): ""Ageism Is Not Just About Age: Introducing the Concept of Generalized Discrimination Experiences"" [Data set]. Zenodo. https://doi.org/10.5281/zenodo.17659645",https://zenodo.org/records/17659645,CC BY 4.0,CC BY 4.0,NA,"Experienced discrimination in the last month on 11 grounds (age, sex, race, religion, disability, sexual orientation, finances, social class, accent, work, place of residence). UK ""Beyond Us and Them"" panel during the COVID-19 pandemic: 14,590 adults with at least one answer, five survey waves (panel waves 1, 2, 3, 4 and 7), regional and boost samples (Bratt, Abrams & Lalot 2026, Zenodo). 11 items, 0 = not in the last month to 4 = almost all of the time; 14,590 respondents, 134,729 responses.","@misc{https://doi.org/10.5281/zenodo.17659645,
+  doi = {10.5281/ZENODO.17659645},
+  url = {https://zenodo.org/doi/10.5281/zenodo.17659645},
+  author = {Anonymous,  and Bratt, Christopher and Abrams, Dominic and Lalot, Fanny},
+  title = {Data and analysis code for Bratt, Abrams, and Lalot (2026): ""Ageism Is Not Just About Age: Introducing the Concept of Generalized Discrimination Experiences""},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 bratzke_2019_reproduction_e1,10.1037/xhp0000667,NA,"Bratzke, D., & Ulrich, R. (2019). Temporal reproduction within and across senses: Testing the supramodal property of the pacemaker-counter model. Journal of Experimental Psychology: Human Perception and Performance, 45(9), 1218-1235. Data via the Timing Database: Aydogan, T., Karsilar, H., Duyan, Y. A., Akdogan, B., Baccarani, A., Brochard, R., De Corte, B., Crystal, J. D., Cavdaroglu, B., Gallistel, C. R., Grondin, S., Gur, E., Hallez, Q., de Jong, J., van Maanen, L., Matell, M., Narayanan, N. S., Ozoglu, E., Oztel, T., Vatakis, A., Freestone, D., & Balci, F. (2023). The timing database: An open-access, live repository for interval timing studies. Behavior Research Methods, 56(1), 290-300. https://doi.org/10.3758/s13428-022-02050-9",https://osf.io/vrwjz,Permission via Email,CC BY 4.0,NA,"Temporal reproduction of visual and auditory standards (0.7-2.7 s) in the same or the other modality (Bratzke & Ulrich 2019, Exp 1): 72 adults in three sub-experiments, about 340 trials each."," @article{Bratzke_2019, title={Temporal reproduction within and across senses: Testing the supramodal property of the pacemaker-counter model.}, volume={45}, ISSN={0096-1523}, url={http://dx.doi.org/10.1037/xhp0000667}, DOI={10.1037/xhp0000667}, number={9}, journal={Journal of Experimental Psychology: Human Perception and Performance}, publisher={American Psychological Association (APA)}, author={Bratzke, Daniel and Ulrich, Rolf}, year={2019}, month=Sept, pages={1218–1235} }
 ",
 bratzke_2019_reproduction_e2,10.1037/xhp0000667,NA,"Bratzke, D., & Ulrich, R. (2019). Temporal reproduction within and across senses: Testing the supramodal property of the pacemaker-counter model. Journal of Experimental Psychology: Human Perception and Performance, 45(9), 1218-1235. Data via the Timing Database: Aydogan, T., Karsilar, H., Duyan, Y. A., Akdogan, B., Baccarani, A., Brochard, R., De Corte, B., Crystal, J. D., Cavdaroglu, B., Gallistel, C. R., Grondin, S., Gur, E., Hallez, Q., de Jong, J., van Maanen, L., Matell, M., Narayanan, N. S., Ozoglu, E., Oztel, T., Vatakis, A., Freestone, D., & Balci, F. (2023). The timing database: An open-access, live repository for interval timing studies. Behavior Research Methods, 56(1), 290-300. https://doi.org/10.3758/s13428-022-02050-9",https://osf.io/vrwjz,Permission via Email,CC BY 4.0,NA,"Temporal reproduction of filled or empty auditory standards (0.8 or 2.4 s), reproduced in the matching or the other form (Bratzke & Ulrich 2019, Exp 2): 72 adults in three sub-experiments, about 330 trials each."," @article{Bratzke_2019, title={Temporal reproduction within and across senses: Testing the supramodal property of the pacemaker-counter model.}, volume={45}, ISSN={0096-1523}, url={http://dx.doi.org/10.1037/xhp0000667}, DOI={10.1037/xhp0000667}, number={9}, journal={Journal of Experimental Psychology: Human Perception and Performance}, publisher={American Psychological Association (APA)}, author={Bratzke, Daniel and Ulrich, Rolf}, year={2019}, month=Sept, pages={1218–1235} }
@@ -10499,6 +10509,39 @@ carrillolabella_2026_theoretical_content,NA,10.5281/zenodo.21995163,"Carrillo La
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
+caruso_2026_aitcs_cooperation,NA,10.6084/m9.figshare.33106577,"Caruso, R. (2026). Deidentified Quantitative Dataset on Interprofessional Education and Perceived Interprofessional Collaboration among Health Professions Faculty and Educators [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33106577",https://doi.org/10.6084/m9.figshare.33106577,CC BY 4.0,CC BY 4.0,NA,"Interprofessional team collaboration: cooperation (AITCS-II). 445 health professions faculty and educators working in Italy or Albania, cross-sectional survey on interprofessional education and collaboration (Caruso 2026, figshare). 8 items, 1-5; 445 respondents, 3,541 responses.","@misc{https://doi.org/10.6084/m9.figshare.33106577,
+  doi = {10.6084/M9.FIGSHARE.33106577},
+  url = {https://figshare.com/articles/dataset/Deidentified_Quantitative_Dataset_on_Interprofessional_Education_and_Perceived_Interprofessional_Collaboration_among_Health_Professions_Faculty_and_Educators/33106577},
+  author = {Caruso, Rosario},
+  keywords = {Other education not elsewhere classified, Higher education, Health services and systems not elsewhere classified},
+  title = {Deidentified Quantitative Dataset on Interprofessional Education and Perceived Interprofessional Collaboration among Health Professions Faculty and Educators},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+caruso_2026_aitcs_coordination,NA,10.6084/m9.figshare.33106577,"Caruso, R. (2026). Deidentified Quantitative Dataset on Interprofessional Education and Perceived Interprofessional Collaboration among Health Professions Faculty and Educators [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33106577",https://doi.org/10.6084/m9.figshare.33106577,CC BY 4.0,CC BY 4.0,NA,"Interprofessional team collaboration: coordination (AITCS-II). 445 health professions faculty and educators working in Italy or Albania, cross-sectional survey on interprofessional education and collaboration (Caruso 2026, figshare). 7 items, 1-5; 445 respondents, 3,099 responses.","@misc{https://doi.org/10.6084/m9.figshare.33106577,
+  doi = {10.6084/M9.FIGSHARE.33106577},
+  url = {https://figshare.com/articles/dataset/Deidentified_Quantitative_Dataset_on_Interprofessional_Education_and_Perceived_Interprofessional_Collaboration_among_Health_Professions_Faculty_and_Educators/33106577},
+  author = {Caruso, Rosario},
+  keywords = {Other education not elsewhere classified, Higher education, Health services and systems not elsewhere classified},
+  title = {Deidentified Quantitative Dataset on Interprofessional Education and Perceived Interprofessional Collaboration among Health Professions Faculty and Educators},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+caruso_2026_aitcs_partnership,NA,10.6084/m9.figshare.33106577,"Caruso, R. (2026). Deidentified Quantitative Dataset on Interprofessional Education and Perceived Interprofessional Collaboration among Health Professions Faculty and Educators [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33106577",https://doi.org/10.6084/m9.figshare.33106577,CC BY 4.0,CC BY 4.0,NA,"Interprofessional team collaboration: partnership (AITCS-II). 445 health professions faculty and educators working in Italy or Albania, cross-sectional survey on interprofessional education and collaboration (Caruso 2026, figshare). 8 items, 1-5; 444 respondents, 3,530 responses.","@misc{https://doi.org/10.6084/m9.figshare.33106577,
+  doi = {10.6084/M9.FIGSHARE.33106577},
+  url = {https://figshare.com/articles/dataset/Deidentified_Quantitative_Dataset_on_Interprofessional_Education_and_Perceived_Interprofessional_Collaboration_among_Health_Professions_Faculty_and_Educators/33106577},
+  author = {Caruso, Rosario},
+  keywords = {Other education not elsewhere classified, Higher education, Health services and systems not elsewhere classified},
+  title = {Deidentified Quantitative Dataset on Interprofessional Education and Perceived Interprofessional Collaboration among Health Professions Faculty and Educators},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 carver_2017_puggs_pilot1_attitudes,10.1371/journal.pone.0169808,NA,"Carver RB, Castera J, Gericke N, Evangelista NAM, El-Hani CN (2017). Young Adults' Belief in Genetic Determinism, and Knowledge of Genes and Environment: Deficit Model vs Constructivist Model of Public Understanding of Science. PLOS ONE. https://doi.org/10.1371/journal.pone.0169808",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0169808.s005,CC BY 4.0,CC BY 4.0,NA,"PUGGS pilot study 1: attitudes toward gene therapy/genetic testing/personalized medicine (20 items, 1-4 Likert), N=202"," @article{Carver_2017, title={Young Adults’ Belief in Genetic Determinism, and Knowledge and Attitudes towards Modern Genetics and Genomics: The PUGGS Questionnaire}, volume={12}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0169808}, DOI={10.1371/journal.pone.0169808}, number={1}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Carver, Rebecca Bruu and Castéra, Jérémy and Gericke, Niklas and Evangelista, Neima Alice Menezes and El-Hani, Charbel N.}, editor={Li, Dongmei}, year={2017}, month=Jan, pages={e0169808} }
 ",
 carver_2017_puggs_pilot1_det_core,10.1371/journal.pone.0169808,NA,"Carver RB, Castera J, Gericke N, Evangelista NAM, El-Hani CN (2017). Young Adults' Belief in Genetic Determinism, and Knowledge of Genes and Environment: Deficit Model vs Constructivist Model of Public Understanding of Science. PLOS ONE. https://doi.org/10.1371/journal.pone.0169808",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0169808.s005,CC BY 4.0,CC BY 4.0,NA,"PUGGS pilot study 1: agreement with 13 true/false-keyed gene-environment determinism statements (1-4 Likert), N=207"," @article{Carver_2017, title={Young Adults’ Belief in Genetic Determinism, and Knowledge and Attitudes towards Modern Genetics and Genomics: The PUGGS Questionnaire}, volume={12}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0169808}, DOI={10.1371/journal.pone.0169808}, number={1}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Carver, Rebecca Bruu and Castéra, Jérémy and Gericke, Niklas and Evangelista, Neima Alice Menezes and El-Hani, Charbel N.}, editor={Li, Dongmei}, year={2017}, month=Jan, pages={e0169808} }
@@ -10514,6 +10557,26 @@ carver_2017_puggs_pilot2_det_core,10.1371/journal.pone.0169808,NA,"Carver RB, Ca
 carver_2017_puggs_pilot2_genom_know,10.1371/journal.pone.0169808,NA,"Carver RB, Castera J, Gericke N, Evangelista NAM, El-Hani CN (2017). Young Adults' Belief in Genetic Determinism, and Knowledge of Genes and Environment: Deficit Model vs Constructivist Model of Public Understanding of Science. PLOS ONE. https://doi.org/10.1371/journal.pone.0169808",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0169808.s006,CC BY 4.0,CC BY 4.0,NA,"PUGGS pilot study 2: 16 true/false genomics-knowledge items, scored correct/incorrect per answer key, N=73"," @article{Carver_2017, title={Young Adults’ Belief in Genetic Determinism, and Knowledge and Attitudes towards Modern Genetics and Genomics: The PUGGS Questionnaire}, volume={12}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0169808}, DOI={10.1371/journal.pone.0169808}, number={1}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Carver, Rebecca Bruu and Castéra, Jérémy and Gericke, Niklas and Evangelista, Neima Alice Menezes and El-Hani, Charbel N.}, editor={Li, Dongmei}, year={2017}, month=Jan, pages={e0169808} }
 ",
 carver_2017_puggs_pilot2_traits,10.1371/journal.pone.0169808,NA,"Carver RB, Castera J, Gericke N, Evangelista NAM, El-Hani CN (2017). Young Adults' Belief in Genetic Determinism, and Knowledge of Genes and Environment: Deficit Model vs Constructivist Model of Public Understanding of Science. PLOS ONE. https://doi.org/10.1371/journal.pone.0169808",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0169808.s006,CC BY 4.0,CC BY 4.0,NA,"PUGGS pilot study 2: belief in genetic vs environmental influence across 17 traits (1-5 scale), N=77"," @article{Carver_2017, title={Young Adults’ Belief in Genetic Determinism, and Knowledge and Attitudes towards Modern Genetics and Genomics: The PUGGS Questionnaire}, volume={12}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0169808}, DOI={10.1371/journal.pone.0169808}, number={1}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Carver, Rebecca Bruu and Castéra, Jérémy and Gericke, Niklas and Evangelista, Neima Alice Menezes and El-Hani, Charbel N.}, editor={Li, Dongmei}, year={2017}, month=Jan, pages={e0169808} }
+",
+casas_2026_math_anxiety,NA,10.5281/zenodo.24653444,"Casas, A. J. (2026). Escala de Ansiedad Matemática para Preuniversitarios (Version 2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24653444",https://zenodo.org/records/24653444,CC BY 4.0,CC BY 4.0,NA,"Mathematics anxiety, scale for pre-university students (EAMP). 484 pre-university students aged 17-19 in six schools, Spanish-language questionnaire with school grades (Casas 2026, Zenodo). 20 items, 1-5; 484 respondents, 9,680 responses.","@misc{https://doi.org/10.5281/zenodo.24653444,
+  doi = {10.5281/ZENODO.24653444},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24653444},
+  author = {Casas, Antonio Javier},
+  title = {Escala de Ansiedad Matemática para Preuniversitarios},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+casas_2026_math_self_efficacy,NA,10.5281/zenodo.24653444,"Casas, A. J. (2026). Escala de Ansiedad Matemática para Preuniversitarios (Version 2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24653444",https://zenodo.org/records/24653444,CC BY 4.0,CC BY 4.0,NA,"Mathematics self-efficacy. 484 pre-university students aged 17-19 in six schools, Spanish-language questionnaire with school grades (Casas 2026, Zenodo). 5 items, 1-4; 484 respondents, 2,420 responses.","@misc{https://doi.org/10.5281/zenodo.24653444,
+  doi = {10.5281/ZENODO.24653444},
+  url = {https://zenodo.org/doi/10.5281/zenodo.24653444},
+  author = {Casas, Antonio Javier},
+  title = {Escala de Ansiedad Matemática para Preuniversitarios},
+  publisher = {Zenodo},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
 ",
 caselli_2023_abc,10.3389/fneur.2023.1171163,NA,"Caselli, S., Sabattini, L., Cattaneo, D., Jonsdottir, J., Brichetto, G., Pozzi, S., Lugaresi, A., & La Porta, F. (2023). When 'good' is not good enough: a retrospective Rasch analysis study of the Berg Balance Scale for persons with Multiple Sclerosis. Frontiers in Neurology, 14, 1171163. https://doi.org/10.3389/fneur.2023.1171163",https://doi.org/10.5281/zenodo.8029702,CC BY 4.0,CC BY 4.0,NA,"Activities-specific Balance Confidence scale (16 items, 0-100 in steps of 10) self-reported by 264 persons with multiple sclerosis at two Italian rehabilitation centres (300 assessments; wave = assessment number)."," @article{Caselli_2023, title={When ‘good’ is not good enough: a retrospective Rasch analysis study of the Berg Balance Scale for persons with Multiple Sclerosis}, volume={14}, ISSN={1664-2295}, url={http://dx.doi.org/10.3389/fneur.2023.1171163}, DOI={10.3389/fneur.2023.1171163}, journal={Frontiers in Neurology}, publisher={Frontiers Media SA}, author={Caselli, Serena and Sabattini, Loredana and Cattaneo, Davide and Jonsdottir, Johanna and Brichetto, Giampaolo and Pozzi, Stefania and Lugaresi, Alessandra and La Porta, Fabio}, year={2023}, month=June }
 ",
@@ -11246,7 +11309,7 @@ cetinkaya_2025_italy_travel_motives,NA,10.6084/m9.figshare.29476802.v1,Filiz Öz
 ",
 cf_kay_2025,10.1177/10731911251319933,NA,"Kay, C. S., & Slovic, P. (2025). Assessing conspiracist ideation reliably, validly, and efficiently: A psychometric comparison of five Short-Form measures. Assessment. https://doi.org/10.1177/10731911251319933",https://osf.io/uzrgk/files/osfstorage?view_only=aca403a5146240bda740e1e6d640751f,Permission via Email,CC BY 4.0,NA,"Item-level responses from the Van Prooijen’s Coin Toss Task, adminstered once in the study."," @article{Kay_2025, title={Assessing Conspiracist Ideation Reliably, Validly, and Efficiently: A Psychometric Comparison of Five Short-Form Measures}, ISSN={1552-3489}, url={http://dx.doi.org/10.1177/10731911251319933}, DOI={10.1177/10731911251319933}, journal={Assessment}, publisher={SAGE Publications}, author={Kay, Cameron S. and Slovic, Paul}, year={2025}, month=mar }
 ",
-CFC_Balaji_2019,NA,10.7910/DVN/1KDJTZ,"KV, V. B., & Indradevi, R. (2017). RELATIONSHIP OF ACADEMIC PROCRASTINATION AND CONSIDERATION OF FUTURE CONSEQUENCES-AN EMPIRICAL STUDY AMONG UNIVERSITY STUDENTS. Global Management Review, 11(1).
+CFC_Balaji_2019,10.7910/DVN/1KDJTZ,NA,"KV, V. B., & Indradevi, R. (2017). RELATIONSHIP OF ACADEMIC PROCRASTINATION AND CONSIDERATION OF FUTURE CONSEQUENCES-AN EMPIRICAL STUDY AMONG UNIVERSITY STUDENTS. Global Management Review, 11(1).
 
 Kurumbur Varadharajan, Vaidhyanatha Balaji, 2019, ""CFC-12 Data used for “Relationship of Academic Procrastination and Consideration of Future Consequences – An Empirical Study among University Students"", https://doi.org/10.7910/DVN/1KDJTZ, Harvard Dataverse, V1, UNF:6:HAttubnAkzfOirP1+LgpMg== [fileUNF]",https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/1KDJTZ,CC0 1.0,CC0 1.0,NA,Consideration of Future Consequences (CFC-12) scale,"@misc{https://doi.org/10.7910/dvn/1kdjtz,
   doi = {10.7910/DVN/1KDJTZ},
@@ -15636,7 +15699,7 @@ deleon_villagran_2026_tmms24,NA,10.17632/p622ddkyxf.2,"Deleon Villagran, M. (202
   year = {2026}
 }
 ",
-deltarum_2026_bfi2,NA,10.5281/zenodo.24531118,"Anonymised authors (2026). Beyond the Big Five: Disintegration as a Predictor of Daily Rumination, Anxiety, and Depression [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24531118",https://zenodo.org/records/24531118,CC BY 4.0,CC BY 4.0,NA,"Big Five Inventory-2 (BFI-2), 60 items, 1-5. 156 Croatian young adults (19-25) in a 7-day diary study; trait measures from the intake.","@misc{https://doi.org/10.5281/zenodo.24531118,
+deltarum_2026_bfi2,10.31234/osf.io/e5hma_v1,10.5281/zenodo.24531118,"Anonymised authors (2026). Beyond the Big Five: Disintegration as a Predictor of Daily Rumination, Anxiety, and Depression [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24531118",https://zenodo.org/records/24531118,CC BY 4.0,CC BY 4.0,NA,"Big Five Inventory-2 (BFI-2), 60 items, 1-5. 156 Croatian young adults (19-25) in a 7-day diary study; trait measures from the intake.","@misc{https://doi.org/10.5281/zenodo.24531118,
   doi = {10.5281/ZENODO.24531118},
   url = {https://zenodo.org/doi/10.5281/zenodo.24531118},
   author = {anonymised delta.rum, },
@@ -15648,7 +15711,7 @@ deltarum_2026_bfi2,NA,10.5281/zenodo.24531118,"Anonymised authors (2026). Beyond
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
-deltarum_2026_delta,NA,10.5281/zenodo.24531118,"Anonymised authors (2026). Beyond the Big Five: Disintegration as a Predictor of Daily Rumination, Anxiety, and Depression [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24531118",https://zenodo.org/records/24531118,CC BY 4.0,CC BY 4.0,NA,"Disintegration (DELTA), 20 items, 1-5. 156 Croatian young adults (19-25) in a 7-day diary study; trait measures from the intake.","@misc{https://doi.org/10.5281/zenodo.24531118,
+deltarum_2026_delta,10.31234/osf.io/e5hma_v1,10.5281/zenodo.24531118,"Anonymised authors (2026). Beyond the Big Five: Disintegration as a Predictor of Daily Rumination, Anxiety, and Depression [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24531118",https://zenodo.org/records/24531118,CC BY 4.0,CC BY 4.0,NA,"Disintegration (DELTA), 20 items, 1-5. 156 Croatian young adults (19-25) in a 7-day diary study; trait measures from the intake.","@misc{https://doi.org/10.5281/zenodo.24531118,
   doi = {10.5281/ZENODO.24531118},
   url = {https://zenodo.org/doi/10.5281/zenodo.24531118},
   author = {anonymised delta.rum, },
@@ -19701,6 +19764,102 @@ fan_2026_drm_dominance,NA,10.6084/m9.figshare.35233924,"Fan, H. (2026). SES&inte
   title = {SES&amp;inter&amp;affect},
   publisher = {figshare},
   year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+fanetya_2025_pt_app_continuance,NA,10.5281/zenodo.15490553,"Fanetya, S., Yuniastri, A., Pardede, S., & Cassandra, C. (2025). Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15490553",https://zenodo.org/records/15490553,CC BY 4.0,CC BY 4.0,NA,"Public transport app (JakLingko), UTAUT2: continuance intention. 378 public transport passengers in Greater Jakarta who use the JakLingko mobile app, Indonesian Google Forms survey built on UTAUT2 (Fanetya et al. 2025, Zenodo). 5 items, 1-6 agreement; 378 respondents, 1,890 responses.","@misc{https://doi.org/10.5281/zenodo.15490553,
+  doi = {10.5281/ZENODO.15490553},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15490553},
+  author = {Fanetya, Sarah and Yuniastri, Alysha and Pardede, Sarah and Cassandra, Cadelina},
+  keywords = {Public Transport Mobile Application, Continuance Intention, Public Transportation, JakLingko Application, Modified UTAUT2},
+  language = {id},
+  title = {Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+fanetya_2025_pt_app_effort,NA,10.5281/zenodo.15490553,"Fanetya, S., Yuniastri, A., Pardede, S., & Cassandra, C. (2025). Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15490553",https://zenodo.org/records/15490553,CC BY 4.0,CC BY 4.0,NA,"Public transport app (JakLingko), UTAUT2: effort expectancy. 378 public transport passengers in Greater Jakarta who use the JakLingko mobile app, Indonesian Google Forms survey built on UTAUT2 (Fanetya et al. 2025, Zenodo). 5 items, 1-6 agreement; 378 respondents, 1,890 responses.","@misc{https://doi.org/10.5281/zenodo.15490553,
+  doi = {10.5281/ZENODO.15490553},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15490553},
+  author = {Fanetya, Sarah and Yuniastri, Alysha and Pardede, Sarah and Cassandra, Cadelina},
+  keywords = {Public Transport Mobile Application, Continuance Intention, Public Transportation, JakLingko Application, Modified UTAUT2},
+  language = {id},
+  title = {Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+fanetya_2025_pt_app_facilitating,NA,10.5281/zenodo.15490553,"Fanetya, S., Yuniastri, A., Pardede, S., & Cassandra, C. (2025). Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15490553",https://zenodo.org/records/15490553,CC BY 4.0,CC BY 4.0,NA,"Public transport app (JakLingko), UTAUT2: facilitating conditions. 378 public transport passengers in Greater Jakarta who use the JakLingko mobile app, Indonesian Google Forms survey built on UTAUT2 (Fanetya et al. 2025, Zenodo). 5 items, 1-6 agreement; 378 respondents, 1,890 responses.","@misc{https://doi.org/10.5281/zenodo.15490553,
+  doi = {10.5281/ZENODO.15490553},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15490553},
+  author = {Fanetya, Sarah and Yuniastri, Alysha and Pardede, Sarah and Cassandra, Cadelina},
+  keywords = {Public Transport Mobile Application, Continuance Intention, Public Transportation, JakLingko Application, Modified UTAUT2},
+  language = {id},
+  title = {Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+fanetya_2025_pt_app_habit,NA,10.5281/zenodo.15490553,"Fanetya, S., Yuniastri, A., Pardede, S., & Cassandra, C. (2025). Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15490553",https://zenodo.org/records/15490553,CC BY 4.0,CC BY 4.0,NA,"Public transport app (JakLingko), UTAUT2: habit. 378 public transport passengers in Greater Jakarta who use the JakLingko mobile app, Indonesian Google Forms survey built on UTAUT2 (Fanetya et al. 2025, Zenodo). 5 items, 1-6 agreement; 378 respondents, 1,890 responses.","@misc{https://doi.org/10.5281/zenodo.15490553,
+  doi = {10.5281/ZENODO.15490553},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15490553},
+  author = {Fanetya, Sarah and Yuniastri, Alysha and Pardede, Sarah and Cassandra, Cadelina},
+  keywords = {Public Transport Mobile Application, Continuance Intention, Public Transportation, JakLingko Application, Modified UTAUT2},
+  language = {id},
+  title = {Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+fanetya_2025_pt_app_hedonic,NA,10.5281/zenodo.15490553,"Fanetya, S., Yuniastri, A., Pardede, S., & Cassandra, C. (2025). Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15490553",https://zenodo.org/records/15490553,CC BY 4.0,CC BY 4.0,NA,"Public transport app (JakLingko), UTAUT2: hedonic motivation. 378 public transport passengers in Greater Jakarta who use the JakLingko mobile app, Indonesian Google Forms survey built on UTAUT2 (Fanetya et al. 2025, Zenodo). 5 items, 1-6 agreement; 378 respondents, 1,890 responses.","@misc{https://doi.org/10.5281/zenodo.15490553,
+  doi = {10.5281/ZENODO.15490553},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15490553},
+  author = {Fanetya, Sarah and Yuniastri, Alysha and Pardede, Sarah and Cassandra, Cadelina},
+  keywords = {Public Transport Mobile Application, Continuance Intention, Public Transportation, JakLingko Application, Modified UTAUT2},
+  language = {id},
+  title = {Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+fanetya_2025_pt_app_performance,NA,10.5281/zenodo.15490553,"Fanetya, S., Yuniastri, A., Pardede, S., & Cassandra, C. (2025). Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15490553",https://zenodo.org/records/15490553,CC BY 4.0,CC BY 4.0,NA,"Public transport app (JakLingko), UTAUT2: performance expectancy. 378 public transport passengers in Greater Jakarta who use the JakLingko mobile app, Indonesian Google Forms survey built on UTAUT2 (Fanetya et al. 2025, Zenodo). 5 items, 1-6 agreement; 378 respondents, 1,890 responses.","@misc{https://doi.org/10.5281/zenodo.15490553,
+  doi = {10.5281/ZENODO.15490553},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15490553},
+  author = {Fanetya, Sarah and Yuniastri, Alysha and Pardede, Sarah and Cassandra, Cadelina},
+  keywords = {Public Transport Mobile Application, Continuance Intention, Public Transportation, JakLingko Application, Modified UTAUT2},
+  language = {id},
+  title = {Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+fanetya_2025_pt_app_price_value,NA,10.5281/zenodo.15490553,"Fanetya, S., Yuniastri, A., Pardede, S., & Cassandra, C. (2025). Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15490553",https://zenodo.org/records/15490553,CC BY 4.0,CC BY 4.0,NA,"Public transport app (JakLingko), UTAUT2: price value. 378 public transport passengers in Greater Jakarta who use the JakLingko mobile app, Indonesian Google Forms survey built on UTAUT2 (Fanetya et al. 2025, Zenodo). 5 items, 1-6 agreement; 378 respondents, 1,890 responses.","@misc{https://doi.org/10.5281/zenodo.15490553,
+  doi = {10.5281/ZENODO.15490553},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15490553},
+  author = {Fanetya, Sarah and Yuniastri, Alysha and Pardede, Sarah and Cassandra, Cadelina},
+  keywords = {Public Transport Mobile Application, Continuance Intention, Public Transportation, JakLingko Application, Modified UTAUT2},
+  language = {id},
+  title = {Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers},
+  publisher = {Zenodo},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+fanetya_2025_pt_app_social_influence,NA,10.5281/zenodo.15490553,"Fanetya, S., Yuniastri, A., Pardede, S., & Cassandra, C. (2025). Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15490553",https://zenodo.org/records/15490553,CC BY 4.0,CC BY 4.0,NA,"Public transport app (JakLingko), UTAUT2: social influence. 378 public transport passengers in Greater Jakarta who use the JakLingko mobile app, Indonesian Google Forms survey built on UTAUT2 (Fanetya et al. 2025, Zenodo). 5 items, 1-6 agreement; 378 respondents, 1,890 responses.","@misc{https://doi.org/10.5281/zenodo.15490553,
+  doi = {10.5281/ZENODO.15490553},
+  url = {https://zenodo.org/doi/10.5281/zenodo.15490553},
+  author = {Fanetya, Sarah and Yuniastri, Alysha and Pardede, Sarah and Cassandra, Cadelina},
+  keywords = {Public Transport Mobile Application, Continuance Intention, Public Transportation, JakLingko Application, Modified UTAUT2},
+  language = {id},
+  title = {Questionnaire Dataset for The Study on Determinants of Continuous Use Intention for Public Transport Mobile Apps Among Jakarta Passengers},
+  publisher = {Zenodo},
+  year = {2025},
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
@@ -28775,6 +28934,50 @@ hollibaugh_2024_ambition_reasons,NA,10.7910/DVN/PAQ3NG,"Hollibaugh, Gary; Miles,
   year = {2024}
 }
 ",
+hollis_2021_author_recognition,NA,10.5522/04/14743347,"Hollis, H. (2021). Fiction and Nonfiction print exposure, Narrative Transportation, Critical Thinking Disposition, and Epistemological Orientation, questionnaire responses [Data set]. University College London. https://doi.org/10.5522/04/14743347",https://doi.org/10.5522/04/14743347,CC BY-NC 4.0,CC BY-NC 4.0,NA,"Print exposure, Author Recognition Test (200 names: fiction authors, non-fiction authors and foils, not distinguished in the file). 335 adults in a pre-registered online study of fiction and non-fiction reading exposure and critical thinking (Hollis 2021, UCL Research Data Repository; PhD research). 200 items, 1 = name ticked, 0 = not ticked; 335 respondents, 67,000 responses.","@misc{https://doi.org/10.5522/04/14743347,
+  doi = {10.5522/04/14743347},
+  url = {https://rdr.ucl.ac.uk/articles/dataset/Fiction_and_Nonfiction_print_exposure_Narrative_Transportation_Critical_Thinking_Disposition_and_Epistemological_Orientation_questionnaire_responses/14743347},
+  author = {Hollis, Helena},
+  keywords = {Library and Information Studies, FOS: Media and communications},
+  title = {Fiction and Nonfiction print exposure, Narrative Transportation, Critical Thinking Disposition, and Epistemological Orientation, questionnaire responses},
+  publisher = {University College London},
+  year = {2021},
+  copyright = {Creative Commons Attribution Non Commercial 4.0 International}
+}
+",
+hollis_2021_critical_thinking_disp,NA,10.5522/04/14743347,"Hollis, H. (2021). Fiction and Nonfiction print exposure, Narrative Transportation, Critical Thinking Disposition, and Epistemological Orientation, questionnaire responses [Data set]. University College London. https://doi.org/10.5522/04/14743347",https://doi.org/10.5522/04/14743347,CC BY-NC 4.0,CC BY-NC 4.0,NA,"Critical thinking disposition (critical openness, reflective scepticism), CTDS. 335 adults in a pre-registered online study of fiction and non-fiction reading exposure and critical thinking (Hollis 2021, UCL Research Data Repository; PhD research). 11 items, 1-5; 335 respondents, 3,685 responses.","@misc{https://doi.org/10.5522/04/14743347,
+  doi = {10.5522/04/14743347},
+  url = {https://rdr.ucl.ac.uk/articles/dataset/Fiction_and_Nonfiction_print_exposure_Narrative_Transportation_Critical_Thinking_Disposition_and_Epistemological_Orientation_questionnaire_responses/14743347},
+  author = {Hollis, Helena},
+  keywords = {Library and Information Studies, FOS: Media and communications},
+  title = {Fiction and Nonfiction print exposure, Narrative Transportation, Critical Thinking Disposition, and Epistemological Orientation, questionnaire responses},
+  publisher = {University College London},
+  year = {2021},
+  copyright = {Creative Commons Attribution Non Commercial 4.0 International}
+}
+",
+hollis_2021_epistemic_orientation,NA,10.5522/04/14743347,"Hollis, H. (2021). Fiction and Nonfiction print exposure, Narrative Transportation, Critical Thinking Disposition, and Epistemological Orientation, questionnaire responses [Data set]. University College London. https://doi.org/10.5522/04/14743347",https://doi.org/10.5522/04/14743347,CC BY-NC 4.0,CC BY-NC 4.0,NA,"Epistemological orientation (absolutism, multiplism, evaluativism). 335 adults in a pre-registered online study of fiction and non-fiction reading exposure and critical thinking (Hollis 2021, UCL Research Data Repository; PhD research). 19 items, 1-6; 324 respondents, 6,156 responses.","@misc{https://doi.org/10.5522/04/14743347,
+  doi = {10.5522/04/14743347},
+  url = {https://rdr.ucl.ac.uk/articles/dataset/Fiction_and_Nonfiction_print_exposure_Narrative_Transportation_Critical_Thinking_Disposition_and_Epistemological_Orientation_questionnaire_responses/14743347},
+  author = {Hollis, Helena},
+  keywords = {Library and Information Studies, FOS: Media and communications},
+  title = {Fiction and Nonfiction print exposure, Narrative Transportation, Critical Thinking Disposition, and Epistemological Orientation, questionnaire responses},
+  publisher = {University College London},
+  year = {2021},
+  copyright = {Creative Commons Attribution Non Commercial 4.0 International}
+}
+",
+hollis_2021_narrative_transport,NA,10.5522/04/14743347,"Hollis, H. (2021). Fiction and Nonfiction print exposure, Narrative Transportation, Critical Thinking Disposition, and Epistemological Orientation, questionnaire responses [Data set]. University College London. https://doi.org/10.5522/04/14743347",https://doi.org/10.5522/04/14743347,CC BY-NC 4.0,CC BY-NC 4.0,NA,"Narrative transportation, fantasy items of the Interpersonal Reactivity Index; two reverse-keyed items shipped as answered. 335 adults in a pre-registered online study of fiction and non-fiction reading exposure and critical thinking (Hollis 2021, UCL Research Data Repository; PhD research). 6 items, 1-5; 335 respondents, 2,010 responses.","@misc{https://doi.org/10.5522/04/14743347,
+  doi = {10.5522/04/14743347},
+  url = {https://rdr.ucl.ac.uk/articles/dataset/Fiction_and_Nonfiction_print_exposure_Narrative_Transportation_Critical_Thinking_Disposition_and_Epistemological_Orientation_questionnaire_responses/14743347},
+  author = {Hollis, Helena},
+  keywords = {Library and Information Studies, FOS: Media and communications},
+  title = {Fiction and Nonfiction print exposure, Narrative Transportation, Critical Thinking Disposition, and Epistemological Orientation, questionnaire responses},
+  publisher = {University College London},
+  year = {2021},
+  copyright = {Creative Commons Attribution Non Commercial 4.0 International}
+}
+",
 holzknecht_2022_listening,NA,10.7910/DVN/WWN1TS,"Holzknecht, F. (2022). Repeating the listening text: effects on student performance, metacognitive processing, and anxiety [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/WWN1TS",https://doi.org/10.7910/DVN/WWN1TS,CC0 1.0,CC0 1.0,NA,"English listening test, 30 items in four tasks (two multiple-choice tasks of 6 items, two note-form tasks of 9 items); each student heard two tasks once and two twice, 0/1; treat = 1 when the task was heard twice (answer after the second listening); N = 306 secondary-school students taking an English listening test; treat.","@misc{https://doi.org/10.7910/dvn/wwn1ts,
   doi = {10.7910/DVN/WWN1TS},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/WWN1TS},
@@ -33032,6 +33235,39 @@ isi_insomnia_wang2025,10.1177/183449092413107,NA,"Wang, W., Shen, X., Guo, X., L
   pages = {18344909241310783}
 }
 ",
+iskandar_2026_ageism_attitudes,NA,10.6084/m9.figshare.33136064,"Iskandar, K. (2026). Together against ageism- Gen-Z perspective- Dataset- Multinational [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33136064",https://doi.org/10.6084/m9.figshare.33136064,CC BY 4.0,CC BY 4.0,NA,"Cultural and gendered ageism, attitude statements (mixed wording, none reversed). 3,630 university students, mostly aged 18-25, in Egypt, Jordan, Palestine, Bahrain, Bangladesh, Oman, Saudi Arabia, Nigeria and 16 other countries; English Google Forms survey, November 2023 to July 2026 (Iskandar 2026, figshare). 28 items, 1-5 agreement; 3,630 respondents, 101,640 responses.","@misc{https://doi.org/10.6084/m9.figshare.33136064,
+  doi = {10.6084/M9.FIGSHARE.33136064},
+  url = {https://figshare.com/articles/dataset/Together_against_ageism-_Gen-Z_perspective-_Dataset-_Multinational/33136064},
+  author = {Iskandar, Katia},
+  keywords = {Public health not elsewhere classified},
+  title = {Together against ageism- Gen-Z perspective- Dataset- Multinational},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+iskandar_2026_ageist_behaviors,NA,10.6084/m9.figshare.33136064,"Iskandar, K. (2026). Together against ageism- Gen-Z perspective- Dataset- Multinational [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33136064",https://doi.org/10.6084/m9.figshare.33136064,CC BY 4.0,CC BY 4.0,NA,"Ageist behaviours toward old people (positive and negative). 3,630 university students, mostly aged 18-25, in Egypt, Jordan, Palestine, Bahrain, Bangladesh, Oman, Saudi Arabia, Nigeria and 16 other countries; English Google Forms survey, November 2023 to July 2026 (Iskandar 2026, figshare). 17 items, 1 = never, 2 = sometimes, 3 = usually; 3,630 respondents, 61,710 responses.","@misc{https://doi.org/10.6084/m9.figshare.33136064,
+  doi = {10.6084/M9.FIGSHARE.33136064},
+  url = {https://figshare.com/articles/dataset/Together_against_ageism-_Gen-Z_perspective-_Dataset-_Multinational/33136064},
+  author = {Iskandar, Katia},
+  keywords = {Public health not elsewhere classified},
+  title = {Together against ageism- Gen-Z perspective- Dataset- Multinational},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+iskandar_2026_aging_facts_quiz,NA,10.6084/m9.figshare.33136064,"Iskandar, K. (2026). Together against ageism- Gen-Z perspective- Dataset- Multinational [Data set]. figshare. https://doi.org/10.6084/m9.figshare.33136064",https://doi.org/10.6084/m9.figshare.33136064,CC BY 4.0,CC BY 4.0,NA,"Knowledge about aging, 12 true/false statements from Palmore's Facts on Aging Quiz; shipped as answered, not scored for correctness. 3,630 university students, mostly aged 18-25, in Egypt, Jordan, Palestine, Bahrain, Bangladesh, Oman, Saudi Arabia, Nigeria and 16 other countries; English Google Forms survey, November 2023 to July 2026 (Iskandar 2026, figshare). 12 items, 1 = True, 0 = False; 3,630 respondents, 43,560 responses.","@misc{https://doi.org/10.6084/m9.figshare.33136064,
+  doi = {10.6084/M9.FIGSHARE.33136064},
+  url = {https://figshare.com/articles/dataset/Together_against_ageism-_Gen-Z_perspective-_Dataset-_Multinational/33136064},
+  author = {Iskandar, Katia},
+  keywords = {Public health not elsewhere classified},
+  title = {Together against ageism- Gen-Z perspective- Dataset- Multinational},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
 islam_2021_bai,NA,10.17632/6szgbkpzn8.1,"Islam, M. (2021). Modifiable and nonmodifiable factors associated with anxiety, depression, and stress after one year of the COVID-19 pandemic [Data set]. Mendeley Data, V1. https://doi.org/10.17632/6szgbkpzn8.1",https://data.mendeley.com/datasets/6szgbkpzn8/1,CC BY 4.0,CC BY 4.0,NA,"Beck Anxiety Inventory (21 items), 0-3; 1,899 adults in Bangladesh, May-June 2021; cov_sex, cov_age, cov_education, cov_mental_history, cov_division, cov_urban, cov_living_with, cov_profession, cov_frontliner, cov_married, cov_has_children, cov_covid_infected, cov_family_covid, cov_family_covid_death, cov_vaccinated, cov_vaccine_interest (codes; labels in the .sav).","@misc{https://doi.org/10.17632/6szgbkpzn8.1,
   doi = {10.17632/6SZGBKPZN8.1},
   url = {https://data.mendeley.com/datasets/6szgbkpzn8/1},
@@ -36005,6 +36241,8 @@ kazarovytska_2026_ingroup_event_valence,10.1037/pspi0000513,NA,"Kazarovytska, F.
 ",
 kazarovytska_2026_ingroup_scales,10.1037/pspi0000513,NA,"Kazarovytska, F., Árnadóttir, K., D'Ottone, S., Halabi, S., Clarke, E., Sharma, S., Heidrich, V., & Imhoff, R. (2026). Do people across the world want to remember positive ingroup histories?Journal of Personality and Social Psychology, 131(1), 99–122.",https://osf.io/3w6ap/overview,CC BY 4.0,CC BY 4.0,NA,"Group-identity scales: National Identification, Collective Narcissism, Historical Continuity, PIVO"," @article{Kazarovytska_2026, title={Do people across the world want to remember positive ingroup histories?}, volume={131}, ISSN={0022-3514}, url={http://dx.doi.org/10.1037/pspi0000513}, DOI={10.1037/pspi0000513}, number={1}, journal={Journal of Personality and Social Psychology}, publisher={American Psychological Association (APA)}, author={Kazarovytska, Fiona and Árnadóttir, Katrín and D’Ottone, Silvana and Halabi, Slieman and Clarke, Edward and Sharma, Suryodaya and Heidrich, Verena and Imhoff, Roland}, year={2026}, month=July, pages={99–122} }
 ",
+keller_2016_odor_ratings,10.1186/s12868-016-0287-2,NA,"Keller, A., & Vosshall, L. B. (2016). Olfactory perception of chemically diverse molecules. BMC Neuroscience, 17, 55. https://doi.org/10.1186/s12868-016-0287-2",https://doi.org/10.1186/s12868-016-0287-2,CC BY 4.0,CC BY 4.0,NA,"Odour ratings of 480 molecules, each at two dilutions in paraffin oil, by 55 adults in New York (2013-2014). For each of 1,000 vials a person said whether they could smell anything and, if so, whether they knew the smell, then rated intensity, pleasantness, familiarity and 20 descriptors (edible, bakery, sweet, fruit, fish, garlic, spices, cold, sour, burnt, acid, warm, musky, sweaty, ammonia/urinous, decayed, wood, grass, flower, chemical) on 0-100 sliders. Stimulus-norms shape (irw#2983): id = molecule x dilution (960 stimuli), item = the judgement (25), rater = participant; 40 stimuli were presented in two vials (trial_replicate). 1,045,936 rows."," @article{Keller_2016, title={Olfactory perception of chemically diverse molecules}, volume={17}, ISSN={1471-2202}, url={http://dx.doi.org/10.1186/s12868-016-0287-2}, DOI={10.1186/s12868-016-0287-2}, number={1}, journal={BMC Neuroscience}, publisher={Springer Science and Business Media LLC}, author={Keller, Andreas and Vosshall, Leslie B.}, year={2016}, month=Aug }
+",
 kellstedt_2017_civic_action,10.1017/S0007123416000600,10.7910/DVN/SRC9HN,"Kellstedt, P. M., Ramirez, M. D., Vedlitz, A., & Zahran, S. (2019). Does political sophistication minimize value conflict? Evidence from a heteroskedastic graded IRT model of opinions toward climate change. British Journal of Political Science, 49(4), 1309-1332. Replication data: https://doi.org/10.7910/DVN/SRC9HN",https://doi.org/10.7910/DVN/SRC9HN,CC0 1.0,CC0 1.0,NA,"Twelve yes/no items on political and environmental actions taken (contacted an official, signed a petition, attended a meeting, donated, volunteered), 0/1; 2004 US national telephone survey, N = 1,093 adults; cov_gender, cov_age, cov_education, cov_ideology, cov_income."," @article{V_ssing_2017, title={Information Behavior and Political Preferences}, volume={49}, ISSN={1469-2112}, url={http://dx.doi.org/10.1017/S0007123416000600}, DOI={10.1017/s0007123416000600}, number={2}, journal={British Journal of Political Science}, publisher={Cambridge University Press (CUP)}, author={Vössing, Konstantin and Weber, Till}, year={2017}, month=Mar, pages={533–556} }
 ",
 kellstedt_2017_climate_effects,10.1017/S0007123416000600,10.7910/DVN/SRC9HN,"Kellstedt, P. M., Ramirez, M. D., Vedlitz, A., & Zahran, S. (2019). Does political sophistication minimize value conflict? Evidence from a heteroskedastic graded IRT model of opinions toward climate change. British Journal of Political Science, 49(4), 1309-1332. Replication data: https://doi.org/10.7910/DVN/SRC9HN",https://doi.org/10.7910/DVN/SRC9HN,CC0 1.0,CC0 1.0,NA,"Six items on expected climate-change effects on the respondent (health, finances, immediate family) and the state (public health, economy, environment), 1-4; 2004 US national telephone survey, N = 1,093 adults; cov_gender, cov_age, cov_education, cov_ideology, cov_income."," @article{V_ssing_2017, title={Information Behavior and Political Preferences}, volume={49}, ISSN={1469-2112}, url={http://dx.doi.org/10.1017/S0007123416000600}, DOI={10.1017/s0007123416000600}, number={2}, journal={British Journal of Political Science}, publisher={Cambridge University Press (CUP)}, author={Vössing, Konstantin and Weber, Till}, year={2017}, month=Mar, pages={533–556} }
@@ -36398,6 +36636,12 @@ khan_2021_religious_orientation,NA,10.7910/DVN/GQEFOI,"Khan, S. (2021). Replicat
   year = {2021}
 }
 ",
+khan_2022_employee_green_behavior,10.3389/fpsyg.2022.836109,10.3389/fpsyg.2022.836109,"Khan, N. U., Cheng, J., Yasir, M., Saufi, R. A., Nawi, N. C., & Bazkiaei, H. A. (2022). Antecedents of Employee Green Behavior in the Hospitality Industry. Frontiers in Psychology, 13, 836109. https://doi.org/10.3389/fpsyg.2022.836109",https://doi.org/10.3389/fpsyg.2022.836109.s001,CC BY 4.0,CC BY 4.0,NA,"Employee green behaviour. 224 hotel employees, questionnaire on environmental-specific ethical leadership, psychological green climate and green behaviour (Khan et al. 2022, Frontiers in Psychology). 13 items, 1-5; 224 respondents, 2,912 responses."," @article{Khan_2022, title={Antecedents of Employee Green Behavior in the Hospitality Industry}, volume={13}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2022.836109}, DOI={10.3389/fpsyg.2022.836109}, journal={Frontiers in Psychology}, publisher={Frontiers Media SA}, author={Khan, Noor Ullah and Cheng, Jie and Yasir, Muhammad and Saufi, Roselina Ahmad and Nawi, Noorshella Che and Bazkiaei, Hanieh Alipour}, year={2022}, month=June }
+",
+khan_2022_green_climate,10.3389/fpsyg.2022.836109,10.3389/fpsyg.2022.836109,"Khan, N. U., Cheng, J., Yasir, M., Saufi, R. A., Nawi, N. C., & Bazkiaei, H. A. (2022). Antecedents of Employee Green Behavior in the Hospitality Industry. Frontiers in Psychology, 13, 836109. https://doi.org/10.3389/fpsyg.2022.836109",https://doi.org/10.3389/fpsyg.2022.836109.s001,CC BY 4.0,CC BY 4.0,NA,"Psychological green climate. 224 hotel employees, questionnaire on environmental-specific ethical leadership, psychological green climate and green behaviour (Khan et al. 2022, Frontiers in Psychology). 8 items, 1-5; 224 respondents, 1,792 responses."," @article{Khan_2022, title={Antecedents of Employee Green Behavior in the Hospitality Industry}, volume={13}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2022.836109}, DOI={10.3389/fpsyg.2022.836109}, journal={Frontiers in Psychology}, publisher={Frontiers Media SA}, author={Khan, Noor Ullah and Cheng, Jie and Yasir, Muhammad and Saufi, Roselina Ahmad and Nawi, Noorshella Che and Bazkiaei, Hanieh Alipour}, year={2022}, month=June }
+",
+khan_2022_green_ethical_leadership,10.3389/fpsyg.2022.836109,10.3389/fpsyg.2022.836109,"Khan, N. U., Cheng, J., Yasir, M., Saufi, R. A., Nawi, N. C., & Bazkiaei, H. A. (2022). Antecedents of Employee Green Behavior in the Hospitality Industry. Frontiers in Psychology, 13, 836109. https://doi.org/10.3389/fpsyg.2022.836109",https://doi.org/10.3389/fpsyg.2022.836109.s001,CC BY 4.0,CC BY 4.0,NA,"Environmental-specific ethical leadership. 224 hotel employees, questionnaire on environmental-specific ethical leadership, psychological green climate and green behaviour (Khan et al. 2022, Frontiers in Psychology). 10 items, 1-5; 224 respondents, 2,240 responses."," @article{Khan_2022, title={Antecedents of Employee Green Behavior in the Hospitality Industry}, volume={13}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2022.836109}, DOI={10.3389/fpsyg.2022.836109}, journal={Frontiers in Psychology}, publisher={Frontiers Media SA}, author={Khan, Noor Ullah and Cheng, Jie and Yasir, Muhammad and Saufi, Roselina Ahmad and Nawi, Noorshella Che and Bazkiaei, Hanieh Alipour}, year={2022}, month=June }
+",
 khan_2023_inspiration,NA,10.7910/DVN/CC2HL8,"Khan, S. (2023). Inspiring Followers to Follow: Perceiving Purpose and Motivation behind Ethical Behavior and a Quest for 'Ethical' Leadership in the Organization [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CC2HL8",https://doi.org/10.7910/DVN/CC2HL8,CC0 1.0,CC0 1.0,NA,"Felt inspiration after the vignette, 6 items; 6 items, 1-7 (didn't feel anything-felt very strongly); 176 participants in a six-condition vignette experiment on moral exemplars in organisations; covariates: cov_condition, cov_gender, cov_age_group, cov_education, cov_job_status, cov_work_experience.","@misc{https://doi.org/10.7910/dvn/cc2hl8,
   doi = {10.7910/DVN/CC2HL8},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/CC2HL8},
@@ -36426,6 +36670,39 @@ khan_2023_perceived_purpose,NA,10.7910/DVN/CC2HL8,"Khan, S. (2023). Inspiring Fo
   title = {Inspiring Followers to Follow: Perceiving Purpose and Motivation behind Ethical Behavior and a Quest for ‘Ethical’ Leadership in the Organization},
   publisher = {Harvard Dataverse},
   year = {2023}
+}
+",
+khan_2025_flood_response_efficacy,NA,10.6084/m9.figshare.28545959,"Khan, M. A., Zia, A., Merill, S., Koliba, C., Soares, R., Shrum, T. R., Quainoo, R., & Balerna, J. (2025). What shapes flood risk perception? A comparative study of individual perception compared with FEMA flood risk maps in the U.S. [Data set]. figshare. https://doi.org/10.6084/m9.figshare.28545959",https://doi.org/10.6084/m9.figshare.28545959,CC BY 4.0,CC BY 4.0,NA,"Flood risk: perceived response efficacy (officials, evacuation, government support). 780 US adults recruited on Prolific, National Water Hazard Risk Perception survey built on protection motivation theory (Khan et al. 2025, figshare). 6 items, 1-10; 780 respondents, 4,653 responses.","@misc{https://doi.org/10.6084/m9.figshare.28545959,
+  doi = {10.6084/M9.FIGSHARE.28545959},
+  url = {https://figshare.com/articles/dataset/What_shapes_flood_risk_perception_A_comparative_study_of_individual_perception_compared_with_FEMA_flood_risk_maps_in_the_U_S_/28545959},
+  author = {Khan, Masood Ali and Zia, Asim and Merill, Scott and Koliba, Christopher and Soares, Rodrigo and Shrum, Trisha Renee and Quainoo, Ruth and Balerna, Jessica},
+  keywords = {Econometric and statistical methods, Environmental management, Geoscience data visualisation, Natural hazards},
+  title = {What shapes flood risk perception? A comparative study of individual perception compared with FEMA flood risk maps in the U.S.},
+  publisher = {figshare},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+khan_2025_flood_self_efficacy,NA,10.6084/m9.figshare.28545959,"Khan, M. A., Zia, A., Merill, S., Koliba, C., Soares, R., Shrum, T. R., Quainoo, R., & Balerna, J. (2025). What shapes flood risk perception? A comparative study of individual perception compared with FEMA flood risk maps in the U.S. [Data set]. figshare. https://doi.org/10.6084/m9.figshare.28545959",https://doi.org/10.6084/m9.figshare.28545959,CC BY 4.0,CC BY 4.0,NA,"Flood risk: perceived self-efficacy for protective action and evacuation. 780 US adults recruited on Prolific, National Water Hazard Risk Perception survey built on protection motivation theory (Khan et al. 2025, figshare). 10 items, 1-10; 780 respondents, 7,764 responses.","@misc{https://doi.org/10.6084/m9.figshare.28545959,
+  doi = {10.6084/M9.FIGSHARE.28545959},
+  url = {https://figshare.com/articles/dataset/What_shapes_flood_risk_perception_A_comparative_study_of_individual_perception_compared_with_FEMA_flood_risk_maps_in_the_U_S_/28545959},
+  author = {Khan, Masood Ali and Zia, Asim and Merill, Scott and Koliba, Christopher and Soares, Rodrigo and Shrum, Trisha Renee and Quainoo, Ruth and Balerna, Jessica},
+  keywords = {Econometric and statistical methods, Environmental management, Geoscience data visualisation, Natural hazards},
+  title = {What shapes flood risk perception? A comparative study of individual perception compared with FEMA flood risk maps in the U.S.},
+  publisher = {figshare},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+khan_2025_flood_severity,NA,10.6084/m9.figshare.28545959,"Khan, M. A., Zia, A., Merill, S., Koliba, C., Soares, R., Shrum, T. R., Quainoo, R., & Balerna, J. (2025). What shapes flood risk perception? A comparative study of individual perception compared with FEMA flood risk maps in the U.S. [Data set]. figshare. https://doi.org/10.6084/m9.figshare.28545959",https://doi.org/10.6084/m9.figshare.28545959,CC BY 4.0,CC BY 4.0,NA,"Flood risk: perceived severity. 780 US adults recruited on Prolific, National Water Hazard Risk Perception survey built on protection motivation theory (Khan et al. 2025, figshare). 7 items, 1-10; 780 respondents, 5,437 responses.","@misc{https://doi.org/10.6084/m9.figshare.28545959,
+  doi = {10.6084/M9.FIGSHARE.28545959},
+  url = {https://figshare.com/articles/dataset/What_shapes_flood_risk_perception_A_comparative_study_of_individual_perception_compared_with_FEMA_flood_risk_maps_in_the_U_S_/28545959},
+  author = {Khan, Masood Ali and Zia, Asim and Merill, Scott and Koliba, Christopher and Soares, Rodrigo and Shrum, Trisha Renee and Quainoo, Ruth and Balerna, Jessica},
+  keywords = {Econometric and statistical methods, Environmental management, Geoscience data visualisation, Natural hazards},
+  title = {What shapes flood risk perception? A comparative study of individual perception compared with FEMA flood risk maps in the U.S.},
+  publisher = {figshare},
+  year = {2025},
+  copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
 khashaba_2023_waste_attitude,NA,10.7910/DVN/TN3UNW,"Khashaba, E. (2023). Effect of waste management intervention program on knowledge attitude and practice (KAP) of nurses and house keepers: A quasi-experimental study in Mansoura Emergency Hospital, Egypt [Dataset]. Harvard Dataverse. https://doi.org/10.7910/DVN/TN3UNW",https://doi.org/10.7910/DVN/TN3UNW,CC0 1.0,CC0 1.0,NA,"A 10-item hospital waste-management attitude battery scored 1 = desirable response, answered by the same 133 nurses and housekeepers before and after the intervention (wave 1 = pre, wave 2 = post). The 0/1 coding is correctness-style throughout: where an item is reverse-worded (attending training programs is waste of time), 1 is disagreement, so the direction is uniform despite the value labels differing by item.","@misc{https://doi.org/10.7910/dvn/tn3unw,
@@ -51206,6 +51483,18 @@ ogden_2022_dass21,10.1371/journal.pone.0271609,NA,"Ogden RS, Piovesan A (2022) H
 ",
 ogden_2022_tlx,10.1371/journal.pone.0271609,NA,"Ogden RS, Piovesan A (2022) How long was it for you? Memories of the duration of the UK covid-19 lockdown. PLoS ONE 17(7): e0271609. https://doi.org/10.1371/journal.pone.0271609",https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0271609.s001,CC BY 4.0,CC BY 4.0,NA,"Modified NASA-TLX for an average day over the lockdown year, 6 items, 1-5. 767 UK adults surveyed online one year after the first covid-19 national lockdown. Covariates: age, gender, covid risk, shielding."," @article{Ogden_2022, title={How long was it for you? Memories of the duration of the UK covid-19 lockdown}, volume={17}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0271609}, DOI={10.1371/journal.pone.0271609}, number={7}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Ogden, Ruth S. and Piovesan, Andrea}, editor={Triberti, Stefano}, year={2022}, month=July, pages={e0271609} }
 ",
+ogunfowokan_2023_wb_staff_attitude,10.12688/f1000research.141545.1,10.5281/zenodo.10019951,"Ogunfowokan, A. A., Titilayo, A., Adeleke, A. G., Samson-Akpan, P. E., Garba, S. N., Orisadare, M. A., Olatubi, M. I., Salau, O. R., et al. (2023). Sexual Violence Whistleblowing Intention by Higher Education Students and Staff [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10019951",https://zenodo.org/records/10019951,CC BY 4.0,CC BY 4.0,NA,"Attitude toward internal whistleblowing on sexual violence, staff. 3,094 academic and non-academic staff in 18 Nigerian higher education institutions, paper questionnaire on reporting sexual violence through internal whistleblowing channels (Ogunfowokan et al. 2023, Zenodo; F1000Research data note). 10 items, 1 = not true, 2 = moderately true, 3 = very true; 3,094 respondents, 30,940 responses."," @article{Ogunfowokan_2023, title={Intention for internal whistleblowing to report sexual violence in higher education institutions: a Nigerian national study}, volume={12}, ISSN={2046-1402}, url={http://dx.doi.org/10.12688/f1000research.141545.1}, DOI={10.12688/f1000research.141545.1}, journal={F1000Research}, publisher={F1000 Research Ltd}, author={Ogunfowokan, Adesola A. and Garba, Saleh N. and Orisadare, Monica A. and Adeleke, Ayobami G. and Samson-Akpan, Patience E. and Olatubi, Mathew O. and Salau, Omowumi R. and Titilayo, Ayotunde}, year={2023}, month=Oct, pages={1351} }
+",
+ogunfowokan_2023_wb_staff_retaliation,10.12688/f1000research.141545.1,10.5281/zenodo.10019951,"Ogunfowokan, A. A., Titilayo, A., Adeleke, A. G., Samson-Akpan, P. E., Garba, S. N., Orisadare, M. A., Olatubi, M. I., Salau, O. R., et al. (2023). Sexual Violence Whistleblowing Intention by Higher Education Students and Staff [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10019951",https://zenodo.org/records/10019951,CC BY 4.0,CC BY 4.0,NA,"Expected negative consequences of reporting sexual violence, staff. 3,094 academic and non-academic staff in 18 Nigerian higher education institutions, paper questionnaire on reporting sexual violence through internal whistleblowing channels (Ogunfowokan et al. 2023, Zenodo; F1000Research data note). 7 items, 1 = not likely, 2 = moderately likely, 3 = very likely; 3,094 respondents, 21,658 responses."," @article{Ogunfowokan_2023, title={Intention for internal whistleblowing to report sexual violence in higher education institutions: a Nigerian national study}, volume={12}, ISSN={2046-1402}, url={http://dx.doi.org/10.12688/f1000research.141545.1}, DOI={10.12688/f1000research.141545.1}, journal={F1000Research}, publisher={F1000 Research Ltd}, author={Ogunfowokan, Adesola A. and Garba, Saleh N. and Orisadare, Monica A. and Adeleke, Ayobami G. and Samson-Akpan, Patience E. and Olatubi, Mathew O. and Salau, Omowumi R. and Titilayo, Ayotunde}, year={2023}, month=Oct, pages={1351} }
+",
+ogunfowokan_2023_wb_staff_subj_norm,10.12688/f1000research.141545.1,10.5281/zenodo.10019951,"Ogunfowokan, A. A., Titilayo, A., Adeleke, A. G., Samson-Akpan, P. E., Garba, S. N., Orisadare, M. A., Olatubi, M. I., Salau, O. R., et al. (2023). Sexual Violence Whistleblowing Intention by Higher Education Students and Staff [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10019951",https://zenodo.org/records/10019951,CC BY 4.0,CC BY 4.0,NA,"Subjective norm for whistleblowing on sexual violence (pride of nine reference groups), staff. 3,094 academic and non-academic staff in 18 Nigerian higher education institutions, paper questionnaire on reporting sexual violence through internal whistleblowing channels (Ogunfowokan et al. 2023, Zenodo; F1000Research data note). 9 items, 1 = not proud, 2 = slightly proud, 3 = very proud; 3,094 respondents, 27,846 responses."," @article{Ogunfowokan_2023, title={Intention for internal whistleblowing to report sexual violence in higher education institutions: a Nigerian national study}, volume={12}, ISSN={2046-1402}, url={http://dx.doi.org/10.12688/f1000research.141545.1}, DOI={10.12688/f1000research.141545.1}, journal={F1000Research}, publisher={F1000 Research Ltd}, author={Ogunfowokan, Adesola A. and Garba, Saleh N. and Orisadare, Monica A. and Adeleke, Ayobami G. and Samson-Akpan, Patience E. and Olatubi, Mathew O. and Salau, Omowumi R. and Titilayo, Ayotunde}, year={2023}, month=Oct, pages={1351} }
+",
+ogunfowokan_2023_wb_stu_attitude,10.12688/f1000research.141545.1,10.5281/zenodo.10019951,"Ogunfowokan, A. A., Titilayo, A., Adeleke, A. G., Samson-Akpan, P. E., Garba, S. N., Orisadare, M. A., Olatubi, M. I., Salau, O. R., et al. (2023). Sexual Violence Whistleblowing Intention by Higher Education Students and Staff [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10019951",https://zenodo.org/records/10019951,CC BY 4.0,CC BY 4.0,NA,"Attitude toward whistleblowing on sexual violence, students. 21,567 students in 18 Nigerian higher education institutions, paper questionnaire on reporting sexual violence through internal whistleblowing channels (Ogunfowokan et al. 2023, Zenodo; F1000Research data note). 10 items, 1 = not true, 2 = moderately true, 3 = very true; 21,567 respondents, 215,670 responses."," @article{Ogunfowokan_2023, title={Intention for internal whistleblowing to report sexual violence in higher education institutions: a Nigerian national study}, volume={12}, ISSN={2046-1402}, url={http://dx.doi.org/10.12688/f1000research.141545.1}, DOI={10.12688/f1000research.141545.1}, journal={F1000Research}, publisher={F1000 Research Ltd}, author={Ogunfowokan, Adesola A. and Garba, Saleh N. and Orisadare, Monica A. and Adeleke, Ayobami G. and Samson-Akpan, Patience E. and Olatubi, Mathew O. and Salau, Omowumi R. and Titilayo, Ayotunde}, year={2023}, month=Oct, pages={1351} }
+",
+ogunfowokan_2023_wb_stu_retaliation,10.12688/f1000research.141545.1,10.5281/zenodo.10019951,"Ogunfowokan, A. A., Titilayo, A., Adeleke, A. G., Samson-Akpan, P. E., Garba, S. N., Orisadare, M. A., Olatubi, M. I., Salau, O. R., et al. (2023). Sexual Violence Whistleblowing Intention by Higher Education Students and Staff [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10019951",https://zenodo.org/records/10019951,CC BY 4.0,CC BY 4.0,NA,"Expected negative consequences of reporting sexual violence, students. 21,567 students in 18 Nigerian higher education institutions, paper questionnaire on reporting sexual violence through internal whistleblowing channels (Ogunfowokan et al. 2023, Zenodo; F1000Research data note). 6 items, 1 = not likely, 2 = moderately likely, 3 = very likely; 21,567 respondents, 129,402 responses."," @article{Ogunfowokan_2023, title={Intention for internal whistleblowing to report sexual violence in higher education institutions: a Nigerian national study}, volume={12}, ISSN={2046-1402}, url={http://dx.doi.org/10.12688/f1000research.141545.1}, DOI={10.12688/f1000research.141545.1}, journal={F1000Research}, publisher={F1000 Research Ltd}, author={Ogunfowokan, Adesola A. and Garba, Saleh N. and Orisadare, Monica A. and Adeleke, Ayobami G. and Samson-Akpan, Patience E. and Olatubi, Mathew O. and Salau, Omowumi R. and Titilayo, Ayotunde}, year={2023}, month=Oct, pages={1351} }
+",
+ogunfowokan_2023_wb_stu_subj_norm,10.12688/f1000research.141545.1,10.5281/zenodo.10019951,"Ogunfowokan, A. A., Titilayo, A., Adeleke, A. G., Samson-Akpan, P. E., Garba, S. N., Orisadare, M. A., Olatubi, M. I., Salau, O. R., et al. (2023). Sexual Violence Whistleblowing Intention by Higher Education Students and Staff [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10019951",https://zenodo.org/records/10019951,CC BY 4.0,CC BY 4.0,NA,"Subjective norm for whistleblowing on sexual violence (pride of nine reference groups), students. 21,567 students in 18 Nigerian higher education institutions, paper questionnaire on reporting sexual violence through internal whistleblowing channels (Ogunfowokan et al. 2023, Zenodo; F1000Research data note). 9 items, 1 = not proud, 2 = slightly proud, 3 = very proud; 21,567 respondents, 194,102 responses."," @article{Ogunfowokan_2023, title={Intention for internal whistleblowing to report sexual violence in higher education institutions: a Nigerian national study}, volume={12}, ISSN={2046-1402}, url={http://dx.doi.org/10.12688/f1000research.141545.1}, DOI={10.12688/f1000research.141545.1}, journal={F1000Research}, publisher={F1000 Research Ltd}, author={Ogunfowokan, Adesola A. and Garba, Saleh N. and Orisadare, Monica A. and Adeleke, Ayobami G. and Samson-Akpan, Patience E. and Olatubi, Mathew O. and Salau, Omowumi R. and Titilayo, Ayotunde}, year={2023}, month=Oct, pages={1351} }
+",
 ojelabi_2019_sf36,10.1371/journal.pone.0223043,NA,"Ojelabi AO, Bamgboye AE, Ling J (2019). Preference-based measure of health-related quality of life and its determinants in sickle cell disease in Nigeria. PLOS ONE, 14(10), e0223043. https://doi.org/10.1371/journal.pone.0223043",https://doi.org/10.1371/journal.pone.0223043.s001,CC BY 4.0,CC BY 4.0,NA,"SF-36 raw items (36 items), sickle cell disease patients, N=200"," @article{Ojelabi_2019, title={Preference-based measure of health-related quality of life and its determinants in sickle cell disease in Nigeria}, volume={14}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0223043}, DOI={10.1371/journal.pone.0223043}, number={11}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Ojelabi, Adedokun Oluwafemi and Bamgboye, Afolabi Elijah and Ling, Jonathan}, editor={Stillwaggon, Eileen}, year={2019}, month=Nov, pages={e0223043} }
 ",
 okamura_2018_burnout,10.1371/journal.pone.0202277,NA,"Okamura T, Shimmei M, Takase A, Toishiba S, Hayashida K, Yumiyama T, et al. (2018) A positive attitude towards provision of end-of-life care may protect against burnout: Burnout and religion in a super-aging society. PLoS ONE.",https://doi.org/10.1371/journal.pone.0202277.s001,CC BY 4.0,CC BY 4.0,NA,"17-item Japanese Burnout Index (1-5 Likert), from a survey of N=261 nurses/care workers in Japan on burnout and religion in end-of-life care."," @article{Okamura_2018, title={A positive attitude towards provision of end-of-life care may protect against burnout: Burnout and religion in a super-aging society}, volume={13}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0202277}, DOI={10.1371/journal.pone.0202277}, number={8}, journal={PLOS ONE}, publisher={Public Library of Science (PLoS)}, author={Okamura, Tsuyoshi and Shimmei, Masaya and Takase, Akinori and Toishiba, Shiho and Hayashida, Kojun and Yumiyama, Tatsuya and Ogawa, Yukan}, editor={Galletta, Maura}, year={2018}, month=Aug, pages={e0202277} }
@@ -56036,7 +56325,7 @@ Forrest, Christopher, 2021, ""PROMIS Pediatric Measure Evaluation"", https://doi
   year = {2021}
 }
 ",
-PROMISPME_Forrest_2021_LS_Children,NA,10.7910/DVN/QOO7QX,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
+PROMISPME_Forrest_2021_LS_Children,10.7910/DVN/QOO7QX,NA,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
 Forrest, C. B., Devine, J., Bevans, K. B., Becker, B. D., Carle, A. C., Teneralli, R. E., ... & Ravens-Sieberer, U. (2018). Development and psychometric evaluation of the PROMIS Pediatric Life Satisfaction item banks, child-report, and parent-proxy editions. Quality of Life Research, 27(1), 217-234.
 Forrest, C. B., Bevans, K. B., Pratiwadi, R., Moon, J., Teneralli, R. E., Minton, J. M., & Tucker, C. A. (2014). Development of the PROMIS® pediatric global health (PGH-7) measure. Quality of Life Research, 23(4), 1221-1231.
 Forrest, C. B., Ravens-Sieberer, U., Devine, J., Becker, B. D., Teneralli, R. E., Moon, J., ... & Bevans, K. B. (2018). Development and evaluation of the PROMIS® pediatric positive affect item bank, child-report and parent-proxy editions. Journal of happiness studies, 19(3), 699-718.
@@ -56052,7 +56341,7 @@ Forrest, Christopher, 2021, ""PROMIS Pediatric Measure Evaluation"", https://doi
   year = {2021}
 }
 ",
-PROMISPME_Forrest_2021_LS_Proxy,NA,10.7910/DVN/QOO7QX,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
+PROMISPME_Forrest_2021_LS_Proxy,10.7910/DVN/QOO7QX,NA,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
 Forrest, C. B., Devine, J., Bevans, K. B., Becker, B. D., Carle, A. C., Teneralli, R. E., ... & Ravens-Sieberer, U. (2018). Development and psychometric evaluation of the PROMIS Pediatric Life Satisfaction item banks, child-report, and parent-proxy editions. Quality of Life Research, 27(1), 217-234.
 Forrest, C. B., Bevans, K. B., Pratiwadi, R., Moon, J., Teneralli, R. E., Minton, J. M., & Tucker, C. A. (2014). Development of the PROMIS® pediatric global health (PGH-7) measure. Quality of Life Research, 23(4), 1221-1231.
 Forrest, C. B., Ravens-Sieberer, U., Devine, J., Becker, B. D., Teneralli, R. E., Moon, J., ... & Bevans, K. B. (2018). Development and evaluation of the PROMIS® pediatric positive affect item bank, child-report and parent-proxy editions. Journal of happiness studies, 19(3), 699-718.
@@ -56068,7 +56357,7 @@ Forrest, Christopher, 2021, ""PROMIS Pediatric Measure Evaluation"", https://doi
   year = {2021}
 }
 ",
-PROMISPME_Forrest_2021_MP_Children,NA,10.7910/DVN/QOO7QX,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
+PROMISPME_Forrest_2021_MP_Children,10.7910/DVN/QOO7QX,NA,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
 Forrest, C. B., Devine, J., Bevans, K. B., Becker, B. D., Carle, A. C., Teneralli, R. E., ... & Ravens-Sieberer, U. (2018). Development and psychometric evaluation of the PROMIS Pediatric Life Satisfaction item banks, child-report, and parent-proxy editions. Quality of Life Research, 27(1), 217-234.
 Forrest, C. B., Bevans, K. B., Pratiwadi, R., Moon, J., Teneralli, R. E., Minton, J. M., & Tucker, C. A. (2014). Development of the PROMIS® pediatric global health (PGH-7) measure. Quality of Life Research, 23(4), 1221-1231.
 Forrest, C. B., Ravens-Sieberer, U., Devine, J., Becker, B. D., Teneralli, R. E., Moon, J., ... & Bevans, K. B. (2018). Development and evaluation of the PROMIS® pediatric positive affect item bank, child-report and parent-proxy editions. Journal of happiness studies, 19(3), 699-718.
@@ -56084,7 +56373,7 @@ Forrest, Christopher, 2021, ""PROMIS Pediatric Measure Evaluation"", https://doi
   year = {2021}
 }
 ",
-PROMISPME_Forrest_2021_MP_Proxy,NA,10.7910/DVN/QOO7QX,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
+PROMISPME_Forrest_2021_MP_Proxy,10.7910/DVN/QOO7QX,NA,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
 Forrest, C. B., Devine, J., Bevans, K. B., Becker, B. D., Carle, A. C., Teneralli, R. E., ... & Ravens-Sieberer, U. (2018). Development and psychometric evaluation of the PROMIS Pediatric Life Satisfaction item banks, child-report, and parent-proxy editions. Quality of Life Research, 27(1), 217-234.
 Forrest, C. B., Bevans, K. B., Pratiwadi, R., Moon, J., Teneralli, R. E., Minton, J. M., & Tucker, C. A. (2014). Development of the PROMIS® pediatric global health (PGH-7) measure. Quality of Life Research, 23(4), 1221-1231.
 Forrest, C. B., Ravens-Sieberer, U., Devine, J., Becker, B. D., Teneralli, R. E., Moon, J., ... & Bevans, K. B. (2018). Development and evaluation of the PROMIS® pediatric positive affect item bank, child-report and parent-proxy editions. Journal of happiness studies, 19(3), 699-718.
@@ -56148,7 +56437,7 @@ Forrest, Christopher, 2021, ""PROMIS Pediatric Measure Evaluation"", https://doi
   year = {2021}
 }
 ",
-PROMISPME_Forrest_2021_PosAff_Proxy,NA,10.7910/DVN/QOO7QX,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
+PROMISPME_Forrest_2021_PosAff_Proxy,10.7910/DVN/QOO7QX,NA,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
 Forrest, C. B., Devine, J., Bevans, K. B., Becker, B. D., Carle, A. C., Teneralli, R. E., ... & Ravens-Sieberer, U. (2018). Development and psychometric evaluation of the PROMIS Pediatric Life Satisfaction item banks, child-report, and parent-proxy editions. Quality of Life Research, 27(1), 217-234.
 Forrest, C. B., Bevans, K. B., Pratiwadi, R., Moon, J., Teneralli, R. E., Minton, J. M., & Tucker, C. A. (2014). Development of the PROMIS® pediatric global health (PGH-7) measure. Quality of Life Research, 23(4), 1221-1231.
 Forrest, C. B., Ravens-Sieberer, U., Devine, J., Becker, B. D., Teneralli, R. E., Moon, J., ... & Bevans, K. B. (2018). Development and evaluation of the PROMIS® pediatric positive affect item bank, child-report and parent-proxy editions. Journal of happiness studies, 19(3), 699-718.
@@ -56164,7 +56453,7 @@ Forrest, Christopher, 2021, ""PROMIS Pediatric Measure Evaluation"", https://doi
   year = {2021}
 }
 ",
-PROMISPME_Forrest_2021_Psych_Children,NA,10.7910/DVN/QOO7QX,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
+PROMISPME_Forrest_2021_Psych_Children,10.7910/DVN/QOO7QX,NA,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
 Forrest, C. B., Devine, J., Bevans, K. B., Becker, B. D., Carle, A. C., Teneralli, R. E., ... & Ravens-Sieberer, U. (2018). Development and psychometric evaluation of the PROMIS Pediatric Life Satisfaction item banks, child-report, and parent-proxy editions. Quality of Life Research, 27(1), 217-234.
 Forrest, C. B., Bevans, K. B., Pratiwadi, R., Moon, J., Teneralli, R. E., Minton, J. M., & Tucker, C. A. (2014). Development of the PROMIS® pediatric global health (PGH-7) measure. Quality of Life Research, 23(4), 1221-1231.
 Forrest, C. B., Ravens-Sieberer, U., Devine, J., Becker, B. D., Teneralli, R. E., Moon, J., ... & Bevans, K. B. (2018). Development and evaluation of the PROMIS® pediatric positive affect item bank, child-report and parent-proxy editions. Journal of happiness studies, 19(3), 699-718.
@@ -56180,7 +56469,7 @@ Forrest, Christopher, 2021, ""PROMIS Pediatric Measure Evaluation"", https://doi
   year = {2021}
 }
 ",
-PROMISPME_Forrest_2021_Psych_Proxy,NA,10.7910/DVN/QOO7QX,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
+PROMISPME_Forrest_2021_Psych_Proxy,10.7910/DVN/QOO7QX,NA,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
 Forrest, C. B., Devine, J., Bevans, K. B., Becker, B. D., Carle, A. C., Teneralli, R. E., ... & Ravens-Sieberer, U. (2018). Development and psychometric evaluation of the PROMIS Pediatric Life Satisfaction item banks, child-report, and parent-proxy editions. Quality of Life Research, 27(1), 217-234.
 Forrest, C. B., Bevans, K. B., Pratiwadi, R., Moon, J., Teneralli, R. E., Minton, J. M., & Tucker, C. A. (2014). Development of the PROMIS® pediatric global health (PGH-7) measure. Quality of Life Research, 23(4), 1221-1231.
 Forrest, C. B., Ravens-Sieberer, U., Devine, J., Becker, B. D., Teneralli, R. E., Moon, J., ... & Bevans, K. B. (2018). Development and evaluation of the PROMIS® pediatric positive affect item bank, child-report and parent-proxy editions. Journal of happiness studies, 19(3), 699-718.
@@ -56196,7 +56485,7 @@ Forrest, Christopher, 2021, ""PROMIS Pediatric Measure Evaluation"", https://doi
   year = {2021}
 }
 ",
-PROMISPME_Forrest_2021_Strength_Children,NA,10.7910/DVN/QOO7QX,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
+PROMISPME_Forrest_2021_Strength_Children,10.7910/DVN/QOO7QX,NA,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
 Forrest, C. B., Devine, J., Bevans, K. B., Becker, B. D., Carle, A. C., Teneralli, R. E., ... & Ravens-Sieberer, U. (2018). Development and psychometric evaluation of the PROMIS Pediatric Life Satisfaction item banks, child-report, and parent-proxy editions. Quality of Life Research, 27(1), 217-234.
 Forrest, C. B., Bevans, K. B., Pratiwadi, R., Moon, J., Teneralli, R. E., Minton, J. M., & Tucker, C. A. (2014). Development of the PROMIS® pediatric global health (PGH-7) measure. Quality of Life Research, 23(4), 1221-1231.
 Forrest, C. B., Ravens-Sieberer, U., Devine, J., Becker, B. D., Teneralli, R. E., Moon, J., ... & Bevans, K. B. (2018). Development and evaluation of the PROMIS® pediatric positive affect item bank, child-report and parent-proxy editions. Journal of happiness studies, 19(3), 699-718.
@@ -56212,7 +56501,7 @@ Forrest, Christopher, 2021, ""PROMIS Pediatric Measure Evaluation"", https://doi
   year = {2021}
 }
 ",
-PROMISPME_Forrest_2021_Strength_Proxy,NA,10.7910/DVN/QOO7QX,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
+PROMISPME_Forrest_2021_Strength_Proxy,10.7910/DVN/QOO7QX,NA,"Bevans, K. B., Riley, A. W., Landgraf, J. M., Carle, A. C., Teneralli, R. E., Fiese, B. H., ... & Forrest, C. B. (2017). Children’s family experiences: development of the PROMIS® pediatric family relationships measures. Quality of Life Research, 26(11), 3011-3023.
 Forrest, C. B., Devine, J., Bevans, K. B., Becker, B. D., Carle, A. C., Teneralli, R. E., ... & Ravens-Sieberer, U. (2018). Development and psychometric evaluation of the PROMIS Pediatric Life Satisfaction item banks, child-report, and parent-proxy editions. Quality of Life Research, 27(1), 217-234.
 Forrest, C. B., Bevans, K. B., Pratiwadi, R., Moon, J., Teneralli, R. E., Minton, J. M., & Tucker, C. A. (2014). Development of the PROMIS® pediatric global health (PGH-7) measure. Quality of Life Research, 23(4), 1221-1231.
 Forrest, C. B., Ravens-Sieberer, U., Devine, J., Becker, B. D., Teneralli, R. E., Moon, J., ... & Bevans, K. B. (2018). Development and evaluation of the PROMIS® pediatric positive affect item bank, child-report and parent-proxy editions. Journal of happiness studies, 19(3), 699-718.
@@ -77460,6 +77749,39 @@ yeoh_2026_tri,NA,10.17632/543mzz9rt2.1,Angie Yeoh; Caryn Kholia (2026). The Effe
   title = {The Effect of AI Virtual Hosts in Live Streaming and Brand Trust on Consumer Purchase Intention},
   publisher = {Mendeley Data},
   year = {2026}
+}
+",
+yglesias_2026_critical_thinking,NA,10.6084/m9.figshare.32670012,"Yglesias-Alva, L. A., Meregildo-Gómez, R., Mas-Sandoval, H. G., Aguilar-Armas, H. M., Arbulú, M., Estrada-Yglesias, L. M., Arambulo-Zapata, W. J., & Rodríguez-Mendoza, P. (2026). Metacognition and Academic Engagement: The Mediating Role of Critical Thinking Disposition in University Students [Data set]. figshare. https://doi.org/10.6084/m9.figshare.32670012",https://doi.org/10.6084/m9.figshare.32670012,CC BY 4.0,CC BY 4.0,NA,"Critical thinking disposition. 1,195 university students in Trujillo, Peru, cross-sectional Spanish-language survey (Yglesias-Alva et al. 2026, figshare). 11 items, 1-5; 1,195 respondents, 13,145 responses.","@misc{https://doi.org/10.6084/m9.figshare.32670012,
+  doi = {10.6084/M9.FIGSHARE.32670012},
+  url = {https://figshare.com/articles/dataset/_b_Metacognition_and_Academic_Engagement_The_ediating_RRuthole_of_Critical_Thinking_Disposition_in_University_Students_b_/32670012},
+  author = {Yglesias-Alva, Lucy Angelica and Meregildo-Gómez, Ruth and Mas-Sandoval, Héctor Grober and Aguilar-Armas, Haydee Mercedes and Arbulú, Marco and Estrada-Yglesias, Lucy Marisol and Arambulo-Zapata, Walter Javier and Rodríguez-Mendoza, Patricia and Vera-Calmet, Velia Graciela and Alarcón García, Roger Ernesto},
+  keywords = {Technical writing, Curriculum and pedagogy not elsewhere classified, Higher education, Professional education and training, Technical, further and workplace education},
+  title = {<b>Metacognition and Academic Engagement: The Mediating Role of Critical Thinking Disposition in University Students</b>},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+yglesias_2026_engagement,NA,10.6084/m9.figshare.32670012,"Yglesias-Alva, L. A., Meregildo-Gómez, R., Mas-Sandoval, H. G., Aguilar-Armas, H. M., Arbulú, M., Estrada-Yglesias, L. M., Arambulo-Zapata, W. J., & Rodríguez-Mendoza, P. (2026). Metacognition and Academic Engagement: The Mediating Role of Critical Thinking Disposition in University Students [Data set]. figshare. https://doi.org/10.6084/m9.figshare.32670012",https://doi.org/10.6084/m9.figshare.32670012,CC BY 4.0,CC BY 4.0,NA,"Academic engagement (vigor, dedication, absorption), 17 items. 1,195 university students in Trujillo, Peru, cross-sectional Spanish-language survey (Yglesias-Alva et al. 2026, figshare). 17 items, stored 1-7; 1,195 respondents, 20,315 responses.","@misc{https://doi.org/10.6084/m9.figshare.32670012,
+  doi = {10.6084/M9.FIGSHARE.32670012},
+  url = {https://figshare.com/articles/dataset/_b_Metacognition_and_Academic_Engagement_The_ediating_RRuthole_of_Critical_Thinking_Disposition_in_University_Students_b_/32670012},
+  author = {Yglesias-Alva, Lucy Angelica and Meregildo-Gómez, Ruth and Mas-Sandoval, Héctor Grober and Aguilar-Armas, Haydee Mercedes and Arbulú, Marco and Estrada-Yglesias, Lucy Marisol and Arambulo-Zapata, Walter Javier and Rodríguez-Mendoza, Patricia and Vera-Calmet, Velia Graciela and Alarcón García, Roger Ernesto},
+  keywords = {Technical writing, Curriculum and pedagogy not elsewhere classified, Higher education, Professional education and training, Technical, further and workplace education},
+  title = {<b>Metacognition and Academic Engagement: The Mediating Role of Critical Thinking Disposition in University Students</b>},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+yglesias_2026_metacognition,NA,10.6084/m9.figshare.32670012,"Yglesias-Alva, L. A., Meregildo-Gómez, R., Mas-Sandoval, H. G., Aguilar-Armas, H. M., Arbulú, M., Estrada-Yglesias, L. M., Arambulo-Zapata, W. J., & Rodríguez-Mendoza, P. (2026). Metacognition and Academic Engagement: The Mediating Role of Critical Thinking Disposition in University Students [Data set]. figshare. https://doi.org/10.6084/m9.figshare.32670012",https://doi.org/10.6084/m9.figshare.32670012,CC BY 4.0,CC BY 4.0,NA,"Metacognitive strategies (self-awareness, self-regulation, evaluation). 1,195 university students in Trujillo, Peru, cross-sectional Spanish-language survey (Yglesias-Alva et al. 2026, figshare). 12 items, 1-5; 1,195 respondents, 14,340 responses.","@misc{https://doi.org/10.6084/m9.figshare.32670012,
+  doi = {10.6084/M9.FIGSHARE.32670012},
+  url = {https://figshare.com/articles/dataset/_b_Metacognition_and_Academic_Engagement_The_ediating_RRuthole_of_Critical_Thinking_Disposition_in_University_Students_b_/32670012},
+  author = {Yglesias-Alva, Lucy Angelica and Meregildo-Gómez, Ruth and Mas-Sandoval, Héctor Grober and Aguilar-Armas, Haydee Mercedes and Arbulú, Marco and Estrada-Yglesias, Lucy Marisol and Arambulo-Zapata, Walter Javier and Rodríguez-Mendoza, Patricia and Vera-Calmet, Velia Graciela and Alarcón García, Roger Ernesto},
+  keywords = {Technical writing, Curriculum and pedagogy not elsewhere classified, Higher education, Professional education and training, Technical, further and workplace education},
+  title = {<b>Metacognition and Academic Engagement: The Mediating Role of Critical Thinking Disposition in University Students</b>},
+  publisher = {figshare},
+  year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
 }
 ",
 yi_2019_heritage_authenticity,NA,10.17632/fhjv5y3vyp.1,Yi X (2019). Dataset on perceived authenticity and place attachment  [Data set]. Mendeley Data. https://doi.org/10.17632/fhjv5y3vyp.1,https://data.mendeley.com/datasets/fhjv5y3vyp,CC BY 4.0,CC BY 4.0,NA,"Perceived object-based authenticity of the heritage site (buildings, inner design, environment, costumes, appliances, plus paintings at Yongding or stories at Kaiping); 7-point, 7 items, 1-7. 761 tourists at two Chinese World Heritage sites, Yongding earth buildings (July 2017, 365) and Kaiping watchtowers and villages (April 2019, 396), survey on perceived authenticity, place attachment and loyalty (Yi 2019, Mendeley Data).","@misc{https://doi.org/10.17632/fhjv5y3vyp.1,

@@ -19,11 +19,16 @@ anunciacao_2025_personality_order,Derived_License,conflict,CC BY 4.0,Permission 
 anunciacao_2025_personality_persistence,Derived_License,conflict,CC BY 4.0,Permission via Email
 anunciacao_2025_personality_succorance,Derived_License,conflict,CC BY 4.0,Permission via Email
 Aspirations_Sonmez_2022,Original_License,conflict,Permission via Email,Missing (NA)
-barreraosorio_2022_pprs_language,Original_License,fill,NA,CC0 1.0
-barreraosorio_2022_pprs_math,Original_License,fill,NA,CC0 1.0
 brain_hemisphere,Original_License,conflict,Permission via Email,Missing (NA)
+bratt_2026_discrimination_experiences,Original_License,fill,NA,CC BY 4.0
 broadband_inventories,Original_License,conflict,Permission via Email,Missing (NA)
+caruso_2026_aitcs_cooperation,Original_License,fill,NA,CC BY 4.0
+caruso_2026_aitcs_coordination,Original_License,fill,NA,CC BY 4.0
+caruso_2026_aitcs_partnership,Original_License,fill,NA,CC BY 4.0
+casas_2026_math_anxiety,Original_License,fill,NA,CC BY 4.0
+casas_2026_math_self_efficacy,Original_License,fill,NA,CC BY 4.0
 cdm_timss07,Description,conflict,Subsample of TIMSS 2007 grade 4 mathematics items from Austria (booklets 4 and 5) with Q matrix,Subsample of TIMSS items from Australia with Q matrix
+CFC_Balaji_2019,DOI__for_paper_,fill,NA,10.7910/DVN/1KDJTZ
 close_relationships,Original_License,conflict,Permission via Email,Missing (NA)
 COACH_Chen_2022_CSQ,Description,conflict,"Consultation Satisfaction Questionnaire short form (CSQ-9), items 1-8, 5-point agree-disagree",Client Satisfaction Questionnaire 8-item
 colombia_2023_politics_anticorruption,Derived_License,conflict,Custom,Permission via Email
@@ -63,29 +68,12 @@ colombia_2023_politics_wellbeing,Derived_License,conflict,Custom,Permission via 
 conner_2017_vitality,Description,conflict,"SF-36 Vitality (energy/fatigue) subscale, 4 items scored 0-100 in steps of 20 (6 ordinal levels), baseline/follow-up, N=171. The 'worn out' and 'tired' items are stored already reverse-scored.","Subjective Vitality Scale (4 items, 0-100 continuous), baseline/follow-up, N=171."
 consideration_future_consequences,Original_License,conflict,Permission via Email,Missing (NA)
 cordova2019_clinical_edu_environment,Description,conflict,"Perception of clinical educational environment by physiotherapy interns (PHEEM, 40 items, Chile)","Perception of clinical educational environment by physiotherapy interns (DREEM-based, Chile)"
+deltarum_2026_bfi2,DOI__for_paper_,fill,NA,10.31234/osf.io/e5hma_v1
+deltarum_2026_delta,DOI__for_paper_,fill,NA,10.31234/osf.io/e5hma_v1
 depression_anxiety_stress,Original_License,conflict,Permission via Email,Missing (NA)
-dimaro_2024_angola_math,Original_License,fill,NA,CC0 1.0
-dimaro_2024_angola_portuguese,Original_License,fill,NA,CC0 1.0
 dmirt_forsberg_2024,Derived_License,conflict,GPL-3.0,CC BY 4.0
 dussel_2022_hads14,Description,conflict,"14-item Hospital Anxiety and Depression Scale (HADS-14, 0-3 scale, anxiety and depression subscales combined), from a survey of N=780 French hospital workers during the first COVID-19 wave. Same 780 respondents and responses as dussel_2022_hads, which was built from the Frontiers workbook (figshare 36142158); this table was built from the PLOS ONE deposit (pone.0267032.s003). This version has work location and a 6-level profession grouping; the twin has years in service, years since diploma, depression history, hospital site and the 21-level profession variable. Anyone pooling across tables should use only one of each pair.","14-item Hospital Anxiety and Depression Scale (HADS-14, 0-3 scale, anxiety and depression subscales combined), from a survey of N=780 French hospital workers during the first COVID-19 wave."
 dussel_2022_pcl17,Description,conflict,"17-item PTSD Checklist (PCL-17, 1-5 scale), from a survey of N=780 French hospital workers during the first COVID-19 wave. Same 780 respondents and responses as dussel_2022_pcl, which was built from the Frontiers workbook (figshare 36142158); this table was built from the PLOS ONE deposit (pone.0267032.s003). This version has work location and a 6-level profession grouping; the twin has years in service, years since diploma, depression history, hospital site and the 21-level profession variable. Anyone pooling across tables should use only one of each pair.","17-item PTSD Checklist (PCL-17, 1-5 scale), from a survey of N=780 French hospital workers during the first COVID-19 wave."
-enamed_2025,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2013_ef_ci,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2013_ef_hg,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2013_ef_lp,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2013_ef_ma,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2014_ef_ci,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2014_ef_hg,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2014_ef_lp,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2014_ef_ma,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2017_ef_ci,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2017_ef_hg,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2017_ef_lp,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2017_ef_ma,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2017_em_ch,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2017_em_cn,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2017_em_lc,Original_License,fill,NA,CC BY-ND 3.0
-encceja_2017_em_mt,Original_License,fill,NA,CC BY-ND 3.0
 encceja_2018_ef_ci,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
 encceja_2018_ef_ci,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 encceja_2018_ef_hg,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
@@ -313,6 +301,14 @@ enkavi_2019_taskswitch,Original_License,conflict,CC BY 4.0,Missing (NA)
 evpromisi_stone_2021_cdiag,Description,conflict,"Study's own 12-item chronic-diagnosis checklist (3 response levels). Not a PROMIS instrument, despite the evpromisi_ prefix.",PROMIS fatigue
 experimental_iq,Original_License,conflict,Permission via Email,Missing (NA)
 face_memory_test,Original_License,conflict,Permission via Email,Missing (NA)
+fanetya_2025_pt_app_continuance,Original_License,fill,NA,CC BY 4.0
+fanetya_2025_pt_app_effort,Original_License,fill,NA,CC BY 4.0
+fanetya_2025_pt_app_facilitating,Original_License,fill,NA,CC BY 4.0
+fanetya_2025_pt_app_habit,Original_License,fill,NA,CC BY 4.0
+fanetya_2025_pt_app_hedonic,Original_License,fill,NA,CC BY 4.0
+fanetya_2025_pt_app_performance,Original_License,fill,NA,CC BY 4.0
+fanetya_2025_pt_app_price_value,Original_License,fill,NA,CC BY 4.0
+fanetya_2025_pt_app_social_influence,Original_License,fill,NA,CC BY 4.0
 feminist_perspectives,Original_License,conflict,Permission via Email,Missing (NA)
 ffm_AGR,Original_License,conflict,Permission via Email,Missing (NA)
 ffm_CSN,Original_License,conflict,Permission via Email,Missing (NA)
@@ -323,7 +319,6 @@ fisher_temperment,Original_License,conflict,Permission via Email,Missing (NA)
 gcbs_brotherton_2013,Original_License,conflict,Permission via Email,Missing (NA)
 gcbs_brotherton_2013_tipi,Original_License,conflict,Permission via Email,Missing (NA)
 gcbs_brotherton_2013_vcl,Original_License,conflict,Permission via Email,Missing (NA)
-gilligan_2022_triage_math,Original_License,fill,NA,CC0 1.0
 grit,Original_License,conflict,Permission via Email,Missing (NA)
 guatemala_2024_homes_avenues,Derived_License,conflict,Custom,Permission via Email
 guatemala_2024_homes_country,Derived_License,conflict,Custom,Permission via Email
@@ -354,214 +349,23 @@ hexaco_ashton_2014_o,Original_License,conflict,Permission via Email,Missing (NA)
 hexaco_ashton_2014_o,URL__for_data_,conflict,http://openpsychometrics.org/_rawdata/,https://ipip.ori.org/newhexaco_pi_key.htm
 hexaco_ashton_2014_x,Original_License,conflict,Permission via Email,Missing (NA)
 hexaco_ashton_2014_x,URL__for_data_,conflict,http://openpsychometrics.org/_rawdata/,https://ipip.ori.org/newhexaco_pi_key.htm
+hollis_2021_author_recognition,Original_License,fill,NA,CC BY-NC 4.0
+hollis_2021_critical_thinking_disp,Original_License,fill,NA,CC BY-NC 4.0
+hollis_2021_epistemic_orientation,Original_License,fill,NA,CC BY-NC 4.0
+hollis_2021_narrative_transport,Original_License,fill,NA,CC BY-NC 4.0
 humor_styles,Original_License,conflict,Permission via Email,Missing (NA)
 hypersensitive_narcissism,Original_License,conflict,Permission via Email,Missing (NA)
 iat_difference,Derived_License,conflict,CC0 1.0,CC BY 4.0
 iat_poverty,Derived_License,conflict,CC0 1.0,CC BY 4.0
 icar_sapa,Derived_License,conflict,CC0 1.0,CC BY 4.0
-inee_2005_excale_g06_ee,Original_License,fill,NA,Custom
-inee_2005_excale_g06_esp,Original_License,fill,NA,Custom
-inee_2005_excale_g06_mat,Original_License,fill,NA,Custom
-inee_2005_excale_g09_ee,Original_License,fill,NA,Custom
-inee_2005_excale_g09_esp,Original_License,fill,NA,Custom
-inee_2005_excale_g09_mat,Original_License,fill,NA,Custom
-inee_2006_excale_g03_civ,Original_License,fill,NA,Custom
-inee_2006_excale_g03_cn,Original_License,fill,NA,Custom
-inee_2006_excale_g03_ee,Original_License,fill,NA,Custom
-inee_2006_excale_g03_esp,Original_License,fill,NA,Custom
-inee_2006_excale_g03_geog,Original_License,fill,NA,Custom
-inee_2006_excale_g03_hist,Original_License,fill,NA,Custom
-inee_2006_excale_g03_mat,Original_License,fill,NA,Custom
-inee_2007_excale_g00_lc,Original_License,fill,NA,Custom
-inee_2007_excale_g00_pm,Original_License,fill,NA,Custom
-inee_2008_excale_g09_bio,Original_License,fill,NA,Custom
-inee_2008_excale_g09_fce,Original_License,fill,NA,Custom
-inee_2009_excale_g06_civ,Original_License,fill,NA,Custom
-inee_2009_excale_g06_cn,Original_License,fill,NA,Custom
-inee_2010_excale_g03_fce,Original_License,fill,NA,Custom
-inee_2010_excale_g12_ee,Original_License,fill,NA,Custom
-inee_2010_excale_g12_fc,Original_License,fill,NA,Custom
-inee_2012_excale_g09_cn,Original_License,fill,NA,Custom
-inee_2013_excale_g06_fce,Original_License,fill,NA,Custom
-inee_2015_planea_g06_lc,Original_License,fill,NA,Custom
-inee_2015_planea_g06_mat,Original_License,fill,NA,Custom
-inee_2015_planea_g09_lc,Original_License,fill,NA,Custom
-inee_2015_planea_g09_mat,Original_License,fill,NA,Custom
-inee_2017_planea_g12_lc,Original_License,fill,NA,Custom
-inee_2017_planea_g12_mat,Original_License,fill,NA,Custom
-inee_2018_planea_g00_lc,Original_License,fill,NA,Custom
-inee_2018_planea_g00_pm,Original_License,fill,NA,Custom
-inee_2018_planea_g06_ee,Original_License,fill,NA,Custom
-inee_2018_planea_g06_fce,Original_License,fill,NA,Custom
-inep_2004_enade_cg12,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg17,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg19,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg23,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg27,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg28,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg35,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg36,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg38,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg5,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg51,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg52,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_cg6,Original_License,fill,NA,CC BY-ND 3.0
-inep_2004_enade_fg,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg14,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg15,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg16,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg20,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg21,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg24,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg30,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg32,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg40,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg54,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg57,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg58,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg59,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg60,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg61,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg62,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg63,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg64,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg7,Original_License,fill,NA,CC BY-ND 3.0
-inep_2005_enade_cg9,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg1,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg13,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg18,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg2,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg22,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg26,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg29,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg39,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg43,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg55,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg65,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg66,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg67,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg68,Original_License,fill,NA,CC BY-ND 3.0
-inep_2006_enade_cg8,Original_License,fill,NA,CC BY-ND 3.0
-inep_2007_enade_cg69,Original_License,fill,NA,CC BY-ND 3.0
-inep_2007_enade_cg70,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg71,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg72,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg73,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg74,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg75,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg76,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg77,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg78,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg79,Original_License,fill,NA,CC BY-ND 3.0
-inep_2008_enade_cg80,Original_License,fill,NA,CC BY-ND 3.0
-inep_2009_enade_cg81,Original_License,fill,NA,CC BY-ND 3.0
-inep_2009_enade_cg82,Original_License,fill,NA,CC BY-ND 3.0
-inep_2009_enade_cg83,Original_License,fill,NA,CC BY-ND 3.0
-inep_2009_enade_cg84,Original_License,fill,NA,CC BY-ND 3.0
-inep_2009_enade_cg85,Original_License,fill,NA,CC BY-ND 3.0
-inep_2009_enade_cg86,Original_License,fill,NA,CC BY-ND 3.0
-inep_2009_enade_cg87,Original_License,fill,NA,CC BY-ND 3.0
-inep_2009_enade_cg88,Original_License,fill,NA,CC BY-ND 3.0
-inep_2009_enade_cg89,Original_License,fill,NA,CC BY-ND 3.0
-inep_2010_enade_cg90,Original_License,fill,NA,CC BY-ND 3.0
-inep_2010_enade_cg91,Original_License,fill,NA,CC BY-ND 3.0
-inep_2010_enade_cg92,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg1401,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg1402,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg1501,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg1502,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg1503,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg1601,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg1602,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg2001,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg2401,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg2402,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg2501,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg3001,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg3002,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg3201,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg3202,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg3501,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg4004,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg4005,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg4006,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg4007,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg4301,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg5401,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg5402,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg5710,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg5901,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg5902,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg6008,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg6009,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg6208,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg6209,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg6214,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg6306,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg6307,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg6310,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg6405,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg701,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg702,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg901,Original_License,fill,NA,CC BY-ND 3.0
-inep_2011_enade_cg902,Original_License,fill,NA,CC BY-ND 3.0
-inep_2012_enade_cg803,Original_License,fill,NA,CC BY-ND 3.0
-inep_2012_enade_cg804,Original_License,fill,NA,CC BY-ND 3.0
-inep_2012_enade_cg93,Original_License,fill,NA,CC BY-ND 3.0
-inep_2012_enade_cg94,Original_License,fill,NA,CC BY-ND 3.0
-inep_2014_enade_cg3502,Original_License,fill,NA,CC BY-ND 3.0
-inep_2014_enade_cg5806,Original_License,fill,NA,CC BY-ND 3.0
-inep_2014_enade_cg5809,Original_License,fill,NA,CC BY-ND 3.0
-inep_2014_enade_cg5814,Original_License,fill,NA,CC BY-ND 3.0
-inep_2014_enade_cg903,Original_License,fill,NA,CC BY-ND 3.0
-inep_2014_enade_cg904,Original_License,fill,NA,CC BY-ND 3.0
-inep_2014_enade_cg905,Original_License,fill,NA,CC BY-ND 3.0
-inep_2014_enade_cg906,Original_License,fill,NA,CC BY-ND 3.0
-inep_2015_enade_cg100,Original_License,fill,NA,CC BY-ND 3.0
-inep_2015_enade_cg101,Original_License,fill,NA,CC BY-ND 3.0
-inep_2015_enade_cg102,Original_License,fill,NA,CC BY-ND 3.0
-inep_2015_enade_cg103,Original_License,fill,NA,CC BY-ND 3.0
-inep_2015_enade_cg104,Original_License,fill,NA,CC BY-ND 3.0
-inep_2015_enade_cg105,Original_License,fill,NA,CC BY-ND 3.0
-inep_2015_enade_cg106,Original_License,fill,NA,CC BY-ND 3.0
-inep_2016_enade_cg95,Original_License,fill,NA,CC BY-ND 3.0
-inep_2017_enade_cg4003,Original_License,fill,NA,CC BY-ND 3.0
-inep_2017_enade_cg6002,Original_License,fill,NA,CC BY-ND 3.0
-inep_2017_enade_cg6407,Original_License,fill,NA,CC BY-ND 3.0
-inep_2017_enade_cg6409,Original_License,fill,NA,CC BY-ND 3.0
-inep_2019_enade_cg6410,Original_License,fill,NA,CC BY-ND 3.0
-inep_2023_enade_cg6411,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg1402,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg1502,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg1602,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg2001,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg2402,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg2501,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg3002,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg3202,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg3502,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg4005,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg4301,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg5402,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg6407,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg702,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg904,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg905,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_cg906,Original_License,fill,NA,CC BY-ND 3.0
-inep_2025_pnd_fg,Original_License,fill,NA,CC BY-ND 3.0
 introversion_extroversion,Original_License,conflict,Permission via Email,Missing (NA)
-invalsi_2013_g02_italian,Original_License,fill,NA,CC BY 4.0
-invalsi_2013_g02_math,Original_License,fill,NA,CC BY 4.0
-invalsi_2013_g05_italian,Original_License,fill,NA,CC BY 4.0
-invalsi_2013_g05_math,Original_License,fill,NA,CC BY 4.0
-invalsi_2013_g08_italian,Original_License,fill,NA,CC BY 4.0
-invalsi_2013_g08_math,Original_License,fill,NA,CC BY 4.0
-invalsi_2013_g10_italian,Original_License,fill,NA,CC BY 4.0
-invalsi_2013_g10_math,Original_License,fill,NA,CC BY 4.0
 ipip_openpsychometrics_ad,Original_License,conflict,Permission via Email,Missing (NA)
 ipip_openpsychometrics_as,Original_License,conflict,Permission via Email,Missing (NA)
 ipip_openpsychometrics_do,Original_License,conflict,Permission via Email,Missing (NA)
 ipip_openpsychometrics_sc,Original_License,conflict,Permission via Email,Missing (NA)
+iskandar_2026_ageism_attitudes,Original_License,fill,NA,CC BY 4.0
+iskandar_2026_ageist_behaviors,Original_License,fill,NA,CC BY 4.0
+iskandar_2026_aging_facts_quiz,Original_License,fill,NA,CC BY 4.0
 joreskog_moustaki_2001,Derived_License,conflict,Custom,Missing (NA)
 joreskog_moustaki_2001,Original_License,conflict,Transcribed from a published table (no data licence),Missing (NA)
 jovanovic_2026_conscientiousness_bfi,Derived_License,conflict,CC BY 4.0,"Permission via Email, CC BY 4.0"
@@ -579,11 +383,14 @@ karabiyik_2020_intentions,Derived_License,conflict,CC0 1.0,CC0
 karabiyik_2020_intentions,Original_License,conflict,CC0 1.0,CC0
 karabiyik_2020_prescriptive_norms,Derived_License,conflict,CC0 1.0,CC0
 karabiyik_2020_prescriptive_norms,Original_License,conflict,CC0 1.0,CC0
+keller_2016_odor_ratings,Original_License,fill,NA,CC BY 4.0
+khan_2022_employee_green_behavior,Original_License,fill,NA,CC BY 4.0
+khan_2022_green_climate,Original_License,fill,NA,CC BY 4.0
+khan_2022_green_ethical_leadership,Original_License,fill,NA,CC BY 4.0
+khan_2025_flood_response_efficacy,Original_License,fill,NA,CC BY 4.0
+khan_2025_flood_self_efficacy,Original_License,fill,NA,CC BY 4.0
+khan_2025_flood_severity,Original_License,fill,NA,CC BY 4.0
 li_2024_bdyz,Description,conflict,"4-item Expressive Suppression subscale of the ERQ (Gross & John, 2003; 1-7 Likert; deposit ships the items labelled 1/2/6/9), same sample as li_2024_fa","4-item body-image scale subset (items 1/2/6/9 only, 1-7 Likert), same sample as li_2024_fa"
-ma_2026_aical_math_g4,Original_License,fill,NA,CC0 1.0
-ma_2026_aical_math_g5,Original_License,fill,NA,CC0 1.0
-ma_2026_aical_math_g6,Original_License,fill,NA,CC0 1.0
-machado_2024_elsrp,Original_License,fill,NA,Permission via Email
 machivallianism_test_main,Original_License,conflict,Permission via Email,Missing (NA)
 machivallianism_test_tipi,Original_License,conflict,Permission via Email,Missing (NA)
 machivallianism_test_vcl,Original_License,conflict,Permission via Email,Missing (NA)
@@ -665,6 +472,12 @@ nature_relatedness,Original_License,conflict,Permission via Email,CC BY 4.0
 nerdy_personality,Original_License,conflict,Permission via Email,CC BY 4.0
 nonverbal_immediacy,Original_License,conflict,Permission via Email,Missing (NA)
 number_pattern_game,Derived_License,conflict,CC0 1.0,CC BY 4.0
+ogunfowokan_2023_wb_staff_attitude,Original_License,fill,NA,CC BY 4.0
+ogunfowokan_2023_wb_staff_retaliation,Original_License,fill,NA,CC BY 4.0
+ogunfowokan_2023_wb_staff_subj_norm,Original_License,fill,NA,CC BY 4.0
+ogunfowokan_2023_wb_stu_attitude,Original_License,fill,NA,CC BY 4.0
+ogunfowokan_2023_wb_stu_retaliation,Original_License,fill,NA,CC BY 4.0
+ogunfowokan_2023_wb_stu_subj_norm,Original_License,fill,NA,CC BY 4.0
 opladen2025_edeq,Description,conflict,Eating Disorder Examination Questionnaire (EDE-Q; 28 items); German clinical sample BN/BDD/IAD N=217; 1-7 as deposited (the deposit's syntax recodes to the usual 0-6); items 13-18 are frequency counts 0-112,Eating Disorder Examination Questionnaire (EDE-Q; 28 items); German clinical sample BN/BDD/IAD N≈211; 0-6 (items 13-18 are frequency counts 0-28+)
 opladen2025_fkg,Description,conflict,"Health/illness-cognition items FKG (20 items, 1-4), probably the Fragebogen zu Körper und Gesundheit (Hiller et al., 1997) -- the deposit never names it; German clinical sample BN/BDD/IAD N=217",Body feelings questionnaire FKG (20 items); German clinical sample BN/BDD/IAD N≈210; 1-4
 opladen2025_fks,Description,conflict,"Fragebogen körperdysmorpher Symptome (FKS; Buhlmann et al., 2009), a German self-report screener for body dysmorphic disorder (17 of 18 items; FKS_2 absent from the deposit); German clinical sample BN/BDD/IAD N=217; 1-5",Body schema questionnaire FKS (17 items); German clinical sample BN/BDD/IAD N≈211; 0-5
@@ -676,109 +489,26 @@ personalitychange_kramer_2025_sa,Original_License,conflict,CC BY 4.0,CC BY-SA 4.
 personalitychange_kramer_2025_sccs,Original_License,conflict,CC BY 4.0,CC BY-SA 4.0
 personalitychange_kramer_2025_si,Original_License,conflict,CC BY 4.0,CC BY-SA 4.0
 personalitychange_kramer_2025_swls,Original_License,conflict,CC BY 4.0,CC BY-SA 4.0
+PROMISPME_Forrest_2021_LS_Children,DOI__for_paper_,fill,NA,10.7910/DVN/QOO7QX
+PROMISPME_Forrest_2021_LS_Proxy,DOI__for_paper_,fill,NA,10.7910/DVN/QOO7QX
+PROMISPME_Forrest_2021_MP_Children,DOI__for_paper_,fill,NA,10.7910/DVN/QOO7QX
+PROMISPME_Forrest_2021_MP_Proxy,DOI__for_paper_,fill,NA,10.7910/DVN/QOO7QX
+PROMISPME_Forrest_2021_PosAff_Proxy,DOI__for_paper_,fill,NA,10.7910/DVN/QOO7QX
+PROMISPME_Forrest_2021_Psych_Children,DOI__for_paper_,fill,NA,10.7910/DVN/QOO7QX
+PROMISPME_Forrest_2021_Psych_Proxy,DOI__for_paper_,fill,NA,10.7910/DVN/QOO7QX
+PROMISPME_Forrest_2021_Strength_Children,DOI__for_paper_,fill,NA,10.7910/DVN/QOO7QX
+PROMISPME_Forrest_2021_Strength_Proxy,DOI__for_paper_,fill,NA,10.7910/DVN/QOO7QX
 protestant_workethic,Original_License,conflict,Permission via Email,Missing (NA)
 psychoneurotic_inventory,Original_License,conflict,Permission via Email,Missing (NA)
 riasec,Original_License,conflict,Permission via Email,Missing (NA)
 rightwing_authoritariansim,Original_License,conflict,Permission via Email,Missing (NA)
 rosenberg_selfesteem,Original_License,conflict,Permission via Email,Missing (NA)
-rossiter_2025_wassce_english,Original_License,fill,NA,CC0 1.0
-rossiter_2025_wassce_math,Original_License,fill,NA,CC0 1.0
 sapa_personality,Derived_License,conflict,CC0 1.0,CC BY 4.0
-sedu_2023_esdiag_g03_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g03_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g04_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g04_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g05_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g05_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g06_cn,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g06_geo,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g06_his,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g06_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g06_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g07_cn,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g07_geo,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g07_his,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g07_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g07_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g08_cn,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g08_geo,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g08_his,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g08_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g08_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g09_cn,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g09_geo,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g09_his,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g09_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g09_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g10_bio,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g10_fis,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g10_geo,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g10_his,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g10_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g10_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g10_qui,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g11_bio,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g11_fis,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g11_geo,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g11_his,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g11_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g11_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g11_qui,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g12_bio,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g12_fis,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g12_geo,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g12_his,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g12_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g12_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2023_esdiag_g12_qui,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g05_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g05_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g09_cn,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g09_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g09_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g12_bio,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g12_fis,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g12_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g12_mt,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebes_g12_qui,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebesalfa_g02_lp,Original_License,fill,NA,CC-BY (unspecified)
-sedu_2025_paebesalfa_g02_mt,Original_License,fill,NA,CC-BY (unspecified)
 sexual_compulsivity,Original_License,conflict,Permission via Email,Missing (NA)
 sexual_selfconcept,Original_License,conflict,Permission via Email,Missing (NA)
 short_dark_triad,Original_License,conflict,Permission via Email,Missing (NA)
-sme_2013_provinha_g02_math,Original_License,fill,NA,CC0 1.0
-sme_2013_provinha_g02_portuguese,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g03_math,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g03_portuguese,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g03_science,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g04_math,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g04_portuguese,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g04_science,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g05_math,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g05_portuguese,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g05_science,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g06_math,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g06_portuguese,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g06_science,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g07_math,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g07_portuguese,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g07_science,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g08_math,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g08_portuguese,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g08_science,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g09_math,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g09_portuguese,Original_License,fill,NA,CC0 1.0
-sme_2017_psp_g09_science,Original_License,fill,NA,CC0 1.0
-sme_2018_psp_g02_math,Original_License,fill,NA,CC0 1.0
-sme_2018_psp_g02_portuguese,Original_License,fill,NA,CC0 1.0
 spelling2pronounce_edwards2023,Original_License,conflict,Permission via Email,Missing (NA)
-tate_2023_rise_tz_english,Original_License,fill,NA,CC BY 4.0
-tate_2023_rise_tz_kiswahili,Original_License,fill,NA,CC BY 4.0
-tate_2023_rise_tz_math,Original_License,fill,NA,CC BY 4.0
-tate_2023_rise_tz_other_subjects,Original_License,fill,NA,CC BY 4.0
 test_taking_patterns_over_time,Derived_License,conflict,CC0 1.0,CC BY 4.0
-thai_2022_rise_vn_literature,Original_License,fill,NA,CC BY 4.0
-thai_2022_rise_vn_math,Original_License,fill,NA,CC BY 4.0
 tma,Original_License,conflict,Permission via Email,Missing (NA)
 transyouth_leshin_2026_parents_anx,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
 transyouth_leshin_2026_parents_dep,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
@@ -787,19 +517,10 @@ transyouth_leshin_2026_parents_support,Original_License,conflict,CC BY-NC 4.0,CC
 transyouth_leshin_2026_youth_anx,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
 transyouth_leshin_2026_youth_dep,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
 transyouth_leshin_2026_youth_posaff,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
-udir_2022_np_g05_english,Original_License,fill,NA,Custom
-udir_2022_np_g05_numeracy,Original_License,fill,NA,Custom
-udir_2022_np_g05_reading,Original_License,fill,NA,Custom
-udir_2022_np_g08_english,Original_License,fill,NA,Custom
-udir_2022_np_g08_numeracy,Original_License,fill,NA,Custom
-udir_2022_np_g08_reading,Original_License,fill,NA,Custom
-udir_2022_np_g09_numeracy,Original_License,fill,NA,Custom
-udir_2022_np_g09_reading,Original_License,fill,NA,Custom
-usaid_2018_lpt_pulaar,Original_License,fill,NA,CC BY 4.0
-usaid_2018_lpt_seereer,Original_License,fill,NA,CC BY 4.0
-usaid_2018_lpt_wolof,Original_License,fill,NA,CC BY 4.0
 vocabulary_iq,Original_License,conflict,Permission via Email,Missing (NA)
 wilkins_2018_phq9,Derived_License,conflict,CC0 1.0,CC0
 wilkins_2018_phq9,Original_License,conflict,CC0 1.0,CC0
-wunderlich_2024_cafqa,Original_License,fill,NA,CC BY-NC 4.0
 xu2024_noncompliance,Original_License,conflict,CC0 1.0,CC0
+yglesias_2026_critical_thinking,Original_License,fill,NA,CC BY 4.0
+yglesias_2026_engagement,Original_License,fill,NA,CC BY 4.0
+yglesias_2026_metacognition,Original_License,fill,NA,CC BY 4.0
