@@ -7,6 +7,35 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-22b — Dryad-only pass with the API key, paced (#3888)
+
+Handoff queue item ("Dryad search from this machine"; the scheduled sweep stays anonymous and fails most Dryad terms).
+Worktree `~/irw-wt/dryad-pass`, branch `ben-domingue/dryad-pass-2026-12-22`.
+
+**Code.** `irw_batch_updated.py`: a per-domain delay for datadryad.org (`DOMAIN_DELAY`, 12 s, `IRW_DRYAD_DELAY` to
+change), a wait-and-retry on 429 for Dryad API calls and downloads (honours `Retry-After`, up to 20 minutes), the Dryad
+licence read from the dataset record when the version has none, and SPDX licence URLs normalised (Dryad rows now read
+`cc0`, not `unknown`). Tests in `tests/test_dryad_pacing.py`.
+
+**Search.** `irw_discover_updated.py --sources dryad`, the 125 `TERM_LIST` terms: all 125 completed, no 403, 1,015
+candidates, 639 new to the ledger (the 68 pilot rows that had failed on 429 among them).
+
+**Triage.** `--retriage --resume`, about nine hours at the paced rate, no 429 at all. 639 rows: 317 human_assistance, 144
+no_usable_file, 76 not_item_response, 66 below_min_n, 13 download_failed (unreadable formats and two server timeouts, none
+rate-limited), 9 pii_suspected, 8 good, 5 error, 1 file_too_large. Step 2b on the 317: 121 recoverable_format, 69
+worth_retrying, 62 human_review (archived to `human_review/human_review_dryad_2026-12-22.csv`), 54 aggregate_continuous,
+11 not_item_response. Licence: 637 cc0, 2 blank. Of the pilot's 68 retried rows: 49 human_assistance, 10
+not_item_response, 3 below_min_n, 3 pii_suspected, 3 download_failed.
+
+**Read.** Dryad is mostly ecology and evolution, and terms such as resilience, personality, depression (inbreeding) and
+coping pull in non-human deposits. A title keyword screen (in the leads file's `note`, a sorting aid only, it misfires
+both ways) marks 49 of the 217 lead rows as likely human-subject, 33 unclear, 135 likely non-human. Of the 8 good rows,
+one is plainly a questionnaire (dryad.0rxwdbs1b, white coat and the doctor-patient relationship, 286 x 30); the others
+are ecological counts or 4-5 column files and need a look before any build.
+
+**Leads:** `leads/dryad_leads_2026-12-22.csv`, 217 rows unworked (8 good, 190 Step-2b leads, 13 download failures, 5
+errors, 1 oversized), likely-human rows first. Nothing built in this run.
+
 ## 2026-12-16h — the repos monthly's two good rows built: 5 tables, 3 with item text
 
 Ben, in-session: "sure" (merge #3934 and build the two good rows of `leads/repos_leads_2026-12-16_monthly.csv`).

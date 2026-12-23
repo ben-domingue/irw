@@ -1,5 +1,17 @@
 # IRW Automated Finding — TODO
 
+## Dryad pass 2026-12-22 (paced, with the API key; BATCH_LOG 2026-12-22b, #3888)
+
+- [x] Pacing and 429 wait for datadryad.org in `irw_batch_updated.py`; Dryad licence now read as `cc0`.
+- [x] Full `TERM_LIST` search (125/125 terms, 1,015 candidates) and triage of the 639 new ones; the pilot's 68
+  rate-limited rows were retried in it.
+- [ ] Work `leads/dryad_leads_2026-12-22.csv` (217 rows): start with the 49 the title screen marks likely human-subject
+  (3 good, 44 Step-2b, 2 unreadable formats), then the 33 unclear. The screen is a sorting aid, not a verdict.
+- [ ] 62 `human_review` rows in `human_review/human_review_dryad_2026-12-22.csv`: unread.
+- [ ] 5 triage `error` rows (reader bugs: "arg must be a list...", "value_name (resp) cannot match...", a cp1252 file):
+  all on non-human deposits; fix only if the same errors show up on other sources.
+- [ ] Still unworked from the pilot: `leads/dryad_leads_2026-12-16.csv` (2 good, 43 Step-2b leads).
+
 ## Repos sweep 2026-12-22 (mode 3, 15 new topics x 9 languages) — 36 tables on the shard 13 draft, no item text
 
 Full write-up in `BATCH_LOG.md` (2026-12-22); leads in `leads/repos_leads_2026-12-22.csv`. Worktree `~/irw-wt/sweep-1222`.
@@ -43,10 +55,10 @@ Full write-up in `BATCH_LOG.md` (2026-12-21). Worktree `~/irw-wt/cafqa-1221`.
 - [x] Check: the ledger's Dryad verdicts stand (15/16 identical with the token). No reset.
 - [x] Pilot: 30 terms, search complete in 190 s with no 403; 204 new candidates triaged, 2 good, 43 Step-2b leads;
   `leads/dryad_leads_2026-12-16.csv` (114 unworked).
-- [ ] 66 pilot rows failed on 429 (Dryad hourly limit): retry them in a paced run (they stayed out of the seen ledger).
-- [ ] Before a full Dryad pass: pace datadryad.org in `irw_batch_updated.py` (per-domain delay) or split triage across
+- [x] 66 pilot rows failed on 429 (Dryad hourly limit): retry them in a paced run (they stayed out of the seen ledger). Done 2026-12-22.
+- [x] Before a full Dryad pass: pace datadryad.org in `irw_batch_updated.py` (per-domain delay) or split triage across
   clock hours; then run `TERM_LIST` plus recent sweep terms with `--sources dryad`.
-- [ ] Triage reads every Dryad licence as `unknown` (all Dryad deposits are CC0): small fix in the licence parsing.
+- [x] Triage reads every Dryad licence as `unknown` (all Dryad deposits are CC0): small fix in the licence parsing. Done 2026-12-22.
 - [ ] Work the 2 good rows and the Step-2b leads in `leads/dryad_leads_2026-12-16.csv`.
 
 ## Repos leads 2026-12-16b/c/d (the 2026-12-14, 2026-12-14d and 2026-12-16 sweeps' unworked leads)
