@@ -3,6 +3,10 @@
 Option rows with `option_text` and no `resp` or `raw_resp` are a WARN when the
 table's provenance row carries a `public_note` saying so, and a FAIL otherwise.
 Runs validate_items.R and audit_batch.R against local CSVs: no network.
+
+Named rtest_ so unittest discovery skips it: it needs Rscript, which the CI job
+sets up after the Python suites. Run it as
+    python -m unittest itemtext.tests.rtest_documented_gap -v
 """
 import csv
 import subprocess
