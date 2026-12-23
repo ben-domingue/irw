@@ -71,6 +71,63 @@ def test_drop_before_date(tmp_path):
     assert irw_discover_pmc.load_seen_dois(str(p)) == {"10.1/b"}
 
 
+# --- a drop scoped to some sources or to a list of keys (irw#3564) ---------
+
+MIXED = ("key,date,flag,refined_flag\n"
+         "10.5281/zenodo.1,2026-09-01,no_usable_file,\n"
+         "10.5281/ZENODO.2,2026-10-20,no_usable_file,\n"
+         "10.17632/abc.1,2026-09-01,no_usable_file,\n"
+         "https://osf.io/ab12c/,2026-09-01,no_usable_file,\n"
+         "10.5281/zenodo.3,2026-09-01,good,\n")
+
+
+def test_drop_key_contains_scopes_to_a_source(tmp_path):
+    p = tmp_path / "repo.csv"
+    p.write_text(MIXED, encoding="utf-8")
+    assert seen_ledger.drop(str(p), "no_usable_file", key_contains=["zenodo"]) == 2
+    assert len(_rows(p)[1]) == 5                       # dry run
+    seen_ledger.drop(str(p), "no_usable_file", before="2026-10-18",
+                     key_contains=["Zenodo", "osf.io"], apply=True)
+    assert [r["key"] for r in _rows(p)[1]] == [
+        "10.5281/ZENODO.2", "10.17632/abc.1", "10.5281/zenodo.3"]
+
+
+def test_drop_keys_file_selects_exactly_the_listed_keys(tmp_path):
+    p = tmp_path / "repo.csv"
+    p.write_text(MIXED, encoding="utf-8")
+    kf = tmp_path / "keys.txt"
+    kf.write_text("# unmined\n10.5281/zenodo.1\n\n10.17632/ABC.1\n10.5281/zenodo.3\n10.1/absent\n",
+                  encoding="utf-8")
+    keys = seen_ledger.read_keys_file(str(kf))
+    # zenodo.3 is listed but carries another flag, so it stays.
+    assert seen_ledger.drop(str(p), "no_usable_file", keys=keys, apply=True) == 2
+    assert [r["key"] for r in _rows(p)[1]] == [
+        "10.5281/ZENODO.2", "https://osf.io/ab12c/", "10.5281/zenodo.3"]
+    # The two filters combine.
+    assert seen_ledger.drop(str(p), "no_usable_file", key_contains=["osf"],
+                            keys={"10.5281/zenodo.2"}) == 0
+
+
+def test_an_empty_keys_file_is_an_error_not_no_filter(tmp_path):
+    import pytest
+    kf = tmp_path / "keys.txt"
+    kf.write_text("# nothing\n\n", encoding="utf-8")
+    with pytest.raises(SystemExit):
+        seen_ledger.read_keys_file(str(kf))
+
+
+def test_drop_cli_takes_the_key_filters(tmp_path, monkeypatch, capsys):
+    p = tmp_path / "repo.csv"
+    p.write_text(MIXED, encoding="utf-8")
+    monkeypatch.setattr(sys, "argv", ["seen_ledger.py", "drop", str(p), "--flag",
+                                      "no_usable_file", "--key-contains", "zenodo",
+                                      "--key-contains", "10.17632/"])
+    seen_ledger.main()
+    out = capsys.readouterr().out
+    assert "3 of 5 row(s)" in out and "dry run" in out
+    assert len(_rows(p)[1]) == 5
+
+
 # --- Step 2b's verdict reaches the ledger (irw#3051) ----------------------
 
 def test_refined_flag_is_written_back(tmp_path):

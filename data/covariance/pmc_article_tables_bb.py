@@ -22,11 +22,11 @@ difficulties in emotion regulation, depression and anxiety of a German and Austr
 general-population sample; anger before and after an ostracism manipulation, readiness for
 aggression and displaced aggression of undergraduates (both experimental conditions
 pooled); Brief Implicit Association Test D scores with their reliabilities in two studies
-of Chinese college students (two groups, different variables); self-discrepancy, musical
+of Chinese college students (two tables, one per study); self-discrepancy, musical
 self and performance anxiety of Italian amateur and professional musicians (two groups);
 the Well-Being Coaching Inventory with life satisfaction, depression and stress (Pearson);
 the Holistic Cognition Scale with criterion measures in two Australasian samples (two
-groups, different variables; Pearson); eating-disorder-related rumination, eating
+tables, one per study; Pearson); eating-disorder-related rumination, eating
 disorder symptoms, depression, anxiety and rumination of Turkish adults (Pearson); and
 skin dysmorphia, dysmorphic concern, TikTok addiction, anxiety, depression and
 self-esteem of Lebanese adults (Spearman). The N of each is from the caption, a table note
@@ -250,14 +250,15 @@ CONFIGS = [
     # Shi et al. (2016), Table 2 (Study 1, N = 102 in the caption) and Table 4 (Study 3,
     # N = 153): Mean and SD in columns 1-2; lower triangle with reliabilities on the
     # diagonal (taken as rel rows); Table 4 prints no column (and so no diagonal) for
-    # Consumer decision.
-    square("PMC4738292", "Table 2", "shi_2016_biat5", 102, BI1, seq(2, 6), seq(3, 7), 1, NUMS(1, 5),
-           label_rx=DOTNUM, diag_rx=r"0\.\d+", group="study1",
+    # Consumer decision. The two studies measure different variables, so each is its own
+    # table (split 2026-12-22; they were first built as two groups of shi_2016_biat5).
+    square("PMC4738292", "Table 2", "shi_2016_biatflowers5", 102, BI1, seq(2, 6), seq(3, 7), 1, NUMS(1, 5),
+           label_rx=DOTNUM, diag_rx=r"0\.\d+",
            moments=mom("mean", "Table 2", BI1, seq(2, 6), 1, 0, "Mean", label_rx=DOTNUM)
            + mom("sd", "Table 2", BI1, seq(2, 6), 2, 0, "SD", label_rx=DOTNUM)
            + diag_mom("Table 2", BI1, seq(2, 6), seq(3, 7), 1, NUMS(1, 5), REL, label_rx=DOTNUM)),
-    square("PMC4738292", "Table 4", "shi_2016_biat5", 153, BI3, seq(2, 6), seq(3, 6) + [None], 1, NUMS(1, 4),
-           label_rx=DOTNUM, diag_rx=r"0\.\d+", group="study3",
+    square("PMC4738292", "Table 4", "shi_2016_biatcoke5", 153, BI3, seq(2, 6), seq(3, 6) + [None], 1, NUMS(1, 4),
+           label_rx=DOTNUM, diag_rx=r"0\.\d+",
            moments=mom("mean", "Table 4", BI3, seq(2, 6), 1, 0, "Mean", label_rx=DOTNUM)
            + mom("sd", "Table 4", BI3, seq(2, 6), 2, 0, "SD", label_rx=DOTNUM)
            + diag_mom("Table 4", BI3[:4], seq(2, 5), seq(3, 6), 1, NUMS(1, 4), REL, label_rx=DOTNUM)),
@@ -278,14 +279,16 @@ CONFIGS = [
            NUMS(1, 6), label_rx=DOTNUM),
     # Lux et al. (2021), TABLE 4 (Study 2, N = 272 in the note) and TABLE 9 (Study 3,
     # 'Sample 2, N = 454' in the note): Mean and SD in columns 1-2; lower triangle with
-    # alphas in brackets on the diagonal (taken as rel rows).
-    square("PMC8514614", "TABLE 4", "lux_2021_holisticcog6", 272, HC2, seq(1, 5), seq(3, 7), 0, NUMS(1, 5),
-           label_rx=DOTNUM, diag_rx=PAREN_D, group="study2",
+    # alphas in brackets on the diagonal (taken as rel rows). The two studies measure
+    # different variables, so each is its own table (split 2026-12-22; Study 2 was first
+    # built as a group of lux_2021_holisticcog6).
+    square("PMC8514614", "TABLE 4", "lux_2021_holisticcog5", 272, HC2, seq(1, 5), seq(3, 7), 0, NUMS(1, 5),
+           label_rx=DOTNUM, diag_rx=PAREN_D,
            moments=mom("mean", "TABLE 4", HC2, seq(1, 5), 1, 0, "Mean", label_rx=DOTNUM)
            + mom("sd", "TABLE 4", HC2, seq(1, 5), 2, 0, "SD", label_rx=DOTNUM)
            + diag_mom("TABLE 4", HC2, seq(1, 5), seq(3, 7), 0, NUMS(1, 5), PAREN, label_rx=DOTNUM)),
     square("PMC8514614", "TABLE 9", "lux_2021_holisticcog6", 454, HC3, seq(1, 6), seq(3, 8), 0, NUMS(1, 6),
-           label_rx=DOTNUM, diag_rx=PAREN_D, group="study3",
+           label_rx=DOTNUM, diag_rx=PAREN_D,
            moments=mom("mean", "TABLE 9", HC3, seq(1, 6), 1, 0, "Mean", label_rx=DOTNUM)
            + mom("sd", "TABLE 9", HC3, seq(1, 6), 2, 0, "SD", label_rx=DOTNUM)
            + diag_mom("TABLE 9", HC3, seq(1, 6), seq(3, 8), 0, NUMS(1, 6), PAREN, label_rx=DOTNUM)),

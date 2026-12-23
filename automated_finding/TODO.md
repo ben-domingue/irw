@@ -1,5 +1,59 @@
 # IRW Automated Finding — TODO
 
+## Keller & Vosshall 2016 odour ratings 2026-12-22 (#3564 ruling, #3686) — 1 table staged
+
+Full write-up in `BATCH_LOG.md` (2026-12-22d). Built CSV in `~/Dropbox/projects/irw/worktrees/keller-odour-scratch/out/`.
+- [ ] Upload `keller_2016_odor_ratings` when Ben says so (no item text).
+- [ ] After release: add it to `collections/curated/stimulus_norms.csv`, and to `psychophysics.csv` if Ben wants it
+  there (item is a judgement, not a stimulus level; the dilution is in `id`).
+- [ ] Ben to confirm or change: race and ethnicity left out; licence recorded as CC BY 4.0 though the article's CC0
+  waiver covers the data.
+
+## Dryad pass 2026-12-22 (paced, with the API key; BATCH_LOG 2026-12-22b, #3888)
+
+- [x] Pacing and 429 wait for datadryad.org in `irw_batch_updated.py`; Dryad licence now read as `cc0`.
+- [x] Full `TERM_LIST` search (125/125 terms, 1,015 candidates) and triage of the 639 new ones; the pilot's 68
+  rate-limited rows were retried in it.
+- [ ] Work `leads/dryad_leads_2026-12-22.csv` (217 rows): start with the 49 the title screen marks likely human-subject
+  (3 good, 44 Step-2b, 2 unreadable formats), then the 33 unclear. The screen is a sorting aid, not a verdict.
+- [ ] 62 `human_review` rows in `human_review/human_review_dryad_2026-12-22.csv`: unread.
+- [ ] 5 triage `error` rows (reader bugs: "arg must be a list...", "value_name (resp) cannot match...", a cp1252 file):
+  all on non-human deposits; fix only if the same errors show up on other sources.
+- [ ] Still unworked from the pilot: `leads/dryad_leads_2026-12-16.csv` (2 good, 43 Step-2b leads).
+
+## Repos sweep 2026-12-22 (mode 3, 15 new topics x 9 languages) — 36 tables on the shard 13 draft, no item text
+
+Full write-up in `BATCH_LOG.md` (2026-12-22); leads in `leads/repos_leads_2026-12-22.csv`. Worktree `~/irw-wt/sweep-1222`.
+- [x] Uploaded 2026-12-22 by Claude (Ben: "run a complete search (find, process, prepare all related materials, upload,
+  merge)"): 36 tables to the item_response_warehouse_13 draft (200 -> 236), 36/36 row-count verified by `red_up`. Ben publishes.
+- [ ] **Dataverse leg owed**: Harvard Dataverse was down for the whole run (403 from its status page), so none of the
+  134 terms reached it. Re-run them with `--sources dataverse` (terms: this date's rows in `search_terms_log.csv`).
+- [ ] 25 unworked rows: 6 recoverable_format, 3 worth_retrying, 4 aggregate_continuous, 12 non-Mendeley download
+  failures. 15 more Mendeley rows are blocked_access (see the Mendeley item below).
+- [ ] 5 rejections rest on response-pattern screens (Zenodo 15948622, 20173736, 23795980; figshare 33854306,
+  31036990); Ben may overrule.
+- [ ] 6 `human_review` rows archived to `human_review/human_review_zenodo_2026-12-22.csv`, unread.
+- [ ] The figshare API returned empty licence objects on 2026-12-22; if that persists, triage will read every
+  figshare.com deposit as unlicensed. Recheck before the next sweep.
+
+## E-LSRP Brazil 2026-12-21 (OSF rfyqs, permission via email) — 1 table on the shard 13 draft
+
+Full write-up in `BATCH_LOG.md` (2026-12-21).
+- [x] Uploaded 2026-12-21 by Claude (Ben: "yes"): `machado_2024_elsrp` to the item_response_warehouse_13 draft
+  (199 -> 200), row-count verified. No item text (held, register row ELSRP-BR). Ben publishes.
+- [ ] The rest of the file (Jeitinho, TriPM, CAB, ACME, QT, the seven `ELSRP*o` columns, the demographic codes)
+  waits on a codebook from the depositor or a reading of the paper (not open access).
+
+## CAFQa 2026-12-21 (Zenodo 8296934, licence ask granted) — 1 table + 1 item text table on the shard 13 / irw_text_4 drafts
+
+Full write-up in `BATCH_LOG.md` (2026-12-21). Worktree `~/irw-wt/cafqa-1221`.
+- [x] Uploaded 2026-12-21 by Claude (Ben: "yes merge and upload"): `wunderlich_2024_cafqa` to the
+  item_response_warehouse_13 draft (198 -> 199) and its item text to the irw_text_4 draft (430 -> 431), both
+  row-count verified; provenance stamped; CC BY-NC 4.0 notice written with `set_licence_notices.py --apply`.
+  Ben publishes.
+- [ ] **One `itemtext_issues.qmd` entry owed once live** (datapages/irw): `wunderlich_2024_cafqa`, German
+  administration with the authors' English wording. The text is the `public_note` in `itemtext_provenance.csv`.
+
 ## Repos monthly good rows 2026-12-16h — 5 tables + 3 item text tables staged
 
 - [x] Uploaded 2026-12-16 by Claude (Ben: "yes"): 5 tables to item_response_warehouse_12 (5/5 row-count verified),
@@ -10,10 +64,10 @@
 - [x] Check: the ledger's Dryad verdicts stand (15/16 identical with the token). No reset.
 - [x] Pilot: 30 terms, search complete in 190 s with no 403; 204 new candidates triaged, 2 good, 43 Step-2b leads;
   `leads/dryad_leads_2026-12-16.csv` (114 unworked).
-- [ ] 66 pilot rows failed on 429 (Dryad hourly limit): retry them in a paced run (they stayed out of the seen ledger).
-- [ ] Before a full Dryad pass: pace datadryad.org in `irw_batch_updated.py` (per-domain delay) or split triage across
+- [x] 66 pilot rows failed on 429 (Dryad hourly limit): retry them in a paced run (they stayed out of the seen ledger). Done 2026-12-22.
+- [x] Before a full Dryad pass: pace datadryad.org in `irw_batch_updated.py` (per-domain delay) or split triage across
   clock hours; then run `TERM_LIST` plus recent sweep terms with `--sources dryad`.
-- [ ] Triage reads every Dryad licence as `unknown` (all Dryad deposits are CC0): small fix in the licence parsing.
+- [x] Triage reads every Dryad licence as `unknown` (all Dryad deposits are CC0): small fix in the licence parsing. Done 2026-12-22.
 - [ ] Work the 2 good rows and the Step-2b leads in `leads/dryad_leads_2026-12-16.csv`.
 
 ## Repos leads 2026-12-16b/c/d (the 2026-12-14, 2026-12-14d and 2026-12-16 sweeps' unworked leads)
@@ -30,7 +84,7 @@ Full write-up in `BATCH_LOG.md` (2026-12-16b, 16c, 16d). Worktree `~/irw-wt/lead
 - [x] 16d: covariate-label harvest for zendle_2018_pgsi (.sav), 2026-12-16.
 - [x] 16d coin flips (L22 gamblification, L9 SMEs): Ben 2026-12-16, "leave those out". 11 restricted/guestbook Dataverse/DANS rows stay unworked.
 - [x] Coin flips L92, L94: Ben 2026-12-16, "leave those out".
-- [ ] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934, ~1,212 respondents): permission ask sent 2026-12-16 by Ben to the corresponding author (Poncette, JMIR Hum Factors 2024, 10.2196/57658); awaiting a reply. Build only once permission is confirmed.
+- [x] L104 (Charité Alarm Fatigue Questionnaire, Zenodo 8296934): granted 2026-12-21 (record now CC BY-NC 4.0, first author's email); built as `wunderlich_2024_cafqa`, see the 2026-12-21 section above.
 - [x] **CAPE-2026 item text** (tsvetkova_2026_cape_*): Ben 2026-12-16, "sounds like a block". Register row CAPE-2026 set to block; the response tables stay, the wording does not ship.
 - [x] 16e: item text pass done 2026-12-16 over the 150 16b tables (BATCH_LOG 2026-12-16e): 42 shipped, 21 held, 87 not shipped.
 - [x] 16e: uploaded 2026-12-16 by Claude (Ben: "keep going with these various things"): the 42 `__items.csv` to the irw_text_4 draft (369 -> 411), 42/42 row-count verified, from a frozen copy in `~/irw-wt/upload-1216e`; stamped. Ben publishes. Tables: bauwens_2022_dli_{networked,open,participative,adaptive_agility,proactive_agility,leader_trust,digital_skills,adaptation}, bauwens_2022_s3_recycling, hartmann_2026_bev_{climate_concern,air_pollution_concern,intention,barriers,health_orientation}, zhang_2019_ai_{risk_likelihood,risk_impact,conf_develop,conf_manage,challenge_us,challenge_world,challenge_importance,us_china_coop}, sarker_2025_{protection_motivation,imp_room_wellness,imp_wellness_facilities,imp_health_safety,wellness_stay_intention,willingness_to_pay,word_of_mouth}, weil_2023_{vaccine_hesitancy,covid_risk}, li_2025_hanfu_{culture,product_quality,customer_service,cocreation,page_design,social_media}, dewara_2026_{business_strategy,business_performance,green_innovation,competitive_advantage}, alqerem_2025_vaccine_attitudes. (The 5 jiang_2025 files in the same folder belong to 16c.)
@@ -3331,6 +3385,10 @@ Nothing here is uploaded. Ben held PR #3089 and all uploads deliberately on
   the resolver demonstrably ran. Item 4 of #3077 proposes
   `seen_ledger.py drop --flag no_usable_file`; it would cost a day of
   downloads for ten leads. Say no and the issue's item 4 closes.
+  2026-12-22 (#3564, BATCH_LOG 2026-12-22c): ruled "reset only the unmined
+  pools". No `no_usable_file` key in those pools is unmined, so nothing was
+  dropped. Only Dryad (85 + 86 keys) was never reached by the re-mine;
+  `seen_ledger.py drop --key-contains dryad` would reopen it. Still needs a yes.
 - [ ] **Rights register: 154 of 243 `block` rows can match nothing** on either
   surface (`itemtext/check_register_coverage.py` for the breakdown; includes
   NEO-FFI, MBI-HSS, PSQI, SCL-90-R, HADS, BDI-II, ISI, PERMA-Profiler, the
@@ -7265,7 +7323,7 @@ do not treat the CSV's `proposed_name` column as a work list.
 - [ ] **The rest of the pool is issue #3077**, the standing re-mine backlog: the 36 unworked `good` keys, human_review batch 5, and the 1,035 repo-resolvable `human_assistance` keys (zenodo 632, mendeley 179, figshare 117, dryad 86, osf 21). Recommended first step, not yet run: one ~100-key zenodo batch to test the sampled 57% lead rate at scale. Of the 652 `other` keys, 553 are article-SI DOIs that belong to the PLOS/PMC path, not a repos re-mine, and 76 are Dataverse installations (10.5683 Scholars Portal, 10.34894 DANS/SURF).
 - [x] Zenodo rate check done 2026-10-18 (BATCH_LOG 2026-10-18c, #3077): 100 keys -> 99 resolved, 49 leads in leads/repos_ledger_remine_2026-10-18_zenodo.csv, plus 30 deferred rows whose N is unknown until the file is read. 49% matches the 30-key sample's 57% and Dataverse's 53%.
 - [ ] **Work the 49 zenodo leads** (#3077): forks of ~26, one at a time, the #3048 way, when Ben says so. Then decide the remaining 511 zenodo keys and the mendeley 179 / figshare 117 / dryad 86 / osf 21 from that yield.
-- [ ] The 2,223 ledger rows keep their stale `no_usable_file`/`human_assistance` flags. `python seen_ledger.py drop repo_triage_seen_keys.csv --flag no_usable_file --before 2026-10-18 --apply` is the documented way to reopen them -- but that is 2,639 `no_usable_file` keys across all sources, so scope it to zenodo/figshare/mendeley/osf and agree the scope first (#3077).
+- [ ] The 2,223 ledger rows keep their stale `no_usable_file`/`human_assistance` flags. `python seen_ledger.py drop repo_triage_seen_keys.csv --flag no_usable_file --before 2026-10-18 --apply` is the documented way to reopen them -- but that is 2,639 `no_usable_file` keys across all sources, so scope it to zenodo/figshare/mendeley/osf and agree the scope first (#3077). 2026-12-22: `drop` now takes `--key-contains` and `--keys-file`; the scoped set turned out empty, see BATCH_LOG 2026-12-22c. Nothing dropped.
 - [x] Cross-check the 128 `good` keys (done 2026-10-18, BATCH_LOG 2026-10-18): 69 shipped, 23 closed with a reason, 36 unworked. Per-key result in leads/repos_ledger_good_keys_2026-10-18.csv; re-runnable with `python check_shipped.py --out ...`.
 - [ ] **Work the 36 `good`-key leads** -- item 1 of #3077, the standing re-mine backlog. Forks of ~26, one at a time, the #3048 way. 6 are in no leads file at all, 25 are the unworked tail of the 2026-08-27/28 Zenodo backlog sweep, 5 are `unworked` in repos_leads_2026-10-07.csv.
 - [ ] **Dictionary gap found by the same pass:** four live tables have no dictionary row carrying their data DOI -- yang2026_efl_learner_perspective, tang_2026_rmet_c, mcdermott_2014_roadmaps_expert_ratings, political_preference_china. Separate from #3051.

@@ -1,5 +1,12 @@
 # Usage: Rscript validate_items.R <table> <path/to/table__items.csv>
 #            [--resp-csv <path/to/response.csv>] [--table-sets]
+#            [--provenance <path/to/provenance.csv>]
+#
+# --provenance names the CSV holding the table's `public_note` (default:
+# provenance.csv next to the items CSV, when there is one). It is read only for
+# the documented-gap exit: option rows with `option_text` and no `resp` or
+# `raw_resp` are a WARN when the public_note says so, and a FAIL otherwise
+# (documented_gap.R).
 #
 # --table-sets takes the item and resp sets from irw::irw_table_sets(), which
 # answers with server-side aggregates and does NOT export the table. Prefer it
@@ -33,6 +40,14 @@ if (!is.na(i)) {
     args <- args[-c(i, i + 1)]
 }
 
+provenance_csv <- NA_character_
+i <- match("--provenance", args)
+if (!is.na(i)) {
+    if (length(args) < i + 1) stop("--provenance needs a path")
+    provenance_csv <- args[i + 1]
+    args <- args[-c(i, i + 1)]
+}
+
 use_sets <- "--table-sets" %in% args
 args <- args[args != "--table-sets"]
 if (use_sets && !is.na(resp_csv)) {
@@ -42,7 +57,7 @@ if (use_sets && !is.na(resp_csv)) {
 }
 
 if (length(args) < 2) {
-    stop("Usage: Rscript validate_items.R <table> <items_csv> [--resp-csv <response_csv>] [--table-sets]")
+    stop("Usage: Rscript validate_items.R <table> <items_csv> [--resp-csv <response_csv>] [--table-sets] [--provenance <provenance_csv>]")
 }
 table <- args[1]
 items_path <- args[2]
@@ -54,6 +69,8 @@ script_dir <- {
     if (length(f)) dirname(normalizePath(f[1])) else "."
 }
 source(file.path(script_dir, "fetch_resp.R"))
+source(file.path(script_dir, "documented_gap.R"))
+if (is.na(provenance_csv)) provenance_csv <- default_provenance(items_path)
 
 items <- read.csv(items_path, stringsAsFactors = FALSE)
 df <- if (use_sets) get_resp_sets(table) else get_resp(table, resp_csv)
@@ -138,8 +155,18 @@ if (!has_resp) {
         cat("No populated `resp` column -- using `", raw_resp_col,
             "` (scoring key not recoverable). Resp-value match against live data is not expected here; ",
             "confirm this is a deliberate call, not a shortcut.\n", sep = "")
+    } else if (has_unscored_options(items) &&
+               !is.na(gap_note <- gap_public_note(table, provenance_csv))) {
+        cat("WARN: option rows carry option_text but no resp or raw_resp. Documented gap, ",
+            "per the table's public_note: \"", gap_note, "\"\n", sep = "")
     } else {
         cat("FAIL: no resp values at all.\n")
+        if (has_unscored_options(items)) {
+            cat("  Option rows carry option_text but no resp or raw_resp. Do not add filler\n",
+                "  score rows: recover the key, or carry the option codes in raw_resp, or\n",
+                "  state the gap in the table's public_note (--provenance) -- then this is a WARN.\n",
+                sep = "")
+        }
     }
 } else {
     i1 <- sort(unique(items$resp))

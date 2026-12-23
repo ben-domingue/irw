@@ -52,6 +52,14 @@ The `spain_*` scripts read CIS microdata. Three coding traps, found on
   file: in `spain_2013_services` p27c, 3 is a status ("still being
   processed"), not an answer. See `tools/repairs/spain_cis_code3_2864.py`.
 
+Tables in the `missingness` collection keep the rows a `.do` recodes to missing,
+with `resp` empty and the reason in `resp_miss`. They are built by
+`tools/repairs/spain_cis_resp_miss.py`, which labels each recoded code from the
+study's `.sav` and stops on a label it does not know. Where a `.do` recodes a
+volunteered "(NO LEER)" answer to missing, the answer stays missing:
+`not_applicable` for "I have never done this", `missing` for the others
+(irw#3564, 2026-12-22).
+
 ## Older names
 
 Many older scripts predate the naming rule: upper-case acronyms, no year,

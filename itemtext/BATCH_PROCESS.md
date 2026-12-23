@@ -333,6 +333,12 @@ blank or unverified response-option wording — `jo_2023_arp` does, because the 
 anchors. That is a real gap in what IRW ships and gets its own WARN; it is not an argument for
 PARTIAL.
 
+**Option rows with no score (2026-12-22, irw#3564).** A row that carries `option_text` must also
+carry `resp` or `raw_resp`, or the wording has no handle to join it to responses. Fix order:
+recover the key; else carry the booklet's option codes in `raw_resp` (`gilbert_meta_11`); else
+keep the options and say so in `public_note`. With that note `validate_items.R` and
+`audit_batch.R` report a WARN; without it, a FAIL. Do not add filler score rows to pass the gate.
+
 ### Generated descriptions (2026-09-11)
 
 When a figure, graph, table, equation or diagram has no description in the source, one may be

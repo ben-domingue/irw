@@ -753,6 +753,12 @@ produce data shaped like them before merging:
   mapping correctly. Check the script whenever `resp` is numeric but the source only
   discloses labels; `raw_resp` is for when neither source can tie them together.
 
+  **Never add filler score rows to pass the gate.** If the options are printed but neither
+  a key nor option codes can be recovered, keep the option rows, leave `resp` and `raw_resp`
+  out, and state the gap in the table's `public_note`. The gate then reports a WARN instead
+  of a FAIL (Step 5). Try the key first, then `raw_resp`; the documented gap is the last
+  resort.
+
 **Match the source's terseness.** Transcribe `instructions`, `section_prompt`,
 `item_text`, and `option_text` at the same level of brevity as the source material. If
 the paper's instructions are one short sentence, keep it one short sentence — don't
@@ -802,6 +808,11 @@ mismatched values instead of just TRUE/FALSE. It checks:
 - `unique(item)` matches `irw::irw_fetch(table)$item` exactly.
 - `unique(resp)` matches `irw::irw_fetch(table)$resp` exactly (skipped, by design, when
   the table uses `raw_resp` instead because no scoring key was recoverable).
+- Option rows that carry `option_text` but no `resp` and no `raw_resp`: a **WARN** when the
+  table's `public_note` (in the batch's `provenance.csv`, or the file given with
+  `--provenance`) says so, a **FAIL** otherwise (ruled 2026-12-22, irw#3564). The note must
+  name the gap; a note about something else does not count. `audit_batch.R` applies the
+  same rule.
 
 **Also check row count per item** (`table(gt$item)` on the live data) even when the item
 *set* matches exactly — a matching set doesn't rule out one item code silently standing
@@ -1254,7 +1265,8 @@ Before a table leaves your hands, all of these are true and recorded:
 6. `item_text` blank where the instrument has no stems; `option_text` blank where no labels
    exist; neither padded with numbers.
 7. `resp` is used, not `raw_resp`, unless no scoring key exists anywhere including
-   `data/<table>.py|R`.
+   `data/<table>.py|R`. Option rows with neither are a documented gap: named in
+   `public_note`, never padded with filler score rows.
 8. Every deviation from literal transcription is named in provenance, and every claim in
    the note is one you actually checked.
 9. A `mapping_verification.csv` row exists unless `mapping_basis` is `data_labels`, its

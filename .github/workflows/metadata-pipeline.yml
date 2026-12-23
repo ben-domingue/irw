@@ -267,6 +267,13 @@ jobs:
           {
             echo "Metadata pipeline run for **$date**."
             echo
+            # One line from stage 17 so the state of the corpus is the first
+            # thing read (#3564). Absent when stage 17 did not run.
+            headline="$(awk '/--- ADVISORY 17 BEGIN ---/{on=1} /--- ADVISORY 17 END ---/{on=0} on && sub(/^Coverage headline: /,""){print; exit}' pipeline.log || true)"
+            if [ -n "$headline" ]; then
+              echo "**Coverage:** $headline."
+              echo
+            fi
             echo "## What changed"
             echo
             # HEAD~1, not HEAD: the run's output was committed above, so HEAD

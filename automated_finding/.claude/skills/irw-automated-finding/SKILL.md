@@ -729,6 +729,9 @@ Rscript $S/normalize_nulls.R ../automated_finding/itemtext_output
 Rscript $S/validate_items.R <table> \
     ../automated_finding/itemtext_output/<table>__items.csv \
     --resp-csv ../automated_finding/irw_output/<table>.csv
+#    Option rows with no resp or raw_resp FAIL unless the table's public_note
+#    says so (then WARN): add --provenance ../automated_finding/itemtext_provenance.csv
+#    here and in step 3 so the gate can read the note.
 
 # 3. Batch-wide audit: per-item row-count anomalies, option coverage, blank
 #    item_text, duplicate rows with conflicting text.
