@@ -166,10 +166,10 @@ LSPARENT_df <- LS_PROXY_df  |>
 LSPARENT_df <- remove_na(LSPARENT_df)
 LSPARENT_df  <- pivot_longer(LSPARENT_df , cols=-c(id), names_to="item", values_to="resp")
 
-save(LSCHILD_df, file="PROMISPME_Forrest_2021_LS_Children.Rdata")
-write.csv(LSCHILD_df, "PROMISPME_Forrest_2021_LS_Children.csv", row.names=FALSE)
-save(LSPARENT_df, file="PROMISPME_Forrest_2021_LS_Proxy.Rdata")
-write.csv(LSPARENT_df, "PROMISPME_Forrest_2021_LS_Proxy.csv", row.names=FALSE)
+# PROMISPME_Forrest_2021_LS_Children is retired (irw#3834): the same responses are live, with
+# covariates, as forrest_2021_life_satisfaction_child. No longer written.
+# PROMISPME_Forrest_2021_LS_Proxy is retired (irw#3834): the same responses are live, with
+# covariates, as forrest_2021_life_satisfaction_proxy. No longer written.
 
 #-------- Process Meaning & Purpose Dataset ------
 MPCHILD_df <- MP_CHILD_df |>
@@ -181,10 +181,10 @@ MPPARENT_df <- MP_PROXY_df  |>
   select(starts_with("SWB_FO"), id)
 MPPARENT_df  <- pivot_longer(MPPARENT_df , cols=-c(id), names_to="item", values_to="resp")
 
-save(MPCHILD_df, file="PROMISPME_Forrest_2021_MP_Children.Rdata")
-write.csv(MPCHILD_df , "PROMISPME_Forrest_2021_MP_Children.csv", row.names=FALSE)
-save(MPARENT_df, file="PROMISPME_Forrest_2021_MP_Proxy.Rdata")
-write.csv(MPARENT_df, "PROMISPME_Forrest_2021_MP_Proxy.csv", row.names=FALSE)
+# PROMISPME_Forrest_2021_MP_Children is retired (irw#3834): the same responses are live, with
+# covariates, as forrest_2021_meaning_purpose_child. No longer written.
+# PROMISPME_Forrest_2021_MP_Proxy is retired (irw#3834): the same responses are live, with
+# covariates, as forrest_2021_meaning_purpose_proxy. No longer written.
 
 #-------- Process Physical Dataset ------
 PhyCHILD_df <- Phy_CHILD_df |>
@@ -222,8 +222,8 @@ PosAffPARENT_df <- pivot_longer(PosAffPARENT_df , cols=-c(id), names_to="item", 
 
 save(PosAffCHILD_df, file="PROMISPME_Forrest_2021_PosAff_Children.Rdata")
 write.csv(PosAffCHILD_df, "PROMISPME_Forrest_2021_PosAff_Children.csv", row.names=FALSE)
-save(PosAffPARENT_df, file="PROMISPME_Forrest_2021_PosAff_Proxy.Rdata")
-write.csv(PosAffPARENT_df, "PROMISPME_Forrest_2021_PosAff_Proxy.csv", row.names=FALSE)
+# PROMISPME_Forrest_2021_PosAff_Proxy is retired (irw#3834): the same responses are live, with
+# covariates, as forrest_2021_positive_affect_proxy. No longer written.
 
 #-------- Process Pediatric Psychological Stress Experience Dataset ------
 PsychCHILD_df <- Psych_CHILD_df |>
@@ -234,10 +234,10 @@ PsychPARENT_df <- Psych_PROXY_df  |>
   select(starts_with("EoS_P"), id)
 PsychPARENT_df  <- pivot_longer(PsychPARENT_df , cols=-c(id), names_to="item", values_to="resp")
 
-save(PsychCHILD_df, file="PROMISPME_Forrest_2021_Psych_Children.Rdata")
-write.csv(PsychCHILD_df, "PROMISPME_Forrest_2021_Psych_Children.csv", row.names=FALSE)
-save(PsychPARENT_df, file="PROMISPME_Forrest_2021_Psych_Proxy.Rdata")
-write.csv(PsychPARENT_df, "PROMISPME_Forrest_2021_Psych_Proxy.csv", row.names=FALSE)
+# PROMISPME_Forrest_2021_Psych_Children is retired (irw#3834): the same responses are live, with
+# covariates, as forrest_2021_psych_stress_child. No longer written.
+# PROMISPME_Forrest_2021_Psych_Proxy is retired (irw#3834): the same responses are live, with
+# covariates, as forrest_2021_psych_stress_proxy. No longer written.
 
 #-------- Process Pediatric Psychological Stress Experience Dataset ------
 StrengthCHILD_df <- Strength_CHILD_df |>
@@ -250,7 +250,7 @@ StrengthPARENT_df <- Strength_PROXY_df  |>
 StrengthPARENT_df  <- remove_na(StrengthPARENT_df )
 StrengthPARENT_df <- pivot_longer(StrengthPARENT_df , cols=-c(id), names_to="item", values_to="resp")
 
-save(StrengthCHILD_df, file="PROMISPME_Forrest_2021_Strength_Children.Rdata")
-write.csv(StrengthCHILD_df, "PROMISPME_Forrest_2021_Strength_Children.csv", row.names=FALSE)
-save(StrengthPARENT_df, file="PROMISPME_Forrest_2021_Strength_Proxy.Rdata")
-write.csv(StrengthPARENT_df, "PROMISPME_Forrest_2021_Strength_Proxy.csv", row.names=FALSE)
+# PROMISPME_Forrest_2021_Strength_Children is retired (irw#3834): the same responses are live, with
+# covariates, as forrest_2021_strength_child. No longer written.
+# PROMISPME_Forrest_2021_Strength_Proxy is retired (irw#3834): the same responses are live, with
+# covariates, as forrest_2021_strength_proxy. No longer written.

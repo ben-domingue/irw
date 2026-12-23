@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# RETIRED (irw#3834, 2026-12-20): ribar_2026_bfi2 and ribar_2026_delta held the same
+# responses as deltarum_2026_bfi2 and deltarum_2026_delta, which also carry
+# cov_gender, and left item_response_warehouse_9 at v3.0. Kept as the record of how
+# the retired tables were built; main() exits without writing anything.
+#
 # Source: https://zenodo.org/records/23157249
 # DOI: 10.5281/zenodo.23157249 (data); paper preprint 10.31234/osf.io/e5hma_v1
 #   Ribar, M., Lazarevic, L., Razum, J., & Milas, G. (2026). "Beyond the Big
@@ -58,6 +63,7 @@ ALLOWED = {1, 2, 3, 4, 5}
 
 
 def main():
+    sys.exit("ribar_2026_* are retired (irw#3834); use deltarum_2026_bfi2 / deltarum_2026_delta")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     r = requests.get(DATA_URL, headers=UA, timeout=300)
     r.raise_for_status()
