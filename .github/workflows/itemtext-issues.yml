@@ -126,8 +126,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
           git add itemtext/live_tables.csv
+          # [skip ci]: a PR opened with GITHUB_TOKEN gets `tests` and
+          # `reserved-guard` runs that never start a job and are closed as
+          # failures when the PR merges seconds later -- two failure emails a
+          # day for checks that never ran. The marker stops them being created.
+          # Nothing is lost: the merge to main is also by GITHUB_TOKEN, which
+          # never triggered the push run either.
           git commit -m "itemtext: refresh live_tables.csv for $date" \
-                     -m "Automated daily run of .github/workflows/itemtext-issues.yml (#1828)."
+                     -m "Automated daily run of .github/workflows/itemtext-issues.yml (#1828). [skip ci]"
           git push -u origin "$branch"
           url="$(gh pr create --base main --head "$branch" \
             --title "itemtext: refresh live_tables.csv for $date" \
