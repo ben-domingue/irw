@@ -7,6 +7,32 @@ checkboxes here just mean "this line item is settled," not "actionable."
 
 **For currently open action items, see `TODO.md`.**
 
+## 2026-12-22c — stale `no_usable_file` reset (#3564): tool added, no keys dropped
+
+The 2026-12-22 ruling on #3564 was to reset only the `no_usable_file` keys in the not-yet-re-mined pools (zenodo 511,
+mendeley 179, figshare 117, dryad 86, osf 21), not all 2,639 dated before 2026-10-18. Checked against the ledger and the
+`leads/repos_ledger_remine_2026-10-18_*` files, that set is empty, so **nothing was dropped**.
+
+- The pool figures are `human_assistance` keys, not `no_usable_file` keys. They come from #3076 and #3083, written
+  before the re-mine: the ledger today holds exactly zenodo 632 (511 + the 121 sampled), mendeley 179, figshare 117,
+  dryad 86, osf 21 `human_assistance` keys dated before 2026-10-18.
+- The `no_usable_file` keys dated before 2026-10-18 are zenodo 836, figshare 142, dryad 85, mendeley 73, osf 58, dataverse
+  301, article DOIs 441, other portals 703 (2,639). Every zenodo, figshare, dryad, mendeley and osf key among them has a
+  row in a `nuf_*` re-mine file (2026-10-18g: 2,311 keys, 10 leads, "do not reopen").
+- The `human_assistance` pools were re-mined the same day. The keys with no row in a re-mine file are zenodo 111 (the
+  number `shipcheck` removed as already answered), mendeley 90, figshare 54, osf 0, and dryad 86.
+- Outside the five named sources, 344 `no_usable_file` keys dated before 2026-10-18 have no row in any re-mine file:
+  DataverseNL (10.34894) 232 and Borealis (10.5683) 112. Not in the ruling's scope, so left alone; whether the re-mine
+  covered them under another file is not established.
+- Dryad is the one pool the 10-18 re-mine could not reach (171 keys, both flags; the 85 `nuf_dryad` rows read "licence
+  unknown", the defect fixed on 12-22). The 12-16 check re-ran 16 of them with the token, 15 came back the same, and the
+  call then was no reset.
+
+**Code.** `seen_ledger.py drop` takes `--key-contains TEXT` (repeatable) and `--keys-file PATH`, so a drop can be scoped
+to a source or to a list of keys. Tests in `tests/test_seen_ledger.py`. If the Dryad keys are to be re-triaged with the
+paced, authenticated resolver: `python seen_ledger.py drop repo_triage_seen_keys.csv --flag no_usable_file --before
+2026-10-18 --key-contains dryad` (85 keys; `--flag human_assistance` for the other 86). Not run.
+
 ## 2026-12-22b — Dryad-only pass with the API key, paced (#3888)
 
 Handoff queue item ("Dryad search from this machine"; the scheduled sweep stays anonymous and fails most Dryad terms).

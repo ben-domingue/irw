@@ -3376,6 +3376,10 @@ Nothing here is uploaded. Ben held PR #3089 and all uploads deliberately on
   the resolver demonstrably ran. Item 4 of #3077 proposes
   `seen_ledger.py drop --flag no_usable_file`; it would cost a day of
   downloads for ten leads. Say no and the issue's item 4 closes.
+  2026-12-22 (#3564, BATCH_LOG 2026-12-22c): ruled "reset only the unmined
+  pools". No `no_usable_file` key in those pools is unmined, so nothing was
+  dropped. Only Dryad (85 + 86 keys) was never reached by the re-mine;
+  `seen_ledger.py drop --key-contains dryad` would reopen it. Still needs a yes.
 - [ ] **Rights register: 154 of 243 `block` rows can match nothing** on either
   surface (`itemtext/check_register_coverage.py` for the breakdown; includes
   NEO-FFI, MBI-HSS, PSQI, SCL-90-R, HADS, BDI-II, ISI, PERMA-Profiler, the
@@ -7310,7 +7314,7 @@ do not treat the CSV's `proposed_name` column as a work list.
 - [ ] **The rest of the pool is issue #3077**, the standing re-mine backlog: the 36 unworked `good` keys, human_review batch 5, and the 1,035 repo-resolvable `human_assistance` keys (zenodo 632, mendeley 179, figshare 117, dryad 86, osf 21). Recommended first step, not yet run: one ~100-key zenodo batch to test the sampled 57% lead rate at scale. Of the 652 `other` keys, 553 are article-SI DOIs that belong to the PLOS/PMC path, not a repos re-mine, and 76 are Dataverse installations (10.5683 Scholars Portal, 10.34894 DANS/SURF).
 - [x] Zenodo rate check done 2026-10-18 (BATCH_LOG 2026-10-18c, #3077): 100 keys -> 99 resolved, 49 leads in leads/repos_ledger_remine_2026-10-18_zenodo.csv, plus 30 deferred rows whose N is unknown until the file is read. 49% matches the 30-key sample's 57% and Dataverse's 53%.
 - [ ] **Work the 49 zenodo leads** (#3077): forks of ~26, one at a time, the #3048 way, when Ben says so. Then decide the remaining 511 zenodo keys and the mendeley 179 / figshare 117 / dryad 86 / osf 21 from that yield.
-- [ ] The 2,223 ledger rows keep their stale `no_usable_file`/`human_assistance` flags. `python seen_ledger.py drop repo_triage_seen_keys.csv --flag no_usable_file --before 2026-10-18 --apply` is the documented way to reopen them -- but that is 2,639 `no_usable_file` keys across all sources, so scope it to zenodo/figshare/mendeley/osf and agree the scope first (#3077).
+- [ ] The 2,223 ledger rows keep their stale `no_usable_file`/`human_assistance` flags. `python seen_ledger.py drop repo_triage_seen_keys.csv --flag no_usable_file --before 2026-10-18 --apply` is the documented way to reopen them -- but that is 2,639 `no_usable_file` keys across all sources, so scope it to zenodo/figshare/mendeley/osf and agree the scope first (#3077). 2026-12-22: `drop` now takes `--key-contains` and `--keys-file`; the scoped set turned out empty, see BATCH_LOG 2026-12-22c. Nothing dropped.
 - [x] Cross-check the 128 `good` keys (done 2026-10-18, BATCH_LOG 2026-10-18): 69 shipped, 23 closed with a reason, 36 unworked. Per-key result in leads/repos_ledger_good_keys_2026-10-18.csv; re-runnable with `python check_shipped.py --out ...`.
 - [ ] **Work the 36 `good`-key leads** -- item 1 of #3077, the standing re-mine backlog. Forks of ~26, one at a time, the #3048 way. 6 are in no leads file at all, 25 are the unworked tail of the 2026-08-27/28 Zenodo backlog sweep, 5 are `unworked` in repos_leads_2026-10-07.csv.
 - [ ] **Dictionary gap found by the same pass:** four live tables have no dictionary row carrying their data DOI -- yang2026_efl_learner_perspective, tang_2026_rmet_c, mcdermott_2014_roadmaps_expert_ratings, political_preference_china. Separate from #3051.
