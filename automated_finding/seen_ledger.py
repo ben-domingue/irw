@@ -25,6 +25,16 @@ selects on it:
 
     python seen_ledger.py drop repo_triage_seen_keys.csv --refined-flag recoverable_format
 
+A ledger holds several sources, and a resolver fix usually covers one. Two
+filters narrow a drop to the keys it is about:
+
+    python seen_ledger.py drop repo_triage_seen_keys.csv --flag no_usable_file --key-contains zenodo
+    python seen_ledger.py drop repo_triage_seen_keys.csv --flag human_assistance --keys-file unmined.txt
+
+`--key-contains` matches a substring of the key, case ignored, and may be
+repeated (any one matches). `--keys-file` is one key per line, matched exactly
+after lower-casing; `#` lines and blanks are skipped.
+
 Rows written before either column existed have a blank flag, except where a
 run's output CSV still recorded the verdict (backfilled 2026-09-30).
 """
@@ -131,25 +141,53 @@ def record_refined_flags(path: str, key_field: str, refined: dict,
     return written, len(want) - len(seen_keys)
 
 
+def read_keys_file(path: str) -> set:
+    """Keys to select, one per line, lower-cased. Empty is an error: a file
+    that failed to list anything must not read as "no restriction"."""
+    with open(path, encoding="utf-8") as f:
+        keys = {ln.strip().lower() for ln in f
+                if ln.strip() and not ln.lstrip().startswith("#")}
+    if not keys:
+        raise SystemExit(f"{path} lists no keys")
+    return keys
+
+
 def drop(path: str, flag: str | None = None, before: str | None = None,
-         apply: bool = False, refined: str | None = None) -> int:
+         apply: bool = False, refined: str | None = None,
+         key_contains: list | None = None, keys: set | None = None) -> int:
     """Remove rows carrying `flag` and/or `refined` (dated before `before`, if
-    given) so the next run re-triages them. Dry run unless `apply`."""
+    given) so the next run re-triages them. Dry run unless `apply`.
+
+    `key_contains` (substrings, any one) and `keys` (an exact set) narrow the
+    selection to some of the ledger's sources or to a named list of keys."""
     if not flag and not refined:
         raise SystemExit("pass --flag and/or --refined-flag")
+    subs = [s.lower() for s in (key_contains or []) if s]
+    if keys is not None:
+        keys = {k.lower() for k in keys}
     column = "refined_flag" if refined else "flag"
     header, rows = _read(path)
     if column not in header:
         raise SystemExit(f"{path} has no {column} column; nothing can be "
                          f"selected by that verdict")
+    key_field = header[0]
+
+    def key_ok(r) -> bool:
+        k = (r.get(key_field) or "").lower()
+        return ((not subs or any(s in k for s in subs))
+                and (keys is None or k in keys))
+
     hit = [r for r in rows
            if (flag is None or r.get("flag") == flag)
            and (refined is None or r.get("refined_flag") == refined)
-           and (before is None or (r.get("date") or "") < before)]
+           and (before is None or (r.get("date") or "") < before)
+           and key_ok(r)]
     want = ", ".join(f"{c}={v!r}" for c, v in
                      (("flag", flag), ("refined_flag", refined)) if v)
     print(f"{path}: {len(hit)} of {len(rows)} row(s) carry {want}"
-          + (f" dated before {before}" if before else ""))
+          + (f" dated before {before}" if before else "")
+          + (f", key containing {' or '.join(subs)}" if subs else "")
+          + (f", among the {len(keys)} key(s) listed" if keys is not None else ""))
     if apply and hit:
         hit_ids = {id(r) for r in hit}
         _rewrite(path, header, [r for r in rows if id(r) not in hit_ids])
@@ -168,10 +206,16 @@ def main():
     d.add_argument("--refined-flag", dest="refined",
                    help="Step 2b verdict to select; combinable with --flag")
     d.add_argument("--before", help="only rows dated before this YYYY-MM-DD")
+    d.add_argument("--key-contains", action="append", metavar="TEXT",
+                   help="only keys containing this text, case ignored "
+                        "(repeatable; any one matches)")
+    d.add_argument("--keys-file", metavar="PATH",
+                   help="only the keys listed in this file, one per line")
     d.add_argument("--apply", action="store_true")
     a = ap.parse_args()
     if a.cmd == "drop":
-        drop(a.path, a.flag, a.before, a.apply, a.refined)
+        drop(a.path, a.flag, a.before, a.apply, a.refined, a.key_contains,
+             read_keys_file(a.keys_file) if a.keys_file else None)
 
 
 if __name__ == "__main__":
