@@ -485,14 +485,15 @@ By default a missing response leaves no trace: sentinel codes are filtered out a
 | `not_reached` | Achievement test: the student never got to the item, usually at the end of a timed block (IEA 6/96). |
 | `dont_know` | Survey: the respondent was asked and said they don't know (CIS N.S., "no sabe"). |
 | `no_answer` | Survey: the respondent was asked and declined or gave no answer (CIS N.C., "no contesta"; refusals). |
-| `not_applicable` | Asked of nobody in this person's situation: routed past by a filter question (CIS 0 "No procede"). |
-| `missing` | Missing in the source with no reason given, in a table whose other missing rows do have one. |
+| `not_applicable` | Asked of nobody in this person's situation: routed past by a filter question (CIS 0 "No procede"). Also a volunteered "I have never done this", where the source recodes it to missing. |
+| `missing` | Missing in the source with no reason given, in a table whose other missing rows do have one. Also a volunteered answer that the source recodes to missing (see below). |
 
 The rules:
 
 - `resp_miss` is empty on every row with an observed response, with one exception. Under the IEA rule above, an omitted item is scored `resp = 0`, so `resp_miss = omitted` sits on a scored row. `resp_raw` keeps the source code there too. Every other value goes with an empty `resp`.
 - A row that is absent still means the item was never part of this person's form (booklet and matrix designs). `resp_miss` describes only rows that are present. Don't add rows for items a design never gave someone.
 - Map each source code to a value from its codebook, per item. Never infer the reason from where an item sits.
+- **Volunteered answers that the source recodes to missing** (ruled 2026-12-22, irw#3564). Some CIS processing files set to missing an answer the interviewer did not read out, labelled "(NO LEER)": "Depende", a volunteered middle of the scale, "I have never done this". They stay missing, as the source has them. In a table that opts in, each is a row with `resp` empty: `not_applicable` for a "never done this" answer, `missing` for the others. Map each label by name after reading it (`tools/repairs/spain_cis_resp_miss.py` lists them), never by pattern. This does not touch a volunteered answer that the source keeps as a response (the code-3 rule in `data/README.md`).
 - Need a value this list doesn't have? Raise it with the maintainer rather than inventing one. `irw-validate` fails a table that has any other value.
 - A user who drops rows with empty `resp` gets the same table the default rules give, so opting in changes nothing for anyone who doesn't use the column.
 

@@ -12,8 +12,18 @@ per item, and each .do recodes them to missing with `replace V = . if inlist(V, 
 the study's own SPSS value labels, and writes the table with the recoded rows kept,
 `resp` empty and `resp_miss` set (datastandard.md, "Recording why a response is
 missing"): N.S. / No sabe -> dont_know, N.C. / No contesta -> no_answer, No procede ->
-not_applicable (also abbreviated N.P.). A recoded code whose label is anything else stops the table: a code
-that is an answer is never relabelled as missing here.
+not_applicable (also abbreviated N.P.).
+
+Volunteered answers (ruled 2026-12-22, irw#3564). Some blocks also recode to missing an
+answer the interviewer did not read out, labelled "(NO LEER) ..." in the .sav: "Depende",
+a volunteered middle of the scale, "never done this". They stay missing, as the source
+has them, and the row is kept with resp empty. VOLUNTEERED below lists every such label
+this script accepts, one by one: "never done this" answers -> not_applicable, the others
+-> missing. The list is exact labels, not a pattern, so a new volunteered label is read
+by a person before it is mapped.
+
+A recoded code whose label is in neither list stops the table: a code that is an answer
+is never relabelled as missing here.
 
 Rows that are blank in the source (no code at all) follow the .do: a block that ends
 `drop if missing(resp)` drops them, as before; a block that keeps them keeps them,
@@ -45,10 +55,36 @@ VOCAB = [
 ]
 
 
+# Volunteered answers the .do files recode to missing, by exact .sav label (after the
+# "(NO LEER)" marker). Ruling of 2026-12-22 on irw#3564: "never done this" answers are
+# not_applicable, every other volunteered answer is missing. Add a label only after
+# reading it in the questionnaire; anything not listed stops the table.
+VOLUNTEERED = {
+    # never did the thing the item asks about
+    "No he realizado nunca esta gestión": "not_applicable",  # ageism_bureaucracy
+    "N.P., ya que nunca ha necesitado realizar esta gestión": "not_applicable",  # ageism_difficulty
+    # "it depends", and other answers outside the scale
+    "Depende": "missing",  # immigration_distance, _roma, _punishment; disinformation_regulation, _humorlimits
+    "No estoy seguro/a": "missing",  # disinformation_humorlimits
+    "Sí, deberían cumplirlo, pero solamente de forma voluntaria": "missing",  # disinformation_regulation
+    # a volunteered middle of the scale
+    "Ni muchos ni pocos": "missing",  # ageism_problems
+    "Regular (ni de acuerdo ni en desacuerdo)": "missing",  # ageism_agreement
+    "Regular (ni fácil ni difícil)": "missing",  # ageism_difficulty
+    "En ambos por igual": "missing",  # ageism_comparison
+    "Ambos por igual": "missing",  # ageism_comparison
+    "Hay preocupación por ambos por igual": "missing",  # ageism_comparison
+}
+NO_LEER = re.compile(r"^\s*\(NO LEER\)\s*", re.I)
+
+
 def label_reason(label):
     for pat, val in VOCAB:
         if re.search(pat, label.strip(), re.I):
             return val
+    m = NO_LEER.match(label)
+    if m:
+        return VOLUNTEERED.get(label[m.end():].strip())
     return None
 
 
