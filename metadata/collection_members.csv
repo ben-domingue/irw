@@ -365,6 +365,7 @@ brand_2026_czelex,rater_mediated,rule:var:rater
 brand_2026_czelex,stimulus_norms,curated:#2983
 brand_2026_czelex,word_norms,curated:#2983
 braniecka_2022_bdi,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
+bratt_2026_discrimination_experiences,longitudinal,rule:meta:longitudinal
 bratzke_2019_reproduction_e1,psychophysics,curated:timing_db #3686
 bratzke_2019_reproduction_e2,psychophysics,curated:timing_db #3686
 bredbenner_2019_comprehension_cohn,reading_vocab,rule:cname:read(ing)?\b|vocab|lexical|spelling
@@ -609,6 +610,7 @@ carrillolabella_2026_autonomy,longitudinal,rule:meta:longitudinal
 carrillolabella_2026_data_literacy,longitudinal,rule:meta:longitudinal
 carrillolabella_2026_productive_failure,longitudinal,rule:meta:longitudinal
 carrillolabella_2026_theoretical_content,longitudinal,rule:meta:longitudinal
+casas_2026_math_anxiety,anxiety,rule:cname:anxiet|\bgad.?7\b|\bstai\b
 caselli_2023_abc,longitudinal,rule:meta:longitudinal
 caselli_2023_bbs,longitudinal,rule:meta:longitudinal
 castagnetto_2024_phq4,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
@@ -2614,6 +2616,7 @@ kazarovytska_2026_ingroup_event_srr,rater_mediated,rule:var:rater
 kazarovytska_2026_ingroup_event_threat,rater_mediated,rule:var:rater
 kazarovytska_2026_ingroup_event_valence,rater_mediated,rule:var:rater
 kazarovytska_2026_ingroup_scales,dark_triad,rule:cname:dark triad|machiavell|narciss|psychopath
+keller_2016_odor_ratings,rater_mediated,rule:var:rater
 kembara_2026_civic_agency,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 kemp_2019_mss_disorganized,intensive_longitudinal,rule:var:date+wave
 kemp_2019_mss_disorganized,longitudinal,rule:meta:longitudinal
@@ -3737,36 +3740,6 @@ pillai_2026_auditory,psychophysics,curated:psychophysics #3686
 pillai_2026_auditory,response_time,rule:var:rt
 piotrowski_2024_ipip_bfm20,big_five,rule:cname:big.?five|five.?factor|\bipip\b|neo.?(pi|ffi)|\bbfi\b|hexaco
 pirlsmissing_sirt,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2003_math,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2003_problem_solving,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2003_read,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2003_science,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2009_math,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2009_read,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2009_science,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2012_math,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2012_read,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2012_science,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2015_math,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2015_math,response_time,rule:var:rt
-pisa2015_read,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2015_read,response_time,rule:var:rt
-pisa2015_science,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2015_science,response_time,rule:var:rt
-pisa2018_gc,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2018_gc,response_time,rule:var:rt
-pisa2018_math,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2018_math,response_time,rule:var:rt
-pisa2018_read,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2018_read,response_time,rule:var:rt
-pisa2018_science,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2018_science,response_time,rule:var:rt
-pisa2022_math,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2022_math,response_time,rule:var:rt
-pisa2022_read,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2022_read,response_time,rule:var:rt
-pisa2022_science,intl_assessment,rule:cname:\bpisa\b|timss|\bpirls\b|\bnaep\b
-pisa2022_science,response_time,rule:var:rt
 pks_probability,longitudinal,rule:meta:longitudinal
 pks_probability,q_matrix,rule:var_prefix:qmatrix
 platte_2026_challenges,math,rule:cname:^(?!.*(anxi|attitude|self.?efficacy|self.?concept|emotion|motivat|interest|enjoy|belief|confiden|value|stereotype)).*(\bmath|arithmetic|algebra|fraction)
@@ -3999,19 +3972,8 @@ promispfue_2_0e_gershon_2019_promis,promis,rule:cname:promis
 PROMISPME_Forrest_2021_Family_Children,promis,rule:cname:promis
 PROMISPME_Forrest_2021_GHGlobal_Children,promis,rule:cname:promis
 PROMISPME_Forrest_2021_GHGlobal_Proxy,promis,rule:cname:promis
-PROMISPME_Forrest_2021_LS_Children,promis,rule:cname:promis
-PROMISPME_Forrest_2021_LS_Children,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
-PROMISPME_Forrest_2021_LS_Proxy,promis,rule:cname:promis
-PROMISPME_Forrest_2021_LS_Proxy,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
-PROMISPME_Forrest_2021_MP_Children,promis,rule:cname:promis
-PROMISPME_Forrest_2021_MP_Proxy,promis,rule:cname:promis
 PROMISPME_Forrest_2021_Physical_Children,promis,rule:cname:promis
 PROMISPME_Forrest_2021_PosAff_Children,promis,rule:cname:promis
-PROMISPME_Forrest_2021_PosAff_Proxy,promis,rule:cname:promis
-PROMISPME_Forrest_2021_Psych_Children,promis,rule:cname:promis
-PROMISPME_Forrest_2021_Psych_Proxy,promis,rule:cname:promis
-PROMISPME_Forrest_2021_Strength_Children,promis,rule:cname:promis
-PROMISPME_Forrest_2021_Strength_Proxy,promis,rule:cname:promis
 prosetta_w1_bdi2,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
 prosetta_w1_panas_na,affect_panas,rule:cname:panas|positive and negative af
 prosetta_w1_promis_abilsr_sf4,promis,rule:cname:promis
@@ -4532,11 +4494,19 @@ spain_2011_immigrant_satisfaction,wellbeing,rule:cname:well.?being|life satisfac
 spain_2013_services_functioning,missingness,rule:var:resp_miss
 spain_2014_volunteering_satisfaction,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 spain_2015_immigration_contact,missingness,rule:var:resp_miss
+spain_2015_immigration_distance,missingness,rule:var:resp_miss
+spain_2015_immigration_punishment,missingness,rule:var:resp_miss
 spain_2015_immigration_rights,missingness,rule:var:resp_miss
+spain_2015_immigration_roma,missingness,rule:var:resp_miss
 spain_2016_pain_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
 spain_2017_politics_services,missingness,rule:var:resp_miss
 spain_2017_politics_wellbeing,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+spain_2025_ageism_agreement,missingness,rule:var:resp_miss
+spain_2025_ageism_comparison,missingness,rule:var:resp_miss
+spain_2025_ageism_problems,missingness,rule:var:resp_miss
 spain_2026_disinformation_concern,missingness,rule:var:resp_miss
+spain_2026_disinformation_humorlimits,missingness,rule:var:resp_miss
+spain_2026_disinformation_regulation,missingness,rule:var:resp_miss
 spain_2026_love_apps,missingness,rule:var:resp_miss
 spain_2026_love_attitudes,missingness,rule:var:resp_miss
 spalex_aguasvivas_2020,lexical_decision,curated:lexical_decision #1428
