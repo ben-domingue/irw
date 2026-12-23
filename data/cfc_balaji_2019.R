@@ -1,3 +1,6 @@
+# CFC_Balaji_2019 is retired (irw#3834): the same responses are live, with the age,
+# education and nationality covariates this script drops, as parc_balaji_2017. Kept as
+# the record of how the retired table was built; it no longer writes a file.
 library(openxlsx)
 library(dplyr)
 library(tidyr)
@@ -11,4 +14,4 @@ df <- df %>%
                values_to = "resp") %>%
   filter(!is.na(resp))
 
-write.csv(df, "CFC_Balaji_2019.csv", row.names=FALSE)
+# write.csv(df, "CFC_Balaji_2019.csv", row.names=FALSE)  # retired, irw#3834
