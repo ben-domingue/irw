@@ -125,7 +125,8 @@ validate_irw <- function(df, label="") {
     ## Broadened 2026-09-02 to the full documented standard: treat, rater and
     ## item_family are legitimate columns, and this list predated them, so it
     ## emitted a NOTE on every correctly-formatted table that used one.
-    known_cols  <- c("id", "item", "resp", "resp_miss", "rt", "date", "wave", "timepoint",
+    known_cols  <- c("id", "item", "resp", "resp_miss", "exposure_sec", "exposure_n",
+                     "rt", "date", "wave", "timepoint",
                      "treat", "rater", "item_family")
     other_cols  <- setdiff(names(df), known_cols)
     known_prefix <- "^(cov_|itemcov_|qmatrix|trial_)"

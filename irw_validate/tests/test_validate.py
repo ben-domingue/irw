@@ -155,6 +155,32 @@ class Profiles(unittest.TestCase):
         report = validate_frame(df, profile="upload")
         self.assertIn("resp_miss", [f.check for f in report.errors])
 
+    @staticmethod
+    def _count(resp=(12, 9, 15, 0, 7, 11), **exposure):
+        return F(id=[1, 1, 2, 2, 3, 3], item=["a", "b"] * 3, resp=list(resp), **exposure)
+
+    def test_exposure_columns_pass_on_a_count_table(self):
+        # Known columns, not covariates; exposure_n may be empty on some rows.
+        df = self._count(exposure_sec=[60] * 6, exposure_n=[15, 15, 15, None, 15, 15])
+        report = validate_frame(df, profile="upload")
+        self.assertNotIn("exposure", [f.check for f in report.findings])
+        self.assertNotIn("cov_prefix", [f.check for f in report.findings])
+
+    def test_resp_above_exposure_n_blocks(self):
+        df = self._count(exposure_n=[10] * 6)
+        report = validate_frame(df, profile="upload")
+        self.assertIn("exposure", [f.check for f in report.errors])
+
+    def test_non_positive_exposure_blocks(self):
+        df = self._count(exposure_sec=[60, 60, 0, 60, 60, 60])
+        report = validate_frame(df, profile="upload")
+        self.assertIn("exposure", [f.check for f in report.errors])
+
+    def test_exposure_on_a_non_count_resp_blocks(self):
+        df = self._count(resp=(1.5, 2, 3, 0, 7, 11), exposure_sec=[60] * 6)
+        report = validate_frame(df, profile="upload")
+        self.assertIn("exposure", [f.check for f in report.errors])
+
 
 class ExtraChecks(unittest.TestCase):
     """The prose rules in datastandard.md, now executable."""

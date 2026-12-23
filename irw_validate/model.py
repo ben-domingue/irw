@@ -36,8 +36,10 @@ CORE_CHECKS = frozenset({
 #: `resp_miss` is a closed vocabulary (datastandard.md, "Recording why a
 #: response is missing"), and the `missingness` collection is only usable if
 #: the codes mean the same thing in every table, so a value outside it blocks.
+#: `exposure` (datastandard.md, "Count responses and exposure") blocks for the
+#: same reason: the `count` collection pools tables on these two columns.
 GATE_ERRORS = frozenset({"resp_variation*", "resp_outside_permitted", "resp_scale_constructs",
-                         "resp_miss"})
+                         "resp_miss", "exposure"})
 
 PROFILES = ("core", "triage", "upload", "legacy")
 

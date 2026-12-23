@@ -36,6 +36,9 @@ OCCASION = ("rt", "rater", "wave", "timepoint", "date", "trialnum", "trial",
 RESP_MISS_VALUES = frozenset({"omitted", "not_reached", "dont_know", "no_answer",
                               "not_applicable", "missing"})
 
+#: datastandard.md, "Count responses and exposure".
+EXPOSURE_COLUMNS = ("exposure_sec", "exposure_n")
+
 
 def occasion_columns(df) -> list:
     """Occasion columns present that may legitimately key a repeated id+item.
@@ -495,6 +498,7 @@ def run_qc(df: pd.DataFrame, coercion_method: str = "",
     # columns (irw#2755): ~80 tables carry them, and the warning told every one
     # to rename a randomisation unit to a covariate.
     known = {"id", "item", "resp", "resp_raw", "resp_miss", "date", "treat",
+             "exposure_sec", "exposure_n",
              "cluster_id", "block_id", "item_family"} | set(OCCASION)
     known_prefix = ("cov_", "itemcov_", "qmatrix", "trial_", "std_baseline")
     unprefixed = [c for c in df.columns
@@ -523,6 +527,35 @@ def run_qc(df: pd.DataFrame, coercion_method: str = "",
             checks.append(Check("resp_miss", "pass",
                                 f"resp_miss: {int(rm.notna().sum())} coded row(s), "
                                 f"vocabulary ok"))
+
+    # exposure_sec / exposure_n: datastandard.md, "Count responses and
+    # exposure". Both are positive numbers, they mark a count table (resp a
+    # non-negative integer), and a count cannot exceed its exposure_n.
+    exp_cols = [c for c in EXPOSURE_COLUMNS if c in df.columns]
+    if exp_cols:
+        problems = []
+        for c in exp_cols:
+            raw = df[c].astype("string").str.strip().replace("", pd.NA)
+            val = pd.to_numeric(raw, errors="coerce")
+            if int((raw.notna() & val.isna()).sum()):
+                problems.append(f"{c} has non-numeric values")
+            elif int((val <= 0).sum()):
+                problems.append(f"{c} has {int((val <= 0).sum())} value(s) that are not positive")
+            elif c == "exposure_n":
+                over = int((resp_num > val).sum())
+                if int((val.dropna() % 1 != 0).sum()):
+                    problems.append("exposure_n has non-integer values")
+                elif over:
+                    problems.append(f"{over} row(s) have a resp above exposure_n")
+        obs = resp_num.dropna()
+        if len(obs) and (bool((obs < 0).any()) or bool((obs % 1 != 0).any())):
+            problems.append("resp is not a non-negative integer on every row, "
+                            "which a count table requires")
+        if problems:
+            checks.append(Check("exposure", "fail", "; ".join(problems)))
+        else:
+            checks.append(Check("exposure", "pass",
+                                f"exposure: {', '.join(exp_cols)} ok"))
 
     # ===== extra heuristics (beyond the official validator) ===============
 

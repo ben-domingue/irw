@@ -87,6 +87,8 @@ Every IRW file is a CSV in long format with one row per person-item observation.
 | `resp` | yes | Response value. Must be numeric. Higher values represent a consistent directional change **within** each item, but direction may vary **across** items — do not recode reverse-scored items unless you have specific reason to. Remove imputed values. Continuous responses are acceptable (e.g. a 0–100 slider, "how well does this describe you?") — keep `resp` as a float and don't coerce to integer. Don't confuse this with an *aggregate* score summed/averaged across items; that's a composite, not a response, and doesn't belong in `resp` (see "Subscale aggregate columns" below). |
 | `resp_raw` | no | The response as originally recorded, where `resp` holds a scored or recoded version of it — the letter a candidate marked (`A`–`E`), an option label, a categorical string. Use it only when `resp` genuinely loses information; don't mirror a numeric `resp` into it. **Spell it `resp_raw`, not `raw_resp`.** Both spellings are live in the corpus and this is the one to emit — see "The raw response and the nominal family" below for why the spelling is load-bearing rather than cosmetic. |
 | `resp_miss` | no | Why a response is missing in the source, from a closed vocabulary. Optional, and only in tables that opt in. See "Recording why a response is missing" below. |
+| `exposure_sec` | no | Count responses only: the time allowed for the item, in seconds. See "Count responses and exposure" below. |
+| `exposure_n` | no | Count responses only: the number of opportunities the count is out of; `resp` cannot exceed it. See "Count responses and exposure" below. |
 | `cov_*` | no | Covariates that are invariant to the focal unit (e.g., a person's gender or age). Always prefix with `cov_`. |
 | `itemcov_*` | no | Covariates invariant to measurement probes (item-level attributes). Always prefix with `itemcov_`. |
 | `wave` | no | Longitudinal wave indicator. Larger values indicate later collection. Use when the same focal unit appears at multiple time points. |
@@ -496,6 +498,27 @@ The rules:
 - **Volunteered answers that the source recodes to missing** (ruled 2026-12-22, irw#3564). Some CIS processing files set to missing an answer the interviewer did not read out, labelled "(NO LEER)": "Depende", a volunteered middle of the scale, "I have never done this". They stay missing, as the source has them. In a table that opts in, each is a row with `resp` empty: `not_applicable` for a "never done this" answer, `missing` for the others. Map each label by name after reading it (`tools/repairs/spain_cis_resp_miss.py` lists them), never by pattern. This does not touch a volunteered answer that the source keeps as a response (the code-3 rule in `data/README.md`).
 - Need a value this list doesn't have? Raise it with the maintainer rather than inventing one. `irw-validate` fails a table that has any other value.
 - A user who drops rows with empty `resp` gets the same table the default rules give, so opting in changes nothing for anyone who doesn't use the column.
+
+### Count responses and exposure (`exposure_sec`, `exposure_n`)
+
+Some items are scored as a count of things the person produced, read or did: words named in a fluency task, ideas given for an Alternate Uses object, words recalled from a list, errors made reading a passage. These are responses ("Counts and measured quantities" above) and fit the core schema as they are: `resp` is the count, a non-negative integer. This is the data that Rasch Poisson, Conway-Maxwell-Poisson and quasi-Poisson item response models are written for (irw#4079).
+
+A count means little without its exposure: how long the person had, or how many opportunities there were. Eighteen animals named in 60 seconds and in 120 seconds are different performances, and five errors in a 50-word passage are worse than five in 200 words. Count models use the exposure as an offset, and anyone pooling count tables needs it to compare items across studies. Two optional columns carry it:
+
+| Column | Meaning | Example |
+|---|---|---|
+| `exposure_sec` | Time allowed for the item, in seconds. | `60` for a one-minute fluency task. |
+| `exposure_n` | Number of opportunities the count is out of. `resp` cannot exceed it. | `15` for one trial of a 15-word recall list; the passage length for a count of reading errors. |
+
+The rules:
+
+- A table carries whichever applies, or both (words read correctly from a 200-word passage in 60 seconds). A table with `exposure_n` is a bounded count; one with only `exposure_sec` is unbounded.
+- The value belongs to the row, so it can differ by item or by person within a table. Write it on every row it applies to, even when it is the same for the whole table: a constant is what lets two tables be compared.
+- Take the value from the source or its paper, and say which in the script header. Leave the cell empty where neither states it. Never fill in a time limit because it is the usual one for the instrument.
+- Both are positive numbers, and in a table that carries either one `resp` is a non-negative integer. `irw-validate` fails a table that breaks these, or in which a `resp` exceeds its `exposure_n`.
+- These columns are for counts. Don't add them to accuracy, rating or response-time tables: `rt` is the time a person took, `exposure_sec` the time they were given.
+
+Tables that carry either column will form the `count` collection.
 
 ### Conjoint experiments go to their own family
 
