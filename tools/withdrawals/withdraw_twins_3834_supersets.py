@@ -12,11 +12,22 @@ carry rows with an empty `resp` that the kept tables drop.
 
 None of the 12 has a live item-text table. Aborts unless, for each pair, the kept table
 has every column of the retired one and the non-empty responses agree on every shared
-column, in both directions. Asserts each draft lost exactly its targets. Resumable.
+column, in both directions. Asserts each draft lost exactly its targets.
+
+Local copies first (standing rule, Ben 2026-12-21). SNAPSHOT=1 downloads each retired
+table to data/retired/<table>.csv.gz (Dropbox, not git) and checks its row count against
+the published table; APPLY=1 refuses to delete a table that has no verified copy. No
+recipe: each kept table holds every column and response of the one retired.
+
+Resumable, across releases too: a target that has already left `current` and has its
+ledger row is skipped (RELEASED names the version that last held it, for the copy).
 Dry run by default; APPLY=1 deletes from the DRAFTS, which must then be RELEASED to
 take effect.
 """
+import csv
+import gzip
 import os
+import shutil
 import sys
 from pathlib import Path
 
@@ -26,7 +37,7 @@ import irw_secrets  # noqa: E402
 
 os.environ["REDIVIS_API_TOKEN"] = irw_secrets.load_write_token("withdraw_twins_3834_supersets")
 import redivis  # noqa: E402
-from ledger import record  # noqa: E402
+from ledger import LEDGER, record  # noqa: E402
 
 OWNER = "datapages"
 C = "item_response_warehouse"
@@ -45,6 +56,11 @@ TARGETS += [(C, f"PROMISPME_Forrest_2021_{a}", f"{C}_4", f"forrest_2021_{b}") fo
 KEEP = [(C, f"PROMISPME_Forrest_2021_{x}") for x in
         ("Family_Children", "GHGlobal_Children", "GHGlobal_Proxy", "Physical_Children",
          "Physical_Proxy", "PosAff_Children")]
+# Targets that have already left `current`, and the release that last held them.
+RELEASED = {"ribar_2026_delta": "v2.0", "ribar_2026_bfi2": "v2.0"}
+LOCAL = Path("/home/ben/Dropbox/projects/irw/data/retired")
+MODE = ("apply" if os.environ.get("APPLY") == "1"
+        else "snapshot" if os.environ.get("SNAPSHOT") == "1" else "dry")
 NONEMPTY = "resp IS NOT NULL AND CAST(resp AS STRING) NOT IN ('NA', '')"
 
 
@@ -64,9 +80,33 @@ def query(sql):
     return redivis.query(sql).to_pandas_dataframe()
 
 
-def n_rows(dataset, table, where="TRUE"):
-    return int(query(f"SELECT COUNT(*) AS n FROM `{OWNER}.{dataset}:current.{table}` "
-                     f"WHERE {where}")["n"].iloc[0])
+def n_rows(dataset, table, where="TRUE", version="current"):
+    return int(query(f"SELECT COUNT(*) AS n FROM `{OWNER}.{dataset}:{version.replace('.', '_')}"
+                     f".{table}` WHERE {where}")["n"].iloc[0])
+
+
+def has_copy(dataset, table, version="current"):
+    """True if data/retired holds a copy whose row count equals the published table's.
+    SNAPSHOT=1 downloads a missing one first."""
+    dest = LOCAL / f"{table}.csv.gz"
+    if not dest.exists() and MODE == "snapshot":
+        LOCAL.mkdir(parents=True, exist_ok=True)
+        tmp = LOCAL / f"{table}.csv.part"
+        ds(dataset, version).table(table).download(str(tmp), overwrite=True)
+        with open(tmp, "rb") as src, gzip.open(str(dest) + ".part", "wb") as out:
+            shutil.copyfileobj(src, out, 1 << 22)
+        os.replace(str(dest) + ".part", dest)
+        tmp.unlink()
+    if not dest.exists():
+        print(f"  {table}: NO local copy")
+        return False
+    with gzip.open(dest, "rt", newline="", encoding="utf-8") as fh:
+        n_local = sum(1 for _ in csv.reader(fh)) - 1
+    n_pub = n_rows(dataset, table, version=version)
+    if n_local != n_pub or n_local <= 0:
+        sys.exit(f"ABORT: {dest} has {n_local:,} rows, {table} at {version} has {n_pub:,}")
+    print(f"  {table}: local copy matches {version} ({n_local:,} rows)")
+    return True
 
 
 def n_distinct_diff(a, b, cols):
@@ -92,10 +132,16 @@ for d, t in KEEP + [(x[2], x[3]) for x in TARGETS]:
     if t not in live[d]:
         sys.exit(f"ABORT: {t} is not live in {d}; it has to survive this")
 
-counts, notes = {}, {}
+with LEDGER.open(newline="") as fh:
+    ledgered = {r["table"] for r in csv.DictReader(fh)}
+counts, notes, no_copy = {}, {}, []
 for d, t, td, tw in TARGETS:
     if t not in live[d]:
-        sys.exit(f"ABORT: {t} is not live in {d}")
+        if t not in RELEASED or t not in ledgered:
+            sys.exit(f"ABORT: {t} is not live in {d} and is not recorded as released")
+        print(f"{d}.{t} already left current (ledger row present); skipped")
+        has_copy(d, t, RELEASED[t])
+        continue
     ca, cb = columns(d, t), columns(td, tw)
     if ca - cb:
         sys.exit(f"ABORT: {t} has columns {tw} lacks: {sorted(ca - cb)}; not a superset pair")
@@ -110,14 +156,20 @@ for d, t, td, tw in TARGETS:
                 + (f"; {empty:,} rows with an empty resp dropped" if empty else ""))
     print(f"{d}.{t} ({counts[t]:,} rows, {empty:,} empty) is contained in {td}.{tw}: "
           f"{a:,} non-empty rows agree on {sorted(ca)}; kept table adds {sorted(cb - ca)}")
+    if not has_copy(d, t):
+        no_copy.append(t)
 
-if os.environ.get("APPLY") != "1":
-    print("DRY RUN: nothing deleted. Re-run with APPLY=1.")
+if MODE != "apply":
+    print(f"{'SNAPSHOT' if MODE == 'snapshot' else 'DRY RUN'}: nothing deleted, no draft "
+          f"opened. {len(no_copy)} pending target(s) without a local copy in {LOCAL}.")
     sys.exit(0)
+if no_copy:
+    sys.exit(f"ABORT: no local copy for {no_copy}; run with SNAPSHOT=1 first")
 
 failed = []
-for d in sorted({x[0] for x in TARGETS}):
-    rows = [x for x in TARGETS if x[0] == d]
+pending = [x for x in TARGETS if x[1] in counts]  # released targets need no draft
+for d in sorted({x[0] for x in pending}):
+    rows = [x for x in pending if x[0] == d]
     try:
         draft = open_draft(d)
     except Exception as exc:  # a draft that will not open blocks only its own dataset
