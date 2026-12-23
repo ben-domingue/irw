@@ -20,6 +20,18 @@ list, dry run first -- and, once its draft assertions pass, one call to
 `ledger.record(...)` so each withdrawn table gets a row in
 `itemtext/withdrawals.csv`, then commit that file with the script.
 
+Standing rule (Ben, 2026-12-21): **save locally, then convert to a recipe.**
+
+- The script downloads each published table before it deletes anything, checks
+  the copy's row count against the published table, and refuses to delete a
+  table that has no copy. Response tables go to `data/retired/<table>.csv.gz`
+  and item text to `data/itemtext/` (both in Dropbox, outside this repository).
+  `withdraw_pisa_oecd_2026_12_21.py` shows the shape (`SNAPSHOT=1`).
+- Where users can still obtain the source themselves, the withdrawn table gets
+  a recipe in `recipes/` in the same piece of work. If no recipe is possible
+  (wrong data, personal data in the source, a source nobody can obtain), the
+  pull request says so.
+
 Two things a new script gets wrong easily (both missed on #3017, 2026-11-02):
 
 - The `family` it passes to `ledger.record()` is the register's `family`
