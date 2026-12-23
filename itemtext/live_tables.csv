@@ -1,4 +1,4 @@
-# item-text tables in the Redivis shards as of 2026-12-21
+# item-text tables in the Redivis shards as of 2026-12-23
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
 table,shard,status
@@ -884,8 +884,6 @@ gilbert_meta_74,irw_text,published
 gilbert_meta_75,irw_text,published
 gilbert_meta_78,irw_text,published
 gilbert_meta_8,irw_text,published
-gilbert_meta_81,irw_text,published
-gilbert_meta_82,irw_text,published
 gilbert_meta_83,irw_text,published
 gilbert_meta_84,irw_text,published
 gilbert_meta_85,irw_text,published
