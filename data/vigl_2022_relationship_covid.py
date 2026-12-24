@@ -74,8 +74,9 @@
 #     the paper gives no response range for it. The composites ECR_Anx/ECR_Av
 #     equal the plain mean INCLUDING the zeros, so the depositors treat 0 as a
 #     scale point, but whether 0-7 is the administered scale or a recode is
-#     unconfirmed (datastandard.md: silence is not confirmation). Ask the
-#     depositor; ship on her answer.
+#     unconfirmed (datastandard.md: silence is not confirmation).
+#     Ruled 2026-12-22 (#3564): it stays held and no ask to the depositor is
+#     planned; ship only if the coding is documented.
 #   activitieschange_arg (arguing) and activitieschange_self (time for
 #     oneself): single items the paper keeps separate; below the 3-item floor.
 #   sexsat on its own: shipped inside the RAS tables (see above).

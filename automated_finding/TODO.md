@@ -17,8 +17,8 @@ Full write-up in `BATCH_LOG.md` (2026-12-23); leads in `leads/repos_leads_2026-1
 ## Keller & Vosshall 2016 odour ratings 2026-12-22 (#3564 ruling, #3686) — 1 table staged
 
 Full write-up in `BATCH_LOG.md` (2026-12-22d). Built CSV in `~/Dropbox/projects/irw/worktrees/keller-odour-scratch/out/`.
-- [ ] Upload `keller_2016_odor_ratings` when Ben says so (no item text).
-- [ ] After release: add it to `collections/curated/stimulus_norms.csv`, and to `psychophysics.csv` if Ben wants it
+- [x] Upload `keller_2016_odor_ratings` when Ben says so (no item text). Uploaded 2026-12-23; released on item_response_warehouse_13.
+- [x] After release: add it to `collections/curated/stimulus_norms.csv` (done 2026-12-23), and to `psychophysics.csv` if Ben wants it
   there (item is a judgement, not a stimulus level; the dilution is in `id`).
 - [ ] Ben to confirm or change: race and ethnicity left out; licence recorded as CC BY 4.0 though the article's CC0
   waiver covers the data.
