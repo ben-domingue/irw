@@ -30075,3 +30075,100 @@ own column headers ("HOW STRONG IS THE SMELL?"); nothing is a named instrument.
 
 **Not uploaded.** Built CSV: `~/Dropbox/projects/irw/worktrees/keller-odour-scratch/out/`. Collection membership
 (`stimulus_norms`, and `psychophysics` if Ben wants it there) is owed after release.
+
+## 2026-12-23 — repos sweep (mode 3): 15 new topics x 9 languages, 30 tables, 262,205 responses from 8 deposits; no item text
+
+Ben, in-session: "run a complete (find, process, document, etc) search". No upload or merge was asked for.
+Reserved-source guard: `selftest` ok, all 374 candidate URLs/DOIs `check-stdin` clear, `check-diff` clear. Worktree
+`~/irw-wt/sweep-1223`, branch `ben-domingue/repos-sweep-2026-12-23`; `--backlog` not passed (the backlog belongs to the
+scheduled run).
+
+**Terms** (135; English + Spanish, German, French, Chinese, Japanese, Arabic, Dutch, Korean, none previously logged):
+diabetes self-care, menstrual hygiene, driving anger, stroke knowledge, evidence-based practice, infection control
+knowledge, airline service quality, cybersecurity awareness, safety climate, epilepsy stigma, elder abuse, telework
+satisfaction, online shopping trust, bank customer satisfaction, dengue knowledge.
+
+**Harvard Dataverse was not searched, for the second day.** Its API still redirects to
+`support.dataverse.harvard.edu/status`, which answers 403 (checked before the run), so the run named the other seven
+sources explicitly (zenodo, osf, dryad, figshare, datacite, mendeley, psycharchives). DataCite failed on 13 queries
+and the Mendeley lookup on 10. The terms are logged with that note; the Dataverse leg is owed for these 135 terms and
+for the 134 of 2026-12-22 (TODO).
+
+**374 candidates; 147 triaged** with `--retriage` (the rest already in the seen ledger): 72 no_usable_file, 32
+human_assistance, 29 download_failed, 5 not_item_response, 4 below_min_n, 3 good, 1 license_restricted (CC BY-NC-ND),
+1 pii_suspected. Step 2b: 14 recoverable_format, 6 human_review (archived to
+`human_review/human_review_osf_2026-12-23.csv`), 5 worth_retrying, 4 aggregate_continuous, 3 not_item_response;
+refined flags written to the seen ledger. No conjoint routed.
+
+**Mendeley still blocked:** 24 Mendeley files 403 behind the Cloudflare challenge. The figshare API still returns an
+empty licence object for figshare.com deposits (institutional portals such as plos.figshare.com answer normally); the
+one figshare.com deposit shipped had its licence read from the DOI's DataCite record and its script header says so.
+
+**Leads:** `leads/repos_leads_2026-12-23.csv`, 57 rows: 8 shipped (7 studies; the two RPCSA deposits are one build),
+16 rejected_content, 3 skipped_pii, 1 blocked_licence, 24 blocked_access, 5 unworked.
+
+**All three good rows were rejected or skipped** (PLOS figshare 14757349: scored columns that cannot be tied to the
+questions; Zenodo 14993951: IP Address column; Zenodo 10532808: six single ratings). The tables come from the Step 2b
+leads, each opened, profiled and screened (repeated and near-repeated answer rows, straightliners, within- and
+between-block correlations, item means, timestamps where present).
+
+Shipped (all `irw-validate --profile upload` pass, `run_qc` no fails, `irw_lint_covariates.py` 0 errors / 0 warnings;
+repeated-row and straightliner counts pinned in every script; columns balanced):
+- bayer_2026_* x11 (Zenodo 19593830 main survey + 20411973 pilot survey, CC BY; RPCSA project, Europa-Universität
+  Flensburg; 608 professionals and 697 pilot respondents, German). Instruments the two codebooks describe
+  identically ship as one table with `cov_study`: ghq12, cecsa (23), kusiv3, csams (19), values_importance and
+  values_consistency (19 each, 1-6). Main only: etras_main (23), police_trust_main (17), csase (9). Pilot only, with
+  distinct item names because the item sets differ: etras_pilot (50-statement pool), police_trust_pilot (11).
+  The "completed" files are used, not the "_all" files. -99 dropped. Not carried: the personal-victimisation
+  question, resource checklists, police-contact questions, `v_375` (not in the codebook), every open answer.
+  The codebooks are image-only PDFs and were read as page images.
+- yusuf_2024_cyber_* x10 (University of Pretoria 10.25403/UPresearchdata.26311141, CC BY; 283 employees of South
+  African higher education institutions; ten blocks of 3-6 items on 1-5). 7 straightliners, 4 repeated rows, left in.
+- makesh_2023_* x4 (figshare 24156321, CC BY; 310 drivers in India): driving anger 14, anger expression 25,
+  forgiveness 18 (1-7), empathy 20. Each instrument sits on its own sheet in the same row order (totals match the
+  summary sheet on all 310 rows). The negatively worded forgiveness and empathy statements correlate positively
+  with the others, so they appear to be stored reverse-scored; the header lists which columns those are.
+- feng_2017_driving_anger (PLOS ONE 10.1371/journal.pone.0189793, CC BY; 232 drivers in China; the 20 Driving Anger
+  Scale items the file carries).
+- tarling_2017_safety_climate (Dryad 10.5061/dryad.ds946 via its Zenodo mirror, CC0; BMJ Open; 310 UK nurses, 43
+  items). The 18 negatively worded items are stored reverse-scored, as the deposit's readme says; shipped as stored
+  and listed in the header. Two trailing sheet rows with no participant number dropped.
+- brabcova_2018_epilepsy_stigma (PLOS ONE 10.1371/journal.pone.0195225, CC BY; 207 Czech students, 23 items, test and
+  retest in `wave`). 28 of the 169 retest rows repeat the same respondent's test row in all 23 answers (respondents
+  95, 100, 101, 110, 112, 131 and every respondent from 186 to 207); the other 141 differ in 1 to 22 answers,
+  typically 7-17. Those 28 retest rows are left out; the test rows stay.
+- zahra_2026_driving_anger, zahra_2026_verbal_aggression (OSF vdf8p, CC BY-SA; 211 motorcycle riders in Greater
+  Jakarta; DAS short form 14 items, verbal aggressive expression 5 items). SA propagates to `Derived License`.
+
+Rejected (observations only):
+- Zenodo 5081004 (infection control knowledge, 520 health workers in Egypt): every record appears at least twice once
+  the serial number is set aside (253 distinct records), and the scored sheet does not line up with the answer sheets.
+- Zenodo 21876284 (IT risk, 283 x 14): 32 rows repeat another exactly, 109 within 2 answers.
+- Zenodo 18087339 (mobile banking, 392 x 44): item means fall in order within 6 of the 12 blocks; 14 exact repeated
+  rows; 13 cells coded 0 on a 1-5 scale. Screen only.
+- Zenodo 22029837 (Stanbic Bank, 199 x 32): every item mean in a block within a 0.1-0.15 band, uniform within-block
+  r (.44-.54). Screen only.
+- PLOS figshare 14757349 (menstrual hygiene, 534 girls): the scored knowledge columns cannot be tied to questions.
+- Zenodo 10532808 (six single ratings), figshare 30670880 (single questions and checklists), Zenodo 4340621 (16
+  students), and six off-topic or review deposits.
+- PII, whole-candidate skips: Zenodo 14993951 (IP Address column), Zenodo 4434951 (first-name column), figshare
+  25661193 (phone number and address columns).
+
+Not built and left as leads or in the human_review archive: Zenodo 10892777 (operating-room safety attitudes, about
+111 respondents x 30 items rated "before" and "now"; whether the two ratings are one sitting needs the article),
+Zenodo 11240807 (Tanzania school survey, 218 text-typed columns).
+
+**Item text:** none shipped. Not shipped, and where the text is: bayer (codes only; the codebooks word only the added
+police-trust statements, the rest are named instruments in the cited articles), yusuf (thesis), makesh (two sheets
+carry the stems as headers; DAS, DAX, Heartland Forgiveness Scale, Basic Empathy Scale, all third party), feng (codes
+only; DAS), tarling (article supplement; SCQ), brabcova (S1 Text, Czech; SSE), zahra (the deposit's instrument PDF,
+English and Indonesian; DAS short form and DAX verbal items, third party). No register rows written: the instruments
+are named in the provenance notes and none was extracted.
+**Covariate labels:** no harvest needed; no script reads a .sav or .dta file.
+**Validator warnings, all expected:** `rights_register` on `zahra_2026_driving_anger` (codes DAS1-14 match the Dyadic
+Adjustment Scale row by name only; this is the Driving Anger Scale), on `yusuf_2024_cyber_subjective_norm` (SN1-4,
+a TAM3 row by name only) and on `makesh_2023_forgiveness` (HFS, a real match; codes are positional, no wording
+shipped). Response-concentration and observed-range warnings on several tables are category non-use.
+
+Staged: 30 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows. Tables in
+the worktree's `irw_output/` (30). **Not uploaded.**
