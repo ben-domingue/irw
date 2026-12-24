@@ -5,7 +5,7 @@
 #   conspiracy theories? Routledge Open Research, 2:30. Data: Fox, N., & Williams, M.
 #   (2021). Stress, anxiety and belief in conspiracy theories. OSF, doi:10.17605/OSF.IO/SFUZ9.
 # Data: "Study 1 Deidentified Data.csv" (529 rows; Australia / New Zealand, 2021) and
-#       "Study 2 Deidentified Data.csv" (1,063 rows; Australia, 2021), Qualtrics exports with
+#       "Study 2 Deidentified Data.csv" (1,063 rows; USA, 2021), Qualtrics exports with
 #       the item codes as headers, plus "Study 1 Data Dictionary.csv" / "Study 2 Data
 #       Dictionary.csv" giving every variable's question text and response levels. The same
 #       three instruments with the same codes and levels in both studies, so each ships as
@@ -28,7 +28,9 @@
 # Covariates: cov_study, cov_age (as typed; Study 2 has a few implausible values, kept as
 #   deposited), cov_gender (1 male, 2 female, 3 non-binary, 4 prefer not to say),
 #   cov_education (1 doctoral .. 7 no high school), cov_political (1 strongly left .. 5
-#   strongly right), cov_country (Study 1: 1 Australia, 2 New Zealand, 3 other; Study 2 all 1).
+#   strongly right), cov_country (1 Australia, 2 New Zealand, 3 other, 4 USA). The two
+#   dictionaries reuse code 1: Study 1 has 1 = Australia, 2 = New Zealand, 3 = Other, Study 2
+#   has 1 = usa, 2 = other. COUNTRY puts Study 2 on the Study 1 codes and gives the USA 4.
 # id: s1_<row> / s2_<row>, the row's position in its deposited file.
 
 import os
@@ -58,6 +60,7 @@ BCT = ["BCT_1_NWO", "BCT_2_COVID", "BCT_3_Sim", "BCT_4_Pharm", "BCT_5_MLK", "BCT
 PSS = [f"PSS_{k}" for k in range(1, 11)]
 GAD = [f"GAD_{k}" for k in range(1, 8)]
 BLOCKS = {"bct": (BCT, range(1, 6)), "pss10": (PSS, range(0, 5)), "gad7": (GAD, range(0, 4))}
+COUNTRY = {1: {1: 1, 2: 2, 3: 3}, 2: {1: 4, 2: 3}}
 COVS = ["cov_study", "cov_age", "cov_gender", "cov_education", "cov_political", "cov_country"]
 
 
@@ -115,6 +118,8 @@ def main() -> None:
                               "Political": "cov_political", "Country": "cov_country"})
         for c in COVS[1:]:
             d[c] = pd.to_numeric(d[c], errors="coerce").astype("Int64")
+        assert set(d["cov_country"].dropna()) <= set(COUNTRY[study]), "unmapped country code"
+        d["cov_country"] = d["cov_country"].map(COUNTRY[study]).astype("Int64")
         frames.append(d[["id", *COVS, *BCT, *PSS, *GAD]])
     d = pd.concat(frames, ignore_index=True)
     assert d["id"].is_unique
