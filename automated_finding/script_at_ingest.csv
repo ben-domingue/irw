@@ -547,6 +547,7 @@ brena_2018_sharks,comps,data/competitions/brena_2018_sharks.py,2026-12-24
 brennan_2015_rumination5,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
 brestovansky_2026_ethical_school_climate,core,data/brestovansky_2026_tepace_climate.py,2026-12-08
 brigham_1932_ability9,cov,data/covariance/pilot_rpackages.R,2026-11-17
+britofernandes_2020_outpatient_care,conj,data/conjoint/britofernandes_2020.py,2026-12-24
 brod_2026_acemimpact25,cov,data/covariance/pmc_article_tables_p.py,2026-11-18
 brouwer_2025_mslq15,cov,data/covariance/pmc_article_tables_p.py,2026-11-18
 browning_2024_species_recovery,conj,data/conjoint/browning_2024.py,2026-12-24
@@ -848,10 +849,18 @@ crysel_2018_schadenfreude29,cov,data/covariance/pmc_article_tables_ak.py,2026-11
 cumbe_2022_epilepsykap7,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
 czajkowski_2009_bialowieza_forest,conj,data/conjoint/czajkowski_2009.R,2026-12-24
 czajkowski_2011_student_operators,conj,data/conjoint/czajkowski_2011.py,2026-12-24
+czajkowski_2014_ni_beaches,conj,data/conjoint/czajkowski_2014_beaches.py,2026-12-24
+czajkowski_2014_podkowa_waste,conj,data/conjoint/czajkowski_2014_podkowa.py,2026-12-24
 czajkowski_2014_polish_forests,conj,data/conjoint/czajkowski_2014.R,2026-12-24
+czajkowski_2016_mobile_operators,conj,data/conjoint/czajkowski_2016.py,2026-12-24
+czajkowski_2017_waste_contracts,conj,data/conjoint/czajkowski_2017.py,2026-12-24
+czajkowski_2019_social_norm_recycling,conj,data/conjoint/czajkowski_2019.py,2026-12-24
 czajkowski_2020_higher_education,conj,data/conjoint/czajkowski_2020.py,2026-12-24
 czajkowski_2022_outdoor_ads,conj,data/conjoint/czajkowski_2022.py,2026-12-24
 czajkowski_2022_outdoor_ads_popular,conj,data/conjoint/czajkowski_2022.py,2026-12-24
+czajkowski_2026_heritage_victoria,conj,data/conjoint/czajkowski_2026_heritage.py,2026-12-24
+czajkowski_2026_tatra_forests,conj,data/conjoint/czajkowski_2026_anchoring.py,2026-12-24
+czajkowski_2026_travel_time,conj,data/conjoint/czajkowski_2026_anchoring.py,2026-12-24
 dacorte_2025_dass_anxiety,core,data/dacorte_2025_hybrid_work.py,2026-12-16
 dacorte_2025_dass_stress,core,data/dacorte_2025_hybrid_work.py,2026-12-16
 dacorte_2025_resilience,core,data/dacorte_2025_hybrid_work.py,2026-12-16
@@ -888,6 +897,7 @@ dasilva_2016_vitorqlse7,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
 dassen_2018_execfunction8,cov,data/covariance/pmc_article_tables_as.py,2026-11-19
 dealmeida_2021_moneyattitude6,cov,data/covariance/pmc_article_tables_ba.py,2026-11-25
 deandrea_2016_dtcafacebook7,cov,data/covariance/pmc_article_tables_as.py,2026-11-19
+decker_2021_cattle_vaccine,conj,data/conjoint/decker_2021.py,2026-12-24
 dehaan_2024_energyexplor7,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
 dehaan_2024_energyprereg10,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
 dejager_2023_innovative_work,core,data/dejager_2023_career_success_iwb.py,2026-11-23
@@ -1089,6 +1099,7 @@ espejo_2022_swls5,cov,data/covariance/pmc_article_tables_aj.py,2026-11-18
 ewen_2022_ims9,cov,data/covariance/pmc_article_tables_aq.py,2026-11-19
 fabian_2024_rqlq11,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 fabry_2023_mcpi8,cov,data/covariance/pmc_article_tables_ah.py,2026-11-18
+faccioli_2018_mallorca_wetland,conj,data/conjoint/faccioli_2018.py,2026-12-24
 faccioli_2020_peatland_scotland,conj,data/conjoint/faccioli_2020.py,2026-12-24
 fackrell_2015_hq14,cov,data/covariance/pmc_article_tables_ae.py,2026-11-18
 fan_2026_drm_affect,core,data/fan_2026_drm_interactions.py,2026-12-14
@@ -1168,6 +1179,7 @@ fireservice_2025_res_team,core,data/fireservice_2025_emergency_responders.py,202
 fireservice_2025_safety_behavior,core,data/fireservice_2025_emergency_responders.py,2026-12-08
 fireservice_2025_uwes,core,data/fireservice_2025_emergency_responders.py,2026-12-08
 fischbein_1977_weight6,cov,data/covariance/batch_semPackages.R,2026-11-17
+fischer_2015_ethiopia_hunting_trips,conj,data/conjoint/fischer_2015.py,2026-12-24
 fischer_2023_orgtrust15,cov,data/covariance/pmc_article_tables_ae.py,2026-11-18
 flegr_2026_mspaq,core,data/flegr_2026_mspaq.py,2026-12-14
 flogie_2026_ai_capability,core,data/flogie_2026_teacher_genai.py,2026-12-23
@@ -1242,6 +1254,7 @@ goel_2026_finfluencer_finfluencer_cred,core,data/goel_2026_finfluencer.py,2026-1
 goel_2026_finfluencer_intention,core,data/goel_2026_finfluencer.py,2026-12-08
 goel_2026_finfluencer_risk,core,data/goel_2026_finfluencer.py,2026-12-08
 goel_2026_finfluencer_trust,core,data/goel_2026_finfluencer.py,2026-12-08
+golebiowska_2020_electricity_contracts,conj,data/conjoint/golebiowska_2020.py,2026-12-24
 gomezmari_2026_asd_teacher_self_efficacy,core,data/gomezmari_2026_asd_self_efficacy.py,2026-11-25
 gonzalezaviles_2024_singlehood8,cov,data/covariance/pmc_article_tables_as.py,2026-11-19
 gonzalezluna_2026_distributed_leadership,core,data/gonzalezluna_2026_ei_leadership.py,2026-12-08
@@ -1361,6 +1374,8 @@ hanh_2026_behavior,core,data/hanh_2026_subject_selection.py,2026-12-23
 hanh_2026_intention,core,data/hanh_2026_subject_selection.py,2026-12-23
 hanh_2026_perceived_control,core,data/hanh_2026_subject_selection.py,2026-12-23
 hanh_2026_subjective_norm,core,data/hanh_2026_subject_selection.py,2026-12-23
+hanley_2010_hen_harriers,conj,data/conjoint/hanley_2010.py,2026-12-24
+hanley_2017_emotions_beach,conj,data/conjoint/hanley_2017.py,2026-12-24
 haoues_2022_sdks20,cov,data/covariance/pmc_article_tables_bl.py,2026-12-22
 hardee_2026_drinkmotives12,cov,data/covariance/pmc_article_tables_an.py,2026-11-19
 harenberg_2025_wellbeing7,cov,data/covariance/pmc_article_tables_bb.py,2026-12-17
@@ -2820,6 +2835,7 @@ moreira_2021_mobile_banking_utilitarian,core,data/moreira_2021_mobile_banking_br
 morenolavaho_2024_paknow9,cov,data/covariance/pmc_article_tables_ag.py,2026-11-18
 morgan_2026_prenatalconflict5,cov,data/covariance/pmc_article_tables_av.py,2026-11-19
 morillosarto_2025_adolescentdistress5,cov,data/covariance/pmc_article_tables.py,2026-11-17
+moro_2013_serengeti_bushmeat,conj,data/conjoint/moro_2013.py,2026-12-24
 moros_2025_koospf11,cov,data/covariance/pmc_article_tables_n.py,2026-11-17
 morrison_2015_motivation11,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
 morrison_2020_socialability5,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
@@ -4450,6 +4466,10 @@ uruguay_2023_aristas_g06_mat,core,data/national_exams_3498/uruguay_aristas.py,20
 usaid_2018_lpt_pulaar,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
 usaid_2018_lpt_seereer,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
 usaid_2018_lpt_wolof,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
+valasiuk_2017_bialowieza_by,conj,data/conjoint/valasiuk_2017.py,2026-12-24
+valasiuk_2017_bialowieza_pl,conj,data/conjoint/valasiuk_2017.py,2026-12-24
+valasiuk_2018_fulufjallet_no,conj,data/conjoint/valasiuk_2018.py,2026-12-24
+valasiuk_2018_fulufjallet_se,conj,data/conjoint/valasiuk_2018.py,2026-12-24
 valenzuela_2026_ai_attitudes_negative,core,data/valenzuela_2026_ai_attitudes_mx.py,2026-11-23
 valenzuela_2026_ai_attitudes_positive,core,data/valenzuela_2026_ai_attitudes_mx.py,2026-11-23
 valera_2012_parents_administrative,core,data/valera_2012_service_quality_parents.py,2026-11-27
@@ -4613,6 +4633,7 @@ williams_2019_estimation,core,data/timing_db/timing_db.R,2026-11-25
 williams_2021_hrvchronotropy9,cov,data/covariance/pmc_article_tables_bj.py,2026-12-22
 wintermann_2018_fatigue3mo5,cov,data/covariance/pmc_article_tables_bf.py,2026-12-17
 wintermann_2018_fatigue6mo5,cov,data/covariance/pmc_article_tables_bf.py,2026-12-17
+wisniewska_2017_warsaw_theatres,conj,data/conjoint/wisniewska_2017.py,2026-12-24
 wnuk_2026_ewaq8,cov,data/covariance/pmc_article_tables_x.py,2026-11-18
 wolekrocha_2025_effort_expectancy,core,data/wolekrocha_2025_fintech.py,2026-12-23
 wolekrocha_2025_facilitating_conditions,core,data/wolekrocha_2025_fintech.py,2026-12-23
@@ -4803,6 +4824,7 @@ zawadzki_2025_ese_investor_relations,core,data/zawadzki_2025_women_entrepreneurs
 zawadzki_2025_ese_opportunities,core,data/zawadzki_2025_women_entrepreneurs.py,2026-12-08
 zawadzki_2025_ese_unexpected_change,core,data/zawadzki_2025_women_entrepreneurs.py,2026-12-08
 zawadzki_2025_pwb_personal_growth,core,data/zawadzki_2025_women_entrepreneurs.py,2026-12-08
+zawadzki_2025_study_design,conj,data/conjoint/zawadzki_2025.py,2026-12-24
 zawojska_2019_renewable_energy,conj,data/conjoint/zawojska_2019.py,2026-12-24
 zayed_2023_wemwbs14,cov,data/covariance/pmc_article_tables_al.py,2026-11-19
 zegarrajara_2026_gamification,core,data/zegarrajara_2026_kpop_gamification.py,2026-11-28
