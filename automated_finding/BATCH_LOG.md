@@ -30258,3 +30258,17 @@ for each of 946 respondents). The reason for each is in the leads file. "Name" c
 
 **Item text:** none shipped; where the wording is, per table, is in `itemtext_provenance.csv` and the script headers.
 **Not uploaded.** Tables are in `~/irw-wt/sweep-1223c/automated_finding/irw_output/`.
+
+## 2026-12-23e — second pass over the 2026-12-23c `good` rows: 52 tables from 10 deposits; 83 tables, 285,301 responses with 23d
+
+**Built**, same gates as 23d: `sinh_2025_pss10.py` (1), `hadi_2026_servant_leadership.py` (5), `villarrealzegarra_2026_esep.py` (1), `hua_2026_vr_museum.py` (9), `yang_2026_translation_motivation.py` (5), `sinaga_2026_coretax.py` (8), `binus_2025_chatgpt_adoption.py` (5), `arangobotero_2026_mlearning.py` (6), `wolekrocha_2025_fintech.py` (6), `flogie_2026_teacher_genai.py` (6).
+- arangobotero_2026: the response file has no scale codes; each column was matched to its code in cuestionario.xlsx on the
+  full wording. PDD3 runs opposite to its scale and is not reversed.
+- sinh_2025_pss10 ships items 4, 5, 7 and 8 already reversed, as the file stores them (F2 is the sum of exactly those four).
+- villarrealzegarra_2026_esep: 223 of 537 respondents give one answer throughout, at a .98 alpha; kept.
+- Scales whose code the deposit does not expand keep the code in the table name (hua_2026_vr_cr, sinaga_2026_tci, ...).
+- `binus_2025_effort_expectancy` was already live from another BINUS deposit, so these tables are `binus_2025_chatgpt_*`.
+  All names were checked against live tables, and all sizes against live tables by the same author.
+
+**Closed:** 3 more rejected_content (figshare 30857309, Zenodo 19148354, Zenodo 17280101). **Still open:** 8, with what each
+needs in the leads file. **Item text:** none shipped. **Not uploaded.**
