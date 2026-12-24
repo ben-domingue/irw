@@ -44,6 +44,7 @@ OUT_COLL   <- "collections.csv"
 OUT_MEM    <- "collection_members.csv"
 OUT_REPORT <- "collections_report.txt"
 RECIPES    <- "../recipes/manifest.csv"
+WITHDRAWALS <- "../itemtext/withdrawals.csv"
 OUT_RMEM   <- "recipe_collection_members.csv"
 OUT_RECIPES <- "recipes.csv"
 
@@ -103,6 +104,28 @@ read_excluded <- function(slug) {
     ex <- read.csv(f, stringsAsFactors = FALSE, check.names = FALSE)
     stop_if(!"table" %in% names(ex), f, ": needs a `table` column.")
     tolower(ex$table)
+}
+
+##Which rows of metadata.csv are withdrawn tables (#4090). metadata.csv can
+##keep a withdrawn table's row, so without this a rule still makes it a member
+##and irw_collection() returns a name that no longer has a page.
+##
+##A ledger row counts when the whole table was withdrawn from the dataset
+##metadata.csv has it in (a name reused in another shard is a different table)
+##and it has no `reinstated` date: a table rebuilt and re-released under its
+##old name is live, so its ledger row MUST carry that date or it is dropped
+##here. A missing ledger is an error; treating it as empty would put every
+##withdrawn table back.
+is_withdrawn <- function(meta) {
+    stop_if(!file.exists(WITHDRAWALS), WITHDRAWALS, " not found (run from metadata/).")
+    w <- read.csv(WITHDRAWALS, stringsAsFactors = FALSE, check.names = FALSE,
+                  colClasses = "character", na.strings = character(0))
+    need <- c("table", "dataset", "kind", "reinstated")
+    stop_if(!all(need %in% names(w)), WITHDRAWALS, ": needs columns ",
+            paste(need, collapse = ", "), ".")
+    w <- w[trimws(w$kind) == "whole" & !nzchar(trimws(w$reinstated)), ]
+    paste(tolower(meta$table), meta$dataset) %in%
+        paste(tolower(trimws(w$table)), trimws(w$dataset))
 }
 
 read_curated <- function(slug) {
@@ -169,6 +192,15 @@ main <- function() {
     tags <- read.csv("tags.csv", stringsAsFactors = FALSE, check.names = FALSE)
     reg  <- read_registry()
 
+    ##Withdrawn tables leave before any rule runs, so they are in no collection
+    ##and in no denominator. Their tags rows go too, or each would be reported
+    ##below as a tags row naming no table.
+    gone <- is_withdrawn(meta)
+    withdrawn <- meta$table[gone]
+    meta <- meta[!gone, , drop = FALSE]
+    tags <- tags[!tolower(tags$table) %in% setdiff(tolower(withdrawn), tolower(meta$table)), ,
+                 drop = FALSE]
+
     meta$var_list <- strsplit(tolower(meta$variables), "\\|\\s*")
     meta$var_list <- lapply(meta$var_list, trimws)
 
@@ -227,6 +259,19 @@ main <- function() {
         n_excl <- sum(tolower(derived) %in% excl)
         derived <- derived[!tolower(derived) %in% excl]
         cur <- read_curated(slug)
+        ##A curated file naming a withdrawn table is reported, not an error,
+        ##while metadata.csv still has its row; once the row goes, the check for
+        ##unknown names below stops the run until the file is cleaned up. One
+        ##that became a build-it-yourself table stays, as a recipe member.
+        if (!is.null(cur)) {
+            cur_gone <- tolower(cur$table) %in% setdiff(tolower(withdrawn), names(key)) &
+                        !tolower(cur$table) %in% names(rkey)
+            if (any(cur_gone))
+                report <- c(report, sprintf("  %-24s %4d curated row(s) dropped as withdrawn, remove from curated/%s.csv: %s",
+                                            slug, sum(cur_gone), slug,
+                                            paste(cur$table[cur_gone], collapse = ", ")))
+            cur <- cur[!cur_gone, , drop = FALSE]
+        }
         stop_if(!is.null(cur) && any(tolower(cur$table) %in% excl),
                 slug, ": table(s) both in curated/ and in excluded/: ",
                 paste(cur$table[tolower(cur$table) %in% excl], collapse = ", "))
@@ -360,6 +405,7 @@ main <- function() {
         sprintf("tables reached         : %d of %d", length(unique(mem$table)), nrow(meta)),
         sprintf("in >1 collection       : %d", sum(per_table[as.integer(names(per_table)) > 1])),
         sprintf("tags rows w/o a table  : %d", dangling),
+        sprintf("withdrawn, left out    : %d", length(withdrawn)),
         sprintf("cname rules searched   : %d of %d", n_searched, nrow(meta)),
         sprintf("recipe tables          : %d (%d membership rows, in %s)", nrow(recipes),
                 nrow(rmem), OUT_RMEM),
@@ -368,7 +414,7 @@ main <- function() {
         "", "counts by collection:",
         sprintf("  %-24s %-20s %5d", reg$collection, reg$coverage, reg$n_tables)
     )
-    if (length(report)) lines <- c(lines, "", "dropped (tags row names no table in metadata.csv):", report)
+    if (length(report)) lines <- c(lines, "", "dropped:", report)
     writeLines(lines, OUT_REPORT)
     cat(paste(lines, collapse = "\n"), "\n")
     cat("\nwrote", OUT_COLL, OUT_MEM, OUT_RMEM, OUT_RECIPES, "and", OUT_REPORT, "\n")

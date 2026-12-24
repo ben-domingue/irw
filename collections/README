@@ -140,6 +140,11 @@ How membership was built, and how to redo it:
      That cuts both ways: WITHDRAWING a table that a curated file names makes the next pipeline
      run stop at this stage. When a table is withdrawn, remove it from every curated/*.csv
      (grep -l <table> collections/curated/*.csv) in the same PR. saha_2026_cesd was the first case.
+     While metadata.csv still has the withdrawn table's row, the stage drops the table from every
+     collection by itself, from the ledger (itemtext/withdrawals.csv), and names any curated file to
+     clean up in collections_report.txt. The other direction matters as much: a table rebuilt and
+     re-released under its old name needs a `reinstated` date on its ledger row, or it stays out of
+     every collection.
 The second batch (swls, pss10, bfi44, bfi10, ucla_ls, fcv19s, lotr, isi, brief_cope; added
 2026-09-30) had too little item text for a derived key: their <slug>.key.txt files are NOT the
 instruments (pss10's is a nursing-stressor scale, bfi10's is German), so ignore them. Those nine
