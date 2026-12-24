@@ -72,3 +72,7 @@ wandji_2026_logic_mcq_nom,claude-auto,Mathematical logic,,,Adult (18+),,Educatio
 vilkaitelozdiene_2019_associations_nom,claude-auto,Free word association,,,Adult (18+),,General/non-specific,Cognitive/educational,Test,Constructed Response,lit,tagged from the source paper or record,,
 spigarelli_2026_action_naming_nom,claude-auto,Action naming (name agreement),,,Adult (18+),,General/non-specific,Cognitive/educational,Test,Constructed Response,fre,tagged from the source paper or record,,
 torrance_2018_written_naming_nom,claude-auto,Written picture naming (name agreement),,,Adult (18+),,Educational,Cognitive/educational,Test,Constructed Response,"bul, dut, eng, fin, fre, ger, gre, ice, ita, nor, por, rus, spa, swe",tagged from the source paper or record,,
+chee_2025_spelling_nom,claude-auto,English spelling,,,,,Educational,Cognitive/educational,Test,Constructed Response,eng,tagged from the source paper or record,,
+ahmed_2025_colour_naming_nom,claude-auto,Colour naming,,,,,General/non-specific,Cognitive/educational,Test,Constructed Response,"eng, fre, gre, her",tagged from the source paper or record,,
+kreft_2026_colour_matching_nom,claude-auto,Colour name to colour matching,,,Adult (18+),,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,"eng, ger, lav, slv",tagged from the source paper or record,,
+jiao_2024_vaccine_knowledge_nom,claude-auto,Vaccine knowledge,,,Adult (18+),,Internet-based,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,"chi, eng, por",tagged from the source paper or record,,
