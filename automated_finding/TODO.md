@@ -1,5 +1,19 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-23 (mode 3, 15 new topics x 9 languages) — 30 tables on the shard 13 draft, no item text
+
+Full write-up in `BATCH_LOG.md` (2026-12-23); leads in `leads/repos_leads_2026-12-23.csv`. Worktree `~/irw-wt/sweep-1223`.
+- [x] Uploaded 2026-12-23 by Claude (Ben: "yes"): 30 tables to the item_response_warehouse_13 draft (252 -> 282),
+  30/30 row-count verified by `red_up`. No item text. Ben publishes.
+- [ ] **Dataverse leg owed again**: Harvard Dataverse was still down (403 from its status page). Re-run this date's
+  135 terms and the 134 of 2026-12-22 with `--sources dataverse` once it answers.
+- [ ] 3 rejections rest on response-pattern screens (Zenodo 18087339, 22029837, 21876284); Ben may overrule.
+- [ ] `brabcova_2018_epilepsy_stigma`: 28 retest rows that repeat the test row in every answer are left out; Ben to
+  confirm or change.
+- [ ] 5 unworked rows; 24 more Mendeley rows are blocked_access (see the Mendeley item below). Zenodo 10892777
+  (operating-room safety attitudes, before/now ratings) needs the article read before a build.
+- [ ] 6 `human_review` rows archived to `human_review/human_review_osf_2026-12-23.csv`, unread.
+
 ## Keller & Vosshall 2016 odour ratings 2026-12-22 (#3564 ruling, #3686) — 1 table staged
 
 Full write-up in `BATCH_LOG.md` (2026-12-22d). Built CSV in `~/Dropbox/projects/irw/worktrees/keller-odour-scratch/out/`.
