@@ -1891,6 +1891,7 @@ dufour_2024_biosecurity_frequency,core,https://borealisdata.ca/api/access/datafi
 dufour_2024_biosecurity_yesno,core,https://borealisdata.ca/api/access/datafile/706543,2026-10-19
 dufresne_2026_immigrant_drivers,conj,https://dataverse.harvard.edu/api/access/datafile/14061035,2026-10-11
 dukovska_2022_p2p_electricity,conj,none,2026-10-12
+dumas_2024_aut_fluency,core,none,2026-12-23
 duplaga_2024_ehealth_attitudes,core,none,2026-10-18
 duplaga_2024_eservice_use,core,none,2026-10-18
 duplaga_2024_technology_anxiety,core,none,2026-10-18
@@ -9614,6 +9615,7 @@ yanacalla_2025_tmms24,core,none,2026-10-19
 yang_2016_cdt,core,none,2026-11-07
 yang_2016_mmse,core,none,2026-11-07
 yang_2024_academic_burnout,core,none,2026-10-15
+yang_2024_aut_fluency,core,none,2026-12-23
 yang_2024_charity_regulation,conj,https://osf.io/download/ge4n7/,2026-10-09
 yang_2024_hsps,core,none,2026-11-02
 yang_2024_mindfulness,core,none,2026-10-15
@@ -9995,6 +9997,7 @@ zhu_2026_lsb_product_interaction,core,none,2026-10-30
 zhu_2026_lsb_social_presence,core,none,2026-10-30
 zhu_2026_lsb_streamer_relationship,core,none,2026-10-30
 zia_2026_ai_decision_support,conj,https://dataverse.harvard.edu/api/access/datafile/13463735,2026-10-08
+zielinska_2023_aut_fluency,core,https://zenodo.org/records/12574141/files/Variables_Description.docx,2026-12-23
 ziller_2021_state_surveillance,conj,https://dataverse.harvard.edu/api/access/datafile/4189200,2026-10-11
 zoorob_2021_brs,core,none,2026-11-10
 zoorob_2021_wellbeing,core,none,2026-11-10
