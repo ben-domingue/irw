@@ -3606,6 +3606,7 @@ sabaruddinsah_2026_inst_support,core,data/sabaruddinsah_2026_msme_bdac.py,2026-1
 sabaruddinsah_2026_sust_performance,core,data/sabaruddinsah_2026_msme_bdac.py,2026-12-14
 sabbe_2024_dkq,core,data/sabbe_2024_delirium_knowledge.py,2026-12-08
 sabbe_2024_scdi,core,data/sabbe_2024_delirium_knowledge.py,2026-12-08
+sackey_2025_meat_preferences,rank,data/rankings/sackey_2025_meat_preferences.py,2026-12-24
 sadeghi_2017_contrast,core,data/confidence_db/confidence_db_perception_n50.R,2026-11-23
 safarina_2026_choice_behaviour,core,data/safarina_2026_islamic_investment.py,2026-12-04
 safarina_2026_conditional_value,core,data/safarina_2026_islamic_investment.py,2026-12-04
