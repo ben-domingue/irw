@@ -13,6 +13,20 @@ import delimited "R base - IQ test manuscript.csv", clear
 * convert column names to lowercase
 rename *, lower
 
+* irw#1571: the GMI ran under a 6-minute limit (Anunciacao et al. 2024). fig_1-fig_28
+* score an item the person never answered as 0; figuras1-figuras28 hold the raw answer
+* (A-D, "NA" when nothing was marked). Set those scores to missing here, before the raw
+* columns are dropped, so an unreached item is not a row (dropped below with resp).
+forvalues i = 1/28 {
+    capture confirm string variable figuras`i'
+    if _rc == 0 {
+        replace fig_`i' = . if inlist(trim(figuras`i'), "", "NA")
+    }
+    else {
+        replace fig_`i' = . if missing(figuras`i')
+    }
+}
+
 * drop irrelevant covariates
 drop v1 teste_reteste sexo_n exame_cnh motoristaprofissional categoria_cnh profissao escolarid_n particular sexo_n ano_aplicacao aplicador grupo_clinico medicacao age_interval age
 
@@ -80,6 +94,9 @@ use `long_data', clear
 drop fig_1 fig_2 fig_3 fig_4 fig_5 fig_6 fig_7 fig_8 fig_9 fig_10 fig_11 fig_12 fig_13 fig_14 fig_15 fig_16 fig_17 fig_18 fig_19 fig_20 fig_21 fig_22 fig_23 fig_24 fig_25 fig_26 fig_27 fig_28
 
 drop if missing(item) | item == ""
+
+* irw#1571: unanswered (not reached) items are not rows
+drop if missing(resp)
 
 * encode any needed variables
 gen resp2 = resp

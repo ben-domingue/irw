@@ -52,3 +52,18 @@ moho2023 <- read_dta(glue("{raw}/41 EGRS2.dta")) |>
   arrange(s_id, item, time) |> 
   # a handful of non 0 or 1 responses, no clue what these are, remove
   filter(score %in% c(0,1))
+
+# --- IRW amendment (irw#1571); not part of Josh Gilbert's cleaning code ---------------
+# The wave-1 English letter-sound task (LA_q4_1 to LA_q4_80, 60 seconds allowed) scores
+# every letter after the last one the child reached as 0, and w2_LA_q4_attempted records
+# how many letters were reached. The other timed tasks leave unreached items empty, so
+# drop_na() above already removes them. Remove the unreached letters here too, so that
+# "never reached" is not a wrong answer (172,112 rows). Children with no attempted count
+# (3) keep their rows.
+q4_att <- read_dta(glue("{raw}/41 EGRS2.dta"), col_select = "w2_LA_q4_attempted") |>
+  transmute(s_id = row_number(), q4_att = as.numeric(w2_LA_q4_attempted))
+moho2023 <- moho2023 |>
+  left_join(q4_att, by = "s_id") |>
+  filter(!(time == 1 & str_starts(item, "LA_q4_") & !is.na(q4_att) &
+             as.integer(str_extract(item, "\\d+$")) > q4_att)) |>
+  select(-q4_att)
