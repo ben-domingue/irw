@@ -4,6 +4,7 @@
     python3 metadata/19_item_classical.py                 # one rotation slice
     python3 metadata/19_item_classical.py --per-run 40    # a smaller slice
     python3 metadata/19_item_classical.py --tables a,b    # named tables only
+    python3 metadata/19_item_classical.py --changed-only  # what the pipeline runs
     python3 metadata/19_item_classical.py --dry-run       # print the plan, query nothing
 
 What this writes
@@ -76,6 +77,37 @@ corpus makes that false, and it still orders by staleness when used: tables
 whose n_responses has moved since their stamp first, then never-computed, then
 oldest first.
 
+By 2026-12-23 the corpus was 11,985 tables, the full pass took 24 minutes, and
+it was a third of the pipeline run. So the pipeline now passes --changed-only.
+The default is still everything, because item_classical.csv, which a person
+regenerates to upload, needs every table.
+
+--changed-only: what counts as changed
+--------------------------------------
+A table is recomputed when any of these holds; every other table keeps the
+summary columns the committed metadata.csv carries.
+
+* It was touched in a Redivis version released since the last run. A new version
+  copies every table with one shared `updatedAt`, and a table uploaded into that
+  version gets a later one, so within a version "later than the copy" means
+  touched. (`updatedAt` compared ACROSS versions says nothing: it moves on every
+  table of the shard. That is why the stamps of 16_conjoint.R do not work here.)
+* Its hash, row count, byte count or column count differs from its state row.
+  Both signals are needed. The hash is blind to values swapping between rows, and
+  to at least one full replacement (enem_2013_1mil_cn, v82.0), which the first
+  signal catches; over 84 version steps on 2026-12-24 the first missed 3 of 4,277
+  changes, all of which moved the hash.
+* It has no state row, moved shard, its n_responses differs from the committed
+  row, or the committed row has lost its columns.
+* It is among the ROLLING_SLICE tables computed longest ago: a safety net for a
+  change that both signals miss.
+
+item_classical_state.csv (one row per table) and item_classical_versions.csv (the
+version each shard was read at) are tracked, and are committed together with the
+metadata.csv they describe. A table that fails or is not reached loses its state
+row, so the next run takes it. ITEM_CLASSICAL_RECOMPUTE_ALL=1 recomputes all.
+This mode neither reads nor writes item_classical.csv or its stamps.
+
 The cost that does bind is a 78 MB per-item file, which is why what the repo
 keeps is item_classical_stamps.csv (one row per table, 380 KB) and the four
 metadata.csv columns, not the store itself. See the .gitignore block.
@@ -121,12 +153,22 @@ METADATA = HERE / "metadata.csv"
 CONFIG = HERE / "redivis_config.R"
 ITEM_CSV = HERE / "item_classical.csv"
 STAMPS_CSV = HERE / "item_classical_stamps.csv"
+STATE_CSV = HERE / "item_classical_state.csv"
+VERSIONS_CSV = HERE / "item_classical_versions.csv"
 
 ITEM_FIELDS = ["table", "item", "n", "mean", "sd", "n_levels", "item_rest_r",
                "min_resp", "max_resp"]
 STAMP_FIELDS = ["table", "computed_at", "n_items", "n_responses", "status"]
 SUMMARY_FIELDS = ["difficulty_spread", "mean_item_rest_r", "mean_abs_item_rest_r",
                   "prop_items_extreme"]
+
+FINGERPRINT = ["hash", "num_rows", "num_bytes", "n_columns"]
+STATE_FIELDS = ["table", "dataset"] + FINGERPRINT + ["computed_at", "status"]
+VERSION_FIELDS = ["dataset", "version"]
+ROLLING_SLICE = 400  # --changed-only: oldest-computed tables redone anyway
+# The bulk copy that opens a version lands within ~0.3 s of the version's
+# createdAt. If the earliest table is later than this, nothing was copied.
+COPY_WINDOW_MS = 5000
 
 PER_RUN = 0          # 0 means every table; --per-run N caps it, --per-run -1 skips
 MAX_TABLES_PER_BATCH = 25
@@ -262,6 +304,130 @@ def committed_summaries() -> dict[str, dict]:
             for r in rows}
 
 
+def touched_in_version(tables: dict[str, dict], created_at: int) -> set[str]:
+    """Names uploaded into this version rather than copied from the last one.
+
+    `tables` is name -> Redivis properties for one version of one dataset."""
+    if not tables:
+        return set()
+    copied = min(p["updatedAt"] for p in tables.values())
+    if copied - created_at > COPY_WINDOW_MS:
+        return set(tables)
+    return {n for n, p in tables.items() if p["updatedAt"] != copied}
+
+
+def versions_since(versions: list[dict], seen: str | None) -> list[dict] | None:
+    """Released versions after `seen`, oldest first; None when `seen` is unknown,
+    which means nothing can be carried for that dataset."""
+    rel = sorted((v for v in versions if v.get("isReleased")),
+                 key=lambda v: v["createdAt"])
+    tags = [v["tag"] for v in rel]
+    if seen not in tags:
+        return None
+    return rel[tags.index(seen) + 1:]
+
+
+def fingerprint(p: dict) -> dict:
+    return {"hash": str(p.get("hash") or ""), "num_rows": str(p.get("numRows") or 0),
+            "num_bytes": str(p.get("numBytes") or 0),
+            "n_columns": str(p.get("variableCount") or 0)}
+
+
+def retry(fn):
+    for attempt in range(RETRIES):
+        try:
+            return fn()
+        except Exception:  # noqa: BLE001
+            if attempt == RETRIES - 1:
+                raise
+            time.sleep(5 * (attempt + 1))
+
+
+def scan_dataset(org, dataset: str, seen: str | None) -> dict:
+    """What one shard holds now and what was touched since version `seen`."""
+    versions = [v.properties for v in retry(lambda: org.dataset(dataset).list_versions())]
+    rel = [v for v in versions if v.get("isReleased")]
+    current = max(rel, key=lambda v: v["createdAt"])
+
+    def listing(tag):
+        return retry(lambda: {t.name.lower(): t.properties for t in
+                              org.dataset(dataset, version=tag).list_tables()})
+    live = listing(current["tag"])
+    since = versions_since(versions, seen)
+    if since is None:
+        touched = set(live)
+    else:
+        touched = set()
+        for v in since:
+            tabs = live if v["tag"] == current["tag"] else listing(v["tag"])
+            touched |= touched_in_version(tabs, v["createdAt"])
+    return {"version": current["tag"], "live": live, "touched": touched}
+
+
+def why_recompute(row: dict, st: dict | None, scan: dict | None, old: dict | None) -> str:
+    """The reason a table cannot be carried forward, or "" when it can."""
+    name = row["table"].lower()
+    if st is None:
+        return "no state"
+    if scan is None or name not in scan["live"] or st["dataset"] != row["dataset"]:
+        return "moved shard"
+    if name in scan["touched"]:
+        return "touched"
+    fp = fingerprint(scan["live"][name])
+    if any(st.get(f) != fp[f] for f in FINGERPRINT):
+        return "fingerprint"
+    if old is None or num(old.get("n_responses")) != row["_n_responses"]:
+        return "n_responses"
+    if st.get("status") == "ok" and not any(old.get(f) for f in SUMMARY_FIELDS):
+        return "columns lost"
+    return ""
+
+
+def plan_changed(meta, state, scans, previous, slice_size, everything=False):
+    """(tables to compute, count per reason). The rolling slice comes last, so
+    the time budget cuts it before it cuts a known change."""
+    todo, rest, why = [], [], {}
+    for r in sorted(meta, key=lambda r: r["table"].lower()):
+        reason = "recompute all" if everything else why_recompute(
+            r, state.get(r["table"]), scans.get(r["dataset"]), previous.get(r["table"]))
+        if reason:
+            todo.append(r)
+            why[reason] = why.get(reason, 0) + 1
+        else:
+            rest.append(r)
+    rest.sort(key=lambda r: (state[r["table"]]["computed_at"], r["table"].lower()))
+    rolling = rest[:slice_size]
+    if rolling:
+        why["rolling slice"] = len(rolling)
+    return todo + rolling, why
+
+
+def next_state(meta, state, scans, todo, done, summaries, now) -> list[dict]:
+    """State rows for the next run. A table that was due and not done gets none."""
+    due = {r["table"] for r in todo}
+    out = []
+    for r in meta:
+        name = r["table"]
+        if name in done:
+            p = scans.get(r["dataset"], {}).get("live", {}).get(name.lower())
+            if p is None:
+                continue
+            out.append({"table": name, "dataset": r["dataset"], **fingerprint(p),
+                        "computed_at": now,
+                        "status": "ok" if any(summaries[name].values()) else "blank"})
+        elif name not in due and name in state:
+            out.append(state[name])
+    return sorted(out, key=lambda r: r["table"].lower())
+
+
+def connect():
+    tok = Path("~/.redivis_api_token").expanduser()
+    if "REDIVIS_API_TOKEN" not in os.environ and tok.exists():
+        os.environ["REDIVIS_API_TOKEN"] = tok.read_text().strip()
+    import redivis
+    return redivis
+
+
 def plan_batches(todo: list[dict]) -> list[list[dict]]:
     """Greedy packing under all three caps. Tables arrive in rotation order and
     stay in it: a batch is a contiguous run, so an interrupted run resumes where
@@ -295,15 +461,23 @@ def main() -> int:
                     help=f"stop starting new work after this many seconds (default {MAX_SECONDS})")
     ap.add_argument("--workers", type=int, default=WORKERS)
     ap.add_argument("--dry-run", action="store_true",
-                    help="print the rotation slice and the batch plan, query nothing")
+                    help="print the rotation slice and the batch plan, query nothing "
+                         "(with --changed-only it still lists the shards)")
+    ap.add_argument("--changed-only", action="store_true",
+                    help="recompute only tables that changed since the committed "
+                         "state, plus a rolling slice; see the header")
     args = ap.parse_args()
+    if args.changed_only and (args.tables or args.per_run):
+        ap.error("--changed-only does not combine with --tables or --per-run")
 
     meta = read_csv(METADATA)
     if not meta:
         sys.exit(f"error: no usable {METADATA}")
-    stamps = {r["table"]: r for r in read_csv(STAMPS_CSV)}
+    # --changed-only leaves the local store alone, so it must not read it either:
+    # rows there may predate the committed metadata.csv.
+    stamps = {} if args.changed_only else {r["table"]: r for r in read_csv(STAMPS_CSV)}
     items_by_table: dict[str, list[dict]] = {}
-    for r in read_csv(ITEM_CSV):
+    for r in [] if args.changed_only else read_csv(ITEM_CSV):
         items_by_table.setdefault(r["table"], []).append(r)
     print(f"base: {len(meta)} tables in metadata.csv; "
           f"{len(items_by_table)} with per-item rows ({sum(len(v) for v in items_by_table.values())} items); "
@@ -313,7 +487,21 @@ def main() -> int:
         r["_n_responses"] = num(r.get("n_responses"), 0.0)
         r["_n_items"] = num(r.get("n_items"), 0.0)
 
-    if args.tables:
+    previous = committed_summaries()
+    state, scans = {}, {}
+    if args.changed_only:
+        org = connect().organization(owner())
+        state = {r["table"]: r for r in read_csv(STATE_CSV)}
+        seen = {r["dataset"]: r["version"] for r in read_csv(VERSIONS_CSV)}
+        datasets = sorted({r["dataset"] for r in meta if r.get("dataset")})
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
+            scans = dict(zip(datasets, pool.map(
+                lambda d: scan_dataset(org, d, seen.get(d)), datasets)))
+        todo, why = plan_changed(meta, state, scans, previous, ROLLING_SLICE,
+                                 os.environ.get("ITEM_CLASSICAL_RECOMPUTE_ALL") == "1")
+        print(f"changed-only: {len(todo)} of {len(meta)} table(s) this run ("
+              + (", ".join(f"{n} {w}" for w, n in why.items()) or "none") + ")")
+    elif args.tables:
         wanted = [t.strip() for t in args.tables.split(",") if t.strip()]
         by_name = {r["table"]: r for r in meta}
         missing = [t for t in wanted if t not in by_name]
@@ -362,10 +550,7 @@ def main() -> int:
     done_tables: set[str] = set()
 
     if batches:
-        tok = Path("~/.redivis_api_token").expanduser()
-        if "REDIVIS_API_TOKEN" not in os.environ and tok.exists():
-            os.environ["REDIVIS_API_TOKEN"] = tok.read_text().strip()
-        import redivis
+        redivis = connect()
         own = owner()
 
         def run(sql):
@@ -456,10 +641,11 @@ def main() -> int:
 
     rows = [r for t in sorted(items_by_table, key=str.lower) for r in
             sorted(items_by_table[t], key=lambda r: r["item"].lower())]
-    write_csv(ITEM_CSV, ITEM_FIELDS, rows)
-    write_csv(STAMPS_CSV, STAMP_FIELDS,
-              [stamps[t] for t in sorted(stamps, key=str.lower)])
-    print(f"wrote {ITEM_CSV.name}: {len(rows)} item row(s) over {len(items_by_table)} table(s)")
+    if not args.changed_only:
+        write_csv(ITEM_CSV, ITEM_FIELDS, rows)
+        write_csv(STAMPS_CSV, STAMP_FIELDS,
+                  [stamps[t] for t in sorted(stamps, key=str.lower)])
+        print(f"wrote {ITEM_CSV.name}: {len(rows)} item row(s) over {len(items_by_table)} table(s)")
 
     # The three summary columns, recomputed from the whole per-item store on
     # every run. 01_metadata.R rebuilds metadata.csv from base.cols and drops
@@ -472,7 +658,6 @@ def main() -> int:
     # failures) would otherwise blank the columns for the rest. On 2026-11-02
     # that was 6,973 of 7,144 rows (PR #3379). Those rows keep the values the
     # committed metadata.csv carries, provided n_responses has not moved since.
-    previous = committed_summaries()
     n_filled = n_carried = 0
     for r in meta:
         rs = items_by_table.get(r["table"], [])
@@ -492,6 +677,16 @@ def main() -> int:
     print(f"metadata.csv: {n_filled} of {len(meta)} row(s) carry tier-0 columns "
           f"({100 * n_filled / len(meta):.1f}%; {n_carried} carried from the "
           f"committed metadata.csv, not recomputed)")
+
+    # Last, so a run that dies earlier leaves the old state beside the old
+    # metadata.csv and the next one redoes the work.
+    if args.changed_only:
+        summaries = {r["table"]: {f: r.get(f, "") for f in SUMMARY_FIELDS} for r in meta}
+        kept = next_state(meta, state, scans, todo, done_tables, summaries, now)
+        write_csv(STATE_CSV, STATE_FIELDS, kept)
+        write_csv(VERSIONS_CSV, VERSION_FIELDS,
+                  [{"dataset": d, "version": scans[d]["version"]} for d in sorted(scans)])
+        print(f"wrote {STATE_CSV.name}: {len(kept)} of {len(meta)} table(s)")
     return 0
 
 
