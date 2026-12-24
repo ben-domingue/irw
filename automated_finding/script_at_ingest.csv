@@ -653,6 +653,7 @@ cassandra_2026_usefulness,core,data/cassandra_2026_ai_tools.py,2026-12-16
 castiglione_2018_perfanxiety4,cov,data/covariance/pmc_article_tables_bb.py,2026-12-17
 castillo_2018_destination_image_q10,core,data/castillo_2018_destination_image.py,2026-11-27
 castillo_2018_destination_image_q13,core,data/castillo_2018_destination_image.py,2026-11-27
+castillo_2019_urdaibai_reserve,conj,data/conjoint/castillo_2019.R,2026-12-24
 castro_2012_school_climate,core,data/castro_2012_school_climate.py,2026-12-08
 castro_2012_school_satisfaction,core,data/castro_2012_school_climate.py,2026-12-08
 cattell_1963_ability12,cov,data/covariance/batch_rpackages3.R,2026-11-17
@@ -832,6 +833,8 @@ croitoru_2026_work_atmosphere,core,data/croitoru_2026_workplace_comm.py,2026-11-
 cruz_2025_campusclimate6,cov,data/covariance/pmc_article_tables_az.py,2026-11-25
 crysel_2018_schadenfreude29,cov,data/covariance/pmc_article_tables_ak.py,2026-11-18
 cumbe_2022_epilepsykap7,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
+czajkowski_2009_bialowieza_forest,conj,data/conjoint/czajkowski_2009.R,2026-12-24
+czajkowski_2014_polish_forests,conj,data/conjoint/czajkowski_2014.R,2026-12-24
 dacorte_2025_dass_anxiety,core,data/dacorte_2025_hybrid_work.py,2026-12-16
 dacorte_2025_dass_stress,core,data/dacorte_2025_hybrid_work.py,2026-12-16
 dacorte_2025_resilience,core,data/dacorte_2025_hybrid_work.py,2026-12-16
@@ -2228,6 +2231,7 @@ lainidi_2026_voice_intention,core,data/lainidi_2026_voice_silence_tpb.py,2026-11
 lainidi_2026_voice_moral_norm,core,data/lainidi_2026_voice_silence_tpb.py,2026-11-28
 lainidi_2026_voice_situations,core,data/lainidi_2026_voice_silence_tpb.py,2026-11-28
 lakin_2024_mrt,core,data/lakin_2024_mrt/lakin_2024_mrt.R,2026-11-25
+lariviere_2014_coral_norway,conj,data/conjoint/lariviere_2014.R,2026-12-24
 larkin_2021_mindmindedness6,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
 larkin_2022_somatic7,cov,data/covariance/pmc_article_tables_ba.py,2026-11-25
 larsson_2021_fsds13,cov,data/covariance/pmc_article_tables_ae.py,2026-11-18
@@ -3664,6 +3668,9 @@ sasaki_2019_contrast_online_rep,core,data/sasaki_2019_contrast/sasaki_2019_contr
 sasmoko_2025_readiness_to_change,core,data/sasmoko_2025_readiness_self_challenge.py,2026-11-28
 sasmoko_2025_self_challenge,core,data/sasmoko_2025_readiness_self_challenge.py,2026-11-28
 scalco_2017_tpborganic,cov,data/covariance/batch_metasem.R,2026-11-17
+scasny_2017_climate_policy_cz,conj,data/conjoint/scasny_2017.R,2026-12-24
+scasny_2017_climate_policy_gb,conj,data/conjoint/scasny_2017.R,2026-12-24
+scasny_2017_climate_policy_pl,conj,data/conjoint/scasny_2017.R,2026-12-24
 schaffner_2024_ssdp_math,core,data/national_exams_3498/schaffner_2024_ssdp.py,2026-11-25
 schaffner_2024_ssdp_science,core,data/national_exams_3498/schaffner_2024_ssdp.py,2026-11-25
 scherhag_2026_hexacod7,cov,data/covariance/zenodo_scherhag2026_hexacod.py,2026-11-17
@@ -4297,6 +4304,7 @@ tsvetkova_2026_voting_information,core,data/tsvetkova_2026_cape.py,2026-12-16
 tucker_1958_ability9,cov,data/covariance/pilot_rpackages.R,2026-11-17
 tucker_2018_twosemald,core,data/tucker_2018_twosemald.R,2026-12-08
 tucker_2019_mald,core,data/tucker_2019_mald.py,2026-11-27
+tuhkanen_2016_estonian_marine,conj,data/conjoint/tuhkanen_2016.R,2026-12-24
 tzang_2021_adhdparent9,cov,data/covariance/pmc_article_tables_aq.py,2026-11-19
 ucarer_2026_meq,core,data/ucarer_2026_mindful_eating.py,2026-11-23
 ucarer_2026_scs_sf,core,data/ucarer_2026_mindful_eating.py,2026-11-27
