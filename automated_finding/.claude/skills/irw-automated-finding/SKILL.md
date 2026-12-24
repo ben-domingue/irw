@@ -188,6 +188,21 @@ python irw_discover_updated.py "search term 1" "search term 2" --out runs/candid
 - Pick terms not already in `search_terms_log.csv`. Good sources of new terms:
   named instruments not yet covered, constructs adjacent to recent batches,
   or a domain the user names explicitly.
+- **Before inventing terms, ask the corpus (#4100).** `python term_gap.py`
+  lists instrument acronyms and phrases that shipped tables carry in their
+  construct names but that no logged term contains. It is offline and takes
+  seconds. Its output is candidates, not terms: put the ones you would
+  consider in a file and run `python repo_term_scout.py --terms <file>
+  --controls`, which runs discovery only and writes nothing to the log or the
+  ledger. Search a candidate when its `new` count is in the range of the
+  three control terms and its `sample_titles` are survey or test data. A
+  count alone is not enough: a much-searched term still shows dozens of
+  untriaged hits, and "resilience" returns urban and protein resilience.
+  A source named in `unsearched` did not answer, so that row is a floor.
+  The first pass (2026-12-23) found whole unsearched families: instrument
+  acronyms (DASS-21, PSS-10, HADS), technology acceptance (UTAUT), and method
+  terms that name how a deposit was analysed ("measurement invariance",
+  "scale development", "PLS-SEM").
 - **Caveat on terms logged before 2026-07-14**: `irw_batch_updated.py`
   couldn't see `.sav`/`.dta`/`.sas7bdat`/`.RData` files at all before that
   date (fixed — see `BATCH_LOG.md`'s "Pipeline fix" note) — any landing page
