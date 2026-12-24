@@ -30282,3 +30282,28 @@ throughout) removed. **Item text:** not shipped; shortened Spanish stems are in 
 
 **Uploaded:** 84 tables, 299,901 responses, from 19 deposits, to the item_response_warehouse_13 draft on Ben's
 instruction (84/84 row counts verified by red_up). Release is Ben's. 7 `good` rows of this sweep are still open.
+
+## 2026-12-24n — repos sweep (mode 3): 22 instrument full names, discovery and triage only; 36 leads, nothing built
+
+The 22 names in `instrument_names.csv` that `term_gap.py` marked `no` or `journals only` (#4100, #4128). English only.
+Worktree `~/irw-wt/sweep-1224n`, branch `ben-domingue/repos-sweep-2026-12-24-names`. `--backlog` not passed.
+
+**Sources:** Zenodo, OSF, Dryad, figshare, DataCite, Mendeley answered all 22 names (15 failed queries, on 429, 503 or
+timeout, succeeded on retry). **PsychArchives (503 on every request) and Harvard Dataverse were down: both legs are owed.**
+
+**772 deposits found, 391 never triaged, all triaged:** 225 no_usable_file, 85 download_failed (43 figshare 404, 37
+Mendeley/DataCite 403, 5 unreadable files), 49 human_assistance, 14 below_min_n, 7 not_item_response, 5 good, 3
+license_restricted, 2 pii_suspected, 1 error. Step 2b: 28 recoverable_format, 10 worth_retrying, 8 human_review (archived to
+`human_review/human_review_zenodo_2026-12-24.csv`), 2 not_item_response, 1 aggregate_continuous.
+
+**Leads:** `leads/repos_leads_2026-12-24n.csv`, 134 rows with the search term in `query`: 49 unworked, 80 blocked_access,
+3 blocked_licence, 2 already live (SABFI2_Gallardo_Pujol_2018_BFI, SAS_Deters_2022). 36 of the unworked rows are leads: the
+`good` and Step 2b rows, less 5 whose titles are not about an instrument (football, birds, hormones, malaria).
+`good` is the automatic verdict; no file has been opened by hand.
+
+**By name (never triaged / leads):** Rosenberg Self-Esteem 45/7, CES-D 45/5, BFI-2 36/4, Beck Depression 31/3, GAD-2 32/2,
+NEO-FFI 30/2, WHOQOL 20/2, TPACK 17/2, SCL-90 13/2, Disgust Scale-R 3/2, SF-12 29/1, Self-Rating Anxiety 17/1, CD-RISC 8/1,
+GCBS 4/1, Schizotypal Ambivalence 4/1; no leads from TIPI 24, PROMIS 23, EORTC 13, PHQ-4 8, BAS 6, MAAS 2, TDDS 2. A
+lead is credited to the name that found it, and is often about something else.
+
+First run to write `repo_triage_key_queries.csv` (305 keys, one row each).
