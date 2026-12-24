@@ -120,6 +120,12 @@ metadata/logs/codebook_table_names.json
 !metadata/conj_refresh_stamps.csv
 ##The same for the rankings family (18_rankings.R, #3039).
 !metadata/rank_refresh_stamps.csv
+##19_item_classical.py --changed-only: what each table looked like when its
+##summary columns were computed, and the version each shard was read at. Without
+##them every Actions run recomputes the whole corpus (24 minutes at 11,985
+##tables). Only recomputed tables' rows move, so the diff is a few hundred lines.
+!metadata/item_classical_state.csv
+!metadata/item_classical_versions.csv
 ##k=1 respondent uniqueness (20_k1.py, #3273) IS committed, and it is the
 ##contrast with the block below that explains why. One row per table, no
 ##per-item explosion and -- deliberately -- no per-row timestamp, so the weekly
