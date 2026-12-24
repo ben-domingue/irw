@@ -10,12 +10,12 @@
 ##period decided the assignment, and that final report is the ranking in this table. Reports made earlier in a
 ##period are not here. The options are three schools, "a", "b" and "c" on screen, each with 8 places.
 ##
-##Coding of `report` (1-6): the instructions say a report is a sequence of three letters, but no file prints the
-##key. It is the alphabetical order of the six sequences: 1 abc, 2 acb, 3 bac, 4 bca, 5 cab, 6 cba. Checked by
-##replaying the three mechanisms (Boston, deferred acceptance, top trading cycles) on the coded reports, the
+##Coding of `report` (1-6): 1 abc, 2 acb, 3 bac, 4 bca, 5 cab, 6 cba. No data file prints the key, but the experiment's
+##own server program holds it: Program.zip of the deposit, SchoolChoiceServer.exe, has the strings "Reports", abc,
+##acb, bac, bca, cab, cba one after another in that order (searched as bytes, never run). Also checked by replaying the three mechanisms (Boston, deferred acceptance, top trading cycles) on the coded reports, the
 ##priorities in PeriodData.r and the lottery numbers: with this key all 5,184 recorded assignments are
-##reproduced, and swapping 1/2 or 3/4 breaks hundreds. Swapping 5 and 6 changes no assignment, so for those two
-##codes (322 of 5,184 reports) the order of the second and third choice rests on the alphabetical pattern alone.
+##reproduced, and swapping 1/2 or 3/4 breaks hundreds. Swapping 5 and 6 changes no assignment
+##(322 of 5,184 reports), so for those two codes the key rests on the program.
 ##
 ##These are STRATEGIC reports, not sincere preferences: truth-telling is not always optimal under Boston or
 ##under the priorities used, and the true payoff order is known and kept as trial_true_order.
@@ -72,9 +72,10 @@ def build(raw_dir: Path, out_dir: Path) -> None:
         "evidence": (f"Zenodo {DOI} file Analysis.zip, CC BY 4.0; design from the deposit's README.txt and "
                      f"SchoolChoiceInstructions.pdf; paper Stephenson 2022, Experimental Economics 25, "
                      f"10.1007/s10683-022-09767-6; date unknown (not stated in the deposit); seats na (each school has 8 "
-                     f"places, set per session, not an election); the report codes 1-6 are read as the alphabetical "
-                     f"sequences abc..cba, which reproduces all 5,184 recorded assignments when the mechanisms are "
-                     f"replayed (5 and 6 are not separated by that check: 322 reports); {truthful} of {len(data)} "
+                     f"places, set per session, not an election); the report codes 1-6 are "
+                     f"abc, acb, bac, bca, cab, cba, the order in which SchoolChoiceServer.exe in the deposit's "
+                     f"Program.zip lists them; the key also reproduces all 5,184 recorded assignments when the mechanisms are "
+                     f"replayed (a check that does not separate 5 from 6); {truthful} of {len(data)} "
                      f"reports equal the true order; candidate_order unknown (whether the six reports sat in the same order on every screen is not stated); "
                      f"counts computed by {TABLE}.py")})
     print(f"{TABLE}: {len(rows)} rows, {counts['n_ballots_with_marks']} ids, truthful {truthful}/{len(data)}")
