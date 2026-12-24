@@ -1924,6 +1924,7 @@ duan_2026_csr_participation,core,none,2026-11-23
 duan_2026_csr_relevance,core,none,2026-11-23
 duan_2026_csr_transparency,core,none,2026-11-23
 duan_2026_csr_trust,core,none,2026-11-23
+dubois_2023_alpacafarm,comps,https://huggingface.co/datasets/tatsu-lab/alpaca_eval,2026-12-24
 duc_2026_pirogov_perceptions,core,none,2026-11-07
 duch_2021_vaccine_priority,conj,https://dataverse.harvard.edu/api/access/datafile/4789434,2026-10-07
 duch_2022_destination_country_cl,conj,https://dataverse.harvard.edu/api/access/datafile/3824114,2026-10-07
@@ -4798,6 +4799,7 @@ liu_2026_genai_independent_judgment,core,https://ndownloader.figshare.com/files/
 liu_2026_genai_institutional_support,core,https://ndownloader.figshare.com/files/72509095,2026-12-16
 liu_2026_genai_use,core,https://ndownloader.figshare.com/files/72509095,2026-12-16
 liu_2026_germane_load,core,none,2026-12-14
+liu_2026_image_fusion,comps,none,2026-12-24
 liu_2026_instructor_identity,conj,https://dataverse.harvard.edu/api/access/datafile/13435405,2026-10-14
 liu_2026_intrinsic_load,core,none,2026-12-14
 liu_2026_moral_disengagement,core,https://ndownloader.figshare.com/files/65349858,2026-10-09
@@ -8038,6 +8040,7 @@ schulz_2020_housework_sharing,conj,https://osf.io/download/ngcez/,2026-10-14
 schwartz_2020_audience_costs_mturk,conj,https://dataverse.harvard.edu/api/access/datafile/3788739,2026-10-09
 schwartz_2020_audience_costs_tess,conj,https://dataverse.harvard.edu/api/access/datafile/3788733,2026-10-09
 schwoerer_2022_salmon_permits,conj,https://cn.dataone.org/cn/v2/resolve/urn:uuid:1d7a38b7-5163-4c8d-96cf-23eafc3bdb7e,2026-10-14
+sciarena_2025,comps,https://huggingface.co/datasets/yale-nlp/SciArena/blob/main/README.md,2026-12-24
 scottbuechler_2024_dac_siting,conj,https://dataverse.harvard.edu/api/access/datafile/8072476,2026-10-09
 sebayang_2025_adoption,core,none,2026-11-21
 sebayang_2025_perceived_ease_of_use,core,none,2026-11-21
@@ -8551,6 +8554,7 @@ sterner_2026_epq,core,https://ndownloader.figshare.com/files/71919133,2026-12-14
 sterner_2026_sds,core,https://ndownloader.figshare.com/files/71919133,2026-12-14
 sterner_2026_sim_satisfaction,core,https://ndownloader.figshare.com/files/71919133,2026-12-14
 sterner_2026_sim_self_confidence,core,https://ndownloader.figshare.com/files/71919133,2026-12-14
+stiennon_2020_tldr_summaries,comps,https://github.com/openai/summarize-from-feedback/blob/master/README.md,2026-12-24
 stiglic_2019_wemwbs,core,none,2026-11-04
 stoetzer_2023_covid_triage_br,conj,https://dataverse.harvard.edu/api/access/datafile/5804123,2026-10-07
 stoetzer_2023_covid_triage_de,conj,https://dataverse.harvard.edu/api/access/datafile/5804123,2026-10-07
@@ -9006,6 +9010,16 @@ tothe_2021_program_quality,core,https://data.mendeley.com/public-files/datasets/
 tothe_2021_social_factors,core,https://data.mendeley.com/public-files/datasets/7cjz65mg6g/files/b04367ee-7578-4c93-97f4-7abb479022ca/file_downloaded,2026-11-23
 tothe_2021_study_motivation,core,https://data.mendeley.com/public-files/datasets/7cjz65mg6g/files/b04367ee-7578-4c93-97f4-7abb479022ca/file_downloaded,2026-11-23
 tothe_2021_study_satisfaction,core,https://data.mendeley.com/public-files/datasets/7cjz65mg6g/files/b04367ee-7578-4c93-97f4-7abb479022ca/file_downloaded,2026-11-23
+tournesol_2026_backfire_risk,comps,https://tournesol.app,2026-12-24
+tournesol_2026_better_habits,comps,https://tournesol.app,2026-12-24
+tournesol_2026_diversity_inclusion,comps,https://tournesol.app,2026-12-24
+tournesol_2026_engaging,comps,https://tournesol.app,2026-12-24
+tournesol_2026_entertaining_relaxing,comps,https://tournesol.app,2026-12-24
+tournesol_2026_importance,comps,https://tournesol.app,2026-12-24
+tournesol_2026_largely_recommended,comps,https://tournesol.app,2026-12-24
+tournesol_2026_layman_friendly,comps,https://tournesol.app,2026-12-24
+tournesol_2026_pedagogy,comps,https://tournesol.app,2026-12-24
+tournesol_2026_reliability,comps,https://tournesol.app,2026-12-24
 traba_2026_affect,core,none,2026-11-27
 traba_2026_ag,core,none,2026-11-27
 traba_2026_ai_literacy,core,none,2026-11-27
@@ -9866,6 +9880,9 @@ ylisalo_2025_pledges_finland,conj,https://dataverse.harvard.edu/api/access/dataf
 ylisalo_2025_pledges_germany,conj,https://dataverse.harvard.edu/api/access/datafile/11837285,2026-10-08
 ylisalo_2025_pledges_germany_ptv,conj,https://dataverse.harvard.edu/api/access/datafile/11837283,2026-10-08
 yoh_2024_journal_choice,conj,https://zenodo.org/records/8276263/files/ChoiceExperiment_Finaldata_Zenodo.xlsx,2026-10-09
+yoon_2026_melon_net_external,comps,none,2026-12-24
+yoon_2026_melon_net_real,comps,none,2026-12-24
+yoon_2026_melon_net_synthetic,comps,none,2026-12-24
 yoshida_2026_rss,core,none,2026-11-10
 yoshida_2026_sbi_c,core,none,2026-11-10
 yoshida_2026_sras_r_ja,core,none,2026-11-10
