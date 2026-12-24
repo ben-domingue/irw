@@ -30206,3 +30206,79 @@ human_review rows:
 - OSF zdsyq and rwqt5: a realist review's screening files and a bibliometric database. Rejected.
 
 No scripts, dictionary rows, tags or uploads in this pass.
+
+## 2026-12-23c — repos sweep (mode 3): 25 corpus-gap terms, discovery and triage only; 48 good rows, nothing built yet
+
+Terms from the corpus-gap scout (`term_gap.py`, `repo_term_scout.py`; #4100, #4101), handed over by the scouting session.
+Worktree `~/irw-wt/sweep-1223c`, branch `ben-domingue/repos-sweep-2026-12-23c`. `--backlog` not passed.
+Reserved-source guard: `selftest` ok; every lead URL/DOI `check-stdin` clear.
+
+**Terms** (146 queries logged). List 1, with eight translations each except NIH Toolbox: UTAUT, measurement invariance,
+structural equation modeling, PLS-SEM, scale development, behavioral intention, theory of planned behavior, generative AI,
+NIH Toolbox, knowledge attitude practice. List 2, eight method terms with translations except SmartPLS: confirmatory
+factor analysis, psychometric validation (English already logged, translations only), questionnaire responses, survey
+responses, SmartPLS, exploratory factor analysis, item-level data, Likert; and eight acronyms in English only:
+WHOQOL-BREF, EPDS, SWLS, HADS, BFI-2, RSES, PSS-10, CD-RISC. Seven UTAUT translations were already logged and dropped.
+
+**Harvard Dataverse was not searched** (still down); the leg is owed. The other seven sources answered every query, after
+retries: 9 list 1 and 15 list 2 queries first failed on the DataCite API, and 37 list 2 queries on Zenodo's limit of 30
+searches a minute, because that search ran on its own with only the script's 0.5 s gap. All 61 succeeded on a paced rerun.
+
+**1,288 new candidates triaged** (one process per host, then one merged `--resume --retriage` pass that made every shared
+write): 610 no_usable_file, 296 human_assistance, 216 download_failed, 57 below_min_n, 48 good (36 list 1, 12 list 2), 35
+not_item_response, 11 pii_suspected, 7 license_restricted, 7 error, 1 file_too_large. Step 2b: 137 recoverable_format, 64
+worth_retrying, 64 human_review (archived to `human_review/human_review_zenodo_2026-12-23.csv`), 18 aggregate_continuous,
+13 not_item_response; 296 refined flags written to the seen ledger. One conjoint routed as `todo` (zenodo 24533277).
+
+**Leads:** `leads/repos_leads_2026-12-23c.csv`, 509 rows: 297 unworked, 199 blocked_access (152 Mendeley 403, 41 SciELO
+figshare files that storage no longer holds, 6 DataCite-listed), 7 blocked_licence, 6 already in IRW or already scripted
+(`check_shipped.py`). Unworked: 48 good, 131 recoverable_format, 64 worth_retrying, 18 aggregate_continuous, 17 download
+failures, 11 pii_suspected, 7 errors, 1 oversized (3 GB simulation output). 25 unworked rows have no licence read yet.
+
+`good` here is the automatic verdict: no file has been opened by hand, and no scripts, dictionary rows, tags or uploads
+came out of this pass.
+
+## 2026-12-23d — first pass over the 2026-12-23c `good` rows: 31 tables, 198,567 responses from 8 deposits; no item text
+
+All 48 `good` deposits were downloaded and screened (repeated and near-repeated answer rows, straightliners, within- and
+between-scale correlations, item means, timestamps, identifier columns). 8 built, 1 already in IRW, 18 closed, 21 still open.
+
+**Built** (each script pins its repeated-row and straightliner counts; `run_qc` no fails, `irw-validate --profile upload`
+passes, covariate lint 0 errors / 0 warnings): `barrios_2026_menstrual_distress.py` (2), `hanh_2026_subject_selection.py` (5), `tapullimamori_2026_ai_attitudes.py` (3), `phoebe_2026_affiliate_marketing.py` (4), `darnawan_2026_messaging_commerce.py` (6), `pertiwi_2026_genai_dependency.py` (3), `ren_2026_mixed_reality.py` (5), `periasamy_2026_academic_stress.py` (3).
+- hanh_2026: 236 repeated answer rows, 217 of them students who gave one answer throughout; kept.
+- periasamy_2026_self_efficacy ships as answered (1 = exactly true, 4 = exactly false), so a higher response means lower
+  self-efficacy on items 01-23.
+- `irw-validate` warns `rights_register` on two ren_2026 tables; responses only, no wording ships.
+- PsychArchives 16224 (HBDI, 578 students) is a second copy of a Mendeley deposit already live as ventura_2025_quadrant_a
+  to _d. The DOI checks missed it because the two copies have different DOIs; author and N caught it.
+
+**Closed:** 12 rejected_content, 5 blocked_licence (no licence stated), 1 skipped_pii (figshare 32918984: a full IP address
+for each of 946 respondents). The reason for each is in the leads file. "Name" columns in Zenodo 17282739, 17359334 and
+21942087 hold numbered placeholders and were not treated as PII.
+
+**Item text:** none shipped; where the wording is, per table, is in `itemtext_provenance.csv` and the script headers.
+Uploaded 2026-12-23, see 23f.
+
+## 2026-12-23e — second pass over the 2026-12-23c `good` rows: 52 tables from 10 deposits; 83 tables, 285,301 responses with 23d
+
+**Built**, same gates as 23d: `sinh_2025_pss10.py` (1), `hadi_2026_servant_leadership.py` (5), `villarrealzegarra_2026_esep.py` (1), `hua_2026_vr_museum.py` (9), `yang_2026_translation_motivation.py` (5), `sinaga_2026_coretax.py` (8), `binus_2025_chatgpt_adoption.py` (5), `arangobotero_2026_mlearning.py` (6), `wolekrocha_2025_fintech.py` (6), `flogie_2026_teacher_genai.py` (6).
+- arangobotero_2026: the response file has no scale codes; each column was matched to its code in cuestionario.xlsx on the
+  full wording. PDD3 runs opposite to its scale and is not reversed.
+- sinh_2025_pss10 ships items 4, 5, 7 and 8 already reversed, as the file stores them (F2 is the sum of exactly those four).
+- villarrealzegarra_2026_esep: 223 of 537 respondents give one answer throughout, at a .98 alpha; kept.
+- Scales whose code the deposit does not expand keep the code in the table name (hua_2026_vr_cr, sinaga_2026_tci, ...).
+- `binus_2025_effort_expectancy` was already live from another BINUS deposit, so these tables are `binus_2025_chatgpt_*`.
+  All names were checked against live tables, and all sizes against live tables by the same author.
+
+**Closed:** 3 more rejected_content (figshare 30857309, Zenodo 19148354, Zenodo 17280101). **Still open:** 8, with what each
+needs in the leads file. **Item text:** none shipped. Uploaded 2026-12-23, see 23f.
+
+## 2026-12-23f — pardocebrian_2026_epds built; all 84 tables of the 2026-12-23c sweep uploaded
+
+**Built:** `pardocebrian_2026_epds.py` (figshare 32598849, CC BY 4.0): EPDS, 1,460 mothers x 10 items, 14,600 responses.
+Ben's ruling 2026-12-23: drop the exact delivery dates and the free-text answers, ship the rest. Submission time and
+country are dropped too. Answers are scored 0-3 with the EPDS key. One double submission (4 seconds apart, same answers
+throughout) removed. **Item text:** not shipped; shortened Spanish stems are in the headers, EPDS is a registered hold.
+
+**Uploaded:** 84 tables, 299,901 responses, from 19 deposits, to the item_response_warehouse_13 draft on Ben's
+instruction (84/84 row counts verified by red_up). Release is Ben's. 7 `good` rows of this sweep are still open.
