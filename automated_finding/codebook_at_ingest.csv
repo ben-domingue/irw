@@ -6641,6 +6641,16 @@ ramirezparedes_2026_happiness,core,none,2026-10-20
 ramirezparedes_2026_ryff,core,none,2026-10-20
 ramirezparedes_2026_swls,core,none,2026-10-20
 rapallini_2023_raven,core,none,2026-10-11
+rapidata_t2i_2024_alignment,comps,https://huggingface.co/datasets/Rapidata/human-alignment-preferences-images/blob/main/README.md,2026-12-24
+rapidata_t2i_2024_coherence,comps,https://huggingface.co/datasets/Rapidata/human-coherence-preferences-images/blob/main/README.md,2026-12-24
+rapidata_t2i_2024_preference,comps,https://huggingface.co/datasets/Rapidata/human-style-preferences-images/blob/main/README.md,2026-12-24
+rapidata_t2i_2025_alignment,comps,none,2026-12-24
+rapidata_t2i_2025_coherence,comps,none,2026-12-24
+rapidata_t2i_2025_preference,comps,none,2026-12-24
+rapidata_t2i_2026_alignment,comps,https://huggingface.co/datasets/Rapidata/text-to-image-human-feedback-benchmark/blob/main/README.md,2026-12-24
+rapidata_t2i_2026_coherence,comps,https://huggingface.co/datasets/Rapidata/text-to-image-human-feedback-benchmark/blob/main/README.md,2026-12-24
+rapidata_t2i_2026_preference,comps,https://huggingface.co/datasets/Rapidata/text-to-image-human-feedback-benchmark/blob/main/README.md,2026-12-24
+rapidata_t2i_2026_text_coherence,comps,https://huggingface.co/datasets/Rapidata/text-to-image-human-feedback-benchmark/blob/main/README.md,2026-12-24
 rapidata_t2v_alignment,comps,https://huggingface.co/datasets/Rapidata/text-2-video-human-preferences/blob/main/README.md,2026-12-24
 rapidata_t2v_coherence,comps,https://huggingface.co/datasets/Rapidata/text-2-video-human-preferences/blob/main/README.md,2026-12-24
 rapidata_t2v_preference,comps,https://huggingface.co/datasets/Rapidata/text-2-video-human-preferences/blob/main/README.md,2026-12-24
