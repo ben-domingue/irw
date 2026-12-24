@@ -5985,6 +5985,15 @@ fischer_2018_promis29_social,cov_occupation,2,Managers and Professionals
 fischer_2018_promis29_social,cov_occupation,3,"Technicians, Clerks, Service workers"
 fischer_2018_promis29_social,cov_occupation,4,"Workers, Elementary occupations, Armed forces"
 fischer_2018_promis29_social,cov_occupation,5,Inactive/Unemployed
+fox_2023_bct,cov_country,1,Australia
+fox_2023_bct,cov_country,2,New Zealand
+fox_2023_bct,cov_country,4,USA
+fox_2023_gad7,cov_country,1,Australia
+fox_2023_gad7,cov_country,2,New Zealand
+fox_2023_gad7,cov_country,4,USA
+fox_2023_pss10,cov_country,1,Australia
+fox_2023_pss10,cov_country,2,New Zealand
+fox_2023_pss10,cov_country,4,USA
 frantz_2021_cns,cov_education,1,Less than HS
 frantz_2021_cns,cov_education,2,HS Graduate or equivalent
 frantz_2021_cns,cov_education,3,Technical school

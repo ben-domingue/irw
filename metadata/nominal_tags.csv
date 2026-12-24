@@ -1,7 +1,9 @@
 table,age range,child age (for child-focused studies),sample,construct type,measurement tool,item format,primary language(s),construct name
+ahmed_2025_colour_naming_nom,NA,NA,General/non-specific,Cognitive/educational,Test,Constructed Response,"eng, fre, gre, her",Colour naming
 asap20train_nom,NA,NA,NA,NA,NA,NA,NA,NA
 berry_2020_cce_hindi_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Likert Scale/selected response,hin,"NCERT Hindi test, grades 7-8 (Haryana CCE evaluation)"
 berry_2020_cce_math_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Likert Scale/selected response,hin,"NCERT mathematics test, grades 7-8 (Haryana CCE evaluation)"
+bian_2026_commonsense_nom,Adult (18+),NA,NA,Cognitive/educational,Test,Likert Scale/selected response,eng,Common sense reasoning
 blum_2018_imak_nom,NA,NA,NA,NA,NA,NA,NA,NA
 borges_brazil_residency_2024_cbt_nom,NA,NA,NA,NA,NA,NA,NA,NA
 borges_brazil_residency_2024_pbt_nom,NA,NA,NA,NA,NA,NA,NA,NA
@@ -15,6 +17,8 @@ canada_eqao_g06_write_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educa
 canada_eqao_g09_math_academic_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Mixed,eng; fra,"EQAO Grade 9 mathematics, academic (Ontario)"
 canada_eqao_g09_math_applied_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Mixed,eng; fra,"EQAO Grade 9 mathematics, applied (Ontario)"
 canada_eqao_g10_osslt_nom,Child (<18y),Adolescent (12-18y),Educational,Cognitive/educational,Test,Mixed,eng; fra,"OSSLT literacy (reading and writing), Ontario"
+cehakova_2026_cloze_nom,Adult (18+),NA,NA,Cognitive/educational,Test,Constructed Response,cze,Sentence completion (cloze)
+chee_2025_spelling_nom,NA,NA,Educational,Cognitive/educational,Test,Constructed Response,eng,English spelling
 chile_2010_inicia_pcdgeneralista_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2010: disciplinary knowledge test for generalist primary teachers (PCD Generalista)
 chile_2010_inicia_pcdlenguaje_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2010: disciplinary knowledge test in language (PCD Lenguaje)
 chile_2010_inicia_pcdmatematica_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Evaluación Inicia 2010: disciplinary knowledge test in mathematics (PCD Matemática)
@@ -93,6 +97,10 @@ goldberg_2018_spa_computer_use_nom,NA,NA,NA,NA,NA,NA,NA,NA
 hachenberger_2025_stroop_main_nom,Adult (18+),NA,Targeted/specific,Cognitive/educational,Test,Likert Scale/selected response,ger,Stroop task
 hachenberger_2025_stroop_pilot_nom,Adult (18+),NA,Targeted/specific,Cognitive/educational,Test,Likert Scale/selected response,ger,Stroop task
 himmelstein-berlin_numeracy-2025_nom,NA,NA,NA,NA,NA,NA,NA,NA
+holt_2024_climate_literacy_nom,NA,NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,eng,Biotic climate literacy
+jiao_2024_vaccine_knowledge_nom,Adult (18+),NA,Internet-based,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,"chi, eng, por",Vaccine knowledge
+karasekreter_2026_comprehension_nom,NA,NA,NA,Cognitive/educational,Test,Likert Scale/selected response,tur,Sentence comprehension
+kreft_2026_colour_matching_nom,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,"eng, ger, lav, slv",Colour name to colour matching
 lithuania_2012_nssa_g04_mat_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade mathematics"
 lithuania_2012_nssa_g04_sk_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade reading"
 lithuania_2014_nssa_g04_mat_nom,Child (<18y),Child (6-12y),Educational,Cognitive/educational,Test,NA,lit,"Lithuanian national assessment (NSSA), 4th grade mathematics"
@@ -110,6 +118,7 @@ navarrete_2023_policy_france_nom,Adult (18+),NA,Internet-based,Opinion/attitude,
 nomt_hooper_2024_study2_nom,Adult (18+),NA,Internet-based,Cognitive/educational,Test,Likert Scale/selected response,"eng, spa",novel object memory tests (NOMTs)
 papousek_2017_anatomy_nom,NA,NA,"Educational, Internet-based",Cognitive/educational,Test,Likert Scale/selected response,"cze, eng, lat",Anatomy terminology (recognition and recall of anatomical structures)
 persuade_learningagency_nom,NA,NA,NA,NA,NA,NA,NA,NA
+pitman_2016_ecoliteracy_nom,Adult (18+),NA,Internet-based,Cognitive/educational,Test,Likert Scale/selected response,eng,Ecological literacy
 polis_2014_seattle_min_wage_nom,NA,NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Opinions on participant-written policy statements
 polis_2015_football_concussions_nom,NA,NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Opinions on participant-written policy statements
 polis_2015_vtaiwan_uberx_nom,NA,NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,chi,Opinions on participant-written policy statements
@@ -133,9 +142,14 @@ preference_inventory_nom,Adult (18+),NA,"Educational, Targeted/specific","Opinio
 psychtools_ability_nom,Adult (18+),NA,Internet-based,Cognitive/educational,Test,Likert Scale/selected response,eng,Data from the Synthetic Aperture Personality Assessment personality and ability test
 semeval2013_scientsbank_nom,Child (<18y),NA,Educational,Cognitive/educational,Test,Constructed Response,eng,SemEval-2013 Task 7 SciEntsBank science short answers
 sirota_2018_crt_nom,NA,NA,Internet-based,Cognitive/educational,Test,Mixed,eng,Cognitive Reflection Test (CRT)
+spigarelli_2026_action_naming_nom,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Constructed Response,fre,Action naming (name agreement)
 suarez_2026_statistics_nom,NA,NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,spa,Introductory university statistics assessment
+torrance_2018_written_naming_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Constructed Response,"bul, dut, eng, fin, fre, ger, gre, ice, ita, nor, por, rus, spa, swe",Written picture naming (name agreement)
+verma_2026_forensic_knowledge_nom,Adult (18+),NA,Targeted/specific,Cognitive/educational,Test,Likert Scale/selected response,eng,Forensic and crime-scene knowledge
+vilkaitelozdiene_2019_associations_nom,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Constructed Response,lit,Free word association
 vocabulary_iq_nom,Mixed,NA,Internet-based,Personality,Test,Mixed,eng,Vocabulary IQ Test
 voropaeva_2026_health_media_nom,Adult (18+),NA,"General/non-specific, Internet-based","Affective/mental health, Opinion/attitude",Survey/questionnaire,Mixed,rus,Cognitive/emotional responses to visual anthropomorphism in health media
+wandji_2026_logic_mcq_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,fre,Mathematical logic
 wilmer-mrmet-normative-data-set-2022_nom,NA,NA,NA,NA,NA,NA,NA,NA
 wilmer-rmet-normative-data-set-2022_nom,NA,NA,NA,NA,NA,NA,NA,NA
 zorowitz_2023_marsib_nom,Adult (18+),NA,Internet-based,Cognitive/educational,Test,Likert Scale/selected response,eng,Matrix Reasoning Item Bank (MaRs-IB)

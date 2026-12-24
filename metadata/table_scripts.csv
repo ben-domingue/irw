@@ -4,8 +4,10 @@ table,scripts
 aanesen_2018_coastal_recreation,data/conjoint/aanesen_2018.R
 aanesen_2019_marine_tradeoffs,data/conjoint/aanesen_2019.R
 aanesen_2021_cold_water_coral,data/conjoint/aanesen_2021.R
+aanesen_2023_salmon_farming,data/conjoint/aanesen_2023.py
 aassve_2024_family_ideals_a,data/conjoint/aassve_2024.R
 aassve_2024_family_ideals_b,data/conjoint/aassve_2024.R
+abalos_2024_wall_lizards,data/competitions/abalos_2024_wall_lizards.py
 abascal_2021_neighborhood_diversity,data/conjoint/abascal_2021.R
 abascal_2025_racial_classification,data/conjoint/abascal_2025.R
 abbasi_2024_bfi,data/abbasi_2024_paternal_ppd.py
@@ -124,10 +126,12 @@ ahmad_2026_secure_coding_knowledge,data/ahmad_2026_ai_code_trust.py
 ahmad_2026_secure_coding_self_efficacy,data/ahmad_2026_ai_code_trust.py
 ahmad_2026_trust_ai_code,data/ahmad_2026_ai_code_trust.py
 ahmad_2026_verification_practices,data/ahmad_2026_ai_code_trust.py
+ahmed_2025_colour_naming_nom,data/nominal/ahmed_2025_colour_naming.py
 ahmed_2025_coping,data/ahmed_2025_ptsd_coping.py
 ahmed_2025_pcl5,data/ahmed_2025_ptsd_coping.py
 ahrens_2026_wealth_tax_spending,data/conjoint/ahrens_2026.R
 ahsanjansson_2026_tax_compliance,data/conjoint/ahsanjansson_2026.R
+ai_arenaen_2025_2026,data/competitions/ai_arenaen.py
 aiide_starcraft_2017_2025,data/competitions/aiide_starcraft.py
 aini_2026_health_benefit,data/aini_2026_high_protein_food.py
 aini_2026_purchase_intention,data/aini_2026_high_protein_food.py
@@ -483,11 +487,18 @@ aragonesjerico_2025_hedonic_benefit,data/aragonesjerico_2025_restaurant_love.py
 aragonesjerico_2025_utilitarian_benefit,data/aragonesjerico_2025_restaurant_love.py
 aragonesjerico_2025_word_of_mouth,data/aragonesjerico_2025_restaurant_love.py
 arango_botero_2024_financial_access,data/arango_botero_2024_floral_sector.py
+arangobotero_2026_ease_of_use,data/arangobotero_2026_mlearning.py
+arangobotero_2026_innovativeness,data/arangobotero_2026_mlearning.py
+arangobotero_2026_intention,data/arangobotero_2026_mlearning.py
+arangobotero_2026_privacy_concern,data/arangobotero_2026_mlearning.py
+arangobotero_2026_satisfaction,data/arangobotero_2026_mlearning.py
+arangobotero_2026_usefulness,data/arangobotero_2026_mlearning.py
 arbinaga_2025_aaq2,data/arbinaga_2025_referees.py
 arbinaga_2025_perfectionism,data/arbinaga_2025_referees.py
 arbinaga_2025_sport_anxiety,data/arbinaga_2025_referees.py
 arbulu_2026_digital_competence,data/arbulu_2026_technostress.py
 arceneaux_2023_republican_primary,data/conjoint/arceneaux_2023.R
+arena_webdev_2026,data/competitions/arena_webdev.py
 argentina_2012_aging_ageism,data/argentina_2012_aging.do
 argentina_2012_aging_change,data/argentina_2012_aging.do
 argentina_2012_aging_dependence,data/argentina_2012_aging.do
@@ -826,6 +837,8 @@ barnum_2026_bystander_video,data/conjoint/barnum_2026.R
 barreraosorio_2022_pprs_language,data/national_exams_3498/barreraosorio_2022_pprs.py
 barreraosorio_2022_pprs_math,data/national_exams_3498/barreraosorio_2022_pprs.py
 barretto_garcia_2023_numerosity,data/barretto_garcia_2023_numerosity/barretto_garcia_2023_numerosity.R
+barrios_2026_gad7,data/barrios_2026_menstrual_distress.py
+barrios_2026_mediq,data/barrios_2026_menstrual_distress.py
 barrosocorroto_2025_cadriperp25,data/covariance/pmc_article_tables_bm.py
 barrosocorroto_2025_cadriscales10,data/covariance/pmc_article_tables_bm.py
 barrosocorroto_2025_cadrivict25,data/covariance/pmc_article_tables_bm.py
@@ -903,7 +916,18 @@ bauwens_2022_technostress_creators,data/bauwens_2022_childcare.py
 bauwens_2022_technostress_inhibitors,data/bauwens_2022_childcare.py
 bauwens_2022_work_pressure,data/bauwens_2022_childcare.py
 baydhowi_2026_national_identity,data/baydhowi_2026_national_identity_dif.py
+bayer_2026_cecsa,data/bayer_2026_rpcsa.py
+bayer_2026_csams,data/bayer_2026_rpcsa.py
+bayer_2026_csase,data/bayer_2026_rpcsa.py
+bayer_2026_etras_main,data/bayer_2026_rpcsa.py
+bayer_2026_etras_pilot,data/bayer_2026_rpcsa.py
+bayer_2026_ghq12,data/bayer_2026_rpcsa.py
+bayer_2026_kusiv3,data/bayer_2026_rpcsa.py
 bayer_2026_migration_destinations,data/conjoint/bayer_2026.R
+bayer_2026_police_trust_main,data/bayer_2026_rpcsa.py
+bayer_2026_police_trust_pilot,data/bayer_2026_rpcsa.py
+bayer_2026_values_consistency,data/bayer_2026_rpcsa.py
+bayer_2026_values_importance,data/bayer_2026_rpcsa.py
 baysan_2026_ai_attitudes,data/baysan_2026_nursing_ai.py
 baysan_2026_self_directed_learning,data/baysan_2026_nursing_ai.py
 bcti21_kay_2025,data/kay_2025.R
@@ -1056,6 +1080,7 @@ bi_2026_agency_maintenance,data/bi_2026_preservice_teachers_ai.py
 bi_2026_ai_literacy,data/bi_2026_preservice_teachers_ai.py
 bi_2026_creative_ai_use,data/bi_2026_preservice_teachers_ai.py
 bi_2026_trust_calibration,data/bi_2026_preservice_teachers_ai.py
+bian_2026_commonsense_nom,data/nominal/bian_2026_commonsense.py
 bieleke_2022_assess_anxiety,data/bieleke_2022_assessment_emotions.py
 bieleke_2022_assess_enjoyment,data/bieleke_2022_assessment_emotions.py
 big5_sirt,data/sirt.R
@@ -1075,6 +1100,11 @@ binningsbo_2025_party_platforms,data/conjoint/binningsbo_2025.R
 binsuliman_2022_zbi,data/binsuliman_2022_stroke_caregiver_zbi.py
 binus_2025_attitude,data/binus_2025_ai_robot_intention.py
 binus_2025_behavioural_intention,data/binus_2025_ai_study_assistant.py
+binus_2025_chatgpt_effort,data/binus_2025_chatgpt_adoption.py
+binus_2025_chatgpt_innovativeness,data/binus_2025_chatgpt_adoption.py
+binus_2025_chatgpt_intention,data/binus_2025_chatgpt_adoption.py
+binus_2025_chatgpt_performance,data/binus_2025_chatgpt_adoption.py
+binus_2025_chatgpt_social_influence,data/binus_2025_chatgpt_adoption.py
 binus_2025_effort_expectancy,data/binus_2025_ai_study_assistant.py
 binus_2025_facilitating_conditions,data/binus_2025_ai_study_assistant.py
 binus_2025_intention,data/binus_2025_ai_robot_intention.py
@@ -1203,6 +1233,7 @@ BPAQ_Christopher_2024_PCL5,data/BPAQ_Christopher_2024.R
 BPAQ_Christopher_2024_PROMIS,data/BPAQ_Christopher_2024.R
 BPAQ_Christopher_2024_PSS10,data/BPAQ_Christopher_2024.R
 BPAQ_Christopher_2024_SCSS,data/BPAQ_Christopher_2024.R
+brabcova_2018_epilepsy_stigma,data/brabcova_2018_epilepsy_stigma.py
 bracic_2023_judge_fairness,data/conjoint/bracic_2023.R
 bradleyterry2_cems,data/competitions/BradleyTerry2.R
 brady_2005_service15,data/covariance/zenodo_brady2005.py
@@ -1236,16 +1267,19 @@ brehm_2025_politicians_korea,data/conjoint/brehm_2025.R
 brehm_2025_politicians_nk_migrants,data/conjoint/brehm_2025.R
 breitenstein_2019_corrupt_mayors,data/conjoint/breitenstein_2019.R
 bremer_2022_social_spending,data/conjoint/bremer_2022.R
+brena_2018_sharks,data/competitions/brena_2018_sharks.py
 brennan_2015_rumination5,data/covariance/pmc_article_tables_be.py
 brestovansky_2026_ethical_school_climate,data/brestovansky_2026_tepace_climate.py
 breyer_2025_social_status,data/conjoint/breyer_2025.R
 brigham_1932_ability9,data/covariance/pilot_rpackages.R
+britofernandes_2020_outpatient_care,data/conjoint/britofernandes_2020.py
 brod_2026_acemimpact25,data/covariance/pmc_article_tables_p.py
 brooks_2026_mining_argentina,data/conjoint/brooks_2026.R
 brouwer_2025_mslq15,data/covariance/pmc_article_tables_p.py
 brouwer_2026_meat_justification,data/brouwer_2026_vegn_judgment.py
 brouwer_2026_reading_emotions,data/brouwer_2026_vegn_judgment.py
 brouwer_2026_state_self_regard,data/brouwer_2026_vegn_judgment.py
+browning_2024_species_recovery,data/conjoint/browning_2024.py
 bruckmann_2020_ev_policy,data/conjoint/bruckmann_2020.R
 bruckmann_2025_solar_abstention,data/conjoint/bruckmann_2025.R
 brudek_2026_attitudes_ageing,data/brudek_2026_gerotranscendence.py
@@ -1584,6 +1618,7 @@ castanhosilva_2023_populism_us,data/conjoint/castanhosilva_2023.R
 castiglione_2018_perfanxiety4,data/covariance/pmc_article_tables_bb.py
 castillo_2018_destination_image_q10,data/castillo_2018_destination_image.py
 castillo_2018_destination_image_q13,data/castillo_2018_destination_image.py
+castillo_2019_urdaibai_reserve,data/conjoint/castillo_2019.R
 castro_2012_school_climate,data/castro_2012_school_climate.py
 castro_2012_school_satisfaction,data/castro_2012_school_climate.py
 caton_2025_sanction_vignettes,data/conjoint/caton_2025.R
@@ -1613,6 +1648,7 @@ cdm_timss07,data/cdm.R
 cdm_timss11,data/cdm.R
 cebeci_2023_crowdshipping_trust,data/conjoint/cebeci_2023.R
 cebul_2021_assurances,data/conjoint/cebul_2021.R
+cehakova_2026_cloze_nom,data/nominal/cehakova_2026_cloze.py
 celik_2023_asi,data/celik_2023_marriage_sexism.py
 celik_2023_marriage_attitude,data/celik_2023_marriage_sexism.py
 celik_2026_academic_motivation,data/celik_2026_motivation_distance_ed.py
@@ -1713,6 +1749,7 @@ che_2026_regulatory_self_efficacy,data/che_2026_social_support.py
 che_2026_social_wellbeing,data/che_2026_social_support.py
 che_2026_upward_social_comparison,data/che_2026_social_support.py
 che_2026_upward_social_identity,data/che_2026_social_support.py
+chee_2025_spelling_nom,data/nominal/chee_2025_spelling.py
 chen2022_cls,data/chen2022_left_behind_adolescents.py
 chen2022_sasc,data/chen2022_left_behind_adolescents.py
 chen2022_ses,data/chen2022_left_behind_adolescents.py
@@ -1787,6 +1824,7 @@ chen_2025_sdlr_learning_level,data/chen_2025_self_directed_learning.py
 chen_2025_sdlr_love_of_learning,data/chen_2025_self_directed_learning.py
 chen_2025_sdlr_response_level,data/chen_2025_self_directed_learning.py
 chen_2025_sdlr_self_efficacy,data/chen_2025_self_directed_learning.py
+chen_2026_architectural_style,data/competitions/chen_2026_architectural_style.py
 chen_2026_attachmentprosocial12,data/covariance/pmc_article_tables_p.py
 chen_2026_bat12,data/chen_2026_technostress_burnout.py
 chen_2026_clubs_participation,data/chen_2026_loneliness_social_anxiety.py
@@ -1840,6 +1878,7 @@ chew_2016_dds17,data/chew_2016_diabetes_distress.py
 chew_2016_phq9,data/chew_2016_diabetes_distress.py
 chew_2019_magnitude16,data/covariance/pmc_article_tables_al.py
 chewning_2024_campaign_volunteers,data/conjoint/chewning_2024.R
+cheze_2026_biofuels,data/conjoint/cheze_2026.R
 chiba_2026_absolute_service_decrease,data/chiba_2026_cross_cultural_service.py
 chiba_2026_provider_competence,data/chiba_2026_cross_cultural_service.py
 chiba_2026_provider_warmth,data/chiba_2026_cross_cultural_service.py
@@ -1913,6 +1952,7 @@ chinvararak_2021_ylseq,data/chinvararak_2021_attachment_depression.py
 chinvararak_2022_gad7,data/chinvararak_2022_thai_hcw.py
 chinvararak_2022_mbi_gs,data/chinvararak_2022_thai_hcw.py
 chinvararak_2022_phq9,data/chinvararak_2022_thai_hcw.py
+chittum_2019_coursemotivation12,data/covariance/batch_rpackages6.R
 chladkova_2021_mcgurk,data/chladkova_2021_mcgurk/chladkova_2021_mcgurk.R
 cho_2023_ipss,data/cho_2023_prostatectomy_ipss.py
 cho_2023_oabss,data/cho_2023_prostatectomy_ipss.py
@@ -2073,6 +2113,7 @@ comeau_2015_home_energy_knowledge,data/comeau_2015_energy_literacy.py
 comeau_2015_information_trust,data/comeau_2015_energy_literacy.py
 comeau_2015_participation_barriers,data/comeau_2015_energy_literacy.py
 comeau_2015_provincial_process,data/comeau_2015_energy_literacy.py
+computer_agent_arena_2024_2025,data/competitions/computer_agent_arena.py
 conchasalgado_2022_moraldisengage6,data/covariance/pmc_article_tables_bc.py
 condon_2025_caq_freq,data/condon_2025_caq.py
 conner_2017_bfi,data/conner_2017_fruit.py
@@ -2113,6 +2154,7 @@ cordero_2026_use_intention,data/cordero_2026_electric_transport.py
 cordova_2026_self_efficacy,data/cordova_2026_police_wellbeing.py
 cordova_2026_who5,data/cordova_2026_police_wellbeing.py
 cordova_2026_workload,data/cordova_2026_police_wellbeing.py
+cordovadelgado_2025_buss19,data/covariance/zenodo_batch_b2.py
 cormier_2024_cognitive_decline,data/cormier_2024_hearing_battery.py
 cormier_2024_personality,data/cormier_2024_hearing_battery.py
 cormier_2024_phq4,data/cormier_2024_hearing_battery.py
@@ -2129,6 +2171,7 @@ costa_2021_representation_cces,data/conjoint/costa_2021.R
 costa_2021_representation_choice,data/conjoint/costa_2021.R
 costa_2021_representation_vignette,data/conjoint/costa_2021.R
 costa_2023_research_ethics,data/conjoint/costa_2023.R
+couchoux_2020_chipmunks,data/competitions/couchoux_2020_chipmunks.py
 courbiere_2020_mar_attitudes,data/courbiere_2020_mar_burden.py
 courbiere_2020_mar_couple,data/courbiere_2020_mar_burden.py
 courbiere_2020_mar_feelings,data/courbiere_2020_mar_burden.py
@@ -2143,6 +2186,7 @@ courbiere_2020_mar_social,data/courbiere_2020_mar_burden.py
 courbiere_2020_mar_stimulation,data/courbiere_2020_mar_burden.py
 courbiere_2020_mar_work_impact,data/courbiere_2020_mar_burden.py
 courbiere_2020_mar_work_situations,data/courbiere_2020_mar_burden.py
+cox_1993_glucose4,data/covariance/batch_rpackages6.R
 cox_1996_anger4,data/covariance/batch_rpackages2.R
 cox_1996_coping4,data/covariance/batch_rpackages4.R
 cozza_2025_party_leaders,data/conjoint/cozza_2025.R
@@ -2193,6 +2237,20 @@ CV_OASIS_ODSIS_PPE_Novak_2020_RSES,data/CV_OASIS_ODSIS_PPE_Novak_2020.R
 cwalina_2023_affect,data/cwalina_2023_covid_framing.py
 cwalina_2023_covid_attitudes,data/cwalina_2023_covid_framing.py
 cwalina_2023_gcbs,data/cwalina_2023_covid_framing.py
+czajkowski_2009_bialowieza_forest,data/conjoint/czajkowski_2009.R
+czajkowski_2011_student_operators,data/conjoint/czajkowski_2011.py
+czajkowski_2014_ni_beaches,data/conjoint/czajkowski_2014_beaches.py
+czajkowski_2014_podkowa_waste,data/conjoint/czajkowski_2014_podkowa.py
+czajkowski_2014_polish_forests,data/conjoint/czajkowski_2014.R
+czajkowski_2016_mobile_operators,data/conjoint/czajkowski_2016.py
+czajkowski_2017_waste_contracts,data/conjoint/czajkowski_2017.py
+czajkowski_2019_social_norm_recycling,data/conjoint/czajkowski_2019.py
+czajkowski_2020_higher_education,data/conjoint/czajkowski_2020.py
+czajkowski_2022_outdoor_ads,data/conjoint/czajkowski_2022.py
+czajkowski_2022_outdoor_ads_popular,data/conjoint/czajkowski_2022.py
+czajkowski_2026_heritage_victoria,data/conjoint/czajkowski_2026_heritage.py
+czajkowski_2026_tatra_forests,data/conjoint/czajkowski_2026_anchoring.py
+czajkowski_2026_travel_time,data/conjoint/czajkowski_2026_anchoring.py
 dacorte_2025_dass_anxiety,data/dacorte_2025_hybrid_work.py
 dacorte_2025_dass_stress,data/dacorte_2025_hybrid_work.py
 dacorte_2025_resilience,data/dacorte_2025_hybrid_work.py
@@ -2253,6 +2311,12 @@ darko_2025_interventions,data/darko_2025_substance_use.py
 darko_2025_perceptions,data/darko_2025_substance_use.py
 darko_2025_reasons,data/darko_2025_substance_use.py
 darko_2025_rses,data/darko_2025_substance_use.py
+darnawan_2026_deception_risk,data/darnawan_2026_messaging_commerce.py
+darnawan_2026_info_quality,data/darnawan_2026_messaging_commerce.py
+darnawan_2026_intention,data/darnawan_2026_messaging_commerce.py
+darnawan_2026_interactivity,data/darnawan_2026_messaging_commerce.py
+darnawan_2026_perceived_security,data/darnawan_2026_messaging_commerce.py
+darnawan_2026_seller_trust,data/darnawan_2026_messaging_commerce.py
 darr_2026_engagement_news,data/conjoint/darr_2026.R
 darr_2026_good_conflict_news,data/conjoint/darr_2026.R
 darr_2026_solutions_news,data/conjoint/darr_2026.R
@@ -2315,6 +2379,7 @@ debian_2024_dpl,data/rankings/debian_votes.py
 debian_2025_dpl,data/rankings/debian_votes.py
 debian_2026_gr_llm_usage,data/rankings/debian_votes.py
 debruin_2026_crisis_accountability,data/conjoint/debruin_2026.R
+decker_2021_cattle_vaccine,data/conjoint/decker_2021.py
 deckman_2022_genz_candidates,data/conjoint/deckman_2022.R
 degirolamo_2022_brs,data/degirolamo_2022_covid_wellbeing.py
 degirolamo_2022_cmq,data/degirolamo_2022_covid_wellbeing.py
@@ -2346,6 +2411,7 @@ dekleer_2025_protest_support,data/conjoint/dekleer_2025.R
 dekruiff_2026_forests_poland,data/conjoint/dekruiff_2026.R
 dekruiff_2026_forests_slovakia,data/conjoint/dekruiff_2026.R
 delacruz_2021_baseball6,data/covariance/pmc_article_tables_bc.py
+deleeuw_1983_politicalsurvey6,data/covariance/batch_rpackages6.R
 delem_2026_osivq,data/delem_2026_imagery.py
 delem_2026_vviq,data/delem_2026_imagery.py
 delgado_2021_empathyburnout7,data/covariance/pmc_article_tables_aw.py
@@ -2571,6 +2637,8 @@ drain_2019_phq9,data/drain_2019_hiv_testing.py
 drapkina_2025_hls19nav12,data/covariance/pmc_article_tables_bm.py
 drent_2026_teacher_expectations,data/conjoint/drent_2026.R
 driscoll_2023_court_curbing,data/conjoint/driscoll_2023.R
+druzdzel_1999_colleges1992x8,data/covariance/batch_rpackages6.R
+druzdzel_1999_colleges1993x8,data/covariance/batch_rpackages6.R
 ds14_mokken,data/mokken.R
 dscore_asq_weber_2019,data/dscore_weber_2019.R
 dscore_barrera_weber_2019,data/dscore_weber_2019.R
@@ -2597,6 +2665,7 @@ duan_2026_csr_participation,data/duan_2026_csr_douyin.py
 duan_2026_csr_relevance,data/duan_2026_csr_douyin.py
 duan_2026_csr_transparency,data/duan_2026_csr_douyin.py
 duan_2026_csr_trust,data/duan_2026_csr_douyin.py
+dubois_2023_alpacafarm,data/competitions/dubois_2023_alpacafarm.py
 duboz_2021_pss10,data/duboz_2021_swls_pss.py
 duboz_2021_swls,data/duboz_2021_swls_pss.py
 ducasse_2025_oas7,data/covariance/pmc_article_tables_au.py
@@ -2619,6 +2688,8 @@ duell_2025_party_responses,data/conjoint/duell_2025.R
 dufour_2024_biosecurity_frequency,data/dufour_2024_biosecurity.py
 dufour_2024_biosecurity_yesno,data/dufour_2024_biosecurity.py
 duman_2019_ipat10,data/covariance/pmc_article_tables_ag.py
+dumas_2024_aut_fluency,data/dumas_2024_aut_fluency.py
+dumas_organisciak_2022_aut_fluency,data/dumas_organisciak_2022_aut_fluency.py
 duncan_1968_peer10,data/covariance/batch_sem.R
 duolingo_en_es__listen,data/duolingo2018.R
 duolingo_en_es__reverse_tap,data/duolingo2018.R
@@ -3045,6 +3116,8 @@ fabbe_2025_refugee_sites_citizens,data/conjoint/fabbe_2025.R
 fabbe_2025_refugee_sites_councilors,data/conjoint/fabbe_2025.R
 fabian_2024_rqlq11,data/covariance/pmc_article_tables_bh.py
 fabry_2023_mcpi8,data/covariance/pmc_article_tables_ah.py
+faccioli_2018_mallorca_wetland,data/conjoint/faccioli_2018.py
+faccioli_2020_peatland_scotland,data/conjoint/faccioli_2020.py
 FACES_Spanish_Vegas_2022_FACES,data/FACES_Spanish_Vegas_2022.R
 FACES_Spanish_Vegas_2022_FSS,data/FACES_Spanish_Vegas_2022.R
 FACIT_YOUNT_2021_clinic10,data/FACIT_YOUNT_2021.R
@@ -3109,6 +3182,7 @@ fauziah_2026_humble_leadership,data/fauziah_2026_human_ai.py
 fauziah_2026_intrinsic_motivation,data/fauziah_2026_human_ai.py
 fauziah_2026_iwb,data/fauziah_2026_human_ai.py
 fauziah_2026_psych_safety,data/fauziah_2026_human_ai.py
+favati_2021_fowl_duels,data/competitions/favati_2021_fowl_duels.py
 favero_2020_covid_attitudes,data/favero_2020_covid_prosocial.py
 favero_2020_prosocial_motivation,data/favero_2020_covid_prosocial.py
 favero_2020_social_distancing,data/favero_2020_covid_prosocial.py
@@ -3154,6 +3228,7 @@ feng2026_ec,data/feng2026_sports_tech_adoption.py
 feng2026_intrinsic_motivation,data/feng2026_sports_tech_adoption.py
 feng2026_perceived_ease_of_use,data/feng2026_sports_tech_adoption.py
 feng2026_perceived_usefulness,data/feng2026_sports_tech_adoption.py
+feng_2017_driving_anger,data/feng_2017_driving_anger.py
 feng_2024_org_support,data/feng_2024_teacher_work_values.py
 feng_2024_professional_development,data/feng_2024_teacher_work_values.py
 feng_2024_work_engagement,data/feng_2024_teacher_work_values.py
@@ -3177,6 +3252,7 @@ fernandez_prados_2025_gaais,data/fernandez_prados_2025_ai_attitudes.py
 fernandeztalaverano_2026_eqim20,data/fernandeztalaverano_2026_bullying.py
 fernandeztalaverano_2026_pss,data/fernandeztalaverano_2026_bullying.py
 fernandeztalaverano_2026_vei,data/fernandeztalaverano_2026_bullying.py
+fernsund_2021_ammsa30,data/covariance/osf_fernsund2021_ammsa.py
 ferrand_2010_flp,data/ferrand_2010_flp.py
 ferrand_2018_megalex_auditory,data/ferrand_2018_megalex.py
 ferrand_2018_megalex_visual,data/ferrand_2018_megalex.py
@@ -3234,6 +3310,7 @@ fireservice_2025_res_team,data/fireservice_2025_emergency_responders.py
 fireservice_2025_safety_behavior,data/fireservice_2025_emergency_responders.py
 fireservice_2025_uwes,data/fireservice_2025_emergency_responders.py
 fischbein_1977_weight6,data/covariance/batch_semPackages.R
+fischer_2015_ethiopia_hunting_trips,data/conjoint/fischer_2015.py
 fischer_2018_eq5d5l,data/fischer_2018_promis29.py
 fischer_2023_orgtrust15,data/covariance/pmc_article_tables_ae.py
 fischer_2024_error_handling,data/conjoint/fischer_2024.R
@@ -3252,6 +3329,12 @@ FIVPEI_Perrig_2023_PXI,data/FIVPEI_Perrig_2023.R
 flegr_2021_pss,data/flegr_2021_stai_pss.py
 flegr_2021_stai_trait,data/flegr_2021_stai_pss.py
 flegr_2026_mspaq,data/flegr_2026_mspaq.py
+flogie_2026_ai_capability,data/flogie_2026_teacher_genai.py
+flogie_2026_ai_ethics_discomfort,data/flogie_2026_teacher_genai.py
+flogie_2026_ai_governance,data/flogie_2026_teacher_genai.py
+flogie_2026_influence,data/flogie_2026_teacher_genai.py
+flogie_2026_leadership_encouragement,data/flogie_2026_teacher_genai.py
+flogie_2026_responsibility,data/flogie_2026_teacher_genai.py
 floresmacias_2022_militarization,data/conjoint/floresmacias_2022.R
 florida_twins_auth,data/florida_twins.R
 florida_twins_behavior_cads,data/florida_twins_behavior.R
@@ -3295,6 +3378,8 @@ fong_2023_ssqol12,data/fong_2023_ssqol.py
 footballcharts_2023_2026,data/competitions/footballcharts.R
 footer_2020_pps10,data/covariance/pmc_article_tables_af.py
 foraita_2022_defs6,data/covariance/pmc_article_tables_az.py
+forbregd_2021_definitions_educators,data/competitions/forbregd_2021_math_definitions.py
+forbregd_2021_definitions_mathematicians,data/competitions/forbregd_2021_math_definitions.py
 forrest_2021_family_belonging_child,data/forrest_2021_promis_peds.py
 forrest_2021_family_belonging_proxy,data/forrest_2021_promis_peds.py
 forrest_2021_family_involve_child,data/forrest_2021_promis_peds.py
@@ -3316,6 +3401,8 @@ forrest_2021_psych_stress_proxy,data/forrest_2021_promis_peds.py
 forrest_2021_strength_child,data/forrest_2021_promis_peds.py
 forrest_2021_strength_proxy,data/forrest_2021_promis_peds.py
 forster_2024_hiring_vignettes,data/conjoint/forster_2024.R
+forthmann_2024_aut_fluency,data/forthmann_2024_fluency.py
+forthmann_2024_verbal_fluency,data/forthmann_2024_fluency.py
 forycka_2022_mbi_gss,data/forycka_2022_burnout_resilience.py
 forycka_2022_mswbi,data/forycka_2022_burnout_resilience.py
 forycka_2022_rs14,data/forycka_2022_burnout_resilience.py
@@ -3570,6 +3657,8 @@ ghulman_2025_saudi_knowledge,data/ghulman_2025_saudi_knowledge.py
 giannoni_2025_firm_jobs,data/conjoint/giannoni_2025.R
 gibbons_2015_adoption11,data/covariance/pmc_article_tables_an.py
 gidengil_2022_executive_aggrandizement,data/conjoint/gidengil_2022.R
+giffoni_peixoto_2026_ravlt,data/giffoni_peixoto_2026_covid_cognition.py
+giffoni_peixoto_2026_verbal_fluency,data/giffoni_peixoto_2026_covid_cognition.py
 gift_2025_speech_scandals,data/conjoint/gift_2025.R
 gigantesco_2021_epds,data/gigantesco_2021_perinatal.py
 gigantesco_2021_phq9,data/gigantesco_2021_perinatal.py
@@ -3695,6 +3784,7 @@ ginting_2026_digital_competence,data/ginting_2026_civil_servants.py
 ginting_2026_org_support,data/ginting_2026_civil_servants.py
 ginting_2026_psm,data/ginting_2026_civil_servants.py
 ginting_2026_work_performance,data/ginting_2026_civil_servants.py
+giovanardi_2026_idea23,data/covariance/osf_batch_b2.py
 girma_2021_oslo3,data/girma_2021_depression.py
 girma_2021_phq9,data/girma_2021_depression.py
 girma_2024_hope,data/girma_2024_wellbeing.py
@@ -3804,6 +3894,7 @@ goldberg_2018_spa_talents,data/goldberg_2018_escs.py
 goldberg_2018_tci,data/goldberg_2018_escs.py
 goldberg_2023_citizen_forums,data/conjoint/goldberg_2023.R
 goldfarb_2026_aviation_fuel,data/conjoint/goldfarb_2026.R
+golebiowska_2020_electricity_contracts,data/conjoint/golebiowska_2020.py
 golzar_2024_teacher_grit,data/golzar_2024_teacher_burnout.py
 golzar_2024_teacher_motivation,data/golzar_2024_teacher_burnout.py
 golzar_2024_teacher_self_efficacy,data/golzar_2024_teacher_burnout.py
@@ -4021,6 +4112,11 @@ haddara_2022_majority,data/confidence_db/confidence_db_perception.R
 hadden_2026_energy_india,data/conjoint/hadden_2026_energy.R
 hadden_2026_energy_south_africa,data/conjoint/hadden_2026_energy.R
 hadden_2026_energy_turkey,data/conjoint/hadden_2026_energy.R
+hadi_2026_competence,data/hadi_2026_servant_leadership.py
+hadi_2026_contextual_motivation,data/hadi_2026_servant_leadership.py
+hadi_2026_growth_motivation,data/hadi_2026_servant_leadership.py
+hadi_2026_innovative_behavior,data/hadi_2026_servant_leadership.py
+hadi_2026_servant_leadership,data/hadi_2026_servant_leadership.py
 hads_multilcirt,data/multilcirt.R
 haehner_2026_personality_subsaharan_b2i,data/haehner_2026_personality_subsaharan.py
 haehner_2026_personality_subsaharan_ecq,data/haehner_2026_personality_subsaharan.py
@@ -4110,8 +4206,15 @@ hangui_2026_motive_strategic,data/hangui_2026_organic_message.py
 hangui_2026_motive_values,data/hangui_2026_organic_message.py
 hangui_2026_purchase_intention,data/hangui_2026_organic_message.py
 hangui_2026_skepticism,data/hangui_2026_organic_message.py
+hanh_2026_attitude,data/hanh_2026_subject_selection.py
+hanh_2026_behavior,data/hanh_2026_subject_selection.py
+hanh_2026_intention,data/hanh_2026_subject_selection.py
+hanh_2026_perceived_control,data/hanh_2026_subject_selection.py
+hanh_2026_subjective_norm,data/hanh_2026_subject_selection.py
 hankinson_2024_housing_compensation,data/conjoint/hankinson_2024.R
 hankla_2022_bihar_candidates,data/conjoint/hankla_2022.R
+hanley_2010_hen_harriers,data/conjoint/hanley_2010.py
+hanley_2017_emotions_beach,data/conjoint/hanley_2017.py
 hannachi_2025_eco_anxiety_affect,data/hannachi_2025_eco_anxiety.py
 hannachi_2025_eco_anxiety_cas,data/hannachi_2025_eco_anxiety.py
 hannachi_2025_eco_anxiety_cope,data/hannachi_2025_eco_anxiety.py
@@ -4305,6 +4408,7 @@ higashijima_2026_muslim_immigrants,data/conjoint/higashijima_2026.R
 hill_2026_mbi,data/hill_2026_surgeon_perfectionism.py
 hill_2026_mps15,data/hill_2026_surgeon_perfectionism.py
 hillenbrand_2025_asylum_reform,data/conjoint/hillenbrand_2025.R
+hills_1969_physiology13,data/covariance/batch_rpackages6.R
 hilverda_2024_burnout,data/hilverda_2024_study_delay.py
 hilverda_2024_engagement,data/hilverda_2024_study_delay.py
 himmelstein-admc_raw-2025,data/data_admc_raw.py
@@ -4378,6 +4482,7 @@ hobolt_2024_authoritarian_reactions,data/conjoint/hobolt_2024.R
 hoch_2024_regfocus8,data/covariance/pmc_article_tables_ax.py
 hoch_2024_regfocusteachers5,data/covariance/pmc_article_tables_bm.py
 hochsteiner_2026_sustainability_relevance,data/hochsteiner_2026_sustainability.py
+hodge_1968_socialstatus6,data/covariance/batch_rpackages6.R
 hoebeke_2022_rumination,data/hoebeke_2022_rumination_esm.py
 hoellerbauer_2023_civil_society_orgs,data/conjoint/hoellerbauer_2023.R
 hoffmann_2025_immigrant_sexuality,data/conjoint/hoffmann_2025.R
@@ -4392,11 +4497,13 @@ hollis_2021_author_recognition,data/hollis_2021_reading_critical_thinking.py
 hollis_2021_critical_thinking_disp,data/hollis_2021_reading_critical_thinking.py
 hollis_2021_epistemic_orientation,data/hollis_2021_reading_critical_thinking.py
 hollis_2021_narrative_transport,data/hollis_2021_reading_critical_thinking.py
+holt_2024_climate_literacy_nom,data/nominal/holt_2024_climate_literacy.py
 holtmaat_2026_climate_adaptation,data/conjoint/holtmaat_2026.R
 holtrop_2020_fidelity8,data/covariance/pmc_article_tables_as.py
 holzinger_1937_bifactor14,data/covariance/pilot_rpackages.R
 holzinger_1939_grantwhite24,data/covariance/pilot_rpackages.R
 holzinger_1939_grantwhite9,data/covariance/pilot_rpackages.R
+hom_2001_jobwithdrawal29,data/covariance/batch_rpackages6.R
 hoorani_2022_child_help,data/hoorani_2022_young_lives_battery.py
 hoorani_2022_epreas,data/hoorani_2022_young_lives_battery.py
 hoorani_2022_nps,data/hoorani_2022_young_lives_battery.py
@@ -4496,6 +4603,15 @@ hua_2023_efl_academic_procrastination,data/hua_2023_efl_learning_scales.py
 hua_2023_efl_academic_self_concept,data/hua_2023_efl_learning_scales.py
 hua_2023_efl_course_experience,data/hua_2023_efl_learning_scales.py
 hua_2023_efl_study_engagement,data/hua_2023_efl_learning_scales.py
+hua_2026_vr_ae,data/hua_2026_vr_museum.py
+hua_2026_vr_cr,data/hua_2026_vr_museum.py
+hua_2026_vr_ease_of_use,data/hua_2026_vr_museum.py
+hua_2026_vr_es,data/hua_2026_vr_museum.py
+hua_2026_vr_flow,data/hua_2026_vr_museum.py
+hua_2026_vr_intention,data/hua_2026_vr_museum.py
+hua_2026_vr_pe,data/hua_2026_vr_museum.py
+hua_2026_vr_ti,data/hua_2026_vr_museum.py
+hua_2026_vr_usefulness,data/hua_2026_vr_museum.py
 huai_2025_hpvfear5,data/covariance/pmc_article_tables_bd.py
 huang_2016_bdi2,data/huang_2016_depression_egypt_canada.py
 huang_2016_cesd,data/huang_2016_sleep_personality.py
@@ -4556,6 +4672,11 @@ huidobro_2026_coalition_partner,data/conjoint/huidobro_2026.R
 huisa_2026_physical_activity,data/huisa_2026_arequipa.py
 huisa_2026_rosenberg,data/huisa_2026_arequipa.py
 hultinrosenberg_2022_voting_rights,data/conjoint/hultinrosenberg_2022.R
+humaine_2025_communication,data/competitions/humaine_prolific.py
+humaine_2025_core,data/competitions/humaine_prolific.py
+humaine_2025_interaction,data/competitions/humaine_prolific.py
+humaine_2025_overall,data/competitions/humaine_prolific.py
+humaine_2025_trust,data/competitions/humaine_prolific.py
 humayun_2026_living_calling,data/humayun_2026_collab_crafting.py
 humayun_2026_team_performance,data/humayun_2026_collab_crafting.py
 hung_2026_downward_comparison,data/hung_2026_social_comparison_avoidance.py
@@ -4590,6 +4711,8 @@ hung_2026e_problematic_video,data/hung_2026e.py
 hung_2026e_procrastination,data/hung_2026e.py
 hung_2026e_social_desirability,data/hung_2026e.py
 hunter_1983_jobperf4,data/covariance/batch_metasem.R
+hunter_2017_cochlearlang5y1,data/covariance/figshare_hunter2017_ci.py
+hunter_2017_cochlearlang5y2,data/covariance/figshare_hunter2017_ci.py
 huo_2025_political_skill,data/huo_2025_construction_partnerships.py
 huo_2025_project_uncertainty,data/huo_2025_construction_partnerships.py
 huo_2025_relationship_conflict,data/huo_2025_construction_partnerships.py
@@ -5172,6 +5295,7 @@ jabutay_2025_escapism,data/jabutay_2025_escapism_impulse.py
 jabutay_2025_hedonic_browsing,data/jabutay_2025_escapism_impulse.py
 jabutay_2025_impulse_buying,data/jabutay_2025_escapism_impulse.py
 jabutay_2025_upward_social_comparison,data/jabutay_2025_escapism_impulse.py
+jackson_1991_hearingloss8,data/covariance/batch_rpackages6.R
 jackson_2017_big_five,data/jackson_2017_public_speaking.py
 jackson_2017_self_efficacy,data/jackson_2017_public_speaking.py
 jackson_2017_social_anxiety,data/jackson_2017_public_speaking.py
@@ -5312,6 +5436,7 @@ jiao_2024_computer_skills,data/jiao_2024_ehealth_literacy.py
 jiao_2024_eheals,data/jiao_2024_ehealth_literacy.py
 jiao_2024_foodmedia6,data/covariance/pmc_article_tables_ba.py
 jiao_2024_vaccine_conspiracy,data/jiao_2024_ehealth_literacy.py
+jiao_2024_vaccine_knowledge_nom,data/nominal/jiao_2024_vaccine_knowledge.py
 jin_2024_communication_effect,data/jin_2024_team_psych_safety.py
 jin_2024_effort_reward_balance,data/jin_2024_team_psych_safety.py
 jin_2024_innovation_performance,data/jin_2024_team_psych_safety.py
@@ -5338,6 +5463,7 @@ johnhenderson_2020_health_mindset,data/johnhenderson_2020_health_mindsets.py
 johnston_2024_csi,data/johnston_2024_fibromyalgia.py
 johnston_2024_satq,data/johnston_2024_fibromyalgia.py
 johnston_2024_spsq,data/johnston_2024_fibromyalgia.py
+jolliffe_2002_reflexes10,data/covariance/batch_rpackages6.R
 jonathan_2026_digital_competence,data/jonathan_2026_ai_adoption.py
 jonathan_2026_pbc,data/jonathan_2026_ai_adoption.py
 jonathan_2026_technology_readiness,data/jonathan_2026_ai_adoption.py
@@ -5361,6 +5487,8 @@ jones_2026_trust_actors,data/jones_2026_ai_perception.py
 jongchidklang_2026_tails_knowledge,data/jongchidklang_2026_tails_ns.py
 jongenelis_2023_ampes6,data/covariance/pmc_article_tables_bm.py
 joo_2026_descriptive_rep,data/conjoint/joo_2026.R
+joon_2026_co2_storage_ch,data/conjoint/joon_2026.R
+joon_2026_co2_storage_cn,data/conjoint/joon_2026.R
 jordan_2020_burnout,data/jordan_2020_stress_burnout_battery.py
 jordan_2020_mindfulness,data/jordan_2020_stress_burnout_battery.py
 jordan_2020_pss10,data/jordan_2020_stress_burnout_battery.py
@@ -5420,6 +5548,8 @@ kamijo_2025_loyalty,data/kamijo_2025_voice_whistleblowing.py
 kamijo_2025_machiavellianism,data/kamijo_2025_voice_whistleblowing.py
 kamijo_2025_narcissism,data/kamijo_2025_voice_whistleblowing.py
 kamijo_2025_psychopathy,data/kamijo_2025_voice_whistleblowing.py
+kamper_2026_fair_use_study1,data/conjoint/kamper_2026.R
+kamper_2026_fair_use_study2,data/conjoint/kamper_2026.R
 kamwa_2017_fortdefrance_borda4,data/rankings/kamwa_2017_fortdefrance.py
 kamwa_2017_fortdefrance_irv,data/rankings/kamwa_2017_fortdefrance.py
 kamwendo_2021_detergent_ranking,data/conjoint/kamwendo_2021.R
@@ -5466,6 +5596,8 @@ karajko2025_ai_risk,data/karajko2025_ai_attitudes.py
 karajko2025_ai_trust,data/karajko2025_ai_attitudes.py
 karas_2022_cetscale_en,data/karas_2022_cetscale.py
 karas_2022_cetscale_pl,data/karas_2022_cetscale.py
+karasekreter_2026_comprehension_nom,data/nominal/karasekreter_2026_comprehension.py
+karasekreter_2026_sentence_ease,data/competitions/karasekreter_2026_sentence_ease.py
 karawekpanyawong_2021_chalder,data/karawekpanyawong_2021_cervical_cancer.py
 karawekpanyawong_2021_phq9,data/karawekpanyawong_2021_cervical_cancer.py
 karawekpanyawong_2021_qlq_c30,data/karawekpanyawong_2021_cervical_cancer.py
@@ -5507,6 +5639,7 @@ kataria_2026_human_ai_collab,data/kataria_2026_human_ai_flourishing.py
 kato_2025_candidates_jan22,data/conjoint/kato_2025.R
 kato_2025_candidates_mar22,data/conjoint/kato_2025.R
 kattan_2026_cas5,data/covariance/pmc_article_tables_x.py
+kautto_2022_fluency_segments,data/kautto_2022_fluency_segments.py
 kawakami_2020_dass21,data/kawakami_2020_k6_vietnam.py
 kawakami_2020_jcq,data/kawakami_2020_k6_vietnam.py
 kawakami_2020_k6,data/kawakami_2020_k6_vietnam.py
@@ -5523,6 +5656,7 @@ kayir_2026_tampst,data/kayir_2026_ai_teacher.py
 kayir_2026_tipi,data/kayir_2026_ai_teacher.py
 kazarovytska_2026_ingroup_scales,data/kazarovytska_2026_ingroup.py
 kehoe_2021_bilingual12,data/covariance/pmc_article_tables_bh.py
+keller_2026_pupil_grading,data/conjoint/keller_2026.R
 kellstedt_2017_civic_action,data/kellstedt_2017_climate_survey.py
 kellstedt_2017_climate_effects,data/kellstedt_2017_climate_survey.py
 kellstedt_2017_competence,data/kellstedt_2017_climate_survey.py
@@ -5643,6 +5777,7 @@ kilic_2024_mental_toughness,data/kilic_2024_taekwondo.py
 kilic_2024_nutrition_attitude,data/kilic_2024_taekwondo.py
 kilic_2026_teacherclimate12,data/covariance/pmc_article_tables_p.py
 kim_2017_pharmacy_skills_attitude,data/kim_2017_pharmacy_skills_exam.py
+kim_2017_writing11,data/covariance/batch_rpackages6.R
 kim_2019_trade_policy_firms,data/conjoint/kim_2019.R
 kim_2021_crane_habitat,data/conjoint/kim_2021.R
 kim_2022_immigration_covid,data/conjoint/kim_2022.R
@@ -5696,6 +5831,7 @@ kirkland_2015_panas,data/kirkland_2015_hypomania.py
 kirkland_2015_shs,data/kirkland_2015_hypomania.py
 kirkland_2018_candidates_mturk,data/conjoint/kirkland_2018.R
 kirkland_2018_candidates_yougov,data/conjoint/kirkland_2018.R
+kisfalusi_2025_test_grading,data/conjoint/kisfalusi_2025.R
 kitayama_2022_hweat_retest,data/kitayama_2022_hweat.py
 kjoller_2025_council_positions,data/conjoint/kjoller_2025.R
 kleinhendlerlustig_2023_physicians5,data/covariance/pmc_article_tables_be.py
@@ -5793,6 +5929,7 @@ krakowski_2023_violence,data/conjoint/krakowski_2023.R
 kramer_2023_efct,data/kramer_2023_face_matching.py
 kramer_2023_gfmt2sa,data/kramer_2023_face_matching.py
 kramon_2025_democratic_innovations,data/conjoint/kramon_2025.R
+kreft_2026_colour_matching_nom,data/nominal/kreft_2026_colour_matching.py
 krejcova_2025_heas,data/krejcova_2025_heas_czech.py
 kreps_2020_covid_vaccine,data/conjoint/kreps_2020.R
 kreps_2021_vaccine_incentives,data/conjoint/kreps_2021.R
@@ -5845,6 +5982,7 @@ kuo_2025_ai_ease_of_use,data/kuo_2025_ai_courses.py
 kuo_2025_ai_intention_to_use,data/kuo_2025_ai_courses.py
 kuo_2025_ai_learning_attitude,data/kuo_2025_ai_courses.py
 kuo_2025_ai_perceived_usefulness,data/kuo_2025_ai_courses.py
+kurczewska_2020_medication_forms,data/conjoint/kurczewska_2020.py
 kurniawan_2024_attitude,data/kurniawan_2024_risk_benefit_shopping.py
 kurniawan_2024_cr,data/kurniawan_2024_risk_benefit_shopping.py
 kurniawan_2024_online_shopping_behavior,data/kurniawan_2024_risk_benefit_shopping.py
@@ -5914,6 +6052,7 @@ lara_2022_cfq_g78,data/lara_2022_school_engagement.py
 lara_2022_sce_g56,data/lara_2022_school_engagement.py
 lara_2022_sce_g78,data/lara_2022_school_engagement.py
 lara_2024_equality_mobility,data/conjoint/lara_2024.R
+lariviere_2014_coral_norway,data/conjoint/lariviere_2014.R
 larkin_2021_mindmindedness6,data/covariance/pmc_article_tables_be.py
 larkin_2022_somatic7,data/covariance/pmc_article_tables_ba.py
 larsen_2024_apartment_opposition,data/conjoint/larsen_2024.R
@@ -5967,6 +6106,7 @@ le_2026_emotional_engagement,data/le_2026.py
 leal_2022_cyber_attribution,data/conjoint/leal_2022.R
 lebreton_2018_gabor,data/confidence_db/confidence_db_perception.R
 lec5_xiong_2025,data/ders16_xiong_2025.R
+lee_2015_earlyliteracy6,data/covariance/batch_rpackages6.R
 lee_2020_alcohol_use,data/gan_2024_diabetes_depression.py|data/lee_2020_medical_students.py|data/mthimkhulu_2023_pirls_reading.py
 lee_2020_burnout,data/lee_2020_medical_students.py
 lee_2020_empathy,data/lee_2020_medical_students.py
@@ -6294,6 +6434,7 @@ lin_2026_aiagent_shared_purchase,data/lin_2026_joint_purchase.py
 lin_2026_aiagent_usefulness,data/lin_2026_joint_purchase.py
 lin_2026_aiagent_visibility,data/lin_2026_joint_purchase.py
 lin_2026_depression,data/lin_2026_passion_depression.py
+lin_2026_emi_courses,data/conjoint/lin_2026.py
 lin_2026_flow_trait,data/lin_2026_passion_depression.py
 lin_2026_harmonious_passion,data/lin_2026_passion_depression.py
 lin_2026_sport_participation,data/lin_2026_passion_depression.py
@@ -6305,6 +6446,7 @@ lindstrom2021_honesty_humility,data/lindstrom2021_soccer.py
 lindstrom2021_team_identification,data/lindstrom2021_soccer.py
 lindstrom2021_violent_intentions,data/lindstrom2021_soccer.py
 linnet_2026_bedq7,data/covariance/pmc_article_tables_u.py
+lipovac_2022_handrail_materials,data/rankings/lipovac_2022_handrail_materials.py
 lipps_2025_border_measures,data/conjoint/lipps_2025.R
 lithuania_2012_nssa_g04_mat,data/national_exams_3498/lithuania_nssa.py
 lithuania_2012_nssa_g04_ras,data/national_exams_3498/lithuania_nssa.py
@@ -6421,6 +6563,7 @@ liu_2026_genai_independent_judgment,data/liu_2026_genai.py
 liu_2026_genai_institutional_support,data/liu_2026_genai.py
 liu_2026_genai_use,data/liu_2026_genai.py
 liu_2026_germane_load,data/liu_2026_self_explanation.py
+liu_2026_image_fusion,data/competitions/liu_2026_image_fusion.py
 liu_2026_intrinsic_load,data/liu_2026_self_explanation.py
 liu_2026_peteachingstyle8,data/covariance/pmc_article_tables_o.py
 liu_2026_reading_prior_knowledge,data/liu_2026_self_explanation.py
@@ -6449,7 +6592,7 @@ liuzza_2018_sdo,data/liuzza_2018_disgust_authoritarianism.py
 liuzza_2018_tdds,data/liuzza_2018_disgust_authoritarianism.py
 liuzza_2018_tdds_short,data/liuzza_2018_disgust_authoritarianism.py
 lizartesimon_2024_cyberloafing5,data/covariance/pmc_article_tables_be.py
-lmarena_text_2025,data/competitions/genai_arena.py|data/competitions/lmarena_text.py|data/competitions/lmarena_text_55k.py|data/competitions/mtbench_human.py|data/competitions/repochat_arena.py
+lmarena_text_2025,data/competitions/arena_webdev.py|data/competitions/genai_arena.py|data/competitions/lmarena_text.py|data/competitions/lmarena_text_55k.py|data/competitions/mtbench_human.py|data/competitions/repochat_arena.py|data/competitions/sciarena_2025.py
 lochmannova_2026_health_literacy,data/lochmannova_2026_spa.py
 lochmannova_2026_nature_relatedness,data/lochmannova_2026_spa.py
 lochmannova_2026_place_attachment,data/lochmannova_2026_spa.py
@@ -6508,6 +6651,7 @@ lopezgarcia_2025_haiti_property_tax,data/conjoint/lopezgarcia_2025.R
 lopezgomez_2025_mbi_cynicism,data/lopezgomez_2025_mbi_ss.py
 lopezgomez_2025_mbi_efficacy,data/lopezgomez_2025_mbi_ss.py
 lopezgomez_2025_mbi_exhaustion,data/lopezgomez_2025_mbi_ss.py
+lopezhiges_2025_fluency_segments,data/lopezhiges_2025_fluency_segments.py
 lopezlara_2026_creative_process,data/lopezlara_2026_tl_iwb.py
 lopezlara_2026_innovative_work,data/lopezlara_2026_tl_iwb.py
 lopezlara_2026_intrinsic_motivation,data/lopezlara_2026_tl_iwb.py
@@ -6654,6 +6798,7 @@ ma_2026_psec,data/ma_2026_teacher_wellbeing.py
 ma_2026_robot_fluency,data/ma_2026_mentoring_robot_fluency.py
 ma_2026_robot_trust,data/ma_2026_mentoring_robot_fluency.py
 ma_2026_salary_satisfaction,data/ma_2026_mentoring_robot_fluency.py
+ma_2026_teacheraiuse9,data/covariance/zenodo_batch_b2.py
 ma_2026_towb,data/ma_2026_teacher_wellbeing.py
 ma_2026_tpi,data/ma_2026_teacher_wellbeing.py
 maass_2019_mci_reproduction,data/timing_db/timing_db.R
@@ -6723,6 +6868,10 @@ mairean_2024b_lec,data/mairean_2024b_time_trauma.py
 mairean_2024c_bce,data/mairean_2024c_childhood_dissociation.py
 mairean_2024c_des,data/mairean_2024c_childhood_dissociation.py
 mairean_2024c_ices,data/mairean_2024c_childhood_dissociation.py
+makesh_2023_anger_expression,data/makesh_2023_driving_anger.py
+makesh_2023_driving_anger,data/makesh_2023_driving_anger.py
+makesh_2023_empathy,data/makesh_2023_driving_anger.py
+makesh_2023_forgiveness,data/makesh_2023_driving_anger.py
 makkiyah_2023_eq,data/makkiyah_2023_medical_students.py
 makkiyah_2023_gse,data/makkiyah_2023_medical_students.py
 makkiyah_2023_motivation,data/makkiyah_2023_medical_students.py
@@ -7020,6 +7169,7 @@ mclean_2022_rses,data/mclean_2022_perfectionism.py
 mcmahon_2024_covidanxiety12,data/covariance/pmc_article_tables_bh.py
 mcmi_mokken,data/mokken.R
 mcmurry_2022_identity_ranking,data/rankings/prd_rankings.py
+mcqueen_2026_shirt_laundering,data/conjoint/mcqueen_2026.R
 mede_2025_clim_emotions,data/mede_2025_tisp.py
 mede_2025_clim_government,data/mede_2025_tisp.py
 mede_2025_clim_polsupport,data/mede_2025_tisp.py
@@ -7092,6 +7242,7 @@ mendezlopez_2023_multicage_ict,data/mendezlopez_2023_ict_mental_health.py
 mendezlopez_2023_phq9,data/mendezlopez_2023_ict_mental_health.py
 mendezlopez_2023_rses,data/mendezlopez_2023_ict_mental_health.py
 mendezlopez_2023_soc13,data/mendezlopez_2023_ict_mental_health.py
+mendoza_2026_crop_channels,data/conjoint/mendoza_2026.R
 menghini_2023_mdmq,data/johannes_2021_mood_esm.py|data/menghini_2023_esm_workstress.py
 menghini_2023_task_control,data/menghini_2023_esm_workstress.py
 menghini_2023_task_demands,data/menghini_2023_esm_workstress.py
@@ -7230,6 +7381,7 @@ minozzo_2026_purchase_intention,data/minozzo_2026_seafood_consumers.py
 minozzo_2026_sensory_cues,data/minozzo_2026_seafood_consumers.py
 minozzo_2026_sustainability,data/minozzo_2026_seafood_consumers.py
 minozzo_2026_wtp,data/minozzo_2026_seafood_consumers.py
+miriti_2026_ipm_farmers,data/conjoint/miriti_2026.R
 mironshatz_2015_child_wishes,data/mironshatz_2015_life_satisfaction.py
 mironshatz_2015_day_type_affect,data/mironshatz_2015_life_satisfaction.py
 mironshatz_2015_happiness_beliefs,data/mironshatz_2015_life_satisfaction.py
@@ -7366,6 +7518,7 @@ moreira_2021_mobile_banking_utilitarian,data/moreira_2021_mobile_banking_brazil.
 morenolavaho_2024_paknow9,data/covariance/pmc_article_tables_ag.py
 morgan_2026_prenatalconflict5,data/covariance/pmc_article_tables_av.py
 morillosarto_2025_adolescentdistress5,data/covariance/pmc_article_tables.py
+moro_2013_serengeti_bushmeat,data/conjoint/moro_2013.py
 moros_2025_koospf11,data/covariance/pmc_article_tables_n.py
 morrison_2015_motivation11,data/covariance/pmc_article_tables_af.py
 morrison_2020_socialability5,data/covariance/pmc_article_tables_be.py
@@ -7439,6 +7592,7 @@ muscio_2022_drivers,data/muscio_2022_phd_entrepreneurship.py
 muscio_2022_obstacles,data/muscio_2022_phd_entrepreneurship.py
 muscio_2022_phd_rating,data/muscio_2022_phd_entrepreneurship.py
 muscio_2022_university_env,data/muscio_2022_phd_entrepreneurship.py
+music_arena_2025_2026,data/competitions/music_arena.py
 muthulingam_2025_content_quality,data/muthulingam_2025_influencer_marketing.py
 muthulingam_2025_engagement,data/muthulingam_2025_influencer_marketing.py
 muthulingam_2025_expertise,data/muthulingam_2025_influencer_marketing.py
@@ -8084,6 +8238,7 @@ paiva_2025_objections,data/paiva_2025_ai_chatbots_tourism.py
 paiva_2025_performance_expectancy,data/paiva_2025_ai_chatbots_tourism.py
 paiva_2025_social_influence,data/paiva_2025_ai_chatbots_tourism.py
 paiva_2025_willingness_to_accept,data/paiva_2025_ai_chatbots_tourism.py
+pakalniete_2017_latvia_marine,data/conjoint/pakalniete_2017.py
 pakpour_2023_ehealth_literacy,data/pakpour_2023_health_literacy.py
 pakpour_2023_helia,data/pakpour_2023_health_literacy.py
 pakseresht_2021_gmfood_risk_ranking,data/pakseresht_2021_gmfood_ranking.py
@@ -8141,6 +8296,7 @@ paraguay_2021_women_roles,data/paraguay_2021_women.do
 paramartha_2026_academic_self_concept,data/paramartha_2026_feedback_literacy.py
 paramartha_2026_language_mindsets,data/paramartha_2026_feedback_literacy.py
 paramartha_2026_metacognitive_awareness,data/paramartha_2026_feedback_literacy.py
+pardocebrian_2026_epds,data/pardocebrian_2026_epds.py
 pardosprado_2026_nhs_tax,data/conjoint/pardosprado_2026.R
 paredes_2018_mhpqintensity6,data/covariance/pmc_article_tables_aj.py
 parentalempathy_gonzalez_2021_empatea_child_pilot,data/parentalempathy.py
@@ -8243,6 +8399,9 @@ perezfuentes_2019_creativity10,data/covariance/pmc_article_tables_ao.py
 perezsanchez_2025_spaverb_ld,data/perezsanchez_2025_spaverb_ld.py
 pereztroncoso_2021_pers_nutrition,data/conjoint/pereztroncoso_2021.R
 perfectionismlit_2021_engagement,data/perfectionismlit_2021_prepost.py
+periasamy_2026_academic_stress,data/periasamy_2026_academic_stress.py
+periasamy_2026_mbiss,data/periasamy_2026_academic_stress.py
+periasamy_2026_self_efficacy,data/periasamy_2026_academic_stress.py
 perino_2023_meat_tax,data/conjoint/perino_2023.R
 perlstein_2025_risk_conversations,data/conjoint/perlstein_2025.R
 perogilbarragan_2023_opqolbrief12,data/covariance/pmc_article_tables_bl.py
@@ -8252,6 +8411,9 @@ personality_handwriting__financial_behavior,data/personality_financial_handwriti
 personality_handwriting__graphology,data/personality_financial_handwriting.py
 persuade_learningagency_nom,data/nominal/persuade.R
 pertiwi_2025_educational_fashion,data/conjoint/pertiwi_2025.R
+pertiwi_2026_critical_thinking,data/pertiwi_2026_genai_dependency.py
+pertiwi_2026_genai_dependency,data/pertiwi_2026_genai_dependency.py
+pertiwi_2026_task_performance,data/pertiwi_2026_genai_dependency.py
 perttula_2026_climate_anxiety,data/perttula_2026_climate_anxiety.py
 perttula_2026_climate_behavior,data/perttula_2026_climate_anxiety.py
 perttula_2026_climate_experience,data/perttula_2026_climate_anxiety.py
@@ -8342,6 +8504,10 @@ phillips_2023_pandemic_emotional,data/phillips_2023_nature_wellbeing.py
 phillips_2023_pandemic_stress,data/phillips_2023_nature_wellbeing.py
 phillips_2023_rumination,data/phillips_2023_nature_wellbeing.py
 phillips_2025_political_violence,data/conjoint/phillips_2025.R
+phoebe_2026_affiliate_marketing,data/phoebe_2026_affiliate_marketing.py
+phoebe_2026_consumer_trust,data/phoebe_2026_affiliate_marketing.py
+phoebe_2026_purchase_decision,data/phoebe_2026_affiliate_marketing.py
+phoebe_2026_user_content,data/phoebe_2026_affiliate_marketing.py
 phq9_xiong_2025,data/ders16_xiong_2025.R
 pickering_2025_peacekeeping_japan,data/conjoint/pickering_2025.R
 pickering_2025_peacekeeping_uk,data/conjoint/pickering_2025.R
@@ -8419,6 +8585,8 @@ piotrowski_2024_umics,data/piotrowski_2024_parental_burnout.py
 pirchio_2018_prejudice7,data/covariance/pmc_article_tables_ax.py
 pirlsmissing_sirt,data/sirt.R
 pisanti_2016_jobburnout14,data/covariance/pmc_article_tables_al.py
+pisanu_2026_verbal_fluency,data/pisanu_2026_verbal_fluency.py
+pitman_2016_ecoliteracy_nom,data/nominal/pitman_2016_ecoliteracy.py
 pivetti_2022_ontochinese6,data/covariance/pmc_article_tables_bn.py
 pivetti_2022_ontoitalians6,data/covariance/pmc_article_tables_bn.py
 pivetti_2022_ontoroma6,data/covariance/pmc_article_tables_bn.py
@@ -8432,6 +8600,7 @@ platte_2026_mistakes,data/platte_2026_mindset.py
 platte_2026_motivation,data/platte_2026_mindset.py
 platte_2026_self_monitoring,data/platte_2026_mindset.py
 plesec_2024_tdshf8,data/covariance/pmc_article_tables_ag.py
+pletzer_2021_hexacoworkbehavior13,data/covariance/osf_pletzer2021_hexaco.py
 plohl_2025_climate_denial,data/plohl_2025_deepfake_perception.py
 plohl_2025_immigration_attitudes,data/plohl_2025_deepfake_perception.py
 plohl_2025_media_literacy,data/plohl_2025_deepfake_perception.py
@@ -8555,6 +8724,7 @@ preschool_sel_emt,data/preschool_sel_split.py
 preschool_sel_htks,data/preschool_sel_split.py
 preschool_sel_pl,data/preschool_sel_split.py
 preschool_sel_wj,data/preschool_sel_split.py
+preset_arena_2023,data/competitions/preset_arena.py
 pretorius_2022_coherence7,data/covariance/pmc_article_tables_av.py
 pretorius_2022_pis10,data/covariance/pmc_article_tables_ag.py
 pretorius_2023_tss5,data/covariance/pmc_article_tables_ak.py
@@ -8888,6 +9058,9 @@ ramirezparedes_2026_happiness,data/ramirezparedes_2026_student_wellbeing.py
 ramirezparedes_2026_ryff,data/ramirezparedes_2026_student_wellbeing.py
 ramirezparedes_2026_swls,data/ramirezparedes_2026_student_wellbeing.py
 ramos_2021_proof_explanation,data/competitions/kinnear_cj_open.R
+rapidata_t2v_alignment,data/competitions/rapidata_t2v.py
+rapidata_t2v_coherence,data/competitions/rapidata_t2v.py
+rapidata_t2v_preference,data/competitions/rapidata_t2v.py
 rapm_poulton_2022_untimed,data/rapm_poulton_2022.py
 rasmussen_2023_interest_groups,data/conjoint/rasmussen_2023.R
 rasya_2026_attitude,data/rasya_2026_ai_online_shopping.py
@@ -9896,6 +10069,11 @@ ren_2024_psqi,data/ren_2024_rural_elderly.py
 ren_2026_creative_unethicality,data/ren_2026_amoral_management.py
 ren_2026_job_creativity_requirement,data/ren_2026_amoral_management.py
 ren_2026_moral_decoupling,data/ren_2026_amoral_management.py
+ren_2026_mr_cognitive_load,data/ren_2026_mixed_reality.py
+ren_2026_mr_ease_of_use,data/ren_2026_mixed_reality.py
+ren_2026_mr_intention,data/ren_2026_mixed_reality.py
+ren_2026_mr_learning_outcomes,data/ren_2026_mixed_reality.py
+ren_2026_mr_task_tech_fit,data/ren_2026_mixed_reality.py
 rendra_2026_ease_of_use,data/rendra_2026_ewallet.py
 rendra_2026_trust,data/rendra_2026_ewallet.py
 rendra_2026_usage_intention,data/rendra_2026_ewallet.py
@@ -9903,6 +10081,7 @@ repochat_arena_2024_2025,data/competitions/repochat_arena.py
 retrosheet_mlb_1871_2025,data/competitions/retrosheet_mlb.R
 rexand_galais_2022_ipofr,data/rexand_galais_2022_ipo.py
 rexandgalais_2022_ipo_fr,data/rexandgalais_2022_ipo.py
+reyesvasquez_2026_eglca35,data/covariance/figshare_reyesvasquez2026_eglca.py
 rezandrea_2026_business_performance,data/rezandrea_2026_eo_sbp.py
 rezandrea_2026_entrepreneurial_orient,data/rezandrea_2026_eo_sbp.py
 rezandrea_2026_sustainable_practices,data/rezandrea_2026_eo_sbp.py
@@ -9971,6 +10150,7 @@ robotics_ct_2025_perceived_usefulness,data/robotics_ct_2025_programming.py
 robotics_ct_2025_task_technology_fit,data/robotics_ct_2025_programming.py
 rocha_2026_lifeskills10,data/covariance/pmc_article_tables_bi.py
 roczniewska_2018_pofit7,data/covariance/pmc_article_tables_ar.py
+rodgers_1989_pubprod7,data/covariance/batch_rpackages6.R
 rodon_2020_fair_redistribution,data/conjoint/rodon_2020.R
 rodriguez_2020_homework_srl,data/rodriguez_2020_school_engagement.py
 rodriguez_2020_school_engagement,data/rodriguez_2020_school_engagement.py
@@ -10060,6 +10240,7 @@ rottweiler_2024_misogyny8,data/covariance/pmc_article_tables_ap.py
 rouault_2018_dots_e1,data/confidence_db/confidence_db_perception.R
 rouault_2018_dots_e2,data/confidence_db/confidence_db_perception.R
 rouault_2019_dots,data/confidence_db/confidence_db_perception_n50.R
+roverato_1996_infantblood6,data/covariance/batch_rpackages6.R
 rowe_2016_bai,data/rowe_2016_cfs_strain.py
 rowe_2016_mfi20,data/rowe_2016_cfs_strain.py
 rowe_2016_symptoms,data/rowe_2016_cfs_strain.py
@@ -10221,6 +10402,7 @@ SABFI2_Gallardo_Pujol_2018_Trust,data/SABFI2_Gallardo_Pujol_2018.R
 sabrina_2026_cesd10,data/sabrina_2026_vaping_mental_health.py
 sabrina_2026_gad7,data/sabrina_2026_vaping_mental_health.py
 sabrina_2026_k10,data/sabrina_2026_vaping_mental_health.py
+sackey_2025_meat_preferences,data/rankings/sackey_2025_meat_preferences.py
 sadeghi_2017_contrast,data/confidence_db/confidence_db_perception_n50.R
 sadish_2021_covid_symptoms,data/sadish_2021_covid_information.py
 sadish_2021_numeracy,data/sadish_2021_covid_information.py
@@ -10389,6 +10571,9 @@ sawatzky_2025_qollti_f,data/sawatzky_2025_qpss.py
 scalco_2017_tpborganic,data/covariance/batch_metasem.R
 scarpa_2023_nfm_contracts,data/conjoint/scarpa_2023.R
 scarpa_2023_nfm_corridors,data/conjoint/scarpa_2023.R
+scasny_2017_climate_policy_cz,data/conjoint/scasny_2017.R
+scasny_2017_climate_policy_gb,data/conjoint/scasny_2017.R
+scasny_2017_climate_policy_pl,data/conjoint/scasny_2017.R
 scattolin_2022_bcq,data/scattolin_2022_morality.py
 scattolin_2022_esss,data/scattolin_2022_morality.py
 scattolin_2022_mim,data/scattolin_2022_morality.py
@@ -10451,6 +10636,7 @@ schulz_2020_housework_sharing,data/conjoint/schulz_2020.R
 schwartz_2020_audience_costs_mturk,data/conjoint/schwartz_2020.R
 schwartz_2020_audience_costs_tess,data/conjoint/schwartz_2020.R
 schwoerer_2022_salmon_permits,data/conjoint/schwoerer_2022.R
+sciarena_2025,data/competitions/sciarena_2025.py
 scott_2016_actchange8,data/covariance/pmc_article_tables_ax.py
 scottbuechler_2024_dac_siting,data/conjoint/scottbuechler_2024.R
 scs_2025_cfaclinic,data/scs_2025.R
@@ -10461,7 +10647,7 @@ SCS_Suh_2023_SCS,data/SCS_Suh_2023.r
 SCS_Suh_2023_SIAPS,data/SCS_Suh_2023.r
 sd3ypl_klimczak_2019_sd3,data/sd3ypl_klimczak_2019.R
 sd4_silvia_2025,data/shorttripm_hexaco_sd4_silvia_2025.R
-sds,data/TestGardener.R|data/ashik_2026_sds.py|data/covariance/osf_gnambs2013_gfp.py|data/covariance/plos_mohdrasdi2020_scct.py|data/covariance/pmc_article_tables_ac.py|data/covariance/pmc_article_tables_ad.py|data/covariance/pmc_article_tables_ae.py|data/covariance/pmc_article_tables_af.py|data/covariance/pmc_article_tables_ag.py|data/covariance/pmc_article_tables_ah.py|data/covariance/pmc_article_tables_ai.py|data/covariance/pmc_article_tables_aj.py|data/covariance/pmc_article_tables_ap.py|data/covariance/pmc_article_tables_bk.py|data/covariance/pmc_article_tables_o.py|data/covariance/zenodo_serdyuk2026_riasec.py|data/glashouwer_2017_body_image_disgust.py|data/granwald_2025_apathy_anhedonia.py|data/kudryk_et_al_2024_social_anxiety.py|data/lys_2020_rape.do|data/meule_2025_emetophobia_disgust.py|data/sterner_2026_nln_simulation.py
+sds,data/TestGardener.R|data/ashik_2026_sds.py|data/covariance/batch_rpackages6.R|data/covariance/osf_batch_b2.py|data/covariance/osf_gnambs2013_gfp.py|data/covariance/osf_wood2023_hpcs.py|data/covariance/plos_mohdrasdi2020_scct.py|data/covariance/pmc_article_tables_ac.py|data/covariance/pmc_article_tables_ad.py|data/covariance/pmc_article_tables_ae.py|data/covariance/pmc_article_tables_af.py|data/covariance/pmc_article_tables_ag.py|data/covariance/pmc_article_tables_ah.py|data/covariance/pmc_article_tables_ai.py|data/covariance/pmc_article_tables_aj.py|data/covariance/pmc_article_tables_ap.py|data/covariance/pmc_article_tables_bk.py|data/covariance/pmc_article_tables_o.py|data/covariance/zenodo_batch_b2.py|data/covariance/zenodo_serdyuk2026_riasec.py|data/glashouwer_2017_body_image_disgust.py|data/granwald_2025_apathy_anhedonia.py|data/kudryk_et_al_2024_social_anxiety.py|data/lys_2020_rape.do|data/meule_2025_emetophobia_disgust.py|data/sterner_2026_nln_simulation.py
 sebayang_2025_adoption,data/sebayang_2025_mobile_banking.py
 sebayang_2025_perceived_ease_of_use,data/sebayang_2025_mobile_banking.py
 sebayang_2025_perceived_usefulness,data/sebayang_2025_mobile_banking.py
@@ -10587,6 +10773,7 @@ sedu_2025_paebesalfa_g02_lp,data/national_exams_3498/sedu_espirito_santo.py
 sedu_2025_paebesalfa_g02_lp_nom,data/nominal/national_exams_3498.py
 sedu_2025_paebesalfa_g02_mt,data/national_exams_3498/sedu_espirito_santo.py
 sedu_2025_paebesalfa_g02_mt_nom,data/nominal/national_exams_3498.py
+seex_2022_lemurs,data/competitions/seex_2022_lemurs.py
 segovia_2020_candidate_emotions,data/conjoint/segovia_2020.R
 seijo_2024_coparenting12,data/covariance/pmc_article_tables_bg.py
 seitz_2024_artist_vaccine_job,data/conjoint/seitz_2024.R
@@ -10727,6 +10914,9 @@ shen_2026_genaiuse4,data/covariance/pmc_article_tables_az.py
 shen_2026_self_control,data/shen_2026_smartphone_dependence.py
 shen_2026_smartphone_addiction,data/shen_2026_smartphone_dependence.py
 shen_2026_social_adaptability,data/shen_2026_smartphone_dependence.py
+sheng_2023_cow_lameness,data/competitions/sheng_2023_cow_lameness.py
+sheng_2024_cow_replacements,data/competitions/sheng_2024_cow_replacements.py
+sheng_2025_cow_lameness,data/competitions/sheng_2025_cow_lameness.py
 shi2024_sas,data/shi2024_ysq.py
 shi2024_ysq_adolescent,data/shi2024_ysq.py
 shi2024_ysq_parent,data/shi2024_ysq.py
@@ -10800,6 +10990,7 @@ sierakowska_2022_minicope,data/sierakowska_2022_nurses_coping.py
 sierakowska_2022_pss10,data/sierakowska_2022_nurses_coping.py
 sievert_2024_burden_perceptions,data/conjoint/sievert_2024.R
 siewert_2026_cishgshs15,data/covariance/pmc_article_tables_bl.py
+signorello_2026_etna_vineyards,data/conjoint/signorello_2026.R
 sijbrandij_2018_eq5d5l,data/sijbrandij_2018_qol_indonesia.py
 sijbrandij_2018_whoqol_bref,data/sijbrandij_2018_qol_indonesia.py
 silalahi_2026_ad,data/silalahi_2026_voice_ai_governance.py
@@ -10816,6 +11007,14 @@ silva_2025_biajs4,data/covariance/pmc_article_tables_y.py
 simanjuntak_2026_waste_behavior,data/simanjuntak_2026_permaculture.py
 simao_2026_vasq9,data/covariance/pmc_article_tables_ap.py
 simsalrbim_human,data/simsalRbim.R
+sinaga_2026_ca,data/sinaga_2026_coretax.py
+sinaga_2026_effort_expectancy,data/sinaga_2026_coretax.py
+sinaga_2026_facilitating_conditions,data/sinaga_2026_coretax.py
+sinaga_2026_hedonic_motivation,data/sinaga_2026_coretax.py
+sinaga_2026_performance_expectancy,data/sinaga_2026_coretax.py
+sinaga_2026_social_influence,data/sinaga_2026_coretax.py
+sinaga_2026_tci,data/sinaga_2026_coretax.py
+sinaga_2026_trust,data/sinaga_2026_coretax.py
 sinche_2017_skill_development,data/sinche_2017_transferable_skills.py
 sinche_2017_skill_importance,data/sinche_2017_transferable_skills.py
 singh_2021_chile_democracy,data/conjoint/singh_2021.R
@@ -10833,6 +11032,7 @@ singh_2026_acr,data/singh_2026_digital_consumer_rights.py
 singh_2026_cpb,data/singh_2026_digital_consumer_rights.py
 singh_2026_edp,data/singh_2026_digital_consumer_rights.py
 singleton_2021_roundabout_bicycle,data/conjoint/singleton_2021.R
+sinh_2025_pss10,data/sinh_2025_pss10.py
 sinniah_2022_autonomy,data/sinniah_2022_academician_motivation.py
 sinniah_2022_classroom_environment,data/sinniah_2022_academician_motivation.py
 sinniah_2022_code_of_conduct,data/sinniah_2022_academician_motivation.py
@@ -10915,6 +11115,7 @@ sme_2018_psp_g02_portuguese_nom,data/nominal/national_exams_3498.py
 smeele_2025_health_insurance,data/conjoint/smeele_2025.R
 smeele_2025_organ_transplant,data/conjoint/smeele_2025.R
 smith_1983_ability6,data/covariance/pilot_rpackages.R
+smith_2012_onlinepd6,data/covariance/batch_rpackages6.R
 smith_2022_expressive_partisan,data/smith_2022_partisanship.py
 smith_2022_negative_partisan,data/smith_2022_partisanship.py
 smith_2022_trust,data/smith_2022_partisanship.py
@@ -10924,6 +11125,7 @@ smyk_2025_working_time,data/conjoint/smyk_2025.R
 snagovsky_2020_candidates_australia,data/conjoint/snagovsky_2020.R
 sobczak_2024_bmast,data/sobczak_2024_drinking_dark_triad.py
 sobczak_2024_dddt,data/sobczak_2024_drinking_dark_triad.py
+sobolewski_2018_mobile_operators,data/conjoint/sobolewski_2018.py
 soderberg_2024_academic_selfefficacy,data/soderberg_2024_esm_school.py
 soderberg_2024_esm_affect,data/soderberg_2024_esm_school.py
 soderberg_2024_esm_lecture,data/soderberg_2024_esm_school.py
@@ -11003,6 +11205,7 @@ sorokowska_2024_odor_identification,data/sorokowska_2024_child_food_neophobia.py
 sorokowska_2024_odor_liking,data/sorokowska_2024_child_food_neophobia.py
 sorokowska_2024_parent_general_neophobia,data/sorokowska_2024_child_food_neophobia.py
 souesme_2020_needsmotivation19,data/covariance/pmc_article_tables_ak.py
+souza_ratti_2026_threshold_bonus,data/conjoint/souza_ratti_2026.R
 spahn_2026_pqm10,data/covariance/pmc_article_tables_x.py
 spain_2011_immigrant_catalan,data/spain_2011_immigrant.do
 spain_2011_immigrant_citizenship,data/spain_2011_immigrant.do
@@ -11298,6 +11501,7 @@ spain_2026_love_usage,data/spain_2026_love.do
 spain_2026_prostitution_pornography,data/spain_2026_prostitution.do
 spain_2026_prostitution_prostitution,data/spain_2026_prostitution.do
 sparks_2026_inqorder4,data/covariance/pmc_article_tables_bl.py
+spigarelli_2026_action_naming_nom,data/nominal/spigarelli_2026_action_naming.py
 spilker_2016_pta_partners_costa_rica,data/conjoint/spilker_2016.R
 spilker_2016_pta_partners_nicaragua,data/conjoint/spilker_2016.R
 spilker_2018_trade_costa_rica,data/conjoint/spilker_2018.R
@@ -11342,11 +11546,13 @@ steenwegen_2024_community_education,data/conjoint/steenwegen_2024.R
 stein_2024_help_ld,data/stein_2024_help.R
 stein_2024_help_naming,data/stein_2024_help.R
 steinberg_2023_mentalizing_momentary,data/steinberg_2023_mentalizing.py
+stephenson_2022_school_choice,data/rankings/stephenson_2022_school_choice.py
 sterner_2026_epq,data/sterner_2026_nln_simulation.py
 sterner_2026_sds,data/sterner_2026_nln_simulation.py
 sterner_2026_sim_satisfaction,data/sterner_2026_nln_simulation.py
 sterner_2026_sim_self_confidence,data/sterner_2026_nln_simulation.py
 stewart_2020_chymhanx6,data/covariance/pmc_article_tables_ai.py
+stiennon_2020_tldr_summaries,data/competitions/stiennon_2020_tldr_summaries.py
 stokes_2017_rps_support,data/conjoint/stokes_2017.R
 stolz_2015_authoritarianism,data/stolz_2015_euthanasia.py
 stolz_2015_death_attitudes,data/stolz_2015_euthanasia.py
@@ -11595,6 +11801,7 @@ tammilehto_2022_ecr_r,data/tammilehto_2022_attachment_er.py
 tammilehto_2022_emotion_regulation,data/tammilehto_2022_attachment_er.py
 tammilehto_2022_ipip_neuroticism,data/tammilehto_2022_attachment_er.py
 tammilehto_2022_state_attachment,data/tammilehto_2022_attachment_er.py
+tanaka_2026_child_poverty_policy,data/conjoint/tanaka_2026.py
 tanck_2021_bcq,data/tanck_2021_mirror.py
 tanck_2021_edeq,data/tanck_2021_mirror.py
 tandoh_2022_c,data/tandoh_2022_cg_csr_sustainability.py
@@ -11658,9 +11865,13 @@ tanuwijaya_2025_satisfaction,data/tanuwijaya_2025_ecommerce_security.py
 tanuwijaya_2025_security,data/tanuwijaya_2025_ecommerce_security.py
 tanuwijaya_2025_service,data/tanuwijaya_2025_ecommerce_security.py
 tanuwijaya_2025_trust,data/tanuwijaya_2025_ecommerce_security.py
+tapullimamori_2026_ai_dependence,data/tapullimamori_2026_ai_attitudes.py
+tapullimamori_2026_ai_use,data/tapullimamori_2026_ai_attitudes.py
+tapullimamori_2026_gaais,data/tapullimamori_2026_ai_attitudes.py
 tareke_2022_hbmconstructs12,data/covariance/pmc_article_tables_bm.py
 tareke_2022_hbmpractice11,data/covariance/pmc_article_tables_af.py
 tarilontecastano_2023_curiosity6,data/covariance/pmc_article_tables_bc.py
+tarling_2017_safety_climate,data/tarling_2017_safety_climate.py
 tasaygar_2025_bai,data/tasaygar_2025_dermatitis.py
 tasaygar_2025_sdasi,data/tasaygar_2025_dermatitis.py
 tasic_2020_bf2,data/tasic_2020_nursery_burnout.py
@@ -11759,6 +11970,7 @@ thoma_2018_phq4,data/thoma_2018_socr_survey.py
 thoma_2018_socr,data/thoma_2018_socr_survey.py
 thomann_2026_intersectional_bureaucrats,data/conjoint/thomann_2026.R
 thomas_2020_tdeq5,data/covariance/pmc_article_tables_bd.py
+thorndike_2000_disgust13,data/covariance/batch_rpackages6.R
 thurston_2021_mrt,data/thurston_2021_mrt/thurston_2021_mrt.R
 thurstone_1941_ability9,data/covariance/pilot_rpackages.R
 thurstone_1941_intelligence21,data/covariance/batch_rpackages5.R
@@ -11808,6 +12020,7 @@ tipples_2019_bisection,data/timing_db/timing_db.R
 tirachini_2017_metro_crowding,data/conjoint/tirachini_2017.R
 tiradocastro_2026_gender_affinity,data/conjoint/tiradocastro_2026.R
 tirt_sim_trt,data/simsyn/tirt.R
+tirta_2026_leadership7,data/covariance/zenodo_tirta2026_leadership.py
 titelman_2024_party_labels,data/conjoint/titelman_2024.R
 tjiong_2026_mobile_data,data/conjoint/tjiong_2026.R
 toenshoff_2025_climate_plans,data/conjoint/toenshoff_2025.R
@@ -11858,6 +12071,7 @@ torok_2025_news_consumption,data/torok_2025_online_trust.py
 torok_2025_news_source_frequency,data/torok_2025_online_trust.py
 torok_2025_news_source_trust,data/torok_2025_online_trust.py
 torok_2025_social_media_effects,data/torok_2025_online_trust.py
+torrance_2018_written_naming_nom,data/nominal/torrance_2018_written_naming.py
 torun_2026_academic_procrastination,data/torun_2026_short_video_procrastination.py
 torun_2026_bis11,data/torun_2026_short_video_procrastination.py
 torun_2026_ok,data/torun_2026_short_video_procrastination.py
@@ -11876,6 +12090,16 @@ tothe_2021_program_quality,data/tothe_2021_student_satisfaction.py
 tothe_2021_social_factors,data/tothe_2021_student_satisfaction.py
 tothe_2021_study_motivation,data/tothe_2021_student_satisfaction.py
 tothe_2021_study_satisfaction,data/tothe_2021_student_satisfaction.py
+tournesol_2026_backfire_risk,data/competitions/tournesol_2026.py
+tournesol_2026_better_habits,data/competitions/tournesol_2026.py
+tournesol_2026_diversity_inclusion,data/competitions/tournesol_2026.py
+tournesol_2026_engaging,data/competitions/tournesol_2026.py
+tournesol_2026_entertaining_relaxing,data/competitions/tournesol_2026.py
+tournesol_2026_importance,data/competitions/tournesol_2026.py
+tournesol_2026_largely_recommended,data/competitions/tournesol_2026.py
+tournesol_2026_layman_friendly,data/competitions/tournesol_2026.py
+tournesol_2026_pedagogy,data/competitions/tournesol_2026.py
+tournesol_2026_reliability,data/competitions/tournesol_2026.py
 traba_2026_affect,data/traba_2026_ai_higher_ed.py
 traba_2026_ag,data/traba_2026_ai_higher_ed.py
 traba_2026_ai_literacy,data/traba_2026_ai_higher_ed.py
@@ -12014,6 +12238,7 @@ tuason_2021_wellbeing,data/tuason_2021_thriving_covid.py
 tucker_1958_ability9,data/covariance/pilot_rpackages.R
 tucker_2018_twosemald,data/tucker_2018_twosemald.R
 tucker_2019_mald,data/tucker_2019_mald.py
+tuhkanen_2016_estonian_marine,data/conjoint/tuhkanen_2016.R
 turnbulldugarte_2022_surrogacy,data/conjoint/turnbulldugarte_2022.R
 turnbulldugarte_2023_ivoting,data/conjoint/turnbulldugarte_2023.R
 turnbulldugarte_2025_dating_spain,data/conjoint/turnbulldugarte_2025.R
@@ -12106,6 +12331,10 @@ utama_2025_perceived_risk,data/utama_2025_domestic_tourism.py
 utama_2025_pull_motivation,data/utama_2025_domestic_tourism.py
 utama_2025_push_motivation,data/utama_2025_domestic_tourism.py
 utama_2025_satisfaction,data/utama_2025_domestic_tourism.py
+valasiuk_2017_bialowieza_by,data/conjoint/valasiuk_2017.py
+valasiuk_2017_bialowieza_pl,data/conjoint/valasiuk_2017.py
+valasiuk_2018_fulufjallet_no,data/conjoint/valasiuk_2018.py
+valasiuk_2018_fulufjallet_se,data/conjoint/valasiuk_2018.py
 valenzuela_2026_ai_attitudes_negative,data/valenzuela_2026_ai_attitudes_mx.py
 valenzuela_2026_ai_attitudes_positive,data/valenzuela_2026_ai_attitudes_mx.py
 valenzuela_2026_genai_news,data/conjoint/valenzuela_2026.R
@@ -12127,6 +12356,10 @@ valverdeberrocoso_2021_tictip,data/valverdeberrocoso_2021_ict.py
 van_beveren_2019_cdi,data/van_beveren_2019_youth_emotion.py
 van_beveren_2019_feelkj,data/van_beveren_2019_youth_emotion.py
 van_beveren_2019_panasc,data/van_beveren_2019_youth_emotion.py
+vancalster_2024_d2_commissions,data/vancalster_2024_d2.py
+vancalster_2024_d2_correct,data/vancalster_2024_d2.py
+vancalster_2024_d2_omissions,data/vancalster_2024_d2.py
+vancalster_2024_d2_processed,data/vancalster_2024_d2.py
 vancappel_2022_positivity8,data/covariance/pmc_article_tables_bm.py
 vancranenburgh_2018_value_of_time,data/conjoint/vancranenburgh_2018.R
 vanderboor_2022_glics7,data/covariance/pmc_article_tables_at.py
@@ -12140,6 +12373,7 @@ vanderhorst_2017_cfsq,data/vanderhorst_2017_toddler_feeding.py
 vanderhorst_2017_cgpq,data/vanderhorst_2017_toddler_feeding.py
 vanderstraeten_2012_votepluriel_approval,data/laslier_french_experiments.py
 vandervoet_2024_performance_info,data/conjoint/vandervoet_2024.R
+vanlissa_2019_parentingders44,data/covariance/osf_batch_b2.py
 vanlit_2025_democratic_defence,data/conjoint/vanlit_2025.R
 vanlit_2026_democratic_defence_status,data/conjoint/vanlit_2026.R
 vanloon_2026_older_adults_wellbeing,data/conjoint/vanloon_2026.R
@@ -12199,6 +12433,7 @@ verhagen_2025_robot_satisfaction,data/verhagen_2025_social_robot_fit.py
 verhagen_2025_store_satisfaction,data/verhagen_2025_social_robot_fit.py
 verhagen_2025_store_technology_fit,data/verhagen_2025_social_robot_fit.py
 verhagen_2025_task_technology_fit,data/verhagen_2025_social_robot_fit.py
+verma_2026_forensic_knowledge_nom,data/nominal/verma_2026_forensic_knowledge.py
 verma_2026_income_security,data/verma_2026_construction_gig_workers.py
 verma_2026_occupational_safety,data/verma_2026_construction_gig_workers.py
 verma_2026_op,data/verma_2026_construction_gig_workers.py
@@ -12237,6 +12472,7 @@ vila_lopez_2023_personality_b,data/vila_lopez_2023_brand_attachment.py
 vila_lopez_2023_purchase_intention,data/vila_lopez_2023_brand_attachment.py
 vilaca_2024_corruption_crusaders,data/conjoint/vilaca_2024.R
 vilca_2022_erosr10,data/covariance/pmc_article_tables_bl.py
+vilkaitelozdiene_2019_associations_nom,data/nominal/vilkaitelozdiene_2019_associations.py
 vilkaitevaitone_2026_argument_strength,data/vilkaitevaitone_2026_ewom.py
 vilkaitevaitone_2026_ewom_adoption,data/vilkaitevaitone_2026_ewom.py
 vilkaitevaitone_2026_ewom_credibility,data/vilkaitevaitone_2026_ewom.py
@@ -12251,6 +12487,7 @@ villarreal_2026_phq9,data/villarreal_2026_phq9_gad7.py
 villarrealzegarra_2025_eguiq,data/villarrealzegarra_2025_ecoanxiety_peru.py
 villarrealzegarra_2025_heas,data/villarrealzegarra_2025_ecoanxiety_peru.py
 villarrealzegarra_2025_phq4,data/villarrealzegarra_2025_ecoanxiety_peru.py
+villarrealzegarra_2026_esep,data/villarrealzegarra_2026_esep.py
 visconti_2021_chile_candidates,data/conjoint/add_optout.py|data/conjoint/visconti_2021.R
 visconti_2022_flood_candidates,data/conjoint/visconti_2022.R
 vlachopoulos_2023_brums6,data/covariance/pmc_article_tables_ay.py
@@ -12321,6 +12558,7 @@ walton_2023_ss,data/walton_2023_remote_work.py
 walton_2023_wfc,data/walton_2023_remote_work.py
 wan_sulaiman_2023_depression,data/wan_sulaiman_2023_cyberbullying.py
 wan_sulaiman_2023_resilience,data/wan_sulaiman_2023_cyberbullying.py
+wandji_2026_logic_mcq_nom,data/nominal/wandji_2026_logic_mcq.py
 wang_2016_study1_authalien,data/wang_2016_authenticity_relationship.py
 wang_2016_study1_authexternal,data/wang_2016_authenticity_relationship.py
 wang_2016_study1_authliving,data/wang_2016_authenticity_relationship.py
@@ -12414,6 +12652,7 @@ weatherspoon_2015_family_physicians_freq,data/weatherspoon_2015_communication.py
 weatherspoon_2015_pediatricians_effectiveness,data/weatherspoon_2015_communication.py
 weatherspoon_2015_pediatricians_freq,data/weatherspoon_2015_communication.py
 weaver_2021_peru_mayors,data/conjoint/weaver_2021.R
+wechsler_1955_wais11,data/covariance/batch_rpackages6.R
 weeldenburg_2020_agpeq,data/weeldenburg_2020_pe_motivation.py
 weeldenburg_2020_bpnsfs,data/weeldenburg_2020_pe_motivation.py
 weeldenburg_2020_brpeq,data/weeldenburg_2020_pe_motivation.py
@@ -12470,6 +12709,8 @@ westhoff2023_stopd,data/westhoff2023_pbat.py
 wheaton_1977_alienation6,data/covariance/batch_sem.R
 white_2022_covid_vac_items_15_20,data/white_2022_covid_vaccine_survey.py
 white_2022_covid_vac_items_1_6,data/white_2022_covid_vaccine_survey.py
+whittaker_1990_bloodpressure6,data/covariance/batch_rpackages6.R
+whittaker_1990_schoolgrades6,data/covariance/batch_rpackages6.R
 wibowo_2026_ai_recommendation,data/wibowo_2026_ai_recommend_impulse.py
 wibowo_2026_hedonic_motivation,data/wibowo_2026_ai_recommend_impulse.py
 wibowo_2026_impulse_buying,data/wibowo_2026_ai_recommend_impulse.py
@@ -12551,6 +12792,7 @@ wilmer-rmet-normative-data-set-2022_nom,data/nominal/wilmer.R
 wintermann_2018_fatigue3mo5,data/covariance/pmc_article_tables_bf.py
 wintermann_2018_fatigue6mo5,data/covariance/pmc_article_tables_bf.py
 wirs,data/ltm.R
+wisniewska_2017_warsaw_theatres,data/conjoint/wisniewska_2017.py
 wiwattarangkul_2023_lgbtq_attitude,data/wiwattarangkul_2023_lgbtq_attitudes.py
 wiwattarangkul_2023_lgbtq_meded,data/wiwattarangkul_2023_lgbtq_attitudes.py
 WMI_Read_Han,data/Han_working_memory.R
@@ -12570,6 +12812,12 @@ wolbers_2017_speak_climate,data/wolbers_2017_oral_language.py
 wolbers_2017_speak_enjoy,data/wolbers_2017_oral_language.py
 wolbers_2017_speaking,data/wolbers_2017_oral_language.py
 wolbers_2017_teach_contact,data/wolbers_2017_oral_language.py
+wolekrocha_2025_effort_expectancy,data/wolekrocha_2025_fintech.py
+wolekrocha_2025_facilitating_conditions,data/wolekrocha_2025_fintech.py
+wolekrocha_2025_intention,data/wolekrocha_2025_fintech.py
+wolekrocha_2025_legitimacy,data/wolekrocha_2025_fintech.py
+wolekrocha_2025_performance_expectancy,data/wolekrocha_2025_fintech.py
+wolekrocha_2025_social_influence,data/wolekrocha_2025_fintech.py
 wolf_2017_study1_anxiety,data/wolf_2017_biodiversity_wellbeing.py
 wolf_2017_study1_posaff,data/wolf_2017_biodiversity_wellbeing.py
 wolf_2017_study1_vitality,data/wolf_2017_biodiversity_wellbeing.py
@@ -12596,8 +12844,12 @@ wong_2026_green_purchase_behavior,data/wong_2026_sustainable_consumption.py
 wong_2026_green_purchase_intention,data/wong_2026_sustainable_consumption.py
 wong_2026_green_trust,data/wong_2026_sustainable_consumption.py
 wood_2022_campaign_finance,data/conjoint/wood_2022.R
+wood_2023_hpcs74s2,data/covariance/osf_wood2023_hpcs.py
+wood_2023_hpcs74w1,data/covariance/osf_wood2023_hpcs.py
+wood_2023_hpcs74w2,data/covariance/osf_wood2023_hpcs.py
 wood_2024_psychedelicchallenge11,data/covariance/pmc_article_tables_y.py
 wooly_hartman2022,data/AVI-S.R
+wootten_2018_open_government,data/rankings/wootten_2018_open_government.py
 wozniakjechorek_2026_remote_work,data/conjoint/wozniakjechorek_2026.R
 wren_2026_ace,data/wren_2026_trauma_help_seeking.py
 wren_2026_cage_aid,data/wren_2026_trauma_help_seeking.py
@@ -12774,6 +13026,7 @@ yang_2023_emotional_eating_uppsp,data/yang_2023_emotional_eating.py
 yang_2023_green_brand_image,data/yang_2023_green_brand.py
 yang_2023_perceived_value,data/yang_2023_green_brand.py
 yang_2024_academic_burnout,data/yang_2024_phone_addiction_burnout.py
+yang_2024_aut_fluency,data/yang_2024_aut_fluency.py
 yang_2024_charity_regulation,data/conjoint/yang_2024.R
 yang_2024_mindfulness,data/yang_2024_phone_addiction_burnout.py
 yang_2024_mobile_phone_addiction,data/yang_2024_phone_addiction_burnout.py
@@ -12807,16 +13060,20 @@ yang_2026_appreciative_education,data/yang_2026_flsaq.py
 yang_2026_candidate_posts,data/conjoint/yang_2026.R
 yang_2026_data_decision_capability,data/yang_2026_ai_supply_chain.py
 yang_2026_digital_capabilities,data/yang_2026_organizational_agility.py
+yang_2026_digital_misfit,data/conjoint/yang_2026_misfit.R
 yang_2026_economic_performance,data/yang_2026_ai_supply_chain.py
 yang_2026_environmental_performance,data/yang_2026_ai_supply_chain.py
 yang_2026_epistemic_beliefs,data/yang_2026_ai_literacy_dishonesty.py
 yang_2026_erq,data/yang_2026_crisis_coping.py
+yang_2026_extrinsic_motivation,data/yang_2026_translation_motivation.py
 yang_2026_green_digital_learning,data/yang_2026_ai_supply_chain.py
 yang_2026_igd_benefits,data/yang_2026_igd.py
 yang_2026_igd_criteria,data/yang_2026_igd.py
 yang_2026_innovation_speed,data/yang_2026_organizational_agility.py
 yang_2026_interorg_learning,data/yang_2026_organizational_agility.py
+yang_2026_intrinsic_motivation,data/yang_2026_translation_motivation.py
 yang_2026_l2_motivation,data/yang_2026_l2_vocabulary.py
+yang_2026_learning_outcomes,data/yang_2026_translation_motivation.py
 yang_2026_organizational_agility,data/yang_2026_organizational_agility.py
 yang_2026_pars3,data/yang_2026_crisis_coping.py
 yang_2026_qigongmeaning7,data/covariance/pmc_article_tables_au.py
@@ -12825,6 +13082,8 @@ yang_2026_rrs,data/yang_2026_crisis_coping.py
 yang_2026_social_performance,data/yang_2026_ai_supply_chain.py
 yang_2026_strategic_csr,data/yang_2026_organizational_agility.py
 yang_2026_stress_response,data/yang_2026_crisis_coping.py
+yang_2026_student_creativity,data/yang_2026_translation_motivation.py
+yang_2026_student_engagement,data/yang_2026_translation_motivation.py
 yang_2026_ti,data/yang_2026_ai_supply_chain.py
 yang_2026_tpack7,data/covariance/pmc_article_tables_au.py
 yang_2026_vocabulary_size,data/yang_2026_l2_vocabulary.py
@@ -12881,6 +13140,9 @@ ylisalo_2025_pledges_germany,data/conjoint/ylisalo_2025.R
 ylisalo_2025_pledges_germany_ptv,data/conjoint/ylisalo_2025.R
 yoh_2024_journal_choice,data/conjoint/yoh_2024.R
 yokosu_2025_wakame6,data/covariance/pmc_article_tables_be.py
+yoon_2026_melon_net_external,data/competitions/yoon_2026_melon_net.py
+yoon_2026_melon_net_real,data/competitions/yoon_2026_melon_net.py
+yoon_2026_melon_net_synthetic,data/competitions/yoon_2026_melon_net.py
 yoshida_2026_rss,data/yoshida_2026_school_refusal.py
 yoshida_2026_sbi_c,data/yoshida_2026_school_refusal.py
 yoshida_2026_sras_r_ja,data/yoshida_2026_school_refusal.py
@@ -12964,6 +13226,16 @@ yuniarty_2026_git_exploitation,data/yuniarty_2026_green_it.py
 yuniarty_2026_git_exploration,data/yuniarty_2026_green_it.py
 yuniarty_2026_green_process_innov,data/yuniarty_2026_green_it.py
 yuniarty_2026_green_product_innov,data/yuniarty_2026_green_it.py
+yusuf_2024_cyber_attitude,data/yusuf_2024_cybersecurity.py
+yusuf_2024_cyber_awareness,data/yusuf_2024_cybersecurity.py
+yusuf_2024_cyber_behavioral_control,data/yusuf_2024_cybersecurity.py
+yusuf_2024_cyber_compliance,data/yusuf_2024_cybersecurity.py
+yusuf_2024_cyber_experience,data/yusuf_2024_cybersecurity.py
+yusuf_2024_cyber_policies,data/yusuf_2024_cybersecurity.py
+yusuf_2024_cyber_response_efficacy,data/yusuf_2024_cybersecurity.py
+yusuf_2024_cyber_self_efficacy,data/yusuf_2024_cybersecurity.py
+yusuf_2024_cyber_subjective_norm,data/yusuf_2024_cybersecurity.py
+yusuf_2024_cyber_threat_appraisal,data/yusuf_2024_cybersecurity.py
 zaehl2023_twq_balance,data/zaehl2023_hexaco_teamwork.py
 zaehl2023_twq_cohesion,data/zaehl2023_hexaco_teamwork.py
 zaehl2023_twq_commitment,data/zaehl2023_hexaco_teamwork.py
@@ -12975,6 +13247,8 @@ zaheer_2026_influencer_fame,data/zaheer_2026_influencer_trust.py
 zaheer_2026_personality_appeal,data/zaheer_2026_influencer_trust.py
 zaheer_2026_purchase_intention,data/zaheer_2026_influencer_trust.py
 zaheer_2026_trust_in_influencer,data/zaheer_2026_influencer_trust.py
+zahra_2026_driving_anger,data/zahra_2026_driving_anger.py
+zahra_2026_verbal_aggression,data/zahra_2026_driving_anger.py
 zakariya_2023_almq8,data/covariance/pmc_article_tables_ah.py
 zampetakis_2015_anticipatedaffect20,data/covariance/pmc_article_tables_ak.py
 zamzuri_2021_rpap_attitude,data/zamzuri_2021_rpap.py
@@ -13002,6 +13276,8 @@ zawadzki_2025_ese_investor_relations,data/zawadzki_2025_women_entrepreneurs.py
 zawadzki_2025_ese_opportunities,data/zawadzki_2025_women_entrepreneurs.py
 zawadzki_2025_ese_unexpected_change,data/zawadzki_2025_women_entrepreneurs.py
 zawadzki_2025_pwb_personal_growth,data/zawadzki_2025_women_entrepreneurs.py
+zawadzki_2025_study_design,data/conjoint/zawadzki_2025.py
+zawojska_2019_renewable_energy,data/conjoint/zawojska_2019.py
 zayed_2023_wemwbs14,data/covariance/pmc_article_tables_al.py
 zegarrajara_2026_gamification,data/zegarrajara_2026_kpop_gamification.py
 zegarrajara_2026_loyalty,data/zegarrajara_2026_kpop_gamification.py
@@ -13271,6 +13547,7 @@ zhu_2026_lsb_social_presence,data/zhu_2026_live_streaming_brands.py
 zhu_2026_lsb_streamer_relationship,data/zhu_2026_live_streaming_brands.py
 zia_2026_ai_decision_support,data/conjoint/zia_2026.R
 zieff_2023_snapiv18,data/covariance/pmc_article_tables_ad.py
+zielinska_2023_aut_fluency,data/zielinska_2023_aut_fluency.py
 ziller_2021_state_surveillance,data/conjoint/ziller_2021.R
 zmavc_2022_bsmas6,data/covariance/pmc_article_tables_at.py
 znidarsic_2021_coworker_support,data/znidarsic_2021_work_family_balance.py
