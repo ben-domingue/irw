@@ -30336,3 +30336,8 @@ on `valdiviamoreno_2026_essentialism` items named `<state>-infancy`: infancy is 
 No name or size match with a live table that shares a source.
 
 **Still owed:** PsychArchives (503) and Harvard Dataverse (403) were still down when retried on 2026-12-24.
+
+**Covariate labels:** the seven scripts that read SPSS files were harvested; their labels wait in `metadata/covariate_labels/pending*.csv`.
+Coverage rows were also added for `lopezhiges_2025_fluency_segments` and `zielinska_2023_aut_fluency` (text covariates), which had
+been failing the gap check on main since #4134. Only those five rows were taken from a full `build.py` run: this machine has no
+harvest log for `fries_2011_promis_w2_ra`, so a full rebuild here would drop that script's ten label rows.
