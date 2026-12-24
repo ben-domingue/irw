@@ -30307,3 +30307,37 @@ GCBS 4/1, Schizotypal Ambivalence 4/1; no leads from TIPI 24, PROMIS 23, EORTC 1
 lead is credited to the name that found it, and is often about something else.
 
 First run to write `repo_triage_key_queries.csv` (305 keys, one row each).
+
+## 2026-12-24o — the 36 leads of the names sweep opened: 75 tables, 900,340 responses from 24 deposits; not uploaded, no item text
+
+Branch `ben-domingue/sweep-names-build`, worktree `~/irw-wt/names-build`. Ben: open the leads, build what holds up, do not upload.
+
+**Built:** 24 scripts, 75 tables, one leads row each with its script. Largest: `arrindell_2025_scl90r` (185,040),
+`smederevac_2026_pdsq` (114,750, twins, `cluster_id` = pair), `sun_2024_*`, `chen_2022_*`, `li_2025_dignity_*`.
+
+**Not built (12):** scale totals only (7, 8, 9, 11, 16 and the nurses' SPSS viewer file), printed tables (3), rater codings,
+pre/post single ratings; one is a codebook whose data sheets sit elsewhere in the same paper's supplement and stays open.
+
+**Licences:** four figshare deposits return an empty licence from the API; their DataCite records say CC BY 4.0 (known quirk).
+
+**Repeated records:** where rows agree on a whole battery of 20 or more items with at least four different answers (three for
+the SCL-90-R), one copy is kept and the count is pinned in the script: li 22 (one class entered twice), arrindell 13, chiu 8,
+bose 5, bhatt 5, chen 4, lesigang 3. Differs from the 12-23 batch, where such rows were pinned but kept.
+
+**Held out on response patterns, Ben may overrule:** mairean Life Events Checklist (32 of 172 people exposed to all 17
+events); gultekin personality items (no answer below 3 of 7). Also out: rejection sensitivity products (bose), PSQI components
+(sun), PDSQ family and life-event columns with undocumented codes, active-ageing facts.
+
+**Filled-in means dropped:** gultekin 132 cells, lyon 145, li 1. **Rescaling undone:** max_2023 motivation, back to 1-5; its
+cohort 1 (29 people) is left out of three tables because it answered on a different scale.
+
+**QC:** `run_qc` in every script; `irw-validate --profile upload` passes on 75/75. `irw_lint_covariates` reports 15 errors, all
+on `valdiviamoreno_2026_essentialism` items named `<state>-infancy`: infancy is a rated belief there, not the person's age.
+No name or size match with a live table that shares a source.
+
+**Still owed:** PsychArchives (503) and Harvard Dataverse (403) were still down when retried on 2026-12-24.
+
+**Covariate labels:** the seven scripts that read SPSS files were harvested; their labels wait in `metadata/covariate_labels/pending*.csv`.
+Coverage rows were also added for `lopezhiges_2025_fluency_segments` and `zielinska_2023_aut_fluency` (text covariates), which had
+been failing the gap check on main since #4134. Only those five rows were taken from a full `build.py` run: this machine has no
+harvest log for `fries_2011_promis_w2_ra`, so a full rebuild here would drop that script's ten label rows.
