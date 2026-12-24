@@ -30383,7 +30383,7 @@ items of `shrestha_2021_olbi_s`. **Filled-in means dropped:** 21 cells in `rosa_
 **QC:** `irw-validate --profile upload` passes on 13/13. `irw_lint_covariates` reports 4 errors, all false: answers to 1-5
 statements in `nzaji_2024_*` whose columns are called `kap_family`, `kap_job` and so on.
 
-## 2026-12-24r — the marketing and technology leads of sweep 2026-12-24p opened: 109 tables, 190,250 responses from 18 deposits; no item text
+## 2026-12-24r — the marketing and technology leads of sweep 2026-12-24p opened: 109 tables, 190,250 responses from 18 deposits; 88 uploaded to the shard 13 draft, 21 held for #4142; no item text
 
 Ben: "keep going, i'll publish later." Branch `ben-domingue/sweep-1224p-build2`.
 
@@ -30406,8 +30406,9 @@ N = 724, otherwise good: worth asking the depositor); 91 questions with no key (
 rows that are not about item responses.
 
 **Dropped rows:** nine repeats in `irawan_2026_*`, two in `susilo_2026_*`, one each in `masnadi_2026_*` and `wang_2026_chatbot_*`.
+These 21 tables are **not uploaded** until Ben settles whether repeated rows are dropped or kept (#4142).
 **Names we could not decode** are shipped as blocks and say so: `lam_2026_pl`, `_hls`, `ikhsan_2025_ecom_smc`, `_sma`, `_ibi`,
 `halim_2025_bnpl_fl`, `_ls`, `_ps`, `_cc`.
 **`rumangkit_2024_fashion_*`:** the deposit's recap swaps the parasocial and brand-equity headings; the tables follow the question wording.
 
-**QC:** `irw-validate --profile upload` passes on 109/109; `irw_lint_covariates` reports nothing.
+**QC:** `irw-validate --profile upload` passes on 109/109; `irw_lint_covariates` reports nothing. 88/88 row-count verified by `red_up` (459 -> 547). Ben publishes.
