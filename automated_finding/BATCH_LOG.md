@@ -30412,3 +30412,19 @@ These 21 tables are **not uploaded** until Ben settles whether repeated rows are
 **`rumangkit_2024_fashion_*`:** the deposit's recap swaps the parasocial and brand-equity headings; the tables follow the question wording.
 
 **QC:** `irw-validate --profile upload` passes on 109/109; `irw_lint_covariates` reports nothing. 88/88 row-count verified by `red_up` (459 -> 547). Ben publishes.
+
+## 2026-12-24s — leftovers of sweeps 2026-12-24n and p: 17 tables, 138,333 responses from 4 deposits; 13 uploaded, 4 held for #4142
+
+Branch `ben-domingue/sweep-1224-leftovers`. Opened: the unreadable and unworked rows of sweep n and the 17 `human_review` rows of both sweeps.
+
+**Built:** `hilsdorf_2021_*` (6 tables, N = 979, German, item response times in seconds; the reader had failed on a UTF-16 file), `corbelli_2026_*`
+(3, N = 1,375, an `.rds` the reader cannot open), `prokop_2026_*` (4, N = 201, Slovak), `vo_2026_*` (4, N = 267).
+13/13 row-count verified by `red_up` (526 -> 539). Ben publishes. `vo_2026_*` drops one repeated row and waits for #4142.
+
+**Taken off the draft on Ben's word:** the 21 tables of #4136 whose scripts drop repeated rows (547 -> 526). None had been released. They wait for #4142.
+
+**Not built:** repeated answers (figshare 21231479, 252 of 696 rows; Zenodo 12724926, 17 of 204, held); birth dates or names in the file (Zenodo 14748711;
+figshare 34913052); no licence (Zenodo 24633922, N = 288, otherwise good: worth asking the depositor); trial-level experiment without items (Zenodo 24764001); no
+item responses (Zenodo 7034503, 17614441, 23037365; figshare 29638149). The other `human_review` rows and five leads are not about questionnaires, judged by title.
+
+**QC:** `irw-validate --profile upload` passes on 17/17; `irw_lint_covariates` reports nothing.
