@@ -3512,6 +3512,16 @@ rajratna_2026_environmental_identity,core,data/rajratna_2026_ai_nudges.py,2026-1
 rajratna_2026_self_identity,core,data/rajratna_2026_ai_nudges.py,2026-12-08
 rajratna_2026_sustainable_consumption,core,data/rajratna_2026_ai_nudges.py,2026-12-08
 rajratna_2026_sustainable_purchase_int,core,data/rajratna_2026_ai_nudges.py,2026-12-08
+rapidata_t2i_2024_alignment,comps,data/competitions/rapidata_votes.py,2026-12-24
+rapidata_t2i_2024_coherence,comps,data/competitions/rapidata_votes.py,2026-12-24
+rapidata_t2i_2024_preference,comps,data/competitions/rapidata_votes.py,2026-12-24
+rapidata_t2i_2025_alignment,comps,data/competitions/rapidata_votes.py,2026-12-24
+rapidata_t2i_2025_coherence,comps,data/competitions/rapidata_votes.py,2026-12-24
+rapidata_t2i_2025_preference,comps,data/competitions/rapidata_votes.py,2026-12-24
+rapidata_t2i_2026_alignment,comps,data/competitions/rapidata_votes.py,2026-12-24
+rapidata_t2i_2026_coherence,comps,data/competitions/rapidata_votes.py,2026-12-24
+rapidata_t2i_2026_preference,comps,data/competitions/rapidata_votes.py,2026-12-24
+rapidata_t2i_2026_text_coherence,comps,data/competitions/rapidata_votes.py,2026-12-24
 rapidata_t2v_alignment,comps,data/competitions/rapidata_t2v.py,2026-12-24
 rapidata_t2v_coherence,comps,data/competitions/rapidata_t2v.py,2026-12-24
 rapidata_t2v_preference,comps,data/competitions/rapidata_t2v.py,2026-12-24
