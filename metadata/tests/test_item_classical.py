@@ -131,5 +131,79 @@ class TestSql(unittest.TestCase):
         self.assertNotIn("WHERE k >", sql)
 
 
+class TestChangedOnly(unittest.TestCase):
+    P = {"hash": "h", "numRows": 10, "numBytes": 100, "variableCount": 3}
+
+    def setUp(self):
+        self.row = {"table": "Tab", "dataset": "d1", "_n_responses": 10.0}
+        self.scan = {"version": "v2.0", "live": {"tab": dict(self.P)}, "touched": set()}
+        self.st = {"table": "Tab", "dataset": "d1", **ic.fingerprint(self.P),
+                   "computed_at": "2026-01-01 00:00:00", "status": "ok"}
+        self.old = {"n_responses": "10", "difficulty_spread": "0.5"}
+
+    def why(self):
+        return ic.why_recompute(self.row, self.st, self.scan, self.old)
+
+    def test_unchanged_is_carried_despite_name_case(self):
+        self.assertEqual(self.why(), "")
+
+    def test_touched_with_the_same_hash_is_recomputed(self):
+        """enem_2013_1mil_cn was replaced in v82.0 and kept its hash."""
+        self.scan["touched"] = {"tab"}
+        self.assertEqual(self.why(), "touched")
+
+    def test_each_fingerprint_field_counts(self):
+        for f in self.P:
+            self.scan["live"]["tab"] = {**self.P, f: 99}
+            self.assertEqual(self.why(), "fingerprint", f)
+
+    def test_other_reasons(self):
+        self.row["_n_responses"] = 11.0
+        self.assertEqual(self.why(), "n_responses")
+        self.row["_n_responses"] = 10.0
+        self.old["difficulty_spread"] = ""
+        self.assertEqual(self.why(), "columns lost")
+        self.st["status"] = "blank"     # legitimately blank: not redone forever
+        self.assertEqual(self.why(), "")
+        self.st["dataset"] = "d2"
+        self.assertEqual(self.why(), "moved shard")
+        self.st = None
+        self.assertEqual(self.why(), "no state")
+
+    def test_touched_in_version(self):
+        t = {"a": {"updatedAt": 1100}, "b": {"updatedAt": 1100}, "c": {"updatedAt": 9000}}
+        self.assertEqual(ic.touched_in_version(t, 1000), {"c"})
+        self.assertEqual(ic.touched_in_version({}, 1000), set())
+
+    def test_version_with_nothing_copied_is_all_touched(self):
+        t = {"a": {"updatedAt": 60000}, "b": {"updatedAt": 90000}}
+        self.assertEqual(ic.touched_in_version(t, 1000), {"a", "b"})
+
+    def test_versions_since(self):
+        v = [{"tag": t, "createdAt": i, "isReleased": r} for i, (t, r) in
+             enumerate([("v1.0", True), ("v1.1", True), ("v2.0", True), ("next", False)])]
+        self.assertEqual([x["tag"] for x in ic.versions_since(v, "v1.0")], ["v1.1", "v2.0"])
+        self.assertEqual(ic.versions_since(v, "v2.0"), [])
+        self.assertIsNone(ic.versions_since(v, "v0.9"))
+        self.assertIsNone(ic.versions_since(v, None))
+
+    def test_plan_puts_changes_before_the_rolling_slice(self):
+        meta = [{"table": t, "dataset": "d1", "_n_responses": 10.0} for t in "abcz"]
+        state = {t: {**self.st, "table": t, "computed_at": c}
+                 for t, c in (("a", "3"), ("b", "1"), ("c", "2"))}
+        scans = {"d1": {"live": {t: self.P for t in "abcz"}, "touched": set()}}
+        todo, why = ic.plan_changed(meta, state, scans, {t: self.old for t in "abcz"}, 1)
+        self.assertEqual([r["table"] for r in todo], ["z", "b"])
+        self.assertEqual(why, {"no state": 1, "rolling slice": 1})
+
+    def test_a_due_table_that_was_not_done_loses_its_state(self):
+        meta = [{"table": t, "dataset": "d1"} for t in "abc"]
+        state = {t: {**self.st, "table": t} for t in "abc"}
+        scans = {"d1": {"live": {t: self.P for t in "abc"}, "touched": set()}}
+        out = ic.next_state(meta, state, scans, meta[:2], {"a"}, {"a": {"x": "1"}}, "now")
+        self.assertEqual([(r["table"], r["computed_at"]) for r in out],
+                         [("a", "now"), ("c", self.st["computed_at"])])
+
+
 if __name__ == "__main__":
     unittest.main()

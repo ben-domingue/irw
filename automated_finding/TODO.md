@@ -1,9 +1,16 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-24n (mode 3, 22 instrument full names) — triaged, leads unworked
+
+Full write-up in `BATCH_LOG.md` (2026-12-24n); leads in `leads/repos_leads_2026-12-24n.csv`. Worktree `~/irw-wt/sweep-1224n`.
+- [ ] 36 leads (5 `good`, 31 from Step 2b) and 8 other unworked rows: 5 unreadable files, 2 `pii_suspected`, 1 reader error.
+- [ ] 8 `human_review` rows in `human_review/human_review_zenodo_2026-12-24.csv`: unread.
+- [ ] **PsychArchives and Dataverse legs owed** for the 22 names (both down on 2026-12-24).
+
 ## Repos sweep 2026-12-23c (mode 3, 25 corpus-gap terms) — triaged, leads unworked
 
 Full write-up in `BATCH_LOG.md` (2026-12-23c); leads in `leads/repos_leads_2026-12-23c.csv`. Worktree `~/irw-wt/sweep-1223c`.
-- [ ] Ben: publish the item_response_warehouse_13 draft; it holds the 84 tables of this sweep (`BATCH_LOG.md`, 2026-12-23f).
+- [x] Published by Ben 2026-12-24: the item_response_warehouse_13 draft, with the 84 tables of this sweep (`BATCH_LOG.md`, 2026-12-23f).
 - [ ] 7 `good` rows still open, each with what it needs in the leads file; 5 closed rows lack only a licence.
 - [ ] Rejections in the leads file that rest on response-pattern screens; Ben may overrule.
 - [ ] 131 recoverable_format, 64 worth_retrying and 18 aggregate_continuous leads: unworked.

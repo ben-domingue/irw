@@ -215,7 +215,10 @@ declare -A ADVISORY_STAGE=( [12]=1 [17]=1 [21]=1 )
 # recall per collection; `--report` is what makes it maintain the committed ledger
 # and exit 1 on a new arrear, so the pipeline asks for it explicitly rather than the
 # script guessing from its environment.
-declare -A STAGE_ARGS=( [21]="--report" )
+# 19 recomputes every table by default, which is what a person regenerating
+# item_classical.csv for an upload needs; the pipeline needs only the metadata.csv
+# columns, so it asks for the changed tables alone.
+declare -A STAGE_ARGS=( [21]="--report" [19]="--changed-only" )
 # CSVs each stage is expected to touch (space-separated), for snapshot/diff.
 declare -A STAGE_OUTPUTS=(
   [01]="metadata.csv"
@@ -239,7 +242,9 @@ declare -A STAGE_OUTPUTS=(
   [23]=""   # moves rows into covariate_labels.csv and coverage.csv and prints its
             # own summary. Not listed: canonicalize_csv.py would rewrite build.py's
             # LF file to CRLF, flipping all ~19k lines on every run.
-  [19]=""   # item_classical.csv and its stamps are gitignored (78 MB, see
+  [19]=""   # item_classical_state.csv and _versions.csv are tracked but are
+            # bookkeeping, written canonical by the stage, so not diffed.
+            # item_classical.csv and its stamps are gitignored (78 MB, see
             # .gitignore) and metadata.csv was snapshotted before stage 01, so
             # diffing it again here would only reprint 01's diff. The stage
             # reports its own coverage line instead.
