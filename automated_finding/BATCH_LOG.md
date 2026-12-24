@@ -30341,3 +30341,21 @@ No name or size match with a live table that shares a source.
 Coverage rows were also added for `lopezhiges_2025_fluency_segments` and `zielinska_2023_aut_fluency` (text covariates), which had
 been failing the gap check on main since #4134. Only those five rows were taken from a full `build.py` run: this machine has no
 harvest log for `fries_2011_promis_w2_ra`, so a full rebuild here would drop that script's ten label rows.
+
+**Uploaded 2026-12-24** (Ben: "yes"): the 75 tables of 2026-12-24o, to the item_response_warehouse_13 draft (371 -> 446), 75/75
+row-count verified by `red_up`. Merged first as #4136. No item text. Ben publishes.
+
+## 2026-12-24p — repos sweep (mode 3): 24 phrases from the corpus's own tags, discovery and triage only; 59 leads, nothing built
+
+Terms: names and constructs that `term_gap.py` finds in several studies and no logged search had used (#4100). English only.
+
+**Sources:** Zenodo, OSF, Dryad, figshare, DataCite, Mendeley answered all 24 (5 failed queries succeeded on retry).
+**PsychArchives and Harvard Dataverse were still down: both legs are owed.**
+
+**634 deposits found, 325 never triaged, all triaged:** 157 no_usable_file, 68 download_failed, 63 human_assistance, 14 good, 12 below_min_n, 4 not_item_response, 4 pii_suspected, 3 license_restricted. Step 2b: 40 recoverable_format, 9 human_review, 9 worth_retrying, 5 not_item_response
+(human_review rows archived to `human_review/human_review_zenodo_2026-12-24.csv`).
+
+**Leads:** `leads/repos_leads_2026-12-24p.csv`, 138 rows: 67 unworked, 67 blocked_access, 4 blocked_licence. No file has been opened by hand.
+
+**By term (never triaged / leads):** impulsive buying 47/19, parasocial interaction 26/9, learning engagement 31/7, technology readiness 24/5, brand love 10/5, connectedness to nature 13/4, core self-evaluations 10/2, Oldenburg Burnout Inventory 8/2, Personality Inventory for DSM-5 18/1, safety attitudes questionnaire 16/1, trait meta-mood 9/1, dissociative experiences 8/1, belief in free will 6/1, narcissistic admiration and rivalry 5/1, actively open-minded thinking 4/1, Life Events Checklist 3/1, procedural justice 26/0, purpose in life 18/0, reflective functioning questionnaire 17/0, socially desirable responding 11/0, consideration of future consequences 8/0, semantic differential 5/0, daily spiritual experience 3/0, disgust propensity 1/0.
+Most leads are small consumer-marketing surveys. Four parallel scouts at once hit Zenodo's rate limit (429): one at a time.
