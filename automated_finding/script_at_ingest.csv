@@ -4268,6 +4268,10 @@ valera_2012_students_administrative,core,data/valera_2012_service_quality_studen
 valera_2012_students_community,core,data/valera_2012_service_quality_students.py,2026-11-27
 valera_2012_students_institutional,core,data/valera_2012_service_quality_students.py,2026-11-27
 valera_2012_students_pedagogical,core,data/valera_2012_service_quality_students.py,2026-11-27
+vancalster_2024_d2_commissions,core,data/vancalster_2024_d2.py,2026-12-23
+vancalster_2024_d2_correct,core,data/vancalster_2024_d2.py,2026-12-23
+vancalster_2024_d2_omissions,core,data/vancalster_2024_d2.py,2026-12-23
+vancalster_2024_d2_processed,core,data/vancalster_2024_d2.py,2026-12-23
 vancappel_2022_positivity8,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
 vanderboor_2022_glics7,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
 vargas_2026_dirty_dozen,core,data/vargas_2026_dark_triad_xenophobia.py,2026-12-14
