@@ -827,6 +827,7 @@ conchasalgado_2022_moraldisengage6,cov,data/covariance/pmc_article_tables_bc.py,
 contreraslopez_2026_fvpurchase6,cov,data/covariance/pmc_article_tables_y.py,2026-11-18
 coogan_2020_lightpollution5,cov,data/covariance/pmc_article_tables_bk.py,2026-12-22
 cooke_2016_tpbalcohol,cov,data/covariance/batch_metasem.R,2026-11-17
+cordovadelgado_2025_buss19,cov,data/covariance/zenodo_batch_b2.py,2026-12-24
 costa_1992_neopir30,cov,data/covariance/batch_rpackages3.R,2026-11-17
 costa_2021_representation_cces,conj,data/conjoint/costa_2021.R,2026-12-15
 costa_2021_representation_choice,conj,data/conjoint/costa_2021.R,2026-12-15
@@ -1141,6 +1142,7 @@ feraco_2026_seb,cov,data/covariance/github_feraco2026_seb.py,2026-11-17
 fereidooni_2024_ssod11,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
 ferguson_2020_vrlostness6,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
 fernandes_2023_mirror_ld,core,data/fernandes_2023_mirror_ld.R,2026-11-29
+fernsund_2021_ammsa30,cov,data/covariance/osf_fernsund2021_ammsa.py,2026-12-24
 ferrand_2010_flp,core,data/ferrand_2010_flp.py,2026-11-30
 ferrand_2018_megalex_auditory,core,data/ferrand_2018_megalex.py,2026-11-30
 ferrand_2018_megalex_visual,core,data/ferrand_2018_megalex.py,2026-11-30
@@ -1230,6 +1232,7 @@ gibbons_2015_adoption11,cov,data/covariance/pmc_article_tables_an.py,2026-11-19
 giffoni_peixoto_2026_ravlt,core,data/giffoni_peixoto_2026_covid_cognition.py,2026-12-23
 giffoni_peixoto_2026_verbal_fluency,core,data/giffoni_peixoto_2026_covid_cognition.py,2026-12-23
 gilligan_2022_triage_math,core,data/national_exams_3498/gilligan_2022_triage.py,2026-12-18
+giovanardi_2026_idea23,cov,data/covariance/osf_batch_b2.py,2026-12-24
 glatz_2016_parentse7,cov,data/covariance/pmc_article_tables_aw.py,2026-11-19
 gnambs_2013_gfp10,cov,data/covariance/osf_gnambs2013_gfp.py,2026-11-18
 gnambs_2018_ghq12,cov,data/covariance/osf_gnambs2018_ghq.py,2026-11-18
@@ -2560,6 +2563,7 @@ ma_2026_mentoring,core,data/ma_2026_mentoring_robot_fluency.py,2026-12-14
 ma_2026_robot_fluency,core,data/ma_2026_mentoring_robot_fluency.py,2026-12-14
 ma_2026_robot_trust,core,data/ma_2026_mentoring_robot_fluency.py,2026-12-14
 ma_2026_salary_satisfaction,core,data/ma_2026_mentoring_robot_fluency.py,2026-12-14
+ma_2026_teacheraiuse9,cov,data/covariance/zenodo_batch_b2.py,2026-12-24
 maass_2019_mci_reproduction,core,data/timing_db/timing_db.R,2026-11-25
 maass_2019_reproduction,core,data/timing_db/timing_db.R,2026-11-25
 macgregor_2020_injurycovariates7,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
@@ -3258,6 +3262,7 @@ pivetti_2022_ontochinese6,cov,data/covariance/pmc_article_tables_bn.py,2026-12-2
 pivetti_2022_ontoitalians6,cov,data/covariance/pmc_article_tables_bn.py,2026-12-22
 pivetti_2022_ontoroma6,cov,data/covariance/pmc_article_tables_bn.py,2026-12-22
 plesec_2024_tdshf8,cov,data/covariance/pmc_article_tables_ag.py,2026-11-18
+pletzer_2021_hexacoworkbehavior13,cov,data/covariance/osf_pletzer2021_hexaco.py,2026-12-24
 poetz_2022_lmxtrait8,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
 pollack_2012_estress9,cov,data/covariance/batch_rpackages2.R,2026-11-17
 pomeroy_2020_qolms6,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
@@ -4461,6 +4466,7 @@ vancalster_2024_d2_omissions,core,data/vancalster_2024_d2.py,2026-12-23
 vancalster_2024_d2_processed,core,data/vancalster_2024_d2.py,2026-12-23
 vancappel_2022_positivity8,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
 vanderboor_2022_glics7,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
+vanlissa_2019_parentingders44,cov,data/covariance/osf_batch_b2.py,2026-12-24
 vargas_2026_dirty_dozen,core,data/vargas_2026_dark_triad_xenophobia.py,2026-12-14
 vargas_2026_ices_father,core,data/vargas_2026_dark_triad_xenophobia.py,2026-12-14
 vargas_2026_ices_mother,core,data/vargas_2026_dark_triad_xenophobia.py,2026-12-14
@@ -4628,6 +4634,9 @@ wong_2026_environmental_knowledge,core,data/wong_2026_sustainable_consumption.py
 wong_2026_green_purchase_behavior,core,data/wong_2026_sustainable_consumption.py,2026-12-08
 wong_2026_green_purchase_intention,core,data/wong_2026_sustainable_consumption.py,2026-12-08
 wong_2026_green_trust,core,data/wong_2026_sustainable_consumption.py,2026-12-08
+wood_2023_hpcs74s2,cov,data/covariance/osf_wood2023_hpcs.py,2026-12-24
+wood_2023_hpcs74w1,cov,data/covariance/osf_wood2023_hpcs.py,2026-12-24
+wood_2023_hpcs74w2,cov,data/covariance/osf_wood2023_hpcs.py,2026-12-24
 wood_2024_psychedelicchallenge11,cov,data/covariance/pmc_article_tables_y.py,2026-11-18
 wootten_2018_open_government,rank,data/rankings/wootten_2018_open_government.py,2026-12-24
 wren_2026_ace,core,data/wren_2026_trauma_help_seeking.py,2026-11-25
