@@ -127,7 +127,8 @@ the environment, not to skip the check.
    What stays at the top level of `automated_finding/` is the standing,
    cumulative record — never write these into `runs/`:
    `search_terms_log.csv`, `plos_seen_dois.csv`, `pmc_seen_dois.csv`,
-   `repo_triage_seen_keys.csv`, `license_blocked_candidates.csv`,
+   `repo_triage_seen_keys.csv`, `repo_triage_key_queries.csv`,
+   `license_blocked_candidates.csv`,
    `plos_deferred_candidates.csv`, any `pii_blocked_candidates.csv`, the
    `biblio_*.csv` handed to the user for the dictionary sheet, plus
    `BATCH_LOG.md`, `TODO.md`, and the `human_review/` directory. (The
@@ -199,6 +200,9 @@ python irw_discover_updated.py "search term 1" "search term 2" --out runs/candid
   count alone is not enough: a much-searched term still shows dozens of
   untriaged hits, and "resilience" returns urban and protein resilience.
   A source named in `unsearched` did not answer, so that row is a floor.
+  For an instrument, scout the acronym and its `full_name`: they return mostly
+  different deposits. Start with rows whose `name_searched` is `no` or
+  `journals only`, and drop an acronym whose `on_target` share is low (MAAS: 6%).
   The first pass (2026-12-23) found whole unsearched families: instrument
   acronyms (DASS-21, PSS-10, HADS), technology acceptance (UTAUT), and method
   terms that name how a deposit was analysed ("measurement invariance",
@@ -375,6 +379,13 @@ composite), or kept on disk as the batch's own retriage CSV with an open
 `TODO.md` entry until acted on (`recoverable_format`, `wrong_file_selected`,
 `worth_retrying`, and `aggregate_continuous` when it turns out to be a
 legitimate continuous per-item response).
+
+**Keep the `query` column.** Candidates and triage output name the search
+term(s) that found each deposit (#4100), and `repo_triage_key_queries.csv`
+keeps them for good: commit it whenever you commit
+`repo_triage_seen_keys.csv`. Carry the column into the batch's `leads/` file and through any hand-made
+or merged candidates CSV; without it a shipped table cannot be credited to
+a term.
 
 **Every refined flag is also written back to the seen ledger** (since
 2026-10-18, by `chain_step2b`, into the `refined_flag` column of

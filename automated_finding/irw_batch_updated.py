@@ -55,7 +55,7 @@ from reserved import drop_reserved
 from dryad_auth import dryad_headers, is_dryad
 from irw_triage_updated import load_table, reread_hint, triage_dataset, irw_metadata, preflight_deps
 from irw_discover_updated import (SourceBlocked, in_runs_dir, resolve_in_path,
-                                  canonical_doi)
+                                  canonical_doi, join_queries)
 
 
 class FileListUnreachable(Exception):
@@ -1111,6 +1111,27 @@ def append_seen_keys(keys, path: str = SEEN_KEYS_PATH) -> None:
     append_seen(path, "key", keys)
 
 
+# Which search term(s) got each ledger key triaged (irw#4100), so terms can be
+# compared by what they yield. Append-only, and a file of its own rather than a
+# ledger column: adding a column rewrites every old ledger row, which the
+# reserved-guard check then reads as newly added lines.
+KEY_QUERIES_PATH = "repo_triage_key_queries.csv"
+
+
+def append_key_queries(pairs, path: str = KEY_QUERIES_PATH) -> None:
+    """`pairs`: (key, query). A key with no known query is not written."""
+    pairs = [(k, q) for k, q in pairs if q]
+    if not pairs:
+        return
+    today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+    new_file = not os.path.exists(path)
+    with open(path, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        if new_file:
+            w.writerow(["key", "date", "query"])
+        w.writerows((k, today, q) for k, q in pairs)
+
+
 def load_done(path: str) -> dict:
     done = {}
     if os.path.exists(path):
@@ -1212,18 +1233,31 @@ def write_backlog(path: str, rows: list[dict], fieldnames: list[str]) -> None:
     os.replace(tmp, path)
 
 
+def _merge_repeats(rows: list[dict]) -> list[dict]:
+    """One row per key, in first-seen order, `query` naming every term that
+    returned it. The monthly sweep writes a deposit once per term, and each
+    copy used to be downloaded and triaged again (irw#4100)."""
+    out, by_key = [], {}
+    for r in rows:
+        k = _key(r)
+        if k and k in by_key:
+            first = by_key[k]
+            if r.get("query"):
+                first["query"] = join_queries(first.get("query"), r["query"])
+            continue
+        r = dict(r)
+        if k:
+            by_key[k] = r
+        out.append(r)
+    return out
+
+
 def _merge_backlog(backlog_rows: list[dict], new_rows: list[dict], today: str) -> list[dict]:
     """Backlog first, then new candidates; one row per key, the backlog's copy winning
     (it carries first_seen and attempts)."""
-    out, keys = [], set()
-    for r in backlog_rows + [{**r, "first_seen": r.get("first_seen") or today,
-                              "attempts": r.get("attempts") or "0"} for r in new_rows]:
-        k = _key(r)
-        if k in keys:
-            continue
-        keys.add(k)
-        out.append(r)
-    return out
+    return _merge_repeats(
+        backlog_rows + [{**r, "first_seen": r.get("first_seen") or today,
+                         "attempts": r.get("attempts") or "0"} for r in new_rows])
 
 
 def run_batch(candidates_csv: str, out_csv: str, limit: int | None,
@@ -1236,6 +1270,7 @@ def run_batch(candidates_csv: str, out_csv: str, limit: int | None,
         # or human_review output can see them (reserved.py).
         rows = drop_reserved(reader)
         fieldnames = list(reader.fieldnames or [])
+    rows = _merge_repeats(rows)
 
     if backlog:
         backlog_rows, backlog_cols = load_backlog(backlog)
@@ -1253,6 +1288,8 @@ def run_batch(candidates_csv: str, out_csv: str, limit: int | None,
     if limit:
         rows, leftover = rows[:limit], rows[limit:]
 
+    has_query = "query" in fieldnames   # a hand-made candidates file may not
+
     done = load_done(checkpoint) if resume else {}
     if resume and done:
         print(f"Resuming — {len(done)} already done, will be skipped.")
@@ -1262,17 +1299,22 @@ def run_batch(candidates_csv: str, out_csv: str, limit: int | None,
     results = list(done.values())
     by_key = dict(done)
     newly_seen = []
+    key_queries = []
     n_retryable = 0
     blocked_srcs: dict[str, str] = {}   # source -> why, once it hard-blocks
     for i, row in enumerate(rows, 1):
         k = _key(row)
+        query = row.get("query") or ""
         if k in done:
+            if has_query:      # a checkpoint from before the column lacks it
+                done[k]["query"] = join_queries(done[k].get("query"), query)
             # A --resume skips rows the interrupted run already triaged, but
             # that run never reached append_seen_keys() below, so their
             # verdicts must be carried into the ledger here or they are lost
             # (the 2026-11-20 sweep's pause/resume left 297 of 503 keys out).
             if done[k].get("flag") not in TRANSIENT_FLAGS:
                 newly_seen.append((k, done[k].get("flag")))
+                key_queries.append((k, query))
             continue
         src = (row.get("source") or "").lower()
         if src in blocked_srcs:
@@ -1287,6 +1329,8 @@ def run_batch(candidates_csv: str, out_csv: str, limit: int | None,
                               f"{blocked_srcs[src]}"[:200],
                    "n_responses": "", "n_participants": "", "n_items": "",
                    "density": "", "data_file": ""}
+            if has_query:
+                res["query"] = query
             append_checkpoint(checkpoint, k, res)
             results.append(res)
             by_key[k] = res
@@ -1295,6 +1339,8 @@ def run_batch(candidates_csv: str, out_csv: str, limit: int | None,
         print(f"[{i}/{len(rows)}] {row.get('source',''):9} "
               f"{(row.get('title','') or '')[:55]}", flush=True)
         res = process_one(row)
+        if has_query:
+            res["query"] = query
         if res.get("flag") == "download_failed" and "WAF" in res.get("reasons", ""):
             blocked_srcs[src] = "AWS WAF bot-challenge"
             print(f"        !! {src} appears blocked -- skipping its remaining "
@@ -1304,6 +1350,7 @@ def run_batch(candidates_csv: str, out_csv: str, limit: int | None,
         by_key[k] = res
         if res.get("flag") not in TRANSIENT_FLAGS:
             newly_seen.append((k, res.get("flag")))
+            key_queries.append((k, query))
         else:
             n_retryable += 1
         print(f"        -> {res['flag']}", flush=True)
@@ -1322,6 +1369,7 @@ def run_batch(candidates_csv: str, out_csv: str, limit: int | None,
 
     if not ignore_seen_keys:
         append_seen_keys(newly_seen)
+        append_key_queries(key_queries)
 
     if backlog:
         owed, retired = [], []

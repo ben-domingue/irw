@@ -67,7 +67,7 @@ readable: before it, every scheduled cloud run committed another
 | Location | Holds | Lifecycle |
 |---|---|---|
 | `runs/` | `candidates*.csv`, `irw_triage*.csv`, `irw_retriage*.csv`, `triage_test*.csv`, the dated `*_monthly_*` outputs | Disposable once the batch is written up in `BATCH_LOG.md`. Gitignored. |
-| top level | `search_terms_log.csv`, `plos_seen_dois.csv`, `pmc_seen_dois.csv`, `repo_triage_seen_keys.csv`, `license_blocked_candidates.csv`, `plos_deferred_candidates.csv`, `itemtext_provenance.csv`, `cov_vocabulary.json`, `biblio_*.csv`, `BATCH_LOG.md`, `TODO.md` | Standing records — never delete, never move into `runs/`. Tracked. |
+| top level | `search_terms_log.csv`, `plos_seen_dois.csv`, `pmc_seen_dois.csv`, `repo_triage_seen_keys.csv`, `repo_triage_key_queries.csv`, `license_blocked_candidates.csv`, `plos_deferred_candidates.csv`, `itemtext_provenance.csv`, `cov_vocabulary.json`, `biblio_*.csv`, `BATCH_LOG.md`, `TODO.md` | Standing records — never delete, never move into `runs/`. Tracked. |
 | `human_review/` | `human_review_<mode>_batch<N>.csv` | Permanent archive of genuinely-ambiguous rows. Tracked. |
 | `leads/` | `<mode>_leads_<date>.csv`, `lead_worklist_*.csv` — the tracked, per-lead verdicts (`status` column) from a batch that ranked more leads than it ran | Standing records. Tracked. |
 | `leads/claude_assist_ledger.csv` | Step 1c's verdict per `human_review` DOI and output scale, with Claude's mapping and QC result | Standing record; a recheck replaces that DOI's rows. Tracked. |
@@ -350,6 +350,15 @@ spots a wrong reject, remove the affected rows and the next run re-triages them:
 (dry run without `--apply`). Rows from before 2026-09-30 have a blank flag
 unless a run CSV still recorded the verdict.
 
+**Which term found it (#4100).** Discovery writes a `query` column to the
+candidates CSV, and `irw_batch_updated.py` carries it into the triage CSV and the
+backlog. For every key it adds to `repo_triage_seen_keys.csv` it also appends
+`key,date,query` to `repo_triage_key_queries.csv`; commit the two together.
+Several terms are joined with ` | `, and a deposit that several terms returned is
+triaged once. Keep the column when writing a `leads/` file. Nothing before
+2026-12-24 is recorded, a term that returns a deposit already in the ledger is
+not credited, and PLOS and PMC runs do not record terms yet.
+
 `external_unresolved` is **sticky on purpose** (Ben, 2026-09-16). It sits on
 the line between the two: the deposit was never opened, but the reason is that
 no resolver exists for that host, which is a fact about our coverage rather
@@ -626,6 +635,22 @@ of tables no term matches. Offline, a few seconds. On 2026-12-23 it found 52
 such acronyms (DASS-21 in 21 studies, PSS-10 in 18, HADS in 16) and showed
 that 70% of Opinion/attitude tables arrived under a term that does not name
 them, against 22% of Affective/mental health.
+
+An unsearched acronym is often an instrument already searched by name.
+`instrument_names.csv` (`acronym,full_name,topic`) holds the names, and the
+`name_searched` column says `no`, `journals only`, `yes` or `no name on file`;
+gaps sort first. Of the 50 names looked up on 2026-12-24, 28 had been searched in
+the repositories, 7 only in PLOS/PMC and 15 nowhere. Add a row for any acronym
+reported as `no name on file`.
+
+**Scout the acronym and the full name.** For 16 instruments on 2026-12-24
+(five repositories, Dataverse down) the acronyms returned 308 untriaged deposits
+and the names 321, with only 78 in common. The scout's `on_target` column is the
+share of new titles that look like the instrument: 6% for MAAS (place names, a
+fungus), 80% or more for BDI-II, EPDS and WHOQOL-BREF. Drop an acronym with a low
+share and search its name only; with fewer than about ten hits, read the titles
+instead. `attachments` counts files of a paper ("Table_1_..."), which often hold
+total scores.
 
 Its output is candidates. `repo_term_scout.py` says which are worth a search:
 it runs discovery only and counts, per term, the relevant hits not in IRW and

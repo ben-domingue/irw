@@ -367,6 +367,18 @@ class Hit:
     url: str
     doi: str = ""
     published: str = ""
+    # The search term(s) that returned this hit, set by discover() (irw#4100).
+    query: str = ""
+
+
+# Joins the terms when several return one deposit. No logged query contains it.
+QUERY_SEP = " | "
+
+
+def join_queries(*values) -> str:
+    """Union of QUERY_SEP-joined term strings, first seen first."""
+    terms = [t.strip() for v in values for t in (v or "").split(QUERY_SEP)]
+    return QUERY_SEP.join(dict.fromkeys(t for t in terms if t))
 
 
 def is_relevant(h: Hit, enabled: bool, query: str = "") -> bool:
@@ -1596,10 +1608,14 @@ def discover(queries, exclude: set, relevance_on: bool, sources=None,
     date-range query param and `Hit.published` already carries a comparable
     ISO date string for all of them. A hit with no `published` value is
     kept rather than dropped, since a missing date isn't evidence it's old.
+
+    Each hit's `query` names the term that returned it. When a later term
+    returns the same deposit its name is added to that hit, after on_hit has
+    already fired: a caller that wants every term must read the returned hits.
     """
     import time as _time
     active = sources if sources is not None else SOURCES
-    seen, results = set(), []
+    seen, results = {}, []
     n_unreachable = 0
     n_article_objects = 0
     n_supp_excluded = 0
@@ -1625,7 +1641,10 @@ def discover(queries, exclude: set, relevance_on: bool, sources=None,
                     # Mendeley/figshare/Dryad deposit as its own record.
                     key = (canonical_doi(hit.doi) if hit.doi
                            else f"{hit.source}:{hit.title.strip().lower()}")
-                    if not key or key in seen:
+                    if not key:
+                        continue
+                    if key in seen:
+                        seen[key].query = join_queries(seen[key].query, q)
                         continue
                     # Reserved sources go first, before anything counts or
                     # records the hit. Silent by design (see reserved.py).
@@ -1646,7 +1665,8 @@ def discover(queries, exclude: set, relevance_on: bool, sources=None,
                         continue
                     if since and hit.published and _older_than(hit.published, since):
                         continue
-                    seen.add(key)
+                    hit.query = q
+                    seen[key] = hit
                     results.append(hit)
                     q_new += 1
                     src_new += 1
@@ -1731,7 +1751,7 @@ def main():
         print(f"Excluding {len(exclude):,} DOIs already in the IRW dictionary")
     print()
 
-    fieldnames = ["source", "title", "doi", "published", "url"]
+    fieldnames = ["source", "title", "doi", "published", "url", "query"]
     args.out = in_runs_dir(args.out)
     outf = open(args.out, "w", newline="", encoding="utf-8")
     writer = csv.DictWriter(outf, fieldnames=fieldnames)
@@ -1748,6 +1768,15 @@ def main():
     discover(queries, exclude, relevance_on=not args.all, sources=active_sources,
              on_hit=on_hit, since=args.since)
     outf.close()
+
+    # The rows above were written as each hit arrived, naming only the first
+    # term. Rewrite them now that later terms have been added.
+    tmp = args.out + ".tmp"
+    with open(tmp, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w.writeheader()
+        w.writerows(asdict(h) for h in hits)
+    os.replace(tmp, args.out)
 
     print(f"{len(hits)} candidates found -> {args.out}")
     for h in hits[:25]:

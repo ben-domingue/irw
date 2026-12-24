@@ -7,7 +7,9 @@ calls itself, and `metadata/tags.csv` holds that for every live table as
 `construct name`. This compares the two:
 
   acronyms   instrument acronyms in construct names ("DASS-21", "UTAUT"),
-             counted by distinct study, that never appear in a logged term
+             counted by distinct study, that never appear in a logged term.
+             `name_searched` says whether the instrument was searched under
+             its full name instead (instrument_names.csv)
   phrases    2-3 word phrases common in the construct names of tables that no
              logged term matches -- the tables that arrived by accident
   types      per `construct type`, the share of tables no logged term matches
@@ -18,6 +20,12 @@ only once `repo_term_scout.py` shows it returns deposits nobody has triaged.
 
     python term_gap.py                 # -> runs/term_gap_<today>.csv
     python term_gap.py --min-studies 3 --top 300
+
+Read `name_searched` before calling an acronym a gap. Of the 50 instruments
+looked up on 2026-12-24, 28 had already been searched by name in the
+repositories, 7 only in PLOS/PMC and 15 nowhere (irw#4100). Acronyms are sorted
+on it, not on study count, which did not predict what a search returns. "yes"
+means a repository search was logged, not that nothing is left to find.
 
 "Study" is the table name up to its first underscore, so the 30 tables of one
 deposit count once.
@@ -31,6 +39,12 @@ from datetime import date
 
 LOG_PATH = "search_terms_log.csv"
 TAGS_PATH = os.path.join("..", "metadata", "tags.csv")
+# acronym,full_name,topic. An acronym that names two instruments has two rows.
+# `topic` is for a name that does not say what it measures ("Big Five
+# Inventory": personality); only repo_term_scout.py reads it. Add a row when
+# `name_searched` comes out as "no name on file".
+NAMES_PATH = "instrument_names.csv"
+TOPIC_SEP = " :: "
 
 # Words that say what kind of thing was searched for, not which thing. Dropped
 # from a logged term before matching, so "grit scale" covers "Short Grit Scale
@@ -80,6 +94,63 @@ def load_terms(log_path: str = LOG_PATH) -> set:
             if q and not q.startswith("["):
                 terms.add(q)
     return terms
+
+
+def load_repo_terms(log_path: str = LOG_PATH) -> set:
+    """The logged queries that were repository searches. Same rule as
+    irw_discover_monthly._is_repo_mode_row: neither the output file nor the
+    notes mention PLOS or PMC."""
+    terms = set()
+    with open(log_path, newline="", encoding="utf-8") as f:
+        r = csv.reader(f)
+        next(r, None)
+        for row in r:
+            q = row[1].strip().lower() if len(row) > 1 else ""
+            if q and not q.startswith("[") and not re.search(
+                    "plos|pmc", " ".join(row[2:]).lower()):
+                terms.add(q)
+    return terms
+
+
+def load_names(path: str = NAMES_PATH, topics: bool = False) -> dict:
+    """acronym -> its full names, in file order. With `topics`, a name that has
+    topic words carries them after TOPIC_SEP."""
+    names = collections.defaultdict(list)
+    with open(path, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            name = row["full_name"]
+            if topics and row.get("topic"):
+                name += TOPIC_SEP + row["topic"]
+            names[row["acronym"]].append(name)
+    return dict(names)
+
+
+def name_searched(full_name: str, terms: set) -> bool:
+    """Does a logged term contain this name, generic words aside?"""
+    c = f" {core(full_name)} "
+    return any(c in f" {norm(t)} " or c in f" {core(t)} " for t in terms)
+
+
+# Sort order of the `name_searched` column: the real gaps first.
+NAME_STATUS = ["no", "journals only", "no name on file", "yes"]
+
+
+def name_status(full_name: str, terms: set, repo_terms: set) -> str:
+    if name_searched(full_name, repo_terms):
+        return "yes"
+    return "journals only" if name_searched(full_name, terms) else "no"
+
+
+def add_names(rows: list, names: dict, terms: set, repo_terms: set) -> list:
+    """One row per acronym and full name, gaps first."""
+    out = []
+    for r in rows:
+        for full in names.get(r["candidate"], [""]):
+            out.append({**r, "full_name": full,
+                        "name_searched": name_status(full, terms, repo_terms)
+                        if full else "no name on file"})
+    return sorted(out, key=lambda r: (NAME_STATUS.index(r["name_searched"]),
+                                      -r["n_studies"], r["candidate"]))
 
 
 def term_cores(terms: set) -> set:
@@ -168,18 +239,25 @@ def main():
     for k, n, u in type_coverage(tags, cores)[:12]:
         print(f"{k[:48]:48} {n:7,} {u:7,}  {u / n:4.0%}")
 
-    rows = (find_acronyms(tags, terms, args.min_studies)
+    acronyms = add_names(find_acronyms(tags, terms, args.min_studies),
+                         load_names(), terms, load_repo_terms(args.log))
+    rows = (acronyms
             + find_phrases(tags, cores, args.min_studies, args.top))
     out = args.out or os.path.join("runs", f"term_gap_{date.today()}.csv")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     with open(out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["kind", "candidate", "n_studies",
+                                           "full_name", "name_searched",
                                            "example_tables"],
                            lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
-    n_acr = sum(r["kind"] == "acronym" for r in rows)
-    print(f"\n{n_acr} unsearched acronyms, {len(rows) - n_acr} phrases -> {out}")
+    print("\nUnsearched acronyms, by whether the full name was searched in the "
+          "repositories:")
+    for st in NAME_STATUS:
+        got = [r["candidate"] for r in acronyms if r["name_searched"] == st]
+        print(f"  {st:16} {len(got):3}  {', '.join(got)}")
+    print(f"\n{len(rows) - len(acronyms)} phrases; all of it -> {out}")
     print("Candidates only. Scout before searching: "
           "python repo_term_scout.py --terms <file>")
 

@@ -237,6 +237,7 @@ armas_2026_seismic_intention,core,data/armas_2026_seismic_preparedness.py,2026-1
 armas_2026_seismic_pbc,core,data/armas_2026_seismic_preparedness.py,2026-12-08
 armas_2026_seismic_risk_perception,core,data/armas_2026_seismic_preparedness.py,2026-12-08
 armas_2026_seismic_subjective_norm,core,data/armas_2026_seismic_preparedness.py,2026-12-08
+arrogante_sanchez_2022_fluency_segments,core,data/madrid_fluency_segments.py,2026-12-24
 arum_2025_behavioral_intention,core,data/arum_2025_gopay_tam.py,2026-11-27
 arum_2025_perceived_ease_of_use,core,data/arum_2025_gopay_tam.py,2026-11-27
 arum_2025_perceived_usefulness,core,data/arum_2025_gopay_tam.py,2026-11-27
@@ -908,6 +909,7 @@ dejager_2023_po,core,data/dejager_2023_career_success_iwb.py,2026-11-23
 dejager_2023_subjective_career_success,core,data/dejager_2023_career_success_iwb.py,2026-11-23
 dejonge_2020_runninginjury14,cov,data/covariance/pmc_article_tables_am.py,2026-11-19
 delacruz_2021_baseball6,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
+delaplaza_2026_fluency_segments,core,data/madrid_fluency_segments.py,2026-12-24
 deleeuw_1983_politicalsurvey6,cov,data/covariance/batch_rpackages6.R,2026-12-24
 delgado_2021_empathyburnout7,cov,data/covariance/pmc_article_tables_aw.py,2026-11-19
 deltarum_2026_bfi2,core,data/deltarum_2026_bfi2_delta.py,2026-11-25
@@ -1223,6 +1225,7 @@ gan_2021_psycap8,cov,data/covariance/pmc_article_tables_ao.py,2026-11-19
 ganesh_2023_presor,core,data/ganesh_2023_presor.py,2026-11-30
 ganis_kievit_2015_mr,core,data/more_rotation/more_rotation.R,2026-11-25
 gao_2026_thriving9,cov,data/covariance/pmc_article_tables_ap.py,2026-11-19
+garcia_perez_2025_fluency_segments,core,data/madrid_fluency_segments.py,2026-12-24
 garney_2025_totalteen22,cov,data/covariance/pmc_article_tables_p.py,2026-11-18
 garnham_2026_bes,core,data/garnham_2026_reading_empathy.py,2026-11-25
 garnham_2026_emque,core,data/garnham_2026_reading_empathy.py,2026-11-25
@@ -1570,6 +1573,8 @@ hung_2026_social_avoidance,core,data/hung_2026_social_comparison_avoidance.py,20
 hung_2026_social_desirability,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hung_2026_upward_comparison,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hunter_1983_jobperf4,cov,data/covariance/batch_metasem.R,2026-11-17
+hunter_2017_cochlearlang5y1,cov,data/covariance/figshare_hunter2017_ci.py,2026-12-24
+hunter_2017_cochlearlang5y2,cov,data/covariance/figshare_hunter2017_ci.py,2026-12-24
 hutchison_2013_spp_ld,core,data/hutchison_2013_spp_ld.py,2026-12-15
 hutchison_2013_spp_naming,core,data/hutchison_2013_spp_naming.py,2026-12-15
 idris_2024_cass14,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
@@ -2673,6 +2678,7 @@ marsintauli_2025_performance_expectancy,core,data/marsintauli_2025_ebupot_utaut.
 marsintauli_2025_social_influence,core,data/marsintauli_2025_ebupot_utaut.py,2026-11-28
 marsintauli_2025_use_behavior,core,data/marsintauli_2025_ebupot_utaut.py,2026-11-28
 martin_2021_food_waste_blame,core,data/martin_2021_food_waste_blame.py,2026-12-14
+martin_rey_2023_fluency_segments,core,data/madrid_fluency_segments.py,2026-12-24
 martinanton_2016_tops17,cov,data/covariance/pmc_article_tables_ad.py,2026-11-18
 martinez_2021_sass17,cov,data/covariance/pmc_article_tables_al.py,2026-11-19
 martinezlopez_2020_behavior,core,data/martinezlopez_2020_influencer.py,2026-12-08
@@ -4282,6 +4288,7 @@ temple_2019_cfc14,core,data/temple_2019_cfc14.py,2026-11-30
 tenan_2024_emcb,core,data/tenan_2024_nudge_emcb.py,2026-11-23
 teng_2021_covidaggresscn7,cov,data/covariance/pmc_article_tables_bj.py,2026-12-22
 teng_2021_covidaggressus6,cov,data/covariance/pmc_article_tables_bj.py,2026-12-22
+ternero_leon_2026_fluency_segments,core,data/madrid_fluency_segments.py,2026-12-24
 thai_2021_government_support,core,data/thai_2021_ewallet_malaysia.py,2026-11-27
 thai_2021_perceived_ease_of_use,core,data/thai_2021_ewallet_malaysia.py,2026-11-27
 thai_2021_perceived_risk,core,data/thai_2021_ewallet_malaysia.py,2026-11-27
@@ -4480,6 +4487,7 @@ valasiuk_2017_bialowieza_by,conj,data/conjoint/valasiuk_2017.py,2026-12-24
 valasiuk_2017_bialowieza_pl,conj,data/conjoint/valasiuk_2017.py,2026-12-24
 valasiuk_2018_fulufjallet_no,conj,data/conjoint/valasiuk_2018.py,2026-12-24
 valasiuk_2018_fulufjallet_se,conj,data/conjoint/valasiuk_2018.py,2026-12-24
+valcarcel_2024_fluency_segments,core,data/madrid_fluency_segments.py,2026-12-24
 valenzuela_2026_ai_attitudes_negative,core,data/valenzuela_2026_ai_attitudes_mx.py,2026-11-23
 valenzuela_2026_ai_attitudes_positive,core,data/valenzuela_2026_ai_attitudes_mx.py,2026-11-23
 valera_2012_parents_administrative,core,data/valera_2012_service_quality_parents.py,2026-11-27
