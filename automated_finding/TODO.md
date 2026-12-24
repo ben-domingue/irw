@@ -1,9 +1,10 @@
 # IRW Automated Finding — TODO
 
-## Repos sweep 2026-12-24p (mode 3, 24 corpus phrases) — triaged, leads unworked
+## Repos sweep 2026-12-24p (mode 3, 24 corpus phrases) — 13 tables on the shard 13 draft, marketing leads unworked
 
 Full write-up in `BATCH_LOG.md` (2026-12-24p); leads in `leads/repos_leads_2026-12-24p.csv`.
-- [ ] 59 leads: `good` and Step 2b rows, unopened. Mostly consumer-marketing surveys.
+- [x] 22 psychology leads opened 2026-12-24 (`BATCH_LOG.md`, 2026-12-24q): 13 tables from 6 deposits on the item_response_warehouse_13 draft (446 -> 459), 13/13 row-count verified. Ben publishes.
+- [ ] 37 consumer-marketing and technology leads: unopened.
 - [ ] `human_review` rows of this sweep: unread.
 - [ ] **PsychArchives and Dataverse legs owed** for the 24 terms.
 
