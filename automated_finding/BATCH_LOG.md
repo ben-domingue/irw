@@ -30257,7 +30257,7 @@ for each of 946 respondents). The reason for each is in the leads file. "Name" c
 21942087 hold numbered placeholders and were not treated as PII.
 
 **Item text:** none shipped; where the wording is, per table, is in `itemtext_provenance.csv` and the script headers.
-**Not uploaded.** Tables are in `~/irw-wt/sweep-1223c/automated_finding/irw_output/`.
+Uploaded 2026-12-23, see 23f.
 
 ## 2026-12-23e — second pass over the 2026-12-23c `good` rows: 52 tables from 10 deposits; 83 tables, 285,301 responses with 23d
 
@@ -30271,4 +30271,14 @@ for each of 946 respondents). The reason for each is in the leads file. "Name" c
   All names were checked against live tables, and all sizes against live tables by the same author.
 
 **Closed:** 3 more rejected_content (figshare 30857309, Zenodo 19148354, Zenodo 17280101). **Still open:** 8, with what each
-needs in the leads file. **Item text:** none shipped. **Not uploaded.**
+needs in the leads file. **Item text:** none shipped. Uploaded 2026-12-23, see 23f.
+
+## 2026-12-23f — pardocebrian_2026_epds built; all 84 tables of the 2026-12-23c sweep uploaded
+
+**Built:** `pardocebrian_2026_epds.py` (figshare 32598849, CC BY 4.0): EPDS, 1,460 mothers x 10 items, 14,600 responses.
+Ben's ruling 2026-12-23: drop the exact delivery dates and the free-text answers, ship the rest. Submission time and
+country are dropped too. Answers are scored 0-3 with the EPDS key. One double submission (4 seconds apart, same answers
+throughout) removed. **Item text:** not shipped; shortened Spanish stems are in the headers, EPDS is a registered hold.
+
+**Uploaded:** 84 tables, 299,901 responses, from 19 deposits, to the item_response_warehouse_13 draft on Ben's
+instruction (84/84 row counts verified by red_up). Release is Ben's. 7 `good` rows of this sweep are still open.

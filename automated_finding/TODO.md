@@ -3,10 +3,8 @@
 ## Repos sweep 2026-12-23c (mode 3, 25 corpus-gap terms) — triaged, leads unworked
 
 Full write-up in `BATCH_LOG.md` (2026-12-23c); leads in `leads/repos_leads_2026-12-23c.csv`. Worktree `~/irw-wt/sweep-1223c`.
-- [ ] **Upload 83 tables** (18 deposits, no item text) when Ben says so; lists in `BATCH_LOG.md` (2026-12-23d, 23e).
-- [ ] 8 `good` rows still open, each with what it needs in the leads file; 5 closed rows lack only a licence.
-- [ ] Ben: figshare 32598849 (EPDS, 1,461 respondents) holds exact delivery dates and free-text clinical answers. Drop those
-  columns and ship the EPDS, or skip the deposit?
+- [ ] Ben: publish the item_response_warehouse_13 draft; it holds the 84 tables of this sweep (`BATCH_LOG.md`, 2026-12-23f).
+- [ ] 7 `good` rows still open, each with what it needs in the leads file; 5 closed rows lack only a licence.
 - [ ] Rejections in the leads file that rest on response-pattern screens; Ben may overrule.
 - [ ] 131 recoverable_format, 64 worth_retrying and 18 aggregate_continuous leads: unworked.
 - [ ] 64 `human_review` rows in `human_review/human_review_zenodo_2026-12-23.csv`: unread.

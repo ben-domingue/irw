@@ -3094,6 +3094,7 @@ pangestu_2025_tr,core,data/pangestu_2025_ai_cs_fomo.py,2026-11-23
 paolini_2020_lockdowntrust7,cov,data/covariance/pmc_article_tables_aw.py,2026-11-19
 papamitsiou_2021_edl21,cov,data/covariance/pmc_article_tables_ad.py,2026-11-18
 papp_2026_coachathlete5,cov,data/covariance/pmc_article_tables_bd.py,2026-12-17
+pardocebrian_2026_epds,core,data/pardocebrian_2026_epds.py,2026-12-23
 paredes_2018_mhpqintensity6,cov,data/covariance/pmc_article_tables_aj.py,2026-11-18
 park_2025_kr_auto_satisfaction,core,data/park_2025_kr_auto_satisfaction.py,2026-11-28
 parma_2024_c19isws_academic_stress,core,data/parma_2024_c19isws_italy.py,2026-12-08
