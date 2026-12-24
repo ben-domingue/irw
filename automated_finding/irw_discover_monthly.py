@@ -508,7 +508,9 @@ def main():
     if exclude:
         print(f"Excluding {len(exclude):,} DOIs already in the IRW dictionary")
 
-    fieldnames = ["source", "title", "doi", "published", "url"]
+    # One row per (deposit, term): a deposit two terms return has two rows, which
+    # irw_batch_updated.py merges into one that names both.
+    fieldnames = ["source", "title", "doi", "published", "url", "query"]
     outf = open(out_path, "w", newline="", encoding="utf-8")
     writer = csv.DictWriter(outf, fieldnames=fieldnames, lineterminator="\n")
     writer.writeheader()
