@@ -9,7 +9,10 @@ data <- data %>%
   transmute(
     id = as.integer(factor(wordlist_ar_word)),
     item = task_name,
-    resp = response,
+    # 0 is "I don't know this word", not a point on the 1-7 scale (the authors'
+    # 02_clean_data.Rmd removes it before computing norms). The row is kept with
+    # resp missing, so the table still shows the word was presented (#2558).
+    resp = ifelse(response == 0, NA, response),
     # When the rating was given, in seconds since 1970 (UTC). A rater could take
     # several quizzes and meet the same word again (control words especially), so
     # id + item + rater repeats; the timestamp tells those ratings apart (#2558).
@@ -27,5 +30,8 @@ data <- data %>%
   # Filtered after `id` and `rater` are made, so those codes do not change.
   filter(item %in% c("aoa", "cnc"))
 
+# A missing resp is written as an empty cell (the uploader reads the text NA in
+# resp as a response); missing covariates stay NA as before.
+data$resp <- ifelse(is.na(data$resp), "", as.character(data$resp))
 write.csv(data, "kalimahnorms_alzahrani_2025.csv", row.names = FALSE)
 
