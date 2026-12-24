@@ -1,3 +1,5 @@
+import os
+import tempfile
 import unittest
 
 from automated_finding import term_gap as G
@@ -43,6 +45,48 @@ class AcronymTest(unittest.TestCase):
     def test_stoplisted_tokens_are_not_acronyms(self):
         tags = [{"table": f"s{i}_x", "construct name": "NA"} for i in range(5)]
         self.assertEqual(G.find_acronyms(tags, set(), min_studies=2), [])
+
+
+class NameTest(unittest.TestCase):
+    NAMES = {"DASS-21": ["Depression Anxiety Stress Scales"],
+             "MAAS": ["Mindful Attention Awareness Scale",
+                      "Maternal Antenatal Attachment Scale"],
+             "TIPI": ["Ten-Item Personality Inventory"]}
+
+    def rows(self, *acronyms):
+        return [{"kind": "acronym", "candidate": a, "n_studies": n,
+                 "example_tables": ""} for a, n in acronyms]
+
+    def test_gaps_sort_before_more_common_acronyms_searched_by_name(self):
+        repo = {"depression anxiety stress", "mindful attention awareness scale"}
+        got = G.add_names(self.rows(("DASS-21", 21), ("MAAS", 8), ("TIPI", 8), ("XYZ", 4)),
+                          self.NAMES, repo | {"ten-item personality inventory"}, repo)
+        self.assertEqual([(r["candidate"], r["name_searched"]) for r in got], [
+            ("MAAS", "no"), ("TIPI", "journals only"), ("XYZ", "no name on file"),
+            ("DASS-21", "yes"), ("MAAS", "yes")])
+        self.assertEqual(got[0]["full_name"], "Maternal Antenatal Attachment Scale")
+
+    def test_a_broader_term_is_not_the_name(self):
+        self.assertFalse(G.name_searched("Beck Depression Inventory", {"depression"}))
+        self.assertTrue(G.name_searched("Beck Depression Inventory", {"beck depression"}))
+
+    def test_journal_rows_are_not_repo_terms(self):
+        with tempfile.TemporaryDirectory() as d:
+            log = os.path.join(d, "log.csv")
+            with open(log, "w", encoding="utf-8") as f:
+                f.write("date,query,output_file,notes\n"
+                        "2026-08-12,grit,pmc_batch4_triage.csv,x\n"
+                        "2026-08-12,hope,runs/a.csv,PLOS batch\n"
+                        "2026-08-12,trust,runs/b.csv,repos sweep, with a stray comma\n")
+            self.assertEqual(G.load_repo_terms(log), {"trust"})
+            self.assertEqual(G.load_terms(log), {"grit", "hope", "trust"})
+
+    def test_names_file_is_well_formed(self):
+        here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        names = G.load_names(os.path.join(here, "instrument_names.csv"))
+        for a, full in names.items():
+            self.assertTrue(all(f and f.strip() == f for f in full), a)
+            self.assertEqual(len(full), len(set(full)), a)
 
 
 class PhraseTest(unittest.TestCase):

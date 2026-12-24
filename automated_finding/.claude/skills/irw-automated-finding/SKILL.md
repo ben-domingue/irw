@@ -200,6 +200,9 @@ python irw_discover_updated.py "search term 1" "search term 2" --out runs/candid
   count alone is not enough: a much-searched term still shows dozens of
   untriaged hits, and "resilience" returns urban and protein resilience.
   A source named in `unsearched` did not answer, so that row is a floor.
+  For an instrument, scout the acronym and its `full_name`: they return mostly
+  different deposits. Start with rows whose `name_searched` is `no` or
+  `journals only`, and drop an acronym whose `on_target` share is low (MAAS: 6%).
   The first pass (2026-12-23) found whole unsearched families: instrument
   acronyms (DASS-21, PSS-10, HADS), technology acceptance (UTAUT), and method
   terms that name how a deposit was analysed ("measurement invariance",

@@ -636,6 +636,22 @@ such acronyms (DASS-21 in 21 studies, PSS-10 in 18, HADS in 16) and showed
 that 70% of Opinion/attitude tables arrived under a term that does not name
 them, against 22% of Affective/mental health.
 
+An unsearched acronym is often an instrument already searched by name.
+`instrument_names.csv` (`acronym,full_name,topic`) holds the names, and the
+`name_searched` column says `no`, `journals only`, `yes` or `no name on file`;
+gaps sort first. Of the 50 names looked up on 2026-12-24, 28 had been searched in
+the repositories, 7 only in PLOS/PMC and 15 nowhere. Add a row for any acronym
+reported as `no name on file`.
+
+**Scout the acronym and the full name.** For 16 instruments on 2026-12-24
+(five repositories, Dataverse down) the acronyms returned 308 untriaged deposits
+and the names 321, with only 78 in common. The scout's `on_target` column is the
+share of new titles that look like the instrument: 6% for MAAS (place names, a
+fungus), 80% or more for BDI-II, EPDS and WHOQOL-BREF. Drop an acronym with a low
+share and search its name only; with fewer than about ten hits, read the titles
+instead. `attachments` counts files of a paper ("Table_1_..."), which often hold
+total scores.
+
 Its output is candidates. `repo_term_scout.py` says which are worth a search:
 it runs discovery only and counts, per term, the relevant hits not in IRW and
 how many of those were never triaged. It writes no log row and no ledger key,
