@@ -95,6 +95,19 @@ def read_csv(name: str) -> list[dict]:
         return list(csv.DictReader(fh))
 
 
+def read_excluded(collection: str) -> set[str]:
+    """Tables `collections/excluded/<slug>.csv` rules out (#4090), canonised.
+
+    Somebody looked at these and decided they do not belong, so they are not
+    arrears: without this every exclusion would come back as a new miss and
+    stop the stage."""
+    path = HERE.parent / "collections" / "excluded" / f"{collection}.csv"
+    if not path.exists():
+        return set()
+    with path.open(encoding="utf-8-sig", newline="") as fh:
+        return {canon(r["table"]) for r in csv.DictReader(fh)}
+
+
 def canon(text: str) -> str:
     """Lowercase, alphanumerics only -- so `gad-7`, `GAD 7` and `gad7` match."""
     return re.sub(r"[^a-z0-9]", "", (text or "").lower())
@@ -307,6 +320,9 @@ def main(argv=None) -> int:
                 candidates.add(row["table"])
             if any(matches(t, row["table"], tag) for t in narrow_toks):
                 narrow.add(row["table"])
+        ruled_out = read_excluded(coll["collection"])
+        candidates = {t for t in candidates if canon(t) not in ruled_out}
+        narrow = {t for t in narrow if canon(t) not in ruled_out}
         misses = sorted(narrow - held)
         broad_misses = sorted(candidates - held)
         recall = (len(held & candidates) / len(candidates)) if candidates else None
