@@ -42,14 +42,19 @@
 #     companionship (12), instrumental (14) and isolation (15). The 19
 #     remaining support statements split 18 / 10 only if one of SSQ5x ("talk
 #     with about money matters") or SSE_CaPS7 ("talk to about my health") is
-#     informational; which one is not recoverable from the deposit, so BOTH
-#     are held, and emotional ships 17 items, informational 9.
+#     informational. The deposit does not say which, so the two were first
+#     held; they are now assigned by how they behave in the data (#4084,
+#     2026-12-23). Regressing each on the mean of the 17 settled emotional
+#     items and the mean of the 9 settled informational items (standardised):
+#       SSQ5x      emotional 0.18, informational 0.56  (n = 1,447)
+#       SSE_CaPS7  emotional 0.71, informational 0.10  (n = 1,426)
+#     So SSQ5x is informational and SSE_CaPS7 emotional, which is also the
+#     only split that gives the report's 18 / 10.
 #   * PROMIS Global Health (Global01-10, form 3 only; Global07 is 0-10).
 #   * Legacy: FACT-G functional well-being (GF1-3, GF5-7; 0-4), SF-36 v2 role
 #     physical (RP01-04) and role emotional (RE01-03), 1-week recall, 1-5.
 #
 # HELD, not built:
-#   * SSQ5x and SSE_CaPS7 (support pool unknown, see above).
 #   * Iso_CaPS6 "I like being alone": the summary report's stand-alone
 #     isolation item, not part of the pool.
 #   * SF-36 social functioning (legacy_SF01-02): two items, under the 3-item floor.
@@ -100,14 +105,14 @@ INSTRUMENTAL = ["CCC31051x3", "CCC31052x", "CCC31055x", "CCC31062x", "CCC31065x"
                 "INS_CaPS1", "INS_CaPS2", "INS_CaPS3", "INS_CaPS5", "INS_CaPS6",
                 "INS_CaPS8", "SS6", "SS8", "SS9"]
 INFORMATIONAL = ["INF_CaPS1", "INF_CaPS2", "INF_CaPS3", "INF_CaPS4", "INF_CaPS5",
-                 "FSE31054x2", "FSE31058x2", "SS7x", "SSQ7x"]
+                 "FSE31054x2", "FSE31058x2", "SS7x", "SSQ7x", "SSQ5x"]
 EMOTIONAL = ["FSE31053x2", "FSE31059x2", "FSE31066x2", "FSE31069x2", "GS1x",
              "GS2x", "GS3x", "GS6x", "SS11x", "SS12x", "SSE_CaPS6", "SSQ1x",
-             "SSQ2x", "SSQ3x2", "SSQ4x2", "UCLA16x2", "UCLA19x3"]
+             "SSQ2x", "SSQ3x2", "SSQ4x2", "UCLA16x2", "UCLA19x3", "SSE_CaPS7"]
 ISOLATION = ["Iso_CaPS1", "Iso_CaPS2", "Iso_CaPS3", "Iso_CaPS9", "UCLA7x2",
              "UCLA8x3", "UCLA11x2", "UCLA13x3", "UCLA14x2", "UCLA18x2",
              "SCSC2x3", "SCSC3x2", "SS10x", "CARES23x"]
-HELD = ["SSQ5x", "SSE_CaPS7", "Iso_CaPS6", "legacy_SF01", "legacy_SF02"]
+HELD = ["Iso_CaPS6", "legacy_SF01", "legacy_SF02"]
 FLAGGED_GF_PIN = "PIN111114"
 
 SITE = {"D": "Duke", "P": "Polimetrix panel", "S": "Stanford", "U": "UNC"}
@@ -125,8 +130,8 @@ def pools(cols):
         ("promis1ss_abilsr", abil, 35, "PROMIS Ability to Participate in Social Roles and Activities (item pool)"),
         ("promis1ss_satsra", sat, 44, "PROMIS Satisfaction with Social Roles and Activities (item pool)"),
         ("promis1ss_companionship", COMPANION, 12, "PROMIS Companionship (item pool)"),
-        ("promis1ss_emotional_support", EMOTIONAL, 17, "PROMIS Emotional Support (item pool)"),
-        ("promis1ss_informational_support", INFORMATIONAL, 9, "PROMIS Informational Support (item pool)"),
+        ("promis1ss_emotional_support", EMOTIONAL, 18, "PROMIS Emotional Support (item pool)"),
+        ("promis1ss_informational_support", INFORMATIONAL, 10, "PROMIS Informational Support (item pool)"),
         ("promis1ss_instrumental_support", INSTRUMENTAL, 14, "PROMIS Instrumental Support (item pool)"),
         ("promis1ss_isolation", ISOLATION, 14, "PROMIS Social Isolation (item pool)"),
         ("promis1ss_global", glob, 10, "PROMIS Global Health"),
