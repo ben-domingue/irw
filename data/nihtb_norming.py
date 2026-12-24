@@ -36,6 +36,15 @@
 #   their tables take every item of the bank the deposit codes them under
 #   (Anger30-58, Anxiety items other than the six Fear-Somatic Arousal ones,
 #   Depression*, PA001-PA044); the other adult measures are fixed forms.
+#   Rechecked 2026-12-23 (#4084) with a stricter test: among people who
+#   gave identical answers to a measure's listed items, the deposit's score
+#   must be identical too. 49 of the 52 fixed-form measures passed. Three
+#   failed, and one more item each made them pass, so those items were added:
+#   SC006 (Perceived Stress 13-17), SCPxy006m (Perceived Stress parent report
+#   8-12) and PedPxySD11m (Sibling Rejection parent report 3-12). The same
+#   test shows the Positive Affect parent-report 3-7 score ignores PAPxy022:
+#   the item is kept (the same parents answered it and the 8-12 score uses
+#   it) and the table's dictionary note says so.
 #   Age band = the band in the score's name (e.g. 8_12); an item answered by a
 #   person outside it belongs to another form.
 #   Item names are the deposit's variable names.
@@ -138,7 +147,7 @@ EMOTION = [
     ("life_satisfaction_13_17", "NIH Toolbox General Life Satisfaction, ages 13-17", "LifeSatisfaction13_17",
      ["PA045m", "PA046", "PA047", "PA048", "PA049m", "PA066", "PA067", "PA069", "PA070", "PA071"]),
     ("perceived_stress_13_17", "NIH Toolbox Perceived Stress, ages 13-17", "PercStress13_17",
-     ["SC001", "SC002", "SC003", "SC007", "SC008m", "SC009", "SC010", "SC011", "SC014"]),
+     ["SC001", "SC002", "SC003", "SC006", "SC007", "SC008m", "SC009", "SC010", "SC011", "SC014"]),
     ("self_efficacy_13_17", "NIH Toolbox Self-Efficacy, ages 13-17", "SelfEfficacy13_17",
      ["GSE01", "GSE02m", "GSE03m", "GSE04m", "GSE05m", "GSE06m", "GSE07m", "GSE08m", "GSE09", "GSE10"]),
     # children 8-17 / 8-12, self-report
@@ -183,7 +192,7 @@ EMOTION = [
     ("life_satisfaction_proxy_3_12", "NIH Toolbox General Life Satisfaction, parent report, ages 3-12", "LifeSatisfacProx3_12",
      r("066", "067", "069", "070", "071", p="PAPxy")),
     ("perceived_stress_proxy_8_12", "NIH Toolbox Perceived Stress, parent report, ages 8-12", "PercStressProx8_12",
-     ["SCPxy001m", "SCPxy002m", "SCPxy003", "SCPxy007m", "SCPxy008m", "SCPxy009m", "SCPxy010m", "SCPxy011m", "SCPxy014m"]),
+     ["SCPxy001m", "SCPxy002m", "SCPxy003", "SCPxy006m", "SCPxy007m", "SCPxy008m", "SCPxy009m", "SCPxy010m", "SCPxy011m", "SCPxy014m"]),
     ("self_efficacy_proxy_8_12", "NIH Toolbox Self-Efficacy, parent report, ages 8-12", "SelfEfficacyProx8_12",
      ["PxyGSE01", "PxyGSE02m", "PxyGSE03m", "PxyGSE04m", "PxyGSE05m", "PxyGSE06m", "PxyGSE07m", "PxyGSE08m", "PxyGSE09", "PxyGSE10"]),
     ("emotion_control_proxy_8_12", "NIH Toolbox Emotional Control, parent report, ages 8-12", "EmotionControlProx8_12",
@@ -193,7 +202,7 @@ EMOTION = [
     ("peer_rejection_proxy_3_12", "NIH Toolbox Peer Rejection, parent report, ages 3-12", "PeerRejectProx3_12",
      [f"PedPxySD{i:02d}" for i in range(1, 10)]),
     ("sibling_rejection_proxy_3_12", "NIH Toolbox Sibling Rejection, parent report, ages 3-12", "SibRejectProx3_12",
-     [f"PedPxySD{i}m" for i in range(12, 20)]),
+     [f"PedPxySD{i}m" for i in range(11, 20)]),
     ("neg_parent_rel_proxy_3_12", "NIH Toolbox Negative Parental Relationship, parent report, ages 3-12", "NegParentRelProx3_12",
      r(21, 22, 23, 24, p="PedPxySD")),
     ("pos_parent_rel_proxy_3_12", "NIH Toolbox Positive Parental Relationship, parent report, ages 3-12", "PosParentRelProx3_12",
@@ -329,6 +338,10 @@ def build(folder: Path):
         band = m[m["age"].between(lo, hi)]
         # the band's responders are the score's sample (checked, not assumed)
         answered = band[items].notna().any(axis=1)
+        if score == "SibRejectProx3_12":
+            # PedPxySD11m opens the block: 0 = "N/A - child does not have
+            # brothers or sisters" ends it (no score), and melt() drops the code
+            answered = band[items].where(band[items] != 0).notna().any(axis=1)
         cover = band.loc[answered, score].notna().mean()
         # PositiveAffectProx3_7 is missing from EmotionScores for 541 of the 1,276
         # children who have all nine responses (mostly two sites); the
