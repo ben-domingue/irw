@@ -1,4 +1,4 @@
-# item-text tables in the Redivis shards as of 2026-12-23
+# item-text tables in the Redivis shards as of 2026-12-24
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
 table,shard,status
@@ -2072,7 +2072,6 @@ rdatasets_gssabortion,irw_text_2,published
 regalado_2023_tourism_value,irw_text_2,published
 reinecke_2018_online_vigilance,irw_text_2,published
 reinhardt_2023_counterfeit_attitude,irw_text_3,published
-reinhardt_2023_honesty_humility,irw_text_3,published
 reinhardt_2023_integrity,irw_text_3,published
 reinhardt_2023_materialism,irw_text_3,published
 reinhardt_2023_risk_aversion,irw_text_3,published
