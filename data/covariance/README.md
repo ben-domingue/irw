@@ -122,6 +122,7 @@ A new value is added here first, with the tables that need it.
   - Matrices from a GPL package (the whole pilot) are reshared under the GPL, with a modification notice.
   - Matrices from an open-access article under CC BY are reshared with attribution, a licence link and a modification notice.
   - Paywalled or unlicensed articles, and archives with no stated terms (for example the WMF Human Cognitive Abilities archive of Carroll's matrices), need written permission. Until then, link to them and do not reshare.
+  - Non-commercial licences (CC BY-NC, CC BY-NC-SA) are acceptable, and the table carries the same licence. No-derivatives licences (CC BY-ND, CC BY-NC-ND) are not, because reshaping a matrix is a modification.
 
   Whether a published correlation table is a non-copyrightable fact is a question for counsel. Do not assume it.
 - **N is required.** A matrix whose source gives no sample size is not taken: an SEM fit needs it. This is why the pilot left out `Schutz` (and `Harman.political`, until its N of 147 areas was found in the psych help page).
@@ -182,3 +183,4 @@ Data acquisition is tracked in #3582. Everything else lives here until the famil
 - 2026-12-22 (#3564, as above): a cell that cannot be read as a number is checked against the publisher's PDF or HTML first; if it is unreadable there too it is written blank (V4) with the printed text quoted in `notes`, and a table with more than a few such cells is held. `hoch_2024_regfocus8`, `elam_2021_alcoholprs7` and `clarke_2022_metoo7` (batch AX) stand as built: the publisher's PDFs print the same text.
 - 2026-12-22 (#3564, as above): matrices of the same people under different conditions (within-subject) are separate tables, each naming the others in `overlaps` with a same-people note; they are not groups, since a `group` is a separate sample. `pivetti_2022_ontoroma6`, `pivetti_2022_ontochinese6` and `pivetti_2022_ontoitalians6` (batch BN) are the first.
 - 2026-12-22 (#3564, as above): dyad, couple and family-triad tables are tagged as people, since each variable is one person's own score; `Non-person unit` stays for scores that belong to the unit (team means, area rates).
+- 2026-12-24 (Ben): non-commercial licences (CC BY-NC, CC BY-NC-SA) are acceptable for this family, with the table carrying the same licence; no-derivatives licences are still not permitted. `hunter_2017_cochlearlang5y1` and `hunter_2017_cochlearlang5y2` are the first built under it.
