@@ -7,6 +7,7 @@ aa1_silvia_2023,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
 aanesen_2018_coastal_recreation,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 aanesen_2019_marine_tradeoffs,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 aanesen_2021_cold_water_coral,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+aanesen_2023_salmon_farming,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 aappss_malpas_2019_scl,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.833,FALSE,FALSE,FALSE,unassessed,2
 aassve_2024_family_ideals_a,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 aassve_2024_family_ideals_b,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -14,6 +15,7 @@ aassve_2026_parenthood_ar,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,
 aassve_2026_parenthood_de,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,,TRUE,,not_applicable,0
 aassve_2026_parenthood_it,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,,TRUE,,not_applicable,0
 aassve_2026_parenthood_us,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,,TRUE,,not_applicable,0
+abalos_2024_wall_lizards,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 abascal_2021_neighborhood_diversity,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 abascal_2025_racial_classification,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 abbasi_2024_bfi,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -153,6 +155,7 @@ ahmad_2026_trust_ai_code,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TR
 ahmad_2026_verification_practices,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 ahmed_2019_food_consumption,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
 ahmed_2019_wellbeing,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
+ahmed_2025_colour_naming_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,FALSE,FALSE,,not_applicable,1
 ahmed_2025_coping,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 ahmed_2025_pcl5,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 ahrens_2026_wealth_tax_spending,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -161,6 +164,7 @@ ahumada_tello_2026_happiness,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE
 ahumada_tello_2026_job_satisfaction,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,,FALSE,FALSE,unassessed,0
 ahumada_tello_2026_org_resilience,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,,FALSE,FALSE,unassessed,0
 ahumada_tello_2026_perceived_perform,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,,FALSE,FALSE,unassessed,0
+ai_arenaen_2025_2026,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 ai_fear_dong_2026_ai,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.3,TRUE,FALSE,FALSE,blocked,1
 ai_fear_dong_2026_other_fear,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.364,TRUE,FALSE,FALSE,blocked,1
 ai_fear_dong_2026_own_fear,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.3,TRUE,FALSE,FALSE,blocked,1
@@ -562,6 +566,12 @@ aragonesjerico_2025_utilitarian_benefit,core,item_response_warehouse_10,FALSE,TR
 aragonesjerico_2025_word_of_mouth,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 arango_botero_2024_financial_access,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.4,,FALSE,FALSE,unassessed,1
 arango_botero_2024_floral_sector,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.4,,FALSE,FALSE,unassessed,1
+arangobotero_2026_ease_of_use,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+arangobotero_2026_innovativeness,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+arangobotero_2026_intention,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+arangobotero_2026_privacy_concern,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+arangobotero_2026_satisfaction,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+arangobotero_2026_usefulness,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
 arbinaga_2025_aaq2,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 arbinaga_2025_perfectionism,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 arbinaga_2025_sport_anxiety,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -569,6 +579,7 @@ arbulu_2026_digital_competence,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TR
 arbulu_2026_technostress,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 arceneaux_2023_republican_primary,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 arciniegas_romero_2026_math_anxiety,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
+arena_webdev_2026,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 argentina_2012_aging_ageism,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 argentina_2012_aging_change,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 argentina_2012_aging_dependence,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
@@ -623,6 +634,7 @@ arnulf_2022_general_knowledge,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRU
 arora2025_blueq_asynchronous,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.6,FALSE,FALSE,FALSE,unassessed,2
 arora2025_blueq_pedagogical,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.6,FALSE,FALSE,TRUE,shipped,2
 arora2025_blueq_synchronous,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.6,FALSE,FALSE,TRUE,shipped,2
+arrogante_sanchez_2022_fluency_segments,core,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,none,,FALSE,FALSE,FALSE,unassessed,13
 art,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 artistic_preferences,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
 arum_2025_behavioral_intention,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -944,6 +956,8 @@ barnum_2026_bystander_video,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,
 barreraosorio_2022_pprs_language,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,7
 barreraosorio_2022_pprs_math,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,7
 barretto_garcia_2023_numerosity,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.4,TRUE,FALSE,FALSE,unassessed,1
+barrios_2026_gad7,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,,FALSE,FALSE,unassessed,1
+barrios_2026_mediq,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,,FALSE,FALSE,unassessed,1
 bartoli_2022_badge_notifications,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 baruah_2026_qfi,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 baruah_2026_qfta,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
@@ -1026,7 +1040,18 @@ bauwens_2022_technostress_inhibitors,core,item_response_warehouse_6,FALSE,TRUE,T
 bauwens_2022_work_pressure,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 baydhowi_2021_national_identity,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 baydhowi_2026_national_identity,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,,FALSE,FALSE,unassessed,1
+bayer_2026_cecsa,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+bayer_2026_csams,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+bayer_2026_csase,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+bayer_2026_etras_main,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+bayer_2026_etras_pilot,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+bayer_2026_ghq12,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+bayer_2026_kusiv3,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
 bayer_2026_migration_destinations,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+bayer_2026_police_trust_main,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+bayer_2026_police_trust_pilot,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+bayer_2026_values_consistency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+bayer_2026_values_importance,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
 baysan_2026_ai_attitudes,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 baysan_2026_self_directed_learning,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 bcti21_kay_2025,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -1197,6 +1222,7 @@ bi_2026_creative_ai_use,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE
 bi_2026_trust_calibration,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 bialowolski_2024_financial_literacy,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.333,TRUE,FALSE,TRUE,shipped,1
 bialowolski_2026_financial_literacy,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
+bian_2026_commonsense_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
 bicb-j_ishiguro_2025,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.273,FALSE,FALSE,FALSE,unassessed,2
 bieleke_2022_assess_anxiety,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.9,,FALSE,FALSE,unassessed,1
 bieleke_2022_assess_enjoyment,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.9,,FALSE,FALSE,unassessed,1
@@ -1217,6 +1243,11 @@ binningsbo_2025_party_platforms,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE
 binsuliman_2022_zbi,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 binus_2025_attitude,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 binus_2025_behavioural_intention,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+binus_2025_chatgpt_effort,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,,FALSE,FALSE,unassessed,1
+binus_2025_chatgpt_innovativeness,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,,FALSE,FALSE,unassessed,1
+binus_2025_chatgpt_intention,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,,FALSE,FALSE,unassessed,1
+binus_2025_chatgpt_performance,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,,FALSE,FALSE,unassessed,1
+binus_2025_chatgpt_social_influence,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,,FALSE,FALSE,unassessed,1
 binus_2025_effort_expectancy,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 binus_2025_facilitating_conditions,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 binus_2025_intention,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -1351,6 +1382,7 @@ bpaq_christopher_2024_promis,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,T
 bpaq_christopher_2024_pss10,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 bpaq_christopher_2024_scss,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 bps_boredom_bieleke2022,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,1,TRUE,FALSE,FALSE,withdrawn,1
+brabcova_2018_epilepsy_stigma,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.571,TRUE,FALSE,FALSE,unassessed,1
 bracic_2023_judge_fairness,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 bradleyterry2_cems,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 brain_hemisphere,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
@@ -1392,15 +1424,18 @@ brehm_2025_politicians_korea,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,
 brehm_2025_politicians_nk_migrants,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 breitenstein_2019_corrupt_mayors,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 bremer_2022_social_spending,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+brena_2018_sharks,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 brestovansky_2026_ethical_school_climate,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 breyer_2025_social_status,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 briganti_2019_csws,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,unassessed,1
 bringmann_2013_esm_mood,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,unassessed,1
+britofernandes_2020_outpatient_care,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 broadband_inventories,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 brooks_2026_mining_argentina,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 brouwer_2026_meat_justification,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 brouwer_2026_reading_emotions,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 brouwer_2026_state_self_regard,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+browning_2024_species_recovery,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 bruckmann_2020_ev_policy,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 bruckmann_2025_solar_abstention,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 brudek_2026_attitudes_ageing,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.714,TRUE,FALSE,FALSE,unassessed,1
@@ -1790,6 +1825,7 @@ castagnetto_2024_swls,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,T
 castanhosilva_2023_populism_us,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 castillo_2018_destination_image_q10,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 castillo_2018_destination_image_q13,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+castillo_2019_urdaibai_reserve,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 castro_2012_school_climate,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 castro_2012_school_satisfaction,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 caton_2025_sanction_vignettes,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -1818,6 +1854,7 @@ cdm_timss07,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRU
 cdm_timss11,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.231,TRUE,FALSE,FALSE,blocked,1
 cebeci_2023_crowdshipping_trust,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 cebul_2021_assurances,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+cehakova_2026_cloze_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,FALSE,FALSE,,not_applicable,1
 celik_2023_asi,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 celik_2023_marriage_attitude,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 celik_2026_academic_motivation,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,TRUE,shipped,0
@@ -1926,6 +1963,7 @@ che_2026_social_wellbeing,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TR
 che_2026_upward_social_comparison,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,excluded,1
 che_2026_upward_social_identity,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,excluded,1
 che_mood_2024_pvhs,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
+chee_2025_spelling_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
 chen2022_cls,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,withdrawn,1
 chen2022_sasc,core,item_response_warehouse_2,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,excluded,0
 chen2022_ses,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,TRUE,shipped,1
@@ -2000,6 +2038,7 @@ chen_2025_sdlr_response_level,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TR
 chen_2025_sdlr_self_efficacy,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 chen_2025_social_anxiety,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.375,,TRUE,FALSE,unassessed,1
 chen_2026_ai,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,1,TRUE,FALSE,FALSE,unassessed,1
+chen_2026_architectural_style,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 chen_2026_bat12,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 chen_2026_bi,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,1,TRUE,FALSE,FALSE,unassessed,1
 chen_2026_ch,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,1,TRUE,FALSE,FALSE,unassessed,1
@@ -2057,6 +2096,7 @@ chew_2016_dds17,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TR
 chew_2016_phq9,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 chewning_2024_campaign_volunteers,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 chexi_lin_2019,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,failed,1
+cheze_2026_biofuels,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 chhajer_2025_who5,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 chiba_2026_absolute_service_decrease,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 chiba_2026_cross_cultural_service,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
@@ -2370,6 +2410,7 @@ comeau_2015_home_energy_knowledge,core,item_response_warehouse_8,FALSE,TRUE,TRUE
 comeau_2015_information_trust,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,TRUE,TRUE,TRUE,shipped,1
 comeau_2015_participation_barriers,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,TRUE,TRUE,TRUE,shipped,1
 comeau_2015_provincial_process,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,TRUE,TRUE,TRUE,shipped,1
+computer_agent_arena_2024_2025,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 concretewords,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,blocked,1
 condon_2010_sapa_ipip,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 condon_2024_sapa_personality,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.857,FALSE,FALSE,TRUE,shipped,2
@@ -2438,6 +2479,7 @@ costa_2021_representation_vignette,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,T
 costa_2023_research_ethics,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 costa_gine_2023_wpt_matches,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,FALSE,FALSE,,not_applicable,1
 costello_2026_spane,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
+couchoux_2020_chipmunks,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 courbiere_2020_mar_attitudes,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 courbiere_2020_mar_couple,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 courbiere_2020_mar_feelings,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -2514,6 +2556,20 @@ cv_oasis_odsis_ppe_novak_2020_rses,core,item_response_warehouse,FALSE,TRUE,TRUE,
 cwalina_2023_affect,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,FALSE,unassessed,0
 cwalina_2023_covid_attitudes,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,FALSE,unassessed,0
 cwalina_2023_gcbs,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+czajkowski_2009_bialowieza_forest,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2011_student_operators,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2014_ni_beaches,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2014_podkowa_waste,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2014_polish_forests,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2016_mobile_operators,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2017_waste_contracts,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2019_social_norm_recycling,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2020_higher_education,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2022_outdoor_ads,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2022_outdoor_ads_popular,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2026_heritage_victoria,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2026_tatra_forests,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+czajkowski_2026_travel_time,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 dacorte_2025_dass_anxiety,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 dacorte_2025_dass_stress,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 dacorte_2025_resilience,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -2577,6 +2633,12 @@ darko_2025_interventions,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRU
 darko_2025_perceptions,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,TRUE,shipped,0
 darko_2025_reasons,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,TRUE,shipped,0
 darko_2025_rses,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,TRUE,shipped,0
+darnawan_2026_deception_risk,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,,FALSE,FALSE,unassessed,1
+darnawan_2026_info_quality,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,,FALSE,FALSE,unassessed,1
+darnawan_2026_intention,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,,FALSE,FALSE,unassessed,1
+darnawan_2026_interactivity,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,,FALSE,FALSE,unassessed,1
+darnawan_2026_perceived_security,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,,FALSE,FALSE,unassessed,1
+darnawan_2026_seller_trust,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,,FALSE,FALSE,unassessed,1
 darr_2026_engagement_news,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 darr_2026_good_conflict_news,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 darr_2026_solutions_news,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -2647,6 +2709,7 @@ debruin_2026_crisis_accountability,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,T
 decamp_2022_online_discussion,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
 deception_game,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.75,TRUE,FALSE,FALSE,excluded,1
 deception_professors,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,TRUE,TRUE,shipped,0
+decker_2021_cattle_vaccine,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 deckman_2022_genz_candidates,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 degirolamo_2022_brs,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.929,TRUE,TRUE,FALSE,unassessed,1
 degirolamo_2022_cmq,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.929,TRUE,TRUE,TRUE,shipped,1
@@ -2679,6 +2742,7 @@ dekruiff_2026_forests_poland,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,
 dekruiff_2026_forests_slovakia,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 delacruzvaldiviano_2024_djgls,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 delapena_2026_fscale,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
+delaplaza_2026_fluency_segments,core,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,none,,FALSE,FALSE,FALSE,unassessed,13
 delem_2026_osivq,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.857,TRUE,FALSE,FALSE,unassessed,1
 delem_2026_vviq,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.857,TRUE,FALSE,FALSE,unassessed,1
 deleon_villagran_2026_tmms24,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,TRUE,FALSE,FALSE,unassessed,0
@@ -2943,6 +3007,7 @@ duan_2026_csr_participation,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,
 duan_2026_csr_relevance,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 duan_2026_csr_transparency,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 duan_2026_csr_trust,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+dubois_2023_alpacafarm,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,TRUE,FALSE,,not_applicable,0
 duboz_2021_pss10,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,withdrawn,1
 duboz_2021_swls,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,withdrawn,1
 duc_2026_pirogov_perceptions,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
@@ -2972,7 +3037,9 @@ dufour_2024_biosecurity_yesno,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRU
 dufresne_2026_immigrant_drivers,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,TRUE,,not_applicable,0
 dukovska_2022_p2p_electricity,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,TRUE,,not_applicable,0
 dulger2024_wordcompletion,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
+dumas_2024_aut_fluency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,exact,1,,FALSE,FALSE,unassessed,6
 dumas_organisciak_2022,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
+dumas_organisciak_2022_aut_fluency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,exact,1,,FALSE,FALSE,unassessed,6
 duolingo_en_es__listen,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.364,FALSE,FALSE,FALSE,unassessed,2
 duolingo_en_es__reverse_tap,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.364,FALSE,FALSE,FALSE,unassessed,2
 duolingo_en_es__reverse_translate,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.364,FALSE,FALSE,FALSE,unassessed,2
@@ -3574,6 +3641,8 @@ eyrenci_2025_mental_health_literacy,core,item_response_warehouse_4,FALSE,TRUE,TR
 ezeala_2023_csas,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 fabbe_2025_refugee_sites_citizens,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 fabbe_2025_refugee_sites_councilors,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+faccioli_2018_mallorca_wetland,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+faccioli_2020_peatland_scotland,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 face_memory_amado_2024,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.9,FALSE,FALSE,FALSE,excluded,2
 face_memory_test,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,blocked,0
 faces_spanish_vegas_2022_faces,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,withdrawn,1
@@ -3651,6 +3720,7 @@ fauziah_2026_humble_leadership,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TR
 fauziah_2026_intrinsic_motivation,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.889,,FALSE,TRUE,shipped,1
 fauziah_2026_iwb,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.889,,FALSE,TRUE,shipped,1
 fauziah_2026_psych_safety,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.889,,FALSE,TRUE,shipped,1
+favati_2021_fowl_duels,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 favero_2020_covid_attitudes,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,TRUE,shipped,0
 favero_2020_prosocial_motivation,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,TRUE,shipped,0
 favero_2020_social_distancing,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,TRUE,shipped,0
@@ -3701,6 +3771,7 @@ feng2026_ec,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,T
 feng2026_intrinsic_motivation,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,excluded,1
 feng2026_perceived_ease_of_use,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,excluded,1
 feng2026_perceived_usefulness,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,excluded,1
+feng_2017_driving_anger,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.6,,FALSE,FALSE,unassessed,1
 feng_2023_fas,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
 feng_2024_org_support,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,FALSE,unassessed,0
 feng_2024_professional_development,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,FALSE,unassessed,0
@@ -3788,6 +3859,7 @@ fireservice_2025_res_team,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,T
 fireservice_2025_safety_behavior,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 fireservice_2025_uwes,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 firstborn_personality,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
+fischer_2015_ethiopia_hunting_trips,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 fischer_2018_eq5d5l,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 fischer_2018_promis29_anxiety,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,TRUE,FALSE,FALSE,unassessed,0
 fischer_2018_promis29_depression,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,TRUE,FALSE,FALSE,unassessed,0
@@ -3817,6 +3889,12 @@ fivpei_perrig_2023_pxi,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TR
 flegr_2021_pss,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 flegr_2021_stai_trait,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 flegr_2026_mspaq,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.875,TRUE,FALSE,FALSE,unassessed,1
+flogie_2026_ai_capability,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+flogie_2026_ai_ethics_discomfort,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+flogie_2026_ai_governance,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+flogie_2026_influence,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+flogie_2026_leadership_encouragement,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+flogie_2026_responsibility,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
 flores_2025_gasoline_brands,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,TRUE,,not_applicable,0
 floreskanter_2021_cerq,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 floresmacias_2022_militarization,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -3861,6 +3939,8 @@ fong_2023_ssqol12,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,
 footballcharts_2023_2026,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 footbayes_england,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,FALSE,FALSE,,not_applicable,1
 footbayes_italy,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,FALSE,FALSE,,not_applicable,1
+forbregd_2021_definitions_educators,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,FALSE,,not_applicable,0
+forbregd_2021_definitions_mathematicians,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,FALSE,,not_applicable,0
 forrest_2021_family_belonging_child,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 forrest_2021_family_belonging_proxy,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 forrest_2021_family_involve_child,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -3884,6 +3964,8 @@ forrest_2021_strength_proxy,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,
 forster_2024_hiring_vignettes,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 forthmann-2024-cleverness_ratings,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.25,FALSE,FALSE,FALSE,excluded,2
 forthmann-2024-creative_quality,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.211,FALSE,FALSE,FALSE,excluded,2
+forthmann_2024_aut_fluency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,1,,FALSE,FALSE,unassessed,6
+forthmann_2024_verbal_fluency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,1,,FALSE,FALSE,unassessed,6
 forycka_2022_mbi_gss,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 forycka_2022_mswbi,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 forycka_2022_rs14,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
@@ -4050,6 +4132,7 @@ gao_2026_pocket_park_paq,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRU
 gao_2026_pocket_park_sound_sources,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 gapinski_2021_river_large_wood,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 garbe_2025_digital_id,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+garcia_perez_2025_fluency_segments,core,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,none,,FALSE,FALSE,FALSE,unassessed,13
 garcia_ull_2026_compliance,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 garcia_ull_2026_measure_agreement,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 garcia_ull_2026_perceived_surveil,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -4172,6 +4255,8 @@ ghosn_2021_refugee_return,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,
 ghulman_2025_saudi_knowledge,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 giannoni_2025_firm_jobs,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 gidengil_2022_executive_aggrandizement,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+giffoni_peixoto_2026_ravlt,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,0.889,,FALSE,FALSE,unassessed,7
+giffoni_peixoto_2026_verbal_fluency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,0.875,,FALSE,FALSE,unassessed,7
 gift_2025_speech_scandals,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 gigantesco_2021_epds,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.75,,FALSE,FALSE,unassessed,1
 gigantesco_2021_phq9,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.75,,FALSE,FALSE,unassessed,1
@@ -4424,6 +4509,7 @@ goldberg_2025_minipublics_finland,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TR
 goldberg_2025_minipublics_ireland,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,,TRUE,,not_applicable,0
 goldberg_2025_minipublics_usa,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,,TRUE,,not_applicable,0
 goldfarb_2026_aviation_fuel,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+golebiowska_2020_electricity_contracts,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 golzar_2024_teacher_burnout,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,TRUE,FALSE,unassessed,0
 golzar_2024_teacher_grit,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 golzar_2024_teacher_motivation,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,FALSE,unassessed,0
@@ -4659,6 +4745,11 @@ haddara_2022_majority,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,T
 hadden_2026_energy_india,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 hadden_2026_energy_south_africa,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 hadden_2026_energy_turkey,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+hadi_2026_competence,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+hadi_2026_contextual_motivation,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+hadi_2026_growth_motivation,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+hadi_2026_innovative_behavior,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+hadi_2026_servant_leadership,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 hads_multilcirt,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 hadzibajramovic_2022_bat23,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 haehner_2026_personality_subsaharan_b2i,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.333,TRUE,FALSE,FALSE,unassessed,1
@@ -4751,8 +4842,15 @@ hangui_2026_motive_strategic,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE
 hangui_2026_motive_values,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 hangui_2026_purchase_intention,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 hangui_2026_skepticism,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+hanh_2026_attitude,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,,FALSE,FALSE,unassessed,1
+hanh_2026_behavior,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,,FALSE,FALSE,unassessed,1
+hanh_2026_intention,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,,FALSE,FALSE,unassessed,1
+hanh_2026_perceived_control,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,,FALSE,FALSE,unassessed,1
+hanh_2026_subjective_norm,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,,FALSE,FALSE,unassessed,1
 hankinson_2024_housing_compensation,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 hankla_2022_bihar_candidates,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+hanley_2010_hen_harriers,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+hanley_2017_emotions_beach,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 hannachi_2025_eco_anxiety_affect,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 hannachi_2025_eco_anxiety_cas,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 hannachi_2025_eco_anxiety_cope,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,blocked,0
@@ -5067,6 +5165,7 @@ hollis_2021_critical_thinking_disp,core,item_response_warehouse_13,FALSE,TRUE,TR
 hollis_2021_epistemic_orientation,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
 hollis_2021_narrative_transport,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
 holloway_2025_indigenous_candidates,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,TRUE,,not_applicable,0
+holt_2024_climate_literacy_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,FALSE,FALSE,,not_applicable,1
 holtmaat_2026_climate_adaptation,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 holzknecht_2022_listening,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,TRUE,FALSE,unassessed,0
 hoorani_2022_child_help,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,withdrawn,0
@@ -5168,6 +5267,15 @@ hua_2023_efl_academic_procrastination,core,item_response_warehouse_4,FALSE,TRUE,
 hua_2023_efl_academic_self_concept,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 hua_2023_efl_course_experience,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 hua_2023_efl_study_engagement,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,blocked,0
+hua_2026_vr_ae,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+hua_2026_vr_cr,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+hua_2026_vr_ease_of_use,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+hua_2026_vr_es,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+hua_2026_vr_flow,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+hua_2026_vr_intention,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+hua_2026_vr_pe,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+hua_2026_vr_ti,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+hua_2026_vr_usefulness,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 huang_2016_bdi2,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 huang_2016_cesd,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 huang_2016_neo_conscientious,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,excluded,0
@@ -5229,6 +5337,11 @@ huidobro_2026_coalition_partner,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE
 huisa_2026_physical_activity,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 huisa_2026_rosenberg,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 hultinrosenberg_2022_voting_rights,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+humaine_2025_communication,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+humaine_2025_core,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+humaine_2025_interaction,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+humaine_2025_overall,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+humaine_2025_trust,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 humayun_2026_collab_crafting,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 humayun_2026_living_calling,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 humayun_2026_team_performance,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -6044,6 +6157,7 @@ jiang_2026_work_engagement,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,T
 jiao_2024_computer_skills,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 jiao_2024_eheals,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 jiao_2024_vaccine_conspiracy,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+jiao_2024_vaccine_knowledge_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
 jie_2024_psqi,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 jimenezherrera_2022_moral_sensitivity,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 jin_2024_communication_effect,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -6100,6 +6214,8 @@ jones_2026_trust_actors,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE
 jongchidklang_2026_tails_knowledge,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.875,TRUE,FALSE,FALSE,unassessed,1
 jongchidklang_2026_tails_ns,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.875,TRUE,FALSE,FALSE,unassessed,1
 joo_2026_descriptive_rep,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+joon_2026_co2_storage_ch,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+joon_2026_co2_storage_cn,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 jordan_2020_burnout,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,TRUE,TRUE,shipped,1
 jordan_2020_mindfulness,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,TRUE,shipped,1
 jordan_2020_pss10,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,TRUE,FALSE,blocked,1
@@ -6172,6 +6288,8 @@ kamijo_2025_loyalty,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TR
 kamijo_2025_machiavellianism,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kamijo_2025_narcissism,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kamijo_2025_psychopathy,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+kamper_2026_fair_use_study1,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+kamper_2026_fair_use_study2,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 kamwa_2017_fortdefrance_borda4,rank,irw_rank,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 kamwa_2017_fortdefrance_irv,rank,irw_rank,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 kamwendo_2021_detergent_ranking,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -6225,6 +6343,8 @@ karajko2025_ai_risk,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRU
 karajko2025_ai_trust,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,TRUE,FALSE,TRUE,shipped,1
 karas_2022_cetscale_en,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 karas_2022_cetscale_pl,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+karasekreter_2026_comprehension_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
+karasekreter_2026_sentence_ease,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,TRUE,FALSE,,not_applicable,0
 karawekpanyawong_2021_chalder,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 karawekpanyawong_2021_phq9,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 karawekpanyawong_2021_qlq_c30,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -6273,6 +6393,7 @@ kataria_2026_flourishing,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TR
 kataria_2026_human_ai_collab,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kato_2025_candidates_jan22,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 kato_2025_candidates_mar22,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+kautto_2022_fluency_segments,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,exact,1,,FALSE,FALSE,unassessed,6
 kawakami_2020_dass21,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,FALSE,unassessed,1
 kawakami_2020_jcq,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,FALSE,unassessed,1
 kawakami_2020_k6,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,FALSE,unassessed,1
@@ -6296,6 +6417,7 @@ kazarovytska_2026_ingroup_event_threat,core,item_response_warehouse_6,FALSE,TRUE
 kazarovytska_2026_ingroup_event_valence,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.786,TRUE,FALSE,FALSE,unassessed,1
 kazarovytska_2026_ingroup_scales,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.8,TRUE,FALSE,FALSE,unassessed,1
 keller_2016_odor_ratings,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,exact,0.364,,FALSE,FALSE,unassessed,7
+keller_2026_pupil_grading,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 kellstedt_2017_civic_action,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 kellstedt_2017_climate_effects,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 kellstedt_2017_competence,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
@@ -6486,6 +6608,7 @@ kirkland_2015_panas,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRU
 kirkland_2015_shs,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kirkland_2018_candidates_mturk,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 kirkland_2018_candidates_yougov,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+kisfalusi_2025_test_grading,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 kitayama_2022_hweat,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 kitayama_2022_hweat_retest,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 kjoller_2025_council_positions,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -6608,6 +6731,7 @@ krakowski_2023_violence,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,
 kramer_2023_efct,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,TRUE,FALSE,unassessed,0
 kramer_2023_gfmt2sa,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kramon_2025_democratic_innovations,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+kreft_2026_colour_matching_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
 krejcova_2025_heas,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kreps_2020_covid_vaccine,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 kreps_2021_vaccine_incentives,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -6669,6 +6793,7 @@ kuo_2025_ai_intention_to_use,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRU
 kuo_2025_ai_learning_attitude,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kuo_2025_ai_perceived_usefulness,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kurach2026_financial_literacy,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,unassessed,1
+kurczewska_2020_medication_forms,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 kurniawan_2024_attitude,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kurniawan_2024_cr,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 kurniawan_2024_online_shopping_behavior,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -6740,6 +6865,7 @@ lara_2022_cfq_g78,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,
 lara_2022_sce_g56,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 lara_2022_sce_g78,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 lara_2024_equality_mobility,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+lariviere_2014_coral_norway,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 larsen_2024_apartment_opposition,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 larsen_2025_welfare_chauvinism,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 larsen_2026_local_preservation,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -7146,6 +7272,7 @@ lin_2026_aiagent_shared_purchase,core,item_response_warehouse_12,FALSE,TRUE,TRUE
 lin_2026_aiagent_usefulness,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 lin_2026_aiagent_visibility,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 lin_2026_depression,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+lin_2026_emi_courses,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 lin_2026_flow_trait,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 lin_2026_harmonious_passion,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 lin_2026_sport_participation,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -7155,6 +7282,7 @@ lindstrom2021_collective_narcissism,core,item_response_warehouse_2,FALSE,TRUE,TR
 lindstrom2021_honesty_humility,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,blocked,0
 lindstrom2021_team_identification,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 lindstrom2021_violent_intentions,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
+lipovac_2022_handrail_materials,rank,irw_rank,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 lipps_2025_border_measures,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 lischer_2021_phq4,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
 lithuania_2012_nssa_g04_mat,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.667,TRUE,FALSE,FALSE,unassessed,1
@@ -7284,6 +7412,7 @@ liu_2026_genai_independent_judgment,core,item_response_warehouse_12,FALSE,TRUE,T
 liu_2026_genai_institutional_support,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.3,TRUE,FALSE,FALSE,unassessed,1
 liu_2026_genai_use,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.3,TRUE,FALSE,FALSE,unassessed,1
 liu_2026_germane_load,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.909,,FALSE,FALSE,unassessed,1
+liu_2026_image_fusion,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 liu_2026_instructor_identity,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,TRUE,,not_applicable,0
 liu_2026_intrinsic_load,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.909,,FALSE,FALSE,unassessed,1
 liu_2026_moral_disengagement,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.429,TRUE,TRUE,FALSE,unassessed,1
@@ -7635,6 +7764,10 @@ mairean_2024c_des,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,
 mairean_2024c_ices,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 majeed_2024_luxury_purchase,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 makai_2023_entrepreneurial_transdanubia,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,withdrawn,1
+makesh_2023_anger_expression,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.75,,FALSE,FALSE,unassessed,1
+makesh_2023_driving_anger,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.75,,FALSE,FALSE,unassessed,1
+makesh_2023_empathy,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.75,,FALSE,FALSE,unassessed,1
+makesh_2023_forgiveness,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.75,,FALSE,FALSE,unassessed,1
 makkiyah_2023_eq,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,TRUE,shipped,1
 makkiyah_2023_gse,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,TRUE,shipped,1
 makkiyah_2023_motivation,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,TRUE,shipped,1
@@ -7793,6 +7926,7 @@ martin_2021_mspss,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,
 martin_2021_ohq,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.632,TRUE,FALSE,FALSE,unassessed,1
 martin_2021_pet_attitude,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.632,TRUE,FALSE,FALSE,unassessed,1
 martin_2021_pet_commitment,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.632,TRUE,FALSE,FALSE,unassessed,1
+martin_rey_2023_fluency_segments,core,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,none,,FALSE,FALSE,FALSE,unassessed,13
 martindelcampo_2020_aq,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 martindelcampo_2020_avs,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 martindelcampo_2020_cvcv,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
@@ -7941,6 +8075,7 @@ mclean_2022_psps,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,T
 mclean_2022_rses,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 mcmi_mokken,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,TRUE,FALSE,FALSE,unassessed,1
 mcmurry_2022_identity_ranking,rank,irw_rank,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+mcqueen_2026_shirt_laundering,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 mealor_2016_scsq,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 meco_l1_comprehension,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,TRUE,TRUE,shipped,0
 mede_2025_clim_emotions,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
@@ -8020,6 +8155,7 @@ mendezlopez_2023_multicage_ict,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TR
 mendezlopez_2023_phq9,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 mendezlopez_2023_rses,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 mendezlopez_2023_soc13,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+mendoza_2026_crop_channels,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 meng-competitiveness-2023,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.176,FALSE,FALSE,FALSE,unassessed,2
 meng_2017_referent_assignment,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 meng_2023_generative_art,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
@@ -8195,6 +8331,7 @@ minozzo_2026_purchase_intention,core,item_response_warehouse_10,FALSE,TRUE,TRUE,
 minozzo_2026_sensory_cues,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 minozzo_2026_sustainability,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 minozzo_2026_wtp,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
+miriti_2026_ipm_farmers,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 mironshatz_2015_child_wishes,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 mironshatz_2015_day_type_affect,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 mironshatz_2015_happiness_beliefs,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,TRUE,shipped,1
@@ -8363,6 +8500,7 @@ morgan_2026_music_personality_bfi,core,item_response_warehouse_2,FALSE,TRUE,TRUE
 morgan_2026_music_personality_music_activity,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,FALSE,FALSE,TRUE,shipped,1
 morgan_2026_music_personality_pvq,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,FALSE,FALSE,FALSE,unassessed,1
 morgan_2026_music_personality_stompr,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,FALSE,FALSE,TRUE,shipped,1
+moro_2013_serengeti_bushmeat,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 morote_2017_rsa,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 morse_2020_activity_change,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 morse_2020_nature_values,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -8449,6 +8587,7 @@ muscio_2022_drivers,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRU
 muscio_2022_obstacles,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.833,TRUE,FALSE,FALSE,unassessed,1
 muscio_2022_phd_rating,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.833,TRUE,FALSE,FALSE,unassessed,1
 muscio_2022_university_env,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.833,TRUE,FALSE,FALSE,unassessed,1
+music_arena_2025_2026,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 musifeast17_vanderwalle_2025,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.909,TRUE,FALSE,FALSE,blocked,1
 muslih_2024_rses,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 muthulingam_2025_content_quality,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -9197,6 +9336,7 @@ paiva_2025_performance_expectancy,core,item_response_warehouse_10,FALSE,TRUE,TRU
 paiva_2025_social_influence,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 paiva_2025_willingness_to_accept,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 pajnkihar_2017_cnpi,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
+pakalniete_2017_latvia_marine,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 pakpour_2023_ehealth_literacy,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 pakpour_2023_helia,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 pakseresht_2021_gmfood_risk_ranking,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,TRUE,shipped,1
@@ -9263,6 +9403,7 @@ paramartha_2026_feedback_literacy,core,item_response_warehouse_7,FALSE,TRUE,TRUE
 paramartha_2026_language_mindsets,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 paramartha_2026_metacognitive_awareness,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 parc_balaji_2017,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.833,TRUE,FALSE,FALSE,unassessed,1
+pardocebrian_2026_epds,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.375,,FALSE,FALSE,unassessed,1
 pardosprado_2026_nhs_tax,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 parental_text_intervention,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,blocked,0
 parentalempathy_gonzalez_2021_empatea_child_pilot,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,excluded,0
@@ -9384,6 +9525,9 @@ perezsanchez_2025_spaverb_ld,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRU
 pereztroncoso_2021_pers_nutrition,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 perfectionismlit_2021_engagement,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,TRUE,shipped,1
 perfectionismlit_2021_prepost,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
+periasamy_2026_academic_stress,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.333,TRUE,FALSE,FALSE,unassessed,1
+periasamy_2026_mbiss,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.333,TRUE,FALSE,FALSE,unassessed,1
+periasamy_2026_self_efficacy,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.333,TRUE,FALSE,FALSE,unassessed,1
 perino_2023_meat_tax,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 perlstein_2025_risk_conversations,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 perna_2025_healthcare_be,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,,TRUE,,not_applicable,0
@@ -9404,6 +9548,9 @@ personalitychange_kramer_2025_si,core,item_response_warehouse_4,FALSE,TRUE,TRUE,
 personalitychange_kramer_2025_swls,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.333,TRUE,FALSE,FALSE,unassessed,1
 persuade_learningagency_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,FALSE,FALSE,,not_applicable,1
 pertiwi_2025_educational_fashion,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+pertiwi_2026_critical_thinking,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.333,,FALSE,FALSE,unassessed,1
+pertiwi_2026_genai_dependency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.333,,FALSE,FALSE,unassessed,1
+pertiwi_2026_task_performance,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.333,,FALSE,FALSE,unassessed,1
 perttula_2026_climate_anxiety,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 perttula_2026_climate_behavior,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 perttula_2026_climate_experience,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -9524,6 +9671,10 @@ phillips_2023_pandemic_emotional,core,item_response_warehouse_11,FALSE,TRUE,TRUE
 phillips_2023_pandemic_stress,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 phillips_2023_rumination,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 phillips_2025_political_violence,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+phoebe_2026_affiliate_marketing,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.375,TRUE,FALSE,FALSE,unassessed,1
+phoebe_2026_consumer_trust,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,TRUE,FALSE,FALSE,unassessed,1
+phoebe_2026_purchase_decision,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,TRUE,FALSE,FALSE,unassessed,1
+phoebe_2026_user_content,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,TRUE,FALSE,FALSE,unassessed,1
 phq9_xiong_2025,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,TRUE,shipped,1
 phq_brummerhoffman_2021,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,0.667,TRUE,FALSE,TRUE,shipped,2
 phq_insomnia_wang2025,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,1,FALSE,FALSE,TRUE,shipped,2
@@ -9613,7 +9764,9 @@ piotrowski_2024_ipip_bfm20,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,T
 piotrowski_2024_pba,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.273,TRUE,FALSE,FALSE,unassessed,1
 piotrowski_2024_umics,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.273,TRUE,FALSE,FALSE,unassessed,1
 pirlsmissing_sirt,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+pisanu_2026_verbal_fluency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,6
 piterova-slovak-science-related-populism,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,0.111,FALSE,FALSE,FALSE,done_not_shipped,3
+pitman_2016_ecoliteracy_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,FALSE,FALSE,,not_applicable,1
 pklmart_pickleball_2021_2025,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,FALSE,TRUE,,not_applicable,1
 pks_probability,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,TRUE,shipped,1
 placepulse2_beautiful,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,FALSE,FALSE,,not_applicable,1
@@ -9762,6 +9915,7 @@ preschool_sel_htks,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,T
 preschool_sel_pl,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 preschool_sel_wj,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,withdrawn,0
 presenteeism_golz_2024,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
+preset_arena_2023,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 pretorius_2026_lec_weighted,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 pretorius_2026_mlq,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 pretorius_2026_sprint8,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -10136,6 +10290,9 @@ ramos_2021_proof_explanation,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRU
 randomness_angelike_2024_conscientiousness,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.273,TRUE,FALSE,FALSE,unassessed,1
 randomness_angelike_2024_ncs,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,0.273,TRUE,FALSE,FALSE,unassessed,1
 rapallini_2023_raven,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,TRUE,FALSE,unassessed,0
+rapidata_t2v_alignment,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+rapidata_t2v_coherence,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+rapidata_t2v_preference,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 rapm_poulton_2022_timed,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,TRUE,FALSE,FALSE,excluded,0
 rapm_poulton_2022_untimed,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,excluded,0
 raschmix_rost2_sim,sim,irw_simsyn,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,,,not_applicable,0
@@ -11120,7 +11277,7 @@ reidinger_2026_committee_decisions,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,T
 reijnders_2025_cocreation,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 reinecke_2018_online_vigilance,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
 reinhardt_2023_counterfeit_attitude,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.875,TRUE,TRUE,TRUE,shipped,1
-reinhardt_2023_honesty_humility,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.875,TRUE,TRUE,TRUE,shipped,1
+reinhardt_2023_honesty_humility,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.875,TRUE,TRUE,FALSE,withdrawn,1
 reinhardt_2023_integrity,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.875,TRUE,FALSE,TRUE,shipped,1
 reinhardt_2023_materialism,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.875,TRUE,FALSE,TRUE,shipped,1
 reinhardt_2023_risk_aversion,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.875,TRUE,FALSE,TRUE,shipped,1
@@ -11152,6 +11309,11 @@ ren_2026_amoral_management,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,T
 ren_2026_creative_unethicality,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 ren_2026_job_creativity_requirement,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 ren_2026_moral_decoupling,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+ren_2026_mr_cognitive_load,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+ren_2026_mr_ease_of_use,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+ren_2026_mr_intention,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+ren_2026_mr_learning_outcomes,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
+ren_2026_mr_task_tech_fit,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,1
 rendra_2026_ease_of_use,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 rendra_2026_trust,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 rendra_2026_usage_intention,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -11520,6 +11682,7 @@ sabfi2_gallardo_pujol_2018_trust,core,item_response_warehouse,FALSE,TRUE,TRUE,TR
 sabrina_2026_cesd10,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.188,,FALSE,FALSE,unassessed,1
 sabrina_2026_gad7,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.188,,FALSE,TRUE,shipped,1
 sabrina_2026_k10,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.188,,FALSE,FALSE,unassessed,1
+sackey_2025_meat_preferences,rank,irw_rank,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 sadeghi_2017_contrast,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.4,TRUE,FALSE,FALSE,unassessed,1
 sadish_2021_covid_beliefs,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,TRUE,FALSE,unassessed,0
 sadish_2021_covid_symptoms,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -11702,6 +11865,9 @@ sawatzky_2025_qollti_f,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,
 sbd_smith_2020,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 scarpa_2023_nfm_contracts,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 scarpa_2023_nfm_corridors,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+scasny_2017_climate_policy_cz,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+scasny_2017_climate_policy_gb,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+scasny_2017_climate_policy_pl,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 scattolin_2022_bcq,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.714,TRUE,TRUE,FALSE,unassessed,1
 scattolin_2022_esss,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.714,TRUE,FALSE,FALSE,unassessed,1
 scattolin_2022_mim,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.714,TRUE,FALSE,FALSE,unassessed,1
@@ -11762,6 +11928,7 @@ schulz_2020_housework_sharing,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,
 schwartz_2020_audience_costs_mturk,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 schwartz_2020_audience_costs_tess,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 schwoerer_2022_salmon_permits,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+sciarena_2025,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,TRUE,FALSE,,not_applicable,0
 science_ltm,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 scoliosis_dueber,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,FALSE,FALSE,FALSE,unassessed,1
 scottbuechler_2024_dac_siting,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -11903,6 +12070,7 @@ sedu_2025_paebesalfa_g02_lp,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE
 sedu_2025_paebesalfa_g02_lp_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,,TRUE,FALSE,,not_applicable,6
 sedu_2025_paebesalfa_g02_mt,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,0.6,TRUE,FALSE,FALSE,unassessed,7
 sedu_2025_paebesalfa_g02_mt_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,,TRUE,FALSE,,not_applicable,6
+seex_2022_lemurs,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 segovia_2020_candidate_emotions,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 seitz_2024_artist_vaccine_job,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 sejna_2025_academic_self_concept,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,TRUE,FALSE,unassessed,0
@@ -12057,6 +12225,9 @@ shen_2026_cdrisc,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,T
 shen_2026_self_control,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 shen_2026_smartphone_addiction,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 shen_2026_social_adaptability,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
+sheng_2023_cow_lameness,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
+sheng_2024_cow_replacements,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
+sheng_2025_cow_lameness,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 shi2024_sas,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,excluded,1
 shi2024_ysq_adolescent,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 shi2024_ysq_parent,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
@@ -12135,6 +12306,7 @@ sierakowska_2022_gses,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,T
 sierakowska_2022_minicope,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.909,,FALSE,FALSE,unassessed,1
 sierakowska_2022_pss10,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.909,,FALSE,FALSE,unassessed,1
 sievert_2024_burden_perceptions,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+signorello_2026_etna_vineyards,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 siguenza_2025_ucla,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,TRUE,FALSE,unassessed,0
 sijbrandij_2018_eq5d5l,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 sijbrandij_2018_whoqol_bref,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -12158,6 +12330,14 @@ simanjuntak_2026_waste_behavior,core,item_response_warehouse_10,FALSE,TRUE,TRUE,
 simard_2018_epm_behavior,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,excluded,1
 simo_sanz_2018_spai,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 simsalrbim_human,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,TRUE,TRUE,TRUE,shipped,1
+sinaga_2026_ca,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+sinaga_2026_effort_expectancy,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+sinaga_2026_facilitating_conditions,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+sinaga_2026_hedonic_motivation,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+sinaga_2026_performance_expectancy,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+sinaga_2026_social_influence,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+sinaga_2026_tci,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
+sinaga_2026_trust,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
 sinaii_2025_nih_heals,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 sinche_2017_skill_development,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 sinche_2017_skill_importance,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
@@ -12177,6 +12357,7 @@ singh_2026_cpb,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TR
 singh_2026_edp,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 singleton_2021_carbon_reduction,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 singleton_2021_roundabout_bicycle,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+sinh_2025_pss10,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 sinniah_2022_autonomy,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 sinniah_2022_classroom_environment,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 sinniah_2022_code_of_conduct,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -12283,6 +12464,7 @@ snagovsky_2020_candidates_australia,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,
 sned_bendall_2024,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.909,FALSE,FALSE,TRUE,shipped,2
 sobczak_2024_bmast,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,FALSE,unassessed,0
 sobczak_2024_dddt,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+sobolewski_2018_mobile_operators,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 social_media_godard_2026_msfu,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,FALSE,FALSE,FALSE,unassessed,1
 social_media_godard_2026_paum,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,FALSE,FALSE,FALSE,unassessed,1
 socialstereotype_hughes_2025_judgement,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,0.333,TRUE,FALSE,TRUE,shipped,2
@@ -12371,6 +12553,7 @@ sorokowska_2024_fns_parent,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,
 sorokowska_2024_odor_identification,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 sorokowska_2024_odor_liking,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 sorokowska_2024_parent_general_neophobia,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+souza_ratti_2026_threshold_bonus,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 soylu_2025_mfs,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.923,FALSE,FALSE,FALSE,unassessed,2
 spain_2011_immigrant_catalan,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 spain_2011_immigrant_citizenship,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -12673,6 +12856,7 @@ spelling_assessment_study1,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRU
 spelling_assessment_study2,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,0.75,FALSE,FALSE,TRUE,shipped,3
 spexoto_2016_casq,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 spidersbat_grill2024,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,unassessed,1
+spigarelli_2026_action_naming_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
 spilker_2016_pta_partners_costa_rica,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 spilker_2016_pta_partners_nicaragua,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 spilker_2018_trade_costa_rica,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -12725,10 +12909,12 @@ stein_2024_help_ld,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRU
 stein_2024_help_naming,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.556,TRUE,TRUE,FALSE,unassessed,1
 steinberg_2023_mentalizing_momentary,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 stenhouse_2026_math_anxiety,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.6,FALSE,FALSE,TRUE,shipped,2
+stephenson_2022_school_choice,rank,irw_rank,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 sterner_2026_epq,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 sterner_2026_sds,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 sterner_2026_sim_satisfaction,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 sterner_2026_sim_self_confidence,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+stiennon_2020_tldr_summaries,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,TRUE,FALSE,,not_applicable,0
 stiglic_2019_wemwbs,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 stoetzer_2023_covid_triage_br,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,,TRUE,,not_applicable,0
 stoetzer_2023_covid_triage_de,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,,TRUE,,not_applicable,0
@@ -13027,6 +13213,7 @@ tammilehto_2022_ipip_neuroticism,core,item_response_warehouse_5,FALSE,TRUE,TRUE,
 tammilehto_2022_state_attachment,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 tan_2026_rsebis,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 tan_2026_stem_technology_integration,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
+tanaka_2026_child_poverty_policy,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 tanck_2021_bcq,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.8,TRUE,FALSE,FALSE,unassessed,1
 tanck_2021_edeq,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.8,TRUE,FALSE,FALSE,blocked,1
 tandoh_2022_c,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -13091,6 +13278,10 @@ tanuwijaya_2025_security,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRU
 tanuwijaya_2025_service,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 tanuwijaya_2025_trust,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 tao_2026_mpai,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
+tapullimamori_2026_ai_dependence,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.333,TRUE,FALSE,FALSE,unassessed,1
+tapullimamori_2026_ai_use,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.333,TRUE,FALSE,FALSE,unassessed,1
+tapullimamori_2026_gaais,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.333,TRUE,FALSE,FALSE,unassessed,1
+tarling_2017_safety_climate,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.75,TRUE,FALSE,FALSE,unassessed,1
 tasaygar_2025_bai,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,unassessed,1
 tasaygar_2025_sdasi,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,excluded,1
 tasic_2020_bf2,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -13161,6 +13352,7 @@ teriba_2026_mindset_intelligence,core,item_response_warehouse_8,FALSE,TRUE,TRUE,
 teriba_2026_self_compassion,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 teriba_2026_sport_satisfaction,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 teriba_2026_wellbeing_who5,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
+ternero_leon_2026_fluency_segments,core,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,none,,FALSE,FALSE,FALSE,unassessed,13
 teshome_2021_pss10,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,blocked,0
 test_taking_patterns_over_time,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.6,FALSE,FALSE,FALSE,excluded,2
 thai_2021_government_support,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -13405,6 +13597,7 @@ torok_2025_news_consumption,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,
 torok_2025_news_source_frequency,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 torok_2025_news_source_trust,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 torok_2025_social_media_effects,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
+torrance_2018_written_naming_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
 torun_2026_academic_procrastination,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 torun_2026_bis11,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 torun_2026_ok,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -13422,6 +13615,16 @@ tothe_2021_program_quality,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,T
 tothe_2021_social_factors,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 tothe_2021_study_motivation,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 tothe_2021_study_satisfaction,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
+tournesol_2026_backfire_risk,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+tournesol_2026_better_habits,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+tournesol_2026_diversity_inclusion,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+tournesol_2026_engaging,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+tournesol_2026_entertaining_relaxing,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+tournesol_2026_importance,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+tournesol_2026_largely_recommended,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+tournesol_2026_layman_friendly,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+tournesol_2026_pedagogy,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+tournesol_2026_reliability,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 tpi_vangsness_2019,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,1,FALSE,FALSE,FALSE,withdrawn,2
 traba_2026_affect,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 traba_2026_ag,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -13592,6 +13795,7 @@ tuason_2021_sense_of_agency,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,
 tuason_2021_wellbeing,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,blocked,0
 tucker_2018_twosemald,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.308,TRUE,TRUE,FALSE,unassessed,1
 tucker_2019_mald,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.286,,TRUE,FALSE,unassessed,1
+tuhkanen_2016_estonian_marine,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 tung_2026_financial_literacy,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 turcsan_2020_dog_dpq,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,unassessed,1
 turnbulldugarte_2022_surrogacy,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -13705,6 +13909,11 @@ uti_newlands_2023_rutiiq,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRU
 uti_newlands_2023_uclals,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,TRUE,FALSE,FALSE,unassessed,0
 uti_newlands_2023_wpai,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,TRUE,TRUE,TRUE,shipped,0
 uzdil_2023_soc13,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
+valasiuk_2017_bialowieza_by,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+valasiuk_2017_bialowieza_pl,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+valasiuk_2018_fulufjallet_no,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+valasiuk_2018_fulufjallet_se,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+valcarcel_2024_fluency_segments,core,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,none,,FALSE,FALSE,FALSE,unassessed,13
 valdivia_2023_oms,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,TRUE,shipped,0
 valence_kyrolainen_2021,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 valenciano_2022_paqc,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
@@ -13730,6 +13939,10 @@ van_beveren_2019_cdi,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TR
 van_beveren_2019_feelkj,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,TRUE,FALSE,unassessed,0
 van_beveren_2019_panasc,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,TRUE,FALSE,unassessed,0
 van_der_donk_2019_bdi,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
+vancalster_2024_d2_commissions,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,1,,FALSE,FALSE,unassessed,6
+vancalster_2024_d2_correct,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,1,,FALSE,FALSE,unassessed,6
+vancalster_2024_d2_omissions,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,1,,FALSE,FALSE,unassessed,6
+vancalster_2024_d2_processed,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,index,1,,FALSE,FALSE,unassessed,6
 vancranenburgh_2018_value_of_time,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 vanderdoes_2021_pb_cost,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 vanderdoes_2021_pb_location,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -13804,6 +14017,7 @@ verhagen_2025_robot_satisfaction,core,item_response_warehouse_11,FALSE,TRUE,TRUE
 verhagen_2025_store_satisfaction,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 verhagen_2025_store_technology_fit,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 verhagen_2025_task_technology_fit,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+verma_2026_forensic_knowledge_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
 verma_2026_income_security,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 verma_2026_occupational_safety,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 verma_2026_op,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -13845,6 +14059,7 @@ vila_lopez_2023_purchase_intention,core,item_response_warehouse_7,FALSE,TRUE,TRU
 vilaca_2024_corruption_crusaders,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 vilela_estrada_2025_hads,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 viljoen_2021_ecg_context,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
+vilkaitelozdiene_2019_associations_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
 vilkaitevaitone_2026_argument_strength,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 vilkaitevaitone_2026_ewom_adoption,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 vilkaitevaitone_2026_ewom_credibility,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -13859,6 +14074,7 @@ villarrealzegarra2026_trif,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,T
 villarrealzegarra_2025_eguiq,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 villarrealzegarra_2025_heas,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 villarrealzegarra_2025_phq4,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+villarrealzegarra_2026_esep,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 vinasvelazquez_2022_vsabhc,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 visconti_2021_chile_candidates,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,ambiguous,,,TRUE,,not_applicable,0
 visconti_2022_flood_candidates,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
@@ -13937,6 +14153,7 @@ walton_2023_wfc,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TR
 wan_sulaiman_2023_cyberbullying,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 wan_sulaiman_2023_depression,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 wan_sulaiman_2023_resilience,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+wandji_2026_logic_mcq_nom,nom,irw_nominal,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,,TRUE,FALSE,,not_applicable,0
 wang2022_dass_anxiety,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,0.429,FALSE,FALSE,TRUE,shipped,3
 wang2022_dass_depression,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,0.429,FALSE,FALSE,TRUE,shipped,3
 wang2022_dass_stress,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,none,0.429,FALSE,FALSE,TRUE,shipped,3
@@ -14240,6 +14457,7 @@ wimmer_2024_rivalry_immigrants_us,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TR
 wimmer_2024_rivalry_immigrants_za,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,prefix,,,TRUE,,not_applicable,0
 wine_luckett2021,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,TRUE,shipped,1
 wirs,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
+wisniewska_2017_warsaw_theatres,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 wisniewski_2021_nihss,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.667,,FALSE,FALSE,unassessed,1
 witus_2022_narrator_perception,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.75,FALSE,FALSE,TRUE,shipped,2
 wiwattarangkul_2023_lgbtq_attitude,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -14262,6 +14480,12 @@ wolbers_2017_speak_climate,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,T
 wolbers_2017_speak_enjoy,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 wolbers_2017_speaking,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 wolbers_2017_teach_contact,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,TRUE,FALSE,unassessed,0
+wolekrocha_2025_effort_expectancy,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,TRUE,FALSE,FALSE,unassessed,1
+wolekrocha_2025_facilitating_conditions,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,TRUE,FALSE,FALSE,unassessed,1
+wolekrocha_2025_intention,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,TRUE,FALSE,FALSE,unassessed,1
+wolekrocha_2025_legitimacy,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,TRUE,FALSE,FALSE,unassessed,1
+wolekrocha_2025_performance_expectancy,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,TRUE,FALSE,FALSE,unassessed,1
+wolekrocha_2025_social_influence,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.375,TRUE,FALSE,FALSE,unassessed,1
 wolf_2017_study1_anxiety,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 wolf_2017_study1_posaff,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 wolf_2017_study1_vitality,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,blocked,0
@@ -14297,6 +14521,7 @@ wong_2026_green_trust,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,
 wood_2022_campaign_finance,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 woodall_2020_bfi44,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 wooly_hartman2022,core,item_response_warehouse,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.8,FALSE,FALSE,TRUE,shipped,2
+wootten_2018_open_government,rank,irw_rank,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,exact,,,FALSE,,not_applicable,0
 wormley_2017_cteq,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,FALSE,FALSE,FALSE,unassessed,1
 wozniakjechorek_2026_remote_work,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 wren_2026_ace,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
@@ -14496,6 +14721,7 @@ yang_2023_emotional_eating_uppsp,core,item_response_warehouse_3,FALSE,TRUE,TRUE,
 yang_2023_green_brand_image,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,TRUE,shipped,1
 yang_2023_perceived_value,core,item_response_warehouse_4,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,TRUE,shipped,1
 yang_2024_academic_burnout,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,TRUE,FALSE,unassessed,1
+yang_2024_aut_fluency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,exact,1,,FALSE,FALSE,unassessed,6
 yang_2024_charity_regulation,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 yang_2024_hsps,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 yang_2024_mindfulness,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,TRUE,FALSE,unassessed,1
@@ -14531,17 +14757,21 @@ yang_2026_appreciative_education,core,item_response_warehouse_7,FALSE,TRUE,TRUE,
 yang_2026_candidate_posts,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 yang_2026_data_decision_capability,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 yang_2026_digital_capabilities,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yang_2026_digital_misfit,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 yang_2026_economic_performance,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 yang_2026_environmental_performance,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 yang_2026_epistemic_beliefs,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 yang_2026_erq,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,FALSE,FALSE,FALSE,blocked,2
+yang_2026_extrinsic_motivation,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,FALSE,unassessed,1
 yang_2026_flsaq,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,FALSE,FALSE,unassessed,0
 yang_2026_green_digital_learning,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 yang_2026_igd_benefits,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,TRUE,shipped,1
 yang_2026_igd_criteria,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,FALSE,FALSE,FALSE,blocked,1
 yang_2026_innovation_speed,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 yang_2026_interorg_learning,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yang_2026_intrinsic_motivation,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,FALSE,unassessed,1
 yang_2026_l2_motivation,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.875,TRUE,FALSE,FALSE,unassessed,1
+yang_2026_learning_outcomes,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,FALSE,unassessed,1
 yang_2026_organizational_agility,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,,FALSE,FALSE,unassessed,0
 yang_2026_pars3,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,FALSE,FALSE,FALSE,withdrawn,2
 yang_2026_risk_taking_tolerance,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -14549,6 +14779,8 @@ yang_2026_rrs,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
 yang_2026_social_performance,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 yang_2026_strategic_csr,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 yang_2026_stress_response,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.6,FALSE,FALSE,FALSE,unassessed,2
+yang_2026_student_creativity,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,FALSE,unassessed,1
+yang_2026_student_engagement,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.429,,FALSE,FALSE,unassessed,1
 yang_2026_ti,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
 yang_2026_vocabulary_size,core,item_response_warehouse_7,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.875,TRUE,FALSE,FALSE,unassessed,1
 yao_2020_bai,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -14603,6 +14835,9 @@ ylisalo_2025_pledges_finland,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,
 ylisalo_2025_pledges_germany,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 ylisalo_2025_pledges_germany_ptv,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 yoh_2024_journal_choice,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+yoon_2026_melon_net_external,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+yoon_2026_melon_net_real,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
+yoon_2026_melon_net_synthetic,comp,irw_competitions,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,TRUE,FALSE,,not_applicable,0
 yoshida_2026_rss,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 yoshida_2026_sbi_c,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 yoshida_2026_sras_r_ja,core,item_response_warehouse_9,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -14689,6 +14924,16 @@ yuniarty_2026_git_exploitation,core,item_response_warehouse_12,FALSE,TRUE,TRUE,T
 yuniarty_2026_git_exploration,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 yuniarty_2026_green_process_innov,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 yuniarty_2026_green_product_innov,core,item_response_warehouse_12,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_attitude,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_awareness,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_behavioral_control,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_compliance,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_experience,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_policies,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_response_efficacy,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_self_efficacy,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_subjective_norm,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+yusuf_2024_cyber_threat_appraisal,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 zabelina_2022_caq,core,item_response_warehouse_5,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,1,TRUE,TRUE,FALSE,unassessed,0
 zaehl2023_hexaco,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,prefix,1,TRUE,FALSE,FALSE,blocked,0
 zaehl2023_twq_balance,core,item_response_warehouse_2,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,FALSE,unassessed,0
@@ -14702,6 +14947,8 @@ zaheer_2026_influencer_fame,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE
 zaheer_2026_personality_appeal,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 zaheer_2026_purchase_intention,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 zaheer_2026_trust_in_influencer,core,item_response_warehouse_10,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+zahra_2026_driving_anger,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,exact,0.5,TRUE,FALSE,FALSE,unassessed,1
+zahra_2026_verbal_aggression,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.5,TRUE,FALSE,FALSE,unassessed,1
 zamzuri_2021_rpap_attitude,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 zamzuri_2021_rpap_practice,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
 zamzuri_2021_rpap_risk_perception,core,item_response_warehouse_3,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,TRUE,FALSE,TRUE,shipped,0
@@ -14729,6 +14976,8 @@ zawadzki_2025_ese_investor_relations,core,item_response_warehouse_11,FALSE,TRUE,
 zawadzki_2025_ese_opportunities,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 zawadzki_2025_ese_unexpected_change,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 zawadzki_2025_pwb_personal_growth,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
+zawadzki_2025_study_design,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+zawojska_2019_renewable_energy,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 zegarrajara_2026_gamification,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 zegarrajara_2026_loyalty,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 zegarrajara_2026_ux1,core,item_response_warehouse_11,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
@@ -15008,6 +15257,7 @@ zhu_2026_lsb_product_interaction,core,item_response_warehouse_8,FALSE,TRUE,TRUE,
 zhu_2026_lsb_social_presence,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 zhu_2026_lsb_streamer_relationship,core,item_response_warehouse_8,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,1,,FALSE,FALSE,unassessed,0
 zia_2026_ai_decision_support,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
+zielinska_2023_aut_fluency,core,item_response_warehouse_13,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,exact,0.875,TRUE,FALSE,FALSE,unassessed,7
 ziller_2021_state_surveillance,conj,irw_conjoint,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,,,,,,,,TRUE,index,,,TRUE,,not_applicable,0
 znidarsic_2021_coworker_support,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,FALSE,FALSE,TRUE,shipped,2
 znidarsic_2021_leader_support,core,item_response_warehouse_6,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,index,0.25,FALSE,FALSE,TRUE,shipped,2

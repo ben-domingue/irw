@@ -1,7 +1,9 @@
 n_responses,n_participants,n_items,responses_per_participant,n_categories,table
+70051,1643,3000,42.6360316494218,1356,ahmed_2025_colour_naming_nom
 17307,17307,7,1,17307,asap20train_nom
 336540,3129,180,107.555129434324,6,berry_2020_cce_hindi_nom
 336120,3127,180,107.489606651743,6,berry_2020_cce_math_nom
+7562,1577,1850,4.79518072289157,11,bian_2026_commonsense_nom
 7291,317,23,23,10,blum_2018_imak_nom
 386760,3223,120,120,5,borges_brazil_residency_2024_cbt_nom
 199400,1994,100,100,6,borges_brazil_residency_2024_pbt_nom
@@ -15,6 +17,8 @@ n_responses,n_participants,n_items,responses_per_participant,n_categories,table
 31474600,1310169,1072,24.0233130229764,6,canada_eqao_g09_math_academic_nom
 12263788,510158,1069,24.0391957001556,6,canada_eqao_g09_math_applied_nom
 84058756,2164082,1089,38.8426852586917,6,canada_eqao_g10_osslt_nom
+7575,115,66,65.8695652173913,4637,cehakova_2026_cloze_nom
+328677,210,9480,1565.12857142857,26311,chee_2025_spelling_nom
 77040,1712,90,45,6,chile_2010_inicia_pcdgeneralista_nom
 6048,144,42,42,6,chile_2010_inicia_pcdlenguaje_nom
 4880,122,40,40,6,chile_2010_inicia_pcdmatematica_nom
@@ -168,6 +172,7 @@ n_responses,n_participants,n_items,responses_per_participant,n_categories,table
 236196,70,2,3374.22857142857,4,hachenberger_2025_stroop_main_nom
 47695,21,2,2271.19047619048,4,hachenberger_2025_stroop_pilot_nom
 4588,1147,4,4,4,himmelstein-berlin_numeracy-2025_nom
+19740,859,30,22.9802095459837,5,holt_2024_climate_literacy_nom
 3033805,128267,160,23.6522644171923,8,inep_2004_enade_cg12_nom
 1835272,77930,170,23.5502630565892,8,inep_2004_enade_cg17_nom
 2827018,125477,156,22.5301688755708,8,inep_2004_enade_cg19_nom
@@ -332,6 +337,9 @@ n_responses,n_participants,n_items,responses_per_participant,n_categories,table
 3124895,140761,111,22.2000056833924,6,invalsi_2013_g08_math_nom
 8570000,175506,239,48.8302394220141,8,invalsi_2013_g10_italian_nom
 4276092,175012,120,24.4331360135305,6,invalsi_2013_g10_math_nom
+6147,683,9,9,3,jiao_2024_vaccine_knowledge_nom
+22490,1480,3022,15.1959459459459,8676,karasekreter_2026_comprehension_nom
+3544,396,41,8.94949494949495,58,kreft_2026_colour_matching_nom
 22657,3093,44,7.32525056579373,7,lithuania_2012_nssa_g04_mat_nom
 7156,3058,14,2.34009156311315,6,lithuania_2012_nssa_g04_sk_nom
 12338,1696,29,7.2747641509434,6,lithuania_2014_nssa_g04_mat_nom
@@ -352,6 +360,7 @@ n_responses,n_participants,n_items,responses_per_participant,n_categories,table
 56592,393,144,144,3,nomt_hooper_2024_study2_nom
 1182065,18563,2894,63.6785541130205,2898,papousek_2017_anatomy_nom
 15594,15594,15,1,15594,persuade_learningagency_nom
+32802,1183,30,27.7278106508876,149,pitman_2016_ecoliteracy_nom
 2995,339,54,8.83480825958702,3,polis_2014_seattle_min_wage_nom
 14924,1487,298,10.0363147276395,3,polis_2015_football_concussions_nom
 49997,1921,197,26.0265486725664,3,polis_2015_vtaiwan_uberx_nom
@@ -461,12 +470,17 @@ n_responses,n_participants,n_items,responses_per_participant,n_categories,table
 7000603,228662,697,30.6155067304581,6,sme_2017_psp_g09_science_nom
 5602648,236535,316,23.6863381740546,6,sme_2018_psp_g02_math_nom
 5521815,231465,318,23.8559393428812,7,sme_2018_psp_g02_portuguese_nom
+48965,400,134,122.4125,775,spigarelli_2026_action_naming_nom
 239200,2392,100,100,16,stuka_2016_medical_nom
 6658,431,85,15.4477958236659,306,suarez_2026_statistics_nom
 1038540,10388,210,99.9749711205237,6,thai_2022_rise_vn_literature_nom
 992865,10387,201,95.5872725522288,6,thai_2022_rise_vn_math_nom
+330246,1274,3640,259.21978021978,21984,torrance_2018_written_naming_nom
+3640,182,20,20,79,verma_2026_forensic_knowledge_nom
+15611,296,277,52.7398648648649,4214,vilkaitelozdiene_2019_associations_nom
 543002,12173,75,44.6070812453791,668,vocabulary_iq_nom
 2298,121,21,18.9917355371901,53,voropaeva_2026_health_media_nom
+7438,311,30,23.9163987138264,110,wandji_2026_logic_mcq_nom
 343276,9295,37,36.9312533620226,4,wilmer-mrmet-normative-data-set-2022_nom
 636480,17680,36,36,77,wilmer-rmet-normative-data-set-2022_nom
 23596,1501,384,15.7201865423051,4,zorowitz_2023_marsib_nom

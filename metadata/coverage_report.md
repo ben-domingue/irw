@@ -1,40 +1,40 @@
-# Coverage audit -- 2026-12-23
+# Coverage audit -- 2026-12-24
 
-Denominator: **15037 live tables** (14999 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
+Denominator: **15287 live tables** (15249 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
 
-**Headline:** script 98.6%, column docs 76.6%, codebook link 82.5%, item text 24.6% of core tables, 779 tables with >= 3 gaps.
+**Headline:** script 98.6%, column docs 76.1%, codebook link 82.6%, item text 24.3% of core tables, 793 tables with >= 3 gaps.
 
 ## Per dimension (active tables)
 
 | dimension | applicable | covered | missing | pct |
 |---|---|---|---|---|
-| metadata_row | 14999 | 14999 | 0 | 100 |
-| biblio_row | 14999 | 14999 | 0 | 100 |
-| citation | 14999 | 14999 | 0 | 100 |
-| licence | 14999 | 14999 | 0 | 100 |
-| page | 14999 | 14999 | 0 | 100 |
-| tag_row | 12418 | 11683 | 735 | 94.1 |
-| script | 14999 | 14795 | 204 | 98.6 |
-| codebook_link | 9494 | 7830 | 1664 | 82.5 |
-| column_docs | 11947 | 9151 | 2796 | 76.6 |
-| data_note (info) | 14983 | 2145 | 12838 | 14.3 |
-| has_construct_name | 12418 | 11683 | 735 | 94.1 |
-| itemtext_shipped | 11947 | 2936 | 9011 | 24.6 |
+| metadata_row | 15249 | 15243 | 6 | 100 |
+| biblio_row | 15249 | 15243 | 6 | 100 |
+| citation | 15249 | 15243 | 6 | 100 |
+| licence | 15249 | 15243 | 6 | 100 |
+| page | 15249 | 15243 | 6 | 100 |
+| tag_row | 12566 | 11811 | 755 | 94 |
+| script | 15249 | 15039 | 210 | 98.6 |
+| codebook_link | 9607 | 7933 | 1674 | 82.6 |
+| column_docs | 12075 | 9188 | 2887 | 76.1 |
+| data_note (info) | 15233 | 2201 | 13032 | 14.4 |
+| has_construct_name | 12566 | 11811 | 755 | 94 |
+| itemtext_shipped | 12081 | 2935 | 9146 | 24.3 |
 
 ## Item-text status
 
 Issues against the public item-text page are the daily `itemtext-issues.yml` check, not this report.
 
-column_docs is all-or-nothing per table; the mean share of a table's columns documented is 90.5%.
+column_docs is all-or-nothing per table; the mean share of a table's columns documented is 90.3%.
 
 Item text is counted over core tables only; the other families are `not_applicable`.
 
 | itemtext_status | n |
 |---|---|
-| unassessed | 7868 |
-| not_applicable | 3052 |
-| shipped | 2936 |
-| withdrawn | 423 |
+| unassessed | 8002 |
+| not_applicable | 3168 |
+| shipped | 2935 |
+| withdrawn | 424 |
 | excluded | 396 |
 | blocked | 303 |
 | failed | 13 |
@@ -44,34 +44,35 @@ Item text is counted over core tables only; the other families are `not_applicab
 
 | source | live | no_metadata | no_licence | no_page | untagged | no_script |
 |---|---|---|---|---|---|---|
-| comp | 127 | 0 | 0 | 0 | 0 | 6 |
-| conj | 1323 | 0 | 0 | 0 | 0 | 0 |
-| core | 11947 | 0 | 0 | 0 | 404 | 166 |
-| nom | 471 | 0 | 0 | 0 | 331 | 32 |
-| rank | 1115 | 0 | 0 | 0 | 0 | 0 |
+| comp | 169 | 0 | 0 | 0 | 0 | 6 |
+| conj | 1379 | 0 | 0 | 0 | 0 | 0 |
+| core | 12081 | 6 | 6 | 6 | 424 | 172 |
+| nom | 485 | 0 | 0 | 0 | 331 | 32 |
+| rank | 1119 | 0 | 0 | 0 | 0 | 0 |
 | sim | 16 | 0 | 0 | 0 | 0 | 0 |
 
 ## Core, per shard
 
 | dataset | live | no_page | untagged | text_shipped |
 |---|---|---|---|---|
+| (no metadata row) | 6 | 6 | 6 | 0 |
 | item_response_warehouse | 938 | 0 | 0 | 490 |
 | item_response_warehouse_10 | 1000 | 0 | 0 | 70 |
 | item_response_warehouse_11 | 1000 | 0 | 0 | 124 |
 | item_response_warehouse_12 | 966 | 0 | 147 | 89 |
-| item_response_warehouse_13 | 237 | 0 | 201 | 1 |
+| item_response_warehouse_13 | 365 | 0 | 215 | 1 |
 | item_response_warehouse_2 | 969 | 0 | 0 | 323 |
 | item_response_warehouse_3 | 954 | 0 | 0 | 464 |
 | item_response_warehouse_4 | 976 | 0 | 0 | 456 |
 | item_response_warehouse_5 | 962 | 0 | 0 | 275 |
 | item_response_warehouse_6 | 977 | 0 | 56 | 285 |
-| item_response_warehouse_7 | 980 | 0 | 0 | 155 |
+| item_response_warehouse_7 | 980 | 0 | 0 | 154 |
 | item_response_warehouse_8 | 995 | 0 | 0 | 183 |
 | item_response_warehouse_9 | 993 | 0 | 0 | 21 |
 
 ## Worst 20 tables (by n_gaps)
 
-Excludes the 0 live tables with no metadata row yet (stage 01's rolling throttle; stage 12 names any that persist). Listed in the matrix with `metadata_row = FALSE`.
+Excludes the 6 live tables with no metadata row yet (stage 01's rolling throttle; stage 12 names any that persist). Listed in the matrix with `metadata_row = FALSE`.
 
 | table | source | n_gaps | missing |
 |---|---|---|---|
