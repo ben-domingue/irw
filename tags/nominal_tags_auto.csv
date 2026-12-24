@@ -76,3 +76,7 @@ chee_2025_spelling_nom,claude-auto,English spelling,,,,,Educational,Cognitive/ed
 ahmed_2025_colour_naming_nom,claude-auto,Colour naming,,,,,General/non-specific,Cognitive/educational,Test,Constructed Response,"eng, fre, gre, her",tagged from the source paper or record,,
 kreft_2026_colour_matching_nom,claude-auto,Colour name to colour matching,,,Adult (18+),,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,"eng, ger, lav, slv",tagged from the source paper or record,,
 jiao_2024_vaccine_knowledge_nom,claude-auto,Vaccine knowledge,,,Adult (18+),,Internet-based,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,"chi, eng, por",tagged from the source paper or record,,
+karasekreter_2026_comprehension_nom,claude-auto,Sentence comprehension,,,,,,Cognitive/educational,Test,Likert Scale/selected response,tur,tagged from the source paper or record,,
+holt_2024_climate_literacy_nom,claude-auto,Biotic climate literacy,,,,,Educational,Cognitive/educational,Test,Likert Scale/selected response,eng,tagged from the source paper or record,,
+cehakova_2026_cloze_nom,claude-auto,Sentence completion (cloze),,,Adult (18+),,,Cognitive/educational,Test,Constructed Response,cze,tagged from the source paper or record,,
+bian_2026_commonsense_nom,claude-auto,Common sense reasoning,,,Adult (18+),,,Cognitive/educational,Test,Likert Scale/selected response,eng,tagged from the source paper or record,,
