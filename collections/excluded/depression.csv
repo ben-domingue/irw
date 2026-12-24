@@ -1,0 +1,22 @@
+table,reason
+audit_BrummerHoffman_2021,AUDIT alcohol use scale
+COACH_Chen_2022_SNS,Social network size
+CV_OASIS_ODSIS_PPE_Novak_2020_DSES,Daily Spiritual Experience Scale
+CV_OASIS_ODSIS_PPE_Novak_2020_PANAS,PANAS
+dacorte_2025_dass_anxiety,DASS-21 anxiety items only
+dacorte_2025_dass_stress,DASS-21 stress items only
+fcv19s_hossain_2022_depression,WHO-5 Well-Being Index; a well-being measure
+gad_BrummerHoffman_2021,Generalized anxiety disorder scale
+grit_BrummerHoffman_2021,Short Grit Scale
+hads_multilcirt,Description says the HADS anxiety scale only
+johannes_2021_mood,Seven bipolar momentary mood items; one is depressed-happy
+li_2017_phq15,PHQ-15 somatic symptoms
+omale_2025_ppd_beliefs,Beliefs about postpartum depression; not a symptom scale
+omale_2025_ppd_info_sources,Information sources on postpartum depression
+omale_2025_ppd_intention,Help-seeking intention for postpartum depression
+omale_2025_ppd_knowledge,Knowledge of postpartum depression
+omale_2025_ppd_norms,Norms around postpartum depression help-seeking
+ucla_BrummerHoffman_2021,UCLA loneliness scale
+wang2022_dass_anxiety,DASS-21 anxiety subscale only
+wemwbs_BrummerHoffman_2021,Warwick-Edinburgh Mental Well-Being Scale
+whodas_BrummerHoffman_2021,WHO Disability Assessment Schedule

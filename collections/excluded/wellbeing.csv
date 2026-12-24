@@ -1,0 +1,13 @@
+table,reason
+mexico_2023_quality_wellbeing,Health service quality ratings; well-being is in the service name
+mexico_2023_quality_wellbeingservice,IMSS-Bienestar health service satisfaction; Bienestar is the institution name
+PEMAIW_Qiu_2020_BWSS,Brief Wisdom Screening Scale
+PEMAIW_Qiu_2020_DASS,Depression Anxiety and Stress Scale; distress measure tagged as psychological well-being
+PEMAIW_Qiu_2020_FFMQ,Five Facet Mindfulness Questionnaire
+PEMAIW_Qiu_2020_MEQ,Mystical Experience Questionnaire
+transyouth_leshin_2026_parents_anx,PROMIS anxiety symptoms; distress measure
+transyouth_leshin_2026_parents_dep,PROMIS depressive symptoms; distress measure
+transyouth_leshin_2026_parents_support,Three perceived social support items
+transyouth_leshin_2026_youth_anx,PROMIS anxiety symptoms; distress measure
+transyouth_leshin_2026_youth_dep,PROMIS depressive symptoms; distress measure
+wang_2025_green_space_wellbeing,Preferences for green space design features; not a wellbeing measure

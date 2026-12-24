@@ -1,2 +1,98 @@
 table,basis,note
 PPCDRSSA_FranciscoJ_2023_RCADS30,curated,RCADS-30: depression and anxiety subscales
+aguirre_camacho_2021_shai,curated:review #4090,Short Health Anxiety Inventory
+ali_2021_gad7,curated:review #4090,GAD-7
+alloubani_2021_stai_state,curated:review #4090,STAI state
+alloubani_2021_stai_trait,curated:review #4090,STAI trait
+anjum_2022_gad7,curated:review #4090,GAD-7 (6 of 7 items)
+baquerotomas_2026_emas,curated:review #4090,Endler Multidimensional Anxiety Scales
+baquerotomas_2026_gad7,curated:review #4090,GAD-7
+bateman_2026_dass21,curated:review #4090,DASS-21
+beck_2021_hads,curated:review #4090,HADS (full)
+bottesi_2019_pswq,curated:review #4090,Penn State Worry Questionnaire
+bottesi_2019_sps,curated:review #4090,Social Phobia Scale
+brudek_2026_dap,curated:review #4090,Death anxiety; DAP-R fear-of-death items
+bukhori_2024_dass,curated:review #4090,DASS-21
+caetano-santos-masi-2021,curated:review #4090,Measure of Anxiety in Selection Interviews
+cassidy_2024_pswq3,curated:review #4090,Penn State Worry Questionnaire short form
+castagnetto_2024_phq4,curated:review #4090,PHQ-4
+chen2022_sasc,curated:review #4090,Social Anxiety Scale for Children; tagged smartphone addiction
+cinar_tanriverdi_2023_gad7,curated:review #4090,GAD-7
+cormier_2024_phq4,curated:review #4090,PHQ-4
+cunha_2026_phq4,curated:review #4090,PHQ-4
+dass21_medical_graduates_bangladesh,curated:review #4090,DASS-21
+depue_2023_hads_a,curated:review #4090,HADS anxiety subscale
+diazgarcia_2018_bai,curated:review #4090,"BAI; tag is ""bai"""
+diazgarcia_2018_oasis,curated:review #4090,"OASIS; tag is ""oasis"""
+doherty_2023_dass21,curated:review #4090,DASS-21
+dolzdelcastellar_2021_stai,curated:review #4090,STAI
+durand_2022_stai6,curated:review #4090,STAI-6 state
+dussel_2022_hads14,curated:review #4090,HADS (full); duplicates member dussel_2022_hads
+esiason_2024_bai,curated:review #4090,BAI
+falih_2026_dass21,curated:review #4090,DASS-21
+florida_twins_behavior_tas,curated:review #4090,Test Attitude Survey; measures test anxiety
+fong_2023_hads,curated:review #4090,HADS (full)
+han_2026_gad7,curated:review #4090,GAD-7
+han_2026_interaction_anxiety,curated:review #4090,Interaction Anxiousness Scale; social anxiety
+IJLS_Eersel_2024_Anxiety,curated:review #4090,Anxiety among sick-listed employees; tagged pre-job-loss grief
+islam_2022_gad7,curated:review #4090,GAD-7
+iwasa_2016_asi,curated:review #4090,Anxiety Sensitivity Index
+iwasa_2016_stai_trait,curated:review #4090,STAI trait
+jackson_2017_worry,curated:review #4090,State worry before a presentation; sibling of two member anxiety tables
+kim_2023_gad7,curated:review #4090,GAD-7
+kim_2025_hads,curated:review #4090,HADS (full)
+li_2024_spa,curated:review #4090,Social Physique Anxiety scale
+lu_2017_gad7,curated:review #4090,GAD-7
+lu_2026_stai,curated:review #4090,STAI trait
+marian_2023_gad,curated:review #4090,GAD symptoms adapted from the GAD-Q-IV
+matarboumosleh_2017_gad2,curated:review #4090,GAD-2
+mavromoustakos_2016_fasq,curated:review #4090,Flight Anxiety Situations Questionnaire
+meule_2025_spovi,curated:review #4090,Specific Phobia of Vomiting Inventory
+nepal_2024_phq4,curated:review #4090,PHQ-4
+neubauer_2021_paco_worry,curated:review #4090,Ambulatory Worry Scale
+nihtbnorm_fear_overanxious_proxy_3_7,curated:review #4090,NIH Toolbox Fear (over-anxious); sibling of member separation-anxiety table
+nurnberger_2022_spq_fear,curated:review #4090,Specific Phobia Questionnaire fear ratings
+nurnberger_2022_spq_interference,curated:review #4090,Specific Phobia Questionnaire interference ratings
+odachi_2022_hads,curated:review #4090,HADS (full)
+opladen2025_wi,curated:review #4090,Whiteley Index; health anxiety
+oxfordcovid_xue_2024_pswq_a,curated:review #4090,Penn State Worry Questionnaire (adult)
+oxfordcovid_xue_2024_pswq_c,curated:review #4090,Penn State Worry Questionnaire (child)
+pass20_klosowska_2025_pass_hospital,curated:review #4090,Pain Anxiety Symptoms Scale (hospital sample)
+PEMAIW_Qiu_2020_DASS,curated:review #4090,Depression Anxiety and Stress Scale
+pranckeviciene_2022_gad7,curated:review #4090,GAD-7
+prosetta_w1_hads,curated:review #4090,HADS (full); tag is the acronym only
+ptacek2023_dass21,curated:review #4090,DASS-21
+reinwarth_2023_phq4,curated:review #4090,PHQ-4
+rosetti2023_gad7,curated:review #4090,GAD-7
+rosetti_2023_cas,curated:review #4090,Climate Anxiety Scale; may duplicate member rosetti2023_climate_anxiety
+rosetti_2023_gad7,curated:review #4090,GAD-7; may duplicate rosetti2023_gad7
+rosharudin_2023_dass21,curated:review #4090,DASS-21
+rowe_2016_bai,curated:review #4090,BAI by table name; description is the study title and names the BAI
+schalet_2016_bai,curated:review #4090,BAI
+schalet_2016_hrsa,curated:review #4090,Hamilton Rating Scale for Anxiety
+shen_2020_sas20,curated:review #4090,Zung Self-Rating Anxiety Scale
+shen_2025_dass21,curated:review #4090,DASS-21
+shi_2025_dass21,curated:review #4090,DASS-21
+shu_2024_gad7,curated:review #4090,GAD-7
+song_2023_slwai,curated:review #4090,Second Language Writing Anxiety Inventory
+spidersBAT_grill2024,curated:review #4090,Spider phobia and fear of spiders questionnaires
+su_2024_gad7,curated:review #4090,GAD-7
+tasaygar_2025_bai,curated:review #4090,BAI
+thoma_2018_phq4,curated:review #4090,PHQ-4
+torices_2025_isra_b,curated:review #4090,ISRA anxiety symptom inventory
+torices_2025_isra_b_sit,curated:review #4090,ISRA situational anxiety inventory
+tran_2023_gad7,curated:review #4090,GAD-7
+transyouth_leshin_2026_parents_anx,curated:review #4090,PROMIS anxiety symptoms (parent report)
+transyouth_leshin_2026_youth_anx,curated:review #4090,PROMIS anxiety symptoms (youth report)
+villarrealzegarra_2025_phq4,curated:review #4090,PHQ-4
+walker_2023_spin,curated:review #4090,Social Phobia Inventory
+williams_2022_phonophobia,curated:review #4090,DSM-5 specific phobia severity measure (phonophobia)
+wolters2026_wi,curated:review #4090,Whiteley Index; health anxiety
+xiong_2025_dass21,curated:review #4090,DASS-21
+yang_2025_dass21,curated:review #4090,DASS-21
+yao_2020_bai,curated:review #4090,BAI by table name and 21 items; description is the study title
+yao_2020_gad,curated:review #4090,GAD-7 by table name and 7 items; description is the study title
+yao_2020_pswq,curated:review #4090,PSWQ by table name and 16 items; description is the study title
+yin_2022_gad7,curated:review #4090,GAD-7
+yu_2025_dass21,curated:review #4090,DASS-21
+zara_2024_phq4,curated:review #4090,PHQ-4

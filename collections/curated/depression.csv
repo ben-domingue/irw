@@ -2,3 +2,81 @@ table,basis,note
 ess_r1_11_cesd8,recipe,"CES-D 8 short form, ESS rounds 3/6/7/11"
 ess11_cesd8,recipe,"CES-D 8 short form, ESS round 11"
 PPCDRSSA_FranciscoJ_2023_RCADS30,curated,RCADS-30: depression and anxiety subscales
+adamczyk_2022_cesd,curated:review #4090,CES-D
+alexandrowicz_2018_cesd,curated:review #4090,CES-D
+ali_2021_phq9,curated:review #4090,PHQ-9
+almuqbil_2022_epds,curated:review #4090,EPDS
+alves_2017_hamd17,curated:review #4090,Hamilton Depression Rating Scale (HDRS-17)
+beck_2021_hads,curated:review #4090,HADS (full)
+brederecke_2020_phq4,curated:review #4090,PHQ-4; description is the study title
+bukhori_2024_dass,curated:review #4090,DASS-21
+chinvararak_2021_bdi,curated:review #4090,BDI-II
+COACH_Chen_2022_HDRS,curated:review #4090,Hamilton Depression Rating Scale
+conner_2017_cesd,curated:review #4090,CES-D
+cormier_2024_phq4,curated:review #4090,PHQ-4
+coroiu_2018_phq9,curated:review #4090,PHQ-9
+depue_2023_gds15,curated:review #4090,Geriatric Depression Scale-15
+derubeis_2017_bdi,curated:review #4090,BDI
+diazgarcia_2018_bdi2,curated:review #4090,"BDI-II; tag is ""bdi2"""
+diazgarcia_2018_phq9,curated:review #4090,"PHQ-9; tag is ""phq9"""
+doherty_2023_dass21,curated:review #4090,DASS-21
+durand_2022_phq9,curated:review #4090,PHQ-9
+dussel_2022_hads14,curated:review #4090,HADS (full); may duplicate member dussel_2022_hads
+dwyer_2019_clinton_cesd,curated:review #4090,CES-D
+esiason_2024_bdi,curated:review #4090,BDI
+falih_2026_dass21,curated:review #4090,DASS-21
+fong_2023_hads,curated:review #4090,HADS (full)
+gan_2015_cesd,curated:review #4090,CES-D
+gilbert_meta_62,curated:review #4090,Depression measure in an RCT; instrument not named
+girma_2021_phq9,curated:review #4090,PHQ-9
+gizaw_2023_phq9,curated:review #4090,PHQ-9
+goldberg_2018_bri_feel,curated:review #4090,24 depression symptom items including the CES-D
+goldberg_2018_eps_cesd,curated:review #4090,Revised CES-D
+han_2026_phq9,curated:review #4090,PHQ-9
+huang_2016_cesd,curated:review #4090,CES-D
+IJLS_Eersel_2024_Depression,curated:review #4090,Depression among sick-listed employees; tagged pre-job-loss grief
+islam_2022_phq9,curated:review #4090,PHQ-9
+jelinek_2021_cdi,curated:review #4090,Children's Depression Inventory
+jeon_2019_cesd10,curated:review #4090,CES-D-10
+kim_2023_phq9,curated:review #4090,PHQ-9
+kim_2025_hads,curated:review #4090,HADS (full)
+kohlmann_2016_phq9,curated:review #4090,PHQ-9
+kokoszka_2022_hamd,curated:review #4090,Hamilton Depression Rating Scale
+kotsou_2016_bdi,curated:review #4090,BDI 13-item short form
+kumlander_2018_bdi,curated:review #4090,Revised BDI 13-item (Finnish)
+lu_2017_phq9,curated:review #4090,PHQ-9
+marquezpalacios_2026_bdi2,curated:review #4090,BDI-II
+matarboumosleh_2017_phq2,curated:review #4090,PHQ-2
+mboya_2020_gds15,curated:review #4090,Geriatric Depression Scale-15
+moore_2016_bdi,curated:review #4090,BDI-II (20 of 21 items)
+nabwera_2021_bdi,curated:review #4090,BDI-II (20 items)
+nhanes_phq9,curated:review #4090,PHQ-9
+odachi_2022_hads,curated:review #4090,HADS (full)
+PEMAIW_Qiu_2020_DASS,curated:review #4090,Depression Anxiety and Stress Scale
+pranckeviciene_2022_phq9,curated:review #4090,PHQ-9
+prosetta_w1_hads,curated:review #4090,HADS (full); tag is the acronym only
+ptacek2023_dass21,curated:review #4090,DASS-21
+qi_2024_phq9,curated:review #4090,PHQ-9
+quinn_2023_roommate_cesd,curated:review #4090,CES-D
+rahman_2022_phq9,curated:review #4090,PHQ-9
+reinwarth_2023_phq4,curated:review #4090,PHQ-4
+ren_2024_phq9,curated:review #4090,PHQ-9
+romadlon_2022_bdi,curated:review #4090,BDI
+rosharudin_2023_dass21,curated:review #4090,DASS-21
+roy_2024_phq9,curated:review #4090,PHQ-9
+santos_2018_cesd,curated:review #4090,CES-D
+schalet_2016_hrsd,curated:review #4090,Hamilton Rating Scale for Depression
+shen_2025_dass21,curated:review #4090,DASS-21
+shi_2025_dass21,curated:review #4090,DASS-21
+shu_2024_phq9,curated:review #4090,PHQ-9
+su_2024_phq9,curated:review #4090,PHQ-9
+tran_2023_phq9,curated:review #4090,PHQ-9
+transyouth_leshin_2026_parents_dep,curated:review #4090,PROMIS depressive symptoms (parent report)
+transyouth_leshin_2026_youth_dep,curated:review #4090,PROMIS depressive symptoms (youth report)
+van_der_donk_2019_bdi,curated:review #4090,BDI
+weida_2020_cesd10,curated:review #4090,CES-D-10
+wurm_2016_mdi,curated:review #4090,Major Depression Inventory
+xiong_2025_dass21,curated:review #4090,DASS-21
+yang_2018_cesd,curated:review #4090,CES-D-style 20-item depression scale
+yang_2023_emotional_eating_cesd,curated:review #4090,CES-D
+yao_2020_bdi,curated:review #4090,BDI by table name and 21 items; description is the study title

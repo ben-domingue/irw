@@ -1,3 +1,28 @@
 table,basis,note
 forrest_2021_family_belonging_proxy,curated,"PROMIS Pediatric Family Relationships, Family Belonging bank, parent-proxy edition; has no construct name for the rule to match (#3834)"
 forrest_2021_family_involve_proxy,curated,"PROMIS Pediatric Family Relationships, Family Involvement bank, parent-proxy edition; has no construct name for the rule to match (#3834)"
+forrest_2021_family_belonging_child,curated:review #4090,PROMIS Pediatric Family Relationships: Family Belonging item bank child self-report
+forrest_2021_family_involve_child,curated:review #4090,PROMIS Pediatric Family Relationships: Parental Involvement item bank child self-report
+forrest_2021_global_health_child,curated:review #4090,PROMIS Pediatric Global Health item bank child self-report
+forrest_2021_global_health_proxy,curated:review #4090,PROMIS Pediatric Global Health item bank parent-proxy
+forrest_2021_life_satisfaction_child,curated:review #4090,PROMIS Pediatric Life Satisfaction item bank child self-report
+forrest_2021_life_satisfaction_proxy,curated:review #4090,PROMIS Pediatric Life Satisfaction item bank parent-proxy
+forrest_2021_meaning_purpose_child,curated:review #4090,PROMIS Pediatric Meaning and Purpose item bank child self-report
+forrest_2021_meaning_purpose_proxy,curated:review #4090,PROMIS Pediatric Meaning and Purpose item bank parent-proxy
+forrest_2021_phys_activity_child,curated:review #4090,PROMIS Pediatric Physical Activity item bank child self-report
+forrest_2021_phys_activity_proxy,curated:review #4090,PROMIS Pediatric Physical Activity item bank parent-proxy
+forrest_2021_phys_stress_child,curated:review #4090,PROMIS Pediatric Physical Stress Experiences item bank child self-report
+forrest_2021_phys_stress_proxy,curated:review #4090,PROMIS Pediatric Physical Stress Experiences item bank parent-proxy
+forrest_2021_positive_affect_child,curated:review #4090,PROMIS Pediatric Positive Affect item bank child self-report
+forrest_2021_positive_affect_proxy,curated:review #4090,PROMIS Pediatric Positive Affect item bank parent-proxy
+forrest_2021_psych_stress_child,curated:review #4090,PROMIS Pediatric Psychological Stress Experiences item bank child self-report
+forrest_2021_psych_stress_proxy,curated:review #4090,PROMIS Pediatric Psychological Stress Experiences item bank parent-proxy
+forrest_2021_strength_child,curated:review #4090,PROMIS Pediatric Strength Impact item bank child self-report
+forrest_2021_strength_proxy,curated:review #4090,PROMIS Pediatric Strength Impact item bank parent-proxy
+promis1wave1_anxiety,curated:review #4090,PROMIS 1 Wave 1 Anxiety item pool; construct name omits PROMIS
+promis1wave1_depression,curated:review #4090,PROMIS 1 Wave 1 Depression item pool; construct name omits PROMIS
+promis1wave1_fatigue,curated:review #4090,PROMIS 1 Wave 1 Fatigue item pool; construct name omits PROMIS
+promis1wave1_pain,curated:review #4090,PROMIS 1 Wave 1 Pain item pool; construct name omits PROMIS
+promis1wave1_physicalfunction,curated:review #4090,PROMIS 1 Wave 1 Physical Function item pool; construct name omits PROMIS
+promis1wave1_social,curated:review #4090,PROMIS 1 Wave 1 social roles and activities item pool; construct name omits PROMIS
+PROMISPME_Forrest_2021_Physical_Proxy,curated:review #4090,PROMIS Pediatric Physical Activity and Physical Stress proxy report; construct name is the study title
