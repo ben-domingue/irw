@@ -30382,3 +30382,33 @@ items of `shrestha_2021_olbi_s`. **Filled-in means dropped:** 21 cells in `rosa_
 
 **QC:** `irw-validate --profile upload` passes on 13/13. `irw_lint_covariates` reports 4 errors, all false: answers to 1-5
 statements in `nzaji_2024_*` whose columns are called `kap_family`, `kap_job` and so on.
+
+## 2026-12-24r — the marketing and technology leads of sweep 2026-12-24p opened: 109 tables, 190,250 responses from 18 deposits; 88 uploaded to the shard 13 draft, 21 held for #4142; no item text
+
+Ben: "keep going, i'll publish later." Branch `ben-domingue/sweep-1224p-build2`.
+
+**Built (18 deposits):** `irawan_2026_*` (5), `lam_2026_*` (4), `rumangkit_2024_fashion_*` (4), `safitri_2026_*` (3), `benamor_2026_*` (6),
+`masnadi_2026_kiosk_*` (5), `wang_2026_chatbot_*` (8), `bernardo_2026_*` (3), `allyssa_2025_*` (7), `napis_2026_*` (7), `hutapea_2025_*` (8),
+`nugraha_2026_*` (9), `ikhsan_2025_ecom_*` (5), `susilo_2026_*` (3), `setiawan_2025_robot_*` (5), `halim_2025_bnpl_*` (12), `yang_2026_ai_*` (11,
+three studies of human-likeness and threat of AI, N = 761), `wulf_2020_twitch_*` (4, an online experiment, N = 251).
+
+**Already live:** Zenodo 24629201 is `nadira_2026_*`; Zenodo 18165679 and 18082875 hold the same file as `serafina_2026_*`.
+
+**How genuine answers were told from generated ones.** Within each scale, do item means and inter-item correlations vary more than sampling
+error alone would make them? Real scales here give 1.7 to 25 times the sampling variance of the correlations. Also counted: rows that repeat or nearly
+repeat another row's varied answers. Rejected above 5% exact or 10% near repeats.
+- Clear: Zenodo 18122990 (over a third repeats), 17346560 and 17019845 (a fifth), 17578934 (a third near repeats), 18822664 (random
+  numbers), 23038946 (every item of a scale alike).
+- **Held, Ben may overrule:** Zenodo 20554437 (N = 488), 18151196 (N = 375), 20371977 (N = 258), 23490296 (N = 342); figshare 31743799 (N = 387).
+
+**Not built for other reasons:** names or contact details in the deposit (Zenodo 21066222, 24678144; figshare 20377284); no licence (Zenodo 17455683,
+N = 724, otherwise good: worth asking the depositor); 91 questions with no key (Zenodo 24488990); 99 people (Zenodo 14249432); three
+rows that are not about item responses.
+
+**Dropped rows:** nine repeats in `irawan_2026_*`, two in `susilo_2026_*`, one each in `masnadi_2026_*` and `wang_2026_chatbot_*`.
+These 21 tables are **not uploaded** until Ben settles whether repeated rows are dropped or kept (#4142).
+**Names we could not decode** are shipped as blocks and say so: `lam_2026_pl`, `_hls`, `ikhsan_2025_ecom_smc`, `_sma`, `_ibi`,
+`halim_2025_bnpl_fl`, `_ls`, `_ps`, `_cc`.
+**`rumangkit_2024_fashion_*`:** the deposit's recap swaps the parasocial and brand-equity headings; the tables follow the question wording.
+
+**QC:** `irw-validate --profile upload` passes on 109/109; `irw_lint_covariates` reports nothing. 88/88 row-count verified by `red_up` (459 -> 547). Ben publishes.
