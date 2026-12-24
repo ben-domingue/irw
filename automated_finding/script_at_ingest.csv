@@ -546,6 +546,7 @@ brestovansky_2026_ethical_school_climate,core,data/brestovansky_2026_tepace_clim
 brigham_1932_ability9,cov,data/covariance/pilot_rpackages.R,2026-11-17
 brod_2026_acemimpact25,cov,data/covariance/pmc_article_tables_p.py,2026-11-18
 brouwer_2025_mslq15,cov,data/covariance/pmc_article_tables_p.py,2026-11-18
+browning_2024_species_recovery,conj,data/conjoint/browning_2024.py,2026-12-24
 brudek_2026_attitudes_ageing,core,data/brudek_2026_gerotranscendence.py,2026-12-14
 brudek_2026_dap,core,data/brudek_2026_breast_cancer.py,2026-11-25
 brudek_2026_gerotranscendence,core,data/brudek_2026_gerotranscendence.py,2026-12-14
@@ -779,6 +780,7 @@ cheung_2024_mindwandering9,cov,data/covariance/pmc_article_tables_ap.py,2026-11-
 cheung_2024_secafull17,cov,data/covariance/pmc_article_tables_bg.py,2026-12-17
 cheung_2024_secashort17,cov,data/covariance/pmc_article_tables_bg.py,2026-12-17
 chew_2019_magnitude16,cov,data/covariance/pmc_article_tables_al.py,2026-11-19
+cheze_2026_biofuels,conj,data/conjoint/cheze_2026.R,2026-12-24
 chile_2010_inicia_pcdgeneralista,core,data/national_exams_3498/chile_inicia.py,2026-11-27
 chile_2010_inicia_pcdlenguaje,core,data/national_exams_3498/chile_inicia.py,2026-11-27
 chile_2010_inicia_pcdmatematica,core,data/national_exams_3498/chile_inicia.py,2026-11-27
@@ -840,6 +842,8 @@ crysel_2018_schadenfreude29,cov,data/covariance/pmc_article_tables_ak.py,2026-11
 cumbe_2022_epilepsykap7,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
 czajkowski_2009_bialowieza_forest,conj,data/conjoint/czajkowski_2009.R,2026-12-24
 czajkowski_2014_polish_forests,conj,data/conjoint/czajkowski_2014.R,2026-12-24
+czajkowski_2022_outdoor_ads,conj,data/conjoint/czajkowski_2022.py,2026-12-24
+czajkowski_2022_outdoor_ads_popular,conj,data/conjoint/czajkowski_2022.py,2026-12-24
 dacorte_2025_dass_anxiety,core,data/dacorte_2025_hybrid_work.py,2026-12-16
 dacorte_2025_dass_stress,core,data/dacorte_2025_hybrid_work.py,2026-12-16
 dacorte_2025_resilience,core,data/dacorte_2025_hybrid_work.py,2026-12-16
@@ -1076,6 +1080,7 @@ espejo_2022_swls5,cov,data/covariance/pmc_article_tables_aj.py,2026-11-18
 ewen_2022_ims9,cov,data/covariance/pmc_article_tables_aq.py,2026-11-19
 fabian_2024_rqlq11,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
 fabry_2023_mcpi8,cov,data/covariance/pmc_article_tables_ah.py,2026-11-18
+faccioli_2020_peatland_scotland,conj,data/conjoint/faccioli_2020.py,2026-12-24
 fackrell_2015_hq14,cov,data/covariance/pmc_article_tables_ae.py,2026-11-18
 fan_2026_drm_affect,core,data/fan_2026_drm_interactions.py,2026-12-14
 fan_2026_drm_affiliation,core,data/fan_2026_drm_interactions.py,2026-12-14
@@ -2056,6 +2061,8 @@ jiao_2024_foodmedia6,cov,data/covariance/pmc_article_tables_ba.py,2026-11-25
 jolliffe_2002_reflexes10,cov,data/covariance/batch_rpackages6.R,2026-12-24
 jones_2021_autismratings14,cov,data/covariance/pmc_article_tables_bg.py,2026-12-17
 jongenelis_2023_ampes6,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
+joon_2026_co2_storage_ch,conj,data/conjoint/joon_2026.R,2026-12-24
+joon_2026_co2_storage_cn,conj,data/conjoint/joon_2026.R,2026-12-24
 jost_2022_mcmr_e1,core,data/jost_2022_mcmr/jost_2022_mcmr.R,2026-11-25
 jost_2022_mcmr_e2,core,data/jost_2022_mcmr/jost_2022_mcmr.R,2026-11-25
 jost_2023_mr_visualization,core,data/jansen_jost_chronometric_mr/jansen_jost_chronometric_mr.R,2026-11-25
@@ -2110,6 +2117,7 @@ kayana_2025_leminerale_influencer,core,data/kayana_2025_leminerale_influencer.py
 kayana_2025_leminerale_perceived_value,core,data/kayana_2025_leminerale_influencer.py,2026-12-08
 kayana_2025_leminerale_purchase_int,core,data/kayana_2025_leminerale_influencer.py,2026-12-08
 kehoe_2021_bilingual12,cov,data/covariance/pmc_article_tables_bh.py,2026-12-17
+keller_2026_pupil_grading,conj,data/conjoint/keller_2026.R,2026-12-24
 kerckhoff_1974_ambition7,cov,data/covariance/batch_sem.R,2026-11-17
 keshabyan_2020_statusanxiety8,cov,data/covariance/pmc_article_tables_ar.py,2026-11-19
 keuleers_2012_blp,core,data/keuleers_2012_blp.py,2026-11-27
@@ -2702,6 +2710,7 @@ megreya_2022_internet_addiction,core,data/megreya_2022_math_anxiety.py,2026-12-0
 megreya_2022_math_anxiety,core,data/megreya_2022_math_anxiety.py,2026-12-08
 megreya_2022_science_anxiety,core,data/megreya_2022_math_anxiety.py,2026-12-08
 megreya_2022_test_anxiety,core,data/megreya_2022_math_anxiety.py,2026-12-08
+mendoza_2026_crop_channels,conj,data/conjoint/mendoza_2026.R,2026-12-24
 mercader_2025_business_training,core,data/mercader_2025_ethics_happiness.py,2026-12-08
 mercader_2025_csr,core,data/mercader_2025_ethics_happiness.py,2026-12-08
 mercader_2025_ethics,core,data/mercader_2025_ethics_happiness.py,2026-12-08
@@ -2728,6 +2737,7 @@ minozzo_2026_purchase_intention,core,data/minozzo_2026_seafood_consumers.py,2026
 minozzo_2026_sensory_cues,core,data/minozzo_2026_seafood_consumers.py,2026-11-25
 minozzo_2026_sustainability,core,data/minozzo_2026_seafood_consumers.py,2026-11-25
 minozzo_2026_wtp,core,data/minozzo_2026_seafood_consumers.py,2026-11-25
+miriti_2026_ipm_farmers,conj,data/conjoint/miriti_2026.R,2026-12-24
 mishra_2025_green_confusion,core,data/mishra_2025_greenwashing.py,2026-11-27
 mishra_2025_green_purchase_intention,core,data/mishra_2025_greenwashing.py,2026-11-27
 mishra_2025_green_scepticism,core,data/mishra_2025_greenwashing.py,2026-11-27
@@ -3934,6 +3944,7 @@ siddiqui_2026_msme_performance,core,data/siddiqui_2026_msme_eo.py,2026-12-08
 siedlecka_2021_dots,core,data/confidence_db/confidence_db_perception_n50.R,2026-11-23
 siegel_2019_pen13,cov,data/covariance/pmc_article_tables_ac.py,2026-11-18
 siewert_2026_cishgshs15,cov,data/covariance/pmc_article_tables_bl.py,2026-12-22
+signorello_2026_etna_vineyards,conj,data/conjoint/signorello_2026.R,2026-12-24
 silalahi_2026_ad,core,data/silalahi_2026_voice_ai_governance.py,2026-11-28
 silalahi_2026_aig,core,data/silalahi_2026_voice_ai_governance.py,2026-11-28
 silalahi_2026_or,core,data/silalahi_2026_voice_ai_governance.py,2026-11-28
@@ -4037,6 +4048,7 @@ sorokowska_2024_odor_identification,core,data/sorokowska_2024_child_food_neophob
 sorokowska_2024_odor_liking,core,data/sorokowska_2024_child_food_neophobia.py,2026-11-27
 sorokowska_2024_parent_general_neophobia,core,data/sorokowska_2024_child_food_neophobia.py,2026-11-27
 souesme_2020_needsmotivation19,cov,data/covariance/pmc_article_tables_ak.py,2026-11-18
+souza_ratti_2026_threshold_bonus,conj,data/conjoint/souza_ratti_2026.R,2026-12-24
 spahn_2026_pqm10,cov,data/covariance/pmc_article_tables_x.py,2026-11-18
 sparks_2026_inqorder4,cov,data/covariance/pmc_article_tables_bl.py,2026-12-22
 spinner_2018_toyflex6,cov,data/covariance/pmc_article_tables_ax.py,2026-11-25
@@ -4624,6 +4636,7 @@ yang_2025_water_saving_subjective_norm,core,data/yang_2025_water_saving.py,2026-
 yang_2026_ai_adoption,core,data/yang_2026_ai_supply_chain.py,2026-11-25
 yang_2026_data_decision_capability,core,data/yang_2026_ai_supply_chain.py,2026-11-25
 yang_2026_digital_capabilities,core,data/yang_2026_organizational_agility.py,2026-12-08
+yang_2026_digital_misfit,conj,data/conjoint/yang_2026_misfit.R,2026-12-24
 yang_2026_economic_performance,core,data/yang_2026_ai_supply_chain.py,2026-11-25
 yang_2026_environmental_performance,core,data/yang_2026_ai_supply_chain.py,2026-11-25
 yang_2026_extrinsic_motivation,core,data/yang_2026_translation_motivation.py,2026-12-23

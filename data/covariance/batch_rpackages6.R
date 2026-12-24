@@ -1,4 +1,4 @@
-## Covariance family (irw_cov, source = "cov"): published matrices from seven R
+## Covariance family (irw_cov, source = "cov"): published matrices from eight R
 ## packages not looked at before 2026-12-24 (#3582). Read from pinned CRAN
 ## source tarballs: data files are loaded, vignettes are parsed as text, and
 ## nothing is installed or run.
