@@ -1,10 +1,17 @@
 # IRW Automated Finding — TODO
 
-## Repos sweep 2026-12-24n (mode 3, 22 instrument full names) — built, not uploaded
+## Repos sweep 2026-12-24p (mode 3, 24 corpus phrases) — triaged, leads unworked
+
+Full write-up in `BATCH_LOG.md` (2026-12-24p); leads in `leads/repos_leads_2026-12-24p.csv`.
+- [ ] 59 leads: `good` and Step 2b rows, unopened. Mostly consumer-marketing surveys.
+- [ ] `human_review` rows of this sweep: unread.
+- [ ] **PsychArchives and Dataverse legs owed** for the 24 terms.
+
+## Repos sweep 2026-12-24n (mode 3, 22 instrument full names) — 75 tables on the shard 13 draft, no item text
 
 Full write-up in `BATCH_LOG.md` (2026-12-24n); leads in `leads/repos_leads_2026-12-24n.csv`. Worktree `~/irw-wt/sweep-1224n`.
 - [x] 36 leads opened 2026-12-24 (`BATCH_LOG.md`, 2026-12-24o): 24 built (75 tables), 11 rejected, 1 open (music streaming, needs the paper's other data sheets).
-- [ ] **Upload the 75 tables** once Ben says so.
+- [x] Uploaded 2026-12-24 by Claude (Ben: "yes"): 75 tables to the item_response_warehouse_13 draft (371 -> 446), 75/75 row-count verified. Ben publishes.
 - [ ] 8 other unworked rows: 5 unreadable files, 2 `pii_suspected`, 1 reader error.
 - [ ] 8 `human_review` rows in `human_review/human_review_zenodo_2026-12-24.csv`: unread.
 - [ ] **PsychArchives and Dataverse legs owed** for the 22 names (both down on 2026-12-24).
