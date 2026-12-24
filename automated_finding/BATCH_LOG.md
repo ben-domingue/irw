@@ -30176,3 +30176,33 @@ the worktree's `irw_output/` (30).
 **Uploaded 2026-12-23** by Claude (Ben: "yes", to "Want me to upload the 30 tables to the Redivis draft?"): 30 response
 tables to the item_response_warehouse_13 draft (252 -> 282), 30/30 row-count verified by `red_up` (`--jobs 1`, from a
 frozen copy in `~/irw-wt/upload-1223`). No item text to upload. Ben publishes the draft.
+
+## 2026-12-23b — the 2026-12-23 sweep's unworked leads and human_review rows: all read, no tables
+
+Ben, in-session, after PR #4097 merged: "go ahead and tackle the unworked leads and human_review rows". Branch
+`ben-domingue/repos-leads-2026-12-23`. All 5 unworked rows of `leads/repos_leads_2026-12-23.csv` and all 6 rows of
+`human_review/human_review_osf_2026-12-23.csv` were opened. None is a table. The leads file now has 63 rows and no
+`unworked` status left (the 24 Mendeley rows stay `blocked_access`).
+
+Unworked leads, all rejected_content:
+- Zenodo 4957869: primrose pollination experiment. Zenodo 25501943: language-model verdicts on 50 syllogisms.
+- SciELO figshare 20044560 and 20016657: the deposits hold the articles' printed tables (and the files still 404).
+- Zenodo 11240807 (400 schoolgirls, Tanzania): read with its labels this time; checklists and single questions with
+  skip patterns, no scale block.
+
+human_review rows:
+- OSF dw87z (maritime offshore safety climate, 2013-2019; 688 x 190 in the 2019 jamovi file, item-level blocks): **no
+  licence on the node**. blocked_licence, logged in `license_blocked_candidates.csv`. The strongest thing in this
+  pass; worth a permission email.
+- Zenodo 17602943 (cybersecurity lessons, 366 pupils, 15 scored questions before and after): 349 of the 366 pre-test
+  rows repeat another row exactly, no pupil has a total of 2, 6, 7, 9 or 13, and the open-answer file holds exactly
+  37 copies of each sentence. Rejected.
+- Zenodo 10892777 (operating-room safety attitudes, 111 staff, 30 items rated "before" and "now"): the two ratings
+  come from one sitting, 89.5% of the pairs are identical and 53 rows are identical throughout; the sheet's domain
+  scores cannot be reproduced from the item columns. Rejected; at 111 respondents this was a coin flip.
+- Dryad 10.5061/dryad.7j270 (Magid, Sarkol & Mesoudi 2017; fetched with the API key): experiment 1 has 82
+  participants and summary scores; experiment 2 (135) has item-level answers before and after a prime, but two
+  questionnaire versions were used and the readme does not map item numbers across them. Rejected.
+- OSF zdsyq and rwqt5: a realist review's screening files and a bibliometric database. Rejected.
+
+No scripts, dictionary rows, tags or uploads in this pass.

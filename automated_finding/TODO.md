@@ -10,9 +10,12 @@ Full write-up in `BATCH_LOG.md` (2026-12-23); leads in `leads/repos_leads_2026-1
 - [ ] 3 rejections rest on response-pattern screens (Zenodo 18087339, 22029837, 21876284); Ben may overrule.
 - [ ] `brabcova_2018_epilepsy_stigma`: 28 retest rows that repeat the test row in every answer are left out; Ben to
   confirm or change.
-- [ ] 5 unworked rows; 24 more Mendeley rows are blocked_access (see the Mendeley item below). Zenodo 10892777
-  (operating-room safety attitudes, before/now ratings) needs the article read before a build.
-- [ ] 6 `human_review` rows archived to `human_review/human_review_osf_2026-12-23.csv`, unread.
+- [x] The 5 unworked rows and the 6 `human_review` rows were all read on 2026-12-23 (BATCH_LOG 2026-12-23b): no tables.
+  24 Mendeley rows stay blocked_access (see the Mendeley item below).
+- [ ] OSF dw87z (maritime offshore safety climate, 2013-2019, item-level) has no licence: permission email to the
+  depositors if Ben wants it (row in `license_blocked_candidates.csv`).
+- [ ] 2 more screen-only rejections Ben may overrule: Zenodo 17602943 (repeated rows), Zenodo 10892777 (before/now
+  ratings from one sitting, 111 respondents).
 
 ## Keller & Vosshall 2016 odour ratings 2026-12-22 (#3564 ruling, #3686) — 1 table staged
 
