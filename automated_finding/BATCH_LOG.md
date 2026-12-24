@@ -30359,3 +30359,26 @@ Terms: names and constructs that `term_gap.py` finds in several studies and no l
 
 **By term (never triaged / leads):** impulsive buying 47/19, parasocial interaction 26/9, learning engagement 31/7, technology readiness 24/5, brand love 10/5, connectedness to nature 13/4, core self-evaluations 10/2, Oldenburg Burnout Inventory 8/2, Personality Inventory for DSM-5 18/1, safety attitudes questionnaire 16/1, trait meta-mood 9/1, dissociative experiences 8/1, belief in free will 6/1, narcissistic admiration and rivalry 5/1, actively open-minded thinking 4/1, Life Events Checklist 3/1, procedural justice 26/0, purpose in life 18/0, reflective functioning questionnaire 17/0, socially desirable responding 11/0, consideration of future consequences 8/0, semantic differential 5/0, daily spiritual experience 3/0, disgust propensity 1/0.
 Most leads are small consumer-marketing surveys. Four parallel scouts at once hit Zenodo's rate limit (429): one at a time.
+
+## 2026-12-24q — the 22 psychology leads of sweep 2026-12-24p opened: 13 tables, 152,119 responses; uploaded to the shard 13 draft, no item text
+
+Ben: open the psychology leads, build what holds up, upload. Branch `ben-domingue/sweep-1224p-build`.
+
+**Built (6 deposits):** `li_2026_tcm_*` (4), `sobko_2019_*` (2), `rosa_2018_*` (2), `shrestha_2021_olbi_s`, `nzaji_2024_*` (2),
+`szucs_2020_*` (2). 13/13 row-count verified by `red_up` (446 -> 459). Ben publishes.
+
+**Already live:** OSF hx8qt (open-minded thinking) is the three `AOMT_BR_SF_EDPANAB_Geiger_2021_*` tables. The sweep did not
+exclude it, because the biblio row carries the paper's DOI and not the OSF id.
+
+**Not built:** totals or means only (Zenodo 19250423, 8360485; figshare 32881049, 30674240, 25367095, 13698469); too few people
+or no item set (Zenodo 19232684, 6384797, 15386523; OSF 5ws4j); no licence (OSF q6bt2); one duplicate row.
+
+**Rejected as not genuine answers, Ben may overrule:** Zenodo 13858046 (58 records, each five times), Zenodo 20465786 (three
+scales correlate .85 throughout, N = 101, with less spread than sampling error allows), figshare 35439784 (within a scale all
+items share one mean and one correlation up to sampling error).
+
+**Stored reversed at source, shipped as stored and noted in the scripts:** `rosa_2018_cns` items 4 and 7; the negatively worded
+items of `shrestha_2021_olbi_s`. **Filled-in means dropped:** 21 cells in `rosa_2018_*`.
+
+**QC:** `irw-validate --profile upload` passes on 13/13. `irw_lint_covariates` reports 4 errors, all false: answers to 1-5
+statements in `nzaji_2024_*` whose columns are called `kap_family`, `kap_job` and so on.
