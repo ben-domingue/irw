@@ -18,10 +18,11 @@ whether the task was done: 0, 0.5 or 1, as recorded).
 
 Choices:
 - The source stores win as (1, 0), (0, 1), (0.5, 0.5) or (-0.5, 1.5). The last pair is
-  read as "both bad": it is what agent1 = 1 - agent0 gives when agent0 holds a -0.5
-  marker, and both agents are marked as failed (correctness 0, 0) in 660 of its 744 rows
-  against 90 of the 336 (0.5, 0.5) rows. The card does not document the code. It is a draw
-  in `winner`, and `outcome` keeps it apart.
+  "both bad": the card does not say so, but the project's own voting page does
+  (github.com/xlang-ai/computer-agent-arena, frontend/src/components/Arena/eval.tsx line 64,
+  `{ label: "Tie(both bad)", value: -0.5 }`, at commit 4536036e). Both agents are marked as
+  failed (correctness 0, 0) in 660 of its 744 rows. It is a draw in `winner`, and `outcome`
+  keeps it apart.
 - One session has no vote (win is null) and is dropped: 3,634 of 3,635 remain.
 - The model name comes from agent0_model/agent1_model, which the source normalised; the
   settings field carries variants of the same name in 255 rows.
