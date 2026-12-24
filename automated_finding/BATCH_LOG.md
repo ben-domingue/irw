@@ -30237,3 +30237,24 @@ failures, 11 pii_suspected, 7 errors, 1 oversized (3 GB simulation output). 25 u
 
 `good` here is the automatic verdict: no file has been opened by hand, and no scripts, dictionary rows, tags or uploads
 came out of this pass.
+
+## 2026-12-23d — first pass over the 2026-12-23c `good` rows: 31 tables, 198,567 responses from 8 deposits; no item text
+
+All 48 `good` deposits were downloaded and screened (repeated and near-repeated answer rows, straightliners, within- and
+between-scale correlations, item means, timestamps, identifier columns). 8 built, 1 already in IRW, 18 closed, 21 still open.
+
+**Built** (each script pins its repeated-row and straightliner counts; `run_qc` no fails, `irw-validate --profile upload`
+passes, covariate lint 0 errors / 0 warnings): `barrios_2026_menstrual_distress.py` (2), `hanh_2026_subject_selection.py` (5), `tapullimamori_2026_ai_attitudes.py` (3), `phoebe_2026_affiliate_marketing.py` (4), `darnawan_2026_messaging_commerce.py` (6), `pertiwi_2026_genai_dependency.py` (3), `ren_2026_mixed_reality.py` (5), `periasamy_2026_academic_stress.py` (3).
+- hanh_2026: 236 repeated answer rows, 217 of them students who gave one answer throughout; kept.
+- periasamy_2026_self_efficacy ships as answered (1 = exactly true, 4 = exactly false), so a higher response means lower
+  self-efficacy on items 01-23.
+- `irw-validate` warns `rights_register` on two ren_2026 tables; responses only, no wording ships.
+- PsychArchives 16224 (HBDI, 578 students) is a second copy of a Mendeley deposit already live as ventura_2025_quadrant_a
+  to _d. The DOI checks missed it because the two copies have different DOIs; author and N caught it.
+
+**Closed:** 12 rejected_content, 5 blocked_licence (no licence stated), 1 skipped_pii (figshare 32918984: a full IP address
+for each of 946 respondents). The reason for each is in the leads file. "Name" columns in Zenodo 17282739, 17359334 and
+21942087 hold numbered placeholders and were not treated as PII.
+
+**Item text:** none shipped; where the wording is, per table, is in `itemtext_provenance.csv` and the script headers.
+**Not uploaded.** Tables are in `~/irw-wt/sweep-1223c/automated_finding/irw_output/`.

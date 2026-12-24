@@ -3,8 +3,10 @@
 ## Repos sweep 2026-12-23c (mode 3, 25 corpus-gap terms) — triaged, leads unworked
 
 Full write-up in `BATCH_LOG.md` (2026-12-23c); leads in `leads/repos_leads_2026-12-23c.csv`. Worktree `~/irw-wt/sweep-1223c`.
-- [ ] Work the 48 `good` rows, then 131 recoverable_format and 64 worth_retrying (297 unworked in all). Many `good` rows are
-  UTAUT-type surveys of a few hundred people: run the repeated-answer screens on each.
+- [ ] **Upload 31 tables** (8 deposits, no item text) when Ben says so; list in `BATCH_LOG.md` (2026-12-23d).
+- [ ] 21 `good` rows still to read and build or reject; 18 are closed, 5 of those only for want of a licence.
+- [ ] Rejections in the leads file that rest on response-pattern screens; Ben may overrule.
+- [ ] 131 recoverable_format, 64 worth_retrying and 18 aggregate_continuous leads: unworked.
 - [ ] 64 `human_review` rows in `human_review/human_review_zenodo_2026-12-23.csv`: unread.
 - [ ] 11 `pii_suspected` rows: read the column. Geographic codes mean drop the column; names, emails or IPs mean skip.
 - [ ] **Dataverse leg owed**: this sweep's 146 terms, with the 12-22 and 12-23 ones, once Harvard Dataverse answers.
