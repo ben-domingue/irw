@@ -23,6 +23,7 @@ python3 -I data/rankings/caragiannis_2017_patrasiq.py build <raw dir> <out dir> 
 python3 -I data/rankings/kra_racing.py build <raw dir> <out dir>  # KRA horse races, Busan and Jeju 2019-2023 (data.go.kr 15116930)
 python3 -I data/rankings/lipovac_2022_handrail_materials.py build <raw dir> <out dir>  # handrail materials, Slovenia and Norway
 python3 -I data/rankings/stephenson_2022_school_choice.py build <raw dir> <out dir>  # school-choice laboratory experiment
+python3 -I data/rankings/sackey_2025_meat_preferences.py build <raw dir> <out dir>  # household rankings of six meats, Ghana
 python3 -I data/rankings/wootten_2018_open_government.py build <raw dir> <out dir>  # definitions of open government, Canada
 python3 -m irw_validate.rankings --design data/rankings/design_tables.csv <out dir>/*.csv
 ```
