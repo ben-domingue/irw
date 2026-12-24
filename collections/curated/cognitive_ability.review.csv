@@ -1,0 +1,38 @@
+table,basis,note
+berg_2025_tamilnadu_ef,not promoted,Executive-function items written for one evaluation
+cognitive_children_2026,not promoted,"Rating-scale cognitive assessment, not scored test items"
+dscore_barrera_weber_2019,not promoted,"Infant and child development scale mixing motor, language and social items"
+dscore_battelle_weber_2019,not promoted,"Infant and child development scale mixing motor, language and social items"
+dscore_bayley_weber_2019,not promoted,"Infant and child development scale mixing motor, language and social items"
+dscore_denver_weber_2019,not promoted,"Infant and child development scale mixing motor, language and social items"
+dscore_dutch_weber_2019,not promoted,"Infant and child development scale mixing motor, language and social items"
+dscore_griffiths_weber_2019,not promoted,"Infant and child development scale mixing motor, language and social items"
+enke_2023_brn,not promoted,Reasoning problems used as an experimental outcome
+enke_2023_wason,not promoted,Reasoning problems used as an experimental outcome
+gilbert_meta_39,not promoted,'Cognitive test' in an RCT; the test is not named
+gilbert_meta_43,not promoted,'Cognitive test' in an RCT; the test is not named
+idcr_martinez_2023_raco,not promoted,Alternative scoring of the story-recall tables
+kaigaishi_2024_primate_cognition,not promoted,Respondents are macaques
+kramer_2023_efct,not promoted,Perceptual matching or social-perception test
+kramer_2023_gfmt2sa,not promoted,Perceptual matching or social-perception test
+lopezhiges_2025_fluency_segments,not promoted,Verbal fluency; an open branch withdraws this table
+manylabs2_klein_2018_alter,not promoted,Reasoning problems used as an experimental outcome
+margaretto_2025_translation_study_1_generalknowledge,not promoted,General-knowledge test not described as an ability measure
+margaretto_2025_translation_study_2_generalknowledge_1,not promoted,General-knowledge test not described as an ability measure
+margaretto_2025_translation_study_2_generalknowledge_2,not promoted,General-knowledge test not described as an ability measure
+mgkt,not promoted,General-knowledge test not described as an ability measure
+mgkt_options,not promoted,General-knowledge test not described as an ability measure
+nihtbnorm_odor_id,not promoted,Sensory test
+nihtbnorm_tactile_discrim,not promoted,Sensory test
+nihtbnorm_upsit,not promoted,Sensory test
+novelobjectmatching,not promoted,Perceptual matching or social-perception test
+polner_2018_cra,not promoted,Remote associates; closer to creativity or insight
+rmet_higgins_2022_rmet,not promoted,Perceptual matching or social-perception test
+roar_gijbels2024,not promoted,Phonological-awareness screener; already in reading_vocab
+spanishmegastudy,not promoted,General-knowledge test not described as an ability measure
+threat_isler_2024_exp1_cog_crt,not promoted,CRT stored as one total or a few items inside an experiment
+threat_isler_2024_exp1_incentive_crt,not promoted,CRT stored as one total or a few items inside an experiment
+threat_isler_2024_exp2_cog_crt,not promoted,CRT stored as one total or a few items inside an experiment
+threat_isler_2024_exp2_picture_crt,not promoted,CRT stored as one total or a few items inside an experiment
+threat_isler_2024_exp4_cog_crt,not promoted,CRT stored as one total or a few items inside an experiment
+yandun2026_attention,not promoted,"Rating-scale cognitive assessment, not scored test items"

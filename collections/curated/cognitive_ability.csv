@@ -1,0 +1,144 @@
+table,basis,note
+BAFACALO_Golino_2013_BVPS,spatial,Spatial or visual-perception ability test
+BAFACALO_Golino_2013_CIS,verbal,Crystallized-intelligence test
+BAFACALO_Golino_2013_FIS,reasoning,Reasoning or matrices test
+BAFACALO_Golino_2013_SMS,memory,Memory or working-memory test
+Karim2022_tmoca_mci,cognitive screening,"MMSE, clock drawing or telephone MoCA"
+Karim2022_tmoca_subscales_longitudinal,cognitive screening,"MMSE, clock drawing or telephone MoCA"
+Karim2022_tmoca_subscales_single,cognitive screening,"MMSE, clock drawing or telephone MoCA"
+PTAM_Kretzschmar_2017_MicroFIN,reasoning,Reasoning or matrices test
+PTAM_Kretzschmar_2017_Raven,reasoning,Reasoning or matrices test
+PTAM_Kretzschmar_2017_Reasoning,reasoning,Reasoning or matrices test
+WMI_Read_Han,memory,Memory or working-memory test
+WMI_Rot_Han,memory,Memory or working-memory test
+adelman_2014_fpp_vocab,verbal,Vocabulary test used as a verbal-ability measure
+anunciacao_2024_intelligence_gmi,reasoning,Reasoning or matrices test
+bls_1986_nlscya_ppvt,recipe; verbal,Peabody Picture Vocabulary Test
+blum_2018_imak_bin,reasoning,Reasoning or matrices test
+c19prc_uk_mcbride_2021_crt,reasoning,Cognitive Reflection Test
+c19prc_uk_mcbride_2021_wordsum,verbal,Vocabulary test used as a verbal-ability measure
+csft_ye_2025,spatial,Spatial or visual-perception ability test
+dasilva_2019_crt,reasoning,Cognitive Reflection Test
+datta_2021_spatial_visualization,spatial,Spatial or visual-perception ability test
+dscore_sbi_weber_2019,general battery,Stanford-Binet Intelligence Scales
+enke_2023_crt,reasoning,Cognitive Reflection Test
+experimental_iq,reasoning,Reasoning or matrices test
+face_memory_amado_2024,memory,Memory or working-memory test
+face_memory_test,memory,Memory or working-memory test
+fernandez_mendez_2026_section_test,spatial,Spatial or visual-perception ability test
+forthmann_2024_verbal_fluency,verbal,Verbal fluency
+fullscaleiq_memory,memory,Memory or working-memory test
+fullscaleiq_memory_options,memory,Memory or working-memory test
+fullscaleiq_mentalrotation,spatial,Spatial or visual-perception ability test
+fullscaleiq_mentalrotation_options,spatial,Spatial or visual-perception ability test
+fullscaleiq_vocab,verbal,Vocabulary test used as a verbal-ability measure
+fullscaleiq_vocab_options,verbal,Vocabulary test used as a verbal-ability measure
+geiser_tam,spatial,Spatial or visual-perception ability test
+giffoni_peixoto_2026_ravlt,memory,Memory or working-memory test
+giffoni_peixoto_2026_verbal_fluency,verbal,Verbal fluency
+gilbert_meta_15,reasoning,Reasoning or matrices test
+gilbert_meta_78,verbal,Peabody Picture Vocabulary Test
+gilbert_meta_79,verbal,"Published oral-language test (TOLD, TNL, TROG-2)"
+gilbert_meta_80,verbal,Picture vocabulary test
+graphmapping_study1,reasoning,Reasoning or matrices test
+gss_wordsum,recipe; verbal,Vocabulary test used as a verbal-ability measure
+himmelstein-cognitive_reflection-2025,reasoning,Cognitive Reflection Test
+himmelstein-number_series-2025,reasoning,Reasoning or matrices test
+himmelstein-shipley_abstraction-2025,reasoning,Reasoning or matrices test
+himmelstein-shipley_vocabulary-2025,verbal,Vocabulary test used as a verbal-ability measure
+hmcdm_spatialreasoning,spatial,Spatial or visual-perception ability test
+icar_sapa,general battery,ICAR / SAPA ability items across several domains
+idcr_martinez_2023_Story_Recall_1,memory,Memory or working-memory test
+idcr_martinez_2023_Story_Recall_2,memory,Memory or working-memory test
+idcr_martinez_2023_Story_Recall_3,memory,Memory or working-memory test
+idcr_martinez_2023_analogies,reasoning,Reasoning or matrices test
+idcr_martinez_2023_info,verbal,Crystallized-intelligence test
+idcr_martinez_2023_lns,memory,Memory or working-memory test
+idcr_martinez_2023_matches,reasoning,Reasoning or matrices test
+idcr_martinez_2023_numSeries,reasoning,Reasoning or matrices test
+idcr_martinez_2023_ps,memory,Memory or working-memory test
+idcr_martinez_2023_ravens,reasoning,Reasoning or matrices test
+idcr_martinez_2023_vocab,verbal,Vocabulary test used as a verbal-ability measure
+janssen2_tam,spatial,Spatial or visual-perception ability test
+kasneci_2022_cft,reasoning,Reasoning or matrices test
+kautto_2022_fluency_segments,verbal,Verbal fluency
+knight_2026_crt,reasoning,Cognitive Reflection Test
+lakin_2024_mrt,spatial,Spatial or visual-perception ability test
+lexical_difficulty_altgassen_2025_s02_gc,verbal,Crystallized-intelligence test
+mancone_2024_ravlt_intrusion,memory,Memory or working-memory test
+mancone_2024_ravlt_recall,memory,Memory or working-memory test
+margaretto_2025_translation_study_1_vocabulary_1,verbal,Vocabulary test used as a verbal-ability measure
+margaretto_2025_translation_study_1_vocabulary_2,verbal,Vocabulary test used as a verbal-ability measure
+margaretto_2025_translation_study_1_vocabulary_3,verbal,Vocabulary test used as a verbal-ability measure
+margaretto_2025_translation_study_2_vocabulary_full,verbal,Vocabulary test used as a verbal-ability measure
+mcenaney_2023_wordsum,verbal,Vocabulary test used as a verbal-ability measure
+mpsycho_wilmer,memory,Memory or working-memory test
+mpsycho_zareki,numerical,ZAREKI-R number-processing battery
+much_tte_2025_concentrationtask,attention and speed,"Published or scored attention, executive-function or processing-speed test"
+much_tte_2025_matrixreasoning,reasoning,Reasoning or matrices test
+munns_2026_flags,spatial,Spatial or visual-perception ability test
+munns_2026_mrt_battery,spatial,Spatial or visual-perception ability test
+munns_2026_psvtr,spatial,Spatial or visual-perception ability test
+munns_2026_vk_mrt,spatial,Spatial or visual-perception ability test
+myszkowski_2018_spmls,reasoning,Reasoning or matrices test
+nihtbnorm_dccs,attention and speed,"Published or scored attention, executive-function or processing-speed test"
+nihtbnorm_flanker,attention and speed,"Published or scored attention, executive-function or processing-speed test"
+nihtbnorm_pattern_comparison,attention and speed,"Published or scored attention, executive-function or processing-speed test"
+nihtbnorm_vocab_english,verbal,Picture vocabulary test
+nihtbnorm_vocab_spanish,verbal,Picture vocabulary test
+nit_must_2014,general battery,"National Intelligence Tests, Estonia"
+nomt_hooper_2024_study1,memory,Memory or working-memory test
+nomt_hooper_2024_study2,memory,Memory or working-memory test
+pisanu_2026_verbal_fluency,verbal,Verbal fluency
+polin_2026_crt,reasoning,Cognitive Reflection Test
+polin_2026_crt2,reasoning,Cognitive Reflection Test
+project_kids_ctopp,verbal,Phonological processing test
+project_kids_kbit,reasoning,Reasoning or matrices test
+project_kids_told_grade,verbal,"Published oral-language test (TOLD, TNL, TROG-2)"
+project_kids_told_wave,verbal,"Published oral-language test (TOLD, TNL, TROG-2)"
+project_kids_wj_pv_grade,verbal,Picture vocabulary test
+project_kids_wj_pv_wave,verbal,Picture vocabulary test
+project_kids_wj_sa,verbal,Phonological processing test
+psychtools_ability,general battery,ICAR / SAPA ability items across several domains
+psychtools_blot,reasoning,Reasoning or matrices test
+quopl2_forster_2021_cft,reasoning,Reasoning or matrices test
+rapallini_2023_raven,reasoning,Reasoning or matrices test
+rapm_poulton_2022_timed,reasoning,Reasoning or matrices test
+rapm_poulton_2022_untimed,reasoning,Reasoning or matrices test
+ravens_deboeck2012,reasoning,Reasoning or matrices test
+robison_2026_retesting_ls,memory,Memory or working-memory test
+robison_2026_retesting_ns,memory,Memory or working-memory test
+robison_2026_retesting_paper_folding,spatial,Spatial or visual-perception ability test
+robison_2026_retesting_raven,reasoning,Reasoning or matrices test
+sirota_2018_crt,reasoning,Cognitive Reflection Test
+tdri,reasoning,Reasoning or matrices test
+test_taking_patterns_over_time,general battery,"National Intelligence Tests, Estonia"
+thurston_2021_mrt,spatial,Spatial or visual-perception ability test
+tolomeo_2026_crt,reasoning,Cognitive Reflection Test
+tolomeo_2026_icar16,general battery,ICAR / SAPA ability items across several domains
+transreas_mokken,reasoning,Reasoning or matrices test
+trog_brinchmann_2019,verbal,"Published oral-language test (TOLD, TNL, TROG-2)"
+tsukahara_2020_lettersets,reasoning,Reasoning or matrices test
+tsukahara_2020_numberseries,reasoning,Reasoning or matrices test
+tsukahara_2020_rapm,reasoning,Reasoning or matrices test
+twod_rotation_mather2023,spatial,Spatial or visual-perception ability test
+vancalster_2024_d2_commissions,attention and speed,"Published or scored attention, executive-function or processing-speed test"
+vancalster_2024_d2_correct,attention and speed,"Published or scored attention, executive-function or processing-speed test"
+vancalster_2024_d2_omissions,attention and speed,"Published or scored attention, executive-function or processing-speed test"
+vancalster_2024_d2_processed,attention and speed,"Published or scored attention, executive-function or processing-speed test"
+vermeiren_2022_gk,verbal,Crystallized-intelligence test
+vermeiren_2022_nd,verbal,Vocabulary test used as a verbal-ability measure
+vermeiren_2022_vocab,verbal,Vocabulary test used as a verbal-ability measure
+vocabulary_iq,verbal,Vocabulary test used as a verbal-ability measure
+wasike_2026_crt,reasoning,Cognitive Reflection Test
+wong_2025_embedded_figures,spatial,Spatial or visual-perception ability test
+wong_2025_mental_rotation,spatial,Spatial or visual-perception ability test
+wong_2025_perspective_taking,spatial,Spatial or visual-perception ability test
+wong_2025_raven12,reasoning,Reasoning or matrices test
+wong_2025_spatial_scaling,spatial,Spatial or visual-perception ability test
+wong_2025_vswm,memory,Memory or working-memory test
+wong_2025_vwm,memory,Memory or working-memory test
+yang_2016_cdt,cognitive screening,"MMSE, clock drawing or telephone MoCA"
+yang_2016_mmse,cognitive screening,"MMSE, clock drawing or telephone MoCA"
+zhang-eye-2022,reasoning,Reasoning or matrices test
+zorowitz_2023_marsib,reasoning,Reasoning or matrices test
