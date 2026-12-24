@@ -12,3 +12,80 @@ bls_1980_nlsy79_asvab_ar,recipe,"ASVAB arithmetic reasoning, NLSY79"
 bls_1980_nlsy79_asvab_mk,recipe,"ASVAB mathematics knowledge, NLSY79"
 bls_1997_nlsy97_piat_math,recipe,"PIAT-R Mathematics, NLSY97"
 bls_1986_nlscya_piat_math,recipe,"PIAT Mathematics, Children of the NLSY79"
+barreraosorio_2022_pprs_math,curated:review #4090,Mathematics test for children aged 5-9 in rural Sindh
+cdm_timss07,curated:review #4090,TIMSS 2007 grade 4 mathematics items; construct name omits mathematics
+dimaro_2024_angola_math,curated:review #4090,Primary mathematics tests from an Angola school trial
+encceja_2013_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2014_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2017_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2017_em_mt,curated:review #4090,ENCCEJA mathematics exam; upper-secondary level
+encceja_2018_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2018_em_mt,curated:review #4090,ENCCEJA mathematics exam; upper-secondary level
+encceja_2019_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2019_em_mt,curated:review #4090,ENCCEJA mathematics exam; upper-secondary level
+encceja_2020_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2020_em_mt,curated:review #4090,ENCCEJA mathematics exam; upper-secondary level
+encceja_2022_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2022_em_mt,curated:review #4090,ENCCEJA mathematics exam; upper-secondary level
+encceja_2023_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2023_em_mt,curated:review #4090,ENCCEJA mathematics exam; upper-secondary level
+encceja_2024_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2024_em_mt,curated:review #4090,ENCCEJA mathematics exam; upper-secondary level
+encceja_2025_ef_ma,curated:review #4090,ENCCEJA mathematics exam; lower-secondary level
+encceja_2025_em_mt,curated:review #4090,ENCCEJA mathematics exam; upper-secondary level
+gilbert_meta_14,curated:review #4090,Math test data from the Partnership Schools for Liberia trial
+gilbert_meta_16,curated:review #4090,Student math test data from an RCT
+gilbert_meta_28,curated:review #4090,Mothers' math test in a maternal literacy RCT
+gilbert_meta_30,curated:review #4090,Children's math test in a maternal literacy RCT
+gilbert_meta_32,curated:review #4090,Math test data from the ESMATE trial in El Salvador
+gilbert_meta_69,curated:review #4090,Math outcomes from an RCT
+gilbert_meta_71,curated:review #4090,Math outcomes from an RCT
+gilligan_2022_triage_math,curated:review #4090,Grade 6 mathematics test from a randomized trial
+inee_2005_excale_g06_mat,curated:review #4090,EXCALE national assessment; mathematics
+inee_2005_excale_g09_mat,curated:review #4090,EXCALE national assessment; mathematics
+inee_2006_excale_g03_mat,curated:review #4090,EXCALE national assessment; mathematics
+inee_2007_excale_g00_pm,curated:review #4090,EXCALE national assessment; preschool mathematical thinking
+inee_2015_planea_g06_mat,curated:review #4090,PLANEA national assessment; mathematics
+inee_2015_planea_g09_mat,curated:review #4090,PLANEA national assessment; mathematics
+inee_2017_planea_g12_mat,curated:review #4090,PLANEA national assessment; mathematics
+inee_2018_planea_g00_pm,curated:review #4090,PLANEA national assessment; preschool mathematical thinking
+invalsi_2013_g02_math,curated:review #4090,INVALSI national test in mathematics
+invalsi_2013_g05_math,curated:review #4090,INVALSI national test in mathematics
+invalsi_2013_g08_math,curated:review #4090,INVALSI national test in mathematics
+invalsi_2013_g10_math,curated:review #4090,INVALSI national test in mathematics
+ma_2026_aical_math_g4,curated:review #4090,Grade 4 mathematics tests from the AI-CAL trial
+ma_2026_aical_math_g5,curated:review #4090,Grade 5 mathematics tests from the AI-CAL trial
+ma_2026_aical_math_g6,curated:review #4090,Grade 6 mathematics tests from the AI-CAL trial
+neurips_2020_task34,curated:review #4090,Diagnostic mathematics questions scored correct; construct name is the challenge name
+psychotools_mathexam,curated:review #4090,Responses to a math exam
+quopl2_forster_2021_dmat,curated:review #4090,DEMAT 1+ standardized mathematics test for first-graders; name lacks the word
+rossiter_2025_wassce_math,curated:review #4090,WASSCE mathematics objective items with TIMSS items
+sadish_2021_numeracy,curated:review #4090,Three-item arithmetic quiz; named numeracy
+sedu_2023_esdiag_g03_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2023_esdiag_g04_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2023_esdiag_g05_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2023_esdiag_g06_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2023_esdiag_g07_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2023_esdiag_g08_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2023_esdiag_g09_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2023_esdiag_g10_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2023_esdiag_g11_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2023_esdiag_g12_mt,curated:review #4090,Espírito Santo state diagnostic assessment in mathematics
+sedu_2025_paebes_g05_mt,curated:review #4090,Espírito Santo state Paebes assessment in mathematics
+sedu_2025_paebes_g09_mt,curated:review #4090,Espírito Santo state Paebes assessment in mathematics
+sedu_2025_paebes_g12_mt,curated:review #4090,Espírito Santo state Paebes assessment in mathematics
+sedu_2025_paebesalfa_g02_mt,curated:review #4090,Espírito Santo state Paebes Alfa assessment in mathematics
+sme_2013_provinha_g02_math,curated:review #4090,Provinha Brasil mathematics assessment
+sme_2017_psp_g03_math,curated:review #4090,Prova São Paulo mathematics assessment
+sme_2017_psp_g04_math,curated:review #4090,Prova São Paulo mathematics assessment
+sme_2017_psp_g05_math,curated:review #4090,Prova São Paulo mathematics assessment
+sme_2017_psp_g06_math,curated:review #4090,Prova São Paulo mathematics assessment
+sme_2017_psp_g07_math,curated:review #4090,Prova São Paulo mathematics assessment
+sme_2017_psp_g08_math,curated:review #4090,Prova São Paulo mathematics assessment
+sme_2017_psp_g09_math,curated:review #4090,Prova São Paulo mathematics assessment
+sme_2018_psp_g02_math,curated:review #4090,Prova São Paulo mathematics assessment
+tate_2023_rise_tz_math,curated:review #4090,Mathematics items of the RISE Tanzania oral assessment
+thai_2022_rise_vn_math,curated:review #4090,RISE Vietnam mathematics tests
+udir_2022_np_g05_numeracy,curated:review #4090,Norway's national numeracy test; curricular and scored right/wrong
+udir_2022_np_g08_numeracy,curated:review #4090,Norway's national numeracy test; curricular and scored right/wrong
+udir_2022_np_g09_numeracy,curated:review #4090,Norway's national numeracy test; curricular and scored right/wrong

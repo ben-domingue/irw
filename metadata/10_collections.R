@@ -39,6 +39,7 @@ suppressPackageStartupMessages(library(readr))
 COLL_DIR   <- "../collections"
 REGISTRY   <- file.path(COLL_DIR, "registry.csv")
 CURATED    <- file.path(COLL_DIR, "curated")
+EXCLUDED   <- file.path(COLL_DIR, "excluded")
 OUT_COLL   <- "collections.csv"
 OUT_MEM    <- "collection_members.csv"
 OUT_REPORT <- "collections_report.txt"
@@ -89,6 +90,19 @@ read_registry <- function() {
             paste(unique(reg$kind[!reg$kind %in% c("design","instrument","construct")]),
                   collapse = ", "))
     reg
+}
+
+##Tables a `cname:` (or any) rule matches that do not belong (#4090): the
+##rule's word in another sense ("attachment anxiety"), an acronym collision,
+##a construct name that is really the study's title. One file per collection,
+##columns table, reason. A name absent from metadata.csv is ignored, not an
+##error, so withdrawing a table never stops this stage on an exclusion.
+read_excluded <- function(slug) {
+    f <- file.path(EXCLUDED, paste0(slug, ".csv"))
+    if (!file.exists(f)) return(character(0))
+    ex <- read.csv(f, stringsAsFactors = FALSE, check.names = FALSE)
+    stop_if(!"table" %in% names(ex), f, ": needs a `table` column.")
+    tolower(ex$table)
 }
 
 read_curated <- function(slug) {
@@ -209,7 +223,16 @@ main <- function() {
     for (i in seq_len(nrow(reg))) {
         slug <- reg$collection[i]; rule <- reg$rule[i]
         derived <- unique(eval_rule(rule, meta, tags))
+        excl <- read_excluded(slug)
+        n_excl <- sum(tolower(derived) %in% excl)
+        derived <- derived[!tolower(derived) %in% excl]
         cur <- read_curated(slug)
+        stop_if(!is.null(cur) && any(tolower(cur$table) %in% excl),
+                slug, ": table(s) both in curated/ and in excluded/: ",
+                paste(cur$table[tolower(cur$table) %in% excl], collapse = ", "))
+        if (n_excl > 0)
+            report <- c(report, sprintf("  %-24s %4d rule match(es) dropped by excluded/%s.csv",
+                                        slug, n_excl, slug))
 
         rtype <- split_rule(rule)$type
         stop_if(rtype == "curated" && is.null(cur),

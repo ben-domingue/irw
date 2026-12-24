@@ -5,3 +5,71 @@ bls_1980_nlsy79_asvab_pc,recipe,"ASVAB paragraph comprehension, NLSY79"
 bls_1986_nlscya_piat_rc,recipe,"PIAT Reading Comprehension, Children of the NLSY79"
 bls_1986_nlscya_piat_rr,recipe,"PIAT Reading Recognition, Children of the NLSY79"
 bls_1986_nlscya_ppvt,recipe,"PPVT-R Form L vocabulary, Children of the NLSY79"
+balota_2007_elp_naming,curated:review #4090,English Lexicon Project speeded word naming (reading aloud)
+barreraosorio_2022_pprs_language,curated:review #4090,"Early-grade language test, letters to a sentence (Sindh)"
+berg_2025_tamilnadu_tamil,curated:review #4090,Foundational Tamil literacy test for children
+c19prc_uk_mcbride_2021_wordsum,curated:review #4090,GSS Wordsum vocabulary test; tagged verbal ability
+dimaro_2024_angola_portuguese,curated:review #4090,"Portuguese tests, primary grades (Angola)"
+fullscaleiq_vocab,curated:review #4090,Synonym vocabulary test of the Full Scale IQ Test
+fullscaleiq_vocab_options,curated:review #4090,Option-level companion of fullscaleiq_vocab
+gilbert_meta_1,curated:review #4090,Reading comprehension test from an RCT
+gilbert_meta_100,curated:review #4090,Vocabulary test
+gilbert_meta_110,curated:review #4090,Near-transfer reading measure from an RCT
+gilbert_meta_111,curated:review #4090,Far-transfer reading measure from an RCT
+gilbert_meta_13,curated:review #4090,Literacy test from the Partnership Schools for Liberia RCT
+hutchison_2013_spp_naming,curated:review #4090,Semantic Priming Project speeded word naming (reading aloud)
+idcr_martinez_2023_vocab,curated:review #4090,Vocabulary items in a story-recall study
+inee_2005_excale_g06_esp,curated:review #4090,"EXCALE national assessment, Spanish"
+inee_2005_excale_g09_esp,curated:review #4090,"EXCALE national assessment, Spanish"
+inee_2006_excale_g03_esp,curated:review #4090,"EXCALE national assessment, Spanish"
+inee_2015_planea_g06_lc,curated:review #4090,"PLANEA national assessment, language and communication"
+inee_2015_planea_g09_lc,curated:review #4090,"PLANEA national assessment, language and communication"
+inee_2017_planea_g12_lc,curated:review #4090,"PLANEA national assessment, language and communication"
+inee_2018_planea_g00_lc,curated:review #4090,"PLANEA national assessment, language and communication"
+invalsi_2013_g02_italian,curated:review #4090,"INVALSI national test, Italian"
+invalsi_2013_g05_italian,curated:review #4090,"INVALSI national test, Italian"
+invalsi_2013_g08_italian,curated:review #4090,"INVALSI national test, Italian"
+invalsi_2013_g10_italian,curated:review #4090,"INVALSI national test, Italian"
+megart_tonkovic_2021,curated:review #4090,Croatian lexical decision megastudy
+mthimkhulu_2023_pirls_reading,curated:review #4090,PIRLS grade 4 reading passage items; South Africa
+pirlsmissing_sirt,curated:review #4090,PIRLS 2011 reading booklet
+project_kids_ctopp,curated:review #4090,Comprehensive Test of Phonological Processing
+project_kids_topel,curated:review #4090,Test of Preschool Early Literacy
+project_kids_wj_pc_grade,curated:review #4090,Woodcock-Johnson Passage Comprehension subtest
+project_kids_wj_pc_wave,curated:review #4090,Woodcock-Johnson Passage Comprehension subtest
+project_kids_wj_spell_wave,curated:review #4090,Woodcock-Johnson Spelling subtest
+sedu_2023_esdiag_g03_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2023_esdiag_g04_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2023_esdiag_g05_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2023_esdiag_g06_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2023_esdiag_g07_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2023_esdiag_g08_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2023_esdiag_g09_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2023_esdiag_g10_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2023_esdiag_g11_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2023_esdiag_g12_lp,curated:review #4090,"Espirito Santo diagnostic assessment, Portuguese"
+sedu_2025_paebes_g05_lp,curated:review #4090,"Paebes state assessment, Portuguese"
+sedu_2025_paebes_g09_lp,curated:review #4090,"Paebes state assessment, Portuguese"
+sedu_2025_paebes_g12_lp,curated:review #4090,"Paebes state assessment, Portuguese"
+sedu_2025_paebesalfa_g02_lp,curated:review #4090,Paebes Alfa grade 2 Portuguese literacy assessment; Espirito Santo
+sme_2013_provinha_g02_portuguese,curated:review #4090,"Provinha Brasil, Portuguese"
+sme_2017_psp_g03_portuguese,curated:review #4090,"Prova Sao Paulo, Portuguese"
+sme_2017_psp_g04_portuguese,curated:review #4090,"Prova Sao Paulo, Portuguese"
+sme_2017_psp_g05_portuguese,curated:review #4090,"Prova Sao Paulo, Portuguese"
+sme_2017_psp_g06_portuguese,curated:review #4090,"Prova Sao Paulo, Portuguese"
+sme_2017_psp_g07_portuguese,curated:review #4090,"Prova Sao Paulo, Portuguese"
+sme_2017_psp_g08_portuguese,curated:review #4090,"Prova Sao Paulo, Portuguese"
+sme_2017_psp_g09_portuguese,curated:review #4090,"Prova Sao Paulo, Portuguese"
+sme_2018_psp_g02_portuguese,curated:review #4090,"Prova Sao Paulo, Portuguese"
+stein_2024_help_naming,curated:review #4090,Hebrew Lexicon Project word naming (reading aloud)
+tate_2023_rise_tz_english,curated:review #4090,English items of the RISE Tanzania student assessment
+tate_2023_rise_tz_kiswahili,curated:review #4090,Kiswahili early reading assessment (letters to passage reading and dictation); Tanzania
+udir_2022_np_g05_english,curated:review #4090,Norwegian national test in English
+udir_2022_np_g05_reading,curated:review #4090,Norway national reading test grade 5
+udir_2022_np_g08_english,curated:review #4090,Norwegian national test in English
+udir_2022_np_g08_reading,curated:review #4090,Norway national reading test grade 8
+udir_2022_np_g09_reading,curated:review #4090,Norway national reading test grade 9
+usaid_2018_lpt_pulaar,curated:review #4090,Early grade reading assessment (EGRA) in Pulaar; Senegal
+usaid_2018_lpt_seereer,curated:review #4090,Early grade reading assessment (EGRA) in Seereer; Senegal
+usaid_2018_lpt_wolof,curated:review #4090,Early grade reading assessment (EGRA) in Wolof; Senegal
+vermeiren_2022_comp,curated:review #4090,Text comprehension tests over short passages

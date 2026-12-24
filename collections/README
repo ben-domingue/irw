@@ -21,6 +21,18 @@ curated/<slug>.csv    Hand-picked members for <slug>. Columns: table, basis,
                       unioned in); REQUIRED when rule = curated.
                       May also name build-it-yourself tables from
                       ../recipes/manifest.csv: see "recipe tables" below.
+excluded/<slug>.csv   Tables the rule matches that do not belong (#4090).
+                      Columns: table, reason. Dropped from the rule's matches
+                      before curated members are unioned in. Use it when the
+                      construct-name tag is right and the rule still errs: the
+                      rule's word in another sense (attachment anxiety, Reading
+                      the Mind in the Eyes), an acronym collision (MAAS), a
+                      self-report about mathematics in a collection of tests.
+                      A table whose construct name is the study's title can be
+                      listed here too, but the tag is the real defect. A name
+                      that is no longer in metadata.csv is ignored, so a
+                      withdrawal never stops the stage on this file. A table
+                      may not be in both curated/ and excluded/ for one slug.
 curated/*.review.csv  Staging only. Candidates a human has not promoted yet.
                       Never read by the pipeline -- purely a worklist.
 
@@ -159,6 +171,16 @@ Two calls in this batch stretch the rules and are recorded as such:
    ruled this on 2026-10-29 ("i need to be nagged"); if the queue later proves
    to be routine rubber-stamping, retiring this invariant for the `name` tier is
    a smaller decision with evidence behind it.
+
+   2026-12-23 (#4090): every member of the 12 cname: collections was gone
+   through against its construct name and description, and the wider corpus
+   searched for tables each rule misses. 109 memberships went to excluded/,
+   539 to curated/ with basis "curated:review #4090". Those calls rest on
+   metadata, not on item content, and Ben's standard for them is the one to
+   hold future additions to: collections are helpful suggestions to users, not
+   certified lists, and another reviewer may reasonably draw a line elsewhere.
+   A plausible member with a stated reason is enough; a wrong one is one line
+   to remove.
 
 2. THIS STAGE NEVER OPENS THE TAGS GOOGLE SHEET. cname: rules read the already
    published tags.csv, whose "construct name" is column 3 of 03_tags.R's
