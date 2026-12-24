@@ -1,5 +1,15 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-23c (mode 3, 25 corpus-gap terms) — triaged, leads unworked
+
+Full write-up in `BATCH_LOG.md` (2026-12-23c); leads in `leads/repos_leads_2026-12-23c.csv`. Worktree `~/irw-wt/sweep-1223c`.
+- [ ] Work the 48 `good` rows, then 131 recoverable_format and 64 worth_retrying (297 unworked in all). Many `good` rows are
+  UTAUT-type surveys of a few hundred people: run the repeated-answer screens on each.
+- [ ] 64 `human_review` rows in `human_review/human_review_zenodo_2026-12-23.csv`: unread.
+- [ ] 11 `pii_suspected` rows: read the column. Geographic codes mean drop the column; names, emails or IPs mean skip.
+- [ ] **Dataverse leg owed**: this sweep's 146 terms, with the 12-22 and 12-23 ones, once Harvard Dataverse answers.
+- [ ] Triage reader bugs: `'item'` (3 figshare PHQ-9 supplements) and "arg must be a list, tuple..." (Zenodo, figshare).
+
 ## Repos sweep 2026-12-23 (mode 3, 15 new topics x 9 languages) — 30 tables on the shard 13 draft, no item text
 
 Full write-up in `BATCH_LOG.md` (2026-12-23); leads in `leads/repos_leads_2026-12-23.csv`. Worktree `~/irw-wt/sweep-1223`.
