@@ -23,6 +23,8 @@ The reverse-coded copies in the file are not used. Income and household size are
 import sys
 from pathlib import Path
 import h5py, numpy as np, pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from irw_validate.conjoint import validate_conjoint_frame  # noqa: E402
 
 D = h5py.File(Path(sys.argv[1]) / "results.mat", "r")["DATA"]; g = lambda k: D[k][()].ravel().astype(float)
 x = pd.DataFrame({k: g(k) for k in ("n Set altij ASC choice good_ poor_ int_ wild_ conc_ price_ resp_split resp_block filter age female edu urban member children "
@@ -52,4 +54,5 @@ d = d.sort_values(["id", "task", "profile"]); c = [k for k in d if d[k].dtype ==
 w = d.groupby(["id", "task"]).choice.agg(lambda v: v.sum() if v.notna().all() else pd.NA)
 print("respondents", d.id.nunique(), "unanswered tasks", int(w.isna().sum()), "authors' sample", d[d.cov_article_sample == 1].id.nunique()); assert (w.dropna() == 1).all()
 assert d[d.cov_article_sample == 1].id.nunique() == 1402 and not d.filter(like="attr_").isna().any().any()
+rep = validate_conjoint_frame(d, label="faccioli_2020_peatland_scotland"); assert rep.ok, rep
 d.to_csv(Path(sys.argv[2]) / "faccioli_2020_peatland_scotland.csv", index=False)

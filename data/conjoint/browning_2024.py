@@ -20,6 +20,8 @@ Not kept: ethnicity, health, income, occupation, open answers, completion date.
 import re, sys
 from pathlib import Path
 import h5py, numpy as np, pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from irw_validate.conjoint import validate_conjoint_frame  # noqa: E402
 
 
 class Mat:
@@ -94,4 +96,5 @@ d = pd.concat(out).sort_values(["id", "task", "profile"])
 u = d.drop_duplicates("id")
 assert len(d) == 180000 and not d.filter(like="attr_").isna().any().any() and (d.groupby(["id", "task"]).choice.sum() == 1).all()
 assert (u.cov_age_group == "16-17").sum() == 250 and ((u.cov_age_group != "16-17") & (u.cov_from_focus_group == 0)).sum() == 4659
+rep = validate_conjoint_frame(d, label="browning_2024_species_recovery"); assert rep.ok, rep
 d.to_csv(Path(sys.argv[2]) / "browning_2024_species_recovery.csv", index=False)

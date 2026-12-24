@@ -21,6 +21,8 @@ Income is in the deposit and not kept.
 import sys
 from pathlib import Path
 import h5py, numpy as np, pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from irw_validate.conjoint import validate_conjoint_frame  # noqa: E402
 
 f = h5py.File(Path(sys.argv[1]) / "outdoor_ads_data_out.mat", "r"); g = lambda k: f[k][()].ravel()
 ok = ~np.isnan(g("W12_A1_choice")); n = int(ok.sum()); assert n == 1250
@@ -48,4 +50,5 @@ for p, nt, name in (("W12", 12, "czajkowski_2022_outdoor_ads"), ("W6", 6, "czajk
     d = pd.concat(out).sort_values(["id", "task", "profile"])
     assert (d.groupby(["id", "task"]).choice.sum() == 1).all() and not d.filter(like="attr_").isna().any().any()
     assert (d.groupby(["id", "task"]).profile.max() == d.groupby(["id", "task"]).size()).all()
+    rep = validate_conjoint_frame(d, label=name); assert rep.ok, rep
     d.to_csv(Path(sys.argv[2]) / f"{name}.csv", index=False)
