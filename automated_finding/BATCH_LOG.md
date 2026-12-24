@@ -30171,4 +30171,8 @@ a TAM3 row by name only) and on `makesh_2023_forgiveness` (HFS, a real match; co
 shipped). Response-concentration and observed-range warnings on several tables are category non-use.
 
 Staged: 30 dictionary_auto + codebook_at_ingest + script_at_ingest + tags_auto + itemtext_provenance rows. Tables in
-the worktree's `irw_output/` (30). **Not uploaded.**
+the worktree's `irw_output/` (30).
+
+**Uploaded 2026-12-23** by Claude (Ben: "yes", to "Want me to upload the 30 tables to the Redivis draft?"): 30 response
+tables to the item_response_warehouse_13 draft (252 -> 282), 30/30 row-count verified by `red_up` (`--jobs 1`, from a
+frozen copy in `~/irw-wt/upload-1223`). No item text to upload. Ben publishes the draft.
