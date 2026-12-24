@@ -124,6 +124,8 @@
 # Not carried: free-text comments (2022 comments.csv, Crolles WHAT_OTHER), the
 #   2022 opinions.csv ballot preferences, and the Crolles two-round ranking
 #   (RANK_*; a ranking belongs in the rankings family and is not built here).
+#   Ruled 2026-12-22 (#3564, #3508): the Crolles ranking table is left out
+#   of the rankings family too (held as messy; not to be built).
 # No participant is excluded: the 2012 and 2022 weights' zero for "no reported
 #   vote" is kept as a covariate, not applied.
 #
