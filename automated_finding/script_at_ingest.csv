@@ -935,6 +935,7 @@ duan_2026_csr_transparency,core,data/duan_2026_csr_douyin.py,2026-11-23
 duan_2026_csr_trust,core,data/duan_2026_csr_douyin.py,2026-11-23
 ducasse_2025_oas7,cov,data/covariance/pmc_article_tables_au.py,2026-11-19
 duman_2019_ipat10,cov,data/covariance/pmc_article_tables_ag.py,2026-11-18
+dumas_2024_aut_fluency,core,data/dumas_2024_aut_fluency.py,2026-12-23
 duncan_1968_peer10,cov,data/covariance/batch_sem.R,2026-11-17
 dursun_2026_career_decisiveness,core,data/dursun_2026_career_happiness.py,2026-11-25
 dursun_2026_ohq_short,core,data/dursun_2026_career_happiness.py,2026-11-25
@@ -4268,6 +4269,10 @@ valera_2012_students_administrative,core,data/valera_2012_service_quality_studen
 valera_2012_students_community,core,data/valera_2012_service_quality_students.py,2026-11-27
 valera_2012_students_institutional,core,data/valera_2012_service_quality_students.py,2026-11-27
 valera_2012_students_pedagogical,core,data/valera_2012_service_quality_students.py,2026-11-27
+vancalster_2024_d2_commissions,core,data/vancalster_2024_d2.py,2026-12-23
+vancalster_2024_d2_correct,core,data/vancalster_2024_d2.py,2026-12-23
+vancalster_2024_d2_omissions,core,data/vancalster_2024_d2.py,2026-12-23
+vancalster_2024_d2_processed,core,data/vancalster_2024_d2.py,2026-12-23
 vancappel_2022_positivity8,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
 vanderboor_2022_glics7,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
 vargas_2026_dirty_dozen,core,data/vargas_2026_dark_triad_xenophobia.py,2026-12-14
@@ -4467,6 +4472,7 @@ yan_2025_voice_cvoc,core,data/yan_2025_supervisor_support_voice.py,2026-11-28
 yan_2025_voice_yvoc,core,data/yan_2025_supervisor_support_voice.py,2026-11-28
 yang_2019_ethnicvalue12,cov,data/covariance/pmc_article_tables_bg.py,2026-12-17
 yang_2022_ohip15,cov,data/covariance/pmc_article_tables_al.py,2026-11-19
+yang_2024_aut_fluency,core,data/yang_2024_aut_fluency.py,2026-12-23
 yang_2025_water_saving_attitude,core,data/yang_2025_water_saving.py,2026-12-08
 yang_2025_water_saving_intention,core,data/yang_2025_water_saving.py,2026-12-08
 yang_2025_water_saving_pbc,core,data/yang_2025_water_saving.py,2026-12-08
@@ -4666,6 +4672,7 @@ zhu_2026_ls_vi,core,data/zhu_2026_live_streaming_loneliness.py,2026-11-25
 zhu_2026_ls_vii,core,data/zhu_2026_live_streaming_loneliness.py,2026-11-25
 zhu_2026_ls_vsc,core,data/zhu_2026_live_streaming_loneliness.py,2026-11-25
 zieff_2023_snapiv18,cov,data/covariance/pmc_article_tables_ad.py,2026-11-18
+zielinska_2023_aut_fluency,core,data/zielinska_2023_aut_fluency.py,2026-12-23
 zmavc_2022_bsmas6,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
 zrubka_2020_prem13,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
 zulkiewicz_2024_antiindustry7,cov,data/covariance/pmc_article_tables_av.py,2026-11-19
