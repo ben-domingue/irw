@@ -522,6 +522,7 @@ boateng_2019_bsesebf11,cov,data/covariance/pmc_article_tables_ae.py,2026-11-18
 bocheva_2025_gabor,core,data/confidence_db/confidence_db_perception_n50.R,2026-11-23
 boer_2016_lmx,cov,data/covariance/batch_metasem.R,2026-11-17
 bok_2026_rescuefantasy8,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
+bonanni_2017_dog_packs,comps,data/competitions/bonanni_2017_dog_packs.py,2026-12-24
 bordea_2026_sierc6,cov,data/covariance/pmc_article_tables_ar.py,2026-11-19
 boren_2023_nursestress6,cov,data/covariance/pmc_article_tables_ba.py,2026-11-25
 boruch_1970_mtmm14,cov,data/covariance/batch_rpackages2.R,2026-11-17
@@ -1127,6 +1128,7 @@ fatemah_2024_proqol,core,data/fatemah_2024_compassion_fatigue.py,2026-11-23
 fatemah_2024_spiritual_wellbeing,core,data/fatemah_2024_compassion_fatigue.py,2026-11-23
 fathi_2020_sad_fears,core,data/fathi_2020_social_anxiety.py,2026-12-08
 fathi_2020_sad_physical,core,data/fathi_2020_social_anxiety.py,2026-12-08
+fausch_2020_charr,comps,data/competitions/fausch_2020_charr.py,2026-12-24
 favati_2021_fowl_duels,comps,data/competitions/favati_2021_fowl_duels.py,2026-12-24
 febriyanti_2026_actual_use,core,data/febriyanti_2026_ride_hailing.py,2026-11-21
 febriyanti_2026_attitude,core,data/febriyanti_2026_ride_hailing.py,2026-11-21
@@ -2839,6 +2841,12 @@ moro_2013_serengeti_bushmeat,conj,data/conjoint/moro_2013.py,2026-12-24
 moros_2025_koospf11,cov,data/covariance/pmc_article_tables_n.py,2026-11-17
 morrison_2015_motivation11,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
 morrison_2020_socialability5,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
+moyo_2021_sweetpotato_gh_adv_community,rank,data/rankings/moyo_2021_sweetpotato_tricot.py,2026-12-24
+moyo_2021_sweetpotato_gh_adv_home,rank,data/rankings/moyo_2021_sweetpotato_tricot.py,2026-12-24
+moyo_2021_sweetpotato_gh_var_community,rank,data/rankings/moyo_2021_sweetpotato_tricot.py,2026-12-24
+moyo_2021_sweetpotato_gh_var_home,rank,data/rankings/moyo_2021_sweetpotato_tricot.py,2026-12-24
+moyo_2021_sweetpotato_ug_community,rank,data/rankings/moyo_2021_sweetpotato_tricot.py,2026-12-24
+moyo_2021_sweetpotato_ug_home,rank,data/rankings/moyo_2021_sweetpotato_tricot.py,2026-12-24
 muis_2024_vaxemotion8,cov,data/covariance/pmc_article_tables_av.py,2026-11-19
 mullen_1939_physical8,cov,data/covariance/pilot_rpackages.R,2026-11-17
 muller_2026_dogleisure10,cov,data/covariance/pmc_article_tables_n.py,2026-11-17
@@ -3190,6 +3198,7 @@ penna_2025_innovativeness,core,data/penna_2025_eo_networks.py,2026-12-08
 penna_2025_performance,core,data/penna_2025_eo_networks.py,2026-12-08
 penna_2025_proactiveness,core,data/penna_2025_eo_networks.py,2026-12-08
 penna_2025_risk_taking,core,data/penna_2025_eo_networks.py,2026-12-08
+perdigao_2026_cycling_safety,comps,data/competitions/perdigao_2026_cycling_safety.py,2026-12-24
 perezdearrilucea_2026_genai_attitudes,core,data/perezdearrilucea_2026_genai_sport_sciences.py,2026-11-25
 perezdearrilucea_2026_genai_ethics,core,data/perezdearrilucea_2026_genai_sport_sciences.py,2026-11-25
 perezdearrilucea_2026_genai_perceptions,core,data/perezdearrilucea_2026_genai_sport_sciences.py,2026-11-25
@@ -3965,6 +3974,7 @@ shi_2016_biatcoke5,cov,data/covariance/pmc_article_tables_bb.py,2026-12-22
 shi_2016_biatflowers5,cov,data/covariance/pmc_article_tables_bb.py,2026-12-22
 shi_2026_shoppingcircle5,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
 shirabe_2023_praqr2_10,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
+shizuka_2015_dominance,comps,data/competitions/shizuka_2015_dominance.py,2026-12-24
 shnu_2024_el,core,data/shnu_2024_knowledge_hiding.py,2026-12-08
 shnu_2024_knowledge_hiding,core,data/shnu_2024_knowledge_hiding.py,2026-12-08
 shnu_2024_obse,core,data/shnu_2024_knowledge_hiding.py,2026-12-08
