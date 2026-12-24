@@ -4,7 +4,7 @@ A rankings table keeps the core column names but `resp` is a position, not a
 score: one row per respondent x task x marked position, `item` the option ranked
 (a candidate code, or a reserved value), `resp` = 1 for the first choice. The
 layout is the draft standard in `data/rankings/README.md`. Its rules are numbered
-R1-R8 so they cannot be confused with the core standard's C1-C7 or conjoint's J1-J9.
+R1-R9 so they cannot be confused with the core standard's C1-C7 or conjoint's J1-J9.
 
 The core checks would misread these tables (a position is not an ordered
 response, and a repeated item within a ballot is allowed), so this module runs
@@ -40,6 +40,10 @@ REQUIRED = ("id", "task", "item", "resp")
 PREFIXES = ("cov_", "trial_", "entry_")
 #: entry_ (Ben, 2026-11-29): an attribute of one item in one ranking (the jockey or the weight a
 #: horse carried in one race). It may vary within a ballot, unlike cov_; see data/rankings/README.md.
+#: The options one ballot was shown, joined by "|", when the study gave each respondent its own subset of a
+#: fixed list (Ben, 2026-12-24). An option in it with no row was shown and not ranked; one absent from it
+#: was never shown. See data/rankings/README.md, "Assigned option sets".
+SHOWN = "trial_options_shown"
 #: The reserved item values (data/rankings/README.md, "Layout").
 RESERVED = {"(write-in)", "(overvote)"}
 CODE = re.compile(r"^c\d{2,}$")
@@ -59,7 +63,7 @@ def read_design(path) -> dict:
 
 
 def validate_rankings_frame(df, *, label: str = "", design: dict | None = None) -> Report:
-    """Check one rankings table against rules R1-R8 and the intake floor.
+    """Check one rankings table against rules R1-R9 and the intake floor.
 
     `design` is this table's row of design_tables.csv (or None to skip R7-R8).
     """
@@ -136,6 +140,29 @@ def validate_rankings_frame(df, *, label: str = "", design: dict | None = None) 
             if (g > 1).any():
                 out.append(_f("rank_columns", "error",
                               f"[R6] {c} varies within a ballot; cov_ columns are ballot-level", table, (c,)))
+
+    # R9: an assigned option set accounts for every option ranked
+    if SHOWN in cols:
+        report.checks_run.append("rank_options_shown")
+        n_blank = int(df[SHOWN].isna().sum())
+        if n_blank:
+            out.append(_f("rank_options_shown", "error", f"[R9] {n_blank} rows with no {SHOWN}", table))
+        if (df.groupby(["id", "task"])[SHOWN].nunique(dropna=False) > 1).any():
+            out.append(_f("rank_options_shown", "error", f"[R9] {SHOWN} varies within a ballot", table))
+        lists = {s: s.split("|") for s in df[SHOWN].dropna().astype(str).unique()}
+        bad = [s for s, o in lists.items() if len(set(o)) != len(o) or any(not x.strip() for x in o)]
+        if bad:
+            out.append(_f("rank_options_shown", "error",
+                          f"[R9] {SHOWN} with a repeated or blank option: {bad[:3]}", table))
+        absent = int(sum(i not in lists[s] for i, s in zip(df["item"].astype(str), df[SHOWN].astype(str))
+                         if s in lists and i not in RESERVED))
+        if absent:
+            out.append(_f("rank_options_shown", "error",
+                          f"[R9] {absent} rows rank an option that is not in {SHOWN}", table))
+        ballots = df.dropna(subset=[SHOWN]).drop_duplicates(["id", "task"])
+        ranked = df.groupby(["id", "task"])["item"].agg(lambda s: set(s.astype(str)))
+        report.stats["n_shown_not_ranked"] = int(sum(
+            len(set(lists[str(s)]) - ranked[(i, k)]) for i, k, s in zip(ballots["id"], ballots["task"], ballots[SHOWN])))
 
     # R7, R8: the design record
     if design is not None:

@@ -1,4 +1,4 @@
-"""Rankings-table checks (irw_validate.rankings, the draft standard's R1-R8)."""
+"""Rankings-table checks (irw_validate.rankings, the draft standard's R1-R9)."""
 import unittest
 
 import pandas as pd
@@ -44,6 +44,24 @@ class RankingsTest(unittest.TestCase):
         self.assertIn("rank_positions", checks(df, "warning"))
         r = validate_rankings_frame(df, label="rcv_town_20211102_council.csv")
         self.assertEqual(r.stats["n_tied_ballots"], 1)
+
+    def test_assigned_option_set(self):
+        df = table()
+        df["trial_options_shown"] = df["id"].map({1: "c01|c02|c03", 2: "c03|c01|c04", 3: "c02|c01"})
+        r = validate_rankings_frame(df, label="rcv_town_20211102_council.csv")
+        self.assertNotIn("rank_options_shown", {f.check for f in r.findings})
+        self.assertEqual(r.stats["n_shown_not_ranked"], 2)  # c04 on ballot 2, c01 on ballot 3
+
+    def test_assigned_option_set_errors(self):
+        good = {1: "c01|c02|c03", 2: "c03|c01", 3: "c02|c01"}
+        for i, bad in ((1, "c01|c02"), (2, "c03|c01|c01"), (3, None)):
+            df = table()
+            df["trial_options_shown"] = df["id"].map({**good, i: bad})
+            self.assertIn("rank_options_shown", checks(df, "error"), bad)
+        df = table()
+        df["trial_options_shown"] = df["id"].map(good)
+        df.loc[0, "trial_options_shown"] = "c03|c02|c01"
+        self.assertIn("rank_options_shown", checks(df, "error"))
 
     def test_personal_name_is_an_error(self):
         df = table()
