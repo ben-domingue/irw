@@ -388,6 +388,7 @@ armas_2026_seismic_subjective_norm,core,none,2026-12-08
 arnesen_2019_attitude_prediction,conj,https://dataverse.harvard.edu/api/access/datafile/3675377,2026-10-21
 arnesen_2019_candidate_choice,conj,https://dataverse.harvard.edu/api/access/datafile/3675377,2026-10-21
 arnesen_2019_referendum_mandate,conj,https://dataverse.harvard.edu/api/access/datafile/3675364,2026-10-21
+arrogante_sanchez_2022_fluency_segments,core,none,2026-12-24
 arum_2025_behavioral_intention,core,none,2026-11-27
 arum_2025_perceived_ease_of_use,core,none,2026-11-27
 arum_2025_perceived_usefulness,core,none,2026-11-27
@@ -931,6 +932,7 @@ bohlouli_2026_maternal_hads_anxiety,core,none,2026-10-30
 bohlouli_2026_maternal_hads_depression,core,none,2026-10-30
 bohlouli_2026_maternal_sm_addiction,core,none,2026-10-30
 boissonneault_2022_migration_experts,conj,http://quantmig.eu/res/files/QuantMig_Deliverable%207.3%20v1.2.pdf,2026-10-09
+bonanni_2017_dog_packs,comps,none,2026-12-24
 bonnenfant_2026_cyprus_peace,conj,https://dataverse.harvard.edu/api/access/datafile/13638239,2026-10-11
 borbath_2025_new_party_brand,conj,https://dataverse.harvard.edu/api/access/datafile/12076560,2026-10-11
 borbath_2025_party_rebranding_at,conj,https://dataverse.harvard.edu/api/access/datafile/12076560,2026-10-11
@@ -1751,6 +1753,7 @@ dekleer_2025_protest_support,conj,https://dataverse.harvard.edu/api/access/dataf
 dekruiff_2026_forests_poland,conj,none,2026-10-14
 dekruiff_2026_forests_slovakia,conj,none,2026-10-14
 delapena_2026_fscale,core,none,2026-11-04
+delaplaza_2026_fluency_segments,core,none,2026-12-24
 delem_2026_osivq,core,https://osf.io/download/6a71cd7c50df688fc6b91fd8/,2026-11-12
 delem_2026_vviq,core,https://osf.io/download/6a71cd7c50df688fc6b91fd8/,2026-11-12
 deleon_villagran_2026_tmms24,core,none,2026-10-18
@@ -2211,6 +2214,7 @@ fatimah_2026_green_opportunity,core,https://zenodo.org/api/records/20763110/file
 fatimah_2026_green_workplace,core,https://zenodo.org/api/records/20763110/files/Green%20Human%20Resources%20Management.xlsx/content,2026-10-09
 fatimah_2026_worker_productivity,core,https://zenodo.org/api/records/20763110/files/Green%20Human%20Resources%20Management.xlsx/content,2026-10-09
 faure_2025_climate_migrants_nl,conj,none,2026-10-08
+fausch_2020_charr,comps,none,2026-12-24
 fauziah_2026_human_ai_collab,core,none,2026-10-10
 fauziah_2026_humble_leadership,core,none,2026-10-10
 fauziah_2026_intrinsic_motivation,core,none,2026-10-10
@@ -2443,6 +2447,7 @@ gao_2026_pocket_park_paq,core,https://data.mendeley.com/public-files/datasets/9w
 gao_2026_pocket_park_sound_sources,core,https://data.mendeley.com/public-files/datasets/9w9t8skvjp/files/d78093d4-8175-4c72-b70f-167fc93ccdad/file_downloaded,2026-11-14
 gapinski_2021_river_large_wood,conj,https://data.uni-hannover.de/dataset/8147926c-55b7-4fc9-a9e0-21b2786a3da1/resource/ef8388f1-5a30-4b96-92e8-5db6ae85f116/download/german_riverine_landscape_survey.zip,2026-10-14
 garbe_2025_digital_id,conj,https://dataverse.harvard.edu/api/access/datafile/10237767,2026-10-09
+garcia_perez_2025_fluency_segments,core,none,2026-12-24
 garcia_ull_2026_compliance,core,none,2026-10-09
 garcia_ull_2026_measure_agreement,core,none,2026-10-09
 garcia_ull_2026_perceived_surveil,core,none,2026-10-09
@@ -5219,6 +5224,7 @@ martin_2021_mspss,core,https://doi.org/10.1371/journal.pone.0260676.s029,2026-11
 martin_2021_ohq,core,https://doi.org/10.1371/journal.pone.0260676.s029,2026-11-02
 martin_2021_pet_attitude,core,https://doi.org/10.1371/journal.pone.0260676.s029,2026-11-02
 martin_2021_pet_commitment,core,https://doi.org/10.1371/journal.pone.0260676.s029,2026-11-02
+martin_rey_2023_fluency_segments,core,none,2026-12-24
 martinet_2025_glyphosate_policy,conj,https://entrepot.recherche.data.gouv.fr/api/access/datafile/616391,2026-10-14
 martinez_2026_macvs,core,none,2026-11-02
 martinez_2026_pedq,core,none,2026-11-02
@@ -5559,6 +5565,12 @@ mostova_2022_iss,core,none,2026-11-10
 mostova_2022_lls_express,core,none,2026-11-10
 mostova_2022_lls_felt,core,none,2026-11-10
 mostova_2022_ras,core,none,2026-11-10
+moyo_2021_sweetpotato_gh_adv_community,rank,none,2026-12-24
+moyo_2021_sweetpotato_gh_adv_home,rank,none,2026-12-24
+moyo_2021_sweetpotato_gh_var_community,rank,none,2026-12-24
+moyo_2021_sweetpotato_gh_var_home,rank,none,2026-12-24
+moyo_2021_sweetpotato_ug_community,rank,none,2026-12-24
+moyo_2021_sweetpotato_ug_home,rank,none,2026-12-24
 mtbench_human_2023,comps,none,2026-10-27
 mueller_2024_covid_governance_au,conj,none,2026-10-09
 mueller_2024_covid_governance_be,conj,none,2026-10-09
@@ -6168,6 +6180,7 @@ penna_2025_performance,core,none,2026-12-08
 penna_2025_proactiveness,core,none,2026-12-08
 penna_2025_risk_taking,core,none,2026-12-08
 pepinsky_2023_refugee_gender,conj,https://dataverse.harvard.edu/api/access/datafile/8137846,2026-10-11
+perdigao_2026_cycling_safety,comps,https://doi.org/10.5281/zenodo.21242459,2026-12-24
 perez_fuentes_2020_affect_balance,core,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0235305.s002,2026-11-08
 perez_fuentes_2020_covid_threat,core,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0235305.s002,2026-11-27
 perez_hernandez_2021_cesd7,core,https://zenodo.org/api/records/4602365/files/Cuestionario%20Junio%202020.pdf/content,2026-10-10
@@ -8321,6 +8334,7 @@ shiota_2026_ecr_s,core,none,2026-11-02
 shiota_2026_loneliness,core,none,2026-11-02
 shiota_2026_panas,core,none,2026-11-02
 shiota_2026_tipi,core,none,2026-11-02
+shizuka_2015_dominance,comps,none,2026-12-24
 shnu_2024_el,core,none,2026-12-08
 shnu_2024_knowledge_hiding,core,none,2026-12-08
 shnu_2024_obse,core,none,2026-12-08
@@ -8823,6 +8837,7 @@ teriba_2026_mindset_intelligence,core,none,2026-10-28
 teriba_2026_self_compassion,core,none,2026-10-28
 teriba_2026_sport_satisfaction,core,none,2026-10-28
 teriba_2026_wellbeing_who5,core,none,2026-10-28
+ternero_leon_2026_fluency_segments,core,none,2026-12-24
 thai_2021_government_support,core,none,2026-11-27
 thai_2021_perceived_ease_of_use,core,none,2026-11-27
 thai_2021_perceived_risk,core,none,2026-11-27
@@ -9247,6 +9262,7 @@ valasiuk_2017_bialowieza_by,conj,https://zenodo.org/records/25338250,2026-12-24
 valasiuk_2017_bialowieza_pl,conj,https://zenodo.org/records/25338250,2026-12-24
 valasiuk_2018_fulufjallet_no,conj,https://zenodo.org/records/25309717,2026-12-24
 valasiuk_2018_fulufjallet_se,conj,https://zenodo.org/records/25309717,2026-12-24
+valcarcel_2024_fluency_segments,core,none,2026-12-24
 valence_kyrolainen_2021,core,https://osf.io/download/thdxn/,2026-10-13
 valenciano_2022_paqc,core,none,2026-10-18
 valenzuela_2026_ai_attitudes_negative,core,none,2026-11-23
