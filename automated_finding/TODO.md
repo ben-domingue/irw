@@ -5,7 +5,7 @@
 Full write-up in `BATCH_LOG.md` (2026-12-24p); leads in `leads/repos_leads_2026-12-24p.csv`.
 - [x] 22 psychology leads opened 2026-12-24 (`BATCH_LOG.md`, 2026-12-24q): 13 tables from 6 deposits on the item_response_warehouse_13 draft (446 -> 459), 13/13 row-count verified. Ben publishes.
 - [x] 37 consumer-marketing and technology leads opened 2026-12-24 (`BATCH_LOG.md`, 2026-12-24r): 109 tables from 18 deposits, 88 of them on the item_response_warehouse_13 draft (459 -> 547). Ben publishes.
-- [ ] 25 tables held for #4142 (repeated rows: drop or keep): `irawan_2026_*`, `susilo_2026_*`, `masnadi_2026_kiosk_*`, `wang_2026_chatbot_*`, `vo_2026_*`. Rebuild if the ruling is to keep, then upload.
+- [ ] 25 tables held for #4142 (repeated rows: drop or keep): `irawan_2026_*`, `susilo_2026_*`, `masnadi_2026_kiosk_*`, `wang_2026_chatbot_*`, `vo_2026_*`. Rebuilt with `cov_repeated_row` (`BATCH_LOG.md`, 2026-12-24t); upload when Ben says.
 - [ ] Ask the depositor of Zenodo 17455683 (N = 724, no licence stated) for a licence.
 - [x] `human_review` rows of this sweep read 2026-12-24 (`BATCH_LOG.md`, 2026-12-24s).
 - [ ] Ask the depositor of Zenodo 24633922 (N = 288, no licence stated) for a licence.
@@ -17,7 +17,7 @@ Full write-up in `BATCH_LOG.md` (2026-12-24n); leads in `leads/repos_leads_2026-
 - [x] 36 leads opened 2026-12-24 (`BATCH_LOG.md`, 2026-12-24o): 24 built (75 tables), 11 rejected, music streaming built later the same day.
 - [x] Uploaded 2026-12-24 by Claude (Ben: "yes"): 75 tables to the item_response_warehouse_13 draft (371 -> 446), 75/75 row-count verified. Ben publishes.
 - [x] Other unworked rows opened 2026-12-24 (`BATCH_LOG.md`, 2026-12-24s): 9 tables built from the unreadable files and uploaded; 2 `pii_suspected` rows left alone.
-- [ ] 21 tables of #4136 taken off the draft until #4142 is settled: `arrindell_2025_*`, `bhatt_2025_*`, `bose_2022_*`, `chen_2022_*`, `chiu_2025_*`, `lesigang_2026_*`, `li_2025_dignity_*`. Rebuild if the ruling is to keep, then upload.
+- [ ] 21 tables of #4136 taken off the draft until #4142 is settled: `arrindell_2025_*`, `bhatt_2025_*`, `bose_2022_*`, `chen_2022_*`, `chiu_2025_*`, `lesigang_2026_*`, `li_2025_dignity_*`. Rebuilt with `cov_repeated_row` (`li_2025_dignity_*` unchanged); upload when Ben says.
 - [x] 8 `human_review` rows in `human_review/human_review_zenodo_2026-12-24.csv` read 2026-12-24.
 - [ ] **PsychArchives and Dataverse legs owed** for the 22 names (both down on 2026-12-24).
 

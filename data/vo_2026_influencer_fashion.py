@@ -10,7 +10,8 @@
 #   vo_2026_influencer_informativeness -- Informativeness of an influencer's content, 5 items.
 #   vo_2026_influencer_parasocial -- Parasocial interaction with an influencer, 4 items.
 #   vo_2026_impulse_buying -- Impulse buying on TikTok Shop, 5 items.
-# One row that repeats another person's 19 varied answers is dropped (#4142).
+# Repeated rows: 1 row gives the same varied answers as an earlier row on every item. The source does not explain it:
+#   the file has no other column to compare. Every row is kept, and cov_repeated_row is 1 on the later one (irw#4142).
 # Covariates: none in the file. PII: none carried.
 # Item text: not shipped; the deposit's codebook carries English and Vietnamese wording.
 import io
@@ -29,7 +30,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 URL = "https://zenodo.org/api/records/25115472/files/KHANG_data_N268.csv/content"
 N_ROWS = 268
 # rows whose answers repeat an earlier row on every item of the battery, with at least MIN_DISTINCT different answers
-REPEATS_DROPPED = 1
+REPEATS_FLAGGED = 1
 MIN_DISTINCT = 3
 
 
@@ -86,11 +87,11 @@ def main():
     if "id" not in d.columns:
         d["id"] = range(1, len(d) + 1)
     rep = d.duplicated(items_all) & (d[items_all].nunique(axis=1) >= MIN_DISTINCT)
-    if REPEATS_DROPPED is not None:
-        assert int(rep.sum()) == REPEATS_DROPPED, int(rep.sum())
-        d = d[~rep].copy()
+    assert int(rep.sum()) == REPEATS_FLAGGED, int(rep.sum())
+    d["cov_repeated_row"] = rep.astype(int)
+    assert d["id"].is_unique
     d = d.rename(columns=COVS)
-    covs = list(COVS.values())
+    covs = list(COVS.values()) + ["cov_repeated_row"]
     for name, items in BLOCKS.items():
         assert len(name) <= 40 and len(items) >= 3, name
         perm = PERMITTED[name]

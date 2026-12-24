@@ -9,7 +9,9 @@
 #   bhatt_2025_dass21 -- P3Q1-21, DASS-21, 0-3.
 #   bhatt_2025_rses -- P4Q1-10, Rosenberg Self-Esteem Scale, 1-4, as answered (the file's Rev_ columns are not used).
 # Not shipped: P3Q22-29, eight unlabelled questions in other formats; the reversed copies, scores and groupings.
-# Repeated records: 5 rows repeat every answer of an earlier row over all 63 items with varied answers; one copy is kept.
+# Repeated rows: 5 rows give the same varied answers as an earlier row on every item. The source does not explain
+#   them: all five differ in some of the other questions, one of them only in ID. Every row is kept, and
+#   cov_repeated_row is 1 on the later one (irw#4142).
 # Covariates: age, and sex as coded (0/1, unlabelled). PII: none; the village names in P1Q6 are not carried.
 # Item text: the file has no wording.
 import io
@@ -28,7 +30,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 URL = "https://ndownloader.figshare.com/files/59183936"
 N_ROWS = 583
 # rows whose answers repeat an earlier row on every item of the battery, with at least MIN_DISTINCT different answers
-REPEATS_DROPPED = 5
+REPEATS_FLAGGED = 5
 MIN_DISTINCT = 4
 
 
@@ -86,11 +88,11 @@ def main():
     if "id" not in d.columns:
         d["id"] = range(1, len(d) + 1)
     rep = d.duplicated(items_all) & (d[items_all].nunique(axis=1) >= MIN_DISTINCT)
-    if REPEATS_DROPPED is not None:
-        assert int(rep.sum()) == REPEATS_DROPPED, int(rep.sum())
-        d = d[~rep].copy()
+    assert int(rep.sum()) == REPEATS_FLAGGED, int(rep.sum())
+    d["cov_repeated_row"] = rep.astype(int)
+    assert d["id"].is_unique
     d = d.rename(columns=COVS)
-    covs = list(COVS.values())
+    covs = list(COVS.values()) + ["cov_repeated_row"]
     for name, items in BLOCKS.items():
         assert len(name) <= 40 and len(items) >= 3, name
         perm = PERMITTED[name]

@@ -11,8 +11,10 @@
 #   irawan_2026_shopping_fomo -- Fear of missing out on fashion purchases, 5 items.
 #   irawan_2026_impulse_buying -- Impulsive buying during live streams, 3 items.
 #   irawan_2026_influencer_role -- Influence of influencers on purchases, 4 items.
-# Item codes are assigned here; the file heads each column with the question. Nine submissions repeat all 20 answers of
-#   an earlier one and are dropped.
+# Item codes are assigned here; the file heads each column with the question.
+# Repeated rows: 9 rows give the same varied answers as an earlier row on every item. The source does not explain
+#   them: all nine differ in time and residence, and most in gender, occupation and income. Every row is kept, and
+#   cov_repeated_row is 1 on the later one (irw#4142).
 # Covariates: gender. PII: none carried.
 # Item text: not shipped; the file's headers carry the Indonesian wording.
 import io
@@ -31,7 +33,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 URL = "https://zenodo.org/records/21482584/files/Sample%20Respondents.xlsx?download=1"
 N_ROWS = 255
 # rows whose answers repeat an earlier row on every item of the battery, with at least MIN_DISTINCT different answers
-REPEATS_DROPPED = 9
+REPEATS_FLAGGED = 9
 MIN_DISTINCT = 3
 
 
@@ -102,11 +104,11 @@ def main():
     if "id" not in d.columns:
         d["id"] = range(1, len(d) + 1)
     rep = d.duplicated(items_all) & (d[items_all].nunique(axis=1) >= MIN_DISTINCT)
-    if REPEATS_DROPPED is not None:
-        assert int(rep.sum()) == REPEATS_DROPPED, int(rep.sum())
-        d = d[~rep].copy()
+    assert int(rep.sum()) == REPEATS_FLAGGED, int(rep.sum())
+    d["cov_repeated_row"] = rep.astype(int)
+    assert d["id"].is_unique
     d = d.rename(columns=COVS)
-    covs = list(COVS.values())
+    covs = list(COVS.values()) + ["cov_repeated_row"]
     for name, items in BLOCKS.items():
         assert len(name) <= 40 and len(items) >= 3, name
         perm = PERMITTED[name]
