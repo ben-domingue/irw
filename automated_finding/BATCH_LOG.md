@@ -30428,3 +30428,24 @@ figshare 34913052); no licence (Zenodo 24633922, N = 288, otherwise good: worth 
 item responses (Zenodo 7034503, 17614441, 23037365; figshare 29638149). The other `human_review` rows and five leads are not about questionnaires, judged by title.
 
 **QC:** `irw-validate --profile upload` passes on 17/17; `irw_lint_covariates` reports nothing.
+
+## 2026-12-24t — repeated respondent rows (#4142): 42 tables rebuilt to keep every row and flag it; not uploaded
+
+Ben approved the check and a flagged rebuild. Branch `ben-domingue/flag-repeated-rows`. Each later row that gives the same varied answers as an earlier one is
+now kept, with `cov_repeated_row` = 1. The raw files show three kinds:
+
+| script | repeats | rest of the row |
+|---|---|---|
+| `li_2025_learning_dignity` | 22 | everything identical, same order: a copying error, still dropped (4 tables unchanged) |
+| `chiu_2025_plastic_reduction` | 8 | everything identical |
+| `bose_2022_fomo_self_esteem` | 5 | identical but for the participant number; four copies of one person |
+| `arrindell_2025_scl90r` | 13 | nine identical, four differ on age, gender or diagnosis |
+| `chen_2022_academic_burnout` | 4 | grade differs in all, major in two |
+| `bhatt_2025_parenting_mental_health` | 5 | one differs only in ID, four in other questions |
+| `lesigang_2026_bullshit_receptivity` | 3 | same tester, age differs in all |
+| `irawan_2026_tiktok_fomo` | 9 | time and residence differ in all |
+| `wang_2026_ai_chatbot_shopping` | 1 | gender and two more differ |
+| `masnadi_2026_*`, `susilo_2026_*`, `vo_2026_*` | 1, 2, 1 | nothing to compare |
+
+Without the flagged rows the new tables equal the old ones, except that `arrindell_2025_scl90r` no longer blanks covariates on which two copies disagree.
+`irw-validate --profile upload` passes on 46/46; `irw_lint_covariates` reports nothing.

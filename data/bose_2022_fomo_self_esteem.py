@@ -9,7 +9,9 @@
 #   bose_2022_rses -- Rosenberg Self-Esteem Scale, 0-3, named rses_1-10 in file order. Every item correlates positively
 #     with the others, so the negatively worded ones look already reversed by the authors. Shipped as published.
 # Not shipped: Q1-Q18, rejection sensitivity, where each cell is a product of two answers and not an answer.
-# Repeated records: 5 rows repeat every answer of an earlier row over all 20 items with varied answers; one copy is kept.
+# Repeated rows: 5 rows give the same varied answers as an earlier row on every item. The source does not explain
+#   them: all five match on age, gender, residence, education and every other column but the participant number; four
+#   repeat the same person. Every row is kept, and cov_repeated_row is 1 on the later one (irw#4142).
 # Covariates: age, gender, area of residence, education, how often social media is checked. PII: none.
 # Item text: not shipped; the Rosenberg wording is in the column headers, the others have none.
 import io
@@ -28,7 +30,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 URL = "https://ndownloader.figshare.com/files/36825468"
 N_ROWS = 190
 # rows whose answers repeat an earlier row on every item of the battery, with at least MIN_DISTINCT different answers
-REPEATS_DROPPED = 5
+REPEATS_FLAGGED = 5
 MIN_DISTINCT = 4
 
 
@@ -89,11 +91,11 @@ def main():
     if "id" not in d.columns:
         d["id"] = range(1, len(d) + 1)
     rep = d.duplicated(items_all) & (d[items_all].nunique(axis=1) >= MIN_DISTINCT)
-    if REPEATS_DROPPED is not None:
-        assert int(rep.sum()) == REPEATS_DROPPED, int(rep.sum())
-        d = d[~rep].copy()
+    assert int(rep.sum()) == REPEATS_FLAGGED, int(rep.sum())
+    d["cov_repeated_row"] = rep.astype(int)
+    assert d["id"].is_unique
     d = d.rename(columns=COVS)
-    covs = list(COVS.values())
+    covs = list(COVS.values()) + ["cov_repeated_row"]
     for name, items in BLOCKS.items():
         assert len(name) <= 40 and len(items) >= 3, name
         perm = PERMITTED[name]

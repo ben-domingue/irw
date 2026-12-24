@@ -14,7 +14,9 @@
 #   wang_2026_chatbot_value -- Perceived value of AI chatbots, 4 items.
 #   wang_2026_chatbot_tech_readiness -- Technology readiness, 4 items.
 #   wang_2026_chatbot_satisfaction -- E-commerce customer satisfaction, 4 items.
-# One row that repeats another person's 32 varied answers is dropped.
+# Repeated rows: 1 row gives the same varied answers as an earlier row on every item. The source does not explain it:
+#   gender and two other background columns differ. Every row is kept, and cov_repeated_row is 1 on the later one
+#   (irw#4142).
 # Covariates: none; the file's five background columns are coded without a key. PII: none carried.
 # Item text: not shipped; the file has no wording.
 import io
@@ -33,7 +35,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 URL = "https://zenodo.org/records/24690310/files/Cleaned_dataset_CSV.csv?download=1"
 N_ROWS = 374
 # rows whose answers repeat an earlier row on every item of the battery, with at least MIN_DISTINCT different answers
-REPEATS_DROPPED = 1
+REPEATS_FLAGGED = 1
 MIN_DISTINCT = 3
 
 
@@ -102,11 +104,11 @@ def main():
     if "id" not in d.columns:
         d["id"] = range(1, len(d) + 1)
     rep = d.duplicated(items_all) & (d[items_all].nunique(axis=1) >= MIN_DISTINCT)
-    if REPEATS_DROPPED is not None:
-        assert int(rep.sum()) == REPEATS_DROPPED, int(rep.sum())
-        d = d[~rep].copy()
+    assert int(rep.sum()) == REPEATS_FLAGGED, int(rep.sum())
+    d["cov_repeated_row"] = rep.astype(int)
+    assert d["id"].is_unique
     d = d.rename(columns=COVS)
-    covs = list(COVS.values())
+    covs = list(COVS.values()) + ["cov_repeated_row"]
     for name, items in BLOCKS.items():
         assert len(name) <= 40 and len(items) >= 3, name
         perm = PERMITTED[name]

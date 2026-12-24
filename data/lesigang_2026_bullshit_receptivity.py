@@ -8,7 +8,9 @@
 #   lesigang_2026_bfi2 -- BFI-2, 60 items, 1-5, as answered; items keyed low are not reversed.
 #   lesigang_2026_bsr -- 20 statements rated for profundity, 1-5. They mix pseudo-profound statements with truly profound
 #     ones: items 3, 4, 10, 11, 14, 15, 17, 18, 19 and 20 follow the file's bullshit score, the other ten the profound one.
-# Repeated records: rows repeating all 80 answers of another person of the same tester are dropped.
+# Repeated rows: 3 rows give the same varied answers as an earlier row on every item. The source does not explain
+#   them: same tester, but age differs in all three, and sex and education in two. Every row is kept, and
+#   cov_repeated_row is 1 on the later one (irw#4142).
 # Covariates: age in whole years (the source computes decimals from birth dates; one age of 0.03 is blanked), gender,
 #   education, and the attention check (4 is correct). PII: none; tester and participant codes are not carried.
 # Item text: the file has no wording.
@@ -29,7 +31,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 URL = "https://zenodo.org/api/records/25120873/files/Supplementary%20Data.xlsx/content"
 N_ROWS = 773
 # rows whose answers repeat an earlier row on every item of the battery, with at least MIN_DISTINCT different answers
-REPEATS_DROPPED = 3
+REPEATS_FLAGGED = 3
 MIN_DISTINCT = 4
 
 
@@ -96,11 +98,11 @@ def main():
     if "id" not in d.columns:
         d["id"] = range(1, len(d) + 1)
     rep = d.duplicated(items_all) & (d[items_all].nunique(axis=1) >= MIN_DISTINCT)
-    if REPEATS_DROPPED is not None:
-        assert int(rep.sum()) == REPEATS_DROPPED, int(rep.sum())
-        d = d[~rep].copy()
+    assert int(rep.sum()) == REPEATS_FLAGGED, int(rep.sum())
+    d["cov_repeated_row"] = rep.astype(int)
+    assert d["id"].is_unique
     d = d.rename(columns=COVS)
-    covs = list(COVS.values())
+    covs = list(COVS.values()) + ["cov_repeated_row"]
     for name, items in BLOCKS.items():
         assert len(name) <= 40 and len(items) >= 3, name
         perm = PERMITTED[name]

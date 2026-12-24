@@ -6,10 +6,9 @@
 # License: CC BY 4.0
 # Data: arrindell_2025_scl90r -- SCL-90-R, 90 items, 0 not at all to 4 very much. 2,069 Dutch-speaking adults: 1,395
 #   psychiatric outpatients and 674 community members.
-# Repeated records: 13 rows repeat all 90 answers of another row that endorses more than five points of symptoms, mostly on
-#   neighbouring rows with the same age to six decimals. One copy of each is kept (2,056 people). Where the two copies
-#   disagree on age, gender or diagnosis, that covariate is blanked, because the file cannot show which is right.
-#   Rows with total 0 or 1 also coincide, as expected in the community sample, and stay.
+# Repeated rows: 13 rows give the same varied answers as an earlier row on every item. The source does not explain
+#   them: nine match on age, gender, sample and diagnosis too, most of them on neighbouring rows; four differ on at
+#   least one of these. Every row is kept, and cov_repeated_row is 1 on the later one (irw#4142).
 # Covariates: age in whole years (the source gives decimals), gender, sample, DSM-IV group (outpatients; -999 is missing).
 # PII: none. Item text: the file has no wording.
 import io
@@ -29,7 +28,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 URL = "https://zenodo.org/api/records/15624475/files/scl90networkdata.csv/content"
 N_ROWS = 2069
 # rows whose answers repeat an earlier row on every item of the battery, with at least MIN_DISTINCT different answers
-REPEATS_DROPPED = 13
+REPEATS_FLAGGED = 13
 MIN_DISTINCT = 3
 
 
@@ -87,17 +86,11 @@ def main():
     if "id" not in d.columns:
         d["id"] = range(1, len(d) + 1)
     rep = d.duplicated(items_all) & (d[items_all].nunique(axis=1) >= MIN_DISTINCT)
-    if REPEATS_DROPPED is not None:
-        assert int(rep.sum()) == REPEATS_DROPPED, int(rep.sum())
-        same = d.duplicated(items_all, keep=False) & (d[items_all].nunique(axis=1) >= MIN_DISTINCT)
-        for _, g in d[same].groupby(items_all):
-            for c in ("age", "gender", "dsm"):
-                if g[c].nunique(dropna=False) > 1:
-                    print("blanked", c, "for repeated record", g.index.tolist())
-                    d.loc[g.index, c] = None
-        d = d[~rep].copy()
+    assert int(rep.sum()) == REPEATS_FLAGGED, int(rep.sum())
+    d["cov_repeated_row"] = rep.astype(int)
+    assert d["id"].is_unique
     d = d.rename(columns=COVS)
-    covs = list(COVS.values())
+    covs = list(COVS.values()) + ["cov_repeated_row"]
     for name, items in BLOCKS.items():
         assert len(name) <= 40 and len(items) >= 3, name
         perm = PERMITTED[name]

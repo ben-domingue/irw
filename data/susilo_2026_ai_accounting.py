@@ -9,7 +9,9 @@
 #   susilo_2026_ai_knowledge -- Knowledge of artificial intelligence, 6 items.
 #   susilo_2026_ai_perception -- Perception of artificial intelligence, 6 items; stored as answered.
 #   susilo_2026_career_readiness -- Career readiness, 6 items.
-# Two rows that repeat another person's 18 varied answers are dropped.
+# Repeated rows: 2 rows give the same varied answers as an earlier row on every item. The source does not explain
+#   them: the file has no other column to compare. Every row is kept, and cov_repeated_row is 1 on the later one
+#   (irw#4142).
 # Covariates: none in the file. PII: none carried.
 # Item text: not shipped; the file has no wording.
 import io
@@ -28,7 +30,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 URL = "https://zenodo.org/records/21030161/files/Data%20Set_The%20Impact%20of%20Artificial%20Intelligence%20Knowledge%20and%20Perception%20on%20Accounting%20Students%E2%80%99%20Career%20Readiness%20in%20the%20Digital%20Era.xlsx?download=1"
 N_ROWS = 347
 # rows whose answers repeat an earlier row on every item of the battery, with at least MIN_DISTINCT different answers
-REPEATS_DROPPED = 2
+REPEATS_FLAGGED = 2
 MIN_DISTINCT = 3
 
 
@@ -84,11 +86,11 @@ def main():
     if "id" not in d.columns:
         d["id"] = range(1, len(d) + 1)
     rep = d.duplicated(items_all) & (d[items_all].nunique(axis=1) >= MIN_DISTINCT)
-    if REPEATS_DROPPED is not None:
-        assert int(rep.sum()) == REPEATS_DROPPED, int(rep.sum())
-        d = d[~rep].copy()
+    assert int(rep.sum()) == REPEATS_FLAGGED, int(rep.sum())
+    d["cov_repeated_row"] = rep.astype(int)
+    assert d["id"].is_unique
     d = d.rename(columns=COVS)
-    covs = list(COVS.values())
+    covs = list(COVS.values()) + ["cov_repeated_row"]
     for name, items in BLOCKS.items():
         assert len(name) <= 40 and len(items) >= 3, name
         perm = PERMITTED[name]

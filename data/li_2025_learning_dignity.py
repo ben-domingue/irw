@@ -11,7 +11,9 @@
 #   li_2025_dignity_stress -- YL1-14, perceived stress, 1-5; items 4-7, 9, 10 and 13 barely correlate with the rest, as the
 #     positively worded PSS-14 items do. Not reversed.
 #   li_2025_dignity_self_esteem -- ZZ1-10, self-esteem, 1-4.
-# Repeated records: one block of students was entered twice (rows 1196-1224 again at 1655-1683); the repeats are dropped.
+# Repeated records: 22 students of rows 1196-1224 were entered again, in the same order, among rows 1655-1683, with grade,
+#   gender, location and every score identical. The second entries are dropped as a copying error; the 7 rows between them
+#   match nobody and are kept (irw#4142).
 # Dropped cells: XN6 = 7 on a 1-5 scale; on the 1-4 self-esteem scale one 5 and one 3.77 (a filled-in mean).
 # id: `num` restarts between classes (928 values for 1,684 rows, grade and sex differ within it), so the row number is used.
 # Covariates: grade and sex as coded, unlabelled. PII: none. Item text: the file has no wording.
