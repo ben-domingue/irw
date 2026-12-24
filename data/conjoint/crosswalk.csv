@@ -3023,3 +3023,5 @@
 "profile_gender","keller_2026_pupil_grading","attr_fictitious_pupil","Marcell","male","name","CODEBOOK.md: nev and girl (girl's or boy's first name); the introduction also says girl or boy"
 "profile_gender","keller_2026_pupil_grading","attr_fictitious_pupil","Máté","male","name","CODEBOOK.md: nev and girl (girl's or boy's first name); the introduction also says girl or boy"
 "profile_gender","keller_2026_pupil_grading","attr_fictitious_pupil","Ádám","male","name","CODEBOOK.md: nev and girl (girl's or boy's first name); the introduction also says girl or boy"
+"profile_gender","kisfalusi_2025_test_grading","attr_pupil_gender","Girl name","female","name","value labels of the file: girl's or boy's name"
+"profile_gender","kisfalusi_2025_test_grading","attr_pupil_gender","Boy name","male","name","value labels of the file: girl's or boy's name"

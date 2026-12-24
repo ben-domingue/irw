@@ -15774,3 +15774,4 @@ date,query,output_file,notes
 2026-12-24,쌍대비교,,"competitions night sweep, third search; sources figshare, github, huggingface, osf, zenodo; hits read by keyword filter; Harvard Dataverse NOT searched (down)"
 2026-12-24,ikili karşılaştırma,,"competitions night sweep, third search; sources figshare, github, huggingface, osf, zenodo; hits read by keyword filter; Harvard Dataverse NOT searched (down)"
 2026-12-24,parvisa jämförelser,,"competitions night sweep, third search; sources figshare, github, huggingface, osf, zenodo; hits read by keyword filter; Harvard Dataverse NOT searched (down)"
+2026-12-24,"conjoint, choice experiment, vignette (titles of the OSF hits of 2026-12-23)",data/conjoint/candidates.csv,"OSF projects and registrations: file lists of 178 title hits being opened one by one, about 30 read on 2026-12-24 (one new deposit with data, osf qx79e, came from the DataCite list); stopped by the rate limit, the rest not searched"

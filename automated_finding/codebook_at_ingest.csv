@@ -2,6 +2,7 @@ table,source,codebook_url,recorded_at
 aanesen_2018_coastal_recreation,conj,https://dataverse.no/api/access/datafile/6920,2026-10-09
 aanesen_2019_marine_tradeoffs,conj,https://dataverse.no/api/access/datafile/6917,2026-10-09
 aanesen_2021_cold_water_coral,conj,https://dataverse.no/api/access/datafile/7908,2026-10-09
+aanesen_2023_salmon_farming,conj,https://zenodo.org/records/25328381,2026-12-24
 aassve_2024_family_ideals_a,conj,none,2026-10-11
 aassve_2024_family_ideals_b,conj,none,2026-10-11
 aassve_2026_parenthood_ar,conj,none,2026-10-09
@@ -1628,7 +1629,9 @@ cwalina_2023_affect,core,none,2026-10-10
 cwalina_2023_covid_attitudes,core,none,2026-10-10
 cwalina_2023_gcbs,core,none,2026-10-10
 czajkowski_2009_bialowieza_forest,conj,https://zenodo.org/records/25134376/files/README.md,2026-12-24
+czajkowski_2011_student_operators,conj,https://zenodo.org/records/25324759,2026-12-24
 czajkowski_2014_polish_forests,conj,https://zenodo.org/records/25327246/files/README.md,2026-12-24
+czajkowski_2020_higher_education,conj,https://zenodo.org/records/25309763,2026-12-24
 czajkowski_2022_outdoor_ads,conj,https://zenodo.org/records/25309768/files/README.md,2026-12-24
 czajkowski_2022_outdoor_ads_popular,conj,https://zenodo.org/records/25309768/files/README.md,2026-12-24
 dacorte_2025_dass_anxiety,core,none,2026-12-16
@@ -3946,6 +3949,8 @@ kamijo_2025_loyalty,core,none,2026-11-28
 kamijo_2025_machiavellianism,core,none,2026-11-28
 kamijo_2025_narcissism,core,none,2026-11-28
 kamijo_2025_psychopathy,core,none,2026-11-28
+kamper_2026_fair_use_study1,conj,https://zenodo.org/records/24378207,2026-12-24
+kamper_2026_fair_use_study2,conj,https://zenodo.org/records/24378207,2026-12-24
 kamwa_2017_fortdefrance_borda4,rank,https://www.preflib.org/format,2026-11-16
 kamwa_2017_fortdefrance_irv,rank,https://www.preflib.org/format,2026-11-16
 kamwendo_2021_detergent_ranking,conj,none,2026-10-12
@@ -4189,6 +4194,7 @@ kirkland_2015_panas,core,none,2026-11-07
 kirkland_2015_shs,core,none,2026-11-07
 kirkland_2018_candidates_mturk,conj,https://dataverse.harvard.edu/api/access/datafile/3027904,2026-10-07
 kirkland_2018_candidates_yougov,conj,https://dataverse.harvard.edu/api/access/datafile/3027897,2026-10-07
+kisfalusi_2025_test_grading,conj,https://zenodo.org/records/25483007,2026-12-24
 kjoller_2025_council_positions,conj,https://dataverse.harvard.edu/api/access/datafile/10095495,2026-10-07
 kloft_2024_conscientiousness_drs,core,https://osf.io/download/rmepq/,2026-12-16
 kloft_2024_conscientiousness_vas,core,https://osf.io/download/rmepq/,2026-12-16
@@ -4317,6 +4323,7 @@ kuo_2025_ai_ease_of_use,core,none,2026-11-30
 kuo_2025_ai_intention_to_use,core,none,2026-11-30
 kuo_2025_ai_learning_attitude,core,none,2026-11-30
 kuo_2025_ai_perceived_usefulness,core,none,2026-11-30
+kurczewska_2020_medication_forms,conj,https://zenodo.org/records/25139089,2026-12-24
 kurniawan_2024_attitude,core,none,2026-11-23
 kurniawan_2024_cr,core,none,2026-11-23
 kurniawan_2024_online_shopping_behavior,core,none,2026-11-23
@@ -4705,6 +4712,7 @@ lin_2026_aiagent_shared_purchase,core,none,2026-12-14
 lin_2026_aiagent_usefulness,core,none,2026-12-14
 lin_2026_aiagent_visibility,core,none,2026-12-14
 lin_2026_depression,core,none,2026-11-25
+lin_2026_emi_courses,conj,https://data.mendeley.com/datasets/dp7wr5pmrk/2,2026-12-24
 lin_2026_flow_trait,core,none,2026-11-25
 lin_2026_harmonious_passion,core,none,2026-11-25
 lin_2026_sport_participation,core,none,2026-11-25
@@ -5307,6 +5315,7 @@ mclean_2022_mps,core,none,2026-10-07
 mclean_2022_pals,core,none,2026-10-07
 mclean_2022_psps,core,none,2026-10-07
 mclean_2022_rses,core,none,2026-10-07
+mcqueen_2026_shirt_laundering,conj,https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP4/1OB6OP,2026-12-24
 mealor_2016_scsq,core,https://doi.org/10.1371/journal.pone.0155483.s004,2026-11-02
 meden_2026_podcast_critical,core,none,2026-10-10
 meden_2026_podcast_depth,core,none,2026-10-10
@@ -6072,6 +6081,7 @@ paiva_2025_objections,core,none,2026-11-23
 paiva_2025_performance_expectancy,core,none,2026-11-23
 paiva_2025_social_influence,core,none,2026-11-23
 paiva_2025_willingness_to_accept,core,none,2026-11-23
+pakalniete_2017_latvia_marine,conj,https://zenodo.org/records/25309676,2026-12-24
 pakpour_2023_ehealth_literacy,core,https://dataverse.harvard.edu/api/access/datafile/6970292,2026-11-04
 pakpour_2023_helia,core,https://dataverse.harvard.edu/api/access/datafile/6970292,2026-11-04
 pan_2023_hiring_managers,conj,https://dataverse.harvard.edu/api/access/datafile/5378695,2026-10-07
@@ -8442,6 +8452,7 @@ smyk_2025_working_time,conj,https://dataverse.harvard.edu/api/access/datafile/11
 snagovsky_2020_candidates_australia,conj,none,2026-10-08
 sobczak_2024_bmast,core,https://data.mendeley.com/public-files/datasets/735s7fvt99/files/e95ca9c3-8a3c-408b-a741-0b57c3864c2f/file_downloaded,2026-10-11
 sobczak_2024_dddt,core,https://data.mendeley.com/public-files/datasets/735s7fvt99/files/e95ca9c3-8a3c-408b-a741-0b57c3864c2f/file_downloaded,2026-10-11
+sobolewski_2018_mobile_operators,conj,https://zenodo.org/records/25139015,2026-12-24
 sogbesan_2026_covid_perceptions,core,none,2026-11-10
 sohn_2021_kira_resident_survey,core,https://dataverse.harvard.edu/api/access/datafile/4620349,2026-11-10
 sohn_2024_dietitian_frequency,core,none,2026-11-09
@@ -8713,6 +8724,7 @@ tammilehto_2022_emotion_regulation,core,https://zenodo.org/records/22953122/file
 tammilehto_2022_ipip_neuroticism,core,https://zenodo.org/records/22953122/files/0054_tammilehto_codebook.pdf,2026-10-11
 tammilehto_2022_state_attachment,core,https://zenodo.org/records/22953122/files/0054_tammilehto_codebook.pdf,2026-10-11
 tan_2026_rsebis,core,https://zenodo.org/records/22174249/files/codebook.md,2026-12-08
+tanaka_2026_child_poverty_policy,conj,https://osf.io/qx79e/,2026-12-24
 tandoh_2022_c,core,none,2026-12-08
 tandoh_2022_cd,core,none,2026-12-08
 tandoh_2022_economic_csr,core,none,2026-12-08
@@ -9975,6 +9987,7 @@ zawadzki_2025_ese_investor_relations,core,none,2026-12-08
 zawadzki_2025_ese_opportunities,core,none,2026-12-08
 zawadzki_2025_ese_unexpected_change,core,none,2026-12-08
 zawadzki_2025_pwb_personal_growth,core,none,2026-12-08
+zawojska_2019_renewable_energy,conj,https://zenodo.org/records/25309834,2026-12-24
 zegarrajara_2026_gamification,core,none,2026-11-28
 zegarrajara_2026_loyalty,core,none,2026-11-28
 zegarrajara_2026_ux1,core,none,2026-11-28
