@@ -1892,6 +1892,7 @@ dufour_2024_biosecurity_yesno,core,https://borealisdata.ca/api/access/datafile/7
 dufresne_2026_immigrant_drivers,conj,https://dataverse.harvard.edu/api/access/datafile/14061035,2026-10-11
 dukovska_2022_p2p_electricity,conj,none,2026-10-12
 dumas_2024_aut_fluency,core,none,2026-12-23
+dumas_organisciak_2022_aut_fluency,core,none,2026-12-23
 duplaga_2024_ehealth_attitudes,core,none,2026-10-18
 duplaga_2024_eservice_use,core,none,2026-10-18
 duplaga_2024_technology_anxiety,core,none,2026-10-18
@@ -3949,6 +3950,7 @@ kataria_2026_flourishing,core,none,2026-11-25
 kataria_2026_human_ai_collab,core,none,2026-11-25
 kato_2025_candidates_jan22,conj,none,2026-10-09
 kato_2025_candidates_mar22,conj,none,2026-10-09
+kautto_2022_fluency_segments,core,none,2026-12-23
 kawakami_2020_dass21,core,none,2026-11-08
 kawakami_2020_jcq,core,none,2026-11-27
 kawakami_2020_k6,core,none,2026-11-08
@@ -4795,6 +4797,7 @@ lopezgarcia_2023_mx_police_recruits,conj,https://dataverse.harvard.edu/api/acces
 lopezgarcia_2023_mx_security_officers,conj,https://dataverse.harvard.edu/api/access/datafile/7327606,2026-10-14
 lopezgarcia_2023_mx_tax_earmark,conj,https://dataverse.harvard.edu/api/access/datafile/7327606,2026-10-14
 lopezgarcia_2025_haiti_property_tax,conj,https://dataverse.harvard.edu/api/access/datafile/10831201,2026-10-08
+lopezhiges_2025_fluency_segments,core,none,2026-12-23
 lopezlara_2026_creative_process,core,none,2026-11-23
 lopezlara_2026_innovative_work,core,none,2026-11-23
 lopezlara_2026_intrinsic_motivation,core,none,2026-11-23
@@ -6170,6 +6173,7 @@ piotrowski_2024_fczkt,core,none,2026-10-15
 piotrowski_2024_ipip_bfm20,core,none,2026-10-15
 piotrowski_2024_pba,core,none,2026-10-15
 piotrowski_2024_umics,core,none,2026-10-15
+pisanu_2026_verbal_fluency,core,https://osf.io/download/jcu58/,2026-12-23
 platte_2026_challenges,core,https://ssh.datastations.nl/api/access/datafile/621739,2026-10-19
 platte_2026_effort,core,https://ssh.datastations.nl/api/access/datafile/621739,2026-10-19
 platte_2026_help_seeking,core,https://ssh.datastations.nl/api/access/datafile/621739,2026-10-19

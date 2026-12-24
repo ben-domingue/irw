@@ -936,6 +936,7 @@ duan_2026_csr_trust,core,data/duan_2026_csr_douyin.py,2026-11-23
 ducasse_2025_oas7,cov,data/covariance/pmc_article_tables_au.py,2026-11-19
 duman_2019_ipat10,cov,data/covariance/pmc_article_tables_ag.py,2026-11-18
 dumas_2024_aut_fluency,core,data/dumas_2024_aut_fluency.py,2026-12-23
+dumas_organisciak_2022_aut_fluency,core,data/dumas_organisciak_2022_aut_fluency.py,2026-12-23
 duncan_1968_peer10,cov,data/covariance/batch_sem.R,2026-11-17
 dursun_2026_career_decisiveness,core,data/dursun_2026_career_happiness.py,2026-11-25
 dursun_2026_ohq_short,core,data/dursun_2026_career_happiness.py,2026-11-25
@@ -2025,6 +2026,7 @@ kataria_2026_digital_trust,core,data/kataria_2026_human_ai_flourishing.py,2026-1
 kataria_2026_flourishing,core,data/kataria_2026_human_ai_flourishing.py,2026-11-25
 kataria_2026_human_ai_collab,core,data/kataria_2026_human_ai_flourishing.py,2026-11-25
 kattan_2026_cas5,cov,data/covariance/pmc_article_tables_x.py,2026-11-18
+kautto_2022_fluency_segments,core,data/kautto_2022_fluency_segments.py,2026-12-23
 kayana_2025_leminerale_brand_image,core,data/kayana_2025_leminerale_influencer.py,2026-12-08
 kayana_2025_leminerale_influencer,core,data/kayana_2025_leminerale_influencer.py,2026-12-08
 kayana_2025_leminerale_perceived_value,core,data/kayana_2025_leminerale_influencer.py,2026-12-08
@@ -2407,6 +2409,7 @@ logistics_ghrm_2025_gtd,core,data/logistics_ghrm_2025_green_motivation.py,2026-1
 logistics_ghrm_2025_sust_performance,core,data/logistics_ghrm_2025_green_motivation.py,2026-12-08
 lomax_1983_reading14,cov,data/covariance/batch_rpackages5.R,2026-11-18
 lopez_2016_mindfulaffect10,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
+lopezhiges_2025_fluency_segments,core,data/lopezhiges_2025_fluency_segments.py,2026-12-23
 lopezlara_2026_creative_process,core,data/lopezlara_2026_tl_iwb.py,2026-11-23
 lopezlara_2026_innovative_work,core,data/lopezlara_2026_tl_iwb.py,2026-11-23
 lopezlara_2026_intrinsic_motivation,core,data/lopezlara_2026_tl_iwb.py,2026-11-23
@@ -3122,6 +3125,7 @@ pinera_2024_open_innovation,core,data/pinera_2024_bmi_export.py,2026-12-08
 pinera_2024_operational_agility,core,data/pinera_2024_bmi_export.py,2026-12-08
 pirchio_2018_prejudice7,cov,data/covariance/pmc_article_tables_ax.py,2026-11-25
 pisanti_2016_jobburnout14,cov,data/covariance/pmc_article_tables_al.py,2026-11-19
+pisanu_2026_verbal_fluency,core,data/pisanu_2026_verbal_fluency.py,2026-12-23
 pivetti_2022_ontochinese6,cov,data/covariance/pmc_article_tables_bn.py,2026-12-22
 pivetti_2022_ontoitalians6,cov,data/covariance/pmc_article_tables_bn.py,2026-12-22
 pivetti_2022_ontoroma6,cov,data/covariance/pmc_article_tables_bn.py,2026-12-22
