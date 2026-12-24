@@ -1180,3 +1180,8 @@ shi_2016_biatflowers5,872,2026-12-23,"New covariance table split out of `shi_201
 shi_2016_biatcoke5,872,2026-12-23,"New covariance table split out of `shi_2016_biat5`: Study 3 (N = 153). No value changed.",#4058,shi_2016_biat5,
 lux_2021_holisticcog6,872,2026-12-23,"Covariance table: now holds Study 3 only (N = 454) and has no `group` column. Study 2 (N = 272), which used different variables, moved to lux_2021_holisticcog5. No value changed.",#4058,,
 lux_2021_holisticcog5,872,2026-12-23,"New covariance table split out of `lux_2021_holisticcog6`: Study 2 (N = 272). No value changed.",#4058,lux_2021_holisticcog6,
+chile_2023_social-welfare-survey_rr,881,2026-12-24,"Item `rr1` (number of close friends, a count from 0 to 130) removed: 11,234 rows. It was the only item in the table that is not a rating or category. No other response changed.",#3743,,
+chile_2023_social-welfare-survey_ss,881,2026-12-24,"Item `ss8` (a count from 0 to 30) removed: 11,234 rows. It was the only item in the table that is not a rating or category. No other response changed.",#3743,,
+fox_2023_bct,882,2026-12-24,"`cov_country` corrected for the 1,055 Study 2 respondents: they are US respondents and now have code 4. They had code 1, which is Australia in Study 1. No response changed.",#4076,,
+fox_2023_gad7,882,2026-12-24,"`cov_country` corrected for the 1,054 Study 2 respondents: they are US respondents and now have code 4. They had code 1, which is Australia in Study 1. No response changed.",#4076,,
+fox_2023_pss10,882,2026-12-24,"`cov_country` corrected for the 1,054 Study 2 respondents: they are US respondents and now have code 4. They had code 1, which is Australia in Study 1. No response changed.",#4076,,
