@@ -612,6 +612,37 @@ endpoint has one wired up — it rides on the persistent seen-DOI stores
 --dry-run             list what would be searched, download nothing
 ```
 
+### `term_gap.py` / `repo_term_scout.py` — finding terms we are not searching
+
+Search terms were always invented, never derived. These two close the loop
+between what shipped and what gets searched.
+
+`term_gap.py` compares every logged query in `search_terms_log.csv` with the
+`construct name` of every live table in `metadata/tags.csv` and writes
+`runs/term_gap_<date>.csv`: instrument acronyms that appear in several studies
+but in no logged term, and 2-3 word phrases common in the construct names of
+tables no logged term matches. It also prints, per construct type, the share
+of tables no term matches. Offline, a few seconds. On 2026-12-23 it found 52
+such acronyms (DASS-21 in 21 studies, PSS-10 in 18, HADS in 16) and showed
+that 70% of Opinion/attitude tables arrived under a term that does not name
+them, against 22% of Affective/mental health.
+
+Its output is candidates. `repo_term_scout.py` says which are worth a search:
+it runs discovery only and counts, per term, the relevant hits not in IRW and
+how many of those were never triaged. It writes no log row and no ledger key,
+so a scout does not move a `--since` watermark.
+
+```
+python term_gap.py [--min-studies 4] [--top 200]
+python repo_term_scout.py --terms terms.txt --controls
+python repo_term_scout.py "UTAUT" "measurement invariance" --sources zenodo osf
+```
+
+Read a scout's `new` column against `--controls`, and read `sample_titles`:
+a much-searched term still shows dozens of untriaged hits, and a count says
+nothing about whether they are survey data. `pmc_term_scout.py` is the same
+idea for the Europe PMC connector.
+
 ### `irw_batch_updated.py`
 Resolves landing pages to data files, downloads, triages, and writes
 `triage.csv`. No data files are saved — triage only. Recognizes
