@@ -2780,3 +2780,4 @@
 "valasiuk_2018_fulufjallet_se","choice","choice","chosen option of the respondent; question wording not in the deposit (paraphrase)","no","","","","","","","choice variable of the data file"
 "wisniewska_2017_warsaw_theatres","choice","choice","Pana wybór: (Your choice:)","no","","","","","","","screenshots of the questionnaire"
 "zawadzki_2025_study_design","choice","choice","chosen option of the respondent; question wording not in the deposit (paraphrase)","no","","","","","","","codebook.md of the deposit"
+"czajkowski_2024_internet_offers","rating","rating","Which of the offerings in the table below would you choose for yourself and your household, if these were the only ones available to you? (you can 'buy' more than one offer)","","0","1","Offer not picked","Offer picked","","","working paper WNE UW 15/2024, Figure 1 (English; asked in Polish); picks: codebook.csv"
