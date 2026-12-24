@@ -68,6 +68,7 @@ class QueryTrackingTest(unittest.TestCase):
         out = Path("c.csv")
         with mock.patch.object(d, "SOURCES", [from_fake]), \
              mock.patch.object(d, "_load_auto_exclusions", set), \
+             mock.patch.object(d, "preflight_deps", lambda: None), \
              mock.patch.object(d, "in_runs_dir", lambda p: p), \
              mock.patch.object(sys, "argv", ["x", "grit", "hope", "--all", "--out", str(out)]):
             d.main()
@@ -77,6 +78,7 @@ class QueryTrackingTest(unittest.TestCase):
         out = Path("c.csv")
         with mock.patch.dict(m.SOURCE_MAP, {"fake": from_fake}), \
              mock.patch.object(m, "_load_auto_exclusions", set), \
+             mock.patch.object(m, "preflight_deps", lambda: None), \
              mock.patch.object(m, "resolve_out_path", lambda *a: str(out)), \
              mock.patch.object(m, "append_log_rows", lambda rows: None), \
              mock.patch.object(sys, "argv",
