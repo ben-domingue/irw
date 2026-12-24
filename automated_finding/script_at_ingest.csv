@@ -47,6 +47,7 @@ ahmad_2026_secure_coding_knowledge,core,data/ahmad_2026_ai_code_trust.py,2026-11
 ahmad_2026_secure_coding_self_efficacy,core,data/ahmad_2026_ai_code_trust.py,2026-11-25
 ahmad_2026_trust_ai_code,core,data/ahmad_2026_ai_code_trust.py,2026-11-25
 ahmad_2026_verification_practices,core,data/ahmad_2026_ai_code_trust.py,2026-11-25
+ai_arenaen_2025_2026,comps,data/competitions/ai_arenaen.py,2026-12-24
 aini_2026_health_benefit,core,data/aini_2026_high_protein_food.py,2026-11-25
 aini_2026_purchase_intention,core,data/aini_2026_high_protein_food.py,2026-11-25
 aini_2026_reviews,core,data/aini_2026_high_protein_food.py,2026-11-25
@@ -214,6 +215,7 @@ arangobotero_2026_intention,core,data/arangobotero_2026_mlearning.py,2026-12-23
 arangobotero_2026_privacy_concern,core,data/arangobotero_2026_mlearning.py,2026-12-23
 arangobotero_2026_satisfaction,core,data/arangobotero_2026_mlearning.py,2026-12-23
 arangobotero_2026_usefulness,core,data/arangobotero_2026_mlearning.py,2026-12-23
+arena_webdev_2026,comps,data/competitions/arena_webdev.py,2026-12-24
 aridi_2025_hdcqperf7,cov,data/covariance/pmc_article_tables_ai.py,2026-11-18
 arifah_2026_brand_awareness,core,data/arifah_2026_social_media_marketing.py,2026-11-21
 arifah_2026_brand_trust,core,data/arifah_2026_social_media_marketing.py,2026-11-21
@@ -813,6 +815,7 @@ colom_2002_wais14,cov,data/covariance/batch_rpackages2.R,2026-11-17
 colot_2026_job_satisfaction,core,data/colot_2026_san_pedro.py,2026-12-16
 colot_2026_public_service_motiv,core,data/colot_2026_san_pedro.py,2026-12-16
 colot_2026_service_delivery,core,data/colot_2026_san_pedro.py,2026-12-16
+computer_agent_arena_2024_2025,comps,data/competitions/computer_agent_arena.py,2026-12-24
 conchasalgado_2022_moraldisengage6,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
 contreraslopez_2026_fvpurchase6,cov,data/covariance/pmc_article_tables_y.py,2026-11-18
 coogan_2020_lightpollution5,cov,data/covariance/pmc_article_tables_bk.py,2026-12-22
@@ -1511,6 +1514,11 @@ huang_2026_redmusic8,cov,data/covariance/pmc_article_tables_au.py,2026-11-19
 huertachavez_2025_anew_mexican,core,data/huertachavez_2025_anew_mexican.py,2026-12-08
 huisa_2026_physical_activity,core,data/huisa_2026_arequipa.py,2026-12-16
 huisa_2026_rosenberg,core,data/huisa_2026_arequipa.py,2026-12-16
+humaine_2025_communication,comps,data/competitions/humaine_prolific.py,2026-12-24
+humaine_2025_core,comps,data/competitions/humaine_prolific.py,2026-12-24
+humaine_2025_interaction,comps,data/competitions/humaine_prolific.py,2026-12-24
+humaine_2025_overall,comps,data/competitions/humaine_prolific.py,2026-12-24
+humaine_2025_trust,comps,data/competitions/humaine_prolific.py,2026-12-24
 hung_2026_downward_comparison,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hung_2026_psmu,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hung_2026_shyness,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
@@ -2360,6 +2368,7 @@ lin_2026_harmonious_passion,core,data/lin_2026_passion_depression.py,2026-11-25
 lin_2026_sport_participation,core,data/lin_2026_passion_depression.py,2026-11-25
 lindig_2021_icansdm8,cov,data/covariance/pmc_article_tables_ah.py,2026-11-18
 linnet_2026_bedq7,cov,data/covariance/pmc_article_tables_u.py,2026-11-18
+lipovac_2022_handrail_materials,rank,data/rankings/lipovac_2022_handrail_materials.py,2026-12-24
 lithuania_2012_nssa_g04_mat,core,data/national_exams_3498/lithuania_nssa.py,2026-11-27
 lithuania_2012_nssa_g04_ras,core,data/national_exams_3498/lithuania_nssa.py,2026-11-27
 lithuania_2012_nssa_g04_sk,core,data/national_exams_3498/lithuania_nssa.py,2026-11-27
@@ -2780,6 +2789,7 @@ munns_2026_vk_mrt,core,data/munns_2026_mrt/munns_2026_mrt.R,2026-11-25
 munozcentifanti_2021_emorecog11,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
 munozcentifanti_2021_gazeshift11,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
 murrayboyle_2021_gamblingharm5,cov,data/covariance/pmc_article_tables_bd.py,2026-12-17
+music_arena_2025_2026,comps,data/competitions/music_arena.py,2026-12-24
 muthulingam_2025_content_quality,core,data/muthulingam_2025_influencer_marketing.py,2026-12-08
 muthulingam_2025_engagement,core,data/muthulingam_2025_influencer_marketing.py,2026-12-08
 muthulingam_2025_expertise,core,data/muthulingam_2025_influencer_marketing.py,2026-12-08
@@ -4027,6 +4037,7 @@ stanifer_2015_ckdknowledge10,cov,data/covariance/pmc_article_tables_af.py,2026-1
 stanifer_2015_ckdpractices8,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
 stein_2024_help_ld,core,data/stein_2024_help.R,2026-11-28
 stein_2024_help_naming,core,data/stein_2024_help.R,2026-11-28
+stephenson_2022_school_choice,rank,data/rankings/stephenson_2022_school_choice.py,2026-12-24
 sterner_2026_epq,core,data/sterner_2026_nln_simulation.py,2026-12-14
 sterner_2026_sds,core,data/sterner_2026_nln_simulation.py,2026-12-14
 sterner_2026_sim_satisfaction,core,data/sterner_2026_nln_simulation.py,2026-12-14
@@ -4542,6 +4553,7 @@ wong_2026_green_purchase_behavior,core,data/wong_2026_sustainable_consumption.py
 wong_2026_green_purchase_intention,core,data/wong_2026_sustainable_consumption.py,2026-12-08
 wong_2026_green_trust,core,data/wong_2026_sustainable_consumption.py,2026-12-08
 wood_2024_psychedelicchallenge11,cov,data/covariance/pmc_article_tables_y.py,2026-11-18
+wootten_2018_open_government,rank,data/rankings/wootten_2018_open_government.py,2026-12-24
 wren_2026_ace,core,data/wren_2026_trauma_help_seeking.py,2026-11-25
 wren_2026_cage_aid,core,data/wren_2026_trauma_help_seeking.py,2026-11-25
 wren_2026_ctq_sf,core,data/wren_2026_trauma_help_seeking.py,2026-11-25
