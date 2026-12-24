@@ -22,9 +22,11 @@
 ##fetched table by it), notes. Every record column is copied, so a new one
 ##needs no change here.
 ##
-##Every table is downloaded and recomputed each run. The tables are tiny (a
-##24-variable matrix is 300 rows) and the family is small; when it is not, add
-##the carry-forward stamps 18_rankings.R uses.
+##Every table is recomputed each run, so there is no stamp to go stale. Tables
+##are read many to a query: one at a time cost about 1.2 s each, 13 minutes at
+##657 tables (2026-12-23), nearly all of it per-request overhead. The
+##carry-forward stamps of 16_conjoint.R would not help here: updatedAt moves on
+##every table of a dataset at each new version, and irw_cov is released often.
 ##
 ##Runs in run_pipeline.sh with 05/06/07/16/18, before 02_biblio.R, which uses
 ##cov_metadata.csv as the liveness oracle for cov_biblio.
@@ -71,11 +73,14 @@ one_matrix <- function(name, d, g) {
   m[cbind(cells$var1, cells$var2)] <- cells$value
   m[cbind(cells$var2, cells$var1)] <- cells$value
   ##A blank cell has no eigenvalues; judge the complete part (header).
-  keep <- setdiff(v, complete_drop(v, m))
+  ##Sorted (radix = C locale), because the last digits of an eigenvalue depend on
+  ##variable order and a query's row order can differ between runs: a singular
+  ##matrix sits at +-1e-16 and would otherwise change value, or sign, each run.
+  keep <- sort(setdiff(v, complete_drop(v, m)), method = "radix")
   ev <- if (!length(keep) || anyNA(m[keep, keep])) NA_real_ else
     min(eigen(m[keep, keep, drop = FALSE], symmetric = TRUE, only.values = TRUE)$values)
   data.frame(table = name, group = g, n_vars = length(v), n_obs = max(as.numeric(cells$n)),
-             stat = paste(unique(cells$stat), collapse = "+"),
+             stat = paste(sort(unique(cells$stat)), collapse = "+"),
              has_sd = any(d$stat == "sd"), has_mean = any(d$stat == "mean"),
              has_rel = any(d$stat == "rel"),
              min_eigenvalue = signif(ev, 6), is_pd = if (is.na(ev)) NA else ev > 0,
@@ -83,17 +88,50 @@ one_matrix <- function(name, d, g) {
              stringsAsFactors = FALSE)
 }
 
+##TO_JSON_STRING reads a table without knowing its columns, so tables with and
+##without `group` stack in one UNION ALL (a missing column comes back NA).
+READ_BATCH <- 100
+with_retry <- function(what, f) {
+  for (attempt in 1:4) {
+    r <- tryCatch(f(), error = function(e) {
+      message("  ! ", what, " (attempt ", attempt, "/4): ", conditionMessage(e)); NULL })
+    if (!is.null(r)) return(r)
+    Sys.sleep(5)
+  }
+  stop("could not read ", what)
+}
+batch_sql <- function(tt) {
+  one <- vapply(tt, function(t) sprintf("SELECT '%s' AS tbl, TO_JSON_STRING(t) AS j FROM `%s` AS t",
+                                        t$name, t$properties$qualifiedReference), "")
+  col <- function(x, as = x) sprintf("JSON_VALUE(j, '$.%s') AS %s", x, as)
+  paste0("SELECT tbl, ", paste(c(col("stat"), col("var1"), col("var2"), col("value"), col("n"),
+                                 col("group", "grp")), collapse = ", "),
+         " FROM (", paste(one, collapse = " UNION ALL "), ")")
+}
+tab_names <- vapply(tabs, function(t) t$name, "")
+batches <- split(seq_along(tabs), ceiling(seq_along(tabs) / READ_BATCH))
+cells_all <- do.call(rbind, lapply(seq_along(batches), function(b)
+  with_retry(paste0("batch ", b, "/", length(batches)), function()
+    as.data.frame(redivis$query(batch_sql(tabs[batches[[b]]]))$to_tibble()))))
+names(cells_all)[names(cells_all) == "grp"] <- "group"
+by_table <- split(cells_all[setdiff(names(cells_all), "tbl")], cells_all$tbl)
+##A table that came back with no rows would otherwise vanish from the output.
+if (length(lost <- setdiff(tab_names, names(by_table))))
+  stop("no rows read for ", paste(lost, collapse = ", "))
+live_rows <- vapply(tabs, function(t) as.numeric(t$properties$numRows), numeric(1))
+got_rows <- vapply(tab_names, function(n) nrow(by_table[[n]]), numeric(1))
+if (any(short <- got_rows != live_rows))
+  stop("row count differs from the listing: ", paste(tab_names[short], collapse = ", "))
+
 rows <- list()
 var_sets <- list()   # table \r group -> the matrix's variable names, for the `variables` check
 for (tab in tabs) {
-  d <- NULL
-  for (attempt in 1:4) {
-    d <- tryCatch(as.data.frame(tab$to_tibble()), error = function(e) {
-      message("  ! ", tab$name, " (attempt ", attempt, "/4): ", conditionMessage(e)); NULL })
-    if (!is.null(d)) break
-    Sys.sleep(5)
-  }
-  if (is.null(d)) stop("could not read ", tab$name)
+  d <- by_table[[tab$name]]
+  ##complete_drop() breaks ties by variable order, and a query does not keep the
+  ##table's row order. Only a matrix with blank cells is affected, so read those
+  ##few tables directly.
+  if (any(d$stat %in% c("cor", "cov") & (is.na(d$value) | d$value == "")))
+    d <- with_retry(tab$name, function() as.data.frame(tab$to_tibble()))
   d$value <- as.numeric(d$value)
   d$var2 <- ifelse(is.na(d$var2) | d$var2 == "", NA, d$var2)
   if ("group" %in% names(d)) {
