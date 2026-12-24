@@ -25,6 +25,7 @@ Choices:
 
 Usage: python3 arena_webdev.py <dir holding votes.parquet (the eight columns)> <output dir>
 """
+import csv
 import sys
 from pathlib import Path
 
@@ -50,7 +51,17 @@ def main(raw, out):
     print(f"{len(df)} votes ({same.sum()} same-model rows dropped), {len(set(df.agent_a) | set(df.agent_b))} "
           f"models, {df.session.nunique()} sessions, a {a} b {b}, z {(a - b) / (a + b) ** .5:.2f}, "
           f"{x.t.min()} to {x.t.max()}")
-    df.to_csv(Path(out) / "arena_webdev_2026.csv", index=False)
+    ## the family has no validator (irw_validate checks item/resp tables), so the
+    ## structure is asserted here and the file is written with csv, as in madrid_jdm.py
+    assert df["winner"].isin(["agent_a", "agent_b", "draw"]).all()
+    assert (df["agent_a"] != df["agent_b"]).all() and df[["agent_a", "agent_b", "date"]].notna().all().all()
+    sign = (df["score_a"] > df["score_b"]).astype(int) - (df["score_a"] < df["score_b"]).astype(int)
+    assert (sign == df["winner"].map({"agent_a": 1, "agent_b": -1, "draw": 0})).all()
+    assert (df["score_a"] + df["score_b"] == 1).all()
+    with open(Path(out) / "arena_webdev_2026.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(df.columns)
+        w.writerows(df.astype(object).where(df.notna(), "").itertuples(index=False))
 
 
 if __name__ == "__main__":

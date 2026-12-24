@@ -36,6 +36,7 @@ Choices:
 Usage: python3 computer_agent_arena.py <dir holding sessions.csv> <output dir>
 """
 import ast
+import csv
 import sys
 from pathlib import Path
 
@@ -73,7 +74,17 @@ def main(raw, out):
     print(f"{len(df)} votes ({same.sum()} same-agent rows dropped), {len(set(df.agent_a) | set(df.agent_b))} "
           f"agents, {df.rater.nunique()} raters, {df.outcome.value_counts().to_dict()}, z {z:.2f}, "
           f"homefield {'homefield' in df}")
-    df.to_csv(Path(out) / "computer_agent_arena_2024_2025.csv", index=False)
+    ## the family has no validator (irw_validate checks item/resp tables), so the
+    ## structure is asserted here and the file is written with csv, as in madrid_jdm.py
+    assert df["winner"].isin(["agent_a", "agent_b", "draw"]).all()
+    assert (df["agent_a"] != df["agent_b"]).all() and df[["agent_a", "agent_b", "date"]].notna().all().all()
+    sign = (df["score_a"] > df["score_b"]).astype(int) - (df["score_a"] < df["score_b"]).astype(int)
+    assert (sign == df["winner"].map({"agent_a": 1, "agent_b": -1, "draw": 0})).all()
+    assert (df["score_a"] + df["score_b"] == 1).all() and not df.duplicated().any()
+    with open(Path(out) / "computer_agent_arena_2024_2025.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(df.columns)
+        w.writerows(df.astype(object).where(df.notna(), "").itertuples(index=False))
 
 
 if __name__ == "__main__":
