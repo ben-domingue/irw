@@ -1568,6 +1568,8 @@ hung_2026_social_avoidance,core,data/hung_2026_social_comparison_avoidance.py,20
 hung_2026_social_desirability,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hung_2026_upward_comparison,core,data/hung_2026_social_comparison_avoidance.py,2026-11-25
 hunter_1983_jobperf4,cov,data/covariance/batch_metasem.R,2026-11-17
+hunter_2017_cochlearlang5y1,cov,data/covariance/figshare_hunter2017_ci.py,2026-12-24
+hunter_2017_cochlearlang5y2,cov,data/covariance/figshare_hunter2017_ci.py,2026-12-24
 hutchison_2013_spp_ld,core,data/hutchison_2013_spp_ld.py,2026-12-15
 hutchison_2013_spp_naming,core,data/hutchison_2013_spp_naming.py,2026-12-15
 idris_2024_cass14,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
