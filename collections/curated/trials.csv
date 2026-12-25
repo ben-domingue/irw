@@ -110,3 +110,7 @@ hutchison_2013_spp_ld,curated:lexical_decision #1428,"primed visual lexical deci
 hutchison_2013_spp_naming,curated:lexical_decision #1428,"primed speeded naming (reading aloud), English (Semantic Priming Project; related/unrelated associates, 200/1,200 ms SOA); item = target string"
 balota_2007_elp_ld,curated:lexical_decision #1428,"visual lexical decision, English (English Lexicon Project megastudy; words and matched nonwords); item = letter string"
 balota_2007_elp_naming,curated:lexical_decision #1428,"speeded word naming (reading aloud), English (English Lexicon Project megastudy); item = word"
+nihtbnorm_flanker,curated:audit 2026-12-25,flanker
+nihtbnorm_dccs,curated:audit 2026-12-25,task switching (card sort)
+robison_2026_retesting_ls,curated:audit 2026-12-25,letter span
+robison_2026_retesting_ns,curated:audit 2026-12-25,number span

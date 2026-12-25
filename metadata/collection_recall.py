@@ -83,6 +83,32 @@ STOPWORDS = {
 #: nothing about whether a table has a `rater` column.
 SKIP_KINDS = {"design"}
 
+#: Other ways an instrument is written in table names and construct names. The
+#: id alone missed them: nine GSE tables sat unlisted because the study wrote
+#: "GSES" (2026-12-25 audit). Spelled as `canon()` leaves them.
+ALIASES = {
+    "bfi44": ["bigfiveinventory44"],
+    "brief_cope": ["briefcope"],
+    "cesd": ["centerforepidemiologic"],
+    "dass21": ["depressionanxietystressscales21"],
+    "erq": ["emotionregulationquestionnaire"],
+    "fcv19s": ["fearofcovid19scale"],
+    "gad7": ["generalizedanxietydisorder7"],
+    "gse": ["gses", "generalselfefficacyscale", "generalizedselfefficacyscale"],
+    "isi": ["insomniaseverityindex"],
+    "lotr": ["lifeorientationtest"],
+    "mspss": ["multidimensionalscaleofperceivedsocialsupport"],
+    "panas": ["positiveandnegativeaffectschedule"],
+    "pcl5": ["ptsdchecklistfordsm5"],
+    "phq9": ["patienthealthquestionnaire9"],
+    "pss10": ["perceivedstressscale"],
+    "rses": ["rosenberg"],
+    "sd3": ["shortdarktriad"],
+    "swls": ["satisfactionwithlifescale"],
+    "tipi": ["tenitempersonalityinventory"],
+    "ucla_ls": ["ucla", "uclaloneliness", "reviseducla"],
+}
+
 #: The tracked ledger `--report` maintains. Un-ignored by name in src/.gitignore,
 #: like every other committed pipeline output.
 LEDGER = "collection_arrears.csv"
@@ -164,6 +190,7 @@ def id_tokens(collection: dict) -> list[str]:
     #: is a different instrument: the prefix of an instrument id names a
     #: family, not the scale.
     toks = {canon(collection["collection"])}
+    toks.update(ALIASES.get(collection["collection"], []))
     for tok in rule_tokens(collection.get("rule", "")):
         #: a rule alternative carrying a digit is an instrument name, not a word
         if any(ch.isdigit() for ch in tok):
