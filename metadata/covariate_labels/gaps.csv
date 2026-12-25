@@ -199,6 +199,7 @@ ding_2014_overcommitment,data/ding_2014_healthcare_workers.py,harvest_empty,"the
 ding_2014_sas,data/ding_2014_healthcare_workers.py,harvest_empty,"the .sav labels only A3M, a grouped age band the script does not ship; the A1/A2/A3 columns behind its three cov_* carry no value labels"
 green_2025_job_impact,data/green_2025_ai_job_expectations.py,harvest_empty,the raw source file was not on disk when the harvest ran
 green_2025_policy_preferences,data/green_2025_ai_job_expectations.py,harvest_empty,the raw source file was not on disk when the harvest ran
+gultekin_2026_ebsr_efa,data/gultekin_2026_engagement_beauty.py,harvest_empty,"gultekin_2026_ebsr_efa ships only cov_age, which is years and has nothing to label; the script's other tables ship cov_gender as label text and are in coverage."
 hoang_2020_behavioral_intention,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
 hoang_2020_facilitating_conditions,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
 hoang_2020_habit,data/hoang_2020_ewallet_vietnam.py,harvest_empty,"the .sav carries no value labels; cov_gender, cov_age_group and cov_ewallet_use_time ship unlabelled codes"
@@ -386,6 +387,17 @@ yan_2025_supervisor_commitment,data/yan_2025_supervisor_support_voice.py,harvest
 yan_2025_supervisor_support,data/yan_2025_supervisor_support_voice.py,harvest_empty,the .sav carries no value labels; cov_org is an organisation number
 yan_2025_voice_cvoc,data/yan_2025_supervisor_support_voice.py,harvest_empty,the .sav carries no value labels; cov_org is an organisation number
 yan_2025_voice_yvoc,data/yan_2025_supervisor_support_voice.py,harvest_empty,the .sav carries no value labels; cov_org is an organisation number
+yang_2026_ai_anthropomorphism,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_anthropomorphism_s1,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_competence,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_deprivation,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_parasocial,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_self_dehumanization,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_self_efficacy,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_threat,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_threat_s3,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_uncanny,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
+yang_2026_ai_warmth,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
 abbasi_2024_bfi,data/abbasi_2024_paternal_ppd.py,never_examined,no harvest log was ever built for this script
 abbasi_2024_epds,data/abbasi_2024_paternal_ppd.py,never_examined,no harvest log was ever built for this script
 abdelrheem_2026_eci,data/abdelrheem_2026_mindfulness.py,never_examined,no harvest log was ever built for this script
