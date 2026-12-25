@@ -95,6 +95,21 @@ def read_csv(name: str) -> list[dict]:
         return list(csv.DictReader(fh))
 
 
+def read_withdrawn() -> set[tuple[str, str]]:
+    """(table, dataset) of tables withdrawn whole and not reinstated.
+
+    metadata.csv can keep a withdrawn table's row, and 10_collections.R leaves
+    those tables out of every collection, so each would come back here as a new
+    miss. Same test as its `is_withdrawn()`."""
+    path = HERE.parent / "itemtext" / "withdrawals.csv"
+    if not path.exists():
+        return set()
+    with path.open(encoding="utf-8-sig", newline="") as fh:
+        return {(r["table"].strip().lower(), r["dataset"].strip())
+                for r in csv.DictReader(fh)
+                if r["kind"].strip() == "whole" and not r["reinstated"].strip()}
+
+
 def read_excluded(collection: str) -> set[str]:
     """Tables `collections/excluded/<slug>.csv` rules out (#4090), canonised.
 
@@ -188,15 +203,29 @@ def matches(token: str, table: str, tag: str) -> bool:
       * the token IS one of the name's tokens -- an acronym, any length;
       * it is a substring of the whole canonical name, 5 characters or more --
         `vocabulary` inside `vocab_lexical_2021`;
-      * it is a substring of the construct-name tag, 4 or more. The tag is
-        prose written for this purpose, so a shorter token is safe there.
+      * it starts at a word of the construct-name tag, 4 or more. Punctuation
+        and spaces inside the token are ignored, so `cesd` finds "CES-D". It
+        must start at a word: as a plain substring `rses` was found in
+        "nurses" and "reverse-scored", and `cesd` in "resources: development".
     """
     toks = name_tokens(table)
     if token in toks:
         return True
     if len(token) >= 5 and token in canon(table):
         return True
-    return len(token) >= 4 and token in canon(tag)
+    if len(token) < 4:
+        return False
+    words = [w for w in re.split(r"[^a-z0-9]+", (tag or "").lower()) if w]
+    return any("".join(words[i:]).startswith(token) for i in range(len(words)))
+
+
+def rule_refuses(rule: str, tag: str) -> bool:
+    """Does the rule's own opening `(?!...)` refuse this construct name?
+
+    `math` matches tests and refuses attitudes, anxiety and self-efficacy about
+    mathematics. A table its own rule turns away on purpose is not a miss."""
+    m = re.match(r"cname:\^(\(\?!.*?\)\))", rule or "")
+    return bool(m and tag and not re.match(m.group(1), tag, re.IGNORECASE))
 
 
 def read_ledger(path: Path) -> dict[tuple[str, str], dict]:
@@ -292,6 +321,9 @@ def main(argv=None) -> int:
     collections = read_csv("collections.csv")
     members = read_csv("collection_members.csv")
     meta = read_csv("metadata.csv")
+    withdrawn = read_withdrawn()
+    meta = [r for r in meta
+            if (r["table"].lower(), r.get("dataset", "")) not in withdrawn]
     tags = read_csv("tags.csv")
 
     #: Case-insensitive, because `tags.table` is all-lowercase while 295
@@ -316,6 +348,8 @@ def main(argv=None) -> int:
         candidates, narrow = set(), set()
         for row in meta:
             tag = construct.get(canon(row["table"]), "")
+            if rule_refuses(coll.get("rule", ""), tag):
+                continue
             if any(matches(t, row["table"], tag) for t in toks):
                 candidates.add(row["table"])
             if any(matches(t, row["table"], tag) for t in narrow_toks):
