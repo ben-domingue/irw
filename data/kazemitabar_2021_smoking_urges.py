@@ -45,8 +45,10 @@ def raw(name):
     path = os.path.join(CACHE, name)
     if not os.path.exists(path):
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (research data)"})
-        with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as fh:
-            fh.write(zipfile.ZipFile(io.BytesIO(r.read())).read(name))   # one file of the article's archive
+        with urllib.request.urlopen(req, timeout=300) as r:
+            data = zipfile.ZipFile(io.BytesIO(r.read())).read(name)   # one file of the article's archive
+        with open(path, "wb") as fh:
+            fh.write(data)
     with open(path, "rb") as fh:
         assert hashlib.sha256(fh.read()).hexdigest() == sha, name + " changed at the source"
     return path
