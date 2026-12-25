@@ -30449,3 +30449,28 @@ now kept, with `cov_repeated_row` = 1. The raw files show three kinds:
 
 Without the flagged rows the new tables equal the old ones, except that `arrindell_2025_scl90r` no longer blanks covariates on which two copies disagree.
 `irw-validate --profile upload` passes on 46/46; `irw_lint_covariates` reports nothing.
+
+## 2026-12-25 — repos sweep (mode 3, 59 corpus-gap terms) and the on-hand lead pools (#4100): 28 tables built, all on the shard 13 draft
+
+**Search.** 59 terms from `term_gap.py` and method vocabulary that no logged term contained, English only: Zenodo, figshare, Dryad and OSF. 733 candidates
+triaged: 27 `good`, 226 `human_assistance` (124 recoverable_format, 39 worth_retrying, 41 human_review, 11 aggregate_continuous, 11 not_item_response), 358 no usable
+file, 46 below 100, 36 failed downloads (not in the ledger, so they come round again). Step 2b ran once, on the merged file. Leads: `leads/repos_leads_2026-12-25.csv`.
+Not searched: Harvard Dataverse (403) and PsychArchives (503), both down; Mendeley (file downloads blocked). DataCite was too slow to finish.
+
+**On-hand pools.** The 436 well-shaped unworked rows of `leads/plos_leads_2026-10-30.csv` and about 450 licensed, unshipped `human_review` and Dryad rows were downloaded and
+profiled by column. 271 look like item-level data: `leads/onhand_profiled_2026-12-25.csv`, ranked by a rough score. That is a check of shape, not of content.
+
+**Built, 9 deposits:** `doi_2018_phq9`, `gurzynska_2026_*` (2), `scheffers_2017_*` (2), `mateer_2022_*` (2), `devriendt_2018_bps_dementia_care`, `uchiyama_2026_*` (6),
+`nagorsky_2020_*` (4), `grubbs_2022_*` (5), `feldman_2020_*` (5).
+
+- `feldman_2020_*` (OSF 6qs5g): one of the deposit's files has a date-of-birth column. Ben: drop that one file. It is not read in any form; the other three samples are built.
+- `scheffers_2017_dbiq`: sample 1 holds 11 items only as reversed copies, turned back with 6 - x to match sample 2.
+- `gurzynska_2026_pss10` was built and then dropped: probably reversed before deposit, with nothing to check that against.
+- pone.0289666 rejected: 112 of 1,060 respondents give one answer throughout.
+
+**Item text:** none shipped. Wording is in the deposit for `grubbs_2022_*` (measures file), `feldman_2020_*` and `scheffers_2017_*` (variable labels), `mateer_2022_*`,
+`devriendt_2018_*` and `uchiyama_2026_wlis` (article appendices); rights were not checked. `doi_2018_phq9` and `gurzynska_2026_*` have item numbers only.
+
+**QC:** `irw-validate --profile upload` passes on 28/28; `irw_lint_covariates` reports nothing.
+
+**Uploaded 2026-12-25 by Claude** (Ben: "you can upload things when appropriate"): 28 tables to the item_response_warehouse_13 draft, 28/28 row-count verified. Ben publishes.
