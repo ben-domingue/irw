@@ -1,5 +1,15 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-25 (mode 3, 59 corpus-gap terms) and on-hand pools — 28 tables on the shard 13 draft, no item text
+
+Full write-up in `BATCH_LOG.md` (2026-12-25). Worktree `~/irw-wt/sweep-1225`.
+- [ ] Publish the item_response_warehouse_13 draft (Ben): 28 tables of this sweep.
+- [ ] `leads/onhand_profiled_2026-12-25.csv`: 271 deposits, 7 shipped, the rest to build from the top.
+- [ ] `leads/repos_leads_2026-12-25.csv`: 27 `good`, then worth_retrying and recoverable_format; 10 `pii_suspected` rows need the column read.
+- [ ] `human_review/human_review_zenodo_2026-12-25.csv`: unread.
+- [ ] **Dataverse, PsychArchives and Mendeley legs owed** for the 59 terms, and the rest of DataCite; no translations run yet.
+- [ ] Rights check for item text: `grubbs_2022_*`, `feldman_2020_*`, `scheffers_2017_dbiq`, `mateer_2022_*`, `uchiyama_2026_wlis`.
+
 ## Repos sweep 2026-12-24p (mode 3, 24 corpus phrases) — 101 tables on the shard 13 draft, 21 held
 
 Full write-up in `BATCH_LOG.md` (2026-12-24p); leads in `leads/repos_leads_2026-12-24p.csv`.

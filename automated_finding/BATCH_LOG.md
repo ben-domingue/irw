@@ -30474,3 +30474,69 @@ From the on-hand list and the DataCite leg of the 12-25 sweep (both in PR #4157)
 (English, column headers), `robinson_2025_*` (student wording, SPSS labels), `kazemitabar_2021_smoking_urges` (English and Persian, article appendix). The rest have item codes or short descriptions only.
 
 **QC:** `irw-validate --profile upload` passes on 61/61; `irw_lint_covariates` reports nothing.
+## 2026-12-25c — repository leads, batch 3 (#4100): 46 tables from 18 deposits, on the shard 13 draft
+
+From the on-hand list and the 12-25 repos sweep (both in PR #4157).
+
+**Built:** `pan_2026_*` (5), `hauck_2024_*` (3), `ayalagodoy_2026_stars`, `yu_2026_stars`, `bacon_2022_*` (2), `mairean_2023_*` (3), `lorteau_2026_*` (4), `arjol_2026_moca`, `maftei_2023_*` (4),
+`ordonezcarrasco_2018_inq12`, `nowak_2020_*` (5), `lassila_2026_technology_overload` (4 waves), `laakasuo_2017_*` (3), `yang_2023_academic_involution`, `reyesvasquez_2026_efl_reading`,
+`villarrealzegarra_2025_*` (2), `barbier_2021_*` (3), `gomm_2026_*` (5).
+
+- Already reverse-scored in the file, with the reversed items identifiable: `pan_2026_*` and `ordonezcarrasco_2018_inq12` (code suffix), `gomm_2026_*` (item summaries in the replication script). Noted in each script.
+- `bacon_2022`: the 44 BFI items are left out, reversed without saying which.
+- `laakasuo_2017_tdds`: samples 2 and 3 were coded 1-7 and are shifted to the 0-6 of the other four.
+- Figshare's API returns no licence for 4545952, 35306950 and 30944546; the DataCite records of the same DOIs state CC BY 4.0.
+- `cov_repeated_row`: 6 rows in `yang_2023_academic_involution`, 4 in `ordonezcarrasco_2018_inq12`.
+
+**Rejected:** Zenodo 4062142 (26 of 227 children repeat another child's 25 SDQ answers), 16992348 (teacher survey of mixed, conditional questions, no scale), 10461566 (rows are exam questions, not people);
+OSF mzn72 and y27jm (no response data in the deposit). Already in IRW: OSF avwxs (`vinasvelazquez_2022_vsabhc`).
+
+**Item text:** none shipped. Wording at hand, rights not checked: `pan_2026_*` (Chinese, SPSS variable labels), `nowak_2020_*` (English translations, SPSS labels), `barbier_2021_*` (French, column headers),
+`lassila_2026_technology_overload` (German and English, PDF in the deposit), `ayalagodoy_2026_stars` (Spanish, data dictionary). MoCA is copyrighted. The rest have item codes only.
+
+**QC:** `irw-validate --profile upload` passes on 46/46; `irw_lint_covariates` reports nothing.
+## 2026-12-25 — repos sweep (mode 3, 59 corpus-gap terms) and the on-hand lead pools (#4100): 28 tables built, all on the shard 13 draft
+
+**Search.** 59 terms from `term_gap.py` and method vocabulary that no logged term contained, English only: Zenodo, figshare, Dryad and OSF. 733 candidates
+triaged: 27 `good`, 226 `human_assistance` (124 recoverable_format, 39 worth_retrying, 41 human_review, 11 aggregate_continuous, 11 not_item_response), 358 no usable
+file, 46 below 100, 36 failed downloads (not in the ledger, so they come round again). Step 2b ran once, on the merged file. Leads: `leads/repos_leads_2026-12-25.csv`.
+Not searched: Harvard Dataverse (403) and PsychArchives (503), both down; Mendeley (file downloads blocked). DataCite was slow and ran on its own afterwards: 138 candidates, 124 with no usable
+file, 6 failed downloads, 4 `human_assistance` (3 recoverable_format, 1 human_review), 2 licence-restricted, 1 not item responses, 1 below 100. The three usable
+deposits are built in leads batch 4; the human_review one (a Raven's matrices title) is a literature search log.
+
+**On-hand pools.** The 436 well-shaped unworked rows of `leads/plos_leads_2026-10-30.csv` and about 450 licensed, unshipped `human_review` and Dryad rows were downloaded and
+profiled by column. 271 look like item-level data: `leads/onhand_profiled_2026-12-25.csv`, ranked by a rough score. That is a check of shape, not of content.
+
+**Built, 9 deposits:** `doi_2018_phq9`, `gurzynska_2026_*` (2), `scheffers_2017_*` (2), `mateer_2022_*` (2), `devriendt_2018_bps_dementia_care`, `uchiyama_2026_*` (6),
+`nagorsky_2020_*` (4), `grubbs_2022_*` (5), `feldman_2020_*` (5).
+
+- `feldman_2020_*` (OSF 6qs5g): one of the deposit's files has a date-of-birth column. Ben: drop that one file. It is not read in any form; the other three samples are built.
+- `scheffers_2017_dbiq`: sample 1 holds 11 items only as reversed copies, turned back with 6 - x to match sample 2.
+- `gurzynska_2026_pss10` was built and then dropped: probably reversed before deposit, with nothing to check that against.
+- pone.0289666 rejected: 112 of 1,060 respondents give one answer throughout.
+
+**Item text:** none shipped. Wording is in the deposit for `grubbs_2022_*` (measures file), `feldman_2020_*` and `scheffers_2017_*` (variable labels), `mateer_2022_*`,
+`devriendt_2018_*` and `uchiyama_2026_wlis` (article appendices); rights were not checked. `doi_2018_phq9` and `gurzynska_2026_*` have item numbers only.
+
+**QC:** `irw-validate --profile upload` passes on 28/28; `irw_lint_covariates` reports nothing.
+
+**Uploaded 2026-12-25 by Claude** (Ben: "you can upload things when appropriate"): 28 tables to the item_response_warehouse_13 draft, 28/28 row-count verified. Ben publishes.
+## 2026-12-25b — on-hand leads, batch 2 (#4100): 20 tables from 11 deposits, on the shard 13 draft
+
+From the top of the profiled on-hand list (`leads/onhand_profiled_2026-12-25.csv`, PR #4157), validation studies first, plus one deposit of the 12-25 repos sweep (Zenodo 13833970).
+
+**Built:** `he_2024_*` (2), `sutherland_2020_rs14`, `souza_2021_cpci`, `bouhnik_2017_genetic_testing_attitudes`, `tang_2025_rs_ktpl`, `malinakova_2021_*` (3), `mifune_2019_sdo16`,
+`bielinski_2018_temps_a`, `bradley_2020_*` (3), `slobodin_2025_*` (5), `michel_2024_bsi`.
+
+- `he_2024_*`: sample 2 only; 71 of sample 1's 36-item answer rows also appear in sample 2.
+- `bradley_2020_*`: the file runs 1 = strongly agree, the opposite of the article. Shipped as deposited, noted in the script.
+- `cov_repeated_row` flags later rows with the same varied answers: 13 in `souza_2021_cpci`, 3 in `mifune_2019_sdo16`, 1 each in `sutherland_2020_rs14`, `tang_2025_rs_ktpl`, `bouhnik_2017_genetic_testing_attitudes`.
+- `slobodin_2025_*`: the CERI block (not described in the article) and the Reading the Mind in the Eyes choices (no key) are not built.
+
+**Rejected:** pone.0241817 (57 of 380 older respondents repeat another respondent's TIPI answers); pone.0160059 (IRI items look already reversed, unverifiable); pone.0288216 (imputed decimals);
+pone.0241480 (averages over raters). Already in IRW: OSF 5t4dg and nkbt9 (`schoen_2021_bmtl`), dkrhy (`silvia_2021_bicb`).
+
+**Item text:** none shipped. Blocked by the rights register or copyright: BSI, DSES, PANAS, TAS-20, CPCI. Wording at hand, rights not checked: `tang_2025_rs_ktpl` and `bradley_2020_animal_attitude`
+(column headers), `bouhnik_2017_*` and `he_2024_excessive_celebrity_worship` (article tables). The rest have item numbers only.
+
+**QC:** `irw-validate --profile upload` passes on 20/20; `irw_lint_covariates` reports nothing.
