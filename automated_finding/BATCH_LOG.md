@@ -30449,3 +30449,28 @@ now kept, with `cov_repeated_row` = 1. The raw files show three kinds:
 
 Without the flagged rows the new tables equal the old ones, except that `arrindell_2025_scl90r` no longer blanks covariates on which two copies disagree.
 `irw-validate --profile upload` passes on 46/46; `irw_lint_covariates` reports nothing.
+
+## 2026-12-25d — on-hand and repository leads, batch 4 (#4100): 61 tables from 22 deposits, on the shard 13 draft
+
+From the on-hand list and the DataCite leg of the 12-25 sweep (both in PR #4157).
+
+**Built:** `iliczivojinovic_2022_*` (3), `wang_2018_driving_style`, `li_2018_*` (2), `sukkariehharaty_2018_fatalism`, `boer_2019_*` (2), `chaba_2018_*` (2), `ibrahim_2021_back_beliefs`,
+`ibrahim_2020_sf12`, `liu_2019_safe`, `zhou_2025_*` (2), `lin_2025_sodium_restriction`, `alruthia_2018_gass`, `komarc_2020_sport_motivation`, `oelker_2026_daily_internet_use` (14 days),
+`stahl_2021_*` (8), `kuutila_2025_*` (5), `klein_2025_*` (4, one with 21 days), `robinson_2025_*` (7, CC BY-NC), `grugan_2026_*` (5), `beckwith_2026_*` (8, up to 3 waves),
+`kazemitabar_2021_*` (2), `escribano_2021_*` (2).
+
+- Already reverse-scored in the file, with the reversed items identifiable: `lin_2025_sodium_restriction` (Q27-Q33, per the article), `robinson_2025_basic_needs` (Q4, Q6, Q9, per the labels), `kazemitabar_2021_smoking_urges` (3, 5, 6, 8, per the appendix).
+- Left out, reversed without saying which: the Rosenberg and Demoralization Scale columns of `li_2018`.
+- `kazemitabar_2021`: the 12 motivation-for-cessation columns are left out; they are almost uncorrelated with one another.
+- `klein_2025_cesd`: items 4, 8, 12 and 16 are left out, recorded on a different and unexplained coding.
+- `sukkariehharaty_2018_fatalism`: participants 166-172 are left out, their rows are full of values the scale does not have.
+- `beckwith_2026_*`: later waves keep wave 1's item numbers. Checked for four blocks: an item correlates with itself across waves at .53 to .64 and with the others at .20 to .47.
+- `stahl_2021_*`: `cov_repeated_row` marks 12 rows in Study 2 and 9 in Study 3.
+- `ibrahim_2020_sf12` and `ibrahim_2021_back_beliefs` are the same 200 people in the same order.
+
+**Rejected:** pone.0263275 (full birth dates in its only file), pone.0165620 (brain volumes, no items), 10.25403/upresearchdata.23694477 (literature search log), OSF cm295 (already in IRW, `grubbs_2022_moral_incongruence`).
+
+**Item text:** none shipped. Wording at hand, rights not checked: `stahl_2021_*` (English and Swedish, SPSS labels), `komarc_2020_sport_motivation` (Czech and English, article S1), `wang_2018_driving_style`
+(English, column headers), `robinson_2025_*` (student wording, SPSS labels), `kazemitabar_2021_smoking_urges` (English and Persian, article appendix). The rest have item codes or short descriptions only.
+
+**QC:** `irw-validate --profile upload` passes on 61/61; `irw_lint_covariates` reports nothing.
