@@ -23,3 +23,38 @@ vollbracht_et_al_2026_ambulatory_assessment,curated:review,"ESM mood/attention s
 lsbq_maleki_2025_persian_comprehension,curated:review,"Persian reading/speaking/writing proficiency, 3 items on 0-10 sliders with decimals (#1700 review, 2026-10-01)"
 yu2025,curated:review,"Size estimation and reproduction: unbounded perceptual magnitude judgements, 572 distinct values, 38% non-integer (#1700 review, 2026-10-01)"
 eammi_grahe_2018_marriage_identity_allocation,curated:review,"0-100 allocations across identity domains that sum to 100 per person (compositional: items are not independent) (#1700 review, 2026-10-01)"
+aksoy_2026_pets,curated:audit 2026-12-25,0-100 rating
+camic_2021_cws,curated:audit 2026-12-25,0-100 rating
+christensen_2017_unethical,curated:audit 2026-12-25,0-100 rating
+dejonckheere_2018_esm_affect,curated:audit 2026-12-25,0-100 rating
+frantz_2021_mood,curated:audit 2026-12-25,0-100 rating
+hoebeke_2022_rumination,curated:audit 2026-12-25,0-100 rating
+karlsson_2023_climate_risk,curated:audit 2026-12-25,0-100 rating
+keller_2016_odor_ratings,curated:audit 2026-12-25,0-100 rating
+mavromoustakos_2016_probability_scale,curated:audit 2026-12-25,0-100 rating
+mendes_2019_snycq,curated:audit 2026-12-25,0-100 rating
+pilch_2021_preventive_vas,curated:audit 2026-12-25,0-100 rating
+ringhand_2024_ccam_importance,curated:audit 2026-12-25,0-100 rating
+risticdedic_2025_dhq_currentstate,curated:audit 2026-12-25,0-100 rating
+risticdedic_2025_dhq_expectation,curated:audit 2026-12-25,0-100 rating
+risticdedic_2025_dhq_importance,curated:audit 2026-12-25,0-100 rating
+weil_2023_covid_risk,curated:audit 2026-12-25,0-100 rating
+west_2020_feeling_thermometer,curated:audit 2026-12-25,0-100 rating
+zhang_2020_trait_creativity_mood,curated:audit 2026-12-25,0-100 rating
+dora_2024_selfcontrol_demands,curated:audit 2026-12-25,0-100 rating
+bailon_2020_covidaffect,curated:audit 2026-12-25,"sliders, -50 to 50 for valence"
+claudy_2022_procedure_judgments,curated:audit 2026-12-25,slider
+kloft_2024_conscientiousness_vas,curated:audit 2026-12-25,1-101 visual analogue slider
+kloft_2024_extraversion_vas,curated:audit 2026-12-25,1-101 visual analogue slider
+kloft_2024_conscientiousness_drs,curated:audit 2026-12-25,dual-range slider; each bound is an item
+kloft_2024_extraversion_drs,curated:audit 2026-12-25,dual-range slider; each bound is an item
+himmelstein_2025_binary_probability,curated:audit 2026-12-25,"probability forecast, 0-100"
+himmelstein_2025_bin_probability,curated:audit 2026-12-25,"probability forecast, 0-100"
+xiang_2021_numerosity,curated:audit 2026-12-25,typed estimate of number
+suarezpinilla_2019_videos,curated:audit 2026-12-25,duration estimate
+williams_2019_estimation,curated:audit 2026-12-25,duration estimate
+hachenberger_2025_webexec_main,curated:audit 2026-12-25,0-100 rating
+hachenberger_2025_webexec_pilot,curated:audit 2026-12-25,0-100 rating
+talaifar_2025_study2_plp,curated:audit 2026-12-25,"slider, -100 to 100"
+bratzke_2019_reproduction_e1,curated:audit 2026-12-25,duration reproduction
+bratzke_2019_reproduction_e2,curated:audit 2026-12-25,duration reproduction
