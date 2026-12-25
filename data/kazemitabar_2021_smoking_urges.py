@@ -33,7 +33,7 @@ from irw_validate._checks import run_qc  # noqa: E402
 OUT = os.path.join(ROOT, "automated_finding", "irw_output")
 CACHE = os.path.join(ROOT, "automated_finding", "runs", "raw_cache", "kazemitabar_2021_smoking_urges")
 FILES = {
-    "peerj-09-12531-s001.sav": ("https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8627126/supplementaryFiles",
+    "peerj-09-12531-s001.sav": ("https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8627126/supplementaryFiles?includeInlineImage=false",
         "9a1d0eb66495e60eeffe66fac98fa8d0045fa6a6bea9bc9f44cf8a6d7b9b9294"),
 }
 

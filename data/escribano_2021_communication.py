@@ -30,7 +30,7 @@ from irw_validate._checks import run_qc  # noqa: E402
 OUT = os.path.join(ROOT, "automated_finding", "irw_output")
 CACHE = os.path.join(ROOT, "automated_finding", "runs", "raw_cache", "escribano_2021_communication")
 FILES = {
-    "peerj-09-11034-s001.sav": ("https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8162233/supplementaryFiles",
+    "peerj-09-11034-s001.sav": ("https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8162233/supplementaryFiles?includeInlineImage=false",
         "a35d0570b6d1d8d5c43ce88109179f1cfdb0ee739d136d14b9bf252383630743"),
 }
 
