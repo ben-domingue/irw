@@ -177,6 +177,16 @@ Two calls in this batch stretch the rules and are recorded as such:
    to be routine rubber-stamping, retiring this invariant for the `name` tier is
    a smaller decision with evidence behind it.
 
+   NEW TABLES (from 2026-12-25). Whoever builds a table also puts it in the
+   collections it belongs to, in the same PR: see "Put the new table in its
+   collections" in .claude/skills/irw-automated-finding/SKILL.md. A curated file
+   may name a table that is staged in automated_finding/dictionary_auto.csv but
+   not released; 10_collections.R holds it back, says so in
+   collections_report.txt, and it joins by itself after release. The ledger is
+   the backstop, and is cleared after each pipeline run. It cannot see the
+   hand-picked design collections (trials, psychophysics, stimulus_norms,
+   continuous_response ...), so for those the building step is the only net.
+
    To clear a ledger row, put the table in curated/<slug>.csv or, if it does not
    belong, in excluded/<slug>.csv with a reason. This holds for `curated`
    collections too: they have no rule to exclude from, but the ledger reads the
