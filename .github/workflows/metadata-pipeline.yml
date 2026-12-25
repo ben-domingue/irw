@@ -327,7 +327,7 @@ jobs:
                 | sed '$d'
               echo '```'
               echo
-              echo "Scout them with \`python3 collections/scout_instruments.py <slug>\`, promote the real ones into \`collections/curated/<slug>.csv\`, and leave the rest. Queue and ages: \`metadata/collection_arrears.csv\`."
+              echo "Scout them with \`python3 collections/scout_instruments.py <slug>\`, promote the real ones into \`collections/curated/<slug>.csv\`, and put the rest in \`collections/excluded/<slug>.csv\` with a reason. Queue and ages: \`metadata/collection_arrears.csv\`."
             elif grep -q -- "--- ADVISORY 21 BEGIN ---" pipeline.log; then
               echo "_No new arrears this run._ Standing queue: \`metadata/collection_arrears.csv\`."
             else

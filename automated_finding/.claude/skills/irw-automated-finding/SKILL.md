@@ -1428,6 +1428,26 @@ per invocation, JSON on stdin:
            "public_reshare": "Public",
            "codebook_url": "https://osf.io/abcde/files/osfstorage/..."}' | python3 stage_dict_row.py
 
+**Put the new table in its collections, in the same PR.** Read
+`collections/registry.csv` against each new table.
+
+- *Column rules* (`rct`, `longitudinal`, `response_time` ...) fill themselves.
+  Do nothing.
+- *Construct-name rules* (`depression`, `math`, `anxiety` ...) read the table's
+  Construct Name tag. Name the construct and the instrument there, never the
+  study's title.
+- *`curated` rules* need a row in `collections/curated/<slug>.csv` (table,
+  basis, note). Check two kinds. Single instruments (`phq9`, `gad7`, `rses`,
+  `swls` ...): the full scale, at least 80% of its items, or one whole subscale;
+  short forms and reworded versions are out. Designs (`trials`,
+  `psychophysics`, `lexical_decision`, `mental_rotation`, `stimulus_norms`,
+  `word_norms`, `continuous_response`, `standardized_testing`,
+  `cognitive_ability`): nothing else catches a miss in these.
+
+The table does not have to be released yet: stage 10 holds the row back until it
+is, as long as the table is in `dictionary_auto.csv`. Membership is a helpful
+suggestion, not a certificate, so decide from the definition and move on.
+
 **Always give `codebook_url`** (#2770): the URL of the source's own codebook
 FILE you read to write the script (codebook, data dictionary, variable list,
 or a README that documents the columns), or `"none"` when the source ships

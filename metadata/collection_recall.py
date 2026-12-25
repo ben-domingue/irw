@@ -327,7 +327,7 @@ def report(rows: list[dict], today: str, path: Path) -> int:
               "collections/README, invariant 1.")
         return 0
     print(f"\n{len(new)} NEW candidate(s) since the last run -- scout and promote "
-          f"the real ones (collections/scout_instruments.py), or leave them:")
+          f"the real ones (collections/scout_instruments.py), or exclude the rest with a reason:")
     for coll, table in new:
         print(f"  new       {coll:<16} {table}")
     return 1
