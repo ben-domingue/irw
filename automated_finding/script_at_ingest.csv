@@ -5202,3 +5202,4 @@ vo_2026_impulse_buying,core,data/vo_2026_influencer_fashion.py,2026-12-24
 corbelli_2026_optimism,core,data/corbelli_2026_positivity.R,2026-12-24
 corbelli_2026_self_esteem,core,data/corbelli_2026_positivity.R,2026-12-24
 corbelli_2026_life_satisfaction,core,data/corbelli_2026_positivity.R,2026-12-24
+verschuere_2018_pclr20,cov,data/covariance/osf_verschuere2018_pclr.py,2026-12-25
