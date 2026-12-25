@@ -30449,3 +30449,25 @@ now kept, with `cov_repeated_row` = 1. The raw files show three kinds:
 
 Without the flagged rows the new tables equal the old ones, except that `arrindell_2025_scl90r` no longer blanks covariates on which two copies disagree.
 `irw-validate --profile upload` passes on 46/46; `irw_lint_covariates` reports nothing.
+
+## 2026-12-25c — repository leads, batch 3 (#4100): 46 tables from 18 deposits, on the shard 13 draft
+
+From the on-hand list and the 12-25 repos sweep (both in PR #4157).
+
+**Built:** `pan_2026_*` (5), `hauck_2024_*` (3), `ayalagodoy_2026_stars`, `yu_2026_stars`, `bacon_2022_*` (2), `mairean_2023_*` (3), `lorteau_2026_*` (4), `arjol_2026_moca`, `maftei_2023_*` (4),
+`ordonezcarrasco_2018_inq12`, `nowak_2020_*` (5), `lassila_2026_technology_overload` (4 waves), `laakasuo_2017_*` (3), `yang_2023_academic_involution`, `reyesvasquez_2026_efl_reading`,
+`villarrealzegarra_2025_*` (2), `barbier_2021_*` (3), `gomm_2026_*` (5).
+
+- Already reverse-scored in the file, with the reversed items identifiable: `pan_2026_*` and `ordonezcarrasco_2018_inq12` (code suffix), `gomm_2026_*` (item summaries in the replication script). Noted in each script.
+- `bacon_2022`: the 44 BFI items are left out, reversed without saying which.
+- `laakasuo_2017_tdds`: samples 2 and 3 were coded 1-7 and are shifted to the 0-6 of the other four.
+- Figshare's API returns no licence for 4545952, 35306950 and 30944546; the DataCite records of the same DOIs state CC BY 4.0.
+- `cov_repeated_row`: 6 rows in `yang_2023_academic_involution`, 4 in `ordonezcarrasco_2018_inq12`.
+
+**Rejected:** Zenodo 4062142 (26 of 227 children repeat another child's 25 SDQ answers), 16992348 (teacher survey of mixed, conditional questions, no scale), 10461566 (rows are exam questions, not people);
+OSF mzn72 and y27jm (no response data in the deposit). Already in IRW: OSF avwxs (`vinasvelazquez_2022_vsabhc`).
+
+**Item text:** none shipped. Wording at hand, rights not checked: `pan_2026_*` (Chinese, SPSS variable labels), `nowak_2020_*` (English translations, SPSS labels), `barbier_2021_*` (French, column headers),
+`lassila_2026_technology_overload` (German and English, PDF in the deposit), `ayalagodoy_2026_stars` (Spanish, data dictionary). MoCA is copyrighted. The rest have item codes only.
+
+**QC:** `irw-validate --profile upload` passes on 46/46; `irw_lint_covariates` reports nothing.
