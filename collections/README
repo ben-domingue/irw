@@ -177,6 +177,12 @@ Two calls in this batch stretch the rules and are recorded as such:
    to be routine rubber-stamping, retiring this invariant for the `name` tier is
    a smaller decision with evidence behind it.
 
+   To clear a ledger row, put the table in curated/<slug>.csv or, if it does not
+   belong, in excluded/<slug>.csv with a reason. This holds for `curated`
+   collections too: they have no rule to exclude from, but the ledger reads the
+   file, so a rejected table does not come back. The whole ledger was cleared
+   this way on 2026-12-25.
+
    2026-12-23 (#4090): every member of the 12 cname: collections was gone
    through against its construct name and description, and the wider corpus
    searched for tables each rule misses. 109 memberships went to excluded/,
