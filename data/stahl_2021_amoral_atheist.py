@@ -19,7 +19,7 @@
 # The moral foundations columns have longer names in Studies 1A and 1B (Fairness1) than in Studies
 # 2 and 3 (Fair1); the short names are used, and the wording was compared across files.
 # Cognitive Reflection Test answers are free text and are not carried.
-# Item text: not shipped -- the variable labels hold the questions, taken from published scales; rights to the wording were not checked.
+# Item text: shipped for moralized rationality (Study 3 variable labels); not for the other scales, whose rights are held or blocked
 # PII: no names, contact details, dates or locations in the file.
 # id is the row position in the source file; resp is as recorded unless stated above.
 

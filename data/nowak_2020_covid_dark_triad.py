@@ -9,7 +9,7 @@
 # Collective Narcissism Scale (8, 1-7), Communal Collective Narcissism Inventory (7, 1-7),
 # Covid-19 health beliefs (20, 1-5) and six preventive or stockpiling behaviours (1-4).
 # cns6 is worded in the opposite direction and is as answered. Self-rated status is not carried.
-# Item text: not shipped -- English translations of all items are the variable labels, answer options the value labels; the survey was in Polish and rights to the wording were not checked.
+# Item text: shipped for the Covid-19 behaviours (labels); not for the health beliefs or the published scales
 # PII: no names, contact details, dates or locations in the file.
 # id is the row position in the source file; resp is as recorded unless stated above.
 

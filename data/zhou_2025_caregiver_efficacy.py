@@ -9,7 +9,7 @@
 # Caregiver Self-Efficacy Scale (22 items, 1 "not at all confident" to 5 "complete confidence")
 # and General Self-Efficacy Scale (10 items, 1-4).
 # The demographic codes have no labels in the file and are not carried.
-# Item text: not shipped -- the file carries item numbers only.
+# Item text: shipped for the caregiver scale (English items of the article's Table 2); not for the GSES
 # PII: no names, contact details, dates or locations in the file.
 # id is the row position in the source file; resp is as recorded unless stated above.
 

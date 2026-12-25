@@ -11,7 +11,7 @@
 # worded.
 # cov_repeated_row marks the one row that repeats an earlier row's 65 answers. Sex is coded 0/1
 # without a key and is not carried.
-# Item text: not shipped -- the Work-Life Integration Scale is printed in S1 (Japanese) and S2 (English) Appendix; the other scales are not in the deposit.
+# Item text: shipped for the Work-Life Integration Scale (S1 and S2 Appendix); the other scales are not in the deposit
 # PII: none found (all columns read; no names, emails, dates of birth or free-text identifiers).
 # id is the row position in the source file; resp is as recorded unless stated above.
 

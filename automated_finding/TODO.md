@@ -7422,3 +7422,8 @@ do not treat the CSV's `proposed_name` column as a work list.
   because it keeps only tables in `metadata/metadata.csv`, and these 472 (shards 11 and 12, released 2026-12-09) reach
   it on the next scheduled pipeline run. After that run: `python3 metadata/covariate_labels/build.py`, commit
   `covariate_labels.csv` + `coverage.csv`. Do not re-harvest (it skips scripts with a cached log).
+
+- [ ] **One `itemtext_issues.qmd` entry owed once live** (datapages/irw): `stahl_2021_moralized_rationality`. Respondents in
+  Sweden answered a Swedish version; the wording shown is the English version used in the United States.
+- [ ] **Ben: is the Eichmeier 2019 hold on the Moralized Rationality Scale still needed?** The scale's own article
+  (10.1371/journal.pone.0166332, CC BY 4.0) prints the items, so a table held on that row could ship if its stems match.

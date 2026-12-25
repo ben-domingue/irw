@@ -14,7 +14,7 @@
 # prescription drugs, d cannabis, e illicit drugs, f pornography, g gambling), each asked only of
 # those who did it in the past year. Q108-Q110 run 1-6, Q111-Q112 run 1-3.
 # Party, vote, race and income are in the source and not carried.
-# Item text: not shipped -- the wording is in the deposit's measures file; rights to the PGSI and the Brief Pornography Screen were not checked.
+# Item text: shipped for moral disapproval and behavior frequency (labels); not for the PGSI, the Brief Pornography Screen or the ASSIST questions
 # PII: no names, emails or dates of birth. Birth year is used only through the file's age column; state of residence (geographic) and interview times are not carried.
 # id is the row position in the source file; resp is as recorded unless stated above.
 

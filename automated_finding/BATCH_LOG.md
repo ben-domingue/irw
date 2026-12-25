@@ -30541,3 +30541,16 @@ pone.0241480 (averages over raters). Already in IRW: OSF 5t4dg and nkbt9 (`schoe
 (column headers), `bouhnik_2017_*` and `he_2024_excessive_celebrity_worship` (article tables). The rest have item numbers only.
 
 **QC:** `irw-validate --profile upload` passes on 20/20; `irw_lint_covariates` reports nothing.
+
+## 2026-12-25e — item text for ten tables of the 2026-12-25 lead batches (#4100), on the irw_text_4 draft
+
+**Shipped, all study-authored wording under an open licence:** `bouhnik_2017_genetic_testing_attitudes`, `zhou_2025_caregiver_efficacy`, `he_2024_excessive_celebrity_worship`, `mateer_2022_peb`,
+`devriendt_2018_bps_dementia_care`, `uchiyama_2026_wlis` (Japanese and English), `stahl_2021_moralized_rationality`, `grubbs_2022_moral_disapproval`, `grubbs_2022_behavior_frequency`, `nowak_2020_covid_behaviours`.
+
+- `devriendt_2018_bps_dementia_care`: the letters in the data do not follow the printed order (BPS1a is statement 7). The article's Table 3 means identify them.
+- `mateer_2022_peb`: `Vol_NatAreas` has no wording; no published line fits the name.
+- Checking `stahl_2021_moralized_rationality` showed that Study 2 had items 8 and 9 already reversed; see 2026-12-25d.
+
+**Held (register rows added where there was none):** Technology Overload Scale (`lassila_2026_*`), the Machiavellian Personality Scale's amorality items (`stahl_2021_amorality`), Brief Pornography Screen and PGSI (`grubbs_2022_*`).
+**Not attempted, third-party scales with no grant looked for:** the other `stahl_2021_*`, `nowak_2020_*`, `pan_2026_*`, `robinson_2025_*`, `feldman_2020_*`, `ayalagodoy_2026_stars`, `barbier_2021_*`, `bradley_2020_*`,
+`tang_2025_rs_ktpl`, `wang_2018_driving_style`, `komarc_2020_*`, `kazemitabar_2021_*`, `scheffers_2017_*`. Where the wording is, is in each build script's header.
