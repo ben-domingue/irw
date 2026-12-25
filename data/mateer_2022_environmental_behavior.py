@@ -11,7 +11,7 @@
 # people on the Leave No Trace mailing list; respondents who answered no item drop out.
 # Not built: ECOVAL, ANTVAL, Spec_* and LNT_GBB (-3 to 3), which the article does not define well
 # enough to name. Ethnicity and nationality are not carried.
-# Item text: not shipped -- the wording is in the article's S1 and S2 appendices.
+# Item text: shipped for the behaviour items (article's Table 1 and S1 Appendix); not for environmental identity
 # PII: a Zip_Code column (a geographic code) is dropped; no other identifiers.
 # id is the row position in the source file; resp is as recorded unless stated above.
 

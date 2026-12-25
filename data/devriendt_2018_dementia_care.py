@@ -11,7 +11,7 @@
 # 415 of the 457 health professionals in the file answered it.
 # cov_repeated_row marks the one row that repeats an earlier row's 31 answers. The other
 # background columns are coded without a key and are not carried.
-# Item text: not shipped -- the scale is printed in the article's S1 File (.docx).
+# Item text: shipped (English, article's S1 File). The letters do not follow the printed order; Table 3's means tie them.
 # PII: none found (all columns read; no names, emails, dates of birth or free-text identifiers).
 # id is the row position in the source file; resp is as recorded unless stated above.
 

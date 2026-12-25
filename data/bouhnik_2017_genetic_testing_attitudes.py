@@ -10,7 +10,7 @@
 # confirmed by the deposited subscale score, which equals the item mean over 4, times 100.
 # cov_repeated_row marks any row that repeats an earlier row's varied answers to every item.
 # Sex is coded 1/2 without a key and is not carried.
-# Item text: not shipped -- the statements are in the article's Table 1.
+# Item text: shipped (English statements of the article's Table 1)
 # PII: none found (all columns read; no names, emails, dates of birth or free-text identifiers).
 # id is the row position in the source file; resp is as recorded unless stated above.
 

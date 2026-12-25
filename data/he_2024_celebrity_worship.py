@@ -12,7 +12,7 @@
 # sample 2, so the two files overlap.
 # The columns f1-f9 and *ave are subscale means and are not carried; time spent and frequency are
 # coded without a key.
-# Item text: not shipped -- the items are in the article's tables; the file has codes only.
+# Item text: shipped for the 36-item scale (English items of the article's Table 2); not for the idol worship questionnaire
 # PII: none found (all columns read; no names, emails, dates of birth or free-text identifiers).
 # id is the row position in the source file; resp is as recorded unless stated above.
 
