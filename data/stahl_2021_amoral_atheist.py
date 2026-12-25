@@ -11,9 +11,11 @@
 # world (12, 1-7), exposure to credible religious displays (7, 1-7), moralized rationality (9,
 # 1-7), short Empathy Quotient (22, 1-4) and consequentialist thinking (14 choices, 1-3).
 # Direction: every item is as answered. An R in an item code marks an item the author reverses
-# when scoring; recomputing the author's EQ and moralized rationality scores from the file
-# confirms the columns themselves are not reversed. MR8R and MR9R in Study 3 are the MR8 and MR9
-# of Study 2.
+# when scoring; recomputing the author's EQ and Study 3 moralized rationality scores from the file
+# confirms those columns are not reversed. MR8R and MR9R in Study 3 are the MR8 and MR9 of Study 2,
+# where they were reversed before deposit: the author's Study 2 score is the plain mean of the nine
+# columns, and the Study 2 means (3.6 and 3.3) mirror the Study 3 means (4.3 and 4.5) in both
+# countries. They are turned back with 8 - x, so both studies run in the direction of the wording.
 # The moral foundations columns have longer names in Studies 1A and 1B (Fairness1) than in Studies
 # 2 and 3 (Fair1); the short names are used, and the wording was compared across files.
 # Cognitive Reflection Test answers are free text and are not carried.
@@ -114,6 +116,7 @@ def main():
     ship("dangerous_world", [3], r"BDW\d+", 12, 7)
     ship("religious_exposure", [3, 4], r"CRED\d", 7, 7)
     studies[4] = studies[4].rename(columns={"MR8R": "MR8", "MR9R": "MR9"})
+    studies[3][["MR8", "MR9"]] = 8 - studies[3][["MR8", "MR9"]]         # reversed before deposit, see the header
     ship("moralized_rationality", [3, 4], r"MR\d", 9, 7)
     ship("empathy_quotient", [4], r"EQ\d+R?", 22, 4)
     ship("consequentialist_thinking", [4], r"CTS\d+", 14, 3)

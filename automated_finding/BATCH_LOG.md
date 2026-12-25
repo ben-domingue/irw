@@ -30466,6 +30466,7 @@ From the on-hand list and the DataCite leg of the 12-25 sweep (both in PR #4157)
 - `sukkariehharaty_2018_fatalism`: participants 166-172 are left out, their rows are full of values the scale does not have.
 - `beckwith_2026_*`: later waves keep wave 1's item numbers. Checked for four blocks: an item correlates with itself across waves at .53 to .64 and with the others at .20 to .47.
 - `stahl_2021_*`: `cov_repeated_row` marks 12 rows in Study 2 and 9 in Study 3.
+- `stahl_2021_moralized_rationality`: items 8 and 9 of Study 2 were reversed before deposit (the author's score and the item means both show it) and are turned back with 8 - x. The first upload of the day had them reversed; it was replaced in the draft.
 - `ibrahim_2020_sf12` and `ibrahim_2021_back_beliefs` are the same 200 people in the same order.
 
 **Rejected:** pone.0263275 (full birth dates in its only file), pone.0165620 (brain volumes, no items), 10.25403/upresearchdata.23694477 (literature search log), OSF cm295 (already in IRW, `grubbs_2022_moral_incongruence`).
