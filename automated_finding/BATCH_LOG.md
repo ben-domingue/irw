@@ -30455,7 +30455,9 @@ Without the flagged rows the new tables equal the old ones, except that `arrinde
 **Search.** 59 terms from `term_gap.py` and method vocabulary that no logged term contained, English only: Zenodo, figshare, Dryad and OSF. 733 candidates
 triaged: 27 `good`, 226 `human_assistance` (124 recoverable_format, 39 worth_retrying, 41 human_review, 11 aggregate_continuous, 11 not_item_response), 358 no usable
 file, 46 below 100, 36 failed downloads (not in the ledger, so they come round again). Step 2b ran once, on the merged file. Leads: `leads/repos_leads_2026-12-25.csv`.
-Not searched: Harvard Dataverse (403) and PsychArchives (503), both down; Mendeley (file downloads blocked). DataCite was too slow to finish.
+Not searched: Harvard Dataverse (403) and PsychArchives (503), both down; Mendeley (file downloads blocked). DataCite was slow and ran on its own afterwards: 138 candidates, 124 with no usable
+file, 6 failed downloads, 4 `human_assistance` (3 recoverable_format, 1 human_review), 2 licence-restricted, 1 not item responses, 1 below 100. The three usable
+deposits are built in leads batch 4; the human_review one (a Raven's matrices title) is a literature search log.
 
 **On-hand pools.** The 436 well-shaped unworked rows of `leads/plos_leads_2026-10-30.csv` and about 450 licensed, unshipped `human_review` and Dryad rows were downloaded and
 profiled by column. 271 look like item-level data: `leads/onhand_profiled_2026-12-25.csv`, ranked by a rough score. That is a check of shape, not of content.
