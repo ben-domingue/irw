@@ -30475,6 +30475,8 @@ From the on-hand list and the DataCite leg of the 12-25 sweep (both in PR #4157)
 (English, column headers), `robinson_2025_*` (student wording, SPSS labels), `kazemitabar_2021_smoking_urges` (English and Persian, article appendix). The rest have item codes or short descriptions only.
 
 **QC:** `irw-validate --profile upload` passes on 61/61; `irw_lint_covariates` reports nothing.
+
+**Uploaded 2026-12-25 by Claude**: 61 tables, found by name on the item_response_warehouse_13 draft at the end of the day. Ben publishes.
 ## 2026-12-25c — repository leads, batch 3 (#4100): 46 tables from 18 deposits, on the shard 13 draft
 
 From the on-hand list and the 12-25 repos sweep (both in PR #4157).
@@ -30496,6 +30498,8 @@ OSF mzn72 and y27jm (no response data in the deposit). Already in IRW: OSF avwxs
 `lassila_2026_technology_overload` (German and English, PDF in the deposit), `ayalagodoy_2026_stars` (Spanish, data dictionary). MoCA is copyrighted. The rest have item codes only.
 
 **QC:** `irw-validate --profile upload` passes on 46/46; `irw_lint_covariates` reports nothing.
+
+**Uploaded 2026-12-25 by Claude**: 46 tables, found by name on the item_response_warehouse_13 draft at the end of the day. Ben publishes.
 ## 2026-12-25 — repos sweep (mode 3, 59 corpus-gap terms) and the on-hand lead pools (#4100): 28 tables built, all on the shard 13 draft
 
 **Search.** 59 terms from `term_gap.py` and method vocabulary that no logged term contained, English only: Zenodo, figshare, Dryad and OSF. 733 candidates
@@ -30542,6 +30546,8 @@ pone.0241480 (averages over raters). Already in IRW: OSF 5t4dg and nkbt9 (`schoe
 
 **QC:** `irw-validate --profile upload` passes on 20/20; `irw_lint_covariates` reports nothing.
 
+**Uploaded 2026-12-25 by Claude**: 20 tables, found by name on the item_response_warehouse_13 draft at the end of the day. Ben publishes.
+
 ## 2026-12-25e — item text for ten tables of the 2026-12-25 lead batches (#4100), on the irw_text_4 draft
 
 **Shipped, all study-authored wording under an open licence:** `bouhnik_2017_genetic_testing_attitudes`, `zhou_2025_caregiver_efficacy`, `he_2024_excessive_celebrity_worship`, `mateer_2022_peb`,
@@ -30580,4 +30586,14 @@ OSF vwmg4 (scale direction differs between blocks, undocumented); Zenodo 2454970
 
 **QC:** `irw-validate --profile upload` passes on 84/84; `irw_lint_covariates` reports nothing; covariate label harvest run for the .sav scripts except `hou_2017_*` (Dryad needs a browser download; its only covariate is age).
 
-**Uploaded 2026-12-25 by Claude** (Ben: "you can upload things when appropriate"): 84 tables to the item_response_warehouse_13 draft and 1 item text table to the irw_text_4 draft, all row-count verified. Ben publishes.
+**Uploaded 2026-12-25 by Claude** (Ben: "you can upload things when appropriate"): 84 tables to the item_response_warehouse_13 draft and 1 item text table to the irw_text (not irw_text_4) draft, all row-count verified. Ben publishes.
+
+## 2026-12-25g — the five batches of 2026-12-25 closed (#4100)
+
+239 response tables (5,031,581 responses) and 11 item text tables. Checked at the end: all 239 are on the item_response_warehouse_13 draft; each has one tags row, a dictionary row, a codebook entry and an
+existing build script; each script says where its item text is. Item text: 10 tables on the irw_text_4 draft, `ahsanuddin_2026_arabic_needs__items` on the irw_text draft.
+`garciabacete_2023_*` has no covariate-label rows because its files carry no value labels and sex and site ship as words; `hou_2017_*`, `wu_2024_*` and `mairean_2023_*` ship age only.
+If `audit_gaps.py` calls any of them `never_examined` after the release, that is the false positive described in `build.py`, not a missed harvest.
+
+**To pick this up again:** open items are in `TODO.md` under this sweep; every lead has a status and note in `leads/onhand_profiled_2026-12-25.csv` and `leads/repos_leads_2026-12-25.csv`. Harvard Dataverse still
+returned "Access Denied" at the end of 2026-12-25. Downloaded files are in `~/irw-wt/sweep-1225/automated_finding/runs/` on Ben's machine; nothing depends on them.
