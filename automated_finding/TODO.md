@@ -5,7 +5,7 @@
 Closed for now by Ben, 2026-12-25. Write-ups in `BATCH_LOG.md`, 2026-12-25 to 2026-12-25g; start with 25g.
 
 - [ ] **Publish (Ben):** `item_response_warehouse_13` (239 tables), `irw_text_4` (10 item text tables) and `irw_text` (1: `ahsanuddin_2026_arabic_needs__items`).
-- [ ] After publishing: issues-page entries for the 2026-12-25 rows of `itemtext_provenance.csv` with a `public_note`.
+- [ ] After publishing: merge datapages/irw#527, the two issues-page entries this sweep owes (`ahsanuddin_2026_arabic_needs`, `stahl_2021_moralized_rationality`).
 - [ ] `leads/onhand_profiled_2026-12-25.csv`: 215 unworked. Skip further GREI waves of an instrument already built, unless Ben wants the series built longitudinally.
 - [ ] `leads/repos_leads_2026-12-25.csv`: 213 unworked. Work `good` first, then worth_retrying and recoverable_format; 10 `pii_suspected` rows need the column read.
 - [ ] `human_review/human_review_zenodo_2026-12-25.csv`: unread.
