@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 ##FairVote ranked-choice cast vote records -> IRW rankings tables.
-##Source: three Harvard Dataverse collections deposited by FairVote, all CC0 1.0,
+##Source: four Harvard Dataverse collections deposited by FairVote, all CC0 1.0,
 ##no restricted files, no terms:
 ##  doi:10.7910/DVN/AMK8PJ  single-winner RCV (instant runoff)   607 files
 ##  doi:10.7910/DVN/STVUET  proportional RCV (STV)                 40 files
 ##  doi:10.7910/DVN/04LOQX  sequential RCV                         10 files
+##  doi:10.7910/DVN/JFM3UW  single-winner RCV, 2025 onwards (created 2026-12-17); it repeats
+##                          2025 files that AMK8PJ also holds, which stay under AMK8PJ here
+##(file counts of the first three are as first read, October 2026)
 ##Every file is one contest: one row per ballot, columns rank1..rankK holding the
 ##candidate's name as printed or one of the tokens skipped / overvote / writein
 ##(spelling varies: writein, Write-in, Write-In), plus in some files ballot-level
@@ -14,7 +17,7 @@
 ##and any other lowercase single-word value is reported as a suspected token.
 ##
 ##Usage:
-##  python3 fairvote_cvr.py manifest                   # refresh fairvote_manifest.csv from the Dataverse API
+##  python3 fairvote_cvr.py manifest                   # add new files to fairvote_manifest.csv from the Dataverse API
 ##  python3 fairvote_cvr.py build <raw dir> <out dir> <table> [<table> ...]
 ##  python3 fairvote_cvr.py build <raw dir> <out dir> --all
 ##
@@ -49,7 +52,8 @@ HERE = Path(__file__).resolve().parent
 MANIFEST = HERE / "fairvote_manifest.csv"
 DESIGN = HERE / "design_tables.csv"
 API = "https://dataverse.harvard.edu/api"
-COLLECTIONS = [("10.7910/DVN/AMK8PJ", "irv"), ("10.7910/DVN/STVUET", "stv"), ("10.7910/DVN/04LOQX", "sequential")]
+COLLECTIONS = [("10.7910/DVN/AMK8PJ", "irv"), ("10.7910/DVN/STVUET", "stv"), ("10.7910/DVN/04LOQX", "sequential"),
+               ("10.7910/DVN/JFM3UW", "irv")]
 
 ##Tokens seen in rank cells, lower-cased with spaces and hyphens removed.
 KNOWN_TOKENS = {"skipped": None, "undervote": None, "overvote": "(overvote)", "writein": "(write-in)",
@@ -102,25 +106,48 @@ def _open(url: str):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA))
 
 
+def merge_manifest(old: list[dict], found: list[dict]) -> tuple[list[dict], list[str], list[str]]:
+    """(rows, new tables, notes). A recorded row is the file its table was built from, so it is
+    never rewritten: a file met again (a later version, or the same contest in a second deposit)
+    only adds a note when its bytes differ."""
+    by_table = {r["table"]: r for r in old}
+    new, notes = [], []
+    for r in found:
+        have = by_table.get(r["table"])
+        if have is None:
+            by_table[r["table"]] = r
+            new.append(r["table"])
+        elif have["md5"] != r["md5"]:
+            assert have["filename"] == r["filename"], f"table-name collision: {have['filename']}, {r['filename']}"
+            notes.append(f"{r['table']}: {r['collection']} v{r['dataset_version']} has different bytes "
+                         f"(file id {r['file_id']}) from the recorded {have['collection']} v{have['dataset_version']}")
+    gone = {r["table"] for r in old} - {r["table"] for r in found}
+    notes += [f"{t}: recorded, but in no collection now" for t in sorted(gone)]
+    return sorted(by_table.values(), key=lambda r: r["table"]), sorted(new), notes
+
+
 def manifest() -> None:
-    rows = []
+    found = []
     for doi, method in COLLECTIONS:
         with _open(f"{API}/datasets/:persistentId/?persistentId=doi:{doi}") as r:
             v = json.load(r)["data"]["latestVersion"]
         assert v["license"]["name"].startswith("CC0"), (doi, v["license"])
         for f in v["files"]:
             df = f["dataFile"]
-            rows.append({"table": table_name(df["filename"]), "filename": df["filename"], "file_id": df["id"],
-                         "collection": doi, "dataset_version": v["versionNumber"], "method": method,
-                         "filesize": df["filesize"], "md5": df.get("md5", "")})
-    names = [r["table"] for r in rows]
-    assert len(names) == len(set(names)), "table-name collision"
-    rows.sort(key=lambda r: r["table"])
+            found.append({"table": table_name(df["filename"]), "filename": df["filename"], "file_id": df["id"],
+                          "collection": doi, "dataset_version": v["versionNumber"], "method": method,
+                          "filesize": df["filesize"], "md5": df.get("md5", "")})
+    old = list(read_manifest().values()) if MANIFEST.exists() else []
+    rows, new, notes = merge_manifest(old, found)
     with open(MANIFEST, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
-    print(f"{len(rows)} files -> {MANIFEST}")
+    for n in notes:
+        print("  NOTE", n)
+    for t in new:
+        print("  NEW", t)
+    print(f"{len(rows)} files ({len(new)} new) -> {MANIFEST}")
 
 
 def read_manifest() -> dict:

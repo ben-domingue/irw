@@ -33,5 +33,26 @@ class CovWhitespace(unittest.TestCase):
         self.assertEqual(warn, [])
 
 
+class MergeManifest(unittest.TestCase):
+    """A second deposit repeats files already built (JFM3UW, December 2026); the recorded row must stay."""
+    @staticmethod
+    def row(table, md5, collection="A", filename=None):
+        return {"table": table, "filename": filename or f"{table}.tab", "file_id": "1", "collection": collection,
+                "dataset_version": "1", "method": "irv", "filesize": "1", "md5": md5}
+
+    def test_recorded_rows_stay_and_new_ones_are_added(self):
+        old = [self.row("t1", "x"), self.row("t2", "y"), self.row("t3", "z")]
+        rows, new, notes = fv.merge_manifest(
+            old, [self.row("t1", "x"), self.row("t1", "x", "B"), self.row("t2", "changed", "B"), self.row("t0", "n", "B")])
+        self.assertEqual([r["table"] for r in rows], ["t0", "t1", "t2", "t3"])
+        self.assertEqual(rows[1:], old)
+        self.assertEqual(new, ["t0"])
+        self.assertEqual(len(notes), 2)  # t2's bytes differ; t3 is gone
+
+    def test_two_files_with_one_name_stop(self):
+        with self.assertRaises(AssertionError):
+            fv.merge_manifest([self.row("t1", "x")], [self.row("t1", "y", filename="other.tab")])
+
+
 if __name__ == "__main__":
     unittest.main()
