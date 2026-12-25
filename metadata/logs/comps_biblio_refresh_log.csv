@@ -1,43 +1,42 @@
 table,column,kind,was,now
-abalos_2024_wall_lizards,Original_License,fill,NA,CC0 1.0
-ai_arenaen_2025_2026,Original_License,fill,NA,CC BY 4.0
-arena_webdev_2026,Original_License,fill,NA,CC BY 4.0
-brena_2018_sharks,Original_License,fill,NA,CC0 1.0
-chen_2026_architectural_style,Original_License,fill,NA,CC BY 4.0
-computer_agent_arena_2024_2025,Original_License,fill,NA,CC BY 4.0
-couchoux_2020_chipmunks,Original_License,fill,NA,CC0 1.0
-dubois_2023_alpacafarm,Original_License,fill,NA,CC BY-NC 4.0
-favati_2021_fowl_duels,Original_License,fill,NA,CC0 1.0
-forbregd_2021_definitions_educators,Original_License,fill,NA,CC0 1.0
-forbregd_2021_definitions_mathematicians,Original_License,fill,NA,CC0 1.0
-humaine_2025_communication,Original_License,fill,NA,MIT
-humaine_2025_core,Original_License,fill,NA,MIT
-humaine_2025_interaction,Original_License,fill,NA,MIT
-humaine_2025_overall,Original_License,fill,NA,MIT
-humaine_2025_trust,Original_License,fill,NA,MIT
-karasekreter_2026_sentence_ease,Original_License,fill,NA,CC BY 4.0
-liu_2026_image_fusion,Original_License,fill,NA,CC BY-NC-SA 4.0
-music_arena_2025_2026,Original_License,fill,NA,CC BY 4.0
-preset_arena_2023,Original_License,fill,NA,CC BY 4.0
-rapidata_t2v_alignment,Original_License,fill,NA,Apache 2.0
-rapidata_t2v_coherence,Original_License,fill,NA,Apache 2.0
-rapidata_t2v_preference,Original_License,fill,NA,Apache 2.0
-sciarena_2025,Original_License,fill,NA,MIT
-seex_2022_lemurs,Original_License,fill,NA,CC0 1.0
-sheng_2023_cow_lameness,Original_License,fill,NA,CC0 1.0
-sheng_2024_cow_replacements,Original_License,fill,NA,CC BY 4.0
-sheng_2025_cow_lameness,Original_License,fill,NA,CC BY 4.0
-stiennon_2020_tldr_summaries,Original_License,fill,NA,MIT
-tournesol_2026_backfire_risk,Original_License,fill,NA,ODC-By 1.0
-tournesol_2026_better_habits,Original_License,fill,NA,ODC-By 1.0
-tournesol_2026_diversity_inclusion,Original_License,fill,NA,ODC-By 1.0
-tournesol_2026_engaging,Original_License,fill,NA,ODC-By 1.0
-tournesol_2026_entertaining_relaxing,Original_License,fill,NA,ODC-By 1.0
-tournesol_2026_importance,Original_License,fill,NA,ODC-By 1.0
-tournesol_2026_largely_recommended,Original_License,fill,NA,ODC-By 1.0
-tournesol_2026_layman_friendly,Original_License,fill,NA,ODC-By 1.0
-tournesol_2026_pedagogy,Original_License,fill,NA,ODC-By 1.0
-tournesol_2026_reliability,Original_License,fill,NA,ODC-By 1.0
-yoon_2026_melon_net_external,Original_License,fill,NA,CC BY 4.0
-yoon_2026_melon_net_real,Original_License,fill,NA,CC BY 4.0
-yoon_2026_melon_net_synthetic,Original_License,fill,NA,CC BY 4.0
+bonanni_2017_dog_packs,Original_License,fill,NA,CC0
+fausch_2020_charr,Original_License,fill,NA,CC0
+perdigao_2026_cycling_safety,Original_License,fill,NA,CC BY 4.0
+rapidata_3d_code_2026_alignment,Original_License,fill,NA,CC BY 4.0
+rapidata_3d_code_2026_coherence,Original_License,fill,NA,CC BY 4.0
+rapidata_3d_code_2026_creativity,Original_License,fill,NA,CC BY 4.0
+rapidata_3d_code_2026_preference,Original_License,fill,NA,CC BY 4.0
+rapidata_animation_2026_keep_watching,Original_License,fill,NA,CC BY 4.0
+rapidata_animation_2026_preference,Original_License,fill,NA,CC BY 4.0
+rapidata_bananas_2025,Original_License,fill,NA,CDLA-Permissive-2.0
+rapidata_camera_2026,Original_License,fill,NA,CC BY 4.0
+rapidata_camera_relative_2026,Original_License,fill,NA,CC BY 4.0
+rapidata_faces_2025,Original_License,fill,NA,CDLA-Permissive-2.0
+rapidata_identity_drift_2026,Original_License,fill,NA,CC BY-SA 4.0
+rapidata_image_to_3d_2026_appearance,Original_License,fill,NA,CC BY 4.0
+rapidata_image_to_3d_2026_geometry,Original_License,fill,NA,CC BY 4.0
+rapidata_physics_v1_2026_blind,Original_License,fill,NA,CC BY 4.0
+rapidata_physics_v1_2026_referenced,Original_License,fill,NA,CC BY 4.0
+rapidata_physics_v2_2026_blind,Original_License,fill,NA,CC BY 4.0
+rapidata_physics_v2_2026_referenced,Original_License,fill,NA,CC BY 4.0
+rapidata_realism_2026_photorealism,Original_License,fill,NA,CC BY 4.0
+rapidata_realism_2026_visual_integrity,Original_License,fill,NA,CC BY 4.0
+rapidata_robot_2026_instruction,Original_License,fill,NA,CC BY 4.0
+rapidata_robot_2026_physics,Original_License,fill,NA,CC BY 4.0
+rapidata_svg_2026_alignment,Original_License,fill,NA,CC BY 4.0
+rapidata_svg_2026_coherence,Original_License,fill,NA,CC BY 4.0
+rapidata_svg_2026_preference,Original_License,fill,NA,CC BY 4.0
+rapidata_t2i_2024_alignment,Original_License,fill,NA,CDLA-Permissive-2.0
+rapidata_t2i_2024_coherence,Original_License,fill,NA,CDLA-Permissive-2.0
+rapidata_t2i_2024_preference,Original_License,fill,NA,CDLA-Permissive-2.0
+rapidata_t2i_2025_alignment,Original_License,fill,NA,CDLA-Permissive-2.0
+rapidata_t2i_2025_coherence,Original_License,fill,NA,CDLA-Permissive-2.0
+rapidata_t2i_2025_preference,Original_License,fill,NA,CDLA-Permissive-2.0
+rapidata_t2i_2026_alignment,Original_License,fill,NA,CC BY 4.0
+rapidata_t2i_2026_coherence,Original_License,fill,NA,CC BY 4.0
+rapidata_t2i_2026_preference,Original_License,fill,NA,CC BY 4.0
+rapidata_t2i_2026_text_coherence,Original_License,fill,NA,CC BY 4.0
+rapidata_t2v_2025_alignment,Original_License,fill,NA,Apache-2.0
+rapidata_t2v_2025_coherence,Original_License,fill,NA,Apache-2.0
+rapidata_t2v_2025_preference,Original_License,fill,NA,Apache-2.0
+shizuka_2015_dominance,Original_License,fill,NA,CC0

@@ -1,8 +1,4 @@
 table,column,kind,was,now
-ahmed_2025_colour_naming_nom,Original_License,fill,NA,CC BY 4.0
-bian_2026_commonsense_nom,Original_License,fill,NA,CC BY 4.0
-cehakova_2026_cloze_nom,Original_License,fill,NA,CC BY 4.0
-chee_2025_spelling_nom,Original_License,fill,NA,CC BY 4.0
 encceja_2018_ef_ci_nom,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
 encceja_2018_ef_ci_nom,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 encceja_2018_ef_hg_nom,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
@@ -220,15 +216,12 @@ enem_2025_1mil_lc_nom,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 enem_2025_1mil_mt_nom,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
 enem_2025_1mil_mt_nom,Original_License,conflict,CC BY-ND 3.0,Missing (NA)
 experimental_iq_nom,Original_License,conflict,Permission via Email,Missing (NA)
-holt_2024_climate_literacy_nom,Original_License,fill,NA,CC BY 4.0
-jiao_2024_vaccine_knowledge_nom,Original_License,fill,NA,CC BY 4.0
-karasekreter_2026_comprehension_nom,Original_License,fill,NA,CC BY 4.0
-kreft_2026_colour_matching_nom,Original_License,fill,NA,CC BY 4.0
-pitman_2016_ecoliteracy_nom,Original_License,fill,NA,CC BY 4.0
+mutmainna_2026_emcs_nom,Original_License,fill,NA,CC BY 4.0
+mutmainna_2026_fci_nom,Original_License,fill,NA,CC BY 4.0
+mutmainna_2026_flipcoin_nom,Original_License,fill,NA,CC BY 4.0
+mutmainna_2026_fmce_nom,Original_License,fill,NA,CC BY 4.0
+mutmainna_2026_mbt_nom,Original_License,fill,NA,CC BY 4.0
+mutmainna_2026_rrmcs_nom,Original_License,fill,NA,CC BY 4.0
 preference_inventory_nom,Original_License,conflict,Permission via Email,Missing (NA)
-spigarelli_2026_action_naming_nom,Original_License,fill,NA,CC BY 4.0
-torrance_2018_written_naming_nom,Original_License,fill,NA,CC0 1.0
-verma_2026_forensic_knowledge_nom,Original_License,fill,NA,CC BY 4.0
-vilkaitelozdiene_2019_associations_nom,Original_License,fill,NA,CC BY 4.0
 vocabulary_iq_nom,Original_License,conflict,Permission via Email,Missing (NA)
-wandji_2026_logic_mcq_nom,Original_License,fill,NA,CC BY 4.0
+weil_2023_science_process_nom,Original_License,fill,NA,CC BY 4.0

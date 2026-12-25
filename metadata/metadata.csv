@@ -288,6 +288,13 @@ allen_2025_delaydiscount,3911,2,145,27,26.9724137931034,144.851851851852,0.99897
 allen_2025_upps,2900,4,145,20,20,145,1,id| item| resp,item_response_warehouse_4,FALSE,0.5448,0.2508,0.2508,0,0,0
 alloubani_2021_stai_state,3595,4,181,20,19.8618784530387,179.75,0.993093922651934,id| item| resp| cov_age| cov_gender| cov_education| cov_marital_status| cov_experience_months| cov_unit| cov_nationality,item_response_warehouse_4,FALSE,0.232,0.5112,0.5112,0,0.105,5
 alloubani_2021_stai_trait,10817,4,181,20,59.7624309392265,540.85,2.98812154696133,id| item| resp| wave| cov_age| cov_gender| cov_education| cov_marital_status| cov_experience_months| cov_unit| cov_nationality,item_response_warehouse_4,TRUE,0.3023,0.348,0.348,0,0.105,5
+allyssa_2025_authority,2060,5,412,5,5,412,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.071,0.3781,0.3781,0,0.0024,2
+allyssa_2025_impulsive_buying,2060,5,412,5,5,412,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.1232,0.6396,0.6396,0,0.0024,2
+allyssa_2025_normative_influence,2060,5,412,5,5,412,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.2567,0.3473,0.3473,0,0.0024,2
+allyssa_2025_personalization,2060,5,412,5,5,412,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.0103,0.4521,0.4521,0,0.0024,2
+allyssa_2025_reduction,2060,5,412,5,5,412,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.0783,0.3453,0.3453,0,0.0024,2
+allyssa_2025_rewards,2060,5,412,5,5,412,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.2033,0.3648,0.3648,0,0.0024,2
+allyssa_2025_urge_to_buy,2060,5,412,5,5,412,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.1444,0.6506,0.6506,0,0.0024,2
 almousa_2026_pgx_attitudes,1116,5,279,4,4,279,1,id| item| resp| cov_academic_year| cov_sex| cov_major| cov_gpa_band| cov_heard_of_pgx,item_response_warehouse_9,FALSE,0.0484,0.5347,0.5347,0,0,2
 almousa_2026_pgx_confidence,1116,5,279,4,4,279,1,id| item| resp| cov_academic_year| cov_sex| cov_major| cov_gpa_band| cov_heard_of_pgx,item_response_warehouse_9,FALSE,0.0968,0.7268,0.7268,0,0,2
 almousa_2026_pgx_familiarity,1395,2,279,5,5,279,1,id| item| resp| cov_academic_year| cov_sex| cov_major| cov_gpa_band| cov_heard_of_pgx,item_response_warehouse_9,FALSE,0.2186,0.4763,0.4763,0,0,2
@@ -568,6 +575,8 @@ arnulf_2022_general_knowledge,4773,2,398,12,11.9924623115578,397.75,0.9993718592
 arora2025_blueq_asynchronous,280,4,40,7,7,40,1,id| item| resp| cov_role| cov_gender,item_response_warehouse_2,FALSE,0.05,0.8236,0.8236,0.1429,0,1
 arora2025_blueq_pedagogical,400,4,40,10,10,40,1,id| item| resp| cov_role| cov_gender,item_response_warehouse_2,FALSE,0.0833,0.7813,0.7813,0,0,1
 arora2025_blueq_synchronous,240,5,40,6,6,40,1,id| item| resp| cov_role| cov_gender,item_response_warehouse_2,FALSE,0.0938,0.6627,0.6627,0,0,1
+arrindell_2025_scl90r,186210,5,2069,90,90,2069,1,id| item| resp| cov_age| cov_gender| cov_sample| cov_dsm_group| cov_repeated_row,item_response_warehouse_13,FALSE,0.4803,0.514,0.514,0.0444,0.0034,2
+arrogante_sanchez_2022_fluency_segments,2136,19,89,24,24,89,1,id| item| resp| exposure_sec| cov_age| cov_gender| cov_education_years| item_family,item_response_warehouse_13,FALSE,0.3489,0.5232,0.5232,0,0.8427,3
 art,70100,2,1402,50,50,1402,1,id| item| resp,item_response_warehouse,FALSE,0.5428,0.5408,0.5408,0,0,0
 artistic_preferences,1038909,8,18575,56,55.9304979811575,18551.9464285714,0.998758892520669,id| item| resp| rt,item_response_warehouse,FALSE,0.8069,0.1404,0.1665,0.0893,0,0
 arum_2025_behavioral_intention,400,5,100,4,4,100,1,id| item| resp,item_response_warehouse_2,FALSE,0.01,0.5993,0.5993,0,0,0
@@ -1005,11 +1014,17 @@ ben_2026_hotel_inclusive_leadership,3600,5,600,6,6,600,1,id| item| resp| cov_gen
 ben_2026_hotel_job_satisfaction,3600,5,600,6,6,600,1,id| item| resp| cov_gender_code| cov_age_band_code,item_response_warehouse_12,FALSE,0.0104,0.5358,0.5358,0,0,1
 ben_2026_hotel_org_commitment,3600,5,600,6,6,600,1,id| item| resp| cov_gender_code| cov_age_band_code,item_response_warehouse_12,FALSE,0.0142,0.5806,0.5806,0,0,1
 ben_2026_hotel_org_culture,3600,5,600,6,6,600,1,id| item| resp| cov_gender_code| cov_age_band_code,item_response_warehouse_12,FALSE,0.0175,0.545,0.545,0,0,1
+benamor_2026_anxiety,2184,5,312,7,7,312,1,id| item| resp,item_response_warehouse_13,FALSE,0.1258,0.617,0.617,0,0,0
+benamor_2026_compulsive_buying,1872,5,312,6,6,312,1,id| item| resp,item_response_warehouse_13,FALSE,0.0304,0.8128,0.8128,0,0,0
 benamor_2026_genai_credibility,1038,7,346,3,3,346,1,id| item| resp| cov_gender| cov_occupation| cov_education| cov_use_frequency| cov_genai_experience| cov_use_goal| cov_most_used_tool,item_response_warehouse_12,FALSE,0.0381,0.6737,0.6737,0,0.0289,3
 benamor_2026_genai_familiarity,1730,7,346,5,5,346,1,id| item| resp| cov_gender| cov_occupation| cov_education| cov_use_frequency| cov_genai_experience| cov_use_goal| cov_most_used_tool,item_response_warehouse_12,FALSE,0.0756,0.7156,0.7156,0,0.0289,3
 benamor_2026_genai_purchase_intention,1730,7,346,5,5,346,1,id| item| resp| cov_gender| cov_occupation| cov_education| cov_use_frequency| cov_genai_experience| cov_use_goal| cov_most_used_tool,item_response_warehouse_12,FALSE,0.0573,0.7447,0.7447,0,0.0289,3
 benamor_2026_genai_trust,1038,7,346,3,3,346,1,id| item| resp| cov_gender| cov_occupation| cov_education| cov_use_frequency| cov_genai_experience| cov_use_goal| cov_most_used_tool,item_response_warehouse_12,FALSE,0.0568,0.7467,0.7467,0,0.0289,3
 benamor_2026_genai_utility,2076,7,346,6,6,346,1,id| item| resp| cov_gender| cov_occupation| cov_education| cov_use_frequency| cov_genai_experience| cov_use_goal| cov_most_used_tool,item_response_warehouse_12,FALSE,0.0934,0.7295,0.7295,0,0.0289,3
+benamor_2026_impulsive_buying,2808,5,312,9,9,312,1,id| item| resp,item_response_warehouse_13,FALSE,0.1835,0.6917,0.6917,0,0,0
+benamor_2026_materialism,1872,5,312,6,6,312,1,id| item| resp,item_response_warehouse_13,FALSE,0.1394,0.7683,0.7683,0,0,0
+benamor_2026_sm_addiction,2184,5,312,7,7,312,1,id| item| resp,item_response_warehouse_13,FALSE,0.1635,0.6584,0.6584,0,0,0
+benamor_2026_stress,1248,5,312,4,4,312,1,id| item| resp,item_response_warehouse_13,FALSE,0.0986,0.7052,0.7052,0,0,0
 benchelbi_2021_mtq48,40944,5,853,48,48,853,1,id| item| resp| cov_age| cov_gender| cov_athlete,item_response_warehouse_4,FALSE,0.0513,0.191,0.191,0,0,2
 benesova_2026_dsr,13325,5,277,25,48.1046931407942,533,1.92418772563177,id| item| resp| wave| cov_age| cov_height| cov_weight_prepregnancy| cov_bmi_prepregnancy| cov_smoking_prepregnancy| cov_education| cov_parity| cov_child_sex| cov_gestational_age_birth_days| cov_cesarean| cov_birth_weight| cov_breastfeeding_ppt| cov_ppt_child_age_days,item_response_warehouse_7,TRUE,0.5661,0.403,0.403,0,1,4
 benesova_2026_tdds,11219,7,277,21,40.5018050541516,534.238095238095,1.92865738353103,id| item| resp| wave| cov_age| cov_height| cov_weight_prepregnancy| cov_bmi_prepregnancy| cov_smoking_prepregnancy| cov_education| cov_parity| cov_child_sex| cov_gestational_age_birth_days| cov_cesarean| cov_birth_weight| cov_breastfeeding_ppt| cov_ppt_child_age_days,item_response_warehouse_7,TRUE,0.662,0.5113,0.5113,0,1,4
@@ -1026,6 +1041,9 @@ berlian_2026_brand_trust,3920,7,490,8,8,490,1,id| item| resp,item_response_wareh
 berlian_2026_esg,13230,7,490,27,27,490,1,id| item| resp,item_response_warehouse_9,FALSE,0.0405,0.5876,0.5876,0,0,0
 berlian_2026_psychological_distance,2940,7,490,6,6,490,1,id| item| resp,item_response_warehouse_9,FALSE,0.1211,0.7424,0.7424,0,0,0
 berlian_2026_purchase_intention,3430,7,490,7,7,490,1,id| item| resp,item_response_warehouse_9,FALSE,0.1282,0.8054,0.8054,0,0,0
+bernardo_2026_bnpl_use,1485,5,297,5,5,297,1,id| item| resp| cov_gender| cov_age| cov_education,item_response_warehouse_13,FALSE,0.048,0.5123,0.5123,0,0.0236,3
+bernardo_2026_impulsive_buying,1485,5,297,5,5,297,1,id| item| resp| cov_gender| cov_age| cov_education,item_response_warehouse_13,FALSE,0.0328,0.5028,0.5028,0,0.0236,3
+bernardo_2026_social_media_shopping,4455,5,297,15,15,297,1,id| item| resp| cov_gender| cov_age| cov_education,item_response_warehouse_13,FALSE,0.1086,0.4858,0.4858,0,0.0236,3
 bernik_2026_ase,3228,5,269,12,12,269,1,id| item| resp| cov_gender| cov_age| cov_study_level,item_response_warehouse_7,FALSE,0.3597,0.5792,0.5792,0,0.0149,2
 bernik_2026_classroom_engagement,807,5,269,3,3,269,1,id| item| resp| cov_gender| cov_age| cov_study_level,item_response_warehouse_7,FALSE,0.079,0.545,0.545,0,0.0149,2
 bernik_2026_idl,2421,6,269,9,9,269,1,id| item| resp| cov_gender| cov_age| cov_study_level,item_response_warehouse_7,FALSE,0.252,0.6877,0.6877,0,0.0149,2
@@ -1045,6 +1063,9 @@ bfi_goldberg_1992_conscientiousness,197180,5,19719,10,9.99949287489224,19718,0.9
 bfi_goldberg_1992_extraversion,197180,5,19719,10,9.99949287489224,19718,0.999949287489224,id| cov_race| cov_age| cov_engnat| cov_gender| cov_hand| cov_source| cov_country| item| resp,item_response_warehouse,FALSE,0.2832,-0.0974,0.1078,0,0.1664,4
 bfi_goldberg_1992_neuroticism,197180,5,19719,10,9.99949287489224,19718,0.999949287489224,id| cov_race| cov_age| cov_engnat| cov_gender| cov_hand| cov_source| cov_country| item| resp,item_response_warehouse,FALSE,0.2716,0.3908,0.5451,0,0.1664,4
 bfi_goldberg_1992_openness_to_experience,197180,5,19719,10,9.99949287489224,19718,0.999949287489224,id| cov_race| cov_age| cov_engnat| cov_gender| cov_hand| cov_source| cov_country| item| resp,item_response_warehouse,FALSE,0.5847,0.1201,0.2749,0,0.1664,4
+bhatt_2025_dass21,12243,4,583,21,21,583,1,id| item| resp| cov_age| cov_sex| cov_repeated_row,item_response_warehouse_13,FALSE,0.1767,0.5279,0.5279,0,0.0069,2
+bhatt_2025_psdq,18656,5,583,32,32,583,1,id| item| resp| cov_age| cov_sex| cov_repeated_row,item_response_warehouse_13,FALSE,0.7895,0.3353,0.3353,0,0.0069,2
+bhatt_2025_rses,5828,4,583,10,9.99656946826758,582.8,0.999656946826758,id| item| resp| cov_age| cov_sex| cov_repeated_row,item_response_warehouse_13,FALSE,0.3774,0.1815,0.1815,0,0.0069,2
 bhs_floreskanter2021,51936,5,2164,24,24,2164,1,id| item| resp,item_response_warehouse,FALSE,0.3908,0.2065,0.456,0.25,0,0
 bhullar_2023_bfi10,8970,5,897,10,10,897,1,id| item| resp| cov_study| cov_gender| cov_age| cov_education| cov_race,item_response_warehouse_8,FALSE,0.5357,0.2293,0.2293,0,0.1382,4
 bhullar_2023_expected_benefits,7155,5,897,8,7.97658862876254,894.375,0.997073578595318,id| item| resp| cov_study| cov_gender| cov_age| cov_education| cov_race,item_response_warehouse_8,FALSE,0.0953,0.5804,0.5804,0,0.1382,4
@@ -1177,6 +1198,8 @@ boni_2018_mbi_ss,4015,7,270,15,14.8703703703704,267.666666666667,0.9913580246913
 borges_2026_flow_musicians,13751,5,382,36,35.9973821989529,381.972222222222,0.999927283304247,id| item| resp| cov_gender| cov_age| cov_instrument| cov_activity| cov_actuation| cov_academic_degree| cov_instrument_years| cov_study_days_per_week| cov_daily_study_hours| cov_performance_year,item_response_warehouse_7,FALSE,0.4643,0.463,0.463,0,0.0314,2
 borges_brazil_residency_2024_cbt,386760,2,3223,120,120,3223,1,id| item| resp_raw| resp,item_response_warehouse,FALSE,0.955,0.2067,0.2118,0.0167,0,0
 borges_brazil_residency_2024_pbt,199400,2,1994,100,100,1994,1,id| item| resp_raw| resp,item_response_warehouse,FALSE,0.8706,0.2114,0.2144,0.02,0,0
+bose_2022_fomo,1854,5,190,10,9.75789473684211,185.4,0.975789473684211,id| item| resp| cov_age| cov_gender| cov_residence| cov_education| cov_social_media_checks| cov_repeated_row,item_response_warehouse_13,FALSE,0.2502,0.4799,0.4799,0,0.0316,4
+bose_2022_rses,1900,4,190,10,10,190,1,id| item| resp| cov_age| cov_gender| cov_residence| cov_education| cov_social_media_checks| cov_repeated_row,item_response_warehouse_13,FALSE,0.3614,0.5401,0.5401,0,0.0316,4
 botella_guijarro_2022_gambling_intent,2117,7,354,3,5.98022598870056,705.666666666667,1.99340866290019,id| item| resp| wave| cov_sex| cov_age_t1,item_response_warehouse_9,TRUE,0.1697,0.5536,0.5536,0.3333,0,2
 botella_guijarro_2022_peer_norms,2796,5,354,4,7.89830508474576,699,1.97457627118644,id| item| resp| wave| cov_sex| cov_age_t1,item_response_warehouse_9,TRUE,0.2162,0.4805,0.4805,0,0,2
 bottesi_2019_bai,5400,4,259,21,20.8494208494208,257.142857142857,0.992829564258136,id| item| resp| cov_sample| cov_age| cov_gender| cov_marital_status| cov_education_years| cov_occupation| cov_psych_problem| cov_medication,item_response_warehouse_8,FALSE,0.3296,0.529,0.529,0.0952,0.61,5
@@ -1706,8 +1729,12 @@ chen_2019_cdrsc,2350,5,235,10,10,235,1,id| item| resp| cov_sex| cov_age| cov_rac
 chen_2019_csq,6345,7,235,27,27,235,1,id| item| resp| cov_sex| cov_age| cov_race| cov_condition,item_response_warehouse_3,FALSE,0.5106,0.4371,0.4413,0,0.0085,3
 chen_2021_acculturation,7440,5,310,24,24,310,1,id| item| resp| cov_age_cat| cov_education| cov_income| cov_country,item_response_warehouse_3,FALSE,0.6323,0.4983,0.4983,0,0.1903,4
 chen_2021_enculturation,7440,5,310,24,24,310,1,id| item| resp| cov_age_cat| cov_education| cov_income| cov_country,item_response_warehouse_3,FALSE,0.7234,0.3899,0.3899,0,0.1903,4
+chen_2022_academic_burnout,25400,5,1270,20,20,1270,1,id| item| resp| cov_gender| cov_major| cov_grade| cov_repeated_row,item_response_warehouse_13,FALSE,0.3705,0.5061,0.5087,0,0,3
+chen_2022_cdrisc25,31750,5,1270,25,25,1270,1,id| item| resp| cov_gender| cov_major| cov_grade| cov_repeated_row,item_response_warehouse_13,FALSE,0.1482,0.6701,0.6701,0,0,3
 chen_2022_cesd,772110,4,77211,10,10,77211,1,id| cov_sex| cov_age| cov_region| cov_positive| cov_negative| cov_psu| cov_depression| cov_anxiety| item| resp| construct,item_response_warehouse_2,FALSE,0.301,0.5655,0.5655,0,0.001,3
 chen_2022_gad,540477,4,77211,7,7,77211,1,id| cov_sex| cov_age| cov_region| cov_positive| cov_negative| cov_psu| cov_depression| cov_anxiety| item| resp| construct,item_response_warehouse_2,FALSE,0.0719,0.7556,0.7556,0,0.001,3
+chen_2022_gses10,12696,4,1270,10,9.99685039370079,1269.6,0.999685039370079,id| item| resp| cov_gender| cov_major| cov_grade| cov_repeated_row,item_response_warehouse_13,FALSE,0.2016,0.6889,0.6889,0,0,3
+chen_2022_pars3,3810,5,1270,3,3,1270,1,id| item| resp| cov_gender| cov_major| cov_grade| cov_repeated_row,item_response_warehouse_13,FALSE,0.2112,0.4715,0.4715,0,0,3
 chen_2022_sasc,1698642,5,77211,22,22,77211,1,id| cov_sex| cov_age| cov_region| cov_positive| cov_negative| cov_psu| cov_depression| cov_anxiety| item| resp| construct,item_response_warehouse_2,FALSE,0.4012,0.5625,0.5625,0,0.001,3
 chen_2024_ae,2928,7,732,4,4,732,1,id| item| resp| cov_gender| cov_age_band| cov_seniority| cov_monthly_income,item_response_warehouse_5,FALSE,0.0373,0.8271,0.8271,0,0,2
 chen_2024_aeq,14329,7,623,23,23,623,1,id| item| resp| cov_gender| cov_age| cov_bmi| cov_grade| cov_major| cov_only_child| cov_residence,item_response_warehouse_5,FALSE,0.1188,0.8476,0.8476,0,0.4607,6
@@ -1901,6 +1928,11 @@ chinvararak_2021_ylseq,7740,2,180,43,43,180,1,id| item| resp| cov_sex| cov_age| 
 chinvararak_2022_gad7,6902,4,986,7,7,986,1,id| item| resp| cov_sex| cov_age,item_response_warehouse_8,FALSE,0.2333,0.6738,0.6738,0,0.0132,2
 chinvararak_2022_mbi_gs,15776,7,986,16,16,986,1,id| item| resp| cov_sex| cov_age,item_response_warehouse_8,FALSE,0.4961,0.6243,0.6243,0,0.0132,2
 chinvararak_2022_phq9,3627,4,403,9,9,403,1,id| item| resp| cov_sex| cov_age,item_response_warehouse_8,FALSE,0.2721,0.6557,0.6557,0,0.0273,2
+chiu_2025_perceived_control,1071,7,357,3,3,357,1,id| item| resp| cov_group| cov_age_group| cov_gender| cov_marital_status| cov_income| cov_education| cov_religiosity| cov_repeated_row,item_response_warehouse_13,FALSE,0.0635,0.7157,0.7157,0,0.1877,6
+chiu_2025_plastic_attitude,1071,6,357,3,3,357,1,id| item| resp| cov_group| cov_age_group| cov_gender| cov_marital_status| cov_income| cov_education| cov_religiosity| cov_repeated_row,item_response_warehouse_13,FALSE,0.0224,0.8347,0.8347,0,0.1877,6
+chiu_2025_plastic_intention,1785,7,357,5,5,357,1,id| item| resp| cov_group| cov_age_group| cov_gender| cov_marital_status| cov_income| cov_education| cov_religiosity| cov_repeated_row,item_response_warehouse_13,FALSE,0.0317,0.7998,0.7998,0,0.1877,6
+chiu_2025_rses,3570,7,357,10,10,357,1,id| item| resp| cov_group| cov_age_group| cov_gender| cov_marital_status| cov_income| cov_education| cov_religiosity| cov_repeated_row,item_response_warehouse_13,FALSE,0.1629,0.6201,0.6201,0,0.1877,6
+chiu_2025_subjective_norm,1071,7,357,3,3,357,1,id| item| resp| cov_group| cov_age_group| cov_gender| cov_marital_status| cov_income| cov_education| cov_religiosity| cov_repeated_row,item_response_warehouse_13,FALSE,0.0163,0.781,0.781,0,0.1877,6
 chladkova_2021_mcgurk,22560,2,470,48,48,470,1,id| item| resp| resp_raw| rt| trial_number| trial_fused| cov_age| cov_mobile| cov_female| cov_headphones| cov_incl_age| cov_kept_fullscreen| cov_prior_participation| cov_reliable| cov_session| cov_student| itemcov_speaker,item_response_warehouse_9,FALSE,0.7915,0.5272,0.5435,0.2292,0.0596,3
 cho_2022_pscse,7480,5,110,34,68,220,2,id| item| resp| wave| cov_gender| cov_age| cov_grade| cov_prior_ps_education,item_response_warehouse_9,TRUE,0.3625,0.3799,0.3799,0.2059,0.2636,3
 cho_2023_ipss,48953,6,1875,7,26.1082666666667,6993.28571428571,3.72975238095238,id| item| resp| wave| cov_age| cov_procedure,item_response_warehouse_7,TRUE,0.1849,0.2507,0.2507,0,0.0016,1
@@ -2087,6 +2119,9 @@ contreras_valdez_2026_rses,8416,4,1052,8,8,1052,1,id| item| resp| cov_age| cov_s
 cooper_2018_funny_topics,55658,2,1637,34,34,1637,1,id| item| resp,item_response_warehouse_3,FALSE,0.8112,0.5891,0.5891,0,0,0
 cooper_2018_offensive_topics,55658,2,1637,34,34,1637,1,id| item| resp,item_response_warehouse_3,FALSE,0.6231,0.5296,0.5296,0.2353,0,0
 corbelli_2026_ema_positivity,78232,5,166,7,471.277108433735,11176,67.3253012048193,id| item| resp| wave| cov_age| cov_gender,item_response_warehouse_8,TRUE,0.5004,0.3717,0.4629,0,0.1325,2
+corbelli_2026_life_satisfaction,6875,5,1375,5,5,1375,1,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.1895,0.7144,0.7144,0,0.0044,2
+corbelli_2026_optimism,12375,5,1375,9,9,1375,1,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.1256,0.6512,0.6512,0,0.0044,2
+corbelli_2026_self_esteem,13750,4,1375,10,10,1375,1,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.4611,0.6507,0.6507,0,0.0044,2
 cordellieri_2026_bsss8,5593,5,700,8,7.99,699.125,0.99875,id| item| resp| cov_age| cov_gender| cov_sample| cov_crash_risk_perception| cov_crash_concern,item_response_warehouse_7,FALSE,0.38,0.388,0.388,0,0,2
 cordellieri_2026_rpodd,6309,4,701,9,9,701,1,id| item| resp| cov_age| cov_gender| cov_sample| cov_crash_risk_perception| cov_crash_concern,item_response_warehouse_7,FALSE,0.223,0.5157,0.5157,0,0,2
 cordellieri_2026_scedd,20329,5,701,29,29,701,1,id| item| resp| cov_age| cov_gender| cov_sample| cov_crash_risk_perception| cov_crash_concern,item_response_warehouse_7,FALSE,0.3581,0.6756,0.6756,0,0,2
@@ -2295,6 +2330,7 @@ dejesus_2017_womac,9264,5,98,24,94.530612244898,386,3.93877551020408,id| item| r
 dejonckheere_2018_esm_affect,43510,101,100,5,435.1,8702,87.02,id| item| resp| wave,item_response_warehouse_6,TRUE,0.5268,0.1489,0.1489,0,0,0
 delacruzvaldiviano_2024_djgls,13728,2,1248,11,11,1248,1,id| item| resp| cov_age| cov_sex| cov_residence,item_response_warehouse_6,FALSE,0.2396,0.5475,0.5475,0,0.0256,3
 delapena_2026_fscale,59910,6,1997,30,30,1997,1,id| item| resp| cov_year| cov_sex| cov_age_band| cov_education| cov_region,item_response_warehouse_7,FALSE,0.2675,0.541,0.541,0,0.0195,4
+delaplaza_2026_fluency_segments,2544,16,106,24,24,106,1,id| item| resp| exposure_sec| cov_age| cov_gender| cov_education_years| item_family,item_response_warehouse_13,FALSE,0.4509,0.4311,0.4311,0,0.7075,3
 delem_2026_osivq,3910,5,115,34,34,115,1,id| item| resp| cov_version| cov_language| cov_age| cov_gender,item_response_warehouse_9,FALSE,0.4043,0.4116,0.4564,0,0.2609,3
 delem_2026_vviq,1837,5,115,16,15.9739130434783,114.8125,0.998369565217391,id| item| resp| cov_version| cov_language| cov_age| cov_gender,item_response_warehouse_9,FALSE,0.1365,0.8813,0.8813,0,0.2609,3
 deleon_villagran_2026_tmms24,11784,5,491,24,24,491,1,id| item| resp| cov_sex| cov_age| cov_campus| cov_faculty| cov_programme| cov_academic_year| cov_family_support| cov_employment,item_response_warehouse_7,FALSE,0.3203,0.5063,0.5063,0,0.0448,3
@@ -2421,6 +2457,9 @@ ding_2026_mentalizing_online,19032,6,1464,13,13,1464,1,id| item| resp| cov_sourc
 ding_2026_phq4,5856,4,1464,4,4,1464,1,id| item| resp| cov_source| cov_attention_pass| cov_gender| cov_age| cov_internet_time| cov_social_media_time| cov_ai_frequency| cov_loneliness| cov_attention_response,item_response_warehouse_10,FALSE,0.0248,0.8675,0.8675,0,0.0014,2
 ding_2026_who5,7320,6,1464,5,5,1464,1,id| item| resp| cov_source| cov_attention_pass| cov_gender| cov_age| cov_internet_time| cov_social_media_time| cov_ai_frequency| cov_loneliness| cov_attention_response,item_response_warehouse_10,FALSE,0.0817,0.8672,0.8672,0,0.0014,2
 dinh_2026_mdas,600,5,120,5,5,120,1,id| item| resp| cov_gender| cov_age| cov_dental_history_1| cov_dental_history_2| cov_dental_history_3| cov_dental_history_4| cov_dental_history_5| cov_dental_history_6| cov_dental_history_7| cov_visit_reason,item_response_warehouse_12,FALSE,0.2792,0.6326,0.6326,0,0.2,2
+dinhminh_2026_assessment_anxiety,3297,5,413,8,7.98305084745763,412.125,0.997881355932203,id| item| resp| cov_gender| cov_cohort| cov_project_experience,item_response_warehouse_13,FALSE,0.1839,0.5301,0.5301,0,0,1
+dinhminh_2026_fear_ambiguity,2897,5,414,7,6.9975845410628,413.857142857143,0.999654934437543,id| item| resp| cov_gender| cov_cohort| cov_project_experience,item_response_warehouse_13,FALSE,0.2256,0.5055,0.5055,0,0,1
+dinhminh_2026_self_doubt,3299,5,413,8,7.98789346246973,412.375,0.998486682808717,id| item| resp| cov_gender| cov_cohort| cov_project_experience,item_response_warehouse_13,FALSE,0.1607,0.5445,0.5445,0,0,1
 dinic_2025_shortdarktriad,423001,5,15690,27,26.9599107711918,15666.7037037037,0.998515213747846,id| item| resp| cov_gender| cov_age| cov_country_language,item_response_warehouse_2,FALSE,0.4783,0.3754,0.3754,0,0.0009,2
 diop_2019_vms_ease_of_use,3048,5,762,4,4,762,1,id| item| resp| cov_asso| cov_bach| cov_grad| cov_high_inc| cov_highexp| cov_marrc| cov_marrnc| cov_mid_inc| cov_midage| cov_midexp| cov_old| cov_otherjob| cov_private| cov_stud,item_response_warehouse_8,FALSE,0.0407,0.7567,0.7567,0,0,0
 diop_2019_vms_familiarity,2286,5,762,3,3,762,1,id| item| resp| cov_asso| cov_bach| cov_grad| cov_high_inc| cov_highexp| cov_marrc| cov_marrnc| cov_mid_inc| cov_midage| cov_midexp| cov_old| cov_otherjob| cov_private| cov_stud,item_response_warehouse_8,FALSE,0.0049,0.7379,0.7379,0,0,0
@@ -3372,6 +3411,7 @@ gao_2024_gad7,3507,4,501,7,7,501,1,id| item| resp| cov_age| cov_gender,item_resp
 gao_2024_phq9,4509,4,501,9,9,501,1,id| item| resp| cov_age| cov_gender,item_response_warehouse_5,FALSE,0.2808,0.614,0.614,0,0.002,2
 gao_2026_pocket_park_paq,1760,5,220,8,8,220,1,id| item| resp| cov_park| cov_park_size,item_response_warehouse_9,FALSE,0.2557,-0.0195,0.1179,0,0,0
 gao_2026_pocket_park_sound_sources,880,5,220,4,4,220,1,id| item| resp| cov_park| cov_park_size,item_response_warehouse_9,FALSE,0.2261,0.1065,0.1737,0,0,0
+garcia_perez_2025_fluency_segments,3336,16,139,24,24,139,1,id| item| resp| exposure_sec| cov_age| cov_gender| cov_education_years| item_family,item_response_warehouse_13,FALSE,0.4206,0.4749,0.4749,0,0.6331,3
 garcia_ull_2026_compliance,876,5,146,6,6,146,1,id| item| resp| cov_age,item_response_warehouse_5,FALSE,0.2414,0.6289,0.6289,0,0.0137,1
 garcia_ull_2026_measure_agreement,876,5,146,6,6,146,1,id| item| resp| cov_age,item_response_warehouse_5,FALSE,0.3493,0.5082,0.5082,0,0.0137,1
 garcia_ull_2026_perceived_surveil,876,5,146,6,6,146,1,id| item| resp| cov_age,item_response_warehouse_5,FALSE,0.2586,0.4563,0.4563,0,0.0137,1
@@ -3720,6 +3760,16 @@ gomez_meza_2025_rathus,5010,6,167,30,30,167,1,id| item| resp| cov_age| cov_sex| 
 gomez_meza_2025_rses,1670,4,167,10,10,167,1,id| item| resp| cov_age| cov_sex| cov_year| cov_origin| cov_works,item_response_warehouse_7,FALSE,0.4072,0.552,0.552,0,0.0838,3
 gomezmari_2026_asd_teacher_self_efficacy,6930,6,231,30,30,231,1,id| item| resp| cov_label| cov_sex| cov_age| cov_programme| cov_other_training| cov_asd_training| cov_asd_method_known| cov_asd_experience,item_response_warehouse_10,FALSE,0.3004,0.69,0.69,0,0.039,2
 gonzalez_jimarez_2026_ear,4420,4,442,10,10,442,1,id| item| resp| cov_sex| cov_age| cov_education| cov_occupation| cov_has_partner| cov_marital_status| cov_seen_psychologist| cov_major_life_event| cov_event_valence| cov_residence| cov_income_band,item_response_warehouse_7,FALSE,0.6086,0.105,0.1576,0,0.638,6
+gonzalezgarcia_2026_anger_s1,9800,4,200,49,49,200,1,id| item| resp| cov_age| cov_federated,item_response_warehouse_13,FALSE,0.655,0.4014,0.4014,0,0.055,1
+gonzalezgarcia_2026_bfptsq_s2,10800,5,216,50,50,216,1,id| item| resp| cov_age| cov_sex| cov_federated,item_response_warehouse_13,FALSE,0.7477,0.1743,0.1889,0,0.1111,2
+gonzalezgarcia_2026_cbs_s1,9600,7,200,48,48,200,1,id| item| resp| cov_age| cov_federated,item_response_warehouse_13,FALSE,0.6933,0.5774,0.5952,0,0.055,1
+gonzalezgarcia_2026_cbs_s2,10368,7,216,48,48,216,1,id| item| resp| cov_age| cov_sex| cov_federated,item_response_warehouse_13,FALSE,0.7693,0.5416,0.6075,0.0208,0.1111,2
+gonzalezgarcia_2026_coping_s1,6000,5,200,30,30,200,1,id| item| resp| cov_age| cov_federated,item_response_warehouse_13,FALSE,0.5262,0.3636,0.3636,0,0.055,1
+gonzalezgarcia_2026_coping_s2,6696,5,216,31,31,216,1,id| item| resp| cov_age| cov_sex| cov_federated,item_response_warehouse_13,FALSE,0.5521,0.314,0.314,0,0.1111,2
+gonzalezgarcia_2026_flow_s1,7200,5,200,36,36,200,1,id| item| resp| cov_age| cov_federated,item_response_warehouse_13,FALSE,0.285,0.5905,0.5905,0,0.055,1
+gonzalezgarcia_2026_flow_s2,7776,5,216,36,36,216,1,id| item| resp| cov_age| cov_sex| cov_federated,item_response_warehouse_13,FALSE,0.3669,0.6195,0.6195,0,0.1111,2
+gonzalezgarcia_2026_perfection_s1,2000,6,200,10,10,200,1,id| item| resp| cov_age| cov_federated,item_response_warehouse_13,FALSE,0.274,0.6091,0.6091,0,0.055,1
+gonzalezgarcia_2026_perfection_s2,2160,6,216,10,10,216,1,id| item| resp| cov_age| cov_sex| cov_federated,item_response_warehouse_13,FALSE,0.4454,0.3803,0.5393,0,0.1111,2
 gonzalezluna_2026_distributed_leadership,8908,5,410,22,21.7268292682927,404.909090909091,0.987583148558759,id| item| resp| cov_gender| cov_age| cov_sector| cov_role| cov_education| cov_school_level| cov_tenure_band,item_response_warehouse_12,FALSE,0.1946,0.6829,0.6829,0,0.1537,3
 gonzalezluna_2026_emotional_intelligence,10250,5,410,25,25,410,1,id| item| resp| cov_gender| cov_age| cov_sector| cov_role| cov_education| cov_school_level| cov_tenure_band,item_response_warehouse_12,FALSE,0.4585,0.519,0.5247,0,0.1537,3
 gonzalezrobles_2018_oasis,3375,5,583,5,5.78902229845626,675,1.15780445969125,id| item| resp| wave| cov_study| cov_user_code| cov_principal_diagnostic| cov_n_comorbid_diagnoses| cov_gender| cov_age| cov_civil_status| cov_education,item_response_warehouse_7,TRUE,0.103,0.4415,0.4415,0,0.1475,3
@@ -3744,6 +3794,7 @@ gori_2020_swls,5466,7,1094,5,4.9963436928702,1093.2,0.99926873857404,id| item| r
 gori_2021_dsq40,22131,9,554,40,39.9476534296029,553.275,0.998691335740072,id| item| resp| cov_age| cov_sex,item_response_warehouse_9,FALSE,0.5953,0.3153,0.3153,0,0.0343,2
 gori_2021_iesr,12171,5,554,22,21.9693140794224,553.227272727273,0.99860518542829,id| item| resp| cov_age| cov_sex,item_response_warehouse_9,FALSE,0.2966,0.5671,0.5671,0,0.0343,2
 gori_2021_tipi,5537,7,554,10,9.99458483754513,553.7,0.999458483754513,id| item| resp| cov_age| cov_sex,item_response_warehouse_9,FALSE,0.426,0.0229,0.0939,0,0.0343,2
+gottfried_2019_bdi2,2640,7,126,21,20.952380952381,125.714285714286,0.997732426303855,id| item| resp| cov_gender| cov_age| cov_group,item_response_warehouse_13,FALSE,0.2725,0.4091,0.4091,0.0476,0.0159,2
 gps_vangsness_2019,3695,5,231,16,15.995670995671,230.9375,0.999729437229437,id| item| resp,item_response_warehouse,FALSE,0.373,0.5035,0.5035,0,0,0
 gpt4mcq_young_2025,3800,4,190,20,20,190,1,id| item| resp,item_response_warehouse,FALSE,0.1754,0.4743,0.4743,0.3,0,0
 grace_2026_concentration,780,5,195,4,4,195,1,id| item| resp| cov_gender| cov_age_group| cov_education| cov_occupation| cov_purchase_freq,item_response_warehouse_2,FALSE,0.1795,0.7476,0.7476,0,0.2051,4
@@ -3848,6 +3899,12 @@ guess_2023_web_skills,22654,5,1080,21,20.9759259259259,1078.7619047619,0.9988536
 gulec_2023_pcl5,10060,5,503,20,20,503,1,id| item| resp| cov_age| cov_gender| cov_marital| cov_income| cov_education| cov_employment| cov_physical_illness| cov_psychiatric_illness| cov_home_damage| cov_injured| cov_life_risk| cov_lost_relative| cov_witnessed_injury| cov_witnessed_death| cov_prior_disaster| cov_prior_life_risk,item_response_warehouse_5,FALSE,0.2719,0.6192,0.6192,0,0.5189,6
 gulec_2023_pvs,3018,5,503,6,6,503,1,id| item| resp| cov_age| cov_gender| cov_marital| cov_income| cov_education| cov_employment| cov_physical_illness| cov_psychiatric_illness| cov_home_damage| cov_injured| cov_life_risk| cov_lost_relative| cov_witnessed_injury| cov_witnessed_death| cov_prior_disaster| cov_prior_life_risk,item_response_warehouse_5,FALSE,0.3325,0.4536,0.4536,0,0.5189,6
 gulec_2023_tipi,5030,7,503,10,10,503,1,id| item| resp| cov_age| cov_gender| cov_marital| cov_income| cov_education| cov_employment| cov_physical_illness| cov_psychiatric_illness| cov_home_damage| cov_injured| cov_life_risk| cov_lost_relative| cov_witnessed_injury| cov_witnessed_death| cov_prior_disaster| cov_prior_life_risk,item_response_warehouse_5,FALSE,0.3095,0.2024,0.369,0,0.5189,6
+gultekin_2026_ebsr_cfa,6172,7,343,18,17.9941690962099,342.888888888889,0.999676060900551,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.2245,0.6464,0.6464,0,0.0583,2
+gultekin_2026_ebsr_efa,5439,7,303,18,17.950495049505,302.166666666667,0.997249724972497,id| item| resp| cov_age,item_response_warehouse_13,FALSE,0.2147,0.601,0.601,0,0.0363,1
+gultekin_2026_ebsr_validity,2852,7,160,18,17.825,158.444444444444,0.990277777777778,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.2731,0.6029,0.6029,0,0.075,2
+gultekin_2026_gratitude,952,7,159,6,5.9874213836478,158.666666666667,0.9979035639413,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.3614,0.4133,0.4133,0,0.0755,2
+gultekin_2026_life_satisfaction,752,5,154,5,4.88311688311688,150.4,0.976623376623377,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.3138,0.6011,0.6011,0,0.0779,2
+gultekin_2026_social_desirability,2049,2,158,13,12.9683544303797,157.615384615385,0.997565725413827,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.6069,0.1729,0.1729,0,0.0759,2
 gumus_2025_dietarian_identity,16071,7,487,33,33,487,1,id| item| resp| cov_age| cov_gender| cov_employment| cov_diet_pattern,item_response_warehouse_3,FALSE,0.3012,0.2434,0.3727,0,0.2238,3
 gunandran_2023_whoqol_bref,4420,5,170,26,26,170,1,id| item| resp| cov_gender| cov_age| cov_ethnicity| cov_education| cov_marital| cov_income| cov_b40| cov_smoking,item_response_warehouse_5,FALSE,0.2,0.5963,0.6033,0,0.8,6
 gunawan_2026_brand_image,616,5,154,4,4,154,1,id| item| resp,item_response_warehouse_9,FALSE,0.0114,0.7271,0.7271,0,0,0
@@ -3946,6 +4003,18 @@ halim_2024_learning_engagement,3200,5,400,8,8,400,1,id| item| resp,item_response
 halim_2024_motivation,3200,5,400,8,8,400,1,id| item| resp,item_response_warehouse_11,FALSE,0.0494,0.6602,0.6602,0,0,0
 halim_2024_relevance,2400,5,400,6,6,400,1,id| item| resp,item_response_warehouse_11,FALSE,0.0481,0.7036,0.7036,0,0,0
 halim_2024_satisfaction,2800,5,400,7,7,400,1,id| item| resp,item_response_warehouse_11,FALSE,0.0281,0.6679,0.6679,0,0,0
+halim_2025_bnpl_cc,2359,5,472,5,4.9978813559322,471.8,0.999576271186441,id| item| resp,item_response_warehouse_13,FALSE,0.0365,0.5554,0.5554,0,0,0
+halim_2025_bnpl_confirmation,2360,5,472,5,5,472,1,id| item| resp,item_response_warehouse_13,FALSE,0.0138,0.509,0.509,0,0,0
+halim_2025_bnpl_continued_use,2360,5,472,5,5,472,1,id| item| resp,item_response_warehouse_13,FALSE,0.0853,0.7158,0.7158,0,0,0
+halim_2025_bnpl_ease_of_use,2360,5,472,5,5,472,1,id| item| resp,item_response_warehouse_13,FALSE,0.0244,0.4567,0.4567,0,0,0
+halim_2025_bnpl_fl,2360,5,472,5,5,472,1,id| item| resp,item_response_warehouse_13,FALSE,0.0498,0.4972,0.4972,0,0,0
+halim_2025_bnpl_impulsive_buying,2360,5,472,5,5,472,1,id| item| resp,item_response_warehouse_13,FALSE,0.0471,0.7225,0.7225,0,0,0
+halim_2025_bnpl_ls,2360,5,472,5,5,472,1,id| item| resp,item_response_warehouse_13,FALSE,0.0561,0.7137,0.7137,0,0,0
+halim_2025_bnpl_ps,2360,5,472,5,5,472,1,id| item| resp,item_response_warehouse_13,FALSE,0.0519,0.5257,0.5257,0,0,0
+halim_2025_bnpl_satisfaction,2360,5,472,5,5,472,1,id| item| resp,item_response_warehouse_13,FALSE,0.0371,0.4517,0.4517,0,0,0
+halim_2025_bnpl_service_quality,2359,5,472,5,4.9978813559322,471.8,0.999576271186441,id| item| resp,item_response_warehouse_13,FALSE,0.0139,0.5008,0.5008,0,0,0
+halim_2025_bnpl_system_quality,2359,5,472,5,4.9978813559322,471.8,0.999576271186441,id| item| resp,item_response_warehouse_13,FALSE,0.0346,0.4604,0.4604,0,0,0
+halim_2025_bnpl_usefulness,2360,5,472,5,5,472,1,id| item| resp,item_response_warehouse_13,FALSE,0.0757,0.4471,0.4471,0,0,0
 halim_2025_digital_finance,1850,5,370,5,5,370,1,id| item| resp,item_response_warehouse_5,FALSE,0.1007,0.5113,0.5113,0,0,0
 halim_2025_fin_behavior,1850,5,370,5,5,370,1,id| item| resp,item_response_warehouse_5,FALSE,0.1108,0.2139,0.2361,0,0,0
 halim_2025_fin_literacy,1850,5,370,5,5,370,1,id| item| resp,item_response_warehouse_5,FALSE,0.148,0.3832,0.3832,0,0,0
@@ -4184,6 +4253,12 @@ hidayat_2018_metacognition,10760,5,538,20,20,538,1,id| item| resp| cov_gender| c
 hidayat_2018_modeling_competency,11836,3,538,22,22,538,1,id| item| resp| cov_gender| cov_semester,item_response_warehouse_11,FALSE,0.2463,0.2951,0.2951,0,0,1
 hill_2026_mbi,6737,7,307,22,21.9446254071661,306.227272727273,0.997482973053005,id| item| resp| cov_gmc_registered| cov_age| cov_sex| cov_marital_status| cov_ethnicity| cov_specialty| cov_grade| cov_years_qualified,item_response_warehouse_9,FALSE,0.7776,0.3265,0.3832,0,0.544,5
 hill_2026_mps15,4835,7,323,15,14.969040247678,322.333333333333,0.997936016511868,id| item| resp| cov_gmc_registered| cov_age| cov_sex| cov_marital_status| cov_ethnicity| cov_specialty| cov_grade| cov_years_qualified,item_response_warehouse_9,FALSE,0.5975,0.4225,0.4225,0,0.5294,5
+hilsdorf_2021_affect_modulation,30690,5,930,33,33,930,1,id| item| resp| cov_age| cov_gender| cov_education| cov_student| cov_device| cov_attention_check_1| cov_attention_check_2| rt,item_response_warehouse_13,FALSE,0.5435,0.6004,0.6004,0,0.0785,3
+hilsdorf_2021_neuroticism,11352,5,946,12,12,946,1,id| item| resp| cov_age| cov_gender| cov_education| cov_student| cov_device| cov_attention_check_1| cov_attention_check_2| rt,item_response_warehouse_13,FALSE,0.2545,0.0232,0.1093,0,0.0772,3
+hilsdorf_2021_openness,11352,5,946,12,12,946,1,id| item| resp| cov_age| cov_gender| cov_education| cov_student| cov_device| cov_attention_check_1| cov_attention_check_2| rt,item_response_warehouse_13,FALSE,0.5156,-0.0471,0.1062,0,0.0772,3
+hilsdorf_2021_streaming_attitude,9300,5,930,10,10,930,1,id| item| resp| cov_age| cov_gender| cov_education| cov_student| cov_device| cov_attention_check_1| cov_attention_check_2,item_response_warehouse_13,FALSE,0.6901,-0.0917,0.2033,0,0.0785,3
+hilsdorf_2021_streaming_intention,5526,5,921,6,6,921,1,id| item| resp| cov_age| cov_gender| cov_education| cov_student| cov_device| cov_attention_check_1| cov_attention_check_2| rt,item_response_warehouse_13,FALSE,0.652,-0.2317,0.2317,0,0.0782,3
+hilsdorf_2021_streaming_usefulness,10131,5,921,11,11,921,1,id| item| resp| cov_age| cov_gender| cov_education| cov_student| cov_device| cov_attention_check_1| cov_attention_check_2| rt,item_response_warehouse_13,FALSE,0.3344,0.6673,0.6673,0,0.0782,3
 hilverda_2024_burnout,10200,7,680,5,15,2040,3,id| item| resp| wave| cov_age| cov_university| cov_study_year| cov_phase| cov_study_field| cov_gender| cov_migration_background| cov_first_generation| cov_living_situation,item_response_warehouse_7,TRUE,0.1583,0.6557,0.6557,0,0.0897,3
 hilverda_2024_engagement,6120,7,680,3,9,2040,3,id| item| resp| wave| cov_age| cov_university| cov_study_year| cov_phase| cov_study_field| cov_gender| cov_migration_background| cov_first_generation| cov_living_situation,item_response_warehouse_7,TRUE,0.2234,0.648,0.648,0,0.0897,3
 himmelstein-admc_raw-2025,45066,7,1194,38,37.7437185929648,1185.94736842105,0.993255752446443,id| item| resp| rt| wave| cov_session_id| cov_session_restart_id,item_response_warehouse_2,TRUE,0.6677,0.1459,0.1459,0,0,0
@@ -4458,6 +4533,14 @@ huo_2025_relationship_continuity,690,5,230,3,3,230,1,id| item| resp,item_respons
 hussain_2026_ai_self_expression,1452,5,484,3,3,484,1,id| item| resp| cov_gender| cov_age_band| cov_education| cov_current_activity| cov_ai_use| cov_use_orientation,item_response_warehouse_9,FALSE,0.0227,0.5954,0.5954,0,0.0041,3
 hussain_2026_digital_flourishing,1936,5,484,4,4,484,1,id| item| resp| cov_gender| cov_age_band| cov_education| cov_current_activity| cov_ai_use| cov_use_orientation,item_response_warehouse_9,FALSE,0.0114,0.6358,0.6358,0,0.0041,3
 hussain_2026_self_concept_clarity,1452,5,484,3,3,484,1,id| item| resp| cov_gender| cov_age_band| cov_education| cov_current_activity| cov_ai_use| cov_use_orientation,item_response_warehouse_9,FALSE,0.0212,0.6087,0.6087,0,0.0041,3
+hutapea_2025_ease_of_use,1785,5,357,5,5,357,1,id| item| resp,item_response_warehouse_13,FALSE,0.0336,0.507,0.507,0,0,0
+hutapea_2025_happiness,1785,5,357,5,5,357,1,id| item| resp,item_response_warehouse_13,FALSE,0.0567,0.5245,0.5245,0,0,0
+hutapea_2025_impulsive_buying,1785,5,357,5,5,357,1,id| item| resp,item_response_warehouse_13,FALSE,0.0315,0.549,0.549,0,0,0
+hutapea_2025_pay_later_intention,1785,5,357,5,5,357,1,id| item| resp,item_response_warehouse_13,FALSE,0.056,0.6828,0.6828,0,0,0
+hutapea_2025_satisfaction,1785,5,357,5,5,357,1,id| item| resp,item_response_warehouse_13,FALSE,0.0679,0.493,0.493,0,0,0
+hutapea_2025_self_control,1785,5,357,5,5,357,1,id| item| resp,item_response_warehouse_13,FALSE,0.5182,0.1357,0.1716,0,0,0
+hutapea_2025_social_influence,1785,5,357,5,5,357,1,id| item| resp,item_response_warehouse_13,FALSE,0.5112,0.446,0.446,0,0,0
+hutapea_2025_trust,1785,5,357,5,5,357,1,id| item| resp,item_response_warehouse_13,FALSE,0.063,0.5163,0.5163,0,0,0
 hutchison_2013_spp_ld,847723,2,512,3326,1655.708984375,254.877630787733,0.497807872632291,id| item| resp| rt| trial_session| trial_number| trial_soa| trial_prime| trial_prime_condition| trial_list| itemcov_lexicality| cov_school| cov_age| cov_gender| cov_education| cov_wj_passage| cov_wj_synonym| cov_wj_antonym| cov_wj_analogy| cov_meq| cov_ospan| cov_antisaccade| cov_stroop_rt| cov_stroop_err,item_response_warehouse_12,FALSE,0.6364,0.1687,0.1706,0.7339,0.2344,4
 hutchison_2013_spp_naming,413590,2,258,1665,1603.06201550388,248.402402402402,0.962800009311637,id| item| resp| rt| trial_coding| trial_session| trial_number| trial_soa| trial_prime| trial_prime_condition| trial_list| cov_age| cov_gender| cov_education| cov_school| cov_wj_passage| cov_wj_synonym| cov_wj_antonym| cov_wj_analogy| cov_meq| cov_ospan| cov_ospan_math_err| cov_antisaccade| cov_stroop_rt| cov_stroop_err,item_response_warehouse_12,FALSE,1,0.0348,0.0529,0.9615,0.3101,4
 hyatt_2023_aggression_aeq,52226,5,1552,140,33.6507731958763,373.042857142857,0.240362665684831,id| item| resp| wave| cov_age| cov_gender| cov_ethnicity| cov_race| cov_marital| cov_condition| cov_study,item_response_warehouse_2,TRUE,0.6964,0.3347,0.3558,0,0.3215,5
@@ -4522,6 +4605,11 @@ IJLS_Eersel_2024_IJLSreaction,3303,5,200,9,16.515,367,1.835,id| item| wave| resp
 IJLS_Eersel_2024_IUS,2388,5,199,12,12,199,1,id| ius_sum| item| resp,item_response_warehouse,FALSE,0.4083,0.5646,0.5646,0,0,0
 IJLS_Eersel_2024_Optimism,1194,5,199,6,6,199,1,id| item| resp,item_response_warehouse,FALSE,0.2048,0.6071,0.6071,0,0,0
 IJLS_Eersel_2024_Work,1800,7,200,9,9,200,1,id| item| resp,item_response_warehouse,FALSE,0.4467,0.5334,0.5334,0,0,0
+ikhsan_2025_ecom_ibi,564,5,188,3,3,188,1,id| item| resp,item_response_warehouse_13,FALSE,0.0306,0.5899,0.5899,0,0,0
+ikhsan_2025_ecom_impulsive_buying,1504,5,188,8,8,188,1,id| item| resp,item_response_warehouse_13,FALSE,0.0785,0.6443,0.6443,0,0,0
+ikhsan_2025_ecom_self_control,1128,5,188,6,6,188,1,id| item| resp,item_response_warehouse_13,FALSE,0.1197,0.8219,0.8219,0,0,0
+ikhsan_2025_ecom_sma,752,5,188,4,4,188,1,id| item| resp,item_response_warehouse_13,FALSE,0.0652,0.4931,0.4931,0,0,0
+ikhsan_2025_ecom_smc,940,5,188,5,5,188,1,id| item| resp,item_response_warehouse_13,FALSE,0.0957,0.5575,0.5575,0,0,0
 ikhsan_2025_ota_ac,1296,5,216,6,6,216,1,id| item| resp,item_response_warehouse_10,FALSE,0.1157,0.6845,0.6845,0,0,0
 ikhsan_2025_ota_ad,648,5,216,3,3,216,1,id| item| resp,item_response_warehouse_10,FALSE,0.066,0.7601,0.7601,0,0,0
 ikhsan_2025_ota_brand_loyalty,1728,5,216,8,8,216,1,id| item| resp,item_response_warehouse_10,FALSE,0.1655,0.7735,0.7735,0,0,0
@@ -4827,6 +4915,11 @@ ipip_openpsychometrics_sc,9973,5,1001,10,9.96303696303696,997.3,0.99630369630369
 ipq_doglioni_2021,27793,5,408,70,68.1200980392157,397.042857142857,0.973144257703081,id| item| resp| cov_genotype| cov_sex| cov_birth_type| cov_age,item_response_warehouse_2,FALSE,0.8716,0.1833,0.1986,0.0143,0.2059,3
 ips_vangsness_2019,2094,5,233,9,8.98712446351931,232.666666666667,0.998569384835479,id| item| resp,item_response_warehouse,FALSE,0.4603,0.5729,0.5729,0,0,0
 iqbal_2022_curriculum_skills,18313,7,482,38,37.99377593361,481.921052631579,0.99983620877921,id| item| resp| cov_background| cov_gender,item_response_warehouse_4,FALSE,0.212,0.5655,0.5655,0,0,1
+irawan_2026_impulse_buying,765,5,255,3,3,255,1,id| item| resp| cov_gender| cov_repeated_row,item_response_warehouse_13,FALSE,0.0235,0.8027,0.8027,0,0,1
+irawan_2026_influencer_role,1020,5,255,4,4,255,1,id| item| resp| cov_gender| cov_repeated_row,item_response_warehouse_13,FALSE,0.0265,0.8379,0.8379,0,0,1
+irawan_2026_shopping_fomo,1275,5,255,5,5,255,1,id| item| resp| cov_gender| cov_repeated_row,item_response_warehouse_13,FALSE,0.0167,0.8371,0.8371,0,0,1
+irawan_2026_streamer_interactivity,1020,5,255,4,4,255,1,id| item| resp| cov_gender| cov_repeated_row,item_response_warehouse_13,FALSE,0.0275,0.8521,0.8521,0,0,1
+irawan_2026_tiktok_algorithm,1020,5,255,4,4,255,1,id| item| resp| cov_gender| cov_repeated_row,item_response_warehouse_13,FALSE,0.0108,0.8618,0.8618,0,0,1
 irmer_2026_childs,3144,5,200,8,15.72,393,1.965,id| item| resp| wave| cov_female,item_response_warehouse_9,TRUE,0.1927,0.5549,0.5549,0,0,1
 irmer_2026_daily_negaffect,9521,5,200,4,47.605,2380.25,11.90125,id| item| resp| wave| cov_female,item_response_warehouse_9,TRUE,0.0858,0.441,0.441,0,0,1
 irmer_2026_daily_upward,14285,5,200,6,71.425,2380.83333333333,11.9041666666667,id| item| resp| wave| cov_female,item_response_warehouse_9,TRUE,0.0435,0.6857,0.6857,0,0,1
@@ -5530,6 +5623,7 @@ kuhlmann_2021_schiphol_worries,10908,3,1212,9,9,1212,1,id| item| resp| cov_sex| 
 kul_2026_academic_buoyancy,1767,5,443,4,3.98871331828442,441.75,0.997178329571106,id| item| resp,item_response_warehouse_6,FALSE,0.1005,0.5408,0.5408,0,0,0
 kul_2026_math_self_concept,1772,5,443,4,4,443,1,id| item| resp,item_response_warehouse_6,FALSE,0.1834,0.6767,0.6767,0,0,0
 kul_2026_math_self_efficacy,1772,5,443,4,4,443,1,id| item| resp,item_response_warehouse_6,FALSE,0.1936,0.7399,0.7399,0,0,0
+kulkarni_2026_ai_tpack,1560,5,120,13,13,120,1,id| item| resp| cov_teaching_level| cov_ai_familiarity| cov_ai_exposure,item_response_warehouse_13,FALSE,0.2062,0.6337,0.6337,0,0,0
 kumar_2022_attitude,987,5,329,3,3,329,1,id| item| resp,item_response_warehouse_10,FALSE,0.0274,0.8124,0.8124,0,0,0
 kumar_2022_environmental_concern,1645,5,329,5,5,329,1,id| item| resp,item_response_warehouse_10,FALSE,0.0441,0.8032,0.8032,0,0,0
 kumar_2022_gp_attitude,1012,7,253,4,4,253,1,id| item| resp,item_response_warehouse_8,FALSE,0.0567,0.7007,0.7007,0,0,0
@@ -5612,6 +5706,10 @@ lam_2015_clotr,2664,4,449,6,5.93318485523385,444,0.988864142538975,id| item| res
 lam_2015_cpps_stage1,8093,5,290,28,27.9068965517241,289.035714285714,0.996674876847291,id| item| resp| cov_group,item_response_warehouse_8,FALSE,0.4291,0.2631,0.3214,0,0,0
 lam_2015_cpps_stage2,12559,5,450,28,27.9088888888889,448.535714285714,0.996746031746032,id| item| resp| cov_group,item_response_warehouse_8,FALSE,0.3769,0.3485,0.3485,0,0,0
 lam_2015_gses,7366,4,739,10,9.96752368064953,736.6,0.996752368064953,id| item| resp| cov_study| cov_group,item_response_warehouse_8,FALSE,0.2099,0.6112,0.6112,0,0,0
+lam_2026_hls,2512,5,314,8,8,314,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.1903,0.5447,0.5447,0,0,2
+lam_2026_impulsive_buying,3140,5,314,10,10,314,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.1807,0.7607,0.7607,0,0,2
+lam_2026_live_streaming,2512,5,314,8,8,314,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.0398,0.5732,0.5732,0,0,2
+lam_2026_pl,1884,5,314,6,6,314,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.2078,0.759,0.759,0,0,2
 lane_2020_pss,1607,5,161,10,9.98136645962733,160.7,0.998136645962733,id| item| resp| cov_batch| cov_age| cov_gender| cov_graduate_entry,item_response_warehouse_6,FALSE,0.2712,0.6125,0.6125,0,0.0435,2
 lapietra_2026_volcanic_risk_perception,163575,5,10905,15,15,10905,1,id| item| resp| cov_municipality| cov_sample,item_response_warehouse_5,FALSE,0.4257,0.2897,0.2897,0,0,1
 lara_2022_cfq_g56,6012,5,334,18,18,334,1,id| item| resp,item_response_warehouse_9,FALSE,0.387,0.609,0.609,0,0,0
@@ -5744,6 +5842,8 @@ leongabdullah_2025_bis_malay,2000,4,200,10,10,200,1,id| item| resp| cov_age_band
 leppla_2026_smokechem_acceptance,1950,5,130,15,15,130,1,id| item| resp| cov_age| cov_gender| cov_grade_level| cov_school_type| cov_course| cov_chemistry_grade,item_response_warehouse_8,FALSE,0.2154,0.5582,0.5582,0,0.0385,2
 leppla_2026_smokechem_bot_usability,1430,5,130,11,11,130,1,id| item| resp| cov_age| cov_gender| cov_grade_level| cov_school_type| cov_course| cov_chemistry_grade,item_response_warehouse_8,FALSE,0.3096,0.3675,0.3675,0,0.0385,2
 leppla_2026_smokechem_cognitive_load,1040,5,130,8,8,130,1,id| item| resp| cov_age| cov_gender| cov_grade_level| cov_school_type| cov_course| cov_chemistry_grade,item_response_warehouse_8,FALSE,0.4346,0.2464,0.2464,0,0.0385,2
+lesigang_2026_bfi2,46359,5,773,60,59.9728331177232,772.65,0.999547218628719,id| item| resp| cov_age| cov_gender| cov_education| cov_attention_check| cov_repeated_row,item_response_warehouse_13,FALSE,0.7402,0.0676,0.0811,0,0.163,3
+lesigang_2026_bsr,15405,5,771,20,19.9805447470817,770.25,0.999027237354085,id| item| resp| cov_age| cov_gender| cov_education| cov_attention_check| cov_repeated_row,item_response_warehouse_13,FALSE,0.5004,0.3836,0.3836,0,0.1634,3
 lessR_Mach4,7020,6,351,20,20,351,1,resp| item| id,item_response_warehouse,FALSE,0.6661,0.1029,0.108,0,0,0
 lestari_2026_cognitive_flexibility,18840,4,785,24,24,785,1,id| item| resp| cov_institution| cov_gender| cov_study_program| cov_semester| cov_teaching_experience| cov_teaching_experience_duration| cov_microteaching| cov_gpa| cov_classroom_observation_frequency,item_response_warehouse_5,FALSE,0.4518,0.401,0.401,0,0.135,2
 lestari_2026_inhibitory_control,31400,4,785,40,40,785,1,id| item| resp| cov_institution| cov_gender| cov_study_program| cov_semester| cov_teaching_experience| cov_teaching_experience_duration| cov_microteaching| cov_gpa| cov_classroom_observation_frequency,item_response_warehouse_5,FALSE,0.3673,0.4235,0.4316,0,0.135,2
@@ -5831,6 +5931,10 @@ li_2024_wtc_cross_setting,5027,5,457,11,11,457,1,id| item| resp| cov_gender| cov
 li_2024_wtc_digital,1828,5,457,4,4,457,1,id| item| resp| cov_gender| cov_age| cov_cultural_background| cov_mother_language,item_response_warehouse_7,FALSE,0.0793,0.5282,0.5282,0,0.0022,2
 li_2025_body_image,5733,4,637,9,9,637,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_7,FALSE,0.281,0.3915,0.3915,0,0.011,2
 li_2025_corporate_performance,3520,6,352,10,10,352,1,id| item| resp| cov_firm_type| cov_firm_size| cov_gender| cov_position| cov_location| cov_industry,item_response_warehouse_4,FALSE,0.0341,0.7679,0.7679,0,0,2
+li_2025_dignity_engagement,28254,7,1662,17,17,1662,1,id| item| resp| cov_grade| cov_sex,item_response_warehouse_13,FALSE,0.1994,0.7244,0.7244,0,0,2
+li_2025_dignity_self_efficacy,36563,5,1662,22,21.9993983152828,1661.95454545455,0.999972650694672,id| item| resp| cov_grade| cov_sex,item_response_warehouse_13,FALSE,0.2259,0.5116,0.5158,0,0,2
+li_2025_dignity_self_esteem,16618,4,1662,10,9.99879663056558,1661.8,0.999879663056558,id| item| resp| cov_grade| cov_sex,item_response_warehouse_13,FALSE,0.2598,0.5813,0.5813,0,0,2
+li_2025_dignity_stress,23268,5,1662,14,14,1662,1,id| item| resp| cov_grade| cov_sex,item_response_warehouse_13,FALSE,0.1865,0.4041,0.4214,0,0,2
 li_2025_eat26,16562,6,637,26,26,637,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_7,FALSE,0.2527,0.7561,0.7561,0,0.011,2
 li_2025_exercise_addiction,3822,5,637,6,6,637,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_7,FALSE,0.0922,0.8708,0.8708,0,0.011,2
 li_2025_hanfu_cocreation,1032,7,344,3,3,344,1,id| item| resp| cov_age| cov_gender| cov_education,item_response_warehouse_12,FALSE,0.0199,0.6541,0.6541,0,0.1105,3
@@ -5909,6 +6013,10 @@ li_2026_pl,1632,5,204,8,8,204,1,id| item| resp,item_response_warehouse_7,FALSE,0
 li_2026_psmus,11775,8,785,15,15,785,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_6,FALSE,0.3092,0.6016,0.6016,0,0.0051,2
 li_2026_sas_sv,18420,6,1842,10,10,1842,1,id| item| resp,item_response_warehouse_6,FALSE,0.1152,0.5538,0.5538,0,0,0
 li_2026_sport_commitment,4460,5,223,20,20,223,1,id| item| resp| cov_sex,item_response_warehouse_4,FALSE,0.0919,0.4383,0.4383,0,0,1
+li_2026_tcm_engagement,3900,5,325,12,12,325,1,id| item| resp| cov_gender| cov_program| cov_cet4| cov_ai_use,item_response_warehouse_13,FALSE,0.2769,0.7665,0.7665,0,0,1
+li_2026_tcm_english_efficacy,1625,5,325,5,5,325,1,id| item| resp| cov_gender| cov_program| cov_cet4| cov_ai_use,item_response_warehouse_13,FALSE,0.1192,0.8106,0.8106,0,0,1
+li_2026_tcm_english_value,1625,5,325,5,5,325,1,id| item| resp| cov_gender| cov_program| cov_cet4| cov_ai_use,item_response_warehouse_13,FALSE,0.33,0.4594,0.4851,0,0,1
+li_2026_tcm_identity,1950,5,325,6,6,325,1,id| item| resp| cov_gender| cov_program| cov_cet4| cov_ai_use,item_response_warehouse_13,FALSE,0.0877,0.8334,0.8334,0,0,1
 li_2026_teacher_student_interaction,2211,5,201,11,11,201,1,id| item| resp| cov_gender| cov_grade| cov_efl_level| cov_student_type,item_response_warehouse_9,FALSE,0.6505,0.5303,0.5798,0,0,2
 li_2026_team_cohesion,4014,5,223,18,18,223,1,id| item| resp| cov_sex,item_response_warehouse_4,FALSE,0.0639,0.5029,0.5029,0,0,1
 li_2026_vocational_ct,12093,5,417,29,29,417,1,id| item| resp| cov_gender| cov_age| cov_major,item_response_warehouse_7,FALSE,0.0474,0.7068,0.7068,0,0.0096,3
@@ -6189,7 +6297,6 @@ lonnqvist_2015_state_selfesteem,1230,5,205,3,6,410,2,id| item| resp| wave| cov_s
 lopezgomez_2025_mbi_cynicism,1728,7,432,4,4,432,1,id| item| resp,item_response_warehouse_2,FALSE,0.015,0.8546,0.8546,0,0,0
 lopezgomez_2025_mbi_efficacy,2592,7,432,6,6,432,1,id| item| resp,item_response_warehouse_2,FALSE,0.0336,0.9312,0.9312,0,0,0
 lopezgomez_2025_mbi_exhaustion,2160,7,432,5,5,432,1,id| item| resp,item_response_warehouse_2,FALSE,0.0818,0.82,0.82,0,0,0
-lopezhiges_2025_fluency_segments,1656,14,92,18,18,92,1,id| item| resp| exposure_sec| cov_group| cov_sex| cov_age| cov_education_years| item_family,item_response_warehouse_13,FALSE,0.4674,0.6965,0.6965,0,0.3696,3
 lopezlara_2026_creative_process,5973,6,543,11,11,543,1,id| item| resp| cov_age| cov_gender| cov_experience_years| cov_institution_type,item_response_warehouse_10,FALSE,0.0158,0.7195,0.7195,0,0.1381,2
 lopezlara_2026_innovative_work,4887,6,543,9,9,543,1,id| item| resp| cov_age| cov_gender| cov_experience_years| cov_institution_type,item_response_warehouse_10,FALSE,0.0133,0.7138,0.7138,0,0.1381,2
 lopezlara_2026_intrinsic_motivation,3258,6,543,6,6,543,1,id| item| resp| cov_age| cov_gender| cov_experience_years| cov_institution_type,item_response_warehouse_10,FALSE,0.0188,0.6882,0.6882,0,0.1381,2
@@ -6291,6 +6398,10 @@ lv_2026_sense_of_gain_s2,2205,7,147,15,15,147,1,id| item| resp| cov_study| cov_c
 lv_2026_social_trust,1124,7,281,4,4,281,1,id| item| resp| cov_study| cov_condition| cov_subjective_status| cov_gender| cov_age_band| cov_household| cov_income,item_response_warehouse_10,FALSE,0.121,0.7516,0.7516,0,0.1388,4
 ly_2021_animal_empathy,2093,11,30,140,69.7666666666667,14.95,0.498333333333333,id| item| resp,item_response_warehouse_3,FALSE,0.6267,0.5123,0.5318,0.3571,0,0
 lynott_2020_sensorimotor,9881779,6,39954,11,247.328903238725,898343.545454545,22.484445748975,id| item| resp| dontknow| trial_list| trial_response| trial_repeat| cov_age| cov_sex| rater,item_response_warehouse_10,FALSE,0.467,0.1953,0.1987,0,0,2
+lyon_2022_covid_cope,5011,4,210,24,23.8619047619048,208.791666666667,0.994246031746032,id| item| resp| cov_age| cov_sex,item_response_warehouse_13,FALSE,0.6071,0.4722,0.4722,0,0.081,2
+lyon_2022_covid_gad7,1458,4,210,7,6.94285714285714,208.285714285714,0.991836734693878,id| item| resp| cov_age| cov_sex,item_response_warehouse_13,FALSE,0.1996,0.6644,0.6644,0,0.081,2
+lyon_2022_covid_phq9,1878,4,210,9,8.94285714285714,208.666666666667,0.993650793650794,id| item| resp| cov_age| cov_sex,item_response_warehouse_13,FALSE,0.4429,0.5879,0.5879,0,0.081,2
+lyon_2022_neo_facets,8308,5,210,40,39.5619047619048,207.7,0.989047619047619,id| item| resp| cov_age| cov_sex,item_response_warehouse_13,FALSE,0.5303,0.0715,0.1695,0,0.081,2
 lys_2020_rape_1_rma,16755,5,886,19,18.910835214447,881.842105263158,0.99530711654984,id| item| resp| cov_field| cov_subsample| cov_field_cat| cov_gender| cov_age,item_response_warehouse,FALSE,0.5001,0.5356,0.5356,0.0526,0.0147,2
 lys_2020_rape_2_rma,2698,5,142,19,19,142,1,id| item| resp| cov_field| cov_subsample| cov_field_cat| cov_gender| cov_age,item_response_warehouse,FALSE,0.4789,0.6028,0.6028,0.0526,0.0563,2
 lys_2020_rape_2_rma_pre,2698,5,142,19,19,142,1,id| item| resp| cov_field| cov_subsample| cov_field_cat| cov_gender| cov_age,item_response_warehouse,FALSE,0.5423,0.566,0.566,0.0526,0.0563,2
@@ -6381,6 +6492,8 @@ mairean_2023_dogmatism,4508,5,196,23,23,196,1,id| item| resp| cov_gender| cov_ag
 mairean_2023_ius12,2352,5,196,12,12,196,1,id| item| resp| cov_gender| cov_age| cov_education,item_response_warehouse_7,FALSE,0.1901,0.6409,0.6409,0,0.0918,3
 mairean_2023_life_events,2610,2,261,10,10,261,1,id| item| resp| cov_education| cov_religion| cov_gender| cov_age| cov_residence,item_response_warehouse_6,FALSE,0.6092,0.222,0.222,0.1,0.4291,5
 mairean_2023_mpfi,7830,6,261,30,30,261,1,id| item| resp| cov_education| cov_religion| cov_gender| cov_age| cov_residence,item_response_warehouse_6,FALSE,0.3303,0.6252,0.6252,0,0.4291,5
+mairean_2023_older_mspss,2064,7,172,12,12,172,1,id| item| resp| cov_age| cov_sex| cov_residence| cov_marital_status| cov_education| cov_religiosity,item_response_warehouse_13,FALSE,0.2229,0.6755,0.6755,0,0.8023,6
+mairean_2023_older_sf36,6192,9,172,36,36,172,1,id| item| resp| cov_age| cov_sex| cov_residence| cov_marital_status| cov_education| cov_religiosity,item_response_warehouse_13,FALSE,0.5698,0.2146,0.4868,0,0.8023,6
 mairean_2023_pwb_ptcq,4698,5,261,18,18,261,1,id| item| resp| cov_education| cov_religion| cov_gender| cov_age| cov_residence,item_response_warehouse_6,FALSE,0.2146,0.6627,0.6627,0,0.4291,5
 mairean_2023_scs_sf,3132,5,261,12,12,261,1,id| item| resp| cov_education| cov_religion| cov_gender| cov_age| cov_residence,item_response_warehouse_6,FALSE,0.2883,0.5344,0.5344,0,0.4291,5
 mairean_2023_ukraine_anxiety,980,5,196,5,5,196,1,id| item| resp| cov_gender| cov_age| cov_education,item_response_warehouse_7,FALSE,0.2143,0.7446,0.7446,0,0.0918,3
@@ -6543,6 +6656,7 @@ martin_2021_mspss,18060,7,1505,12,12,1505,1,id| item| resp| cov_dog_owner| cov_a
 martin_2021_ohq,43645,6,1505,29,29,1505,1,id| item| resp| cov_dog_owner| cov_age| cov_gender| cov_region| cov_household_size| cov_marital_status| cov_education| cov_employment| cov_urbanicity| cov_hispanic| cov_race| cov_income| cov_n_dogs| cov_dog_age| cov_dog_ownership_duration| cov_assistance_dog,item_response_warehouse_8,FALSE,0.5099,0.1557,0.2162,0,0.9934,12
 martin_2021_pet_attitude,27090,7,1505,18,18,1505,1,id| item| resp| cov_dog_owner| cov_age| cov_gender| cov_region| cov_household_size| cov_marital_status| cov_education| cov_employment| cov_urbanicity| cov_hispanic| cov_race| cov_income| cov_n_dogs| cov_dog_age| cov_dog_ownership_duration| cov_assistance_dog,item_response_warehouse_8,FALSE,0.8835,0.1764,0.2119,0.0556,0.9934,12
 martin_2021_pet_commitment,15050,5,1505,10,10,1505,1,id| item| resp| cov_dog_owner| cov_age| cov_gender| cov_region| cov_household_size| cov_marital_status| cov_education| cov_employment| cov_urbanicity| cov_hispanic| cov_race| cov_income| cov_n_dogs| cov_dog_age| cov_dog_ownership_duration| cov_assistance_dog,item_response_warehouse_8,FALSE,0.1246,0.7765,0.7765,0,0.9934,12
+martin_rey_2023_fluency_segments,2664,16,111,24,24,111,1,id| item| resp| exposure_sec| cov_age| cov_gender| cov_education_years| item_family,item_response_warehouse_13,FALSE,0.4486,0.4354,0.4354,0,0.6396,3
 martindelcampo_2020_aq,8642,5,298,29,29,298,1,id| item| resp| cov_sex| cov_age| cov_years_in_juarez| cov_semester,item_response_warehouse_6,FALSE,0.6787,0.481,0.4993,0,0.0268,2
 martindelcampo_2020_avs,4172,4,298,14,14,298,1,id| item| resp| cov_sex| cov_age| cov_years_in_juarez| cov_semester,item_response_warehouse_6,FALSE,0.2662,0.4986,0.4986,0.2143,0.0268,2
 martindelcampo_2020_cvcv,10132,5,298,34,34,298,1,id| item| resp| cov_sex| cov_age| cov_years_in_juarez| cov_semester,item_response_warehouse_6,FALSE,0.4211,0.5904,0.5904,0.1176,0.0268,2
@@ -6580,6 +6694,11 @@ mashat_2026_innov_work_behaviour,2250,5,250,9,9,250,1,id| item| resp,item_respon
 mashat_2026_job_crafting,5250,5,250,21,21,250,1,id| item| resp,item_response_warehouse_7,FALSE,0.23,0.6028,0.6028,0,0,0
 masnadi_2026_attitude,712,5,178,4,4,178,1,id| item| resp,item_response_warehouse_11,FALSE,0.0478,0.688,0.688,0,0,0
 masnadi_2026_emotional_engagement,712,5,178,4,4,178,1,id| item| resp,item_response_warehouse_11,FALSE,0.0716,0.6601,0.6601,0,0,0
+masnadi_2026_kiosk_attitude,1000,3,200,5,5,200,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0625,0.6133,0.6133,0,0,0
+masnadi_2026_kiosk_ease_of_use,800,4,200,4,4,200,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.045,0.801,0.801,0,0,0
+masnadi_2026_kiosk_speed,800,4,200,4,4,200,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.055,0.6254,0.6254,0,0,0
+masnadi_2026_kiosk_tech_readiness,1000,4,200,5,5,200,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0817,0.7188,0.7188,0,0,0
+masnadi_2026_kiosk_usefulness,800,5,200,4,4,200,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0275,0.6087,0.6087,0,0,0
 masnadi_2026_perceived_ease_of_use,712,5,178,4,4,178,1,id| item| resp,item_response_warehouse_11,FALSE,0.0534,0.6566,0.6566,0,0,0
 masnadi_2026_perceived_usefulness,712,5,178,4,4,178,1,id| item| resp,item_response_warehouse_11,FALSE,0.0576,0.6463,0.6463,0,0,0
 masnadi_2026_satisfaction,534,5,178,3,3,178,1,id| item| resp,item_response_warehouse_11,FALSE,0.0758,0.678,0.678,0,0,0
@@ -6633,6 +6752,11 @@ mauricio_2026_satisfaction,1640,5,410,4,4,410,1,id| item| resp,item_response_war
 mavromoustakos_2016_fasq,3680,5,115,32,32,115,1,id| item| resp| cov_age| cov_marital_status| cov_education| cov_flying_phobic_group,item_response_warehouse_3,FALSE,0.4152,0.85,0.85,0,0.6435,3
 mavromoustakos_2016_probability_scale,2300,100,115,20,20,115,1,id| item| resp| cov_age| cov_marital_status| cov_education| cov_flying_phobic_group,item_response_warehouse_3,FALSE,0.4875,0.6228,0.6228,0.1,0.6435,3
 mavromoustakos_2016_ztpi,6440,5,115,56,56,115,1,id| item| resp| cov_age| cov_marital_status| cov_education| cov_flying_phobic_group,item_response_warehouse_3,FALSE,0.5022,0.1884,0.207,0,0.6435,3
+max_2023_digital_intention,3740,4,495,5,7.55555555555556,748,1.51111111111111,id| item| resp| wave| treat| cov_cohort| cov_gender,item_response_warehouse_13,TRUE,0.2099,0.2757,0.2757,0,0,1
+max_2023_motivation,8930,5,492,12,18.150406504065,744.166666666667,1.51253387533875,id| item| resp| wave| treat| cov_cohort| cov_gender,item_response_warehouse_13,TRUE,0.113,0.3534,0.3534,0,0,1
+max_2023_self_efficacy,6778,4,457,10,14.8315098468271,677.8,1.48315098468271,id| item| resp| wave| treat| cov_cohort| cov_gender,item_response_warehouse_13,TRUE,0.2873,0.1488,0.1488,0,0,1
+max_2023_tech_acceptance,6179,4,463,9,13.3455723542117,686.555555555556,1.48284137269019,id| item| resp| wave| treat| cov_cohort| cov_gender,item_response_warehouse_13,TRUE,0.2209,0.3127,0.3127,0,0,1
+max_2023_tpack,8980,4,466,13,19.2703862660944,690.769230769231,1.48233740508419,id| item| resp| wave| treat| cov_cohort| cov_gender,item_response_warehouse_13,TRUE,0.2349,0.2355,0.2355,0,0,1
 may_2020_hsps,64405,7,2150,30,29.9558139534884,2146.83333333333,0.998527131782946,id| item| resp| cov_study| cov_sex| cov_ethnicity| cov_age| cov_home_language,item_response_warehouse_9,FALSE,0.4226,0.3776,0.3776,0,0.0088,3
 maydeline_2026_advertisement,1771,5,253,7,7,253,1,id| item| resp| cov_age_group| cov_gender| cov_occupation| cov_education,item_response_warehouse_9,FALSE,0.2036,0.595,0.595,0,0.0711,4
 maydeline_2026_brand_benefits,1771,5,253,7,7,253,1,id| item| resp| cov_age_group| cov_gender| cov_occupation| cov_education,item_response_warehouse_9,FALSE,0.1947,0.5316,0.5316,0,0.0711,4
@@ -6926,6 +7050,8 @@ miyagawa_2024_scs,14898,5,573,26,26,573,1,id| item| resp| cov_sex| cov_age| cov_
 miyagawa_2024_scs_sf,7080,5,590,12,12,590,1,id| item| resp| cov_sex| cov_age| cov_education,item_response_warehouse_12,FALSE,0.2487,0.1708,0.1783,0,0.1441,3
 miyagawa_2024_srs18,10620,4,590,18,18,590,1,id| item| resp| cov_sex| cov_age| cov_education,item_response_warehouse_12,FALSE,0.2944,0.7017,0.7017,0,0.1441,3
 miyagawa_2024_swls,2950,7,590,5,5,590,1,id| item| resp| cov_sex| cov_age| cov_education,item_response_warehouse_12,FALSE,0.1353,0.8209,0.8209,0,0.1441,3
+mkhize_2025_cesdc,10000,4,500,20,20,500,1,id| item| resp| cov_age| cov_gender| cov_grade| cov_home_english| cov_home_xhosa| cov_home_afrikaans,item_response_warehouse_13,FALSE,0.2467,0.4991,0.4991,0,0,3
+mkhize_2025_phqa,4484,4,499,9,8.98597194388778,498.222222222222,0.998441327098642,id| item| resp| cov_age| cov_gender| cov_grade| cov_home_english| cov_home_xhosa| cov_home_afrikaans,item_response_warehouse_13,FALSE,0.2165,0.5463,0.5463,0,0,3
 ml_harper_2015,32000204,10,84432,200948,379.00563767292,159.246193044967,0.00188608813062544,item| id| resp,item_response_warehouse,FALSE,1,0.1999,0.2449,0.0095,0,0
 MMF_Solis_2020,89156,5,10746,10,8.29666852782431,8915.6,0.829666852782431,id| item| resp,item_response_warehouse,FALSE,0.2369,0.8023,0.8023,0,0,0
 mo_2026_sft_attitude,2104,5,526,4,4,526,1,id| item| resp| cov_education| cov_gender| cov_major| cov_travel_past_year| cov_daily_video_use| cov_posted_travel_video| cov_sft_experience| cov_monthly_expenses,item_response_warehouse_8,FALSE,0.0314,0.714,0.714,0,0.0133,3
@@ -6975,6 +7101,9 @@ mola_2025_trust_internet,3126,5,1042,3,3,1042,1,id| item| resp| cov_age| cov_edu
 mola_2025_usefulness,6138,5,1009,15,6.08325074331021,409.2,0.405550049554014,id| item| resp| cov_age| cov_education| cov_gender| cov_ses,item_response_warehouse_11,FALSE,0.216,0.4711,0.4711,0,0.2716,4
 molino_2018_d5_scale,5264,7,658,8,8,658,1,id| item| resp,item_response_warehouse_3,FALSE,0.2348,0.7844,0.7844,0,0,0
 molino_2018_d6_scale,19318,7,658,34,29.3586626139818,568.176470588235,0.863490076881817,id| item| resp,item_response_warehouse_3,FALSE,0.4127,0.1192,0.1426,0,0,0
+molnar_2026_ai_attitudes,12240,7,680,18,18,680,1,id| item| resp| cov_gender| cov_age_group| cov_education| cov_settlement,item_response_warehouse_13,FALSE,0.387,0.1677,0.1719,0,0.025,3
+molnar_2026_ai_intention,2040,7,680,3,3,680,1,id| item| resp| cov_gender| cov_age_group| cov_education| cov_settlement,item_response_warehouse_13,FALSE,0.0946,0.6367,0.6367,0,0.025,3
+molnar_2026_ai_use,2720,7,680,4,4,680,1,id| item| resp| cov_gender| cov_age_group| cov_education| cov_settlement,item_response_warehouse_13,FALSE,0.1137,0.8822,0.8822,0,0.025,3
 mombeuil_2025_crm,2700,5,540,5,5,540,1,id| item| resp| cov_bank| cov_customer_tenure| cov_age_group| cov_occupation| cov_gender,item_response_warehouse_9,FALSE,0.0574,0.659,0.659,0,0.013,3
 mombeuil_2025_csr_associations,2160,5,540,4,4,540,1,id| item| resp| cov_bank| cov_customer_tenure| cov_age_group| cov_occupation| cov_gender,item_response_warehouse_9,FALSE,0.031,0.6196,0.6196,0,0.013,3
 mombeuil_2025_loyalty,2700,5,540,5,5,540,1,id| item| resp| cov_bank| cov_customer_tenure| cov_age_group| cov_occupation| cov_gender,item_response_warehouse_9,FALSE,0.05,0.6471,0.6471,0,0.013,3
@@ -7021,6 +7150,8 @@ moral_absolutism_goyal_2025_stance,5802,3,967,12,6,483.5,0.5,id| item| resp| dat
 morales_2021_asmr15,2655,5,177,15,15,177,1,id| item| resp| cov_age| cov_gender| cov_nationality,item_response_warehouse_4,FALSE,0.3757,0.6041,0.6041,0,0.1582,3
 morales_2021_erq,1770,7,177,10,10,177,1,id| item| resp| cov_age| cov_gender| cov_nationality,item_response_warehouse_4,FALSE,0.4087,0.332,0.332,0,0.1582,3
 morales_2025_ehealth_much,22428,5,1068,21,21,1068,1,id| item| resp,item_response_warehouse_6,FALSE,0.7896,0.4482,0.4482,0.0476,0,0
+morales_2025_nmpq,12600,7,630,20,20,630,1,id| item| resp| cov_age| cov_sex| cov_grade| cov_social_class,item_response_warehouse_13,FALSE,0.1937,0.4287,0.4287,0,0.0143,3
+morales_2025_rses,6300,4,630,10,10,630,1,id| item| resp| cov_age| cov_sex| cov_grade| cov_social_class,item_response_warehouse_13,FALSE,0.3021,0.2395,0.261,0,0.0143,3
 morales_vives_2022_cocos,38070,5,1410,27,27,1410,1,id| item| resp| cov_age| cov_sex| cov_civil_status| cov_children| cov_household_income_eur| cov_vaccinated| cov_had_covid| cov_chronic_disease,item_response_warehouse_8,FALSE,0.7917,0.0653,0.0945,0,0.1617,4
 moralvignettes_rakhmankulova_2025,254904,7,39,16,6536,15931.5,408.5,date| rater| id| item| resp| sample,item_response_warehouse_2,TRUE,0.3837,0.1063,0.214,0,0,0
 morano_2019_enjoyment,56140,5,14035,4,4,14035,1,id| item| resp| cov_age| cov_gender| cov_sample,item_response_warehouse_6,FALSE,0.0401,0.5188,0.5188,0.25,0,2
@@ -7174,6 +7305,13 @@ nanda_2025_perceived_ease_of_use,1132,5,283,4,4,283,1,id| item| resp,item_respon
 nanda_2025_perceived_enjoyment,1415,5,283,5,5,283,1,id| item| resp,item_response_warehouse_9,FALSE,0.0963,0.7974,0.7974,0,0,0
 nanda_2025_perceived_novelty,1132,5,283,4,4,283,1,id| item| resp,item_response_warehouse_9,FALSE,0.0336,0.7572,0.7572,0,0,0
 nanda_2025_perceived_value,1415,5,283,5,5,283,1,id| item| resp,item_response_warehouse_9,FALSE,0.174,0.5329,0.5329,0,0,0
+napis_2026_host_attractiveness,845,5,169,5,5,169,1,id| item| resp,item_response_warehouse_13,FALSE,0.0399,0.6712,0.6712,0,0,0
+napis_2026_host_expertise,845,5,169,5,5,169,1,id| item| resp,item_response_warehouse_13,FALSE,0.0251,0.7636,0.7636,0,0,0
+napis_2026_host_trustworthiness,845,5,169,5,5,169,1,id| item| resp,item_response_warehouse_13,FALSE,0.0399,0.7137,0.7137,0,0,0
+napis_2026_impulsive_buying,845,5,169,5,5,169,1,id| item| resp,item_response_warehouse_13,FALSE,0.0547,0.7991,0.7991,0,0,0
+napis_2026_perceived_enjoyment,845,5,169,5,5,169,1,id| item| resp,item_response_warehouse_13,FALSE,0.034,0.7875,0.7875,0,0,0
+napis_2026_perceived_trust,845,5,169,5,5,169,1,id| item| resp,item_response_warehouse_13,FALSE,0.0266,0.7354,0.7354,0,0,0
+napis_2026_perceived_value,845,5,169,5,5,169,1,id| item| resp,item_response_warehouse_13,FALSE,0.0207,0.7708,0.7708,0,0,0
 narcissism_schneider_2025_study1_jauk_emotionality,4036,5,406,10,9.94088669950739,403.6,0.994088669950739,id| item| resp| cov_valid| cov_studie| cov_geschlecht| cov_alter,item_response_warehouse_2,FALSE,0.4805,0.4658,0.4658,0,0,0
 narcissism_schneider_2025_study1_jauk_extraversion,6029,5,605,10,9.96528925619835,602.9,0.996528925619835,id| item| resp| cov_valid| cov_studie| cov_geschlecht| cov_alter,item_response_warehouse_2,FALSE,0.2371,0.4917,0.4917,0,0,0
 narcissism_schneider_2025_study1_jauk_honestyhumility,6032,6,605,10,9.9702479338843,603.2,0.99702479338843,id| item| resp| cov_valid| cov_studie| cov_geschlecht| cov_alter,item_response_warehouse_2,FALSE,0.1917,0.4142,0.4142,0,0,0
@@ -7595,6 +7733,15 @@ ntt_2026_bank_brand_loyalty,2520,5,420,6,6,420,1,id| item| resp,item_response_wa
 ntt_2026_bank_csr,1680,5,420,4,4,420,1,id| item| resp,item_response_warehouse_10,FALSE,0.0196,0.6578,0.6578,0,0,0
 ntt_2026_bank_customer_generated_comm,1258,5,420,3,2.9952380952381,419.333333333333,0.998412698412698,id| item| resp,item_response_warehouse_10,FALSE,0.0134,0.6661,0.6661,0,0,0
 ntt_2026_bank_perceived_value,2100,5,420,5,5,420,1,id| item| resp,item_response_warehouse_10,FALSE,0.0423,0.6724,0.6724,0,0,0
+nugraha_2026_c2b_interaction,1030,5,206,5,5,206,1,id| item| resp,item_response_warehouse_13,FALSE,0.0813,0.799,0.799,0,0,0
+nugraha_2026_c2c_interaction,1030,5,206,5,5,206,1,id| item| resp,item_response_warehouse_13,FALSE,0.2573,0.746,0.746,0,0,0
+nugraha_2026_c2l_interaction,1030,5,206,5,5,206,1,id| item| resp,item_response_warehouse_13,FALSE,0.1007,0.7904,0.7904,0,0,0
+nugraha_2026_impulsive_buying,1854,5,206,9,9,206,1,id| item| resp,item_response_warehouse_13,FALSE,0.2245,0.6089,0.6823,0,0,0
+nugraha_2026_perceived_value,824,5,206,4,4,206,1,id| item| resp,item_response_warehouse_13,FALSE,0.0388,0.7935,0.7935,0,0,0
+nugraha_2026_product_info_quality,1236,5,206,6,6,206,1,id| item| resp,item_response_warehouse_13,FALSE,0.0583,0.828,0.828,0,0,0
+nugraha_2026_repurchase_intention,1030,5,206,5,5,206,1,id| item| resp,item_response_warehouse_13,FALSE,0.0752,0.8379,0.8379,0,0,0
+nugraha_2026_sales_promotion,824,5,206,4,4,206,1,id| item| resp,item_response_warehouse_13,FALSE,0.0728,0.8039,0.8039,0,0,0
+nugraha_2026_viewing_frequency,618,5,206,3,3,206,1,id| item| resp,item_response_warehouse_13,FALSE,0.2633,0.7115,0.7115,0,0,0
 nugroho_2026_microplastic_content,642,5,107,6,6,107,1,id| item| resp| cov_gender| cov_age_group| cov_social_media_platforms| cov_social_media_hours_week,item_response_warehouse_11,FALSE,0.4136,0.5492,0.5492,0,0.0093,2
 nugroho_2026_sustainable_consumption,642,5,107,6,6,107,1,id| item| resp| cov_gender| cov_age_group| cov_social_media_platforms| cov_social_media_hours_week,item_response_warehouse_11,FALSE,0.264,0.5097,0.5097,0,0.0093,2
 number_pattern_game,272700,2,606,25499,450,10.6945370406683,0.0176477508921918,id| item| resp| rt| trial_number| itemcov_set,item_response_warehouse,FALSE,1,0.3039,0.3739,0.1629,0,0
@@ -7614,6 +7761,8 @@ nurnberger_2022_stai_state,7240,4,362,20,20,362,1,id| item| resp| cov_gender| co
 nurnberger_2022_stai_trait,7240,4,362,20,20,362,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_8,FALSE,0.3904,0.6381,0.6381,0,0.0829,2
 nurnberger_2022_whiteley,5068,2,362,14,14,362,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_8,FALSE,0.6602,0.4418,0.4418,0,0.0829,2
 nurnberger_2022_who5,1870,6,374,5,5,374,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_8,FALSE,0.1599,0.6873,0.6873,0,0.0856,2
+nzaji_2024_covid_response,56122,5,5102,11,11,5102,1,id| item| resp| cov_age| cov_sex| cov_education| cov_job| cov_residence,item_response_warehouse_13,FALSE,0.2658,0.5332,0.5332,0,0.1098,5
+nzaji_2024_vaccine_motivators,56122,5,5102,11,11,5102,1,id| item| resp| cov_age| cov_sex| cov_education| cov_job| cov_residence,item_response_warehouse_13,FALSE,0.3374,0.667,0.667,0,0.1098,5
 oanh_2021_confidence_scale,910,5,182,5,5,182,1,id| item| resp| cov_gender| cov_age| cov_gpa,item_response_warehouse_9,FALSE,0.0989,0.6192,0.6192,0,0.3571,3
 oanh_2021_sssc,2364,4,182,13,12.989010989011,181.846153846154,0.999154691462384,id| item| resp| cov_gender| cov_age| cov_gpa,item_response_warehouse_9,FALSE,0.1374,0.5996,0.5996,0,0.3571,3
 oanh_2024_ctsq,11734,5,173,34,67.8265895953757,345.117647058824,1.99489969398164,id| item| resp| wave| cov_age| cov_gender| cov_residence,item_response_warehouse_9,TRUE,0.2016,0.3474,0.3474,0,0.0173,3
@@ -7911,6 +8060,12 @@ PEMAIW_Qiu_2020_MEQ,33264,6,1117,30,29.7797672336616,1108.8,0.99265890778872,id|
 PEMAIW_Qiu_2020_MLQ,10748,7,1078,10,9.97031539888683,1074.8,0.997031539888683,id| item| resp| cov_group,item_response_warehouse,FALSE,0.2533,0.3106,0.3765,0,0,0
 PEMAIW_Qiu_2020_PANAS,21611,5,1084,20,19.9363468634686,1080.55,0.996817343173432,id| item| resp| cov_group,item_response_warehouse,FALSE,0.4619,0.3137,0.3137,0,0,0
 PEMAIW_Qiu_2020_SWLS,5457,7,1092,5,4.99725274725275,1091.4,0.99945054945055,id| item| resp| cov_group,item_response_warehouse,FALSE,0.1797,0.6979,0.6979,0,0,0
+pena_2024_anps_seeking_sadness,1547,4,129,12,11.9922480620155,128.916666666667,0.999354005167959,id| item| resp| cov_age| cov_education,item_response_warehouse_13,FALSE,0.4469,0.1999,0.2293,0,0.5349,2
+pena_2024_ders18,2322,5,129,18,18,129,1,id| item| resp| cov_age| cov_education,item_response_warehouse_13,FALSE,0.2287,0.4781,0.4781,0,0.5349,2
+pena_2024_fsii,645,5,129,5,5,129,1,id| item| resp| cov_age| cov_education,item_response_warehouse_13,FALSE,0.0291,0.7777,0.7777,0.8,0.5349,2
+pena_2024_hopelessness,2317,2,129,18,17.9612403100775,128.722222222222,0.997846683893195,id| item| resp| cov_age| cov_education,item_response_warehouse_13,FALSE,0.938,0.0594,0.1844,0.2222,0.5349,2
+pena_2024_mspss,1548,7,129,12,12,129,1,id| item| resp| cov_age| cov_education,item_response_warehouse_13,FALSE,0.2506,0.6522,0.6522,0,0.5349,2
+pena_2024_phq9,1161,4,129,9,9,129,1,id| item| resp| cov_age| cov_education,item_response_warehouse_13,FALSE,0.416,0.5293,0.5293,0.1111,0.5349,2
 peng_2024_grit,2480,5,310,8,8,310,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_4,FALSE,0.1427,0.2989,0.2989,0,0.0032,2
 peng_2024_language_boredom,4030,5,310,13,13,310,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_4,FALSE,0.0984,0.7564,0.7564,0,0.0032,2
 peng_2024_language_enjoyment,3410,5,310,11,11,310,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_4,FALSE,0.421,0.5998,0.5998,0,0.0032,2
@@ -8337,6 +8492,10 @@ project_kids_wj_spell_wave,27696,2,733,88,37.7844474761255,314.727272727273,0.42
 project_kids_wj_wa_grade,32468,2,842,32,38.5605700712589,1014.625,1.20501781472684,id| item| resp| wave| treat| cov_project,item_response_warehouse,TRUE,0.928,0.3183,0.3183,0.0938,0,0
 project_kids_wj_wa_wave,106473,2,2760,96,38.5771739130435,1109.09375,0.401845561594203,id| item| resp| wave| treat| cov_project,item_response_warehouse,TRUE,1,0.408,0.4385,0.1354,0,0
 project_kids_wj_wf,22512,2,1470,76,15.3142857142857,296.210526315789,0.201503759398496,id| item| resp| wave| treat| cov_project,item_response_warehouse,TRUE,1,0.3439,0.388,0.1974,0,0
+prokop_2026_partner_disgust,9849,7,201,49,49,201,1,id| item| resp| cov_sex| cov_age| cov_relationship_years| cov_wave,item_response_warehouse_13,TRUE,0.2819,0.7192,0.7192,0,0.1393,2
+prokop_2026_partner_habits,9849,2,201,49,49,201,1,id| item| resp| cov_sex| cov_age| cov_relationship_years| cov_wave,item_response_warehouse_13,TRUE,0.7562,0.3001,0.3001,0.0204,0.1393,2
+prokop_2026_partner_satisfaction,804,7,201,4,4,201,1,id| item| resp| cov_sex| cov_age| cov_relationship_years| cov_wave,item_response_warehouse_13,TRUE,0.0829,0.8256,0.8256,0,0.1393,2
+prokop_2026_pathogen_disgust,1407,7,201,7,7,201,1,id| item| resp| cov_sex| cov_age| cov_relationship_years| cov_wave,item_response_warehouse_13,TRUE,0.267,0.5316,0.5316,0,0.1393,2
 promis1acpa_pain_behavior,33444,6,817,42,40.9351285189719,796.285714285714,0.974645917118377,id| item| resp| cov_age| cov_gender| cov_hispanic| cov_education,item_response_warehouse_12,FALSE,0.4305,0.45,0.45,0,0.1995,4
 promis1acpa_pain_interference,40902,5,908,47,45.0462555066079,870.255319148936,0.958430968225701,id| item| resp| cov_age| cov_gender| cov_hispanic| cov_education,item_response_warehouse_12,FALSE,0.4565,0.5731,0.5731,0,0.1861,4
 promis1acpa_pain_quality,27625,6,757,41,36.4927344782034,673.780487804878,0.890066694590328,id| item| resp| cov_age| cov_gender| cov_hispanic| cov_education,item_response_warehouse_12,FALSE,0.601,0.4693,0.4693,0,0.2114,4
@@ -8853,6 +9012,8 @@ roostika_2025_regret,4419,7,1473,3,3,1473,1,id| item| resp,item_response_warehou
 roostika_2025_sp,7365,7,1473,5,5,1473,1,id| item| resp,item_response_warehouse_10,FALSE,0.1211,0.5965,0.5965,0,0,0
 roostika_2025_ul,7365,7,1473,5,5,1473,1,id| item| resp,item_response_warehouse_10,FALSE,0.1001,0.6083,0.6083,0,0,0
 roostika_2025_ve,4419,7,1473,3,3,1473,1,id| item| resp,item_response_warehouse_10,FALSE,0.0089,0.7705,0.7705,0,0,0
+rosa_2018_cns,2801,5,216,13,12.9675925925926,215.461538461538,0.997507122507122,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.24,0.4744,0.4744,0,0.0787,2
+rosa_2018_peb,2146,5,216,10,9.93518518518519,214.6,0.993518518518519,id| item| resp| cov_age| cov_gender,item_response_warehouse_13,FALSE,0.7196,0.4886,0.4886,0.1,0.0787,2
 rosado_2026_eureka,1265,5,115,11,11,115,1,id| item| resp| cov_section,item_response_warehouse_5,FALSE,0.2543,0.4451,0.4451,0,0,0
 rosas_2010_emotional_intelligence,9598,4,160,60,59.9875,159.966666666667,0.999791666666667,id| item| resp| cov_sex| cov_school_type| cov_school_management| cov_school,item_response_warehouse_7,FALSE,0.6063,0.2761,0.2952,0,0,2
 Rosenberg_fadplus_goto2021,8020,4,802,10,10,802,1,id| cov_age| cov_gender| item| resp,item_response_warehouse,FALSE,0.2232,-0.0681,0.1046,0,0.0212,2
@@ -8919,6 +9080,10 @@ ruiz_parra_2023_rfq8,4836,7,605,8,7.99338842975207,604.5,0.999173553719008,id| i
 ruiz_parra_2023_scl90r,26369,5,293,90,89.9965870307167,292.988888888889,0.999962078119075,id| item| resp,item_response_warehouse_3,FALSE,0.4906,0.6086,0.6086,0.0333,0,0
 ruiz_parra_2023_tas20,6478,6,324,20,19.9938271604938,323.9,0.999691358024692,id| item| resp,item_response_warehouse_3,FALSE,0.6012,0.3141,0.4042,0,0,0
 ruizjimenez_2026_health_eval,14412,10,1201,12,12,1201,1,id| item| resp| cov_sex| cov_age| cov_region| cov_education| cov_card_version,item_response_warehouse_9,FALSE,0.5152,0.5718,0.5718,0,0.045,4
+rumangkit_2024_fashion_brand_equity,452,5,113,4,4,113,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.0155,0.7533,0.7533,0,0.0088,2
+rumangkit_2024_fashion_parasocial,452,5,113,4,4,113,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.0752,0.686,0.686,0,0.0088,2
+rumangkit_2024_fashion_purchase,452,4,113,4,4,113,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.0442,0.7573,0.7573,0,0.0088,2
+rumangkit_2024_fashion_smm,1130,5,113,10,10,113,1,id| item| resp| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.1504,0.6171,0.6171,0,0.0088,2
 rumangkit_2024_green_awareness,417,5,210,2,1.98571428571429,208.5,0.992857142857143,id| item| resp| cov_gender| cov_age_group| cov_education,item_response_warehouse_9,FALSE,0.0493,0.7693,0.7693,0,0.081,3
 rumangkit_2024_green_marketing_mix,1686,5,211,8,7.99052132701422,210.75,0.998815165876777,id| item| resp| cov_gender| cov_age_group| cov_education,item_response_warehouse_9,FALSE,0.3685,0.5308,0.5308,0,0.0806,3
 rumangkit_2024_green_purchase_intention,629,5,210,3,2.9952380952381,209.666666666667,0.998412698412699,id| item| resp| cov_gender| cov_age_group| cov_education,item_response_warehouse_9,FALSE,0.1202,0.7045,0.7045,0,0.081,3
@@ -9069,6 +9234,9 @@ safdar_2024_cpc,1060,5,265,4,4,265,1,id| item| resp| cov_gender| cov_education| 
 safdar_2024_folp,795,5,265,3,3,265,1,id| item| resp| cov_gender| cov_education| cov_age| cov_experience,item_response_warehouse_11,FALSE,0.0415,0.5569,0.5569,0,0.0528,3
 safdar_2024_knowledge_hiding,3180,5,265,12,12,265,1,id| item| resp| cov_gender| cov_education| cov_age| cov_experience,item_response_warehouse_11,FALSE,0.2755,0.534,0.534,0,0.0528,3
 safdar_2024_pop,3975,5,265,15,15,265,1,id| item| resp| cov_gender| cov_education| cov_age| cov_experience,item_response_warehouse_11,FALSE,0.3434,0.2382,0.2446,0,0.0528,3
+safitri_2026_fomo,750,5,150,5,5,150,1,id| item| resp,item_response_warehouse_13,FALSE,0.1217,0.4925,0.4925,0,0,0
+safitri_2026_impulse_buying,750,5,150,5,5,150,1,id| item| resp,item_response_warehouse_13,FALSE,0.1133,0.427,0.427,0,0,0
+safitri_2026_social_media,750,5,150,5,5,150,1,id| item| resp,item_response_warehouse_13,FALSE,0.045,0.6,0.6,0,0,0
 safiye_2023_mbi,18106,7,823,22,22,823,1,id| item| resp| cov_gender| cov_age| cov_education| cov_marital_status| cov_length_of_service,item_response_warehouse_3,FALSE,0.6754,0.3375,0.4034,0,0.1239,4
 safiye_2023_rfq,6584,7,823,8,8,823,1,id| item| resp| cov_gender| cov_age| cov_education| cov_marital_status| cov_length_of_service,item_response_warehouse_3,FALSE,0.3761,0.4459,0.4886,0,0.1239,4
 sahin_2026_ai_attitudes,2352,5,196,12,12,196,1,id| item| resp| cov_study| cov_age| cov_gender| cov_education| cov_income,item_response_warehouse_6,FALSE,0.4732,0.3885,0.3885,0,0.4031,4
@@ -9277,10 +9445,13 @@ sd3ypl_klimczak_2019_ses,3250,4,325,10,10,325,1,id| cov_gender| cov_age| cov_gra
 sd4_silvia_2025,14796,5,530,28,27.9169811320755,528.428571428571,0.997035040431267,id| cov_age| cov_gender| cov_edu| item| resp,item_response_warehouse_2,FALSE,0.5382,0.4613,0.4613,0,0.034,2
 sds,6149,6,473,13,13,473,1,resp| item| id,item_response_warehouse,FALSE,0.2093,0.3261,0.3261,0,0,0
 sebayang_2025_adoption,1000,5,200,5,5,200,1,id| item| resp,item_response_warehouse_9,FALSE,0.015,0.7814,0.7814,0,0,0
+sebayang_2025_body_shaming,484,5,121,4,4,121,1,id| item| resp,item_response_warehouse_13,FALSE,0.0434,0.5882,0.5882,0,0,0
 sebayang_2025_perceived_ease_of_use,800,5,200,4,4,200,1,id| item| resp,item_response_warehouse_9,FALSE,0.0775,0.7241,0.7241,0,0,0
 sebayang_2025_perceived_usefulness,800,5,200,4,4,200,1,id| item| resp,item_response_warehouse_9,FALSE,0.0825,0.7239,0.7239,0,0,0
 sebayang_2025_privacy_risk,600,5,200,3,3,200,1,id| item| resp,item_response_warehouse_9,FALSE,0.085,0.6661,0.6661,0,0,0
+sebayang_2025_self_esteem,363,5,121,3,3,121,1,id| item| resp,item_response_warehouse_13,FALSE,0.0393,0.5725,0.5725,0,0,0
 sebayang_2025_social_influence,800,5,200,4,4,200,1,id| item| resp,item_response_warehouse_9,FALSE,0.075,0.7213,0.7213,0,0,0
+sebayang_2025_tiktok_use,484,5,121,4,4,121,1,id| item| resp,item_response_warehouse_13,FALSE,0.1178,0.5701,0.5701,0,0,0
 sedu_2023_esdiag_g03_lp,115620,2,10298,40,11.2274228005438,2890.5,0.280685570013595,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.4276,0.3795,0.3795,0,0,1
 sedu_2023_esdiag_g03_mt,115355,2,10277,40,11.2245791573416,2883.875,0.280614478933541,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.6411,0.366,0.366,0.05,0,1
 sedu_2023_esdiag_g04_lp,121135,2,10867,40,11.1470507039661,3028.375,0.278676267599153,id| item| resp| resp_raw| wave| cov_year| cov_round| cov_booklet| cov_mode| cov_female,item_response_warehouse_12,TRUE,0.5075,0.368,0.368,0,0,1
@@ -9407,6 +9578,11 @@ sestino_2023_brand_personality_appeal,1596,7,399,4,4,399,1,id| item| resp| cov_s
 sestino_2023_involvement,1596,7,399,4,4,399,1,id| item| resp| cov_stimulus| cov_study,item_response_warehouse_10,FALSE,0.0902,0.8684,0.8684,0,0,0
 sestino_2023_status_consumption,1995,7,399,5,5,399,1,id| item| resp| cov_stimulus| cov_study,item_response_warehouse_10,FALSE,0.0702,0.8667,0.8667,0,0,0
 sestino_2023_willingness_to_buy,1197,7,399,3,3,399,1,id| item| resp| cov_stimulus| cov_study,item_response_warehouse_10,FALSE,0.0923,0.8684,0.8684,0,0,0
+setiawan_2025_robot_brand_love,1000,5,250,4,4,250,1,id| item| resp,item_response_warehouse_13,FALSE,0.041,0.7776,0.7776,0,0,0
+setiawan_2025_robot_experience_value,3250,5,250,13,13,250,1,id| item| resp,item_response_warehouse_13,FALSE,0.158,0.7344,0.7344,0,0,0
+setiawan_2025_robot_intention,1000,5,250,4,4,250,1,id| item| resp,item_response_warehouse_13,FALSE,0.075,0.7602,0.7602,0,0,0
+setiawan_2025_robot_novelty,750,5,250,3,3,250,1,id| item| resp,item_response_warehouse_13,FALSE,0.05,0.6386,0.6386,0,0,0
+setiawan_2025_robot_satisfaction,750,5,250,3,3,250,1,id| item| resp,item_response_warehouse_13,FALSE,0.048,0.7293,0.7293,0,0,0
 setiawan_2026_brand_trust,925,4,185,5,5,185,1,id| item| resp| cov_age_group| cov_gender| cov_zero_variance,item_response_warehouse_9,FALSE,0.045,0.7891,0.7891,0,0,2
 setiawan_2026_cybersecurity_behaviour,4660,4,233,20,20,233,1,id| item| resp| itemcov_focus_area| cov_sex| cov_marital_status| cov_highest_qualification| cov_school_level| cov_subject_taught| cov_school_location| cov_home_location| cov_school_management| cov_province| cov_ict_training| cov_ict_training_level| cov_cyber_training| cov_cyber_training_provider| cov_school_wifi,item_response_warehouse_8,FALSE,0.2933,0.6597,0.6597,0,0,3
 setiawan_2026_cybersecurity_ethics,4660,4,233,20,20,233,1,id| item| resp| itemcov_focus_area| cov_sex| cov_marital_status| cov_highest_qualification| cov_school_level| cov_subject_taught| cov_school_location| cov_home_location| cov_school_management| cov_province| cov_ict_training| cov_ict_training_level| cov_cyber_training| cov_cyber_training_provider| cov_school_wifi,item_response_warehouse_8,FALSE,0.1016,0.8127,0.8127,0,0,3
@@ -9528,6 +9704,7 @@ shorbaji_2026_switch_to_manual,1893,7,631,3,3,631,1,id| item| resp| cov_age| cov
 shorbaji_2026_trust,1893,7,631,3,3,631,1,id| item| resp| cov_age| cov_gender| cov_condition| cov_study,item_response_warehouse_10,FALSE,0.0061,0.5177,0.5177,0,0.0269,2
 short_dark_triad,490436,5,18192,27,26.9588830255057,18164.2962962963,0.998477149092804,id| item| resp,item_response_warehouse,FALSE,0.5139,0.375,0.4647,0,0,0
 shorttripm_silvia_2025,17202,4,1151,15,14.9452649869679,1146.8,0.99635099913119,id| cov_age| cov_gender| cov_edu| item| resp,item_response_warehouse_2,FALSE,0.4861,0.3067,0.3067,0,0.02,2
+shrestha_2021_olbi_s,3664,4,229,16,16,229,1,id| item| resp| cov_age| cov_gender| cov_year,item_response_warehouse_13,FALSE,0.3959,0.3743,0.3806,0,0.0175,2
 shu_2024_gad7,8330,4,1190,7,7,1190,1,id| item| resp,item_response_warehouse_4,FALSE,0.0686,0.7652,0.7652,0,0,0
 shu_2024_phq9,10710,4,1190,9,9,1190,1,id| item| resp,item_response_warehouse_4,FALSE,0.0751,0.6785,0.6785,0,0,0
 shu_2025_translation_add,3162,5,1054,3,3,1054,1,id| item| resp| cov_gender| cov_age,item_response_warehouse,FALSE,0.1805,0.06,0.06,0,0.0019,2
@@ -9651,6 +9828,7 @@ sme_2017_psp_g09_portuguese,7077773,2,236245,690,29.9594615759064,10257.64202898
 sme_2017_psp_g09_science,7000603,2,228662,697,30.6155067304581,10043.9067431851,0.0439246868442727,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.7927,0.2282,0.2335,0,0,0
 sme_2018_psp_g02_math,5602648,2,236535,316,23.6863381740546,17729.8987341772,0.0749567663735904,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.9729,0.3714,0.3762,0.0253,0,0
 sme_2018_psp_g02_portuguese,5521815,2,231465,318,23.8559393428812,17364.1981132075,0.0750186771788717,id| item| resp| resp_raw| wave| cov_year| cov_booklet,item_response_warehouse_12,TRUE,0.7571,0.3798,0.3798,0,0,0
+smederevac_2026_pdsq,114750,2,918,125,125,918,1,id| item| resp| cluster_id| cov_age| cov_sex| cov_education| cov_zygosity_dna| cov_zygosity_questionnaire,item_response_warehouse_13,FALSE,0.476,0.4137,0.4137,0.232,0.0512,3
 smirnov_2025_enrollment_motives,13937,2,1267,11,11,1267,1,id| item| resp| cov_gender| cov_marital_status| cov_field_of_study| cov_study_form| cov_funding| cov_leading_university| cov_trajectory| cov_employment_status| cov_career_aspirations| cov_satisfaction,item_response_warehouse_5,FALSE,0.8279,0.183,0.2173,0.0909,0,3
 smith_2022_expressive_partisan,10747,5,1374,8,7.8216885007278,1343.375,0.977711062590975,id| item| resp| cov_age| cov_female| cov_race_ethnicity| cov_region| cov_educ| cov_income| cov_party_id,item_response_warehouse_5,FALSE,0.2758,0.6857,0.6857,0,0.3326,5
 smith_2022_negative_partisan,6345,5,1313,5,4.83244478293983,1269,0.966488956587967,id| item| resp| cov_age| cov_female| cov_race_ethnicity| cov_region| cov_educ| cov_income| cov_party_id,item_response_warehouse_5,FALSE,0.0925,0.6876,0.6876,0,0.342,5
@@ -9663,6 +9841,8 @@ smpi_lorenzoluaces_2020_smpi,11676,5,487,24,23.9753593429158,486.5,0.99897330595
 sned_bendall_2024,4806,10,801,6,6,801,1,id| cov_completion_time_s| cov_age| cov_gender| cov_ethnicity| cov_countryofbirth| cov_countryofresidence| cov_nationality| cov_education| item| resp,item_response_warehouse,FALSE,0.2272,0.4074,0.4596,0,0.8265,5
 sobczak_2024_bmast,5650,2,565,10,10,565,1,id| item| resp| cov_sex| cov_age| cov_study_year| cov_study_type,item_response_warehouse_5,FALSE,0.4832,0.2507,0.2507,0.7,0.023,2
 sobczak_2024_dddt,6780,5,565,12,12,565,1,id| item| resp| cov_sex| cov_age| cov_study_year| cov_study_type,item_response_warehouse_5,FALSE,0.2482,0.5393,0.5393,0,0.023,2
+sobko_2019_cni_ppc,3880,5,194,20,20,194,1,id| item| resp| cov_child_gender| cov_child_age| cov_respondent,item_response_warehouse_13,FALSE,0.3595,0.6539,0.6539,0,0,1
+sobko_2019_sdq,4850,3,194,25,25,194,1,id| item| resp| cov_child_gender| cov_child_age| cov_respondent,item_response_warehouse_13,FALSE,0.7113,0.1199,0.3126,0,0,1
 social_media_godard_2026_msfu,6369,7,646,12,9.85913312693499,530.75,0.821594427244582,id| item| resp,item_response_warehouse_2,FALSE,0.624,0.3075,0.3075,0,0,0
 social_media_godard_2026_paum,8481,5,646,16,13.1284829721362,530.0625,0.820530185758514,id| item| resp,item_response_warehouse_2,FALSE,0.5478,0.2588,0.2588,0,0,0
 socialstereotype_hughes_2025_judgement,14527,11,312,12,46.5608974358974,1210.58333333333,3.88007478632479,id| rater| cov_group| cov_age| cov_sex| cov_sex_open| cov_ethnicity| cov_income| cov_edu| cov_occupation| item| resp,item_response_warehouse,FALSE,0.3179,0.0955,0.1189,0,0.9263,5
@@ -9737,6 +9917,8 @@ song_2026_satisfaction,2550,7,850,3,3,850,1,id| item| resp| cov_condition| cov_a
 song_2026_self_efficacy,5190,4,519,10,10,519,1,id| item| resp,item_response_warehouse_9,FALSE,0.054,0.5648,0.5648,0,0,0
 song_2026_trust,7650,7,850,9,9,850,1,id| item| resp| cov_condition| cov_age| cov_gender| cov_education| cov_nev_experience| cov_brand| cov_ai_usage_freq| cov_trip_duration,item_response_warehouse_10,FALSE,0.0257,0.7658,0.7658,0,0.0506,3
 song_2026_unease,7650,7,850,9,9,850,1,id| item| resp| cov_condition| cov_age| cov_gender| cov_education| cov_nev_experience| cov_brand| cov_ai_usage_freq| cov_trip_duration,item_response_warehouse_10,FALSE,0.2445,0.1222,0.5548,0,0.0506,3
+sorensen_2022_cesdc4,753,4,112,4,6.72321428571429,188.25,1.68080357142857,id| item| resp| wave| cov_age| cov_gender,item_response_warehouse_13,TRUE,0.7619,0.1121,0.2815,0,0.0089,2
+sorensen_2022_scl6,1122,5,112,6,10.0178571428571,187,1.66964285714286,id| item| resp| wave| cov_age| cov_gender,item_response_warehouse_13,TRUE,0.1847,0.5587,0.5587,0,0.0089,2
 soressa_2024_dam_attitudes,9796,5,316,31,31,316,1,id| item| resp,item_response_warehouse_8,FALSE,0.5491,0.3534,0.3574,0,0,0
 sorokowska_2024_cfns_parent_report,2068,7,259,8,7.98455598455598,258.5,0.998069498069498,id| item| resp| cov_age| cov_sex,item_response_warehouse_10,FALSE,0.1282,-0.0742,0.0956,0,0.0077,2
 sorokowska_2024_cfpq,12310,6,258,48,47.7131782945736,256.458333333333,0.994024547803618,id| item| resp| cov_age| cov_sex,item_response_warehouse_10,FALSE,0.5393,0.1815,0.1942,0,0.0078,2
@@ -10194,8 +10376,10 @@ sun_2018_self_esteem,3090,7,309,10,10,309,1,id| item| resp| cov_gender| cov_age|
 sun_2018_ssei,3030,7,303,10,10,303,1,id| item| resp| cov_gender| cov_age| cov_education| cov_money_to_self,item_response_warehouse_6,FALSE,0.5341,0.5781,0.5781,0,0.2409,3
 sun_2018_trust,1236,7,309,4,4,309,1,id| item| resp| cov_gender| cov_age| cov_education,item_response_warehouse_6,FALSE,0.2708,0.324,0.4744,0,0.2201,3
 sun_2021_blockchain_loan_adoption,4440,7,296,15,15,296,1,id| item| resp,item_response_warehouse_3,FALSE,0.0777,0.3574,0.3574,0,0,0
+sun_2024_gad7,27272,4,3896,7,7,3896,1,id| item| resp| cov_age| cov_sex| cov_degree| cov_only_child,item_response_warehouse_13,FALSE,0.1091,0.8116,0.8116,0,0.0008,3
 sun_2024_innovation,843,7,281,3,3,281,1,id| item| resp,item_response_warehouse_4,FALSE,0.013,0.9166,0.9166,0,0,0
 sun_2024_performance_expectancy,843,7,281,3,3,281,1,id| item| resp,item_response_warehouse_4,FALSE,0.003,0.9582,0.9582,0,0,0
+sun_2024_phq9,35064,4,3896,9,9,3896,1,id| item| resp| cov_age| cov_sex| cov_degree| cov_only_child,item_response_warehouse_13,FALSE,0.1906,0.7283,0.7283,0,0.0008,3
 sun_2024_price_value,843,7,281,3,3,281,1,id| item| resp,item_response_warehouse_4,FALSE,0.0107,0.9621,0.9621,0,0,0
 sun_2024_risk,843,7,281,3,3,281,1,id| item| resp,item_response_warehouse_4,FALSE,0.0059,0.9217,0.9217,0,0,0
 sun_2024_task_tech_fit,843,7,281,3,3,281,1,id| item| resp,item_response_warehouse_4,FALSE,0.0231,0.9637,0.9637,0,0,0
@@ -10246,6 +10430,9 @@ suryanegara_2026_brand_engagement,3240,5,324,10,10,324,1,id| item| resp| cov_sit
 suryanegara_2026_brand_trust,1296,5,324,4,4,324,1,id| item| resp| cov_site| cov_age_group| cov_sex| cov_education| cov_monthly_expenditure,item_response_warehouse_9,FALSE,0.0131,0.6282,0.6282,0,0,3
 suryanegara_2026_omnichannel,3240,5,324,10,10,324,1,id| item| resp| cov_site| cov_age_group| cov_sex| cov_education| cov_monthly_expenditure,item_response_warehouse_9,FALSE,0.017,0.642,0.642,0,0,3
 suryanegara_2026_servqual,7128,5,324,22,22,324,1,id| item| resp| cov_site| cov_age_group| cov_sex| cov_education| cov_monthly_expenditure,item_response_warehouse_9,FALSE,0.0316,0.557,0.557,0,0,3
+susilo_2026_ai_knowledge,2082,6,347,6,6,347,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0461,0.6161,0.6161,0,0,0
+susilo_2026_ai_perception,2082,6,347,6,6,347,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.3723,0.4956,0.4956,0,0,0
+susilo_2026_career_readiness,2082,6,347,6,6,347,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0277,0.7133,0.7133,0,0,0
 sutrisno_2025_ai_experience,3984,5,498,8,8,498,1,id| item| resp,item_response_warehouse_11,FALSE,0.2831,0.6165,0.6165,0,0,0
 sutrisno_2025_ke,2988,5,498,6,6,498,1,id| item| resp,item_response_warehouse_11,FALSE,0.1124,0.7952,0.7952,0,0,0
 sutrisno_2025_pk,3486,5,498,7,7,498,1,id| item| resp,item_response_warehouse_11,FALSE,0.1531,0.7222,0.7222,0,0,0
@@ -10315,6 +10502,8 @@ szigeti_2022_bpq,15987,5,618,26,25.868932038835,614.884615384615,0.9949589245705
 szigeti_2022_cesd,12267,4,618,20,19.8495145631068,613.35,0.99247572815534,id| item| resp| cov_source| cov_gender| cov_age| cov_partnered| cov_school_type| cov_weekly_hours,item_response_warehouse_7,FALSE,0.5952,0.3118,0.4157,0,0.0243,2
 szigeti_2022_eri_oc,3680,4,615,6,5.98373983739837,613.333333333333,0.997289972899729,id| item| resp| cov_source| cov_gender| cov_age| cov_partnered| cov_school_type| cov_weekly_hours,item_response_warehouse_7,FALSE,0.2162,0.3607,0.5323,0,0.0244,2
 szigeti_2022_mbi_es,5030,7,231,22,21.7748917748918,228.636363636364,0.989767807949626,id| item| resp| cov_source| cov_gender| cov_age| cov_partnered| cov_school_type| cov_weekly_hours,item_response_warehouse_7,FALSE,0.7962,0.221,0.3021,0,0.0823,2
+szucs_2020_bpni,4256,6,152,28,28,152,1,id| item| resp| cov_sample| cov_age| cov_sex| cov_education_years| cov_group,item_response_warehouse_13,FALSE,0.3947,0.588,0.588,0,0.4276,3
+szucs_2020_ffni,9178,5,153,60,59.9869281045752,152.966666666667,0.999782135076253,id| item| resp| cov_sample| cov_age| cov_sex| cov_education_years| cov_group,item_response_warehouse_13,FALSE,0.5123,0.3651,0.3804,0,0.4379,3
 szymanska_2017_child_representation,2528,11,316,8,8,316,1,id| item| resp| cov_parent_age| cov_parent_sex| cov_residence| cov_education| cov_child_age| cov_child_sex| cov_kindergarten_type,item_response_warehouse_6,FALSE,0.1177,0.604,0.604,0,0.4462,4
 szymanska_2017_parent_stress_coping,3853,11,257,15,14.9922178988327,256.866666666667,0.999481193255512,id| item| resp| cov_parent_age| cov_parent_sex| cov_residence| cov_education| cov_child_age| cov_child_sex| cov_kindergarten_type,item_response_warehouse_6,FALSE,0.6603,0.2542,0.3878,0,0.5214,4
 szymanska_2017_parenting_difficulty,2528,11,316,8,8,316,1,id| item| resp| cov_parent_age| cov_parent_sex| cov_residence| cov_education| cov_child_age| cov_child_sex| cov_kindergarten_type,item_response_warehouse_6,FALSE,0.218,0.8612,0.8612,0,0.4462,4
@@ -10498,6 +10687,7 @@ teriba_2026_mindset_intelligence,2104,6,263,8,8,263,1,id| item| resp| cov_age_ba
 teriba_2026_self_compassion,3151,5,263,12,11.9809885931559,262.583333333333,0.998415716096325,id| item| resp| cov_age_band| cov_gender| cov_race_ethnicity| cov_community_type| cov_school_type| cov_college_year| cov_ever_athletic_scholarship| cov_current_athletic_scholarship,item_response_warehouse_8,FALSE,0.1274,0.3039,0.3039,0,0.019,2
 teriba_2026_sport_satisfaction,4206,7,263,16,15.9923954372624,262.875,0.999524714828897,id| item| resp| cov_age_band| cov_gender| cov_race_ethnicity| cov_community_type| cov_school_type| cov_college_year| cov_ever_athletic_scholarship| cov_current_athletic_scholarship,item_response_warehouse_8,FALSE,0.0524,0.6762,0.6762,0,0.019,2
 teriba_2026_wellbeing_who5,1315,6,263,5,5,263,1,id| item| resp| cov_age_band| cov_gender| cov_race_ethnicity| cov_community_type| cov_school_type| cov_college_year| cov_ever_athletic_scholarship| cov_current_athletic_scholarship,item_response_warehouse_8,FALSE,0.054,0.6998,0.6998,0,0.019,2
+ternero_leon_2026_fluency_segments,3168,16,132,24,24,132,1,id| item| resp| exposure_sec| cov_age| cov_gender| cov_education_years| item_family,item_response_warehouse_13,FALSE,0.3899,0.5169,0.5169,0,0.6061,3
 teshome_2021_pss10,7980,5,798,10,10,798,1,id| item| resp| cov_sex| cov_age| cov_profession| cov_experience,item_response_warehouse_3,FALSE,0.3515,0.5007,0.5007,0,0.099,3
 test_taking_patterns_over_time,405252,3,1802,284,224.89012208657,1426.94366197183,0.791866627065389,resp| id| subtest| item| form,item_response_warehouse,FALSE,0.9245,0.1596,0.1726,0.007,0,0
 thai_2021_government_support,400,5,100,4,4,100,1,id| item| resp,item_response_warehouse_2,FALSE,0.1625,0.5434,0.5434,0,0,0
@@ -10895,7 +11085,9 @@ uti_newlands_2023_rutiiq,13500,11,240,42,56.25,321.428571428571,1.33928571428571
 uti_newlands_2023_uclals,6920,4,240,20,28.8333333333333,346,1.44166666666667,id| item| resp| wave| cov_redcap_id| cov_gender| cov_age| cov_country| cov_ethnicity| cov_ethnicity_gen| cov_english| cov_relationship| cov_ic| cov_antibiotics_current_uti| cov_antibiotics_prevent_uti| cov_antibiotics_non_uti| cov_supplement| cov_other_nonantibiotic| cov_time_exclude,item_response_warehouse_2,TRUE,0.2437,0.0435,0.1388,0,0.5417,5
 uti_newlands_2023_wpai,908,11,240,3,3.78333333333333,302.666666666667,1.26111111111111,id| item| resp| wave| cov_redcap_id| cov_gender| cov_age| cov_country| cov_ethnicity| cov_ethnicity_gen| cov_english| cov_relationship| cov_ic| cov_antibiotics_current_uti| cov_antibiotics_prevent_uti| cov_antibiotics_non_uti| cov_supplement| cov_other_nonantibiotic| cov_time_exclude| cov_wpai_hours_missed_health| cov_wpai_hours_missed_other| cov_wpai_hours_worked,item_response_warehouse_2,TRUE,0.385,0.4784,0.4784,0,0.5417,5
 uzdil_2023_soc13,15275,7,1175,13,13,1175,1,id| item| resp| cluster_id| cov_age| cov_sex| cov_academic_average| cov_grade| cov_lives_with| cov_family_income_band| cov_family_structure| cov_father_education| cov_mother_education,item_response_warehouse_8,FALSE,0.3885,0.3234,0.3234,0,0.0077,3
+valcarcel_2024_fluency_segments,2640,16,110,24,24,110,1,id| item| resp| exposure_sec| cov_age| cov_gender| cov_education_years| item_family,item_response_warehouse_13,FALSE,0.4467,0.5126,0.5126,0,0.7,3
 valdivia_2023_oms,8340,5,556,15,15,556,1,id| item| resp,item_response_warehouse_4,FALSE,0.6862,0.0873,0.1794,0,0,0
+valdiviamoreno_2026_essentialism,23160,100,193,120,120,193,1,id| item| resp| cov_age| cov_gender| itemcov_belief| itemcov_state,item_response_warehouse_13,FALSE,0.6858,0.2567,0.261,0,0.0622,2
 valence_kyrolainen_2021,156295,9,3600,1,43.4152777777778,156295,43.4152777777778,id| item| resp| resp_raw| rt| rater,item_response_warehouse_5,FALSE,0,0.6586,0.6586,0,0,0
 valenciano_2022_paqc,3009,5,430,7,6.99767441860465,429.857142857143,0.999667774086379,id| item| resp| cov_gender| cov_grade| cov_age,item_response_warehouse_7,FALSE,0.4186,0.375,0.375,0,0.0023,3
 valenzuela_2026_ai_attitudes_negative,2715,5,302,9,8.99006622516556,301.666666666667,0.998896247240618,id| item| resp| cov_age,item_response_warehouse_10,FALSE,0.4214,0.3953,0.3953,0,0.0033,1
@@ -11030,6 +11222,10 @@ villarrealzegarra_2025_heas,7488,4,576,13,13,576,1,id| item| resp| cov_age,item_
 villarrealzegarra_2025_phq4,2304,4,576,4,4,576,1,id| item| resp| cov_age,item_response_warehouse_9,FALSE,0.0266,0.8643,0.8643,0,0.0087,1
 villarrealzegarra_2026_esep,6444,5,537,12,12,537,1,id| item| resp,item_response_warehouse_13,FALSE,0.1029,0.9031,0.9031,0,0,0
 vinasvelazquez_2022_vsabhc,47699,6,1166,37,40.9082332761578,1289.16216216216,1.10562792638264,id| item| resp| wave| cov_age| cov_sex| cov_country,item_response_warehouse_6,TRUE,0.4276,0.165,0.165,0,0.0223,3
+vo_2026_fashion_fomo,1340,5,268,5,5,268,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.042,0.6124,0.6124,0,0,0
+vo_2026_impulse_buying,1340,5,268,5,5,268,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0961,0.5212,0.5212,0,0,0
+vo_2026_influencer_informativeness,1340,5,268,5,5,268,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0261,0.4304,0.4304,0,0,0
+vo_2026_influencer_parasocial,1072,5,268,4,4,268,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.055,0.5539,0.5539,0,0,0
 vocab_assessment_3_to_8_year_old_children,30212,2,581,52,52,581,1,cov_age_group| cov_age| itemcov_group| itemcov_aoa_german_comb| cov_gender| itemcov_german| itemcov_order| itemcov_source| subjid| chosencategory| chosenposition| targetword| chosenword| resp| rt| item| id,item_response_warehouse,FALSE,0.58,0.2074,0.2074,0.5769,0.8213,3
 vocabulary_iq,470369,2,12173,45,38.6403515977984,10452.6444444444,0.858674479951076,id| item| resp,item_response_warehouse,FALSE,0.4893,0.3241,0.3241,0.3111,0,0
 vocabulary_iq_survey,361632,5,12173,30,29.7077137928202,12054.4,0.990257126427339,id| item| resp,item_response_warehouse_7,FALSE,0.5505,0.1315,0.1517,0,0,0
@@ -11134,6 +11330,14 @@ wang_2026_ai_usefulness,1860,5,372,5,5,372,1,id| item| resp,item_response_wareho
 wang_2026_attitude,1500,5,500,3,3,500,1,id| item| resp| cov_gender| cov_age| cov_pedagogical_tenure,item_response_warehouse_3,FALSE,0.0165,0.5984,0.5984,0,0,2
 wang_2026_behavioral_intention,2500,5,500,5,5,500,1,id| item| resp| cov_gender| cov_age| cov_pedagogical_tenure,item_response_warehouse_3,FALSE,0.0365,0.7023,0.7023,0,0,2
 wang_2026_brbq,8194,5,241,34,34,241,1,id| item| resp| cov_sex| cov_age| cov_education| cov_marital_status| cov_riding_experience_years| cov_riding_purpose| cov_crashes_3y| cov_crashes_responsible_3y| cov_riding_hours_week,item_response_warehouse_9,FALSE,0.0892,0.5677,0.5677,0,0.361,4
+wang_2026_chatbot_ai_literacy,1496,5,374,4,4,374,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0495,0.7848,0.7848,0,0,0
+wang_2026_chatbot_attributes,1496,5,374,4,4,374,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0582,0.7346,0.7346,0,0,0
+wang_2026_chatbot_ease_of_use,1496,5,374,4,4,374,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0568,0.7415,0.7415,0,0,0
+wang_2026_chatbot_satisfaction,1496,5,374,4,4,374,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0361,0.7398,0.7398,0,0,0
+wang_2026_chatbot_tech_readiness,1496,5,374,4,4,374,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0368,0.7487,0.7487,0,0,0
+wang_2026_chatbot_trust,1496,5,374,4,4,374,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0862,0.7135,0.7135,0,0,0
+wang_2026_chatbot_usefulness,1496,5,374,4,4,374,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0782,0.7616,0.7616,0,0,0
+wang_2026_chatbot_value,1496,5,374,4,4,374,1,id| item| resp| cov_repeated_row,item_response_warehouse_13,FALSE,0.0254,0.7746,0.7746,0,0,0
 wang_2026_chatgpt_acceptance,6545,5,187,35,35,187,1,id| item| resp,item_response_warehouse_8,FALSE,0.5655,0.3862,0.3862,0,0,0
 wang_2026_cognitive_load,651,6,217,3,3,217,1,id| item| resp| cov_study| cov_age| cov_sex| cov_education| cov_tenure| cov_university,item_response_warehouse_5,FALSE,0.071,0.8027,0.8027,0,0.1613,4
 wang_2026_collegiate_sport_exp,4830,7,345,14,14,345,1,id| item| resp| cov_sex| cov_age,item_response_warehouse_10,FALSE,0.0304,0.8358,0.8358,0,0,2
@@ -11437,6 +11641,10 @@ wu_2025_streaming_perceived_value,4048,7,506,8,8,506,1,id| item| resp| cov_age| 
 wu_2025_streaming_performance_exp,4554,7,506,9,9,506,1,id| item| resp| cov_age| cov_education| cov_employment_status| cov_gender| cov_monthly_income,item_response_warehouse_8,FALSE,0.024,0.7543,0.7543,0,0.0178,4
 wu_2025_streaming_social_influence,4048,7,506,8,8,506,1,id| item| resp| cov_age| cov_education| cov_employment_status| cov_gender| cov_monthly_income,item_response_warehouse_8,FALSE,0.0181,0.7479,0.7479,0,0.0178,4
 wu_2025_streaming_subscription_intent,4048,7,506,8,8,506,1,id| item| resp| cov_age| cov_education| cov_employment_status| cov_gender| cov_monthly_income,item_response_warehouse_8,FALSE,0.0138,0.7565,0.7565,0,0.0178,4
+wulf_2020_twitch_enjoyment,1255,5,251,5,5,251,1,id| item| resp| cov_chat_condition| cov_addressing_condition| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.0528,0.8303,0.8303,0,0,2
+wulf_2020_twitch_manip_check,2008,5,251,8,8,251,1,id| item| resp| cov_chat_condition| cov_addressing_condition| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.1843,0.5805,0.5805,0,0,2
+wulf_2020_twitch_norms,1502,5,251,6,5.98406374501992,250.333333333333,0.99734395750332,id| item| resp| cov_chat_condition| cov_addressing_condition| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.4793,0.5462,0.5462,0,0,2
+wulf_2020_twitch_parasocial,1506,5,251,6,6,251,1,id| item| resp| cov_chat_condition| cov_addressing_condition| cov_gender| cov_age,item_response_warehouse_13,FALSE,0.1892,0.7501,0.7501,0,0,2
 wunderlich_2024_cafqa,13517,5,1545,9,8.74886731391586,1501.88888888889,0.972096368212873,id| item| resp| cov_study| cov_self_reported_af| cov_estimated_false_alarms| cov_monthly_time_on_icu| cov_icu_experience| cov_profession,item_response_warehouse_13,FALSE,0.3566,0.3854,0.3854,0,0,1
 wunn_2026_cognitive_load,1248,5,156,8,8,156,1,id| item| resp| treat| cov_age| cov_sex,item_response_warehouse_5,FALSE,0.5208,0.2417,0.2655,0,0.0321,2
 wunn_2026_imi,1872,5,156,12,12,156,1,id| item| resp| treat| cov_age| cov_sex,item_response_warehouse_5,FALSE,0.609,0.3791,0.3791,0,0.0321,2
@@ -11609,7 +11817,18 @@ yang_2025_water_saving_place_identity,1212,7,404,3,3,404,1,id| item| resp| cov_g
 yang_2025_water_saving_subjective_norm,1212,7,404,3,3,404,1,id| item| resp| cov_gender| cov_age| cov_residence_years,item_response_warehouse_11,FALSE,0.0668,0.5978,0.5978,0,0.0718,2
 yang_2026_academic_dishonesty,13608,7,972,14,14,972,1,id| item| resp| cov_institution_type| cov_age| cov_gender| cov_major,item_response_warehouse_5,FALSE,0.2015,0.8034,0.8034,0,0.0041,3
 yang_2026_ai_adoption,2750,7,550,5,5,550,1,id| item| resp| cov_industry| cov_department| cov_gender| cov_age_band| cov_education| cov_tenure_band,item_response_warehouse_10,FALSE,0.0233,0.8503,0.8503,0,0.0036,3
+yang_2026_ai_anthropomorphism,1925,7,385,5,5,385,1,id| item| resp| cov_study| cov_age| cov_condition,item_response_warehouse_13,FALSE,0.0688,0.8345,0.8345,0,0.0182,1
+yang_2026_ai_anthropomorphism_s1,2256,5,376,6,6,376,1,id| item| resp| cov_study| cov_age,item_response_warehouse_13,FALSE,0.1383,0.4601,0.4601,0,0.0106,1
+yang_2026_ai_competence,3805,5,761,5,5,761,1,id| item| resp| cov_study| cov_age| cov_condition,item_response_warehouse_13,FALSE,0.0811,0.4849,0.4849,0,0.0066,1
+yang_2026_ai_deprivation,1880,6,376,5,5,376,1,id| item| resp| cov_study| cov_age,item_response_warehouse_13,FALSE,0.2399,0.4206,0.4206,0,0.0106,1
 yang_2026_ai_literacy,33048,7,972,34,34,972,1,id| item| resp| cov_institution_type| cov_age| cov_gender| cov_major,item_response_warehouse_5,FALSE,0.1672,0.8167,0.8167,0,0.0041,3
+yang_2026_ai_parasocial,8371,5,761,11,11,761,1,id| item| resp| cov_study| cov_age| cov_condition,item_response_warehouse_13,FALSE,0.3617,0.5307,0.5307,0,0.0066,1
+yang_2026_ai_self_dehumanization,3008,7,376,8,8,376,1,id| item| resp| cov_study| cov_age,item_response_warehouse_13,FALSE,0.6463,0.42,0.5332,0,0.0106,1
+yang_2026_ai_self_efficacy,4566,4,761,6,6,761,1,id| item| resp| cov_study| cov_age| cov_condition,item_response_warehouse_13,FALSE,0.0929,0.5201,0.5201,0,0.0066,1
+yang_2026_ai_threat,6020,7,602,10,10,602,1,id| item| resp| cov_study| cov_age| cov_condition,item_response_warehouse_13,FALSE,0.1755,0.6975,0.6975,0,0.0083,1
+yang_2026_ai_threat_s3,1590,7,159,10,10,159,1,id| item| resp| cov_study| cov_age| cov_condition,item_response_warehouse_13,FALSE,0.2002,0.7127,0.7127,0,0.0377,1
+yang_2026_ai_uncanny,2283,5,761,3,3,761,1,id| item| resp| cov_study| cov_age| cov_condition,item_response_warehouse_13,FALSE,0.0411,0.5156,0.5156,0,0.0066,1
+yang_2026_ai_warmth,2408,5,602,4,4,602,1,id| item| resp| cov_study| cov_age| cov_condition,item_response_warehouse_13,FALSE,0.108,0.4898,0.4898,0,0.0083,1
 yang_2026_appreciative_education,4598,5,209,22,22,209,1,id| item| resp| cov_gender| cov_education| cov_years_teaching| cov_school_runs_ae,item_response_warehouse_7,FALSE,0.1423,0.5923,0.6109,0,0.0048,2
 yang_2026_data_decision_capability,4400,7,550,8,8,550,1,id| item| resp| cov_industry| cov_department| cov_gender| cov_age_band| cov_education| cov_tenure_band,item_response_warehouse_10,FALSE,0.0064,0.8551,0.8551,0,0.0036,3
 yang_2026_digital_capabilities,2232,5,372,6,6,372,1,id| item| resp,item_response_warehouse_11,FALSE,0.0175,0.7531,0.7531,0,0,0
