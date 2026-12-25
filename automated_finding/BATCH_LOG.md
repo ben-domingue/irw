@@ -30579,3 +30579,5 @@ OSF vwmg4 (scale direction differs between blocks, undocumented); Zenodo 2454970
 `garciabacete_2023_*` (Met-D files), `wu_2024_*` and `carter_2021_*` (variable labels), `olivasosuna_2024_*` (French in the .xlsx), `fatur_2026_*` (codebooks), `krutli_2016_*` (screenshots), `fang_2026_*` (PDF).
 
 **QC:** `irw-validate --profile upload` passes on 84/84; `irw_lint_covariates` reports nothing; covariate label harvest run for the .sav scripts except `hou_2017_*` (Dryad needs a browser download; its only covariate is age).
+
+**Uploaded 2026-12-25 by Claude** (Ben: "you can upload things when appropriate"): 84 tables to the item_response_warehouse_13 draft and 1 item text table to the irw_text_4 draft, all row-count verified. Ben publishes.
