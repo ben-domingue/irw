@@ -577,6 +577,7 @@ czajkowski_2019_social_norm_recycling,choice,choice,Choice between three waste c
 czajkowski_2020_higher_education,choice,choice,Respondents were asked to select the preferred alternative (paraphrase),no,,,,,,
 czajkowski_2022_outdoor_ads,choice,choice,"Spośród przedstawionych w tabeli wariantów proszę wskazać ten, który uważa Pan(i) za najlepszy dla siebie i swojego gospodarstwa domowego.",no,,,,,,
 czajkowski_2022_outdoor_ads_popular,choice,choice,"Spośród przedstawionych w tabeli wariantów proszę wskazać ten, który uważa Pan(i) za najbardziej popularny wśród wszystkich mieszkańców Warszawy.",no,,,,,,
+czajkowski_2024_internet_offers,rating,rating,"Which of the offerings in the table below would you choose for yourself and your household, if these were the only ones available to you? (you can 'buy' more than one offer)",,0,1,Offer not picked,Offer picked,,
 czajkowski_2026_heritage_victoria,choice,choice,"Support protection of the place at the stated cost, or no protection (paraphrase)",yes,,,,,,
 czajkowski_2026_tatra_forests,choice,choice,Which option do you consider best for yourself and your household?,no,,,,,,
 czajkowski_2026_travel_time,choice,choice,"For each scenario, please indicate the option you consider most advantageous.",no,,,,,,

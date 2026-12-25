@@ -12079,6 +12079,18 @@ mistry_2022_hardship,cov_urban_rural,2,Rural
 miyagawa_2024_cs,cov_study,1,Study 1 (CSstudy1SPSSdatasetN573shared.sav)
 miyagawa_2024_cs,cov_study,2,Study 2 (CSStudy2SPSSN590datasetShared.sav)
 miyagawa_2024_cs,cov_study,3,Study 3 (CSstudy3Time1N579spssdatasetShared.sav and CSstudy3TestRetestN417.sav)
+mkhize_2025_cesdc,cov_home_afrikaans,0,No
+mkhize_2025_cesdc,cov_home_afrikaans,1,Yes
+mkhize_2025_cesdc,cov_home_english,0,No
+mkhize_2025_cesdc,cov_home_english,1,Yes
+mkhize_2025_cesdc,cov_home_xhosa,0,No
+mkhize_2025_cesdc,cov_home_xhosa,1,Yes
+mkhize_2025_phqa,cov_home_afrikaans,0,No
+mkhize_2025_phqa,cov_home_afrikaans,1,Yes
+mkhize_2025_phqa,cov_home_english,0,No
+mkhize_2025_phqa,cov_home_english,1,Yes
+mkhize_2025_phqa,cov_home_xhosa,0,No
+mkhize_2025_phqa,cov_home_xhosa,1,Yes
 modzelewska_2021_emo_neg,cov_chronic_illness,1,yes
 modzelewska_2021_emo_neg,cov_chronic_illness,2,no
 modzelewska_2021_emo_neg,cov_education,2,elementary

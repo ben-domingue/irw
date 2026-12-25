@@ -354,6 +354,12 @@ n_responses,n_participants,n_items,responses_per_participant,n_categories,table
 5486,1680,4,3.26547619047619,4,mthimkhulu_2023_pirls_reading_nom
 11190,1244,9,8.9951768488746,16,much_tte_2025_concentrationtask_nom
 21761,1244,20,17.4927652733119,1004,much_tte_2025_matrixreasoning_nom
+16999,680,25,24.9985294117647,5,mutmainna_2026_emcs_nom
+45180,981,30,46.0550458715596,5,mutmainna_2026_fci_nom
+24065,587,41,40.9965928449744,8,mutmainna_2026_flipcoin_nom
+40169,855,47,46.9812865497076,9,mutmainna_2026_fmce_nom
+14496,906,16,16,5,mutmainna_2026_mbt_nom
+21120,704,30,30,5,mutmainna_2026_rrmcs_nom
 5988,499,12,12,8,myszkowski_2018_spmls_nom
 25266,606,72,41.6930693069307,3,navarrete_2023_policy_brazil_nom
 120755,1629,120,74.1282995702885,3,navarrete_2023_policy_france_nom
@@ -481,6 +487,7 @@ n_responses,n_participants,n_items,responses_per_participant,n_categories,table
 543002,12173,75,44.6070812453791,668,vocabulary_iq_nom
 2298,121,21,18.9917355371901,53,voropaeva_2026_health_media_nom
 7438,311,30,23.9163987138264,110,wandji_2026_logic_mcq_nom
+6877,461,15,14.9175704989154,4,weil_2023_science_process_nom
 343276,9295,37,36.9312533620226,4,wilmer-mrmet-normative-data-set-2022_nom
 636480,17680,36,36,77,wilmer-rmet-normative-data-set-2022_nom
 23596,1501,384,15.7201865423051,4,zorowitz_2023_marsib_nom

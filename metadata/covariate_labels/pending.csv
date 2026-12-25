@@ -1,13 +1,1 @@
 table,covariate,code,label
-mkhize_2025_cesdc,cov_home_afrikaans,0,No
-mkhize_2025_cesdc,cov_home_afrikaans,1,Yes
-mkhize_2025_cesdc,cov_home_english,0,No
-mkhize_2025_cesdc,cov_home_english,1,Yes
-mkhize_2025_cesdc,cov_home_xhosa,0,No
-mkhize_2025_cesdc,cov_home_xhosa,1,Yes
-mkhize_2025_phqa,cov_home_afrikaans,0,No
-mkhize_2025_phqa,cov_home_afrikaans,1,Yes
-mkhize_2025_phqa,cov_home_english,0,No
-mkhize_2025_phqa,cov_home_english,1,Yes
-mkhize_2025_phqa,cov_home_xhosa,0,No
-mkhize_2025_phqa,cov_home_xhosa,1,Yes
