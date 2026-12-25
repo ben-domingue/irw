@@ -30554,3 +30554,28 @@ pone.0241480 (averages over raters). Already in IRW: OSF 5t4dg and nkbt9 (`schoe
 **Held (register rows added where there was none):** Technology Overload Scale (`lassila_2026_*`), the Machiavellian Personality Scale's amorality items (`stahl_2021_amorality`), Brief Pornography Screen and PGSI (`grubbs_2022_*`).
 **Not attempted, third-party scales with no grant looked for:** the other `stahl_2021_*`, `nowak_2020_*`, `pan_2026_*`, `robinson_2025_*`, `feldman_2020_*`, `ayalagodoy_2026_stars`, `barbier_2021_*`, `bradley_2020_*`,
 `tang_2025_rs_ktpl`, `wang_2018_driving_style`, `komarc_2020_*`, `kazemitabar_2021_*`, `scheffers_2017_*`. Where the wording is, is in each build script's header.
+
+## 2026-12-25f — on-hand leads, batch 5 (#4100): 84 tables from 30 deposits, on the shard 13 draft
+
+925,801 responses. Large multi-scale deposits first, from both 12-25 lead lists.
+
+**Built:** `garciabacete_2023_*` (12, GREI project, 12 deposits, one wave per instrument), `olivasosuna_2024_*` (12), `wu_2024_*` (8), `hou_2017_*` (8), `fatur_2026_*` (7), `ramirezcorrea_2026_*` (6),
+`lalot_2023_*` (5), `chavezvaca_2026_*` (5), `ubah_2026_*` (3), `mamcarz_2026_*` (3), `popa_2023_*` (3), `jooste_2026_*` (2), `jurickova_2026_*` (2), `leblond_2026_*` (2), `zeng_2026_cancer_*` (2),
+`ahsanuddin_2026_arabic_needs`, `carter_2021_dementia_attitudes`, `krutli_2016_allocation_fairness`, `fang_2026_practicum_emotions`.
+
+- Items deposited reverse-coded and turned back to the answer given: EQ-i:YV (12) and parenting (3), documented in the codebooks; SDQ 7, 11, 14, 21, 25, inferred from the subscale sums and item correlations;
+  `hou_2017_social_support`, `_loneliness`, `_personality`, identified by the item means used to fill gaps, which the recode missed. The script checks this item by item. LON10 has no filled cell and rests on its correlations and the standard key.
+- `hou_2017_*`: item-mean fills dropped. The first sample's file is not used: it records year and month of birth.
+- Scales left out because they were reverse-coded before deposit without saying which items: ACSI-28 and NEO (`jooste_2026`), SQS (`popa_2023`), illness uncertainty and coping (`zeng_2026_cancer`).
+- `lalot_2023_futures_consciousness` joins two studies whose files name the items differently; the match by position within subscale is explained in the script. CFC left out (unexplained codes 7-9).
+- Undocumented covariate codes are not carried over (`wu_2024`, `jurickova_2026`, `ramirezcorrea_2026`, `zeng_2026_cancer`). Areas, wards, schools and regions dropped.
+- figshare's API returned an empty licence for every deposit checked that day; the licences are from the DataCite record of each DOI.
+- `cov_repeated_row` flags 9 rows in `ubah_2026_*` and 2 in `ahsanuddin_2026_arabic_needs`.
+
+**Rejected:** Zenodo 18232529 (a second deposit of the `smith_2022_*` data; `red_up`'s twin check caught it before upload); figshare 33204063 (its text forbids use without permission); 32063565 and pone.0166140 (IP addresses);
+OSF vwmg4 (scale direction differs between blocks, undocumented); Zenodo 24549707 (37 of 355 respondents share all 30 answers with another); 19483484 (scales not identified).
+
+**Item text:** shipped for `ahsanuddin_2026_arabic_needs` (Indonesian from the deposit's codebook sheet, English by IRW). Not shipped elsewhere; each script header says why. Wording is at hand, rights not checked, for
+`garciabacete_2023_*` (Met-D files), `wu_2024_*` and `carter_2021_*` (variable labels), `olivasosuna_2024_*` (French in the .xlsx), `fatur_2026_*` (codebooks), `krutli_2016_*` (screenshots), `fang_2026_*` (PDF).
+
+**QC:** `irw-validate --profile upload` passes on 84/84; `irw_lint_covariates` reports nothing; covariate label harvest run for the .sav scripts except `hou_2017_*` (Dryad needs a browser download; its only covariate is age).

@@ -5408,11 +5408,6 @@ leblond_2026_self_efficacy,core,data/leblond_2026_physics_learning.py,2026-12-25
 mamcarz_2026_ai_attitude,core,data/mamcarz_2026_ai_self_efficacy.py,2026-12-25
 mamcarz_2026_ai_self_efficacy,core,data/mamcarz_2026_ai_self_efficacy.py,2026-12-25
 mamcarz_2026_self_congruence,core,data/mamcarz_2026_ai_self_efficacy.py,2026-12-25
-mayer_2023_expressive_partisanship,core,data/mayer_2023_partisanship.py,2026-12-25
-mayer_2023_negative_partisanship,core,data/mayer_2023_partisanship.py,2026-12-25
-mayer_2023_trust_institutions,core,data/mayer_2023_partisanship.py,2026-12-25
-mayer_2023_trust_people,core,data/mayer_2023_partisanship.py,2026-12-25
-mayer_2023_trust_scientists,core,data/mayer_2023_partisanship.py,2026-12-25
 olivasosuna_2024_child_rearing,core,data/olivasosuna_2024_france_attitudes.py,2026-12-25
 olivasosuna_2024_institutional_trust,core,data/olivasosuna_2024_france_attitudes.py,2026-12-25
 olivasosuna_2024_meaning_in_life,core,data/olivasosuna_2024_france_attitudes.py,2026-12-25

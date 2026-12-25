@@ -4,7 +4,10 @@
 
 Full write-up in `BATCH_LOG.md` (2026-12-25). Worktree `~/irw-wt/sweep-1225`.
 - [ ] Publish the item_response_warehouse_13 draft (Ben): 28 tables of this sweep.
-- [ ] `leads/onhand_profiled_2026-12-25.csv`: 271 deposits, 7 shipped, the rest to build from the top.
+- [ ] Batch 5 (`BATCH_LOG.md`, 2026-12-25f): publish with the same draft; the irw_text_4 draft gains `ahsanuddin_2026_arabic_needs__items`.
+- [ ] Issues-page line owed for `ahsanuddin_2026_arabic_needs` once live: the English item wording was written by IRW.
+- [ ] Rights check for item text of batch 5: `garciabacete_2023_*`, `olivasosuna_2024_*`, `fatur_2026_*`, `krutli_2016_allocation_fairness`.
+- [ ] `leads/onhand_profiled_2026-12-25.csv`: about 215 unworked. Skip further GREI waves of an instrument already built.
 - [ ] `leads/repos_leads_2026-12-25.csv`: 27 `good`, then worth_retrying and recoverable_format; 10 `pii_suspected` rows need the column read.
 - [ ] `human_review/human_review_zenodo_2026-12-25.csv`: unread.
 - [ ] **Dataverse, PsychArchives and Mendeley legs owed** for the 59 terms, and the rest of DataCite; no translations run yet.
