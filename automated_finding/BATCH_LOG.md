@@ -30476,3 +30476,22 @@ profiled by column. 271 look like item-level data: `leads/onhand_profiled_2026-1
 **QC:** `irw-validate --profile upload` passes on 28/28; `irw_lint_covariates` reports nothing.
 
 **Uploaded 2026-12-25 by Claude** (Ben: "you can upload things when appropriate"): 28 tables to the item_response_warehouse_13 draft, 28/28 row-count verified. Ben publishes.
+## 2026-12-25b — on-hand leads, batch 2 (#4100): 20 tables from 11 deposits, on the shard 13 draft
+
+From the top of the profiled on-hand list (`leads/onhand_profiled_2026-12-25.csv`, PR #4157), validation studies first, plus one deposit of the 12-25 repos sweep (Zenodo 13833970).
+
+**Built:** `he_2024_*` (2), `sutherland_2020_rs14`, `souza_2021_cpci`, `bouhnik_2017_genetic_testing_attitudes`, `tang_2025_rs_ktpl`, `malinakova_2021_*` (3), `mifune_2019_sdo16`,
+`bielinski_2018_temps_a`, `bradley_2020_*` (3), `slobodin_2025_*` (5), `michel_2024_bsi`.
+
+- `he_2024_*`: sample 2 only; 71 of sample 1's 36-item answer rows also appear in sample 2.
+- `bradley_2020_*`: the file runs 1 = strongly agree, the opposite of the article. Shipped as deposited, noted in the script.
+- `cov_repeated_row` flags later rows with the same varied answers: 13 in `souza_2021_cpci`, 3 in `mifune_2019_sdo16`, 1 each in `sutherland_2020_rs14`, `tang_2025_rs_ktpl`, `bouhnik_2017_genetic_testing_attitudes`.
+- `slobodin_2025_*`: the CERI block (not described in the article) and the Reading the Mind in the Eyes choices (no key) are not built.
+
+**Rejected:** pone.0241817 (57 of 380 older respondents repeat another respondent's TIPI answers); pone.0160059 (IRI items look already reversed, unverifiable); pone.0288216 (imputed decimals);
+pone.0241480 (averages over raters). Already in IRW: OSF 5t4dg and nkbt9 (`schoen_2021_bmtl`), dkrhy (`silvia_2021_bicb`).
+
+**Item text:** none shipped. Blocked by the rights register or copyright: BSI, DSES, PANAS, TAS-20, CPCI. Wording at hand, rights not checked: `tang_2025_rs_ktpl` and `bradley_2020_animal_attitude`
+(column headers), `bouhnik_2017_*` and `he_2024_excessive_celebrity_worship` (article tables). The rest have item numbers only.
+
+**QC:** `irw-validate --profile upload` passes on 20/20; `irw_lint_covariates` reports nothing.
