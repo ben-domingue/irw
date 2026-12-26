@@ -1,5 +1,14 @@
 # IRW Automated Finding — TODO
 
+## Second repos sweep 2026-12-26b (mode 3, 66 terms, #4100) — 95 tables built, not uploaded
+
+Full write-up in `BATCH_LOG.md` (2026-12-26b). CSVs in `~/irw-wt/sweep-1226b/automated_finding/irw_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [ ] Open warehouse shard 14 (shard 13 holds 957 of 1,000 tables), then upload the 95 tables and the 16 item text tables (`itemtext_output/`, batch `sweep_2026-12-26b` in `itemtext/mapping_verification.csv`).
+- [ ] Issues-page entries once the item text is live: `edora_2026_attitude`, `edora_2026_practice`, `olivasosuna_2024_eurosceptic` (sentences in the `public_note` column of `itemtext_provenance.csv`).
+- [ ] Ben's call: OSF bwzty (partners' first names in one file of several) and figshare 34943728 (depositor's note says access is restricted).
+- [ ] `leads/repos_leads_2026-12-26b.csv`: 26 unworked, mostly animal behaviour data; and `human_review/human_review_repos_2026-12-26b.csv` (17 rows), unread.
+- [ ] **PsychArchives, Dataverse and Mendeley legs owed** for the 66 terms.
+
 ## Sweep of 2026-12-25 (#4100: 59 corpus-gap terms, plus on-hand lead pools) — 239 tables on the shard 13 draft, 11 item text tables
 
 Closed for now by Ben, 2026-12-25. Write-ups in `BATCH_LOG.md`, 2026-12-25 to 2026-12-25g; start with 25g.
