@@ -903,6 +903,7 @@ colot_2026_public_service_motiv,core,data/colot_2026_san_pedro.py,2026-12-16
 colot_2026_service_delivery,core,data/colot_2026_san_pedro.py,2026-12-16
 computer_agent_arena_2024_2025,comps,data/competitions/computer_agent_arena.py,2026-12-24
 conchasalgado_2022_moraldisengage6,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
+condon_2021_item_wording,core,data/condon_2021_item_wording.py,2026-12-26
 contreraslopez_2026_fvpurchase6,cov,data/covariance/pmc_article_tables_y.py,2026-11-18
 coogan_2020_lightpollution5,cov,data/covariance/pmc_article_tables_bk.py,2026-12-22
 cooke_2016_tpbalcohol,cov,data/covariance/batch_metasem.R,2026-11-17
