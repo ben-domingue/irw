@@ -1,4 +1,4 @@
-# item-text tables in the Redivis shards as of 2026-12-24
+# item-text tables in the Redivis shards as of 2026-12-26
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
 table,shard,status
@@ -92,6 +92,7 @@ ahmad_2026_trust_ai_code,irw_text_4,published
 ahmad_2026_verification_practices,irw_text_4,published
 ahmed_2019_food_consumption,irw_text,published
 ahmed_2019_wellbeing,irw_text,published
+ahsanuddin_2026_arabic_needs,irw_text,published
 aini_2026_health_benefit,irw_text_4,published
 aini_2026_purchase_intention,irw_text_4,published
 aini_2026_reviews,irw_text_4,published
@@ -280,6 +281,7 @@ blotner_2026_people_pleasing,irw_text_3,published
 bock_2025_epistemic_beliefs,irw_text_3,published
 bock_2025_responsibility,irw_text_3,published
 boudreau_2022_police_reform,irw_text,published
+bouhnik_2017_genetic_testing_attitudes,irw_text_4,published
 boyd_prism_2024,irw_text,published
 brain_hemisphere,irw_text,published
 brand_raffaelli_2024_familiarity_24,irw_text,published
@@ -525,6 +527,7 @@ depue_2023_gds15,irw_text_3,published
 depue_2023_pwi,irw_text_3,published
 depue_2023_subjcog,irw_text_3,published
 derubeis_2017_arsq,irw_text,published
+devriendt_2018_bps_dementia_care,irw_text_4,published
 dewara_2026_business_performance,irw_text_4,published
 dewara_2026_business_strategy,irw_text_4,published
 dewara_2026_competitive_advantage,irw_text_4,published
@@ -960,6 +963,8 @@ gordils_2021_interracial_trust,irw_text_2,published
 gpt4mcq_young_2025,irw_text_2,published
 grandahl_2017_hpv_beliefs,irw_text_2,published
 graves_2021_brief_cope,irw_text_3,published
+grubbs_2022_behavior_frequency,irw_text_4,published
+grubbs_2022_moral_disapproval,irw_text_4,published
 guatemala_2024_homes_avenues,irw_text_3,published
 guatemala_2024_homes_country,irw_text_3,published
 guatemala_2024_homes_drainage,irw_text_3,published
@@ -1035,6 +1040,7 @@ hayek_2022_self_efficacy,irw_text_2,published
 hayek_2022_subj_norm,irw_text_2,published
 he_2019_flipped_classroom_attitudes,irw_text_2,published
 he_2019_flipped_classroom_satisfaction,irw_text_2,published
+he_2024_excessive_celebrity_worship,irw_text_4,published
 heard_roch_2022_k6,irw_text,published
 heard_roch_2022_swlpwi,irw_text,published
 heekerens2025_bfi_extraversion,irw_text,published
@@ -1526,6 +1532,7 @@ martindelcampo_2020_tipi,irw_text_3,published
 matarboumosleh_2017_gad2,irw_text_2,published
 matarboumosleh_2017_phq2,irw_text_2,published
 matarboumosleh_2017_spai26,irw_text_2,published
+mateer_2022_peb,irw_text_4,published
 matosaslopez_2022_bars_teaching_blended,irw_text_3,published
 matranga_2019_hpv_knowledge,irw_text_2,published
 maywegpaus_2021_dialls_oer,irw_text_3,published
@@ -1814,6 +1821,7 @@ nomt_hooper_2024_study2,irw_text_2,published
 nordhoff_2021_motive,irw_text_3,published
 nordhoff_2021_safety,irw_text_2,published
 nordhoff_2021_trust,irw_text_2,published
+nowak_2020_covid_behaviours,irw_text_4,published
 nugroho_2026_microplastic_content,irw_text_4,published
 nugroho_2026_sustainable_consumption,irw_text_4,published
 number_pattern_game,irw_text_2,published
@@ -2541,6 +2549,7 @@ spelling_assessment_study1,irw_text_2,published
 spelling_assessment_study2,irw_text_2,published
 srivani_2022_education4,irw_text_2,published
 stachl_2020_belonging,irw_text_2,published
+stahl_2021_moralized_rationality,irw_text_4,published
 stenhouse_2026_math_anxiety,irw_text_2,published
 stolz_2015_authoritarianism,irw_text_3,published
 stolz_2015_death_attitudes,irw_text_3,published
@@ -2723,6 +2732,7 @@ turpochaparro_2026_self_esteem,irw_text_3,published
 turpochaparro_2026_teacher_self_efficacy,irw_text_3,published
 turpochaparro_2026_workload,irw_text_3,published
 twod_rotation_mather2023,irw_text,published
+uchiyama_2026_wlis,irw_text_4,published
 uffler_2017_lecture_seating,irw_text_2,published
 uffler_2017_seat_reasons,irw_text_2,published
 umoru_2026_health_stressors,irw_text_4,published
@@ -2962,6 +2972,7 @@ zhou_2016_personality,irw_text,published
 zhou_2024_esspri,irw_text_4,published
 zhou_2024_pssqol_impact,irw_text_4,published
 zhou_2024_pssqol_symptoms,irw_text_4,published
+zhou_2025_caregiver_efficacy,irw_text_4,published
 zhu_2026_llm_meteorology_performance,irw_text_2,published
 znidarsic_2021_coworker_support,irw_text,published
 znidarsic_2021_leader_support,irw_text,published
