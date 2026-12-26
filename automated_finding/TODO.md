@@ -1,9 +1,9 @@
 # IRW Automated Finding — TODO
 
-## Repos sweep 2026-12-26 (mode 3, 97 terms, #4100) — 137 tables staged, not uploaded, no item text
+## Repos sweep 2026-12-26 (mode 3, 97 terms, #4100) — 133 tables staged, not uploaded, no item text
 
 Full write-up in `BATCH_LOG.md` (2026-12-26). CSVs in `~/irw-wt/sweep-1226/automated_finding/irw_output/` on Ben's machine; every script rebuilds its tables from the deposit.
-- [ ] Upload 137 tables to the core draft (waits for Ben).
+- [ ] Upload 133 tables to the core draft (waits for Ben).
 - [ ] `leads/repos_leads_2026-12-26.csv`: 103 unworked, mostly worth_retrying and recoverable_format.
 - [ ] `human_review/human_review_figshare_2026-12-26.csv` (22 rows) and `human_review_zenodo_2026-12-26.csv`: unread.
 - [ ] `irw_discover_updated.py`: quote search terms that contain `/` for Zenodo. Such a term is logged as UNAVAILABLE and never answers; earlier terms with a slash are probably owed that leg.

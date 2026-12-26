@@ -30598,9 +30598,9 @@ If `audit_gaps.py` calls any of them `never_examined` after the release, that is
 **To pick this up again:** open items are in `TODO.md` under this sweep; every lead has a status and note in `leads/onhand_profiled_2026-12-25.csv` and `leads/repos_leads_2026-12-25.csv`. Harvard Dataverse still
 returned "Access Denied" at the end of 2026-12-25. Downloaded files are in `~/irw-wt/sweep-1225/automated_finding/runs/` on Ben's machine; nothing depends on them.
 
-## 2026-12-26 — repos sweep (mode 3, 97 terms, #4100): 137 tables from 49 deposits, not uploaded
+## 2026-12-26 — repos sweep (mode 3, 97 terms, #4100): 133 tables from 48 deposits, not uploaded
 
-1,329,172 responses. Part of the tables come from leads left over from 2026-12-25. Worktree `~/irw-wt/sweep-1226`.
+1,307,032 responses. Part of the tables come from leads left over from 2026-12-25. Worktree `~/irw-wt/sweep-1226`.
 
 **Discovery:** 97 English terms (rows of this date in `search_terms_log.csv`) on Zenodo, Figshare, Dryad, OSF and DataCite. PsychArchives (503) and Harvard Dataverse (403) were down; Mendeley was not searched. No translations run.
 Zenodo limited the rate of the first pass and did not answer 59 of the 97 terms. They were run again one at a time; all 59 have now answered. Zenodo rejects a bare slash in a query ("go/no-go trial data"); it answered only with the slashed word in quotes.
@@ -30611,7 +30611,7 @@ Step 2b ran on all of them. 58 of the download failures are SciELO files on Figs
 **Built:**
 
 - From the 2026-12-25 leads and on-hand lists: `nielsen_2023_pssfp`, `gonzalezeiroa_2026_*` (3), `porreca_2026_*` (2), `jach_2024_dark_triad`, `bryan_2026_*` (2), `pramono_2026_lcq5`, `shahi_2026_*` (2), `lynham_2026_whodas`, `balbuena_2024_usdi`, `faerovik_2026_*` (3), `lindemannmatthies_2026_plant_species`, `tinghog_2016_*` (2), `liang_2026_hd_care_dependency`, `malik_2025_hemlem`, `he_2026_*` (5), `bacchini_2021_*` (6), `aka_2023_*` (3), `abdelnasser_2026_asrs`, `ma_2026_*` (4), `condon_2021_item_wording` — 42 tables, 20 deposits.
-- From the 2026-12-26 leads: `fatollahzadeh_2023_*` (5), `li_2024_*` (4), `gao_2023_fle`, `liu_2026_*` (5), `zhang_2026_*` (2), `foulkes_2017_*` (3), `setiawan_2024_*` (7), `liu_2025_*` (4), `wang_2022_*` (7), `reierson_2020_*` (5), `pruis_2023_*` (4), `tabina_2025_*` (4), `goekoop_2014_cprs`, `vanhulle_2015_*` (2), `nakyaze_2025_*` (3), `xie_2026_*` (4), `moini_2025_landscape_features`, `arifin_2026_*` (4), `juanda_2024_ai_art_acceptance` — 67 tables, 19 deposits.
+- From the 2026-12-26 leads: `fatollahzadeh_2023_*` (5), `li_2024_*` (4), `gao_2023_fle`, `liu_2026_*` (5), `zhang_2026_*` (2), `foulkes_2017_*` (3), `setiawan_2024_*` (7), `liu_2025_*` (4), `wang_2022_*` (7), `reierson_2020_*` (5), `tabina_2025_*` (4), `goekoop_2014_cprs`, `vanhulle_2015_*` (2), `nakyaze_2025_*` (3), `xie_2026_*` (4), `moini_2025_landscape_features`, `arifin_2026_*` (4), `juanda_2024_ai_art_acceptance` — 63 tables, 18 deposits.
 - From the 2026-12-26 leads found by the Zenodo rerun: `candika_2025_*` (3), `harlianto_2026_*` (3), `anonymous_2026_*` (5), `schneider_2026_*` (3), `anita_2026_*` (5), `mint_2026_*` (3), `unterfrauner_2020_tctdp`, `cou_2026_*` (3), `usmawati_2026_das`, `abusalim_2026_ai_writing` — 28 tables, 10 deposits.
 
 Worth knowing:
@@ -30625,7 +30625,7 @@ Worth knowing:
 - `gao_2023_fle`: figshare 25804843 holds 1,260 of the same 1,276 rows and is not built.
 - `anonymous_2026_*` and `mint_2026_*` are named after what the depositor entered.
 
-**Rejected:** Zenodo 23966263 (77 of 384 rows match an earlier row on 28 or more of 30 items). Others hold scores only, or too few people; notes in the leads file.
+**Rejected:** figshare 24454258 (Pruis; the same 492-person survey as `dejager_2023_*`, already live; `red_up`'s twin check caught it before upload). Zenodo 23966263 (77 of 384 rows match an earlier row on 28 or more of 30 items). Others hold scores only, or too few people; notes in the leads file.
 **Parked:** Zenodo 24707549 (five short scales almost uncorrelated with each other, read the article first); figshare 31332637 and OSF 2vg6m (blocks not named).
 **No licence on the OSF node:** y265s, 8aw9r, hxv5m, 2w5a3, in `license_blocked_candidates.csv`. Five `pii_suspected` rows and figshare 21614274 not built.
 
@@ -30661,7 +30661,6 @@ Worth knowing:
 - `liu_2025_*` (4): not shipped -- item codes only.
 - `wang_2022_*` (7): not shipped -- no variable labels; value labels give only the answer options.
 - `reierson_2020_*` (5): not shipped -- English wording is in the variable labels but the scales were given in Norwegian and belong to the National League for Nursing.
-- `pruis_2023_*` (4): not shipped -- item codes only.
 - `tabina_2025_*` (4): not shipped -- Indonesian wording is in the column headers; the source instruments have not been identified.
 - `goekoop_2014_cprs`: not shipped -- item numbers only; the published CPRS has the wording (supplement S2 names some items).
 - `vanhulle_2015_*` (2): not shipped -- the variable list gives scale names only.
@@ -30681,6 +30680,6 @@ Worth knowing:
 - `usmawati_2026_das`: not shipped -- Indonesian and English wording is in the deposit's "Comparison of Original and Indonesian-adapted DAS Items.xlsx"; the scale is copyright Taylor & Francis (Templer 1970) and its terms have not been checked.
 - `abusalim_2026_ai_writing`: not shipped -- full English and Arabic wording is in the column headers and appears to be the authors' own; whether it is has not been checked.
 
-**QC:** `irw-validate --profile upload` passes on 137/137. `irw_lint_covariates` gives two known false positives: `WHODAS_Work` and Moini's `geometry_diversity_complexity_social_interaction` are items. Covariate labels harvested for the .sav scripts.
+**QC:** `irw-validate --profile upload` passes on 133/133. `irw_lint_covariates` gives two known false positives: `WHODAS_Work` and Moini's `geometry_diversity_complexity_social_interaction` are items. Covariate labels harvested for the .sav scripts.
 
 **Not uploaded.**

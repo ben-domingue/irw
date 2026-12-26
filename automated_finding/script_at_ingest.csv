@@ -3917,10 +3917,6 @@ prosetta_w3_peds_global,core,data/prosetta_w3.py,2026-12-16
 prosetta_w3_peds_pcf,core,data/prosetta_w3.py,2026-12-16
 prosetta_w3_promis_ped_fatigue,core,data/prosetta_w3.py,2026-12-16
 prosetta_w3_promis_ped_peer,core,data/prosetta_w3.py,2026-12-16
-pruis_2023_innovative_work_behavior,core,data/pruis_2023_work_battery.py,2026-12-26
-pruis_2023_job_crafting,core,data/pruis_2023_work_battery.py,2026-12-26
-pruis_2023_person_environment_fit,core,data/pruis_2023_work_battery.py,2026-12-26
-pruis_2023_psychological_ownership,core,data/pruis_2023_work_battery.py,2026-12-26
 puchalskawasyl_2019_prayer11,cov,data/covariance/pmc_article_tables_ao.py,2026-11-19
 pugliese_2023_quarantine4,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
 pugliese_2023_quarantine5,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
