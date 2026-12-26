@@ -30598,6 +30598,94 @@ If `audit_gaps.py` calls any of them `never_examined` after the release, that is
 **To pick this up again:** open items are in `TODO.md` under this sweep; every lead has a status and note in `leads/onhand_profiled_2026-12-25.csv` and `leads/repos_leads_2026-12-25.csv`. Harvard Dataverse still
 returned "Access Denied" at the end of 2026-12-25. Downloaded files are in `~/irw-wt/sweep-1225/automated_finding/runs/` on Ben's machine; nothing depends on them.
 
+## 2026-12-26 — repos sweep (mode 3, 97 terms, #4100): 133 tables from 48 deposits, on the shard 13 draft
+
+1,307,032 responses. Part of the tables come from leads left over from 2026-12-25. Worktree `~/irw-wt/sweep-1226`.
+
+**Discovery:** 97 English terms (rows of this date in `search_terms_log.csv`) on Zenodo, Figshare, Dryad, OSF and DataCite. PsychArchives (503) and Harvard Dataverse (403) were down; Mendeley was not searched. No translations run.
+Zenodo limited the rate of the first pass and did not answer 59 of the 97 terms. They were run again one at a time; all 59 have now answered. Zenodo rejects a bare slash in a query ("go/no-go trial data"); it answered only with the slashed word in quotes.
+
+**Triage:** 760 candidates from the first pass (480 no_usable_file, 107 download_failed, 104 human_assistance, 31 below_min_n, 24 not_item_response, 5 license_restricted, 5 pii_suspected, 4 good), and 156 more from the Zenodo rerun.
+Step 2b ran on all of them. 58 of the download failures are SciELO files on Figshare that no longer exist (3 deposits tested, all 404). Two Figshare files never finished triage (`not_triaged` in the leads file).
+
+**Built:**
+
+- From the 2026-12-25 leads and on-hand lists: `nielsen_2023_pssfp`, `gonzalezeiroa_2026_*` (3), `porreca_2026_*` (2), `jach_2024_dark_triad`, `bryan_2026_*` (2), `pramono_2026_lcq5`, `shahi_2026_*` (2), `lynham_2026_whodas`, `balbuena_2024_usdi`, `faerovik_2026_*` (3), `lindemannmatthies_2026_plant_species`, `tinghog_2016_*` (2), `liang_2026_hd_care_dependency`, `malik_2025_hemlem`, `he_2026_*` (5), `bacchini_2021_*` (6), `aka_2023_*` (3), `abdelnasser_2026_asrs`, `ma_2026_*` (4), `condon_2021_item_wording` — 42 tables, 20 deposits.
+- From the 2026-12-26 leads: `fatollahzadeh_2023_*` (5), `li_2024_*` (4), `gao_2023_fle`, `liu_2026_*` (5), `zhang_2026_*` (2), `foulkes_2017_*` (3), `setiawan_2024_*` (7), `liu_2025_*` (4), `wang_2022_*` (7), `reierson_2020_*` (5), `tabina_2025_*` (4), `goekoop_2014_cprs`, `vanhulle_2015_*` (2), `nakyaze_2025_*` (3), `xie_2026_*` (4), `moini_2025_landscape_features`, `arifin_2026_*` (4), `juanda_2024_ai_art_acceptance` — 63 tables, 18 deposits.
+- From the 2026-12-26 leads found by the Zenodo rerun: `candika_2025_*` (3), `harlianto_2026_*` (3), `anonymous_2026_*` (5), `schneider_2026_*` (3), `anita_2026_*` (5), `mint_2026_*` (3), `unterfrauner_2020_tctdp`, `cou_2026_*` (3), `usmawati_2026_das`, `abusalim_2026_ai_writing` — 28 tables, 10 deposits.
+
+Worth knowing:
+
+- Items turned back to the answer given, documented by the deposit: `nielsen_2023_pssfp`, `schneider_2026_bips` (item 12), `schneider_2026_miniipip_neuroticism` (2, 4). Inferred from item correlations and the file's own totals:
+  `fatollahzadeh_2023_rses` (6 to 10), `setiawan_2024_org_identification` (tie3, tie4, cen4, aff2, aff3; cen2 left out, storage unknown), `setiawan_2024_quiet_quitting` (3 items). Each script gives the evidence.
+- `cov_repeated_row` marks later rows that repeat an earlier row's answers: 24 of 574 in `shahi_2026_*`, 24 of 333 in `anonymous_2026_*`, 15 of 256 in `setiawan_2024_*`, 5 or fewer elsewhere.
+- `cou_2026_*`: the title names the outcome, mediator and moderator; the two predictor blocks cannot be told apart and are left out.
+- `mint_2026_*` joins two experiments (`cov_study`); no arm is a plain control, so there is no `treat`.
+- `unterfrauner_2020_tctdp`: items are the 14 scoring criteria of a drawing test. The file reuses some IDs for different children, so `id` is the row number.
+- `gao_2023_fle`: figshare 25804843 holds 1,260 of the same 1,276 rows and is not built.
+- `anonymous_2026_*` and `mint_2026_*` are named after what the depositor entered.
+
+**Rejected:** figshare 24454258 (Pruis; the same 492-person survey as `dejager_2023_*`, already live; `red_up`'s twin check caught it before upload). Zenodo 23966263 (77 of 384 rows match an earlier row on 28 or more of 30 items). Others hold scores only, or too few people; notes in the leads file.
+**Parked:** Zenodo 24707549 (five short scales almost uncorrelated with each other, read the article first); figshare 31332637 and OSF 2vg6m (blocks not named).
+**No licence on the OSF node:** y265s, 8aw9r, hxv5m, 2w5a3, in `license_blocked_candidates.csv`. Five `pii_suspected` rows and figshare 21614274 not built.
+
+**Item text:** 21 tables. `abusalim_2026_ai_writing` went to the irw_text_4 draft with the responses. Ben then asked for a closer look, and 20 more were built from questionnaires, codebooks and article supplements that the first pass had not opened; they pass the gates and were uploaded by Claude on 2026-12-26 (Ben: "yes. and then keep going"), row-count verified. Ben publishes.
+Built by `itemtext_verification/make_itemtext_sweep_2026_12_26.py`; mapping checks in `itemtext/mapping_verification.csv`; 16 new rows in the rights register. Per deposit:
+
+- `nielsen_2023_pssfp`: not shipped -- item numbers only; needs the published PSSFP.
+- `gonzalezeiroa_2026_*` (3): not shipped -- item numbers only; needs the Spanish YC-PEM.
+- `porreca_2026_*` (2): DASS-21 shipped, the official English form (public domain) by item number; the Italian form given is not in the deposit. BRIEF-A not shipped -- item numbers only, and a commercial test.
+- `jach_2024_dark_triad`: not shipped -- item numbers only, and their order differs from the published SD3.
+- `bryan_2026_*` (2): shipped -- item numbers in the deposit; SAS-SV wording from Kwon et al. 2013 Table 3 (CC BY), DASS-10 wording from the published form (DASS items are public domain).
+- `pramono_2026_lcq5`: not shipped -- item numbers only; needs the Indonesian LCQ-5.
+- `shahi_2026_*` (2): shipped -- Nepali and English from the article's S1 Table, by question number.
+- `lynham_2026_whodas`: not shipped -- the column names are keywords, not the wording; needs the published WHODAS 2.0.
+- `balbuena_2024_usdi`: not shipped -- item codes only; needs the published USDI.
+- `faerovik_2026_*` (3): not shipped -- the stimuli are sounds, and the rating question is not in the deposit.
+- `lindemannmatthies_2026_plant_species`: not shipped -- the stimuli are photographs and the deposit numbers the species without naming them.
+- `tinghog_2016_*` (2): not shipped -- English wording is in the article's S1 File; the dilemmas are Greene's (held) and dictator-game wording is blocked in the rights register.
+- `liang_2026_hd_care_dependency`: shipped -- English wording and scoring criteria from the article's S2 File (CC BY 4.0), by item number. The scale was used in Chinese.
+- `malik_2025_hemlem`: shipped -- the column headers are the statements; the original HEMLEM is published under CC BY 4.0.
+- `he_2026_*` (5): shipped -- English wording from the article's Table 1 (CC BY 4.0), by item number. The survey was given in China.
+- `bacchini_2021_*` (6): not shipped -- item numbers only.
+- `aka_2023_*` (3): not shipped -- the deposit's codebooks describe the columns without the full wording; the Psi-Q is held in the rights register.
+- `abdelnasser_2026_asrs`: not shipped -- the labels and the deposit's questionnaire hold the wording, but the 18-question ASRS is under New York University and Harvard copyright and needs permission.
+- `ma_2026_*` (4): not shipped -- item codes only.
+- `condon_2021_item_wording`: shipped -- adjective from the column name, frame from item_wording_approved_protocol.docx in the deposit.
+- `fatollahzadeh_2023_*` (5): RSES shipped in Persian (variable labels) with the original English; DASS-21 shipped in the official English (the Persian translation's rights are not established). SCL-90, Self-Consciousness Scale and Paranoia Scale not shipped -- Persian wording is in the variable labels, no grant located. No value labels.
+- `li_2024_*` (4): not shipped -- item numbers only; needs the article's instruments.
+- `gao_2023_fle`: not shipped -- item codes only.
+- `liu_2026_*` (5): not shipped -- item codes only.
+- `zhang_2026_*` (2): not shipped -- item codes only.
+- `foulkes_2017_*` (3): TIPI shipped, the originator's free form by item number. SRQ-A not shipped -- labels are item numbers and the article prints a few examples only. CU items not shipped -- item numbers only; from the APSD, a commercial test.
+- `setiawan_2024_*` (7): quiet quitting shipped (Indonesian from the deposit's questionnaire; the original scale is CC BY). The other six not shipped -- wording is in the questionnaire and variable labels, but UWES is blocked and no grant was located for the others.
+- `liu_2025_*` (4): not shipped -- item codes only.
+- `wang_2022_*` (7): not shipped -- no variable labels; value labels give only the answer options.
+- `reierson_2020_*` (5): not shipped -- English wording is in the variable labels but the scales were given in Norwegian and belong to the National League for Nursing.
+- `tabina_2025_*` (4): not shipped -- Indonesian wording is in the column headers; the support items are the SPOS and the source of the other three was not found.
+- `goekoop_2014_cprs`: not shipped -- item numbers only; the published CPRS has the wording (supplement S2 names some items).
+- `vanhulle_2015_*` (2): not shipped -- the variable list gives scale names only.
+- `nakyaze_2025_*` (3): SRQ-20 shipped, WHO's English form matched to the column headers; asked in Luganda. ASQ not shipped -- a commercial test.
+- `xie_2026_*` (4): not shipped -- the readme gives three of the ownership items only.
+- `moini_2025_landscape_features`: not shipped -- the header names the feature; the question itself is not in the deposit.
+- `arifin_2026_*` (4): not shipped -- item codes only.
+- `juanda_2024_ai_art_acceptance`: not shipped -- Indonesian wording is in the column headers; it follows the UTAUT constructs, and adapted UTAUT sets are held.
+- `candika_2025_*` (3): quiet quitting shipped (Indonesian from the workbook's first row; follows the CC BY item pool of 10.1371/journal.pone.0317624). Not shipped, wording in the same row: work engagement (UWES, blocked) and productivity (follows the IWPQ, no grant located).
+- `harlianto_2026_*` (3): not shipped -- the Indonesian wording is in the file; work engagement follows the UWES (blocked) and the source of the other two was not found.
+- `anonymous_2026_*` (5): not shipped -- the Spanish wording is in the deposit's codebook; the source instruments have not been cleared.
+- `schneider_2026_*` (3): Mini-IPIP shipped (English from the deposit's codebook, public domain; seven countries used their own languages). BIPS and SAPS not shipped -- wording is in the codebook, no grant located.
+- `anita_2026_*` (5): not shipped -- item codes only.
+- `mint_2026_*` (3): not shipped -- English wording is in QuestionnaireI.docx and QuestionnairII.docx in the deposit; the NEP is held and the other two scales name no source.
+- `unterfrauner_2020_tctdp`: not shipped -- German names of the scoring criteria are in the variable labels; no value labels on items; the TCT-DP is a commercial test.
+- `cou_2026_*` (3): not shipped -- item codes only.
+- `usmawati_2026_das`: not shipped -- Indonesian and English wording is in the deposit's "Comparison of Original and Indonesian-adapted DAS Items.xlsx"; the scale is copyright Taylor & Francis (Templer 1970) and its terms have not been checked.
+
+**QC:** `irw-validate --profile upload` passes on 133/133. `irw_lint_covariates` gives two known false positives: `WHODAS_Work` and Moini's `geometry_diversity_complexity_social_interaction` are items. Covariate labels harvested for the .sav scripts.
+
+**Uploaded 2026-12-26 by Claude** (Ben: "yes, upload the 133 tables once the duplicates are out"): 133 tables to the item_response_warehouse_13 draft and 1 item text table to the irw_text_4 draft, all row-count verified. Ben publishes.
+
+**Completeness check after the upload:** all 133 have one dictionary, tags, script and codebook row. 24 blank Sample tags and 9 blank languages were filled; 21 languages stay blank because no source states them. 100 tables have codebook `none`: the deposit has no codebook file.
+
 ## 2026-12-26b — second repos sweep (#4100): 95 tables from 33 deposits, 16 with item text, NOT uploaded
 
 **Search:** 66 new terms in instrument and construct families with no earlier search (rows of this date in `search_terms_log.csv`), English only, on Zenodo, Figshare, Dryad, OSF and DataCite. PsychArchives, Dataverse and Mendeley legs are owed. Terms: gender role conflict, belief in a just world, maladaptive daydreaming, evidence-based practice attitudes, interprofessional collaboration readiness, ehealth literacy, fear of falling, frailty indicator, sarcopenia questionnaire, menstrual attitude, premenstrual symptoms, female sexual function, erectile function index, infertility stress, prenatal attachment, parental reflective functioning, sibling relationship questionnaire, love attitudes, jealousy scale, death attitudes, hope scale, classroom climate, bullying victimization, science identity, raven matrices, pronunciation ratings, music sophistication, mental toughness, exercise dependence, sedentary behaviour questionnaire, chronotype, food choice questionnaire, animal attachment, dog behaviour questionnaire, materialism, overtourism residents, telework, police stress, prison inmates questionnaire, recidivism risk items, gambling severity, social connectedness, populist attitudes, science skepticism, dehumanization, stereotype content, implicit association test trials, trichotillomania, stuttering, aphasia test, dysphagia questionnaire, tinnitus handicap, dizziness handicap, hearing handicap, vision related quality of life, low back pain disability, fibromyalgia impact, migraine disability, stroke specific quality of life, epilepsy quality of life, dermatology life quality, asthma control, COPD assessment, diabetes distress, kidney disease quality of life, cancer fatigue.
