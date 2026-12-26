@@ -36,7 +36,8 @@ IRW_CORE_DATASETS <- c(
   "item_response_warehouse_10",
   "item_response_warehouse_11",
   "item_response_warehouse_12",
-  "item_response_warehouse_13"
+  "item_response_warehouse_13",
+  "item_response_warehouse_14"
 )
 
 ## Item-text shards, oldest to newest.
