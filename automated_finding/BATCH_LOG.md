@@ -30683,4 +30683,4 @@ Worth knowing:
 
 **Uploaded 2026-12-26 by Claude** (Ben: "yes, upload the 133 tables once the duplicates are out"): 133 tables to the item_response_warehouse_13 draft and 1 item text table to the irw_text_4 draft, all row-count verified. Ben publishes.
 
-**Completeness check after the upload:** all 133 have one dictionary, tags, script and codebook row. 24 blank Sample tags and 8 blank languages were filled; 22 languages stay blank because no source states them. 100 tables have codebook `none`: the deposit has no codebook file.
+**Completeness check after the upload:** all 133 have one dictionary, tags, script and codebook row. 24 blank Sample tags and 9 blank languages were filled; 21 languages stay blank because no source states them. 100 tables have codebook `none`: the deposit has no codebook file.
