@@ -30629,7 +30629,7 @@ Worth knowing:
 **Parked:** Zenodo 24707549 (five short scales almost uncorrelated with each other, read the article first); figshare 31332637 and OSF 2vg6m (blocks not named).
 **No licence on the OSF node:** y265s, 8aw9r, hxv5m, 2w5a3, in `license_blocked_candidates.csv`. Five `pii_suspected` rows and figshare 21614274 not built.
 
-**Item text:** 21 tables. `abusalim_2026_ai_writing` went to the irw_text_4 draft with the responses. Ben then asked for a closer look, and 20 more were built from questionnaires, codebooks and article supplements that the first pass had not opened; they pass the gates and are not uploaded.
+**Item text:** 21 tables. `abusalim_2026_ai_writing` went to the irw_text_4 draft with the responses. Ben then asked for a closer look, and 20 more were built from questionnaires, codebooks and article supplements that the first pass had not opened; they pass the gates and were uploaded by Claude on 2026-12-26 (Ben: "yes. and then keep going"), row-count verified. Ben publishes.
 Built by `itemtext_verification/make_itemtext_sweep_2026_12_26.py`; mapping checks in `itemtext/mapping_verification.csv`; 16 new rows in the rights register. Per deposit:
 
 - `nielsen_2023_pssfp`: not shipped -- item numbers only; needs the published PSSFP.
