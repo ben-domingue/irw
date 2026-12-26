@@ -1,1 +1,65 @@
 table,covariate,code,label
+daoultzis_2026_atlg,cov_education,0,Μέχρι 6 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_atlg,cov_education,1,Τουλάχιστον 9 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_atlg,cov_education,2,Λύκειο (ενιαίο ή άλλο)
+daoultzis_2026_atlg,cov_education,3,Μεταλυκειακή εκπαίδευση
+daoultzis_2026_atlg,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
+daoultzis_2026_atlg,cov_education,5,Μεταπτυχιακές σπουδές
+daoultzis_2026_atlg,cov_education,6,Διδακτορικό
+daoultzis_2026_filial_piety,cov_education,0,Μέχρι 6 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_filial_piety,cov_education,1,Τουλάχιστον 9 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_filial_piety,cov_education,2,Λύκειο (ενιαίο ή άλλο)
+daoultzis_2026_filial_piety,cov_education,3,Μεταλυκειακή εκπαίδευση
+daoultzis_2026_filial_piety,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
+daoultzis_2026_filial_piety,cov_education,5,Μεταπτυχιακές σπουδές
+daoultzis_2026_filial_piety,cov_education,6,Διδακτορικό
+daoultzis_2026_gender_role_beliefs,cov_education,0,Μέχρι 6 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_gender_role_beliefs,cov_education,1,Τουλάχιστον 9 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_gender_role_beliefs,cov_education,2,Λύκειο (ενιαίο ή άλλο)
+daoultzis_2026_gender_role_beliefs,cov_education,3,Μεταλυκειακή εκπαίδευση
+daoultzis_2026_gender_role_beliefs,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
+daoultzis_2026_gender_role_beliefs,cov_education,5,Μεταπτυχιακές σπουδές
+daoultzis_2026_gender_role_beliefs,cov_education,6,Διδακτορικό
+daoultzis_2026_gender_role_conflict,cov_education,0,Μέχρι 6 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_gender_role_conflict,cov_education,1,Τουλάχιστον 9 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_gender_role_conflict,cov_education,2,Λύκειο (ενιαίο ή άλλο)
+daoultzis_2026_gender_role_conflict,cov_education,3,Μεταλυκειακή εκπαίδευση
+daoultzis_2026_gender_role_conflict,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
+daoultzis_2026_gender_role_conflict,cov_education,5,Μεταπτυχιακές σπουδές
+daoultzis_2026_gender_role_conflict,cov_education,6,Διδακτορικό
+daoultzis_2026_religiosity,cov_education,0,Μέχρι 6 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_religiosity,cov_education,1,Τουλάχιστον 9 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_religiosity,cov_education,2,Λύκειο (ενιαίο ή άλλο)
+daoultzis_2026_religiosity,cov_education,3,Μεταλυκειακή εκπαίδευση
+daoultzis_2026_religiosity,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
+daoultzis_2026_religiosity,cov_education,5,Μεταπτυχιακές σπουδές
+daoultzis_2026_religiosity,cov_education,6,Διδακτορικό
+daoultzis_2026_same_sex_marriage,cov_education,0,Μέχρι 6 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_same_sex_marriage,cov_education,1,Τουλάχιστον 9 τάξεις υποχρεωτικής εκπαίδευσης
+daoultzis_2026_same_sex_marriage,cov_education,2,Λύκειο (ενιαίο ή άλλο)
+daoultzis_2026_same_sex_marriage,cov_education,3,Μεταλυκειακή εκπαίδευση
+daoultzis_2026_same_sex_marriage,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
+daoultzis_2026_same_sex_marriage,cov_education,5,Μεταπτυχιακές σπουδές
+daoultzis_2026_same_sex_marriage,cov_education,6,Διδακτορικό
+soylemezkarakoc_2026_party_thermometer,cov_education,1,Hiçbir resmi eğitim almamış
+soylemezkarakoc_2026_party_thermometer,cov_education,2,İlkokul mezunu (5 yıllık)
+soylemezkarakoc_2026_party_thermometer,cov_education,3,Ortaokul mezunu/İlköğretim mezunu (8 yıllık ilköğretim ya da 5 yıl sonrası 3 yıllık ortaokul mezunu)
+soylemezkarakoc_2026_party_thermometer,cov_education,4,Lise mezunu
+soylemezkarakoc_2026_party_thermometer,cov_education,5,Lise’den mezun olup yükseköğretime devam etmiş ama bitirememiş veya devam ediyor
+soylemezkarakoc_2026_party_thermometer,cov_education,6,Üniversite mezunu
+soylemezkarakoc_2026_populist,cov_education,1,Hiçbir resmi eğitim almamış
+soylemezkarakoc_2026_populist,cov_education,2,İlkokul mezunu (5 yıllık)
+soylemezkarakoc_2026_populist,cov_education,3,Ortaokul mezunu/İlköğretim mezunu (8 yıllık ilköğretim ya da 5 yıl sonrası 3 yıllık ortaokul mezunu)
+soylemezkarakoc_2026_populist,cov_education,4,Lise mezunu
+soylemezkarakoc_2026_populist,cov_education,5,Lise’den mezun olup yükseköğretime devam etmiş ama bitirememiş veya devam ediyor
+soylemezkarakoc_2026_populist,cov_education,6,Üniversite mezunu
+soylemezkarakoc_2026_undemocratic,cov_education,1,Hiçbir resmi eğitim almamış
+soylemezkarakoc_2026_undemocratic,cov_education,2,İlkokul mezunu (5 yıllık)
+soylemezkarakoc_2026_undemocratic,cov_education,3,Ortaokul mezunu/İlköğretim mezunu (8 yıllık ilköğretim ya da 5 yıl sonrası 3 yıllık ortaokul mezunu)
+soylemezkarakoc_2026_undemocratic,cov_education,4,Lise mezunu
+soylemezkarakoc_2026_undemocratic,cov_education,5,Lise’den mezun olup yükseköğretime devam etmiş ama bitirememiş veya devam ediyor
+soylemezkarakoc_2026_undemocratic,cov_education,6,Üniversite mezunu
+tefera_2020_whoqol_bref,cov_education,0,not education
+tefera_2020_whoqol_bref,cov_education,1,primary
+tefera_2020_whoqol_bref,cov_education,2,secondary
+tefera_2020_whoqol_bref,cov_education,3,college and university
