@@ -30686,7 +30686,7 @@ Built by `itemtext_verification/make_itemtext_sweep_2026_12_26.py`; mapping chec
 
 **Completeness check after the upload:** all 133 have one dictionary, tags, script and codebook row. 24 blank Sample tags and 9 blank languages were filled; 21 languages stay blank because no source states them. 100 tables have codebook `none`: the deposit has no codebook file.
 
-## 2026-12-26b — second repos sweep (#4100): 95 tables from 33 deposits, 16 with item text, NOT uploaded
+## 2026-12-26b — second repos sweep (#4100): 95 tables from 33 deposits, 16 with item text, on the shard 13 and 14 drafts
 
 **Search:** 66 new terms in instrument and construct families with no earlier search (rows of this date in `search_terms_log.csv`), English only, on Zenodo, Figshare, Dryad, OSF and DataCite. PsychArchives, Dataverse and Mendeley legs are owed. Terms: gender role conflict, belief in a just world, maladaptive daydreaming, evidence-based practice attitudes, interprofessional collaboration readiness, ehealth literacy, fear of falling, frailty indicator, sarcopenia questionnaire, menstrual attitude, premenstrual symptoms, female sexual function, erectile function index, infertility stress, prenatal attachment, parental reflective functioning, sibling relationship questionnaire, love attitudes, jealousy scale, death attitudes, hope scale, classroom climate, bullying victimization, science identity, raven matrices, pronunciation ratings, music sophistication, mental toughness, exercise dependence, sedentary behaviour questionnaire, chronotype, food choice questionnaire, animal attachment, dog behaviour questionnaire, materialism, overtourism residents, telework, police stress, prison inmates questionnaire, recidivism risk items, gambling severity, social connectedness, populist attitudes, science skepticism, dehumanization, stereotype content, implicit association test trials, trichotillomania, stuttering, aphasia test, dysphagia questionnaire, tinnitus handicap, dizziness handicap, hearing handicap, vision related quality of life, low back pain disability, fibromyalgia impact, migraine disability, stroke specific quality of life, epilepsy quality of life, dermatology life quality, asthma control, COPD assessment, diabetes distress, kidney disease quality of life, cancer fatigue.
 
@@ -30740,4 +30740,8 @@ Built by `itemtext_verification/make_itemtext_sweep_2026_12_26.py`; mapping chec
 
 **Item text gates:** 16/16 PASS on `validate_items.R`; audit 15 PASS, 1 WARN (`olivasosuna_2024_eurosceptic`: five ESS items left blank on purpose). 10 rows added to the rights register.
 
-**QC:** `irw-validate --profile upload` has no failure on 95/95. `red_up --dry-run`: all 95 are new names. item_response_warehouse_13 holds 957 tables and the cap is 1,000, so this batch needs a new shard.
+**QC:** `irw-validate --profile upload` has no failure on 95/95. `red_up --dry-run`: all 95 are new names. 
+
+**Uploaded 2026-12-26 by Claude** (Ben: "add to _13 until it hits 990 and then [...] i have prepared _14"): 33 tables to the item_response_warehouse_13 draft (957 -> 990, 33/33 row-count verified: `aledi_2026_*`, `anonymous_2026_*`, `both_2026_*`, `dantas_2025_*`, `daoultzis_2026_*`, `manojsanthi_2025_*`, `marcussonclavertz_2019_*`, `ramolale_2021_*`, `saeed_2026_*`, `soylemezkarakoc_2026_*`, `tefera_2020_*`, `tunca_2026_*`), the other 62 to the item_response_warehouse_14 draft (5zgg, 0 -> 62, 62/62 verified), and the 16 item text tables to the irw_text_4 draft (462 -> 478, 16/16 verified). Deposits were kept whole. Ben publishes.
+
+**Ben's rulings 2026-12-26:** OSF bwzty and figshare 34943728 stay skipped.
