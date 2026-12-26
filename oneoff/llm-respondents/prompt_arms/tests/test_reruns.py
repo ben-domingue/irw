@@ -258,9 +258,11 @@ def test_ctrl_c_keeps_every_paid_reply(plan, tmp_path) -> None:
     calls = itertools.count(1)
 
     def slow(request: httpx.Request) -> httpx.Response:
-        if next(calls) == 12:  # the whole first wave is in flight
-            os.kill(os.getpid(), signal.SIGINT)
+        last = next(calls) == 12  # the whole first wave is in flight
         time.sleep(0.2)
+        if last:  # after the sleep: the main thread is out of pool.submit and waits for replies
+            os.kill(os.getpid(), signal.SIGINT)
+        time.sleep(0.1)
         return _first_option(request)
 
     before = signal.signal(signal.SIGINT, signal.default_int_handler)  # a background shell ignores SIGINT

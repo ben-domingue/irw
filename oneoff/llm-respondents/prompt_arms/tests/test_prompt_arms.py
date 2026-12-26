@@ -431,7 +431,8 @@ def test_decline_rates_in_report_match_refusals() -> None:
     models = ["gemini4_carbon", "gemini4_hydro", "qwen4_35b"]
     assert "in whole form: " + ", ".join(f"{m} {pct(m, 'whole_form', 'neutral')}" for m in models) in page
     assert "declines are " + ", ".join(
-        f"{m} {pct(m, 'item_alone', 'persona')} / {pct(m, 'item_alone', 'placebo')}" for m in models) in page
+        f"{m} {pct(m, 'item_alone', 'persona')} / {pct(m, 'item_alone', 'placebo')}"
+        for m in models if m != "qwen4_35b") + "." in page  # Qwen never saw most of these prompts
 
 
 def test_no_ai_credit_or_secrets_in_prompt_arms_code() -> None:
