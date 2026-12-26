@@ -44,3 +44,4 @@ kern_2021_life_satisfaction,name; partial: 4/5 items,audit 2026-12-25
 sun_2026_life_satisfaction,name,audit 2026-12-25
 lv_2021_life_satisfaction,name,audit 2026-12-25
 umoru_2026_life_satisfaction,"name; adapted, answered on a 1-5 scale",audit 2026-12-25
+saeed_2026_swls,name,"new table, metadata only"
