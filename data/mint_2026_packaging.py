@@ -8,7 +8,8 @@
 # Two experiments with the same scales, 200 and 211 people; cov_study tells them apart. All items 1-7: psychological ownership (3), purchase intention (3),
 # environmental attitudes (nep, 4). nep_item4 is worded the other way and is as answered (it correlates negatively with the other three).
 # cov_condition is the assigned package: study 1 crosses transparency and material label, study 2 has three window sizes. No arm is a plain control, so there is no treat column.
-# The depositor's name is given only as "mint, mint". Item text: not shipped -- item numbers only.
+# The depositor's name is given only as "mint, mint".
+# Item text: not shipped -- item numbers only.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

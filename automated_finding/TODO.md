@@ -1,5 +1,14 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-26 (mode 3, 97 terms, #4100) — 137 tables staged, not uploaded, no item text
+
+Full write-up in `BATCH_LOG.md` (2026-12-26). CSVs in `~/irw-wt/sweep-1226/automated_finding/irw_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [ ] Upload 137 tables to the core draft (waits for Ben).
+- [ ] `leads/repos_leads_2026-12-26.csv`: 103 unworked, mostly worth_retrying and recoverable_format.
+- [ ] `human_review/human_review_figshare_2026-12-26.csv` (22 rows) and `human_review_zenodo_2026-12-26.csv`: unread.
+- [ ] `irw_discover_updated.py`: quote search terms that contain `/` for Zenodo. Such a term is logged as UNAVAILABLE and never answers; earlier terms with a slash are probably owed that leg.
+- [ ] **PsychArchives, Dataverse and Mendeley legs owed** for the 97 terms.
+
 ## Sweep of 2026-12-25 (#4100: 59 corpus-gap terms, plus on-hand lead pools) — 239 tables on the shard 13 draft, 11 item text tables
 
 Closed for now by Ben, 2026-12-25. Write-ups in `BATCH_LOG.md`, 2026-12-25 to 2026-12-25g; start with 25g.
