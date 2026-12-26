@@ -7,7 +7,8 @@
 # Codebook: none
 # 231 bank employees. Quiet quitting (QQ, 20 items), employee productivity (EP, 18), work engagement (WE, 17), all 1-5.
 # The file's first row holds the full statements and the second the item codes.
-# Item text: not shipped -- the Indonesian wording is in the file; the source instruments have not been identified.
+# Item text: quiet quitting shipped (Indonesian from the workbook's first row; follows the CC BY item pool of 10.1371/journal.pone.0317624). Not shipped,
+# wording in the same row: work engagement (UWES, blocked) and productivity (follows the IWPQ, no grant located).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

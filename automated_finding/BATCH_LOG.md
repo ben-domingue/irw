@@ -30629,52 +30629,53 @@ Worth knowing:
 **Parked:** Zenodo 24707549 (five short scales almost uncorrelated with each other, read the article first); figshare 31332637 and OSF 2vg6m (blocks not named).
 **No licence on the OSF node:** y265s, 8aw9r, hxv5m, 2w5a3, in `license_blocked_candidates.csv`. Five `pii_suspected` rows and figshare 21614274 not built.
 
-**Item text:** one table shipped, `abusalim_2026_ai_writing` (English and Arabic from the deposit; stems searched, no published match). The rest:
+**Item text:** 21 tables. `abusalim_2026_ai_writing` went to the irw_text_4 draft with the responses. Ben then asked for a closer look, and 20 more were built from questionnaires, codebooks and article supplements that the first pass had not opened; they pass the gates and are not uploaded.
+Built by `itemtext_verification/make_itemtext_sweep_2026_12_26.py`; mapping checks in `itemtext/mapping_verification.csv`; 16 new rows in the rights register. Per deposit:
 
 - `nielsen_2023_pssfp`: not shipped -- item numbers only; needs the published PSSFP.
 - `gonzalezeiroa_2026_*` (3): not shipped -- item numbers only; needs the Spanish YC-PEM.
-- `porreca_2026_*` (2): not shipped -- item numbers only; needs the Italian BRIEF-A and DASS-21.
+- `porreca_2026_*` (2): DASS-21 shipped, the official English form (public domain) by item number; the Italian form given is not in the deposit. BRIEF-A not shipped -- item numbers only, and a commercial test.
 - `jach_2024_dark_triad`: not shipped -- item numbers only, and their order differs from the published SD3.
-- `bryan_2026_*` (2): not shipped -- item numbers only; needs the published SAS-SV and DASS-10.
+- `bryan_2026_*` (2): shipped -- item numbers in the deposit; SAS-SV wording from Kwon et al. 2013 Table 3 (CC BY), DASS-10 wording from the published form (DASS items are public domain).
 - `pramono_2026_lcq5`: not shipped -- item numbers only; needs the Indonesian LCQ-5.
-- `shahi_2026_*` (2): not shipped -- the column names are abbreviations of the statements, not the wording.
+- `shahi_2026_*` (2): shipped -- Nepali and English from the article's S1 Table, by question number.
 - `lynham_2026_whodas`: not shipped -- the column names are keywords, not the wording; needs the published WHODAS 2.0.
 - `balbuena_2024_usdi`: not shipped -- item codes only; needs the published USDI.
 - `faerovik_2026_*` (3): not shipped -- the stimuli are sounds, and the rating question is not in the deposit.
 - `lindemannmatthies_2026_plant_species`: not shipped -- the stimuli are photographs and the deposit numbers the species without naming them.
-- `tinghog_2016_*` (2): not shipped -- the column names are keywords, not the wording.
-- `liang_2026_hd_care_dependency`: not shipped -- item numbers only; the wording is in the article.
-- `malik_2025_hemlem`: not shipped -- the column headers hold the wording of a published third-party questionnaire; rights were not checked.
-- `he_2026_*` (5): not shipped -- item codes only.
+- `tinghog_2016_*` (2): not shipped -- English wording is in the article's S1 File; the dilemmas are Greene's (held) and dictator-game wording is blocked in the rights register.
+- `liang_2026_hd_care_dependency`: shipped -- English wording and scoring criteria from the article's S2 File (CC BY 4.0), by item number. The scale was used in Chinese.
+- `malik_2025_hemlem`: shipped -- the column headers are the statements; the original HEMLEM is published under CC BY 4.0.
+- `he_2026_*` (5): shipped -- English wording from the article's Table 1 (CC BY 4.0), by item number. The survey was given in China.
 - `bacchini_2021_*` (6): not shipped -- item numbers only.
-- `aka_2023_*` (3): not shipped -- item numbers only; the French wording may be in the deposit's Supplemental.pdf, not opened.
-- `abdelnasser_2026_asrs`: not shipped -- the labels hold the full wording of the WHO questionnaire; rights were not checked.
+- `aka_2023_*` (3): not shipped -- the deposit's codebooks describe the columns without the full wording; the Psi-Q is held in the rights register.
+- `abdelnasser_2026_asrs`: not shipped -- the labels and the deposit's questionnaire hold the wording, but the 18-question ASRS is under New York University and Harvard copyright and needs permission.
 - `ma_2026_*` (4): not shipped -- item codes only.
-- `condon_2021_item_wording`: not shipped -- the exact sentences are not in the data files.
-- `fatollahzadeh_2023_*` (5): not shipped -- Persian wording is in the variable labels (no value labels); the rights in the translations are not established.
+- `condon_2021_item_wording`: shipped -- adjective from the column name, frame from item_wording_approved_protocol.docx in the deposit.
+- `fatollahzadeh_2023_*` (5): RSES shipped in Persian (variable labels) with the original English; DASS-21 shipped in the official English (the Persian translation's rights are not established). SCL-90, Self-Consciousness Scale and Paranoia Scale not shipped -- Persian wording is in the variable labels, no grant located. No value labels.
 - `li_2024_*` (4): not shipped -- item numbers only; needs the article's instruments.
 - `gao_2023_fle`: not shipped -- item codes only.
 - `liu_2026_*` (5): not shipped -- item codes only.
 - `zhang_2026_*` (2): not shipped -- item codes only.
-- `foulkes_2017_*` (3): not shipped -- labels are item numbers; the SRQ-A wording is in the article.
-- `setiawan_2024_*` (7): not shipped -- Indonesian wording is in the variable labels and the questionnaire; several scales are translations whose rights are not established.
+- `foulkes_2017_*` (3): TIPI shipped, the originator's free form by item number. SRQ-A not shipped -- labels are item numbers and the article prints a few examples only. CU items not shipped -- item numbers only; from the APSD, a commercial test.
+- `setiawan_2024_*` (7): quiet quitting shipped (Indonesian from the deposit's questionnaire; the original scale is CC BY). The other six not shipped -- wording is in the questionnaire and variable labels, but UWES is blocked and no grant was located for the others.
 - `liu_2025_*` (4): not shipped -- item codes only.
 - `wang_2022_*` (7): not shipped -- no variable labels; value labels give only the answer options.
 - `reierson_2020_*` (5): not shipped -- English wording is in the variable labels but the scales were given in Norwegian and belong to the National League for Nursing.
-- `tabina_2025_*` (4): not shipped -- Indonesian wording is in the column headers; the source instruments have not been identified.
+- `tabina_2025_*` (4): not shipped -- Indonesian wording is in the column headers; the support items are the SPOS and the source of the other three was not found.
 - `goekoop_2014_cprs`: not shipped -- item numbers only; the published CPRS has the wording (supplement S2 names some items).
 - `vanhulle_2015_*` (2): not shipped -- the variable list gives scale names only.
-- `nakyaze_2025_*` (3): not shipped -- SRQ-20 stems are only partly in the headers; the ASQ is a commercial test.
+- `nakyaze_2025_*` (3): SRQ-20 shipped, WHO's English form matched to the column headers; asked in Luganda. ASQ not shipped -- a commercial test.
 - `xie_2026_*` (4): not shipped -- the readme gives three of the ownership items only.
 - `moini_2025_landscape_features`: not shipped -- the header names the feature; the question itself is not in the deposit.
 - `arifin_2026_*` (4): not shipped -- item codes only.
-- `juanda_2024_ai_art_acceptance`: not shipped -- Indonesian wording is in the column headers; the source instrument has not been identified.
-- `candika_2025_*` (3): not shipped -- the Indonesian wording is in the file; the source instruments have not been identified.
-- `harlianto_2026_*` (3): not shipped -- the Indonesian wording is in the file; the source instruments have not been identified.
+- `juanda_2024_ai_art_acceptance`: not shipped -- Indonesian wording is in the column headers; it follows the UTAUT constructs, and adapted UTAUT sets are held.
+- `candika_2025_*` (3): quiet quitting shipped (Indonesian from the workbook's first row; follows the CC BY item pool of 10.1371/journal.pone.0317624). Not shipped, wording in the same row: work engagement (UWES, blocked) and productivity (follows the IWPQ, no grant located).
+- `harlianto_2026_*` (3): not shipped -- the Indonesian wording is in the file; work engagement follows the UWES (blocked) and the source of the other two was not found.
 - `anonymous_2026_*` (5): not shipped -- the Spanish wording is in the deposit's codebook; the source instruments have not been cleared.
-- `schneider_2026_*` (3): not shipped -- English wording is in the deposit's codebook, not the wording each country was given; rights to BIPS and SAPS not checked.
+- `schneider_2026_*` (3): Mini-IPIP shipped (English from the deposit's codebook, public domain; seven countries used their own languages). BIPS and SAPS not shipped -- wording is in the codebook, no grant located.
 - `anita_2026_*` (5): not shipped -- item codes only.
-- `mint_2026_*` (3): not shipped -- item numbers only.
+- `mint_2026_*` (3): not shipped -- English wording is in QuestionnaireI.docx and QuestionnairII.docx in the deposit; the NEP is held and the other two scales name no source.
 - `unterfrauner_2020_tctdp`: not shipped -- German names of the scoring criteria are in the variable labels; no value labels on items; the TCT-DP is a commercial test.
 - `cou_2026_*` (3): not shipped -- item codes only.
 - `usmawati_2026_das`: not shipped -- Indonesian and English wording is in the deposit's "Comparison of Original and Indonesian-adapted DAS Items.xlsx"; the scale is copyright Taylor & Francis (Templer 1970) and its terms have not been checked.

@@ -8,7 +8,8 @@
 # Time-pressure experiment in Austria, Sweden and the United States, 1,102 people.
 # Four trolley-type dilemmas (1 is the utilitarian choice) and four dictator games with a charity (1 or 0 as in the file).
 # treat is 1 under time pressure, 0 under time delay.
-# Item text: not shipped -- the column names are keywords, not the wording.
+# Item text: not shipped -- English wording is in the article's S1 File; the dilemmas are Greene's (held) and dictator-game wording is blocked in the rights
+# register.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

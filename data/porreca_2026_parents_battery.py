@@ -8,7 +8,8 @@
 # Italian parents, 140 people. BRIEF-A, 75 items, 1-3; DASS-21, 21 items, 0-3.
 # Left out: the 34 BCAPI items, because the deposit does not say whether they are raw or scored answers; POS and PAFAS items, too few or not identified.
 # Questions on abuse and on psychological problems are not carried over.
-# Item text: not shipped -- item numbers only; needs the Italian BRIEF-A and DASS-21.
+# Item text: DASS-21 shipped, the official English form (public domain) by item number; the Italian form given is not in the deposit. BRIEF-A not shipped --
+# item numbers only, and a commercial test.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

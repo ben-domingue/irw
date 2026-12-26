@@ -4,12 +4,12 @@
 # Shahi, M. K. (2026). Raw data of KAP questionnaire on community of Kathmandu Valley [Data set]. figshare. https://doi.org/10.6084/m9.figshare.32538540
 # Data: Minimal_data_set.xlsx
 # License: CC BY 4.0 (stated on the deposit)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0362863.s001
 # Residents of the Kathmandu Valley, 574 people. Antimicrobial resistance survey: 11 attitude and 9 practice statements.
 # resp is 1 completely disagree, 2 disagree, 3 agree, 4 completely agree; "Do not know" is left out as missing.
 # The 12 knowledge statements (true, false, do not know) are left out: the deposit has no answer key.
 # cov_repeated_row marks later rows that repeat an earlier row's answers to all 32 statements.
-# Item text: not shipped -- the column names are abbreviations of the statements, not the wording.
+# Item text: shipped -- Nepali and English from the article's S1 Table, by question number.
 # PII: none; district and municipality are not carried over.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

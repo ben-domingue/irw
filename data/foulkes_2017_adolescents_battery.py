@@ -8,7 +8,8 @@
 # 568 pupils aged 11 to 16 in two UK schools. Three scales as answered: Social Reward Questionnaire, Adolescent Version (20 items, 1-7),
 # Ten Item Personality Inventory (1-7), callous-unemotional subscale of the Antisocial Process Screening Device (6 items, 1-3).
 # The file's reversed copies (_R) and subscale means are left out.
-# Item text: not shipped -- labels are item numbers; the SRQ-A wording is in the article.
+# Item text: TIPI shipped, the originator's free form by item number. SRQ-A not shipped -- labels are item numbers and the article prints a few examples
+# only. CU items not shipped -- item numbers only; from the APSD, a commercial test.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

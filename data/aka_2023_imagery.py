@@ -9,7 +9,7 @@
 # PSIQ, French version, 35 items on seven senses, 0-10; SUIS, 12 items, 1-5; VVIQ, 32 items (YO eyes open, YF eyes closed), 1-5.
 # wave 1 is the first session, wave 2 the retest that part of the sample took (PSIQ and SUIS only).
 # Health and mother-tongue answers are not carried over.
-# Item text: not shipped -- item numbers only; the French wording may be in the deposit's Supplemental.pdf, not opened.
+# Item text: not shipped -- the deposit's codebooks describe the columns without the full wording; the Psi-Q is held in the rights register.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

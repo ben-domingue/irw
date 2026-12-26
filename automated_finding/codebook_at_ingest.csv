@@ -14,7 +14,7 @@ abascal_2021_neighborhood_diversity,conj,https://dataverse.harvard.edu/api/acces
 abascal_2025_racial_classification,conj,none,2026-10-07
 abbasi_2024_bfi,core,none,2026-11-02
 abbasi_2024_epds,core,none,2026-11-02
-abdelnasser_2026_asrs,core,none,2026-12-26
+abdelnasser_2026_asrs,core,https://ndownloader.figshare.com/files/72763180,2026-12-26
 abdelrheem_2026_eci,core,none,2026-10-20
 abdelrheem_2026_ffmq,core,none,2026-10-20
 abdollahi_2023_job_burnout,core,none,2026-10-15
@@ -1656,7 +1656,7 @@ comeau_2015_participation_barriers,core,https://borealisdata.ca/api/access/dataf
 comeau_2015_provincial_process,core,https://borealisdata.ca/api/access/datafile/225856,2026-10-22
 computer_agent_arena_2024_2025,comps,https://huggingface.co/datasets/xlangai/computer-agent-arena/blob/main/README.md,2026-12-24
 condon_2010_sapa_ipip,core,https://dataverse.harvard.edu/api/access/datafile/11004017,2026-10-29
-condon_2021_item_wording,core,none,2026-12-26
+condon_2021_item_wording,core,https://osf.io/download/be2ws/,2026-12-26
 condon_2025_caq,core,none,2026-10-11
 condon_2025_caq_freq,core,none,2026-10-11
 connor_2022_cc_knowledge,core,https://dataverse.harvard.edu/api/access/datafile/6152547,2026-11-12
@@ -4960,7 +4960,7 @@ li_2026_vocational_ct,core,none,2026-10-15
 li_2026_vocational_dc,core,none,2026-10-15
 li_2026_vocational_jts,core,none,2026-10-15
 li_2026_vocational_pi,core,none,2026-10-15
-liang_2026_hd_care_dependency,core,none,2026-12-26
+liang_2026_hd_care_dependency,core,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0358118.s002,2026-12-26
 liang_2026_ich_ceremoniality,core,none,2026-10-30
 liang_2026_ich_commitment,core,none,2026-10-30
 liang_2026_ich_constructive_auth,core,none,2026-10-30
@@ -5790,9 +5790,9 @@ minozzo_2026_purchase_intention,core,https://zenodo.org/api/records/22284893/fil
 minozzo_2026_sensory_cues,core,https://zenodo.org/api/records/22284893/files/Supplementary_Material_EN%20(1).xlsx/content,2026-11-25
 minozzo_2026_sustainability,core,https://zenodo.org/api/records/22284893/files/Supplementary_Material_EN%20(1).xlsx/content,2026-11-25
 minozzo_2026_wtp,core,https://zenodo.org/api/records/22284893/files/Supplementary_Material_EN%20(1).xlsx/content,2026-11-25
-mint_2026_nep,core,none,2026-12-26
-mint_2026_psychological_ownership,core,none,2026-12-26
-mint_2026_purchase_intention,core,none,2026-12-26
+mint_2026_nep,core,https://zenodo.org/api/records/24676529/files/QuestionnaireI.docx/content,2026-12-26
+mint_2026_psychological_ownership,core,https://zenodo.org/api/records/24676529/files/QuestionnaireI.docx/content,2026-12-26
+mint_2026_purchase_intention,core,https://zenodo.org/api/records/24676529/files/QuestionnaireI.docx/content,2026-12-26
 miriti_2026_ipm_farmers,conj,https://zenodo.org/records/23101725,2026-12-24
 mishra_2025_green_confusion,core,none,2026-11-27
 mishra_2025_green_purchase_intention,core,none,2026-11-27
@@ -6790,7 +6790,7 @@ pradipta_2026_pd,core,none,2026-11-25
 pradipta_2026_pds,core,none,2026-11-25
 pradipta_2026_switching_intention,core,none,2026-11-25
 pradipta_2026_variety_seeking,core,none,2026-11-25
-pramono_2026_lcq5,core,none,2026-12-26
+pramono_2026_lcq5,core,https://zenodo.org/api/records/24717026/files/README.txt/content,2026-12-26
 prasad_2026_affective_destination_image,core,none,2026-11-27
 prasad_2026_cognitive_destination_image,core,none,2026-11-27
 prasad_2026_ewom_intention,core,none,2026-11-27
@@ -8807,8 +8807,8 @@ shafique_2026_preparedness_behavior,core,https://ndownloader.figshare.com/files/
 shafique_2026_public_participation,core,https://ndownloader.figshare.com/files/70942734,2026-11-15
 shafique_2026_risk_governance,core,https://ndownloader.figshare.com/files/70942734,2026-11-15
 shafranek_2021_roommate_choice,conj,none,2026-10-07
-shahi_2026_amr_attitude,core,none,2026-12-26
-shahi_2026_amr_practice,core,none,2026-12-26
+shahi_2026_amr_attitude,core,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0362863.s001,2026-12-26
+shahi_2026_amr_practice,core,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0362863.s001,2026-12-26
 shan_2024_bfi_s,core,https://dataverse.harvard.edu/api/access/datafile/10762294,2026-11-04
 shandler_2023_cyberterror,conj,none,2026-10-07
 shandler_2023_cyberterror_il,conj,none,2026-10-07

@@ -7,7 +7,7 @@
 # Codebook: none
 # Chinese live-commerce shoppers, 600 people: 300 aged 18-24 and 300 aged 55 or older. Five scales of 4 items, 1-7, one table each.
 # Averages, standardized scores and products are left out; so is the region.
-# Item text: not shipped -- item codes only.
+# Item text: shipped -- English wording from the article's Table 1 (CC BY 4.0), by item number. The survey was given in China.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

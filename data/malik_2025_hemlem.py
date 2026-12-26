@@ -8,7 +8,7 @@
 # Medical and dental students in Pakistan, 628 people. Revised HEMLEM, 12 items on the clinical learning environment.
 # resp is 1 strongly disagree to 5 strongly agree. The file holds the answers in words, and its own key runs the other way (1 strongly agree).
 # Item codes HEMLEM1-12 follow the column order. Five key rows above the data are not read.
-# Item text: not shipped -- the column headers hold the wording of a published third-party questionnaire; rights were not checked.
+# Item text: shipped -- the column headers are the statements; the original HEMLEM is published under CC BY 4.0.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

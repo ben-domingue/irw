@@ -4,7 +4,7 @@
 # Pramono, R. B., Surjaningrum, E., & Yoenanto, N. H. (2026). Data for Psychometric Properties of the Indonesian Five-Item Learning Climate Questionnaire for Teacher Autonomy Support [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24717026
 # Data: LCQ5_Indonesian_data.csv
 # License: CC BY 4.0 (stated on the deposit)
-# Codebook: none
+# Codebook: https://zenodo.org/api/records/24717026/files/README.txt/content
 # Undergraduates at five private universities in Java, 320 people. Learning Climate Questionnaire, 5-item Indonesian version, 1-7.
 # Item text: not shipped -- item numbers only; needs the Indonesian LCQ-5.
 # PII: none in the file.

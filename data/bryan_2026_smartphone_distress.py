@@ -7,7 +7,8 @@
 # Codebook: https://zenodo.org/api/records/25569026/files/codebook.csv/content
 # Undergraduates at a university in the United Arab Emirates, 217 people.
 # SAS-SV, 10 items, 1 strongly disagree to 6 strongly agree; DASS-10, 10 items, 1-4.
-# Item text: not shipped -- item numbers only; needs the published SAS-SV and DASS-10.
+# Item text: shipped -- item numbers in the deposit; SAS-SV wording from Kwon et al. 2013 Table 3 (CC BY), DASS-10 wording from the published form (DASS
+# items are public domain).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

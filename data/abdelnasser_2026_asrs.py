@@ -4,10 +4,11 @@
 # Abdelnasser, A. (2026). Academic Use of Generative Artificial Intelligence and Positive Attention-Deficit/Hyperactivity Disorder Screening Among Healthcare Students [Data set]. figshare. https://doi.org/10.6084/m9.figshare.35392285
 # Data: GenAI_ADHD_Data_FINAL.sav
 # License: CC BY 4.0 (stated on the deposit)
-# Codebook: none
+# Codebook: https://ndownloader.figshare.com/files/72763180
 # Healthcare students in Saudi Arabia without a prior diagnosis, 434 people. Adult ADHD Self-Report Scale (ASRS v1.1), 18 items, 0-4.
 # Items are ASRS1-18, from the item number in each variable label.
-# Item text: not shipped -- the labels hold the full wording of the WHO questionnaire; rights were not checked.
+# Item text: not shipped -- the labels and the deposit's questionnaire hold the wording, but the 18-question ASRS is under New York University and Harvard
+# copyright and needs permission.
 # PII: none; the time stamp and free-text answers are not carried over.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

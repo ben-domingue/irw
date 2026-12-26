@@ -9,7 +9,7 @@
 # Quiet quitting (QQ, 7), quality of work life (QWL, 25), perceived organizational support (POS, 8), career development (CD, 11).
 # POS3 and POS6 are worded against the company yet correlate positively with the rest; the deposit does not say whether they were reversed.
 # The item code is the bracketed code at the start of each column header. Income, province and industry are left out.
-# Item text: not shipped -- Indonesian wording is in the column headers; the source instruments have not been identified.
+# Item text: not shipped -- Indonesian wording is in the column headers; the support items are the SPOS and the source of the other three was not found.
 # PII: none; the name column holds Responden 1 and so on, and is not used.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

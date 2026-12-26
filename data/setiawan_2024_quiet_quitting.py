@@ -14,7 +14,8 @@
 # work engagement (UWES-9, 0-6), citizenship behaviour (4, 1-7), organizational identification (15, 1-6; two answers of 7 are left out). Totals and the two "quit" items are left out.
 # Item Lackini_qq3 is answered never to always; the other two of its block are agreement. Ethnicity, religion and income are left out.
 # cov_repeated_row marks later rows that repeat an earlier row's answers to all items of the tables below.
-# Item text: not shipped -- Indonesian wording is in the variable labels and the questionnaire; several scales are translations whose rights are not established.
+# Item text: quiet quitting shipped (Indonesian from the deposit's questionnaire; the original scale is CC BY). The other six not shipped -- wording is in
+# the questionnaire and variable labels, but UWES is blocked and no grant was located for the others.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

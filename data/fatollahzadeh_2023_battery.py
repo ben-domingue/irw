@@ -11,7 +11,9 @@
 # positively with 1-5, and the file's total is their plain sum, so they are deposited reversed; they are turned back to the answer given, 3 - x.
 # Totals are left out.
 # cov_repeated_row marks later rows that repeat an earlier row's answers to all items of the tables below.
-# Item text: not shipped -- Persian wording is in the variable labels (no value labels); the rights in the translations are not established.
+# Item text: RSES shipped in Persian (variable labels) with the original English; DASS-21 shipped in the official English (the Persian translation's rights
+# are not established). SCL-90, Self-Consciousness Scale and Paranoia Scale not shipped -- Persian wording is in the variable labels, no grant located. No
+# value labels.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

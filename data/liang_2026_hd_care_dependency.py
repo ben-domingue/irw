@@ -4,11 +4,11 @@
 # Liang, C., Niu, H., & Xue, L. (2026). Development and preliminary psychometric evaluation of the hemodialysis patient care dependency scale (HD-CDS). PLOS One, 21(9), e0358118. https://doi.org/10.1371/journal.pone.0358118
 # Data: pone.0358118.s001.xlsx
 # License: CC BY 4.0 (stated on the deposit)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0358118.s002
 # Hemodialysis patients in China, 395 people. Hemodialysis Patient Care Dependency Scale (HD-CDS), 17 items in three dimensions, 0-4.
 # Item numbers are those of the file; the subtotals named Item 1, 2 and 3 are left out. Many patients are fully independent, so identical rows are common and are not flagged.
 # The Barthel Index is deposited as a total and is left out.
-# Item text: not shipped -- item numbers only; the wording is in the article.
+# Item text: shipped -- English wording and scoring criteria from the article's S2 File (CC BY 4.0), by item number. The scale was used in Chinese.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

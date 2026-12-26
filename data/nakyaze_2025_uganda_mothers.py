@@ -11,7 +11,7 @@
 # Ages and Stages Questionnaire: 472 infants at 2 months and 472 at 12 months, one row each; the two forms have different items, so they are two tables,
 # and the file does not link them. 0 not yet, 5 sometimes, 10 yes. Scores and cut-offs are left out, as are staff number, tribe and religion.
 # The files do not say who received the programme.
-# Item text: not shipped -- SRQ-20 stems are only partly in the headers; the ASQ is a commercial test.
+# Item text: SRQ-20 shipped, WHO's English form matched to the column headers; asked in Luganda. ASQ not shipped -- a commercial test.
 # PII: none; the free-text comments column is not used.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

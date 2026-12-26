@@ -9,7 +9,7 @@
 # intention, facilitating conditions, (no) risk, social influence. The column headers are the full statements; the code q1-q21 is the position of the
 # statement in the file (q1 is the sixth column). Place of residence and tools used are left out.
 # cov_repeated_row marks later rows that repeat an earlier row's answers to all items of the tables below.
-# Item text: not shipped -- Indonesian wording is in the column headers; the source instrument has not been identified.
+# Item text: not shipped -- Indonesian wording is in the column headers; it follows the UTAUT constructs, and adapted UTAUT sets are held.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

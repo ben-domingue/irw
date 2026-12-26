@@ -8,7 +8,8 @@
 # 1,521 university students in seven countries or regions. Brief Impostor Phenomenon Scale (12, 1-7), Short Almost Perfect Scale (8, 1-7),
 # Mini-IPIP neuroticism (4, 1-5). The codebook says BIPS 12 and neuroticism 2 and 4 are deposited reversed; they are turned back to the answer given
 # (8 - x and 6 - x). The single self-esteem question is left out. The language of administration differs by country and is not in the file.
-# Item text: not shipped -- English wording is in the deposit's codebook, not the wording each country was given; rights to BIPS and SAPS not checked.
+# Item text: Mini-IPIP shipped (English from the deposit's codebook, public domain; seven countries used their own languages). BIPS and SAPS not shipped --
+# wording is in the codebook, no grant located.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

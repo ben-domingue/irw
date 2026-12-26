@@ -8,7 +8,7 @@
 # 336 employees aged 15 to 28 in Jakarta. Quiet quitting (QQ, 9 items), work engagement (WEV, WED, WEA, 17), productivity (PIE, PEO, 7), all 1-5.
 # The first data row holds the full statements.
 # cov_repeated_row marks later rows that repeat an earlier row's answers to all items of the tables below.
-# Item text: not shipped -- the Indonesian wording is in the file; the source instruments have not been identified.
+# Item text: not shipped -- the Indonesian wording is in the file; work engagement follows the UWES (blocked) and the source of the other two was not found.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
