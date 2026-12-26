@@ -291,6 +291,8 @@ ubah_2026_psqi,cov_sex,data/ubah_2026_adolescent_sleep.py,,text,shipped as label
 ubah_2026_sleep_hygiene,cov_education,data/ubah_2026_adolescent_sleep.py,,text,shipped as label text; nothing to label,4,0,
 ubah_2026_sleep_hygiene,cov_repeated_row,data/ubah_2026_adolescent_sleep.py,,excluded,"ambiguous source column: @_13_Cannot_fall_asleep_within_30_minutes,@_14_Wake_up_in,@_15_Need_to_get_up_to_use,@_16_Cannot_breathe_comfort,@_17_Cough_or_snore_loudly",2,0,
 ubah_2026_sleep_hygiene,cov_sex,data/ubah_2026_adolescent_sleep.py,,text,shipped as label text; nothing to label,2,0,
+unterfrauner_2020_tctdp,cov_country,data/unterfrauner_2020_tctdp.py,,text,shipped as label text; nothing to label,9,0,
+unterfrauner_2020_tctdp,cov_disability,data/unterfrauner_2020_tctdp.py,,text,shipped as label text; nothing to label,2,0,
 wang_2022_medstudents_burnout,cov_gender,data/wang_2022_medstudents_battery.py,,text,shipped as label text; nothing to label,4,0,
 wang_2022_medstudents_emotions,cov_gender,data/wang_2022_medstudents_battery.py,,text,shipped as label text; nothing to label,4,0,
 wang_2022_medstudents_learning_progress,cov_gender,data/wang_2022_medstudents_battery.py,,text,shipped as label text; nothing to label,4,0,

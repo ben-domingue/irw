@@ -11,6 +11,7 @@ abuhassim_2024_hedonic_value,core,data/abuhassim_2024_ar_shopping.py,2026-11-23
 abuhassim_2024_intention,core,data/abuhassim_2024_ar_shopping.py,2026-11-23
 abuhassim_2024_utilitarian_value,core,data/abuhassim_2024_ar_shopping.py,2026-11-23
 abukaf_2017_hope5,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
+abusalim_2026_ai_writing,core,data/abusalim_2026_ai_writing.py,2026-12-26
 acostaprado_2022_wleis16,cov,data/covariance/pmc_article_tables_ae.py,2026-11-18
 adami_2025_x1,core,data/adami_2025_purchase_retention.py,2026-11-27
 adami_2025_x2,core,data/adami_2025_purchase_retention.py,2026-11-27
@@ -5049,6 +5050,7 @@ uruguay_2023_aristas_g06_mat,core,data/national_exams_3498/uruguay_aristas.py,20
 usaid_2018_lpt_pulaar,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
 usaid_2018_lpt_seereer,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
 usaid_2018_lpt_wolof,core,data/national_exams_3498/usaid_2018_lpt.py,2026-12-18
+usmawati_2026_das,core,data/usmawati_2026_das.py,2026-12-26
 valasiuk_2017_bialowieza_by,conj,data/conjoint/valasiuk_2017.py,2026-12-24
 valasiuk_2017_bialowieza_pl,conj,data/conjoint/valasiuk_2017.py,2026-12-24
 valasiuk_2018_fulufjallet_no,conj,data/conjoint/valasiuk_2018.py,2026-12-24
