@@ -944,7 +944,7 @@ svg .grid-ref {{ stroke: var(--human-line); stroke-width: 1.5; }}
   <div><b>{n_models} / {n_arms}</b>Models / Prompt arms scored</div>
   <div><b>{human_cov.get('q3_mean_abs', 0.0):.3f}</b>Human mean |Q3| baseline</div>
 </div>
-<div class="callout"><p><strong>Correction, 26 December 2026.</strong> <code>qwen4_35b</code> probably did not receive most of the persona and placebo bios. The requests contain them, but in 1,146 of 1,280 Wiro counted exactly the input tokens of the neutral prompt, and the answers hardly differ from neutral. Read its persona and placebo cells below as mostly the neutral prompt again. The whole forms of <code>deepseek_v41</code> were cut off at 1,024 output tokens in 47 of 120 runs; the rerun at 4,096 tokens is in <code>out/reruns_deepseek.csv</code>.</p></div>
+<div class="callout"><p><strong>Correction, 26 December 2026.</strong> <code>qwen4_35b</code> probably did not receive most of the persona and placebo bios. The requests contain them, but in 1,146 of 1,280 Wiro counted exactly the input tokens of the neutral prompt, and the answers hardly differ from neutral. In a code word test, with the answer format on, a word in the system message came back 1 time in 10. Its persona and placebo cells below are not usable. Under neutral, <code>sonnet55</code> shifts q12 and q14 between the whole form and the item alone only with the options in the printed order, not reversed, so neither is a context effect without the option order. The whole forms of <code>deepseek_v41</code> were cut off at 1,024 output tokens in 47 of 120 runs; the rerun at 4,096 tokens is in <code>out/reruns_deepseek.csv</code>.</p></div>
 {_render_key_findings(summary, attr_r2, q5, brys)}
 
 <h2>1. Variance Compression &amp; Distribution Placement</h2>

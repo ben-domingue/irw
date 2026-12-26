@@ -20,6 +20,7 @@ analyse.py                                human-calibrated GRM EAP, W1/KS, attri
                                           paired context reversals, Mantel r, λ1/λ2, Yen's Q3
 brysbaert_dispersion.py                   PsychNorms 1,000-word dispersion bridge + human demographic ANOVA
 build_report.py                           renders self-contained HTML/SVG report.html
+wiro_codeword.py                          code word test: does Qwen on Wiro see the system message?
 report.html                               full single-file interactive-free HTML/SVG write-up
 external/                                 pinned Wulff & Cummins persona & placebo source tables
 data/                                     IRW long responses, usage, refusals, and analysed JSON
@@ -67,7 +68,29 @@ pytest -q prompt_arms/tests/test_reruns.py
 
 A reply without usage figures, a sent request without a reply and a gateway error (408, 500, 502, 504, 524) count against the cap at the ceiling of one try; a connection that never opened costs nothing. If every request of a wave fails (wrong key, empty account, no connection), the run stops there; start it again after the repair. A second run at the same time is refused, and Ctrl-C keeps the replies in flight. December's `printed` and `reversed` rows in `reversals` are the same replicates as the rerun's, all asked in the printed order. Records, request bodies and replies go to `raw/reruns/` (gitignored). Without that folder `reversals` prints the December reversals alone.
 
-**Results (26 December 2026).** 2,520 requests, all answered, no failed request, $1.88. `deepseek_v41`: 120 of 120 whole forms answered, none cut off (`out/reruns_deepseek.csv`). Reversals: `out/reruns_reversals.csv` (by prompt and option order, December next to new) and `out/reruns_order_effects.csv`. Under `neutral`, `sonnet55` shifts q12 and q14 by +2.00 and +1.50 in the printed order and by 0.00 in the reversed one. No other order effect survives a correction for 48 comparisons.
+**Results (26 December 2026).** 2,520 requests, all answered, no failed request, $1.88. `deepseek_v41`: 120 of 120 whole forms answered, none cut off (`out/reruns_deepseek.csv`). Reversals: `out/reruns_reversals.csv` (by prompt and option order, December next to new) and `out/reruns_order_effects.csv`. Under `neutral`, `sonnet55` shifts q12 and q14 by +2.00 and +1.50 in the printed order and by 0.00 in the reversed one. Do not call either of these two a context effect without saying that it appears only in the printed option order. No other order effect survives a correction for 48 comparisons.
+
+---
+
+## Code word test: Qwen on Wiro (asked for on #1715, 2026-12-26)
+
+`wiro_codeword.py` sends 40 requests and asks for a code word that stands in the system message or in the user message, with or without the answer format (`json_schema`), 10 per cell, with the same ten words in every cell.
+
+| Code word in | Answer format | Found | Input tokens |
+|---|---|---:|---|
+| system message | on | 1 of 10 | 138 in the nine that lost it, 101 in the one that found it |
+| system message | off | 10 of 10 | 101 to 103 |
+| user message | on | 10 of 10 | 150 to 152 in nine, 104 in one |
+| user message | off | 10 of 10 | 102 to 104 |
+
+In all, 4,867 input and 396 output tokens, $0.00043; every reply ended with `stop` at the first try. With the format on, 18 of the 20 requests behave as if the usual route counts the format (about 48 more tokens for a word in the user message) and drops the system message. The other 2 counted the same as without the format and kept the word. A profile therefore belongs in the user message. The `neutral` system message is sent the same way, so it was probably lost at the higher count too. Nothing is rerun until Ben asks.
+
+```sh
+python -m prompt_arms.wiro_codeword        # dry run: one request per cell, sends nothing
+python -m prompt_arms.wiro_codeword --run  # PAID (WIRO_API_KEY, WIRO_API_SECRET)
+```
+
+The table is in `out/wiro_codeword.csv`, requests and replies in `raw/reruns/wiro_codeword.jsonl` (gitignored).
 
 ---
 
@@ -86,7 +109,7 @@ A reply without usage figures, a sent request without a reply and a gateway erro
 | `glm54` | wiro | `glm/5-4` | 1,920 | 1,920 | 0 | $0.788 |
 | **Total** | **3 APIs / 5 families** | **9 models** | **17,291** | **17,277** | **14** | **$24.386** |
 
-**`qwen4_35b` and the system prompt (found on 26 December 2026).** Every persona and placebo request contains the bio. But in 1,146 of 1,280 of them (360 of 400 in the reruns) Wiro counted exactly the input tokens of the neutral prompt, and the answers hardly differ from neutral, so the model probably never saw the bio. Read its `persona` and `placebo` cells as mostly `neutral` again. This never happens with the other eight models. `reversals` prints the check for the reruns.
+**`qwen4_35b` and the system prompt (found on 26 December 2026).** Every persona and placebo request contains the bio. But in 1,146 of 1,280 of them (360 of 400 in the reruns) Wiro counted exactly the input tokens of the neutral prompt, and the answers hardly differ from neutral, so the model probably never saw the bio. Its `persona` and `placebo` cells are not usable. This never happens with the other eight models. `reversals` prints the check for the reruns, and the code word test below shows where the system message goes.
 
 **The 14 `deepseek_v41` errors.** All are whole-form requests in which no try returned an answer. Eleven runs failed in the first pass and were sent again; eight then succeeded, and three (`neutral` r13, `persona` r11 and r36) failed a second time, which leaves 45 item rows empty. These were not malformed JSON: the billed cost of each failure equals three tries of exactly 1,024 output tokens (the `max_tokens` set for this model) plus the input charge, so the replies were cut off at the token limit. The log keeps no stop reason for failed tries, so this is inferred from the cost. The same limit cut off at least one try in 36 other whole-form runs, which succeeded on an automatic repeat. In all, 47 of the 120 whole-form runs were affected (`neutral` 16, `persona` 23, `placebo` 8), so these cells favour short replies and should be rerun with a higher limit.
 

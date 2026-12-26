@@ -454,3 +454,15 @@ def test_december_alone_reproduces_the_issue_numbers(tmp_path) -> None:
     empty = tmp_path / "none"
     reversals.main(["--raw", str(empty), "--data", str(tmp_path), "--out", str(tmp_path)])
     assert (tmp_path / "reversals_december.csv").exists()
+
+
+def test_code_word_requests_are_a_balanced_two_by_two() -> None:
+    from prompt_arms import wiro_codeword as wc
+
+    reqs = wc.requests()
+    assert Counter((r["place"], r["answer_format"]) for r in reqs) == {
+        (p, f): 10 for p in ("system", "user") for f in (True, False)}
+    for r in reqs:
+        system, user = (m["content"] for m in r["body"]["messages"])
+        assert (r["word"] in system, r["word"] in user) == (r["place"] == "system", r["place"] == "user")
+        assert ("response_format" in r["body"]) is r["answer_format"]
