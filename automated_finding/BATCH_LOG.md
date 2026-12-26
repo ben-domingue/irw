@@ -30685,3 +30685,63 @@ Built by `itemtext_verification/make_itemtext_sweep_2026_12_26.py`; mapping chec
 **Uploaded 2026-12-26 by Claude** (Ben: "yes, upload the 133 tables once the duplicates are out"): 133 tables to the item_response_warehouse_13 draft and 1 item text table to the irw_text_4 draft, all row-count verified. Ben publishes.
 
 **Completeness check after the upload:** all 133 have one dictionary, tags, script and codebook row. 24 blank Sample tags and 9 blank languages were filled; 21 languages stay blank because no source states them. 100 tables have codebook `none`: the deposit has no codebook file.
+
+## 2026-12-26b — second repos sweep (#4100): 95 tables from 33 deposits, 16 with item text, on the shard 13 and 14 drafts
+
+**Search:** 66 new terms in instrument and construct families with no earlier search (rows of this date in `search_terms_log.csv`), English only, on Zenodo, Figshare, Dryad, OSF and DataCite. PsychArchives, Dataverse and Mendeley legs are owed. Terms: gender role conflict, belief in a just world, maladaptive daydreaming, evidence-based practice attitudes, interprofessional collaboration readiness, ehealth literacy, fear of falling, frailty indicator, sarcopenia questionnaire, menstrual attitude, premenstrual symptoms, female sexual function, erectile function index, infertility stress, prenatal attachment, parental reflective functioning, sibling relationship questionnaire, love attitudes, jealousy scale, death attitudes, hope scale, classroom climate, bullying victimization, science identity, raven matrices, pronunciation ratings, music sophistication, mental toughness, exercise dependence, sedentary behaviour questionnaire, chronotype, food choice questionnaire, animal attachment, dog behaviour questionnaire, materialism, overtourism residents, telework, police stress, prison inmates questionnaire, recidivism risk items, gambling severity, social connectedness, populist attitudes, science skepticism, dehumanization, stereotype content, implicit association test trials, trichotillomania, stuttering, aphasia test, dysphagia questionnaire, tinnitus handicap, dizziness handicap, hearing handicap, vision related quality of life, low back pain disability, fibromyalgia impact, migraine disability, stroke specific quality of life, epilepsy quality of life, dermatology life quality, asthma control, COPD assessment, diabetes distress, kidney disease quality of life, cancer fatigue.
+
+**Triage:** 641 deposits: 5 good, 110 human_assistance (58 recoverable_format, 20 worth_retrying, 17 human_review, 9 aggregate_continuous, 6 not_item_response), 371 no_usable_file, 90 download_failed (mostly Mendeley files behind DataCite), 25 below_min_n, 20 not_item_response, 10 license_restricted, 8 pii_suspected, 1 too large, 1 error. A few Dryad bird and insect deposits were still being read when the ledger was written and are not in it.
+
+**Built:** 95 tables, 670,181 responses. Every deposit was opened by hand and checked for repeated rows, imputed values, direction and an existing script or dictionary row.
+
+**Skipped after opening** (`leads/repos_leads_2026-12-26b.csv` has the full list):
+- OSF bwzty (Reinhardt & Schindler, about 3,100 people): the Study 7 file has a column with partners' first names. Names rule, whole deposit.
+- Figshare 34943728 (adolescents, 763 people): public under CC BY, but the depositor's description says access to the data is restricted.
+- Figshare 20676993, 29927024 and 28138808: many rows repeat the answers of another row.
+- Figshare 31895344 (email column) and Zenodo 10843363 (dates of birth).
+- Five strong OSF nodes with no licence: rows of this date in `license_blocked_candidates.csv`.
+
+**Left out of built deposits:** `liu_2025` anxiety and depression items and `both_2026` materialism items (look partly reverse-scored, nothing in the deposit says so); `zhao_2025` PR and TOTL items and `anonymous_2026` SC items (not named); `edora_2026` knowledge questions (no key); `rose_2026` close-other columns (respondent not documented); `salasmuriel_2025` items EAS 18 and 21 (the same answers for everyone) and 10 rows that repeat the row above in all 125 columns.
+
+**Item text, one line per deposit:**
+- `marcussonclavertz_2019_*` (3): not shipped -- variable labels are the item codes and there are no value labels; S3 codebook has no wording.
+- `tefera_2020_*` (1): not shipped -- the WHOQOL terms bar reproduction.
+- `dantas_2025_*` (1): not shipped -- item numbers only; no questionnaire in the deposit.
+- `ramolale_2021_*` (3): not shipped -- item numbers only; needs the published scales.
+- `manojsanthi_2025_*` (4): shipped for happy, unfavourable and visits (column headings); wellbeing held -- its statements come from published scales (WHO-5 among them).
+- `aledi_2026_*` (4): shipped for DASS-21 (official English form; the Portuguese stems in the workbook's Dictionary sheet are a translation with no terms found). Not shipped for the other three -- their Portuguese wording is in the same sheet, but the source scales were not found.
+- `tunca_2026_*` (1): not shipped -- no variable labels, value labels only on the covariates; no questionnaire in the deposit.
+- `soylemezkarakoc_2026_*` (3): not shipped -- the Turkish wording is in the variable labels, but most labels are cut off at 80 characters.
+- `both_2026_*` (3): not shipped -- item numbers only; needs the published scales.
+- `daoultzis_2026_*` (6): not shipped -- the Greek wording is in the variable labels, but these are Greek versions of published scales with no terms of use found; no value labels on the items.
+- `anonymous_2026_*` (3): not shipped -- item codes only.
+- `saeed_2026_*` (1): not shipped -- no variable or value labels on the items, and the SWLS terms bar commercial redistribution.
+- `woropaykubalewska_2026_*` (2): shipped for moral_judgment (codebook.csv, Polish and English); csm held -- a published scale with no terms found.
+- `kashililika_2024_*` (1): not shipped -- the column names are short forms of the statements, not the wording.
+- `cheon_2026_*` (7): not shipped -- the English statements are in the first data row, but they come from published scales with no terms found (the source of the three AA items was not found).
+- `setiawati_2026_*` (5): not shipped -- item codes only.
+- `hogg_2024_*` (4): not shipped -- item numbers only; needs the published scales.
+- `zhao_2025_*` (3): not shipped -- item codes only.
+- `liu_2025_*` (1): not shipped -- item numbers only; the Youth Self-Report is a commercial instrument.
+- `amanda_2025_*` (2): shipped (column headings).
+- `mamcarz_2025_*` (2): not shipped -- the variable labels are the item codes, no value labels; needs the published scales.
+- `chauhan_2026_*` (1): not shipped -- item codes only.
+- `edora_2026_*` (2): shipped (column headings).
+- `miller_2026_*` (3): shipped for DASS-21 (first data row holds the statements); the other two are held -- published scales with no terms found.
+- `mackewn_2026_*` (1): not shipped -- variable and value labels both empty.
+- `bacaro_2025_*` (2): not shipped -- the English wording is in Readme.pdf, but both are published scales with no terms found.
+- `manley_2018_*` (4): not shipped -- item codes only.
+- `nogalski_2025_*` (2): not shipped -- Polish wording is in the variable labels, but both are published scales with no terms found.
+- `olivasosuna_2024_*` (11): from the column headings of the deposit's response workbook. Shipped for populist_attitudes, bordering, conspiracy, conspiracy_events and items 1-11 of eurosceptic (12-16 come from the European Social Survey). Not shipped for akkerman, alienation, violence, radicalised_network and media_trust (no terms found) or meaning (the MLQ terms bar it).
+- `matarrelli_2024_*` (1): not shipped -- item numbers only; needs the Italian Children's Hope Scale.
+- `wondim_2026_*` (1): shipped (PHQ-9, public domain; English variable and value labels).
+- `rose_2026_*` (3): not shipped -- item numbers only; needs the published scales.
+- `salasmuriel_2025_*` (4): not shipped -- item numbers only; needs the published Spanish scales.
+
+**Item text gates:** 16/16 PASS on `validate_items.R`; audit 15 PASS, 1 WARN (`olivasosuna_2024_eurosceptic`: five ESS items left blank on purpose). 10 rows added to the rights register.
+
+**QC:** `irw-validate --profile upload` has no failure on 95/95. `red_up --dry-run`: all 95 are new names. 
+
+**Uploaded 2026-12-26 by Claude** (Ben: "add to _13 until it hits 990 and then [...] i have prepared _14"): 33 tables to the item_response_warehouse_13 draft (957 -> 990, 33/33 row-count verified: `aledi_2026_*`, `anonymous_2026_*`, `both_2026_*`, `dantas_2025_*`, `daoultzis_2026_*`, `manojsanthi_2025_*`, `marcussonclavertz_2019_*`, `ramolale_2021_*`, `saeed_2026_*`, `soylemezkarakoc_2026_*`, `tefera_2020_*`, `tunca_2026_*`), the other 62 to the item_response_warehouse_14 draft (5zgg, 0 -> 62, 62/62 verified), and the 16 item text tables to the irw_text_4 draft (462 -> 478, 16/16 verified). Deposits were kept whole. Ben publishes.
+
+**Ben's rulings 2026-12-26:** OSF bwzty and figshare 34943728 stay skipped.
