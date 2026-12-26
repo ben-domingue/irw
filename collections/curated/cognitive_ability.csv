@@ -142,3 +142,5 @@ yang_2016_cdt,cognitive screening,"MMSE, clock drawing or telephone MoCA"
 yang_2016_mmse,cognitive screening,"MMSE, clock drawing or telephone MoCA"
 zhang-eye-2022,reasoning,Reasoning or matrices test
 zorowitz_2023_marsib,reasoning,Reasoning or matrices test
+nhanes_word_recall,memory,Memory or working-memory test
+poldrack_2016_letter_fluency,verbal,Verbal fluency

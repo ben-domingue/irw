@@ -10736,3 +10736,9 @@ wu_2024_social_support,core,none,2026-12-25
 wu_2024_wellbeing,core,none,2026-12-25
 zeng_2026_cancer_gad7,core,none,2026-12-25
 zeng_2026_cancer_phq9,core,none,2026-12-25
+ghita_2026_word_encryption,core,none,2026-12-26
+kamata_2022_orf_passages,core,https://github.com/kamataak/orfr/blob/HEAD/R/data.R,2026-12-26
+loenneker_2025_math4speed,core,none,2026-12-26
+loenneker_2025_ttr,core,none,2026-12-26
+nhanes_word_recall,core,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/CFQ_G.htm,2026-12-26
+poldrack_2016_letter_fluency,core,https://s3.amazonaws.com/openneuro.org/ds000030/phenotype/dkefs.json,2026-12-26

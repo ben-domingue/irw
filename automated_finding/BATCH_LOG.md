@@ -30597,3 +30597,26 @@ If `audit_gaps.py` calls any of them `never_examined` after the release, that is
 
 **To pick this up again:** open items are in `TODO.md` under this sweep; every lead has a status and note in `leads/onhand_profiled_2026-12-25.csv` and `leads/repos_leads_2026-12-25.csv`. Harvard Dataverse still
 returned "Access Denied" at the end of 2026-12-25. Downloaded files are in `~/irw-wt/sweep-1225/automated_finding/runs/` on Ben's machine; nothing depends on them.
+
+## 2026-12-26c — count tables, batch 5: six tables from five sources (#4135)
+
+A search for count-valued data for the `count` collection: 55 terms on the repository connectors and 64 on Zenodo and DataCite, plus the repository links of about 660 PMC papers that mention a count task. Deposits were opened and screened for columns of
+non-negative integers (three or more per person). Leads, with status and notes: `leads/count_leads_2026-12-26.csv`.
+
+**Built and uploaded 2026-12-26 by Claude** (Ben: "you can also upload") to the item_response_warehouse_13 draft (990 -> 996), 6/6 row-count verified. Ben publishes.
+
+| Table | Responses | People | Items | Exposure |
+|---|---|---|---|---|
+| `loenneker_2025_math4speed` | 5,044 | 1,155 | 4 | 120 s, 50 problems |
+| `loenneker_2025_ttr` | 1,860 | 372 | 5 | 40 s, 45 problems |
+| `kamata_2022_orf_passages` | 6,151 | 375 | 150 | words in the passage; `rt` |
+| `nhanes_word_recall` | 12,547 | 3,149 | 4 | 10 words |
+| `poldrack_2016_letter_fluency` | 3,264 | 272 | 12 | 15 s |
+| `ghita_2026_word_encryption` | 488 | 122 | 4 | 320 s; `rt` |
+
+- `loenneker_2025_*`: one Belgian sample (437 rows) is in the file twice under two study names; one copy dropped. The Spanish and Greek samples share id numbers, so ids carry the study.
+- `kamata_2022_orf_passages` joins the example data of two R packages (GPL >= 3). Three id numbers occur in both for different children, so ids carry the sample.
+- `nhanes_word_recall`: same terms and handling as `nhanes_phq9`.
+- Item text: none for any of the six; the items are subtests, trials, time intervals or passages whose text is not in the source.
+- Not searched: Harvard Dataverse (down), OpenAIRE (405), Mendeley (files blocked). OSF rate-limited the paper-link pass after about 50 of 710 links.
+- PEERS free recall (OpenNeuro ds004395) is with a separate session.

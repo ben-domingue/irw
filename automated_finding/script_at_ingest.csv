@@ -5442,3 +5442,5 @@ wu_2024_social_support,core,data/wu_2024_academic_procrastination.py,2026-12-25
 wu_2024_wellbeing,core,data/wu_2024_academic_procrastination.py,2026-12-25
 zeng_2026_cancer_gad7,core,data/zeng_2026_cancer_distress.py,2026-12-25
 zeng_2026_cancer_phq9,core,data/zeng_2026_cancer_distress.py,2026-12-25
+loenneker_2025_math4speed,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26
+loenneker_2025_ttr,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26
