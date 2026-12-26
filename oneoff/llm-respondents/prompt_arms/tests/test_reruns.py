@@ -1,6 +1,7 @@
 """Tests of the two reruns with invented answers (no network, no key)."""
 from __future__ import annotations
 
+import itertools
 import json
 import socket
 import sys
@@ -147,6 +148,121 @@ def test_cap_is_never_passed(plan, tmp_path) -> None:
     assert 0 < dead["spent_usd"] <= 0.5 and dead["not_sent"] > 0
     lines = (tmp_path / "dead" / "sonnet55__raw.jsonl").read_text(encoding="utf-8").splitlines()
     assert all(len(json.loads(x)["tries"]) == 3 for x in lines)
+
+
+def _sonnet(plan, n: int) -> list:
+    return [p for p in plan if p.spec.model.label == "sonnet55"][:n]
+
+
+def _records(raw_dir, label: str = "sonnet55") -> list[dict]:
+    return reruns.read_jsonl(raw_dir / f"{label}__results.jsonl")
+
+
+@pytest.mark.parametrize("fault", ["null_usage", "null_choice", "decoding_error"])
+def test_one_odd_reply_loses_no_record(plan, tmp_path, fault) -> None:
+    calls = itertools.count()
+    label = "glm54" if fault == "null_choice" else "sonnet55"
+    batch = [p for p in plan if p.spec.model.label == label][:12]
+
+    def one_bad(request: httpx.Request) -> httpx.Response:
+        if next(calls) != 3:
+            return _first_option(request)
+        if fault == "decoding_error":
+            raise httpx.DecodingError("invented", request=request)
+        if fault == "null_choice":
+            return httpx.Response(200, json={"choices": [None], "usage": None})
+        return httpx.Response(200, json={"content": [], "stop_reason": "end_turn", "usage": None})
+
+    summary = _run(batch, tmp_path, transport=httpx.MockTransport(one_bad))
+    records = _records(tmp_path, label)
+    assert len(records) == 12 and (summary["succeeded"], summary["errored"]) == (11, 1)
+    bad = [r for r in records if r["error"]]
+    assert bad[0]["error"] == ("DecodingError" if fault == "decoding_error" else "AttributeError")
+    assert bad[0]["unpriced_usd"] > 0 and bad[0]["answers"] == {}
+    again = _run(batch, tmp_path)
+    assert again["already_done"] == 11 and again["succeeded"] == 1
+    assert again["spent_usd"] > bad[0]["unpriced_usd"]
+
+
+@pytest.mark.parametrize("reply", ["not json", '{"content": [], "stop_reason": "end_turn"}'])
+def test_replies_without_usage_count_against_the_cap(plan, tmp_path, reply) -> None:
+    calls = itertools.count()
+
+    def unreadable(request: httpx.Request) -> httpx.Response:
+        next(calls)
+        return httpx.Response(200, text=reply)
+
+    first = _run(_sonnet(plan, 120), tmp_path, cap_usd=0.5, transport=httpx.MockTransport(unreadable))
+    assert 0 < first["spent_usd"] <= 0.5 and first["not_sent"] > 0
+    sent = next(calls)
+    assert sent == 3 * first["errored"]
+    second = _run(_sonnet(plan, 120), tmp_path, cap_usd=0.5, transport=httpx.MockTransport(unreadable))
+    assert second["spent_usd"] <= 0.5
+
+
+@pytest.mark.parametrize("error", [httpx.ConnectError, httpx.ConnectTimeout, httpx.PoolTimeout])
+def test_dead_connection_costs_nothing(plan, tmp_path, error) -> None:
+    def dead(request: httpx.Request) -> httpx.Response:
+        raise error("invented", request=request)
+
+    batch = _sonnet(plan, 70)
+    first = _run(batch, tmp_path, transport=httpx.MockTransport(dead))
+    assert first["spent_usd"] == 0 and first["errored"] == 70 and first["not_sent"] == 0
+    second = _run(batch, tmp_path)
+    assert second["succeeded"] == 70 and second["errored"] == 0
+
+
+def test_half_written_line_does_not_block_a_restart(plan, tmp_path, capsys) -> None:
+    batch = _sonnet(plan, 6)
+    _run(batch[:3], tmp_path)
+    path = tmp_path / "sonnet55__results.jsonl"
+    with open(path, "a", encoding="utf-8") as fh:
+        fh.write('{"custom_id": "cut off')  # no newline: the write was interrupted
+    summary = _run(batch, tmp_path)
+    assert (summary["already_done"], summary["succeeded"]) == (3, 3)
+    assert "skipped a broken line" in capsys.readouterr().out
+    assert len(_records(tmp_path)) == 6
+    assert len(reversals.load_rerun(tmp_path)["id"]) > 0  # the export reads past it too
+
+
+def test_december_subsets_are_the_rerun_replicates() -> None:
+    december = reversals.load_december()
+    table = reversals.reversal_table(december, reruns.REVERSAL_MODELS, reruns.ITEMS)
+    assert set(table["order"]) == {"all", "printed", "reversed"}
+    cell = table.set_index(["model", "arm", "item", "order"]).loc[("glm54", "persona", "q14")]
+    assert (cell.loc["printed", "n_pairs"], cell.loc["reversed", "n_pairs"]) == (20, 20)
+    assert (round(cell.loc["printed", "shift"], 2), round(cell.loc["reversed", "shift"], 2)) == (0.20, 0.75)
+
+    merged = reversals.with_december(table, table.drop(columns=["wf_fixed", "ia_fixed"]).assign(
+        wf_fixed=pd.NA, ia_fixed=pd.NA))
+    assert (merged["shift"] == merged["dec_shift"]).all()  # merged order by order
+    counts = reversals.fixed_counts(merged)
+    assert counts.loc[("sonnet55", "neutral", "printed"), "items"] == 4
+    assert {"dec_item_alone", "item_alone", "dec_whole_form", "whole_form"} <= set(counts.columns)
+
+
+def test_deepseek_failures_december_and_rerun(plan, tmp_path, capsys) -> None:
+    calls = itertools.count()
+
+    def one_cut_off(request: httpx.Request) -> httpx.Response:
+        if next(calls) != 0:
+            return _first_option(request)
+        return httpx.Response(200, json={
+            "choices": [{"message": {"content": '{"'}, "finish_reason": "length"}],
+            "usage": {"prompt_tokens": 500, "completion_tokens": 4096}})
+
+    seek = [p for p in plan if p.run == "deepseek"]
+    _run(seek, tmp_path, transport=httpx.MockTransport(one_cut_off))
+    table = reversals.deepseek_failures(
+        reversals.load_december(), reversals.load_rerun(tmp_path), tmp_path
+    ).set_index("arm")
+    assert list(table["dec_failed"]) == [7, 7, 0] and list(table["dec_no_answer"]) == [1, 2, 0]
+    assert table["cut_off"].sum() == 1 and table["failed"].sum() == 0 and table["no_answer"].sum() == 0
+    assert list(table["forms_sent"]) == [40, 40, 40]
+
+    reversals.main(["--raw", str(tmp_path), "--data", str(tmp_path), "--out", str(tmp_path)])
+    out = capsys.readouterr().out
+    assert "dec_n_pairs" in out and "cut off at least once" in out
 
 
 def test_missing_key_stops_before_any_call(plan, tmp_path) -> None:

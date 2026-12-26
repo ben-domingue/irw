@@ -641,7 +641,10 @@ def export_irw_csvs(
                 line = line.strip()
                 if not line:
                     continue
-                rec = json.loads(line)
+                try:
+                    rec = json.loads(line)
+                except json.JSONDecodeError:  # cut off mid-write, as in load_existing_results
+                    continue
                 all_records.append(rec)
                 cid = str(rec["custom_id"])
                 # Prefer succeeded record over earlier errored attempt; latest wins on ties

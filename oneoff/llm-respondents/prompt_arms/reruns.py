@@ -51,6 +51,7 @@ REVERSAL_MODELS = ("sonnet55", "haiku55", "glm54", "qwen4_35b")
 DEEPSEEK = "deepseek_v41"
 DEEPSEEK_MAX_TOKENS = 4096
 MAX_TRIES = MAX_JSON_RETRIES + 1  # tries of one request that can be billed
+NOT_SENT = (httpx.ConnectError, httpx.ConnectTimeout, httpx.PoolTimeout)  # nothing left the Mac
 RERUN_RAW = RAW_DIR / "reruns"
 USAGE_CSV = DATA_DIR / "psychotools_conspiracist__prompt_arms_usage.csv"
 
@@ -194,6 +195,28 @@ def dry_run_text(plan: list[Planned]) -> str:
     return "\n".join(lines)
 
 
+def _has_usage(data) -> bool:
+    """Whether the runner can price this reply from its own usage figures."""
+    u = data.get("usage") if isinstance(data, dict) else None
+    if not isinstance(u, dict):
+        return False
+    pairs = (("input_tokens", "output_tokens"), ("prompt_tokens", "completion_tokens"))
+    return u.get("cost") is not None or any(
+        u.get(i) is not None and u.get(o) is not None for i, o in pairs
+    )
+
+
+def _cut_off(data, max_tokens: int) -> bool:
+    """Whether the reply stopped at the output limit."""
+    try:
+        stop = data.get("stop_reason") or ((data.get("choices") or [{}])[0] or {}).get("finish_reason")
+        u = data.get("usage") or {}
+        out = u.get("output_tokens") or u.get("completion_tokens") or 0
+        return stop in ("max_tokens", "length") or out >= max_tokens
+    except (AttributeError, TypeError, KeyError, IndexError):
+        return False
+
+
 class _Recorder:
     """httpx client for one request: keeps every reply and stops after MAX_TRIES billable tries."""
 
@@ -201,21 +224,29 @@ class _Recorder:
         self.client = client
         self.tries: list[dict] = []
         self.billable = 0
-        self.unanswered = 0
+        self.unpriced = 0  # billable tries with no usage figures: charged at the ceiling
+        self.cut_off = 0
 
     def post(self, url, headers, json):
         if self.billable >= MAX_TRIES:
             raise httpx.TransportError("billable try limit")
         try:
             resp = self.client.post(url, headers=headers, json=json)
-        except httpx.TransportError as exc:
-            # sent but no reply: it may still be billed
-            self.billable += 1
-            self.unanswered += 1
+        except httpx.RequestError as exc:  # TransportError, DecodingError
             self.tries.append({"status": None, "error": type(exc).__name__})
+            if not isinstance(exc, NOT_SENT):  # sent but no reply: it may still be billed
+                self.billable += 1
+                self.unpriced += 1
             raise
         ok = resp.status_code == 200
-        self.billable += ok
+        if ok:
+            try:
+                data = resp.json()
+            except ValueError:
+                data = None
+            self.billable += 1
+            self.unpriced += not _has_usage(data)
+            self.cut_off += _cut_off(data, json["max_tokens"])
         self.tries.append({"status": resp.status_code, "text": resp.text if ok else resp.text[:200]})
         return resp
 
@@ -223,15 +254,37 @@ class _Recorder:
 def _one(client, p: Planned, in_tok: float, env, sleep_fn) -> tuple[dict, dict]:
     rec_client = _Recorder(client)
     spec = p.spec
-    rec = execute_single_request(
-        rec_client, spec, SpendGuard(max_usd=math.inf), env=env, sleep_fn=sleep_fn
-    )
+    try:
+        rec = execute_single_request(
+            rec_client, spec, SpendGuard(max_usd=math.inf), env=env, sleep_fn=sleep_fn
+        )
+        unpriced = rec_client.unpriced
+    except Exception as exc:  # e.g. "usage": null: the runner raises, the request may be paid
+        rec = {
+            "custom_id": spec.custom_id,
+            "model_label": spec.model.label,
+            "model_id": spec.model.model_id,
+            "provider": spec.model.provider,
+            "prompt_arm": spec.prompt_arm,
+            "mode": spec.mode,
+            "replicate": spec.replicate,
+            "profile_id": spec.profile_id,
+            "item": spec.item,
+            "answers": {},
+            "usage": {"input_tokens": 0, "output_tokens": 0, "thoughts_tokens": 0, "raw_cost": None},
+            "cost_usd": 0.0,
+            "elapsed_s": None,
+            "stop_reason": None,
+            "error": type(exc).__name__,
+        }
+        unpriced = rec_client.billable  # the runner's own count of the cost is lost
     rec.update(
         run=p.run,
         option_order=p.option_order,
         max_tokens=spec.model.max_tokens,
         prompt_hash=spec.prompt_hash,
-        unanswered_usd=round(rec_client.unanswered * one_try_usd(spec, 2 * in_tok), 8),
+        cut_off_tries=rec_client.cut_off,
+        unpriced_usd=round(unpriced * one_try_usd(spec, 2 * in_tok), 8),
     )
     raw = {
         "custom_id": spec.custom_id,
@@ -241,13 +294,25 @@ def _one(client, p: Planned, in_tok: float, env, sleep_fn) -> tuple[dict, dict]:
     return rec, raw
 
 
+def read_jsonl(path: Path) -> list[dict]:
+    """Records of one JSONL file; a line cut off mid-write is skipped with a warning."""
+    out = []
+    for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        try:
+            out.append(json.loads(line))
+        except json.JSONDecodeError:
+            print(f"[reruns] skipped a broken line: {path}:{n}")
+    return out
+
+
 def spent_so_far(raw_dir: Path) -> float:
-    total = 0.0
-    for path in raw_dir.glob("*__results.jsonl"):
-        for line in path.read_text(encoding="utf-8").splitlines():
-            rec = json.loads(line)
-            total += rec["cost_usd"] + rec.get("unanswered_usd", 0.0)
-    return total
+    return sum(
+        rec["cost_usd"] + rec.get("unpriced_usd", 0.0)
+        for path in raw_dir.glob("*__results.jsonl")
+        for rec in read_jsonl(path)
+    )
 
 
 def run_plan(
@@ -261,6 +326,11 @@ def run_plan(
 ) -> dict:
     """Send what has no successful record yet, never letting the worst case pass the cap."""
     raw_dir.mkdir(parents=True, exist_ok=True)
+    for path in raw_dir.glob("*.jsonl"):  # after a cut-off write, start on a new line
+        text = path.read_bytes()
+        if text and not text.endswith(b"\n"):
+            with path.open("ab") as fh:  # append only: never rewrite paid records
+                fh.write(b"\n")
     done: set[str] = set()
     for label in {p.spec.model.label for p in plan}:
         done |= load_existing_results(raw_dir, label)[0]
@@ -292,7 +362,7 @@ def run_plan(
             futures = [pool.submit(_one, client, p, tokens_in(p.spec), env, sleep_fn) for p in wave]
             for fut in as_completed(futures):
                 rec, raw = fut.result()
-                spent += rec["cost_usd"] + rec["unanswered_usd"]
+                spent += rec["cost_usd"] + rec["unpriced_usd"]
                 for name, obj in (("raw", raw), ("results", rec)):
                     with open(raw_dir / f"{rec['model_label']}__{name}.jsonl", "a", encoding="utf-8") as fh:
                         fh.write(json.dumps(obj) + "\n")
