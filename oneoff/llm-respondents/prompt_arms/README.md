@@ -54,6 +54,21 @@ pytest -v prompt_arms/tests/test_prompt_arms.py prompt_arms/word_norms/tests/tes
 
 ---
 
+## Reruns (approved on #1715, 2026-12-26)
+
+`reruns.py` holds two runs: `deepseek_v41` whole form in the three arms with `max_tokens` 4096 instead of 1024 (120 requests), and q5, q10, q12, q14 asked alone (1,920) and inside the whole form (480) on `sonnet55`, `haiku55`, `glm54`, `qwen4_35b` with the option order printed or reversed. The order is drawn once per arm and replicate (seed 20261226, 20/20), shared by all models, items and both modes, so every whole-form/item-alone pair has one order. Reversed means reversed in the scale sentence of the instructions, the options line and the schema enum.
+
+```sh
+python -m prompt_arms.reruns        # dry run: requests, limits, cost ceiling; no key, no network
+python -m prompt_arms.reruns --run  # PAID (ANTHROPIC_API_KEY, WIRO_API_KEY, WIRO_API_SECRET); resumable, 5 USD cap
+python -m prompt_arms.reversals     # reversals by prompt and order, fixed answers, December next to new
+pytest -q prompt_arms/tests/test_reruns.py
+```
+
+Records, request bodies and replies go to `raw/reruns/` (gitignored). Without that folder `reversals` prints the December reversals alone.
+
+---
+
 ## Run Log (2026-12-17 / 2026-12-18)
 
 | Model (`label`) | Provider | Model ID | Requests | Succeeded | Errors | Cost (USD) |

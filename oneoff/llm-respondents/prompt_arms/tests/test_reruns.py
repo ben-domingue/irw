@@ -1,0 +1,194 @@
+"""Tests of the two reruns with invented answers (no network, no key)."""
+from __future__ import annotations
+
+import json
+import socket
+import sys
+from collections import Counter
+from dataclasses import replace
+from pathlib import Path
+
+_PARENT = str(Path(__file__).resolve().parents[2])
+if _PARENT not in sys.path:
+    sys.path.insert(0, _PARENT)
+
+import httpx
+import pandas as pd
+import pytest
+
+from prompt_arms import reruns, reversals
+from prompt_arms.design import DECLINE, OUT_DIR, PARENT_ROOT, build_request_specs, load_form, load_models
+
+ENV = {"ANTHROPIC_API_KEY": "test", "WIRO_API_KEY": "test", "WIRO_API_SECRET": "test"}
+
+
+@pytest.fixture(scope="module")
+def plan() -> list[reruns.Planned]:
+    return reruns.build_plan()
+
+
+def _first_option(request: httpx.Request) -> httpx.Response:
+    """Invented model: always answers with the option listed first."""
+    body = json.loads(request.content)
+    anthropic = "anthropic" in request.url.host
+    holder = body["output_config"]["format"] if anthropic else body["response_format"]["json_schema"]
+    text = json.dumps({k: v["enum"][0] for k, v in holder["schema"]["properties"].items()})
+    if anthropic:
+        payload = {"content": [{"type": "text", "text": text}], "stop_reason": "end_turn",
+                   "usage": {"input_tokens": 500, "output_tokens": 20}}
+    else:
+        payload = {"choices": [{"message": {"content": text}, "finish_reason": "stop"}],
+                   "usage": {"prompt_tokens": 500, "completion_tokens": 20}}
+    return httpx.Response(200, json=payload)
+
+
+def _run(plan, raw_dir, **kw):
+    kw.setdefault("transport", httpx.MockTransport(_first_option))
+    return reruns.run_plan(plan, raw_dir=raw_dir, env=ENV, sleep_fn=lambda _: None, **kw)
+
+
+def test_counts(plan) -> None:
+    n = Counter((p.run, p.spec.mode) for p in plan)
+    assert n == {("deepseek", "whole_form"): 120, ("reversals", "item_alone"): 1920, ("reversals", "whole_form"): 480}
+    assert len({p.spec.custom_id for p in plan}) == len(plan) == 2520
+    limits = {p.spec.model.label: p.spec.model.max_tokens for p in plan}
+    assert limits == {"deepseek_v41": 4096, "sonnet55": 2048, "haiku55": 2048, "glm54": 1024, "qwen4_35b": 512}
+
+
+def test_orders_are_balanced_and_shared(plan) -> None:
+    cells: dict[tuple, Counter] = {}
+    by_pair: dict[tuple, set] = {}
+    for p in plan:
+        if p.run != "reversals":
+            assert p.option_order == "printed"
+            continue
+        s = p.spec
+        cells.setdefault((s.model.label, s.prompt_arm, s.mode, s.item), Counter())[p.option_order] += 1
+        by_pair.setdefault((s.prompt_arm, s.replicate), set()).add(p.option_order)
+    assert len(cells) == 4 * 3 * 5
+    assert all(c == {"printed": 20, "reversed": 20} for c in cells.values())
+    assert all(len(v) == 1 for v in by_pair.values())  # same for every model, item and mode
+    assert reruns.order_assignment() == reruns.order_assignment()
+    assert reruns.order_assignment(1) != reruns.order_assignment()
+
+
+def test_prompts_are_december_except_for_the_option_order(plan) -> None:
+    form = load_form()
+    profiles = reruns.load_profiles()
+    december = {s.custom_id: s for s in build_request_specs(form, load_models(), profiles)}
+    scale = form.options["q5"]
+    for p in plan:
+        new, old = p.spec, december[p.spec.custom_id]
+        assert (new.system_prompt, new.profile_id, new.item) == (old.system_prompt, old.profile_id, old.item)
+        if p.option_order == "printed":
+            assert (new.user_prompt, new.prompt_hash) == (old.user_prompt, old.prompt_hash)
+            assert json.dumps(new.schema) == json.dumps(old.schema)
+            continue
+        # turning the three lists back gives the December request exactly
+        undone = new.user_prompt
+        head = "Definitely true; Probably true; Not sure/cannot decide; Probably not true; Definitely not true"
+        assert head in undone and "; ".join(reversed(scale)) in undone
+        undone = undone.replace(head, "; ".join(reversed(head.split("; "))))
+        undone = undone.replace("; ".join(reversed(scale)), "; ".join(scale))
+        assert undone == old.user_prompt
+        for key, prop in new.schema["properties"].items():
+            assert prop["enum"] == old.schema["properties"][key]["enum"][:-1][::-1] + [DECLINE]
+        schema = json.loads(json.dumps(new.schema))
+        for key in schema["properties"]:
+            schema["properties"][key] = old.schema["properties"][key]
+        assert json.dumps(schema) == json.dumps(old.schema)
+    # the December baseline prompt on disk is still what gets rendered
+    committed = (PARENT_ROOT / "prompts" / form.table / "whole_form.txt").read_text(encoding="utf-8")
+    assert next(p.spec for p in plan if p.run == "deepseek").user_prompt in committed
+    assert (OUT_DIR / "profiles_design.csv").exists()
+
+
+def test_run_maps_back_resumes_and_analyses(plan, tmp_path, capsys) -> None:
+    summary = _run(plan, tmp_path)
+    assert summary["succeeded"] == 2520 and summary["errored"] == 0 and summary["spent_usd"] < 5
+    again = _run(plan, tmp_path)
+    assert again["already_done"] == 2520 and again["succeeded"] == 0
+
+    raw = (tmp_path / "glm54__raw.jsonl").read_text(encoding="utf-8")
+    assert "Bearer" not in raw and '"request"' in raw
+    rec = json.loads((tmp_path / "glm54__results.jsonl").read_text(encoding="utf-8").splitlines()[0])
+    assert rec["option_order"] in ("printed", "reversed") and rec["prompt_hash"]
+
+    long_df = reversals.load_rerun(tmp_path)
+    four = long_df[long_df["cov_model_label"].isin(reruns.REVERSAL_MODELS)]
+    # "first listed" is resp 0 in the printed order and resp 4 in the reversed one
+    assert set(zip(four["cov_option_order"], four["resp"])) == {("printed", 0), ("reversed", 4)}
+
+    table = reversals.reversal_table(long_df, reruns.REVERSAL_MODELS, reruns.ITEMS)
+    assert len(table) == 4 * 3 * 4 * 3 and (table["shift"] == 0).all()
+    by_order = table.set_index("order")
+    assert (by_order.loc["printed", "wf_fixed"] == 0).all() and (by_order.loc["reversed", "ia_fixed"] == 4).all()
+    assert by_order.loc["all", "wf_fixed"].isna().all() and (by_order.loc["all", "n_pairs"] == 40).all()
+
+    reversals.main(["--raw", str(tmp_path), "--data", str(tmp_path), "--out", str(tmp_path)])
+    out = pd.read_csv(tmp_path / "reruns_reversals.csv")
+    assert {"dec_shift", "shift", "order"} <= set(out.columns)
+    assert len(pd.read_csv(tmp_path / "reruns_deepseek.csv")) == 45
+    assert "reversals, persona prompt" in capsys.readouterr().out
+
+
+def test_cap_is_never_passed(plan, tmp_path) -> None:
+    first = _run(plan, tmp_path, cap_usd=0.05)
+    assert 0 < first["succeeded"] < len(plan) and first["spent_usd"] <= 0.05
+    second = _run(plan, tmp_path, cap_usd=0.05)
+    assert second["spent_usd"] <= 0.05
+
+    def timeout(request: httpx.Request) -> httpx.Response:
+        raise httpx.ReadTimeout("invented", request=request)
+
+    # a sent request without a reply may be billed: at most 3 tries, all counted
+    sonnet = [p for p in plan if p.spec.model.label == "sonnet55"][:30]
+    dead = _run(sonnet, tmp_path / "dead", cap_usd=0.5, transport=httpx.MockTransport(timeout))
+    assert 0 < dead["spent_usd"] <= 0.5 and dead["not_sent"] > 0
+    lines = (tmp_path / "dead" / "sonnet55__raw.jsonl").read_text(encoding="utf-8").splitlines()
+    assert all(len(json.loads(x)["tries"]) == 3 for x in lines)
+
+
+def test_missing_key_stops_before_any_call(plan, tmp_path) -> None:
+    def fail(request: httpx.Request) -> httpx.Response:
+        raise AssertionError("a request was sent")
+
+    with pytest.raises(RuntimeError, match="WIRO"):
+        reruns.run_plan(plan, raw_dir=tmp_path, env={"ANTHROPIC_API_KEY": "test"},
+                        transport=httpx.MockTransport(fail))
+
+
+def test_dry_run_needs_no_key_and_no_network(monkeypatch, capsys) -> None:
+    def no_network(*a, **k):
+        raise AssertionError("network used in the dry run")
+
+    monkeypatch.setattr(socket.socket, "connect", no_network)
+    monkeypatch.setattr(socket, "getaddrinfo", no_network)
+    monkeypatch.setattr(httpx.Client, "send", no_network)
+    for name in ENV:
+        monkeypatch.delenv(name, raising=False)
+    reruns.main([])
+    out = capsys.readouterr().out
+    assert "DRY RUN" in out and "total: 2520 requests" in out
+    # the December cost of the same requests is what Ben got from the logs
+    cost = reruns.cost_table(reruns.build_plan()).groupby("run")["december_usd"].sum()
+    assert (round(cost["reversals"], 2), round(cost["deepseek"], 2)) == (1.78, 0.13)
+
+
+def test_december_alone_reproduces_the_issue_numbers(tmp_path) -> None:
+    table = reversals.reversal_table(reversals.load_december(), reruns.REVERSAL_MODELS, reruns.ITEMS)
+    shift = table[(table["order"] == "all") & (table["model"] == "sonnet55")].set_index(["arm", "item"])["shift"]
+    # abs=0.0051: several of these are exact ties (19/40 = 0.475), printed as 0.47 or 0.48
+    assert [shift[("neutral", i)] for i in ("q5", "q10", "q12")] == pytest.approx([2.00, 1.88, 2.00], abs=0.0051)
+    assert [shift[("persona", i)] for i in ("q5", "q10", "q12")] == pytest.approx([0.47, -0.03, -0.48], abs=0.0051)
+
+    published = pd.read_csv(OUT_DIR / "context_reversals.csv")
+    mine = table[table["order"] == "all"].merge(
+        published, left_on=["model", "arm", "item"], right_on=["model_label", "prompt_arm", "item"]
+    )
+    assert len(mine) == 48
+    assert (mine["shift"] - mine["delta_wf_minus_ia"]).abs().max() < 1e-9
+
+    empty = tmp_path / "none"
+    reversals.main(["--raw", str(empty), "--data", str(tmp_path), "--out", str(tmp_path)])
+    assert (tmp_path / "reversals_december.csv").exists()
