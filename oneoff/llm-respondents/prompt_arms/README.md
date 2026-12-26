@@ -65,7 +65,7 @@ python -m prompt_arms.reversals     # reversals by prompt and order, fixed answe
 pytest -q prompt_arms/tests/test_reruns.py
 ```
 
-A reply without usage figures and a sent request without a reply count against the cap at the ceiling of one try; a connection that never opened costs nothing. December's `printed` and `reversed` rows in `reversals` are the same replicates as the rerun's, all asked in the printed order. Records, request bodies and replies go to `raw/reruns/` (gitignored). Without that folder `reversals` prints the December reversals alone.
+A reply without usage figures and a sent request without a reply count against the cap at the ceiling of one try; a connection that never opened costs nothing. If every request of a wave fails (wrong key, empty account, no connection), the run stops there; start it again after the repair. December's `printed` and `reversed` rows in `reversals` are the same replicates as the rerun's, all asked in the printed order. Records, request bodies and replies go to `raw/reruns/` (gitignored). Without that folder `reversals` prints the December reversals alone.
 
 ---
 

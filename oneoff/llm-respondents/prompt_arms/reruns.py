@@ -360,6 +360,7 @@ def run_plan(
                 print(f"[reruns] stopped at the cap: ${spent:.4f} of ${cap_usd:.2f} spent")
                 break
             futures = [pool.submit(_one, client, p, tokens_in(p.spec), env, sleep_fn) for p in wave]
+            failed: list[str] = []
             for fut in as_completed(futures):
                 rec, raw = fut.result()
                 spent += rec["cost_usd"] + rec["unpriced_usd"]
@@ -367,9 +368,14 @@ def run_plan(
                     with open(raw_dir / f"{rec['model_label']}__{name}.jsonl", "a", encoding="utf-8") as fh:
                         fh.write(json.dumps(obj) + "\n")
                 counts["succeeded" if rec["error"] is None else "errored"] += 1
+                if rec["error"] is not None:
+                    failed.append(rec["error"])
             sent = counts["succeeded"] + counts["errored"]
             if sent % 120 < workers or i >= len(pending):
                 print(f"[reruns] {sent}/{len(pending)} errors={counts['errored']} spent=${spent:.4f}", flush=True)
+            if len(failed) == len(wave):  # wrong key, empty account or no connection
+                print(f"[reruns] stopped: every request of the last wave failed ({failed[-1]})", flush=True)
+                break
     counts["not_sent"] = len(pending) - counts["succeeded"] - counts["errored"]
     counts["spent_usd"] = round(spent, 6)
     return counts

@@ -207,9 +207,24 @@ def test_dead_connection_costs_nothing(plan, tmp_path, error) -> None:
 
     batch = _sonnet(plan, 70)
     first = _run(batch, tmp_path, transport=httpx.MockTransport(dead))
-    assert first["spent_usd"] == 0 and first["errored"] == 70 and first["not_sent"] == 0
+    # nothing is booked, and the run stops after the first wave instead of trying all 70
+    assert first["spent_usd"] == 0 and first["errored"] == 12 and first["not_sent"] == 58
     second = _run(batch, tmp_path)
     assert second["succeeded"] == 70 and second["errored"] == 0
+
+
+@pytest.mark.parametrize("status", [401, 400, 402])
+def test_refused_key_or_empty_account_stops_after_one_wave(plan, tmp_path, capsys, status) -> None:
+    calls = itertools.count()
+
+    def refused(request: httpx.Request) -> httpx.Response:
+        next(calls)
+        return httpx.Response(status, json={"error": {"message": "invented"}})
+
+    first = _run(plan, tmp_path, transport=httpx.MockTransport(refused))
+    assert next(calls) == first["errored"] == 12 and first["spent_usd"] == 0
+    assert first["not_sent"] == len(plan) - 12
+    assert f"every request of the last wave failed (http_{status}" in capsys.readouterr().out
 
 
 def test_half_written_line_does_not_block_a_restart(plan, tmp_path, capsys) -> None:
