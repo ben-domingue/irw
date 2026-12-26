@@ -382,6 +382,10 @@ arifah_2026_brand_awareness,core,none,2026-11-21
 arifah_2026_brand_trust,core,none,2026-11-21
 arifah_2026_purchase_intention,core,none,2026-11-21
 arifah_2026_social_media_marketing,core,none,2026-11-21
+arifin_2026_continuance_intention,core,none,2026-12-26
+arifin_2026_feature_quality,core,none,2026-12-26
+arifin_2026_perceived_value,core,none,2026-12-26
+arifin_2026_user_satisfaction,core,none,2026-12-26
 arista_2010_achievement_motivation,core,none,2026-10-09
 aristo_2026_ar_en,core,none,2026-11-23
 aristo_2026_ar_ib,core,none,2026-11-23
@@ -2305,6 +2309,11 @@ fatimah_2026_green_motivation,core,https://zenodo.org/api/records/20763110/files
 fatimah_2026_green_opportunity,core,https://zenodo.org/api/records/20763110/files/Green%20Human%20Resources%20Management.xlsx/content,2026-10-09
 fatimah_2026_green_workplace,core,https://zenodo.org/api/records/20763110/files/Green%20Human%20Resources%20Management.xlsx/content,2026-10-09
 fatimah_2026_worker_productivity,core,https://zenodo.org/api/records/20763110/files/Green%20Human%20Resources%20Management.xlsx/content,2026-10-09
+fatollahzadeh_2023_dass21,core,none,2026-12-26
+fatollahzadeh_2023_paranoia_scale,core,none,2026-12-26
+fatollahzadeh_2023_rses,core,none,2026-12-26
+fatollahzadeh_2023_scl90,core,none,2026-12-26
+fatollahzadeh_2023_scs,core,none,2026-12-26
 fatur_2026_mini_ipip,core,https://zenodo.org/records/24662449/files/Codebook_English.xlsx,2026-12-25
 fatur_2026_privacy_concern,core,https://zenodo.org/records/24662449/files/Codebook_English.xlsx,2026-12-25
 fatur_2026_privacy_cynicism,core,https://zenodo.org/records/24662449/files/Codebook_English.xlsx,2026-12-25
@@ -2453,6 +2462,9 @@ forbregd_2021_definitions_mathematicians,comps,none,2026-12-24
 forster_2024_hiring_vignettes,conj,none,2026-10-09
 forthmann_2024_aut_fluency,core,none,2026-12-23
 forthmann_2024_verbal_fluency,core,none,2026-12-23
+foulkes_2017_apsd_cu,core,none,2026-12-26
+foulkes_2017_srqa,core,none,2026-12-26
+foulkes_2017_tipi,core,none,2026-12-26
 fowler_2026_pev_charger_purchase,conj,https://data.mendeley.com/public-files/datasets/pgrgnctxjf/files/da106a43-bc71-49f1-a915-0aca672b558f/file_downloaded,2026-10-14
 fowler_2026_pev_charger_service,conj,https://data.mendeley.com/public-files/datasets/pgrgnctxjf/files/da106a43-bc71-49f1-a915-0aca672b558f/file_downloaded,2026-10-14
 fox_2023_bct,core,https://osf.io/download/dkc9w/,2026-10-10
@@ -2543,6 +2555,7 @@ gampfer_2014_climate_funding_us,conj,https://zenodo.org/api/records/17969440/fil
 gan_2026_alternative_meat,conj,https://osf.io/download/69e76b069a7497f6a3736c3a/,2026-10-09
 ganesh_2023_presor,core,https://zenodo.org/records/8328470/files/Coding%20File.csv,2026-11-30
 ganis_kievit_2015_mr,core,https://doi.org/10.6084/m9.figshare.1045385,2026-11-25
+gao_2023_fle,core,none,2026-12-26
 gao_2024_abq,core,none,2026-10-07
 gao_2024_apsq,core,none,2026-10-07
 gao_2024_gad7,core,none,2026-10-07
@@ -2674,6 +2687,7 @@ go_2026_reward_attractiveness,core,none,2026-11-14
 go_2026_satisfaction,core,none,2026-11-14
 go_2026_system_reliability,core,none,2026-11-14
 goehring_2024_unilateral_policy,conj,https://dataverse.harvard.edu/api/access/datafile/8940305,2026-10-14
+goekoop_2014_cprs,core,none,2026-12-26
 goel_2026_finfluencer_finfluencer_cred,core,none,2026-12-08
 goel_2026_finfluencer_intention,core,none,2026-12-08
 goel_2026_finfluencer_risk,core,none,2026-12-08
@@ -4143,6 +4157,7 @@ jost_2022_mcmr_e1,core,https://github.com/LeonardoJost/MCMR,2026-11-25
 jost_2022_mcmr_e2,core,https://github.com/LeonardoJost/MCMR,2026-11-25
 jost_2023_mr_visualization,core,https://github.com/LeonardoJost/InternalExternalVisualizationOfRotation,2026-11-25
 jost_2024_zambia_participation,conj,https://dataverse.harvard.edu/api/access/datafile/7233047,2026-10-09
+juanda_2024_ai_art_acceptance,core,none,2026-12-26
 jung_2024_value_conjoint,conj,https://dataverse.harvard.edu/api/access/datafile/8944590,2026-10-11
 jungert_2023_coworker_incivility,core,none,2026-11-28
 jungert_2023_need_support,core,none,2026-11-28
@@ -4836,6 +4851,9 @@ li_2024_ee_behavioral_control,core,none,2026-10-30
 li_2024_ee_curriculum_education,core,none,2026-10-30
 li_2024_ee_subjective_norms,core,none,2026-10-30
 li_2024_enjoyment,core,none,2026-10-15
+li_2024_fla,core,none,2026-12-26
+li_2024_fle,core,none,2026-12-26
+li_2024_grit,core,none,2026-12-26
 li_2024_mas,core,none,2026-10-02
 li_2024_mind_wandering,core,none,2026-10-15
 li_2024_self_confidence,core,none,2026-10-15
@@ -4848,6 +4866,7 @@ li_2024_vr_interactivity,core,none,2026-10-30
 li_2024_vr_presence,core,none,2026-10-30
 li_2024_vr_usefulness,core,none,2026-10-30
 li_2024_vr_visit_actual_site,core,none,2026-10-30
+li_2024_wtc,core,none,2026-12-26
 li_2024_wtc_cross_setting,core,none,2026-10-15
 li_2024_wtc_digital,core,none,2026-10-15
 li_2025_body_image,core,none,2026-10-20
@@ -5053,6 +5072,9 @@ liu_2024_partisan_collaboration,conj,none,2026-10-08
 liu_2024_rcbs,core,none,2026-11-27
 liu_2024_teacher_grit,core,none,2026-10-15
 liu_2025_body_appreciation,core,none,2026-10-19
+liu_2025_coach_athlete_relationship,core,none,2026-12-26
+liu_2025_coach_behavior,core,none,2026-12-26
+liu_2025_emotional_intelligence,core,none,2026-12-26
 liu_2025_ghrm_coworker_green_climate,core,none,2026-12-08
 liu_2025_ghrm_ghrm,core,none,2026-12-08
 liu_2025_ghrm_negative_affect,core,none,2026-12-08
@@ -5060,9 +5082,13 @@ liu_2025_ghrm_org_green_climate,core,none,2026-12-08
 liu_2025_ghrm_positive_affect,core,none,2026-12-08
 liu_2025_self_esteem_study1,core,none,2026-10-19
 liu_2025_self_esteem_study2,core,none,2026-10-19
+liu_2025_team_identification,core,none,2026-12-26
+liu_2026_ai_lesson_planning,core,none,2026-12-26
+liu_2026_ai_pedagogical_literacy,core,none,2026-12-26
 liu_2026_competitive_goals,core,https://ndownloader.figshare.com/files/65349858,2026-10-09
 liu_2026_critical_reading,core,none,2026-12-14
 liu_2026_critical_thinking,core,none,2026-12-14
+liu_2026_delegative_offloading,core,none,2026-12-26
 liu_2026_empathy,core,https://ndownloader.figshare.com/files/65349858,2026-10-09
 liu_2026_extraneous_load,core,none,2026-12-14
 liu_2026_frp_attitude_frp,core,none,2026-11-28
@@ -5085,6 +5111,8 @@ liu_2026_image_fusion,comps,none,2026-12-24
 liu_2026_instructor_identity,conj,https://dataverse.harvard.edu/api/access/datafile/13435405,2026-10-14
 liu_2026_intrinsic_load,core,none,2026-12-14
 liu_2026_moral_disengagement,core,https://ndownloader.figshare.com/files/65349858,2026-10-09
+liu_2026_pedagogical_creativity,core,none,2026-12-26
+liu_2026_productive_offloading,core,none,2026-12-26
 liu_2026_reading_prior_knowledge,core,none,2026-12-14
 liu_2026_rhythm_achievement_motivation,core,none,2026-12-14
 liu_2026_rhythm_game_interest,core,none,2026-12-14
@@ -5799,6 +5827,7 @@ mohamud_2026_response_efficacy,core,none,2026-12-16
 mohamud_2026_self_efficacy,core,none,2026-12-16
 mohamud_2026_top_mgmt_support,core,none,2026-12-16
 mohr_2024_museum_visits,conj,none,2026-10-07
+moini_2025_landscape_features,core,none,2026-12-26
 moise_2025_eu_defence,conj,https://dataverse.harvard.edu/api/access/datafile/10550272,2026-10-14
 mojsa_kaja_2023_ais,core,none,2026-11-08
 mojsa_kaja_2023_bdi2,core,none,2026-11-08
@@ -5978,6 +6007,9 @@ nair_2022_vaccine_recipients,conj,https://dataverse.harvard.edu/api/access/dataf
 nakai_2020_immigration,core,https://dataverse.harvard.edu/api/access/datafile/3831094,2026-11-09
 nakai_2020_inst_trust,core,https://dataverse.harvard.edu/api/access/datafile/3831094,2026-11-09
 nakai_2020_values,core,https://dataverse.harvard.edu/api/access/datafile/3831094,2026-11-09
+nakyaze_2025_asq_12mo,core,none,2026-12-26
+nakyaze_2025_asq_2mo,core,none,2026-12-26
+nakyaze_2025_srq20,core,none,2026-12-26
 nanda_2025_attitude,core,none,2026-11-14
 nanda_2025_loyalty,core,none,2026-11-14
 nanda_2025_perceived_ease_of_use,core,none,2026-11-14
@@ -6937,6 +6969,10 @@ prosetta_w3_peds_global,core,https://dataverse.harvard.edu/api/access/datafile/1
 prosetta_w3_peds_pcf,core,https://dataverse.harvard.edu/api/access/datafile/13400084,2026-12-16
 prosetta_w3_promis_ped_fatigue,core,https://dataverse.harvard.edu/api/access/datafile/13400084,2026-12-16
 prosetta_w3_promis_ped_peer,core,https://dataverse.harvard.edu/api/access/datafile/13400084,2026-12-16
+pruis_2023_innovative_work_behavior,core,none,2026-12-26
+pruis_2023_job_crafting,core,none,2026-12-26
+pruis_2023_person_environment_fit,core,none,2026-12-26
+pruis_2023_psychological_ownership,core,none,2026-12-26
 przybylski_2016_igd,core,none,2026-10-04
 psa001_jones_2021_face_traits,core,https://osf.io/download/jfwtr/,2026-10-14
 psacr001_dorison_2022_anxiety,core,none,2026-10-14
@@ -8027,6 +8063,11 @@ rehmert_2022_party_delegates,conj,https://dataverse.harvard.edu/api/access/dataf
 rehmert_2026_geographic_responsiveness,conj,https://dataverse.harvard.edu/api/access/datafile/10454945,2026-10-14
 reidinger_2025_gender_representation,conj,https://dataverse.harvard.edu/api/access/datafile/11790261,2026-10-14
 reidinger_2026_committee_decisions,conj,https://dataverse.harvard.edu/api/access/datafile/13321105,2026-10-11
+reierson_2020_epq_agreement,core,none,2026-12-26
+reierson_2020_epq_importance,core,none,2026-12-26
+reierson_2020_sds_agreement,core,none,2026-12-26
+reierson_2020_sds_importance,core,none,2026-12-26
+reierson_2020_sscl,core,none,2026-12-26
 reijnders_2025_cocreation,conj,none,2026-10-09
 reinhardt_2023_counterfeit_attitude,core,none,2026-10-15
 reinhardt_2023_honesty_humility,core,none,2026-10-15
@@ -8697,6 +8738,13 @@ sestino_2023_brand_personality_appeal,core,none,2026-11-23
 sestino_2023_involvement,core,none,2026-11-23
 sestino_2023_status_consumption,core,none,2026-11-23
 sestino_2023_willingness_to_buy,core,none,2026-11-23
+setiawan_2024_ocb,core,https://ndownloader.figshare.com/files/51395531,2026-12-26
+setiawan_2024_org_identification,core,https://ndownloader.figshare.com/files/51395531,2026-12-26
+setiawan_2024_org_sustainability,core,https://ndownloader.figshare.com/files/51395531,2026-12-26
+setiawan_2024_quiet_quitting,core,https://ndownloader.figshare.com/files/51395531,2026-12-26
+setiawan_2024_relational_wellbeing,core,https://ndownloader.figshare.com/files/51395531,2026-12-26
+setiawan_2024_turnover_intention,core,https://ndownloader.figshare.com/files/51395531,2026-12-26
+setiawan_2024_uwes9,core,https://ndownloader.figshare.com/files/51395531,2026-12-26
 setiawan_2025_robot_brand_love,core,none,2026-12-24
 setiawan_2025_robot_experience_value,core,none,2026-12-24
 setiawan_2025_robot_intention,core,none,2026-12-24
@@ -9190,6 +9238,10 @@ szucs_2020_ffni,core,https://zenodo.org/records/3977825,2026-12-24
 tabassum_2026_gad7,core,https://zenodo.org/records/25130265/files/Survey_Data_Audit.md,2026-12-16
 tabassum_2026_mspss,core,https://zenodo.org/records/25130265/files/Survey_Data_Audit.md,2026-12-16
 tabassum_2026_phq9,core,https://zenodo.org/records/25130265/files/Survey_Data_Audit.md,2026-12-16
+tabina_2025_career_development,core,https://ndownloader.figshare.com/files/59122184,2026-12-26
+tabina_2025_org_support,core,https://ndownloader.figshare.com/files/59122184,2026-12-26
+tabina_2025_quality_work_life,core,https://ndownloader.figshare.com/files/59122184,2026-12-26
+tabina_2025_quiet_quitting,core,https://ndownloader.figshare.com/files/59122184,2026-12-26
 takacs_2026_aces,core,https://ndownloader.figshare.com/files/64031017,2026-10-07
 takacs_2026_cdrisc10,core,https://ndownloader.figshare.com/files/64031017,2026-10-07
 takacs_2026_gad7,core,https://ndownloader.figshare.com/files/64031017,2026-10-07
@@ -9784,6 +9836,8 @@ vanderhorst_2017_cgpq,core,https://doi.org/10.1371/journal.pone.0178149.s002,202
 vanderstraeten_2012_votepluriel_approval,core,https://theo.delemazure.fr/datasets/files/2012_vote_pluriel.zip,2026-11-15
 vanderstraeten_2012_votepluriel_irv,rank,https://theo.delemazure.fr/datasets/files/2012_vote_pluriel.zip,2026-11-15
 vandervoet_2024_performance_info,conj,none,2026-10-09
+vanhulle_2015_sensor,core,none,2026-12-26
+vanhulle_2015_tbaq,core,none,2026-12-26
 vanlit_2025_democratic_defence,conj,https://dataverse.harvard.edu/api/access/datafile/11582761,2026-10-14
 vanlit_2026_democratic_defence_status,conj,https://dataverse.harvard.edu/api/access/datafile/13667120,2026-10-14
 vanloon_2026_older_adults_wellbeing,conj,none,2026-10-11
@@ -9932,6 +9986,13 @@ wang_2021_grit_perseverance,core,none,2026-10-19
 wang_2021_positive_emotions,core,none,2026-10-19
 wang_2021_self_rated_english,core,none,2026-10-19
 wang_2021_tolerance_ambiguity,core,none,2026-10-19
+wang_2022_medstudents_burnout,core,none,2026-12-26
+wang_2022_medstudents_emotions,core,none,2026-12-26
+wang_2022_medstudents_learning_progress,core,none,2026-12-26
+wang_2022_medstudents_metacognition,core,none,2026-12-26
+wang_2022_medstudents_online_srl,core,none,2026-12-26
+wang_2022_medstudents_satisfaction,core,none,2026-12-26
+wang_2022_medstudents_self_efficacy,core,none,2026-12-26
 wang_2023_eco_perception,core,none,2026-10-30
 wang_2023_eco_resident_erb,core,none,2026-10-30
 wang_2023_eco_tourist_erb,core,none,2026-10-30
@@ -10239,6 +10300,10 @@ wunn_2026_research_competence,core,https://zenodo.org/api/records/20494091/files
 wunsch_2025_democratic_backsliding,conj,https://dataverse.harvard.edu/api/access/datafile/10596648,2026-10-07
 wysienska_2024_just_pay,conj,https://dataverse.harvard.edu/api/access/datafile/7573728,2026-10-11
 xiang_2021_numerosity,core,https://osf.io/s46pr/files/osfstorage/60825c99d2ca98001d162f00,2026-11-23
+xie_2026_ai_attitudes,core,https://ndownloader.figshare.com/files/70315791,2026-12-26
+xie_2026_idea_championing,core,https://ndownloader.figshare.com/files/70315791,2026-12-26
+xie_2026_idea_ownership,core,https://ndownloader.figshare.com/files/70315791,2026-12-26
+xie_2026_narcissism,core,https://ndownloader.figshare.com/files/70315791,2026-12-26
 xing_2026_pe_teacher_innovative_work,core,none,2026-11-23
 xing_2026_pe_teacher_psych_empowerment,core,none,2026-11-23
 xing_2026_pe_teacher_teaching_efficacy,core,none,2026-11-23
@@ -10648,6 +10713,7 @@ zhang_2025_tmx_lgo,core,none,2026-12-08
 zhang_2025_tmx_tmx,core,none,2026-12-08
 zhang_2025_tmx_work_alienation,core,none,2026-12-08
 zhang_2026_ai_companion,core,none,2026-10-10
+zhang_2026_destination_ownership,core,none,2026-12-26
 zhang_2026_es,core,none,2026-11-25
 zhang_2026_ich_cultural_heritage_value,core,https://ndownloader.figshare.com/files/67948752,2026-11-28
 zhang_2026_ich_cultural_identity,core,https://ndownloader.figshare.com/files/67948752,2026-11-28
@@ -10657,6 +10723,7 @@ zhang_2026_ich_emotional_connection,core,https://ndownloader.figshare.com/files/
 zhang_2026_ich_knowledge_acquisition,core,https://ndownloader.figshare.com/files/67948752,2026-11-28
 zhang_2026_ich_perceived_playfulness,core,https://ndownloader.figshare.com/files/67948752,2026-11-28
 zhang_2026_information_literacy,core,https://zenodo.org/records/24363899/files/Data%20Dictionary.xlsx,2026-11-28
+zhang_2026_long_stay_intention,core,none,2026-12-26
 zhang_2026_nursing_competence,core,https://zenodo.org/records/24363899/files/Data%20Dictionary.xlsx,2026-11-28
 zhang_2026_pb,core,none,2026-11-25
 zhang_2026_pe_burnout,core,none,2026-10-15
