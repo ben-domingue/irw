@@ -8,7 +8,7 @@
 # 119 university students and graduates. 14 statements on writing with generative AI, 1 strongly disagree to 5 strongly agree, shown in English and Arabic.
 # Q11 is marked "(reverse" in its header; it is as answered. The submission time is left out.
 # cov_repeated_row marks later rows that repeat an earlier row's answers to all items of the tables below.
-# Item text: not shipped -- full English and Arabic wording is in the column headers and appears to be the authors' own; whether it is has not been checked.
+# Item text: shipped (English and Arabic wording and answer labels from the column headers and cells, tied to Q1-14 there).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

@@ -30598,7 +30598,7 @@ If `audit_gaps.py` calls any of them `never_examined` after the release, that is
 **To pick this up again:** open items are in `TODO.md` under this sweep; every lead has a status and note in `leads/onhand_profiled_2026-12-25.csv` and `leads/repos_leads_2026-12-25.csv`. Harvard Dataverse still
 returned "Access Denied" at the end of 2026-12-25. Downloaded files are in `~/irw-wt/sweep-1225/automated_finding/runs/` on Ben's machine; nothing depends on them.
 
-## 2026-12-26 — repos sweep (mode 3, 97 terms, #4100): 133 tables from 48 deposits, not uploaded
+## 2026-12-26 — repos sweep (mode 3, 97 terms, #4100): 133 tables from 48 deposits, on the shard 13 draft
 
 1,307,032 responses. Part of the tables come from leads left over from 2026-12-25. Worktree `~/irw-wt/sweep-1226`.
 
@@ -30629,7 +30629,7 @@ Worth knowing:
 **Parked:** Zenodo 24707549 (five short scales almost uncorrelated with each other, read the article first); figshare 31332637 and OSF 2vg6m (blocks not named).
 **No licence on the OSF node:** y265s, 8aw9r, hxv5m, 2w5a3, in `license_blocked_candidates.csv`. Five `pii_suspected` rows and figshare 21614274 not built.
 
-**Item text:** none shipped.
+**Item text:** one table shipped, `abusalim_2026_ai_writing` (English and Arabic from the deposit; stems searched, no published match). The rest:
 
 - `nielsen_2023_pssfp`: not shipped -- item numbers only; needs the published PSSFP.
 - `gonzalezeiroa_2026_*` (3): not shipped -- item numbers only; needs the Spanish YC-PEM.
@@ -30678,8 +30678,9 @@ Worth knowing:
 - `unterfrauner_2020_tctdp`: not shipped -- German names of the scoring criteria are in the variable labels; no value labels on items; the TCT-DP is a commercial test.
 - `cou_2026_*` (3): not shipped -- item codes only.
 - `usmawati_2026_das`: not shipped -- Indonesian and English wording is in the deposit's "Comparison of Original and Indonesian-adapted DAS Items.xlsx"; the scale is copyright Taylor & Francis (Templer 1970) and its terms have not been checked.
-- `abusalim_2026_ai_writing`: not shipped -- full English and Arabic wording is in the column headers and appears to be the authors' own; whether it is has not been checked.
 
 **QC:** `irw-validate --profile upload` passes on 133/133. `irw_lint_covariates` gives two known false positives: `WHODAS_Work` and Moini's `geometry_diversity_complexity_social_interaction` are items. Covariate labels harvested for the .sav scripts.
 
-**Not uploaded.**
+**Uploaded 2026-12-26 by Claude** (Ben: "yes, upload the 133 tables once the duplicates are out"): 133 tables to the item_response_warehouse_13 draft and 1 item text table to the irw_text_4 draft, all row-count verified. Ben publishes.
+
+**Completeness check after the upload:** all 133 have one dictionary, tags, script and codebook row. 24 blank Sample tags and 8 blank languages were filled; 22 languages stay blank because no source states them. 100 tables have codebook `none`: the deposit has no codebook file.
