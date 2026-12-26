@@ -12,8 +12,11 @@ Usage (from oneoff/llm-respondents/):
 from __future__ import annotations
 
 import argparse
+import fcntl
 import json
 import math
+import signal
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, replace
@@ -52,6 +55,7 @@ DEEPSEEK = "deepseek_v41"
 DEEPSEEK_MAX_TOKENS = 4096
 MAX_TRIES = MAX_JSON_RETRIES + 1  # tries of one request that can be billed
 NOT_SENT = (httpx.ConnectError, httpx.ConnectTimeout, httpx.PoolTimeout)  # nothing left the Mac
+MAYBE_BILLED = {408, 500, 502, 504, 524}  # the model may have done the work before the gateway gave up
 RERUN_RAW = RAW_DIR / "reruns"
 USAGE_CSV = DATA_DIR / "psychotools_conspiracist__prompt_arms_usage.csv"
 
@@ -195,15 +199,23 @@ def dry_run_text(plan: list[Planned]) -> str:
     return "\n".join(lines)
 
 
-def _has_usage(data) -> bool:
-    """Whether the runner can price this reply from its own usage figures."""
+def _is_number(x) -> bool:
+    try:
+        return math.isfinite(float(x))
+    except (TypeError, ValueError):
+        return False
+
+
+def _has_usage(data, provider: str) -> bool:
+    """Whether the runner can price this reply: Wiro's cost, or the provider's own token counts."""
     u = data.get("usage") if isinstance(data, dict) else None
     if not isinstance(u, dict):
         return False
-    pairs = (("input_tokens", "output_tokens"), ("prompt_tokens", "completion_tokens"))
-    return u.get("cost") is not None or any(
-        u.get(i) is not None and u.get(o) is not None for i, o in pairs
-    )
+    if provider == "anthropic":
+        names = ("input_tokens", "output_tokens")
+    else:
+        names = ("cost",) if u.get("cost") is not None else ("prompt_tokens", "completion_tokens")
+    return all(_is_number(u.get(n)) for n in names)
 
 
 def _cut_off(data, max_tokens: int) -> bool:
@@ -220,8 +232,9 @@ def _cut_off(data, max_tokens: int) -> bool:
 class _Recorder:
     """httpx client for one request: keeps every reply and stops after MAX_TRIES billable tries."""
 
-    def __init__(self, client: httpx.Client) -> None:
+    def __init__(self, client: httpx.Client, provider: str) -> None:
         self.client = client
+        self.provider = provider
         self.tries: list[dict] = []
         self.billable = 0
         self.unpriced = 0  # billable tries with no usage figures: charged at the ceiling
@@ -245,15 +258,18 @@ class _Recorder:
             except ValueError:
                 data = None
             self.billable += 1
-            self.unpriced += not _has_usage(data)
+            self.unpriced += not _has_usage(data, self.provider)
             self.cut_off += _cut_off(data, json["max_tokens"])
+        elif resp.status_code in MAYBE_BILLED:
+            self.billable += 1
+            self.unpriced += 1
         self.tries.append({"status": resp.status_code, "text": resp.text if ok else resp.text[:200]})
         return resp
 
 
 def _one(client, p: Planned, in_tok: float, env, sleep_fn) -> tuple[dict, dict]:
-    rec_client = _Recorder(client)
     spec = p.spec
+    rec_client = _Recorder(client, spec.model.provider)
     try:
         rec = execute_single_request(
             rec_client, spec, SpendGuard(max_usd=math.inf), env=env, sleep_fn=sleep_fn
@@ -307,14 +323,6 @@ def read_jsonl(path: Path) -> list[dict]:
     return out
 
 
-def spent_so_far(raw_dir: Path) -> float:
-    return sum(
-        rec["cost_usd"] + rec.get("unpriced_usd", 0.0)
-        for path in raw_dir.glob("*__results.jsonl")
-        for rec in read_jsonl(path)
-    )
-
-
 def run_plan(
     plan: list[Planned],
     raw_dir: Path = RERUN_RAW,
@@ -334,13 +342,26 @@ def run_plan(
     done: set[str] = set()
     for label in {p.spec.model.label for p in plan}:
         done |= load_existing_results(raw_dir, label)[0]
-    pending = [p for p in plan if p.spec.custom_id not in done]
+    earlier = [rec for path in raw_dir.glob("*__results.jsonl") for rec in read_jsonl(path)]
+    spent = sum(rec["cost_usd"] + rec.get("unpriced_usd", 0.0) for rec in earlier)
+    tried = {rec["custom_id"] for rec in earlier}
+    # earlier failures go last: they must not fill the first wave and stop the run
+    pending = sorted((p for p in plan if p.spec.custom_id not in done), key=lambda p: p.spec.custom_id in tried)
     for p in {p.spec.model.provider: p for p in pending}.values():
         build_provider_request(p.spec, env=env)  # a missing key fails here, before any call
     usage = december_usage()
     tokens_in = lambda s: usage[(s.model.label, s.prompt_arm, s.mode)]["input_tokens"]
-    spent = spent_so_far(raw_dir)
     counts = {"planned": len(plan), "already_done": len(plan) - len(pending), "succeeded": 0, "errored": 0}
+
+    write_lock = threading.Lock()
+
+    def work(p: Planned) -> dict:
+        rec, raw = _one(client, p, tokens_in(p.spec), env, sleep_fn)
+        with write_lock:  # written by the worker, so Ctrl-C in the main thread loses no paid reply
+            for name, obj in (("raw", raw), ("results", rec)):
+                with open(raw_dir / f"{rec['model_label']}__{name}.jsonl", "a", encoding="utf-8") as fh:
+                    fh.write(json.dumps(obj) + "\n")
+        return rec
 
     timeout = httpx.Timeout(300.0)  # 4096-token replies are slow; a timeout may still be billed
     with httpx.Client(timeout=timeout, transport=transport) as client, ThreadPoolExecutor(workers) as pool:
@@ -359,14 +380,10 @@ def run_plan(
             if not wave:
                 print(f"[reruns] stopped at the cap: ${spent:.4f} of ${cap_usd:.2f} spent")
                 break
-            futures = [pool.submit(_one, client, p, tokens_in(p.spec), env, sleep_fn) for p in wave]
             failed: list[str] = []
-            for fut in as_completed(futures):
-                rec, raw = fut.result()
+            for fut in as_completed([pool.submit(work, p) for p in wave]):
+                rec = fut.result()
                 spent += rec["cost_usd"] + rec["unpriced_usd"]
-                for name, obj in (("raw", raw), ("results", rec)):
-                    with open(raw_dir / f"{rec['model_label']}__{name}.jsonl", "a", encoding="utf-8") as fh:
-                        fh.write(json.dumps(obj) + "\n")
                 counts["succeeded" if rec["error"] is None else "errored"] += 1
                 if rec["error"] is not None:
                     failed.append(rec["error"])
@@ -374,7 +391,7 @@ def run_plan(
             if sent % 120 < workers or i >= len(pending):
                 print(f"[reruns] {sent}/{len(pending)} errors={counts['errored']} spent=${spent:.4f}", flush=True)
             if len(failed) == len(wave):  # wrong key, empty account or no connection
-                print(f"[reruns] stopped: every request of the last wave failed ({failed[-1]})", flush=True)
+                print(f"[reruns] stopped: every request of a wave failed ({failed[-1]})", flush=True)
                 break
     counts["not_sent"] = len(pending) - counts["succeeded"] - counts["errored"]
     counts["spent_usd"] = round(spent, 6)
@@ -389,7 +406,14 @@ def main(argv: list[str] | None = None) -> None:
     if not args.run:
         print(dry_run_text(plan))
         return
-    print(json.dumps(run_plan(plan), indent=2))
+    signal.signal(signal.SIGTERM, signal.default_int_handler)  # like Ctrl-C: keeps replies in flight
+    RERUN_RAW.mkdir(parents=True, exist_ok=True)
+    with open(RERUN_RAW / ".lock", "w") as lock_file:
+        try:
+            fcntl.flock(lock_file, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            raise SystemExit("[reruns] another run is still alive; two runs would each have their own cap")
+        print(json.dumps(run_plan(plan), indent=2))
     print("Next: python -m prompt_arms.reversals")
 
 

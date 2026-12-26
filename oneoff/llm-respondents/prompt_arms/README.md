@@ -61,11 +61,11 @@ pytest -v prompt_arms/tests/test_prompt_arms.py prompt_arms/word_norms/tests/tes
 ```sh
 python -m prompt_arms.reruns        # dry run: requests, limits, cost ceiling; no key, no network
 python -m prompt_arms.reruns --run  # PAID (ANTHROPIC_API_KEY, WIRO_API_KEY, WIRO_API_SECRET); resumable, 5 USD cap
-python -m prompt_arms.reversals     # reversals by prompt and order, fixed answers, December next to new
+python -m prompt_arms.reversals     # reversals by prompt and order, order effects, fixed answers, December next to new
 pytest -q prompt_arms/tests/test_reruns.py
 ```
 
-A reply without usage figures and a sent request without a reply count against the cap at the ceiling of one try; a connection that never opened costs nothing. If every request of a wave fails (wrong key, empty account, no connection), the run stops there; start it again after the repair. December's `printed` and `reversed` rows in `reversals` are the same replicates as the rerun's, all asked in the printed order. Records, request bodies and replies go to `raw/reruns/` (gitignored). Without that folder `reversals` prints the December reversals alone.
+A reply without usage figures, a sent request without a reply and a gateway error (408, 500, 502, 504, 524) count against the cap at the ceiling of one try; a connection that never opened costs nothing. If every request of a wave fails (wrong key, empty account, no connection), the run stops there; start it again after the repair. A second run at the same time is refused, and Ctrl-C keeps the replies in flight. December's `printed` and `reversed` rows in `reversals` are the same replicates as the rerun's, all asked in the printed order. Records, request bodies and replies go to `raw/reruns/` (gitignored). Without that folder `reversals` prints the December reversals alone.
 
 ---
 

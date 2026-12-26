@@ -12,6 +12,8 @@ Usage (from oneoff/llm-respondents/):
 from __future__ import annotations
 
 import argparse
+import math
+from itertools import product
 from pathlib import Path
 
 import pandas as pd
@@ -31,7 +33,20 @@ from .runner import export_irw_csvs
 DECEMBER_CSV = DATA_DIR / "psychotools_conspiracist__prompt_arms_llm.csv"
 RERUN_CSV_NAME = "psychotools_conspiracist__prompt_arms_reruns_llm.csv"
 KEY = ["model", "arm", "item"]
-EXPECTED = {"all": N_REPLICATES, "printed": N_REPLICATES // 2, "reversed": N_REPLICATES // 2}
+EXPECTED = {"printed": N_REPLICATES // 2, "reversed": N_REPLICATES // 2, "all": N_REPLICATES}
+# DeepSeek whole forms with a try at the 1,024-token limit in December, from the billed cost (README)
+DEC_CUT_OFF = {"neutral": 16, "persona": 23, "placebo": 8}
+LEGEND = """
+How to read the tables
+- Answers are coded 0 (definitely not true) to 4 (definitely true).
+- shift = whole form minus item alone, mean over the replicates answered both ways; se = its standard error.
+- wf_ = inside the whole form, ia_ = asked alone, dec_ = December, the same replicates.
+- top = the most common answer and how many replicates gave it: 3 (20/20) is one fixed answer.
+- lost = declined, failed or not an option.
+- December was always asked in the printed order. Printed and reversed rows are different replicates
+  (under persona and placebo: different profiles), so their difference alone is not an order effect:
+  compare a row with its dec_ values, or read the table "order effect on the shift".
+- The rerun's 'all' rows mix both orders: read fixed answers from the printed and reversed rows."""
 
 
 def load_december(path: Path = DECEMBER_CSV) -> pd.DataFrame:
@@ -57,29 +72,73 @@ def load_rerun(raw_dir: Path = RERUN_RAW, form: Form | None = None) -> pd.DataFr
     return long_df
 
 
-def reversal_table(long_df: pd.DataFrame, models, items) -> pd.DataFrame:
+def _cells(long_df: pd.DataFrame, models, items):
+    """((model, arm, item), rows), in the order of the models, prompts and items given."""
     df = long_df[long_df["cov_model_label"].isin(models) & long_df["item"].isin(items)]
+    cells = dict(list(df.groupby(["cov_model_label", "cov_prompt_arm", "item"])))
+    for key in product(models, PROMPT_ARMS, items):
+        if key in cells:
+            yield key, cells[key]
+
+
+def _by_mode(cell: pd.DataFrame) -> dict[str, pd.Series]:
+    return {
+        mode: cell[cell["cov_mode"] == mode].set_index("cov_replicate")["resp"].astype(float)
+        for mode in ("whole_form", "item_alone")
+    }
+
+
+def _shift(cell: pd.DataFrame) -> pd.Series:
+    """Whole form minus item alone, per replicate answered both ways."""
+    resp = _by_mode(cell)
+    return (resp["whole_form"] - resp["item_alone"]).dropna()
+
+
+def reversal_table(long_df: pd.DataFrame, models, items) -> pd.DataFrame:
     rows = []
-    for (model, arm, item), cell in df.groupby(["cov_model_label", "cov_prompt_arm", "item"]):
+    for (model, arm, item), cell in _cells(long_df, models, items):
         for order, expected in EXPECTED.items():
             sub = cell if order == "all" else cell[cell["cov_option_order"] == order]
             if sub.empty:
                 continue
-            resp = {
-                mode: sub[sub["cov_mode"] == mode].set_index("cov_replicate")["resp"].astype(float)
-                for mode in ("whole_form", "item_alone")
-            }
-            pairs = pd.concat(resp, axis=1).dropna()
-            row = {"model": model, "arm": arm, "item": item, "order": order, "n_pairs": len(pairs)}
+            resp = _by_mode(sub)
+            shift = _shift(sub)
+            row = {"model": model, "arm": arm, "item": item, "order": order, "n_pairs": len(shift)}
+            row |= {"shift": shift.mean(), "se": shift.sem()}
             for mode, short in (("whole_form", "wf"), ("item_alone", "ia")):
                 v = resp[mode]
-                fixed = len(v) == expected and v.notna().all() and v.nunique() == 1
-                row[f"{short}_mean"] = pairs[mode].mean()
-                row[f"{short}_fixed"] = int(v.iloc[0]) if fixed else pd.NA
-            row["shift"] = (pairs["whole_form"] - pairs["item_alone"]).mean()
+                top = v.value_counts()
+                fixed = len(v) == expected and top.max() == expected
+                row[f"{short}_mean"] = v.reindex(shift.index).mean()
+                row[f"{short}_top"] = f"{int(top.index[0])} ({top.iloc[0]}/{expected})" if len(top) else "-"
+                row[f"{short}_lost"] = int(v.isna().sum())
+                row[f"{short}_fixed"] = int(top.index[0]) if fixed else pd.NA
             rows.append(row)
     out = pd.DataFrame(rows)
     return out.astype({"wf_fixed": "Int64", "ia_fixed": "Int64"}) if rows else out
+
+
+def order_effects(december: pd.DataFrame, rerun: pd.DataFrame, models, items) -> pd.DataFrame:
+    """Reversed minus printed shift of the rerun, less the same difference in December.
+
+    The two halves are different replicates, and December asked both in the printed order, so its
+    difference is what the replicates alone produce. se treats the two halves as independent.
+    """
+    old = dict(_cells(december, models, items))
+    rows = []
+    for key, cell in _cells(rerun, models, items):
+        halves = {o: _shift(cell[cell["cov_option_order"] == o]) for o in ("printed", "reversed")}
+        before = _shift(old[key])
+        change = {o: (s - before).dropna() for o, s in halves.items()}
+        diff = halves["reversed"].mean() - halves["printed"].mean()
+        net = change["reversed"].mean() - change["printed"].mean()
+        se = math.sqrt(change["reversed"].sem() ** 2 + change["printed"].sem() ** 2)
+        rows.append(
+            dict(zip(KEY, key))
+            | {f"{o}_shift": s.mean() for o, s in halves.items()}
+            | {"reversed_minus_printed": diff, "dec_same_replicates": diff - net, "order_effect": net, "se": se}
+        )
+    return pd.DataFrame(rows)
 
 
 def with_december(dec: pd.DataFrame, new: pd.DataFrame) -> pd.DataFrame:
@@ -119,10 +178,11 @@ def deepseek_failures(december: pd.DataFrame, rerun: pd.DataFrame, raw_dir: Path
             {
                 "arm": arm,
                 "forms_sent": len({r["custom_id"] for r in recs}),
-                "dec_failed": int(usage.loc[arm, "n_errors"]),
-                "failed": sum(r["error"] is not None for r in recs),
+                "dec_failed_records": int(usage.loc[arm, "n_errors"]),
+                "failed_records": sum(r["error"] is not None for r in recs),
                 "dec_no_answer": unanswered(december, arm),
                 "no_answer": unanswered(rerun, arm),
+                "dec_cut_off": DEC_CUT_OFF[arm],
                 "cut_off": len({r["custom_id"] for r in recs if r.get("cut_off_tries")}),
             }
         )
@@ -131,7 +191,8 @@ def deepseek_failures(december: pd.DataFrame, rerun: pd.DataFrame, raw_dir: Path
 
 def _show(title: str, df: pd.DataFrame, index: bool = False) -> None:
     print(f"\n== {title}")
-    signed = {c: (lambda x: f"{x:+.2f}") for c in df.columns if "shift" in c}
+    signs = ("shift", "minus", "dec_same", "effect")
+    signed = {c: (lambda x: f"{x:+.2f}") for c in df.columns if any(s in c for s in signs)}
     print(df.to_string(index=index, formatters=signed, float_format=lambda x: f"{x:.2f}", na_rep="-"))
 
 
@@ -148,7 +209,8 @@ def main(argv: list[str] | None = None) -> None:
     rerun = load_rerun(args.raw)
     if rerun is None:
         table = dec[dec["order"] == "all"]
-        _show("December reversals (printed order)", table)
+        print(LEGEND)
+        _show("December reversals (printed order)", table.drop(columns=["order", "wf_fixed", "ia_fixed"]))
         _show("December: items with one fixed answer in all 40 replicates", fixed_counts(table), index=True)
         table.to_csv(args.out / "reversals_december.csv", index=False)
         return
@@ -159,14 +221,15 @@ def main(argv: list[str] | None = None) -> None:
     if not new.empty:
         table = with_december(dec, new)
         table.to_csv(args.out / "reruns_reversals.csv", index=False)
-        print(
-            "\nDecember was always asked in the printed order. Its dec_ values in a printed or "
-            "reversed row are the same replicates as the rerun's, not a different order."
-        )
-        cols = [*KEY, "order", "n_pairs", "dec_shift", "shift", "wf_mean", "ia_mean",
-                "dec_wf_fixed", "wf_fixed", "dec_ia_fixed", "ia_fixed"]
+        effects = order_effects(december, rerun, REVERSAL_MODELS, ITEMS)
+        effects.to_csv(args.out / "reruns_order_effects.csv", index=False)
+        print(LEGEND)
+        cols = ["model", "item", "order", "n_pairs", "dec_shift", "shift", "se", "dec_wf_mean", "wf_mean",
+                "dec_ia_mean", "ia_mean", "dec_wf_top", "wf_top", "dec_ia_top", "ia_top", "wf_lost", "ia_lost"]
         for arm, sub in table.groupby("arm", sort=False):
             _show(f"reversals, {arm} prompt", sub[cols])
+        for arm, sub in effects.groupby("arm", sort=False):
+            _show(f"order effect on the shift, {arm} prompt", sub.drop(columns="arm"))
         _show("items with one fixed answer in all replicates of the row's order", fixed_counts(table), index=True)
 
     # DeepSeek: only the whole form was rerun, so its item-alone side is December's.
@@ -179,11 +242,11 @@ def main(argv: list[str] | None = None) -> None:
         # the two sources are both printed order, so keep one row per cell
         table = with_december(old, both[both["order"] == "all"])
         table.to_csv(args.out / "reruns_deepseek.csv", index=False)
-        cols = [*KEY, "dec_n_pairs", "n_pairs", "dec_wf_mean", "wf_mean", "dec_shift", "shift", "wf_fixed"]
+        cols = [*KEY, "dec_n_pairs", "n_pairs", "dec_wf_mean", "wf_mean", "dec_shift", "shift", "se", "wf_top"]
         _show("DeepSeek, whole form 4096 vs 1024 tokens (item alone from December)", table[cols])
         _show(
-            "DeepSeek whole-form requests: failed, left without an answer, cut off at least once "
-            "(December's log has no stop reason for failed tries)",
+            "DeepSeek whole forms: failed records (a repeated run counts twice), forms left without an "
+            "answer, forms cut off at least once (December's from the billed cost)",
             deepseek_failures(december, rerun, args.raw),
         )
 
