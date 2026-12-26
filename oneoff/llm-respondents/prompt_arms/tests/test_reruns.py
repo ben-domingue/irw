@@ -399,6 +399,18 @@ def test_deepseek_failures_december_and_rerun(plan, tmp_path, capsys) -> None:
     assert "dec_n_pairs" in out and "cut off at least once" in out
 
 
+def test_dropped_system_prompt_shows_in_the_token_counts(tmp_path) -> None:
+    def rec(arm: str, tokens: int, item: str = "q5") -> str:
+        return json.dumps({"model_label": "qwen4_35b", "mode": "item_alone", "item": item, "option_order": "printed",
+                           "prompt_arm": arm, "usage": {"input_tokens": tokens}})
+
+    lines = [rec("neutral", 280), rec("persona", 280), rec("persona", 320), rec("placebo", 281, "q10")]
+    (tmp_path / "qwen4_35b__results.jsonl").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    table = reversals.billed_like_neutral(tmp_path).set_index("arm")
+    assert list(table.loc["persona", ["billed_like_neutral", "requests"]]) == [1, 2]
+    assert table.loc["placebo", "billed_like_neutral"] == 0
+
+
 def test_missing_key_stops_before_any_call(plan, tmp_path) -> None:
     def fail(request: httpx.Request) -> httpx.Response:
         raise AssertionError("a request was sent")

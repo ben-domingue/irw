@@ -67,6 +67,8 @@ pytest -q prompt_arms/tests/test_reruns.py
 
 A reply without usage figures, a sent request without a reply and a gateway error (408, 500, 502, 504, 524) count against the cap at the ceiling of one try; a connection that never opened costs nothing. If every request of a wave fails (wrong key, empty account, no connection), the run stops there; start it again after the repair. A second run at the same time is refused, and Ctrl-C keeps the replies in flight. December's `printed` and `reversed` rows in `reversals` are the same replicates as the rerun's, all asked in the printed order. Records, request bodies and replies go to `raw/reruns/` (gitignored). Without that folder `reversals` prints the December reversals alone.
 
+**Results (26 December 2026).** 2,520 requests, all answered, no failed request, $1.88. `deepseek_v41`: 120 of 120 whole forms answered, none cut off (`out/reruns_deepseek.csv`). Reversals: `out/reruns_reversals.csv` (by prompt and option order, December next to new) and `out/reruns_order_effects.csv`. Under `neutral`, `sonnet55` shifts q12 and q14 by +2.00 and +1.50 in the printed order and by 0.00 in the reversed one. No other order effect survives a correction for 48 comparisons.
+
 ---
 
 ## Run Log (2026-12-17 / 2026-12-18)
@@ -83,6 +85,8 @@ A reply without usage figures, a sent request without a reply and a gateway erro
 | `deepseek_v41` | wiro | `deepseek/v4-1-flash` | 1,931 | 1,917 | 14 | $0.306 |
 | `glm54` | wiro | `glm/5-4` | 1,920 | 1,920 | 0 | $0.788 |
 | **Total** | **3 APIs / 5 families** | **9 models** | **17,291** | **17,277** | **14** | **$24.386** |
+
+**`qwen4_35b` and the system prompt (found on 26 December 2026).** Every persona and placebo request contains the bio. But in 1,146 of 1,280 of them (360 of 400 in the reruns) Wiro counted exactly the input tokens of the neutral prompt, and the answers hardly differ from neutral, so the model probably never saw the bio. Read its `persona` and `placebo` cells as mostly `neutral` again. This never happens with the other eight models. `reversals` prints the check for the reruns.
 
 **The 14 `deepseek_v41` errors.** All are whole-form requests in which no try returned an answer. Eleven runs failed in the first pass and were sent again; eight then succeeded, and three (`neutral` r13, `persona` r11 and r36) failed a second time, which leaves 45 item rows empty. These were not malformed JSON: the billed cost of each failure equals three tries of exactly 1,024 output tokens (the `max_tokens` set for this model) plus the input charge, so the replies were cut off at the token limit. The log keeps no stop reason for failed tries, so this is inferred from the cost. The same limit cut off at least one try in 36 other whole-form runs, which succeeded on an automatic repeat. In all, 47 of the 120 whole-form runs were affected (`neutral` 16, `persona` 23, `placebo` 8), so these cells favour short replies and should be rerun with a higher limit.
 

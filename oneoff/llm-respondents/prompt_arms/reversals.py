@@ -189,6 +189,19 @@ def deepseek_failures(december: pd.DataFrame, rerun: pd.DataFrame, raw_dir: Path
     return pd.DataFrame(rows)
 
 
+def billed_like_neutral(raw_dir: Path) -> pd.DataFrame:
+    """Persona and placebo requests with the input tokens of a neutral request for the same item and order.
+
+    A profile adds tokens, so an equal count means that the model probably never saw it.
+    """
+    df = pd.json_normalize([r for f in sorted(raw_dir.glob("*__results.jsonl")) for r in read_jsonl(f)])
+    cell = list(zip(df["model_label"], df["mode"], df["item"].fillna(""), df["option_order"], df["usage.input_tokens"]))
+    neutral = {c for c, arm in zip(cell, df["prompt_arm"]) if arm == "neutral"}
+    df = df.assign(like_neutral=[c in neutral for c in cell])[df["prompt_arm"] != "neutral"]
+    out = df.groupby(["model_label", "prompt_arm"])["like_neutral"].agg(["sum", "size"]).reset_index()
+    return out.set_axis(["model", "arm", "billed_like_neutral", "requests"], axis=1)
+
+
 def _show(title: str, df: pd.DataFrame, index: bool = False) -> None:
     print(f"\n== {title}")
     signs = ("shift", "minus", "dec_same", "effect")
@@ -215,6 +228,7 @@ def main(argv: list[str] | None = None) -> None:
         table.to_csv(args.out / "reversals_december.csv", index=False)
         return
 
+    _show("requests with a profile, billed exactly like a neutral one (should be 0)", billed_like_neutral(args.raw))
     args.data.mkdir(parents=True, exist_ok=True)
     rerun.to_csv(args.data / RERUN_CSV_NAME, index=False)
     new = reversal_table(rerun, REVERSAL_MODELS, ITEMS)
