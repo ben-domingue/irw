@@ -4,9 +4,9 @@
 
 Full write-up in `BATCH_LOG.md` (2026-12-26b). CSVs in `~/irw-wt/sweep-1226b/automated_finding/irw_output/` on Ben's machine; every script rebuilds its tables from the deposit.
 - [x] Uploaded 2026-12-26 by Claude: 33 tables (item_response_warehouse_13 draft, now 990), 62 tables (item_response_warehouse_14 draft) and 16 item text tables (irw_text_4 draft).
-- [ ] Ben publishes the three drafts.
-- [ ] After shard 14 is released, merge its registration in this order: itemresponsewarehouse/Rpkg#262 and Python-pkg#178, then ben-domingue/irw#4176, then datapages/irw#530 (all drafts).
-- [ ] Issues-page entries once the item text is live: `edora_2026_attitude`, `edora_2026_practice`, `olivasosuna_2024_eurosceptic` (sentences in the `public_note` column of `itemtext_provenance.csv`).
+- [x] Published by Ben 2026-12-26: shard 13 (v2.3), shard 14 (v1.0, 62 tables), irw_text_4 (v1.24).
+- [x] Shard 14 registered 2026-12-26: itemresponsewarehouse/Rpkg#262, Python-pkg#178, ben-domingue/irw#4176, datapages/irw#530.
+- [x] Issues-page entries merged 2026-12-26 (datapages/irw#531): `edora_2026_attitude`, `edora_2026_practice`, `olivasosuna_2024_eurosceptic` (sentences in the `public_note` column of `itemtext_provenance.csv`).
 - [x] OSF bwzty and figshare 34943728 stay skipped (Ben, 2026-12-26).
 - [ ] `leads/repos_leads_2026-12-26b.csv`: 26 unworked, mostly animal behaviour data; and `human_review/human_review_repos_2026-12-26b.csv` (17 rows), unread.
 - [ ] **PsychArchives, Dataverse and Mendeley legs owed** for the 66 terms.
@@ -15,9 +15,9 @@ Full write-up in `BATCH_LOG.md` (2026-12-26b). CSVs in `~/irw-wt/sweep-1226b/aut
 
 Full write-up in `BATCH_LOG.md` (2026-12-26). CSVs in `~/irw-wt/sweep-1226/automated_finding/irw_output/` on Ben's machine; every script rebuilds its tables from the deposit.
 - [x] Uploaded 2026-12-26 by Claude: 133 tables (item_response_warehouse_13 draft) and `abusalim_2026_ai_writing__items` (irw_text_4 draft).
-- [ ] Ben publishes both drafts.
+- [x] Published by Ben 2026-12-26.
 - [x] Uploaded 2026-12-26 by Claude: 20 more item text tables (irw_text_4 draft; batch `sweep_2026-12-26` in `itemtext/mapping_verification.csv`).
-- [ ] Item-text issues page lines owed for `nakyaze_2025_srq20` (WHO credit), `candika_2025_quiet_quitting` and `setiawan_2024_quiet_quitting` (English by IRW), `liang_2026_hd_care_dependency`; text is in `public_note`.
+- [x] Item-text issues page lines merged 2026-12-26 (datapages/irw#531) for `nakyaze_2025_srq20` (WHO credit), `candika_2025_quiet_quitting` and `setiawan_2024_quiet_quitting` (English by IRW), `liang_2026_hd_care_dependency`; text is in `public_note`.
 - [ ] `leads/repos_leads_2026-12-26.csv`: 103 unworked, mostly worth_retrying and recoverable_format.
 - [ ] `human_review/human_review_figshare_2026-12-26.csv` (22 rows) and `human_review_zenodo_2026-12-26.csv`: unread.
 - [ ] `irw_discover_updated.py`: quote search terms that contain `/` for Zenodo. Such a term is logged as UNAVAILABLE and never answers; earlier terms with a slash are probably owed that leg.
