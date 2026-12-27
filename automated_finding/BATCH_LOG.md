@@ -31545,3 +31545,22 @@ Second half of the open rows of `leads/repos_leads_2026-12-23c.csv` (Zenodo and 
 - **Personal data:** one deposit skipped (zenodo 3229401, signed public comments). In `dubost_2026_ai_management`, free-typed job titles and work areas given by fewer than four people are "other".
 - **PLOS leads (`leads/plos_leads_2026-10-30.csv`):** 35 rejected, 1 shipped, 85 open: 38 on OSF, 37 on Harvard Dataverse, 3 on PsychArchives and 7 whose host refused the download.
 - `leads/repos_leads_2026-12-23c.csv`: 44 rows closed, 89 open.
+
+## 2026-12-27 -- leftover leads: 38 tables from 5 deposits (#4100)
+
+Read the open Zenodo and figshare rows of `leads/repos_leads_2026-12-23c.csv` and `leads/repos_leads_2026-12-25.csv`. No new search terms. 38 response tables (1,408,437 responses) and 12 item text tables. Item text built by `itemtext_verification/make_itemtext_leads_2026_12_27.py`.
+
+| script | source | tables | people (largest table) | item text |
+|---|---|---|---|---|
+| `charzynska_2025_pcwas` | 10.5281/zenodo.14601030 | 2 | 33,222 | shipped (Codebook.csv gives the wording for each column name). |
+| `ferrin_2025_genpol` | 10.5281/zenodo.16754080 | 25 | 6,932 | shipped for the lists of activities, memberships, services, housework, childcare and parties and the questions on the pandemic; the codebook also has the wording of the items taken from published surveys and scales (European Social Survey, International Social Survey Programme, BFI-10, Ambivalent Sexism Inventory, populist attitudes, Bem Sex Role Inventory), held. |
+| `oosthuizen_2026_career` | 10.25403/UPresearchdata.35262436 | 7 | 401 | not shipped -- Code Book.xlsx has the wording of the career shocks items (half from Ali et al. 2020), the Satisfaction With Life Scale, the Career Adapt-Abilities Scale short form and the Short Grit Scale, all published scales; career satisfaction and proactive personality are not in the codebook. |
+| `bellofatto_2024_cmt_hads` | 10.5281/zenodo.10687591 | 2 | 314 | not shipped -- the headings have the Italian wording of the Hospital Anxiety and Depression Scale, a licensed scale. |
+| `valenciaarias_2025_digital_teams` | 10.5281/zenodo.17166269 | 2 | 557 | not shipped -- the deposit has item codes only. |
+
+- **GENPOL (`ferrin_2025_genpol`):** a Spanish online panel, 16,272 interviews with 6,977 people in five waves. The item B5F is left out: its wording changed between waves. Postcode, municipality and region are left out. The candidate choice experiment of wave 4 is a `todo` row in `data/conjoint/candidates.csv`.
+- **Not built again:** the five IWAS items of zenodo 14601030, which `charzynska_2026_iwas5` has from the same project.
+- **Turned:** career satisfaction in `oosthuizen_2026_career_satisfaction`, to the direction of the authors' analysis file.
+- **Scored:** the HADS answers of `bellofatto_2024_cmt_hads` are words in the file; the scores give back the file's own totals for 99% of the people.
+- **Closed without a table:** 7 rows with totals only, too few people or no item answers, 1 without a licence, and 1 already built (`beckwith_2026_homeownership`).
+- **Item text audit:** one warning, on `ferrin_2025_genpol_party_vote_propensity`: numbers of answers differ by party because the list depends on the region, and only the ends of the 0 to 10 scale have words.
