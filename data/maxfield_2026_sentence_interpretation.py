@@ -10,7 +10,7 @@
 # Each of 24 sentence frames has four versions (plausible or implausible, double object DO or prepositional PD) and each person heard one of them;
 # the item code is the frame number and the version, so a person answers 24 of the 96 items.
 # The separate attention-check sentences are left out.
-# Item text: not shipped -- sentences and questions are in the data file (columns Sentence and ProbeQuestion); their origin was not checked.
+# Item text: not shipped -- sentences and questions are in the data file (columns Sentence and ProbeQuestion); the deposit does not say whether they are the author's own or taken from earlier dative sentence studies.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

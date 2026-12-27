@@ -9,7 +9,7 @@
 # Codebook answers: political efficacy and local authorities 1 completely disagree to 5 completely agree; the average citizen and budgeting 0 definitely disagree to 10 definitely agree; process 0 does not apply at all to 10 applies perfectly.
 # Who should decide: 0 is the first of the pair named, 10 the second (1 citizens or politicians, 2 citizens or experts, 3 politicians or experts).
 # Budgeting: the same three statements before (wave 1) and after (wave 2) the meetings. -1, -998 and -999 are missing codes. Single questions are not used.
-# Item text: shipped for three tables (codebook, English). Political efficacy is close to European Social Survey wording and is held; the sources of the local authority and process items were not traced.
+# Item text: shipped for five tables (codebook, English). Political efficacy is close to European Social Survey wording and is held.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

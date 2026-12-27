@@ -31181,6 +31181,27 @@ PLOS ONE supporting information, Zenodo and figshare, all CC BY 4.0. 1,093,454 r
 - **Leads file:** 17 rows shipped, 44 rejected, 1 skipped for personal data, 25 still open (13 files to download again, 11 to read again, 1 without a download address). Reasons are in the `note` column. 23 of the rejected rows are further waves of the GREI series.
 
 **QC:** `irw-validate --profile upload` has no failure on 73/73. Item text: 14/14 PASS on `validate_items.R`.
+
+## 2026-12-26 -- Item text for shard 14 tables first left without a full check (#4100)
+
+Shard 14's 919 tables all have dictionary, tags, codebook and script records; 161 had item text. 49 tables from 12 scripts had wording at the source that an earlier pass had not matched, translated or traced. Checked now:
+
+- **Shipped, 16 tables** (irw_text_4 draft, 16/16 row-count verified): `yuan_2025_fooddelivery_*` (7), `lin_2022_shortvideo_{value,satisfaction,loyalty,repurchase}`, `alkindi_2026_chatgpt_{legal_csr,privacy_concern,trust}` (English by the IRW), `manavopoulos_2025_pb_{local_government,process}`.
+- **Held on order:** `lin_2022_shortvideo_{content,experience}`: article Table 1 gives the wording of IMV1-3 and UE1-3 in another order than the S1 questionnaire and the data columns.
+- **Held on rights:** `fan_2021_sme`, `an_2025_cosmetics`, `xiong_2024_transformation` (the articles say the scales are adapted or established), `hartmann_2026_clothing`, `vanderwesthuizen_2026_*`, `suryanegara_2026_omnichannel`, `perezortiz_2026_hiv`, `alkindi_2026_chatgpt_ease_of_use`; `maxfield_2026_sentence_interpretation` (origin of the sentences not stated).
+
+**QC:** `validate_items.R` 16/16 PASS, `irw-validate` nothing to report, `audit_batch.R` only the expected WARNs (no scoring key; mid-scale points without labels). Issues page: datapages/irw#532.
+
+## 2026-12-26m — item text follow-up to 2026-12-26i: 7 tables (#4100)
+
+The 75 tables of the third sweep that had no item text were read again against the rights register. Seven have an instrument the register clears, so the official English form ships in place of the wording that was given (irw#2121).
+
+- **Shipped:** `martineztorres_2026_phq9`, `_cuba_phq9`, `_gad7`, `_cuba_gad7`, `esmero_2026_dass21`, `esmero_2026_saq`, `gaspodini_2023_dass21`.
+- **Order:** only `gaspodini_2023_dass21` has the wording in its file; it was read item by item. The other six have item numbers only, and the answers were tested against the standard order (`verify_sweep_2026_12_26d.py`, all pass). The tests fix some items or their subscale, not every position. The weakest is `martineztorres_2026_gad7`: its restlessness item correlates more with two other PHQ items than with the PHQ restlessness item.
+- **`esmero_2026_saq`:** items 24-28 are there twice, for two levels of management, and the file does not say which is which. Answer labels are blank for the reverse-worded items 11 and 36.
+- **Not shipped:** `carreterobermejo_2025_rses`. The answers fit neither English order of the Rosenberg scale. They split items 1-5 from 6-10, as one Spanish form does, but no citable copy settles the order inside each half.
+- **Records:** `itemtext_provenance.csv` now has a row for each of the 68 tables without item text, saying why. The 57 blank `Sample` tags of the sweep are filled.
+- **QC:** `validate_items.R` and `irw-validate` have no error on 7/7; the audit has 6 PASS and 1 WARN (the two blank SAQ items).
 **Item text for two count-batch tables, same day.** `obidzinski_2025_number_memory__items` (117 items) and `obidzinski_2025_arithmetic__items` (157 items), uploaded 2026-12-26 by Claude to the irw_text_4 draft, 2/2 row-count verified. This corrects the batch 7 note that no item text could ship: the sentences are the authors' own, in Polish and English, and the Math4Speed authors publish the test under CC BY 4.0. Held: `obidzinski_2025_math_reasoning`, whose problems have no stated origin.
 
 **Item text, second look at shard 14 "codes only" sources (pilot), 2026-12-26.** Twelve scripts checked against the article, its supplements and the deposit. Shipped 3 tables, uploaded by Claude to the irw_text_4 draft, 3/3 row-count verified: `bozoyan_2016_trust_vignettes` (9 items), `missanga_2026_dp_knowledge` (11), `armijo_2025_mini_ipip` (20). The other scripts now say what was checked: adapted scales with no grant (zheng_2022, chen_2023, peng_2023, cao_2024, most of hu_2024), order not settled (reckersdroog_2018, hu_2024 digital HRM), or no article found (kabil_2026, marquessilva_2026, missanga attitude).

@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0265090.s001
 # 199 users. The variable labels of Q9 to Q26 give the item codes used here; the constructs follow the article's hypotheses in order. Value labels: 1 strongly disagree to 5 strongly agree (in Chinese).
-# Item text: not shipped -- the article's S1 file has the English wording without the item codes.
+# Item text: shipped for value, satisfaction, loyalty and repurchase (article Table 1). Not shipped for content and experience: Table 1 gives IMV1-3 and UE1-3 in another order than the S1 questionnaire and the data columns.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
