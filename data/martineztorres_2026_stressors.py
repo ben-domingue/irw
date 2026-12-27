@@ -9,7 +9,7 @@
 # The file has PSS items 4, 5, 7 and 8 twice, as answered and reversed (4 - x); the columns without the _PSS_10 ending are kept. PSS item 10 is left out: its codes run 0, 2, 3, 4, 5.
 # Scale scores, factor scores and classes are left out. Gender is left out: five codes with no key. Country is left out as a label (codes 1 and 2, no key) and kept as cov_country_code.
 # Item codes are the column names; app1-app17 are the software columns in file order.
-# Item text: not shipped -- item numbers only for the scales; the software columns name the kind of software, not the question asked.
+# Item text: shipped for PHQ-9 and GAD-7 in the official English (the deposit has item numbers only and does not name the Spanish version); PSS-10 not shipped (terms bar it); the academic stressors have item numbers only and the software columns name the kind of software, not the question asked.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
