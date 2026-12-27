@@ -7,10 +7,12 @@ columns, and an ingest record because a person read it. Everything else stays
 out of the page.
 """
 import csv
+import http.client
 import importlib.util
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("fcl", HERE / "find_codebook_links.py")
@@ -219,6 +221,34 @@ class Sample1120Misses(unittest.TestCase):
         self.assertTrue(fcl.names_table_topic("liu_2023_brand_trust", "Brand trust toward agricultural products"))
         self.assertTrue(fcl.names_table_topic("vonhippel_2023_fsfi", "the FSFI items"))
         self.assertFalse(fcl.names_table_topic("johansson_2020_hads", "Gothenburg Trismus Questionnaire"))
+
+
+class DroppedDownloadTest(unittest.TestCase):
+    """A connection cut while the body is read raises http.client.IncompleteRead,
+    which is not a URLError. It ended the 2026-12-27 pipeline run at stage 15."""
+
+    class Cut:
+        status = 200
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def read(self, *a): raise http.client.IncompleteRead(b"half")
+
+    class Whole(Cut):
+        def read(self, *a): return b"{}"
+
+    def run_with(self, fn, replies):
+        with mock.patch.object(fcl.urllib.request, "urlopen", side_effect=replies), \
+             mock.patch.object(fcl.time, "sleep"):
+            return fn("https://example.org/x", "epmc", tries=2)
+
+    def test_retried_then_read(self):
+        self.assertEqual(self.run_with(fcl.get, [self.Cut(), self.Whole()]), (200, {}))
+        for fn in (fcl.get_raw, fcl.get_capped):
+            self.assertEqual(self.run_with(fn, [self.Cut(), self.Whole()]), (200, b"{}"), fn.__name__)
+
+    def test_gives_up_without_raising(self):
+        for fn in (fcl.get, fcl.get_raw, fcl.get_capped):
+            self.assertEqual(self.run_with(fn, [self.Cut(), self.Cut()])[0], -1, fn.__name__)
 
 
 if __name__ == "__main__":
