@@ -31486,3 +31486,62 @@ From `leads/repos_leads_2026-12-23c.csv`: Zenodo and figshare deposits whose fil
 - **Personal data:** 1,463 source columns screened; survey times are not kept.
 
 **QC:** `irw-validate --profile upload` has no failure on 208/208.
+
+## 2026-12-26t -- deposits with full questionnaires: 273 tables from 44 deposits (#4100)
+
+Second half of the open rows of `leads/repos_leads_2026-12-23c.csv` (Zenodo and figshare), and one PLOS lead (0291016, data on Borealis). 1,370,522 responses. Item text for 34 tables, built by `itemtext_verification/make_itemtext_leads_2026_12_26t.py`.
+
+| Tables | Deposit | n | People | Item text |
+|---|---|---|---|---|
+| `qin_2026_aitpack` | 10.5281/zenodo.22218050 | 12 | 509 | not shipped -- the codebook in the deposit has the Chinese wording with English labels, adapted from published TPACK and UTAUT scales; no grant found. |
+| `eliezer_2025_pos` | 10.5281/zenodo.16737869 | 6 | 427 | not shipped -- the wording in the column headings is adapted from published technology acceptance scales, with no grant found. |
+| `andri_2026_qris` | 10.5281/zenodo.20577134 | 7 | 319 | not shipped -- the wording in the column headings is adapted from published technology acceptance scales, with no grant found. |
+| `maisha_2025_maps_commute` | 10.5281/zenodo.16942775 | 6 | 180 | not shipped -- the wording in the column headings is adapted from published technology acceptance scales, with no grant found. |
+| `xu_2024_vehicle_iot` | 10.5281/zenodo.14501287 | 8 | 294 | not shipped -- the wording in the file is adapted from published technology acceptance scales, with no grant found. |
+| `prihatna_2025_qris` | 10.5281/zenodo.17218238 | 6 | 262 | not shipped -- the wording in the column headings is adapted from published diffusion of innovation scales, with no grant found. |
+| `zhao_2025_medical_agent` | 10.6084/m9.figshare.30811731 | 7 | 155 | not shipped -- the Chinese wording in the column headings is adapted from published technology acceptance scales, with no grant found. |
+| `dubost_2026_ai_management` | 10.5281/zenodo.22120031 | 5 | 282 | shipped (the column headings are the questions). |
+| `rana_2026_dffs` | 10.5281/zenodo.24359399 | 1 | 304 | not shipped -- the file has item codes only; the wording is not in the deposit. |
+| `nielsen_2026_fpe` | 10.5281/zenodo.22079932 | 3 | 305 | not shipped -- the file has item codes only; the wording belongs to the FPE instrument and its Danish adaptation, no grant found. |
+| `siggery_2026_palaeo_figures` | 10.5281/zenodo.18659952 | 1 | 132 | shipped (the column headings are the statements). |
+| `siggery_2026_palaeo_conservation` | 10.5281/zenodo.21106021 | 1 | 106 | shipped (the second row of the file has the wording). |
+| `pernin_2026_healer` | 10.5281/zenodo.22929927 | 6 | 514 | shipped (the codebook in the deposit has the French wording and the author's English). |
+| `weinhandl_2026_ai_school` | 10.6084/m9.figshare.35011312 | 21 | 1,560 | not shipped -- the variable labels have the German wording, adapted from published scales (UTAUT2, intrinsic motivation, ICAP); no grant found. |
+| `morales_2026_ehealth` | 10.5281/zenodo.24666306 | 1 | 366 | not shipped -- the deposit has the Spanish wording; the items follow the eHealth-Much instrument. |
+| `woodall_2021_bfi44` | 10.5281/zenodo.5745575 | 1 | 191 | not shipped -- the Big Five Inventory is copyrighted by its authors; the file has short item names only. |
+| `hu_2026_nurse_kap` | 10.1371/journal.pone.0363869.s001 | 3 | 543 | not shipped -- the file has item codes only. |
+| `prasetio_2024_happiness` | 10.6084/m9.figshare.27179817 | 3 | 1,464 | not shipped -- published scales whose owners reserve rights or give no grant; the file has item codes only. |
+| `crespo_2023_rmeq` | 10.6084/m9.figshare.23617635 | 4 | 345 | not shipped -- published scales whose owners reserve rights or give no grant; the file has item codes only. |
+| `obispodiaz_2022_gratitude` | 10.6084/m9.figshare.20806228 | 5 | 1,537 | not shipped -- published scales whose owners reserve rights or give no grant; the variable labels have the Spanish wording. |
+| `schnettler_2018_food_life` | 10.3389/fpsyg.2018.01013.s001 | 4 | 470 | not shipped -- published scales with no grant found; the file has item codes only. |
+| `syeed_2024_students` | 10.6084/m9.figshare.25771164 | 3 | 2,025 | not shipped -- the column headings of the raw file have the wording, which rewords published scales for academic life; the Perceived Stress Scale is not free to copy. |
+| `moreira_2021_athletes` | 10.3389/fpsyg.2021.663382.s008 | 2 | 568 | not shipped -- published scales whose owners reserve rights or give no grant; the file has item codes only. |
+| `ramirezlinarez_2026_eeq` | 10.5281/zenodo.25496201 | 3 | 502 | not shipped -- published scales; the codebook has no wording and refers to an appendix of the article. |
+| `diazmorales_2026_gender` | 10.5281/zenodo.23372824 | 3 | 586 | not shipped -- published scales with no grant found; the deposit has a PDF with the Spanish and English wording. |
+| `gellor_2026_math` | 10.5281/zenodo.20069646 | 13 | 988 | not shipped -- the deposit has item numbers only. |
+| `held_2024_energy` | 10.5281/zenodo.11367936 | 8 | 1,928 | shipped for the energy citizenship tables (codebooks of the deposit); held for the others, which are published scales with no grant found. |
+| `arndt_2024_organ_donor` | 10.5281/zenodo.13853843 | 5 | 221 | shipped (German wording and options in the codebook of the deposit). |
+| `garridodonoso_2026_genai` | 10.5281/zenodo.25368040 | 6 | 482 | shipped (the column headings are the questions). |
+| `darko_2025_whoqol` | 10.5281/zenodo.18720533 | 1 | 326 | not shipped -- the World Health Organization reserves rights in the WHOQOL-BREF; the file has item codes only. |
+| `noori_2022_diabetes_lmq` | 10.5281/zenodo.6968395 | 1 | 193 | not shipped -- the headings have the English wording of the Living with Medicines Questionnaire, a published scale with no grant found. |
+| `wu_2026_ai_companion` | 10.6084/m9.figshare.35482042 | 10 | 276 | not shipped -- the second sheet has the Chinese wording; the items are adapted from published scales on social presence, privacy and technostress, with no grant found. |
+| `aliri_2025_gender_knowledge` | 10.5281/zenodo.15176492 | 1 | 591 | not shipped -- the variable labels have the stems in Spanish, but the answer options are not in the deposit. |
+| `perezamoros_2026_scc` | 10.6084/m9.figshare.32033253 | 2 | 1,283 | not shipped -- the Sexual Cognitions Checklist is a published scale, with no grant found; the variable labels are the item codes and there are no value labels for the items. |
+| `wang_2026_bopps` | 10.6084/m9.figshare.35351635 | 5 | 160 | not shipped -- the codebook names the scales only. |
+| `kayembentumba_2026_oral_health` | 10.5281/zenodo.23538847 | 2 | 864 | not shipped -- the file has item codes only. |
+| `nkanjo_2026_whoqol` | 10.1371/journal.pmen.0000697.s001 | 1 | 464 | not shipped -- the World Health Organization reserves rights in the WHOQOL-BREF; the column headings have the wording. |
+| `vujicic_2026_climate` | 10.1371/journal.pclm.0001009.s009 | 8 | 239 | not shipped -- published scales with no grant found; the file has item codes only. |
+| `lei_2026_teacher` | 10.1371/journal.pone.0364487.s002 | 5 | 464 | shipped for professional ethos and activity frequency, which the authors developed (English wording of the column headings; the survey was in Chinese); held for identity, self-efficacy and professional development, published scales with no grant found. |
+| `shen_2026_mindfulness_teens` | 10.6084/m9.figshare.35099119 | 4 | 459 | not shipped -- published scales whose owners reserve rights or give no grant; the file has item codes only. |
+| `kai_2026_posture_health` | 10.6084/m9.figshare.35479741 | 4 | 2,317 | shipped for the posture items (Chinese questionnaires of the deposit); held for the published health literacy and complaint questionnaires. |
+| `pernin_2022_dropout` | 10.5281/zenodo.5843607 | 4 | 415 | shipped (the column headings are the statements). |
+| `yu_2026_quarantine_diary` | 10.6084/m9.figshare.35307994 | 65 | 172 | not shipped -- the data dictionary has the English and Chinese wording of published scales, with no grant found. |
+| `garrett_2023_raah` | 10.5683/sp3/kpjix3 | 6 | 1,568 | shipped for the risky health behaviors, which the authors wrote; held for the others, published scales with no grant found. |
+
+- **Returned to the answer given:** the even items of the New Ecological Paradigm scale (`vujicic_2026_climate_nep`) and three WHOQOL-BREF items (`darko_2025_whoqol`) had been turned in the file.
+- **Retest:** `kai_2026_posture_health` has a retest. 74 people were matched by the authors and keep their id at `wave` 2; the others have a new id.
+- **Repeats:** no deposit has 5% or more repeated varied rows, except `aliri_2025_gender_knowledge` (10 right or wrong items) and `kayembentumba_2026_oral_health` (13.5%, answers concentrated on 0/1 and 3-point items; one full copy of a raw row, dropped).
+- **Not built:** mindfulness and the true or false questions of the climate survey, the Five Facet Mindfulness items of the teenagers' study, blocks of two items, study 1 of the energy citizenship deposit (67 people). Codes of gender or age with no explanation are not used.
+- **Personal data:** one deposit skipped (zenodo 3229401, signed public comments). In `dubost_2026_ai_management`, free-typed job titles and work areas given by fewer than four people are "other".
+- **PLOS leads (`leads/plos_leads_2026-10-30.csv`):** 35 rejected, 1 shipped, 85 open: 38 on OSF, 37 on Harvard Dataverse, 3 on PsychArchives and 7 whose host refused the download.
+- `leads/repos_leads_2026-12-23c.csv`: 44 rows closed, 89 open.

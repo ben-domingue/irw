@@ -1,4 +1,8 @@
 table,covariate,code,label
+aliri_2025_gender_knowledge,cov_study_year,1,1º
+aliri_2025_gender_knowledge,cov_study_year,2,2º
+aliri_2025_gender_knowledge,cov_study_year,3,3º
+aliri_2025_gender_knowledge,cov_study_year,4,4º
 beall_2017_scientist_credibility,cov_education,1,Less than high school
 beall_2017_scientist_credibility,cov_education,2,High school graduate
 beall_2017_scientist_credibility,cov_education,3,Some college/tech
@@ -325,6 +329,132 @@ tran_2022_fashion_satisfaction,cov_income,3,"7,500,000 ??n 14,999,999 VN?"
 tran_2022_fashion_satisfaction,cov_income,4,"15,000,000 ??n 29,999,999 VN?"
 tran_2022_fashion_satisfaction,cov_income,5,"30,000,000 ??n 44,999,999 VN?"
 tran_2022_fashion_satisfaction,cov_income,6,"Thu nh?p trên 45,000,000 VN?"
+weinhandl_2026_ai_school_act,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_act,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_act,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_act,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_act,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_act,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_ang,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_ang,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_ang,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_ang,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_ang,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_ang,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_bi,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_bi,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_bi,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_bi,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_bi,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_bi,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_choi,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_choi,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_choi,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_choi,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_choi,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_choi,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_coge,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_coge,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_coge,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_coge,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_coge,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_coge,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_comp,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_comp,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_comp,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_comp,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_comp,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_comp,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_cons,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_cons,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_cons,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_cons,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_cons,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_cons,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_ee,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_ee,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_ee,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_ee,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_ee,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_ee,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_enj,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_enj,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_enj,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_enj,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_enj,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_enj,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_fc,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_fc,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_fc,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_fc,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_fc,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_fc,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_hb,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_hb,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_hb,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_hb,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_hb,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_hb,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_hm,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_hm,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_hm,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_hm,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_hm,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_hm,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_inte,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_inte,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_inte,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_inte,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_inte,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_inte,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_pass,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_pass,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_pass,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_pass,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_pass,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_pass,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_pe,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_pe,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_pe,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_pe,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_pe,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_pe,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_pr,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_pr,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_pr,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_pr,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_pr,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_pr,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_pres,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_pres,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_pres,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_pres,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_pres,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_pres,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_si,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_si,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_si,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_si,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_si,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_si,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_ub,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_ub,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_ub,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_ub,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_ub,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_ub,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_valu,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_valu,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_valu,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_valu,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_valu,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_valu,cov_parent_education,6,Dr. / Dr.in / PhD
+weinhandl_2026_ai_school_zyn,cov_parent_education,1,Pflichtschule
+weinhandl_2026_ai_school_zyn,cov_parent_education,2,Lehre
+weinhandl_2026_ai_school_zyn,cov_parent_education,3,Matura
+weinhandl_2026_ai_school_zyn,cov_parent_education,4,Bachelor
+weinhandl_2026_ai_school_zyn,cov_parent_education,5,Mag. / Mag.a / DI / DIin / Master / Dr.med. (Arzt/Ärztin)
+weinhandl_2026_ai_school_zyn,cov_parent_education,6,Dr. / Dr.in / PhD
 wilson_2020_scdselfcare,cov_male,0,Female
 wilson_2020_scdselfcare,cov_male,1,Male
 yin_2026_socialmedia_consumers,cov_age_band,1,18岁及以下
