@@ -8,10 +8,10 @@ Full write-up in `BATCH_LOG.md` (2026-12-26h). CSVs in `~/irw-wt/leads-1226/auto
 - [ ] Issues-page entry for `knopik_2023_climate` (English by IRW); text is in `public_note`.
 - [ ] 123 rows of `leads/onhand_profiled_2026-12-25.csv` still open.
 
-## Leads of 2026-12-25 (#4100) — 192 tables from 38 deposits, 35 item text tables
+## Leads of 2026-12-25 (#4100) — 192 tables from 38 deposits, 27 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26g). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
-- [x] Uploaded 2026-12-26 by Claude: 192 tables (item_response_warehouse_14 draft) and 35 item text tables (irw_text_4 draft).
+- [x] Uploaded 2026-12-26 by Claude: 192 tables (item_response_warehouse_14 draft) and 27 item text tables (irw_text_4 draft); 8 `latif_2024_hotel_brand_*` item text tables were taken off the draft again (adapted scales, held).
 - [ ] Ben: release both drafts.
 - [ ] Issues-page entry for `candra_2026_cosmetics_*` and `rumangkit_2025_audit_ai_*` (English by IRW); text is in `public_note`.
 - [ ] 41 rows of `leads/repos_leads_2026-12-25.csv` still open: OSF, Dryad (API), one file too large, one refused by its host.

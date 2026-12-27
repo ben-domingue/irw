@@ -7,7 +7,7 @@
 # Codebook: https://ndownloader.figshare.com/files/38515688
 # 299 guests. 1 strongly disagree to 5 strongly agree (questionnaire). One 34 in BAWR1_12 is a typing error and is dropped.
 # The number after the underscore in the item code is the question number in the questionnaire.
-# Item text: shipped for eight scales (questionnaire). Tourism management is held: its five sentences read like a published tourism impact scale and were not traced.
+# Item text: not shipped -- the brand equity items follow published scales with no grant found, and the tourism items were not traced; the wording is in Questionnaire.docx, by question number.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

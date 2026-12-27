@@ -30881,7 +30881,7 @@ Read the 181 open rows of `leads/repos_leads_2026-12-25.csv` that could be downl
 | `kaya_2026_digital` | 3 | 206 | not shipped - the headings carry the Turkish wording, but these are published scales with no grant found and the deposit does not name them. |
 | `kosasih_2026_food_delivery` | 8 | 415 | not shipped - the deposit holds item codes only, no wording. |
 | `langhans_2026_birds` | 1 | 3,628 | not shipped - the file has item numbers only. |
-| `latif_2024_hotel_brand` | 9 | 299 | shipped for eight scales (questionnaire). Tourism management is held: its five sentences read like a published tourism impact scale and were not traced. |
+| `latif_2024_hotel_brand` | 9 | 299 | held for all scales (corrected in 26h): the brand equity items follow published scales, the tourism items were not traced. Wording is in the questionnaire. |
 | `li_2025_musical` | 11 | 311 | not shipped - the file has codes only. |
 | `lie_2026_spotify` | 5 | 400 | not shipped - the deposit holds item codes only, no wording. |
 | `mahayana_2025_bnpl` | 9 | 451 | not shipped - the headings carry the Indonesian wording; the items are adapted from published technology acceptance and system success scales and were not translated in this pass. |
@@ -30988,6 +30988,7 @@ Read the open rows of `leads/onhand_profiled_2026-12-25.csv` that could be downl
 | `zhu_2026_slowfashion` | 7 | 311 | not shipped - the deposit holds item codes only, no wording. |
 
 - **Item text:** 21 tables shipped. The English for `knopik_2023_climate` is ours. 45 more were built and held, because their articles adapt published scales; they are in the Dropbox `data/itemtext/` store. 14 hold rows added to the rights register.
+- **Item text of 26g corrected:** the eight `latif_2024_hotel_brand_*` item text tables were taken off the irw_text_4 draft before release and saved in the Dropbox store; their items follow published brand equity scales. 26g ships 27 item text tables, not 35.
 - **Repeated answer rows:** checked for each scale as well as for the whole file. In one file each half repeats while the whole row does not, so the whole-row check is not enough.
 - **Dropped after building:** the smoking trial, overqualification, ethical leadership and state-owned enterprise files (repeated rows), live streamers (repeated halves), distance learning (directions of the scales contradict each other).
 - **Personal data:** three deposits skipped (dates of birth, names, IP addresses).
