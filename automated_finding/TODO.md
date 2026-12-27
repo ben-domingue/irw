@@ -3,10 +3,8 @@
 ## Reopened Dataverse deposits 2026-12-26u (#4100) — 142 tables, 18 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26u). CSVs in `~/irw-wt/sweep-1226e/automated_finding/` (`irw_output/`, `itemtext_output/` and their `batch2`, `batch3` folders) on Ben's machine; every script rebuilds its tables from the deposit.
-- [x] Uploaded 2026-12-26 by Claude: 141 tables (item_response_warehouse_15 draft), row counts verified.
-- [ ] Ben publishes shard 15.
-- [ ] Upload `janzing_2024_side_effects` (`irw_output/batch3/`) to the next draft of shard 15, after that release.
-- [ ] Upload the 18 item text tables to irw_text_4 after Ben has published its present draft; then fill in `uploaded`.
+- [x] Uploaded 2026-12-26 and 2026-12-27 by Claude: 142 tables (item_response_warehouse_15 draft) and 18 item text tables (irw_text_4 draft), row counts verified.
+- [ ] Ben publishes shard 15 and irw_text_4 when all uploads are in.
 - [x] Statistics Canada literacy test of 1989 (doi:10.5683/SP3/QTOJLZ): left out for now (ben-domingue, 2026-12-26). The record states the Statistics Canada Open Licence and also Data Liberation Initiative conditions.
 - [ ] 57 `unworked` rows in `leads/repos_leads_2026-12-26e.csv`: 40 Mendeley files and 11 Dataverse files need a person with a browser.
 - [ ] Item-text issues page: one entry for the 11 `fouqueray_2024_*` tables (sentence in `public_note`).
