@@ -361,6 +361,10 @@ sahin_2026_life_satisfaction,data/sahin_2026_pmas_ai.py,considered_none_kept,34 
 sahin_2026_mind_attribution,data/sahin_2026_pmas_ai.py,considered_none_kept,34 distinct values: not a coded categorical
 sahin_2026_pmas,data/sahin_2026_pmas_ai.py,considered_none_kept,42 distinct values: not a coded categorical
 sahin_2026_social_desirability,data/sahin_2026_pmas_ai.py,considered_none_kept,34 distinct values: not a coded categorical
+sestino_2023_brand_personality_appeal,data/sestino_2023_luxury_intelligent_tech.py,considered_none_kept,shipped as label text; nothing to label
+sestino_2023_involvement,data/sestino_2023_luxury_intelligent_tech.py,considered_none_kept,shipped as label text; nothing to label
+sestino_2023_status_consumption,data/sestino_2023_luxury_intelligent_tech.py,considered_none_kept,shipped as label text; nothing to label
+sestino_2023_willingness_to_buy,data/sestino_2023_luxury_intelligent_tech.py,considered_none_kept,shipped as label text; nothing to label
 shen_2026_teens_camm,data/shen_2026_mindfulness_teens.py,considered_none_kept,7 distinct values: not a coded categorical
 shen_2026_teens_cdi,data/shen_2026_mindfulness_teens.py,considered_none_kept,7 distinct values: not a coded categorical
 shen_2026_teens_scas,data/shen_2026_mindfulness_teens.py,considered_none_kept,7 distinct values: not a coded categorical
@@ -434,6 +438,11 @@ zhou_2026_adaptive_genai_use,data/zhou_2026_genai_demotivation.py,considered_non
 zhou_2026_an,data/zhou_2026_genai_demotivation.py,considered_none_kept,291 distinct values: not a coded categorical
 zhou_2026_bo,data/zhou_2026_genai_demotivation.py,considered_none_kept,291 distinct values: not a coded categorical
 zhou_2026_l2_demotivation,data/zhou_2026_genai_demotivation.py,considered_none_kept,291 distinct values: not a coded categorical
+akuteye_2026_cognitive_presence,data/akuteye_2026_metaverse_learning.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+akuteye_2026_perceived_ease_use,data/akuteye_2026_metaverse_learning.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+akuteye_2026_perceived_usefulness,data/akuteye_2026_metaverse_learning.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+akuteye_2026_social_presence,data/akuteye_2026_metaverse_learning.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+akuteye_2026_teacher_presence,data/akuteye_2026_metaverse_learning.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
 alcoholhealthwarninglabel_brennan_2022_awareness_harms_followup,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
 alcoholhealthwarninglabel_brennan_2022_emotional_arousal_followup,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
 alcoholhealthwarninglabel_brennan_2022_intentions_postexposure,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
@@ -528,7 +537,12 @@ c19prc_uk_mcbride_2021_wemwbs,data/c19prc_uk_mcbride_2021_build.py,harvest_empty
 c19prc_uk_mcbride_2021_wordsum,data/c19prc_uk_mcbride_2021_build.py,harvest_empty,unknown -- read the .out
 coroiu_2018_cses,data/coroiu_2018_scs.py,harvest_empty,the raw source file was not on disk when the harvest ran
 coroiu_2018_phq9,data/coroiu_2018_scs.py,harvest_empty,the raw source file was not on disk when the harvest ran
+deoliveira_2024_mbi,data/deoliveira_2024_anaesthesiologist_mbi.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
 ders_valencia_2025,data/ders_valencia_2021.py,harvest_empty,the raw source file was not on disk when the harvest ran
+erguvan_2022_questionnaire,data/erguvan_2022_rasch_gender.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+figalova_2021_bdi,data/figalova_2021_pss_bdi_stai.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+figalova_2021_stai_state,data/figalova_2021_pss_bdi_stai.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+figalova_2021_stai_trait,data/figalova_2021_pss_bdi_stai.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
 green_2025_job_impact,data/green_2025_ai_job_expectations.py,harvest_empty,the raw source file was not on disk when the harvest ran
 green_2025_policy_preferences,data/green_2025_ai_job_expectations.py,harvest_empty,the raw source file was not on disk when the harvest ran
 huang_2026_ai_host_anthropomorphism,data/huang_2026_ai_host_livestream.py,harvest_empty,"the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached"
@@ -557,6 +571,14 @@ jovanovic_2026_conscientiousness_dass_d,data/jovanovic_2026_conscientiousness.py
 jovanovic_2026_conscientiousness_panas_na,data/jovanovic_2026_conscientiousness.py,harvest_empty,the raw source file was not on disk when the harvest ran
 jovanovic_2026_conscientiousness_spane_na,data/jovanovic_2026_conscientiousness.py,harvest_empty,the raw source file was not on disk when the harvest ran
 jovanovic_2026_conscientiousness_yips,data/jovanovic_2026_conscientiousness.py,harvest_empty,the raw source file was not on disk when the harvest ran
+khoa_2023_assurance,data/khoa_2023_knowledge_management.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+khoa_2023_knowledge_acquisition,data/khoa_2023_knowledge_management.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+khoa_2023_knowledge_dissemination,data/khoa_2023_knowledge_management.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+khoa_2023_knowledge_use,data/khoa_2023_knowledge_management.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+khoa_2023_teaching_materials,data/khoa_2023_knowledge_management.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+lestari_2026_cognitive_flexibility,data/lestari_2026_teacher_executive_function.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+lestari_2026_inhibitory_control,data/lestari_2026_teacher_executive_function.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+lestari_2026_working_memory,data/lestari_2026_teacher_executive_function.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
 li_2025_corporate_performance,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
 li_2025_market_environment,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
 li_2025_marketing_culture,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
@@ -565,6 +587,13 @@ li_2025_marketing_exploration,data/li_2025_marketing_capability.py,harvest_empty
 li_2025_marketing_learning,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
 li_2025_marketing_operation,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
 li_2025_policy_environment,data/li_2025_marketing_capability.py,harvest_empty,the raw source file was not on disk when the harvest ran
+lika_2026_attitude,data/lika_2026_dupe_fashion.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+lika_2026_economic_motivation,data/lika_2026_dupe_fashion.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+lika_2026_luxury_brand_involvement,data/lika_2026_dupe_fashion.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+lika_2026_original_brand_loyalty,data/lika_2026_dupe_fashion.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+lika_2026_repurchase_intention,data/lika_2026_dupe_fashion.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+lika_2026_self_brand_connection,data/lika_2026_dupe_fashion.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+lika_2026_social_media_influence,data/lika_2026_dupe_fashion.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
 liu_2024_cses,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
 liu_2024_ffmq,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
 liu_2024_rcbs,data/liu_2024_bdi2.py,harvest_empty,"the .sav carries no value labels; cov_age, the one covariate shipped, is continuous"
@@ -580,6 +609,11 @@ luo_2026_proactive_prevention,data/luo_2026_ai_reliance_iwb.py,harvest_empty,"th
 luo_2026_task_interdependence,data/luo_2026_ai_reliance_iwb.py,harvest_empty,"the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached"
 mohammed_2021_job_satisfaction,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
 mohammed_2021_patient_safety_culture,data/mohammed_2021_patient_safety.py,harvest_empty,the raw source file was not on disk when the harvest ran
+nguyen_2025_con,data/nguyen_2025_green_soft_drinks.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+nguyen_2025_green_purchase_intention,data/nguyen_2025_green_soft_drinks.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+nguyen_2025_ima,data/nguyen_2025_green_soft_drinks.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+nguyen_2025_knowledge,data/nguyen_2025_green_soft_drinks.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+nguyen_2025_mar,data/nguyen_2025_green_soft_drinks.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
 nguyen_2026_consumer_effectiveness,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 nguyen_2026_eco_label_info_quality,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 nguyen_2026_green_purchase_intention,data/nguyen_2026_eco_label.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
@@ -605,14 +639,40 @@ rahmah_2026_brand_experience,data/rahmah_2026_wardah_skincare.py,harvest_empty,"
 rahmah_2026_brand_love,data/rahmah_2026_wardah_skincare.py,harvest_empty,"the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached"
 rahmah_2026_brand_loyalty,data/rahmah_2026_wardah_skincare.py,harvest_empty,"the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached"
 rahmah_2026_brand_trust,data/rahmah_2026_wardah_skincare.py,harvest_empty,"the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached"
+ramadan_2026_ai_awareness,data/ramadan_2026_genai_competency.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+ramadan_2026_applied_practice,data/ramadan_2026_genai_competency.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+ramadan_2026_attitudes,data/ramadan_2026_genai_competency.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
+ramadan_2026_perceived_competence,data/ramadan_2026_genai_competency.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
 rohden_2026_competence,data/rohden_2026_chatbot_empathy.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels; the script's .sav/.dta reader is never reached"
 rohden_2026_perceived_risk,data/rohden_2026_chatbot_empathy.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels; the script's .sav/.dta reader is never reached"
 rohden_2026_satisfaction,data/rohden_2026_chatbot_empathy.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels; the script's .sav/.dta reader is never reached"
 rohden_2026_warmth,data/rohden_2026_chatbot_empathy.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels; the script's .sav/.dta reader is never reached"
 rohden_2026_word_of_mouth,data/rohden_2026_chatbot_empathy.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels; the script's .sav/.dta reader is never reached"
+sakai_2026_brand_attachment,data/sakai_2026_brand_attachment_value.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+sakai_2026_brand_loyalty,data/sakai_2026_brand_attachment_value.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+sakai_2026_perceived_brand_value,data/sakai_2026_brand_attachment_value.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+saleem_2021_gad7,data/saleem_2021_gad7_reopening.py,harvest_empty,"the deposit's file is .csv, which carries no value labels"
 saputra_2025_dm_digital_mastery,data/saputra_2025_digital_mastery_iwb.py,harvest_empty,"the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached"
 saputra_2025_dm_innovative_work,data/saputra_2025_digital_mastery_iwb.py,harvest_empty,"the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached"
 saputra_2025_dm_learning_agility,data/saputra_2025_digital_mastery_iwb.py,harvest_empty,"the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached"
+shorbaji_2026_ai_autonomy,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_ai_blame,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_anthropomorphism,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_competence,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_felt_involvement,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_frustration,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_future_use,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_participation,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_perceived_authority,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_perceived_contribution,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_perceived_control,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_platform_blame,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_repurchase_intention,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_role_recognition,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_self_blame,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_seller_blame,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_switch_to_manual,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+shorbaji_2026_trust,data/shorbaji_2026_ai_delegation_blame.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
 sorokowska_2024_cfns_parent_report,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 sorokowska_2024_cfpq,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 sorokowska_2024_cgn_caregiver,data/sorokowska_2024_child_food_neophobia.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
@@ -647,6 +707,10 @@ traba_2026_intention_to_use_genai,data/traba_2026_ai_higher_ed.py,harvest_empty,
 traba_2026_is,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 traba_2026_up,data/traba_2026_ai_higher_ed.py,harvest_empty,"the source is Excel, not SPSS/Stata: the loader's pyreadstat branch never runs, so there are no value labels to harvest"
 turska_kawa_2025_conspiracy_beliefs,data/turska_kawa_2025_religiosity_conspiracy.py,harvest_empty,the raw source file was not on disk when the harvest ran
+ventura_2025_quadrant_a,data/ventura_2025_hbdi.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+ventura_2025_quadrant_b,data/ventura_2025_hbdi.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+ventura_2025_quadrant_c,data/ventura_2025_hbdi.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
+ventura_2025_quadrant_d,data/ventura_2025_hbdi.py,harvest_empty,"the deposit's file is .xlsx, which carries no value labels"
 vila_lopez_2023_awareness,data/vila_lopez_2023_brand_attachment.py,harvest_empty,the raw source file was not on disk when the harvest ran
 vila_lopez_2023_credibility,data/vila_lopez_2023_brand_attachment.py,harvest_empty,the raw source file was not on disk when the harvest ran
 vila_lopez_2023_loyalty,data/vila_lopez_2023_brand_attachment.py,harvest_empty,the raw source file was not on disk when the harvest ran
@@ -702,15 +766,10 @@ abdelrheem_2026_ffmq,data/abdelrheem_2026_mindfulness.py,never_examined,no harve
 aghaei_2025_emotional_intelligence,data/aghaei_2025_internet_addiction.py,never_examined,no harvest log was ever built for this script
 aghaei_2025_impulse_buying,data/aghaei_2025_internet_addiction.py,never_examined,no harvest log was ever built for this script
 aghaei_2025_mindfulness,data/aghaei_2025_internet_addiction.py,never_examined,no harvest log was ever built for this script
-aji_2020_government_support,data/aji_2020_ewallet_covid.py,never_examined,no harvest log was ever built for this script
-aji_2020_intention,data/aji_2020_ewallet_covid.py,never_examined,no harvest log was ever built for this script
-aji_2020_perceived_risk,data/aji_2020_ewallet_covid.py,never_examined,no harvest log was ever built for this script
-aji_2020_perceived_usefulness,data/aji_2020_ewallet_covid.py,never_examined,no harvest log was ever built for this script
 akkus_cutuk_2025_cognitive_flexibility,data/akkus_cutuk_2025_metacognition.py,never_examined,no harvest log was ever built for this script
 akkus_cutuk_2025_digital_literacy,data/akkus_cutuk_2025_metacognition.py,never_examined,no harvest log was ever built for this script
 akkus_cutuk_2025_digital_wellbeing,data/akkus_cutuk_2025_metacognition.py,never_examined,no harvest log was ever built for this script
 akkus_cutuk_2025_metacognitive_awareness,data/akkus_cutuk_2025_metacognition.py,never_examined,no harvest log was ever built for this script
-aksin_2023_big_five,data/aksin_2023_intercultural_sensitivity.py,never_examined,no harvest log was ever built for this script
 akter_2026_climate_adaptation,data/akter_2026_climate_change.py,never_examined,no harvest log was ever built for this script
 akter_2026_climate_incentives,data/akter_2026_climate_change.py,never_examined,no harvest log was ever built for this script
 akter_2026_climate_risk_perception,data/akter_2026_climate_change.py,never_examined,no harvest log was ever built for this script
@@ -718,11 +777,6 @@ akter_2026_climate_self_efficacy,data/akter_2026_climate_change.py,never_examine
 akter_2026_climate_social_norms,data/akter_2026_climate_change.py,never_examined,no harvest log was ever built for this script
 akter_2026_proenv_private_behaviour,data/akter_2026_climate_change.py,never_examined,no harvest log was ever built for this script
 akter_2026_proenv_public_behaviour,data/akter_2026_climate_change.py,never_examined,no harvest log was ever built for this script
-akuteye_2026_cognitive_presence,data/akuteye_2026_metaverse_learning.py,never_examined,no harvest log was ever built for this script
-akuteye_2026_perceived_ease_use,data/akuteye_2026_metaverse_learning.py,never_examined,no harvest log was ever built for this script
-akuteye_2026_perceived_usefulness,data/akuteye_2026_metaverse_learning.py,never_examined,no harvest log was ever built for this script
-akuteye_2026_social_presence,data/akuteye_2026_metaverse_learning.py,never_examined,no harvest log was ever built for this script
-akuteye_2026_teacher_presence,data/akuteye_2026_metaverse_learning.py,never_examined,no harvest log was ever built for this script
 arvanitis_2023_compulsion,data/arvanitis_2023_moral_identity.py,never_examined,no harvest log was ever built for this script
 arvanitis_2023_mfq,data/arvanitis_2023_moral_identity.py,never_examined,no harvest log was ever built for this script
 arvanitis_2023_mfv,data/arvanitis_2023_moral_identity.py,never_examined,no harvest log was ever built for this script
@@ -758,45 +812,19 @@ comeau_2015_home_energy_knowledge,data/comeau_2015_energy_literacy.py,never_exam
 comeau_2015_information_trust,data/comeau_2015_energy_literacy.py,never_examined,no harvest log was ever built for this script
 comeau_2015_participation_barriers,data/comeau_2015_energy_literacy.py,never_examined,no harvest log was ever built for this script
 comeau_2015_provincial_process,data/comeau_2015_energy_literacy.py,never_examined,no harvest log was ever built for this script
-dai_2024_acculturation_index,data/dai_2024_multicultural_wellbeing.py,never_examined,no harvest log was ever built for this script
-dai_2024_cultural_difference,data/dai_2024_multicultural_wellbeing.py,never_examined,no harvest log was ever built for this script
-dai_2024_self_esteem,data/dai_2024_multicultural_wellbeing.py,never_examined,no harvest log was ever built for this script
-dai_2024_wellbeing,data/dai_2024_multicultural_wellbeing.py,never_examined,no harvest log was ever built for this script
 dass21_2026_22766055,data/autoestima_corporal_2026_22766055.py,never_examined,no harvest log was ever built for this script
-deoliveira_2024_mbi,data/deoliveira_2024_anaesthesiologist_mbi.py,never_examined,no harvest log was ever built for this script
-domaradzka_2018_adq_anhedonic_depression,data/domaradzka_2018_cerq_adq.py,never_examined,no harvest log was ever built for this script
-domaradzka_2018_adq_apprehension_anxiety,data/domaradzka_2018_cerq_adq.py,never_examined,no harvest log was ever built for this script
-domaradzka_2018_adq_arousal_anxiety,data/domaradzka_2018_cerq_adq.py,never_examined,no harvest log was ever built for this script
-domaradzka_2018_adq_valence_depression,data/domaradzka_2018_cerq_adq.py,never_examined,no harvest log was ever built for this script
-domaradzka_2018_cerq,data/domaradzka_2018_cerq_adq.py,never_examined,no harvest log was ever built for this script
 eichmeier_2019_aot,data/eichmeier_2019_cognitive_styles.py,never_examined,no harvest log was ever built for this script
 eichmeier_2019_epistemic_beliefs,data/eichmeier_2019_cognitive_styles.py,never_examined,no harvest log was ever built for this script
 eichmeier_2019_moralized_rationality,data/eichmeier_2019_cognitive_styles.py,never_examined,no harvest log was ever built for this script
 eichmeier_2019_need_for_affect,data/eichmeier_2019_cognitive_styles.py,never_examined,no harvest log was ever built for this script
 eichmeier_2019_need_for_closure,data/eichmeier_2019_cognitive_styles.py,never_examined,no harvest log was ever built for this script
 eichmeier_2019_nfc,data/eichmeier_2019_cognitive_styles.py,never_examined,no harvest log was ever built for this script
-elshanhaby_2026_ai_authenticity,data/elshanhaby_2026_ai_influencer.py,never_examined,no harvest log was ever built for this script
-elshanhaby_2026_brand_trust,data/elshanhaby_2026_ai_influencer.py,never_examined,no harvest log was ever built for this script
-elshanhaby_2026_manipulation_check,data/elshanhaby_2026_ai_influencer.py,never_examined,no harvest log was ever built for this script
-elshanhaby_2026_parasocial_interaction,data/elshanhaby_2026_ai_influencer.py,never_examined,no harvest log was ever built for this script
-elshanhaby_2026_purchase_intention,data/elshanhaby_2026_ai_influencer.py,never_examined,no harvest log was ever built for this script
 enke_2023_anchoring,data/enke_2023_cognitive_biases.py,never_examined,no harvest log was ever built for this script
 enke_2023_brn,data/enke_2023_cognitive_biases.py,never_examined,no harvest log was ever built for this script
 enke_2023_crt,data/enke_2023_cognitive_biases.py,never_examined,no harvest log was ever built for this script
 enke_2023_wason,data/enke_2023_cognitive_biases.py,never_examined,no harvest log was ever built for this script
-erguvan_2022_questionnaire,data/erguvan_2022_rasch_gender.py,never_examined,no harvest log was ever built for this script
 esteves_pairazaman_2022_meds_attitude,data/esteves_pairazaman_2022_medicine_disposal.py,never_examined,no harvest log was ever built for this script
 esteves_pairazaman_2022_meds_knowledge,data/esteves_pairazaman_2022_medicine_disposal.py,never_examined,no harvest log was ever built for this script
-figalova_2021_bdi,data/figalova_2021_pss_bdi_stai.py,never_examined,no harvest log was ever built for this script
-figalova_2021_stai_state,data/figalova_2021_pss_bdi_stai.py,never_examined,no harvest log was ever built for this script
-figalova_2021_stai_trait,data/figalova_2021_pss_bdi_stai.py,never_examined,no harvest log was ever built for this script
-gaianu_2021_dbq,data/gaianu_2021_driver_personality.py,never_examined,no harvest log was ever built for this script
-gaianu_2021_ipip_neo300,data/gaianu_2021_driver_personality.py,never_examined,no harvest log was ever built for this script
-gaianu_2021_tpb_attitude,data/gaianu_2021_driver_personality.py,never_examined,no harvest log was ever built for this script
-gaianu_2021_tpb_descriptive_norm,data/gaianu_2021_driver_personality.py,never_examined,no harvest log was ever built for this script
-gaianu_2021_tpb_intention,data/gaianu_2021_driver_personality.py,never_examined,no harvest log was ever built for this script
-gaianu_2021_tpb_perceived_control,data/gaianu_2021_driver_personality.py,never_examined,no harvest log was ever built for this script
-gaianu_2021_tpb_subjective_norm,data/gaianu_2021_driver_personality.py,never_examined,no harvest log was ever built for this script
 galanis_2025_phq4,data/galanis_2025_gaslighting_work.py,never_examined,no harvest log was ever built for this script
 galanis_2025_quiet_quitting,data/galanis_2025_gaslighting_work.py,never_examined,no harvest log was ever built for this script
 galanis_2025_resilience,data/galanis_2025_gaslighting_work.py,never_examined,no harvest log was ever built for this script
@@ -812,65 +840,19 @@ galindo_2026_social_support,data/galindo_2026_ai_uses.py,never_examined,no harve
 galindo_2026_suicidal_ideation,data/galindo_2026_ai_uses.py,never_examined,no harvest log was ever built for this script
 gambin_2020_pandemic_diff,data/gambin_2020_covid_poland.py,never_examined,no harvest log was ever built for this script
 gambin_2020_phq9,data/gambin_2020_covid_poland.py,never_examined,no harvest log was ever built for this script
-hoai_2026_academic_achievement,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
-hoai_2026_cognitive_presence,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
-hoai_2026_instructional_design_quality,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
-hoai_2026_learning_experience,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
-hoai_2026_social_presence,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
-hoai_2026_student_engagement,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
-hoai_2026_teaching_presence,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
 jackson_2020_aes_pool,data/jackson_2020_academic_entitlement.py,never_examined,no harvest log was ever built for this script
 jackson_2020_kopp_aeq,data/jackson_2020_academic_entitlement.py,never_examined,no harvest log was ever built for this script
 jackson_2020_leq,data/jackson_2020_academic_entitlement.py,never_examined,no harvest log was ever built for this script
 jackson_2020_pni,data/jackson_2020_academic_entitlement.py,never_examined,no harvest log was ever built for this script
 karim_2022_phq9,data/karim_2022_covid_hcw.py,never_examined,no harvest log was ever built for this script
 khashaba_2023_waste_attitude,data/khashaba_2023_waste_knowledge.py,never_examined,no harvest log was ever built for this script
-khoa_2023_assurance,data/khoa_2023_knowledge_management.py,never_examined,no harvest log was ever built for this script
-khoa_2023_knowledge_acquisition,data/khoa_2023_knowledge_management.py,never_examined,no harvest log was ever built for this script
-khoa_2023_knowledge_dissemination,data/khoa_2023_knowledge_management.py,never_examined,no harvest log was ever built for this script
-khoa_2023_knowledge_use,data/khoa_2023_knowledge_management.py,never_examined,no harvest log was ever built for this script
-khoa_2023_teaching_materials,data/khoa_2023_knowledge_management.py,never_examined,no harvest log was ever built for this script
 kopczynski_2021_core_self_evaluations,data/kopczynski_2021_covid_wellbeing.py,never_examined,no harvest log was ever built for this script
 kopczynski_2021_fcv19s,data/kopczynski_2021_covid_wellbeing.py,never_examined,no harvest log was ever built for this script
 kopczynski_2021_mspss,data/kopczynski_2021_covid_wellbeing.py,never_examined,no harvest log was ever built for this script
 kopczynski_2021_pandemic_appraisal,data/kopczynski_2021_covid_wellbeing.py,never_examined,no harvest log was ever built for this script
 kopczynski_2021_whoqol_bref,data/kopczynski_2021_covid_wellbeing.py,never_examined,no harvest log was ever built for this script
 kubilay_2023_scam_confidence,data/kubilay_2023_scam_identification.py,never_examined,no harvest log was ever built for this script
-lestari_2026_cognitive_flexibility,data/lestari_2026_teacher_executive_function.py,never_examined,no harvest log was ever built for this script
-lestari_2026_inhibitory_control,data/lestari_2026_teacher_executive_function.py,never_examined,no harvest log was ever built for this script
-lestari_2026_working_memory,data/lestari_2026_teacher_executive_function.py,never_examined,no harvest log was ever built for this script
-lika_2026_attitude,data/lika_2026_dupe_fashion.py,never_examined,no harvest log was ever built for this script
-lika_2026_economic_motivation,data/lika_2026_dupe_fashion.py,never_examined,no harvest log was ever built for this script
-lika_2026_luxury_brand_involvement,data/lika_2026_dupe_fashion.py,never_examined,no harvest log was ever built for this script
-lika_2026_original_brand_loyalty,data/lika_2026_dupe_fashion.py,never_examined,no harvest log was ever built for this script
-lika_2026_repurchase_intention,data/lika_2026_dupe_fashion.py,never_examined,no harvest log was ever built for this script
-lika_2026_self_brand_connection,data/lika_2026_dupe_fashion.py,never_examined,no harvest log was ever built for this script
-lika_2026_social_media_influence,data/lika_2026_dupe_fashion.py,never_examined,no harvest log was ever built for this script
 mahajan_2023_college_choice_factors,data/mahajan_2023_college_choice.py,never_examined,no harvest log was ever built for this script
-mellat_2022_absolute_thought,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_aggression,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_altruism,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_depression,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_dialectical_thought,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_egocentrism,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_emotion_regulation,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_empathy,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_gratitude,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_hedonism,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_relativistic_thought,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_resilience,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_spiritual_weakness,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_spiritual_wellbeing,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-mellat_2022_stress,data/mellat_2022_wellbeing.py,never_examined,no harvest log was ever built for this script
-nguyen_2025_con,data/nguyen_2025_green_soft_drinks.py,never_examined,no harvest log was ever built for this script
-nguyen_2025_green_purchase_intention,data/nguyen_2025_green_soft_drinks.py,never_examined,no harvest log was ever built for this script
-nguyen_2025_ima,data/nguyen_2025_green_soft_drinks.py,never_examined,no harvest log was ever built for this script
-nguyen_2025_knowledge,data/nguyen_2025_green_soft_drinks.py,never_examined,no harvest log was ever built for this script
-nguyen_2025_mar,data/nguyen_2025_green_soft_drinks.py,never_examined,no harvest log was ever built for this script
-ramadan_2026_ai_awareness,data/ramadan_2026_genai_competency.py,never_examined,no harvest log was ever built for this script
-ramadan_2026_applied_practice,data/ramadan_2026_genai_competency.py,never_examined,no harvest log was ever built for this script
-ramadan_2026_attitudes,data/ramadan_2026_genai_competency.py,never_examined,no harvest log was ever built for this script
-ramadan_2026_perceived_competence,data/ramadan_2026_genai_competency.py,never_examined,no harvest log was ever built for this script
 ramirez_maestre_2020_flourishing,data/ramirez_maestre_2020_dpq.py,never_examined,no harvest log was ever built for this script
 ramirez_maestre_2020_lotr,data/ramirez_maestre_2020_dpq.py,never_examined,no harvest log was ever built for this script
 ramirez_maestre_2020_panas,data/ramirez_maestre_2020_dpq.py,never_examined,no harvest log was ever built for this script
@@ -884,40 +866,12 @@ rosman_2022_trust_factors_scientist,data/rosman_2022_open_science_trust.py,never
 rosman_2022_trust_science,data/rosman_2022_open_science_trust.py,never_examined,no harvest log was ever built for this script
 sadish_2021_covid_symptoms,data/sadish_2021_covid_information.py,never_examined,no harvest log was ever built for this script
 sadish_2021_numeracy,data/sadish_2021_covid_information.py,never_examined,no harvest log was ever built for this script
-sakai_2026_brand_attachment,data/sakai_2026_brand_attachment_value.py,never_examined,no harvest log was ever built for this script
-sakai_2026_brand_loyalty,data/sakai_2026_brand_attachment_value.py,never_examined,no harvest log was ever built for this script
-sakai_2026_perceived_brand_value,data/sakai_2026_brand_attachment_value.py,never_examined,no harvest log was ever built for this script
-saleem_2021_gad7,data/saleem_2021_gad7_reopening.py,never_examined,no harvest log was ever built for this script
 sekowski_2023_ada,data/sekowski_2023_attachment.py,never_examined,no harvest log was ever built for this script
 sekowski_2023_phq9,data/sekowski_2023_attachment.py,never_examined,no harvest log was ever built for this script
 sekowski_2023_rfq8,data/sekowski_2023_attachment.py,never_examined,no harvest log was ever built for this script
-sestino_2023_brand_personality_appeal,data/sestino_2023_luxury_intelligent_tech.py,never_examined,no harvest log was ever built for this script
-sestino_2023_involvement,data/sestino_2023_luxury_intelligent_tech.py,never_examined,no harvest log was ever built for this script
-sestino_2023_status_consumption,data/sestino_2023_luxury_intelligent_tech.py,never_examined,no harvest log was ever built for this script
-sestino_2023_willingness_to_buy,data/sestino_2023_luxury_intelligent_tech.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_ai_autonomy,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_ai_blame,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_anthropomorphism,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_competence,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_felt_involvement,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_frustration,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_future_use,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_participation,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_perceived_authority,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_perceived_contribution,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_perceived_control,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_platform_blame,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_repurchase_intention,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_role_recognition,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_self_blame,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_seller_blame,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_switch_to_manual,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
-shorbaji_2026_trust,data/shorbaji_2026_ai_delegation_blame.py,never_examined,no harvest log was ever built for this script
 song_2026_fqol,data/song_2026_family_quality_of_life.py,never_examined,no harvest log was ever built for this script
 song_2026_parenting_self_efficacy,data/song_2026_family_quality_of_life.py,never_examined,no harvest log was ever built for this script
 song_2026_parenting_style,data/song_2026_family_quality_of_life.py,never_examined,no harvest log was ever built for this script
-tantia_2024_ats_course,data/tantia_2024_ats.py,never_examined,no harvest log was ever built for this script
-tantia_2024_ats_field,data/tantia_2024_ats.py,never_examined,no harvest log was ever built for this script
 teriba_2026_emotion_regulation,data/teriba_2026_sport_satisfaction.py,never_examined,no harvest log was ever built for this script
 teriba_2026_grit,data/teriba_2026_sport_satisfaction.py,never_examined,no harvest log was ever built for this script
 teriba_2026_mindset_intelligence,data/teriba_2026_sport_satisfaction.py,never_examined,no harvest log was ever built for this script
@@ -928,10 +882,6 @@ trusz_2022_iieq_parent,data/trusz_2022_anxiety_expectancies.py,never_examined,no
 trusz_2022_iieq_self,data/trusz_2022_anxiety_expectancies.py,never_examined,no harvest log was ever built for this script
 trusz_2022_iieq_teacher,data/trusz_2022_anxiety_expectancies.py,never_examined,no harvest log was ever built for this script
 trusz_2022_las,data/trusz_2022_anxiety_expectancies.py,never_examined,no harvest log was ever built for this script
-ventura_2025_quadrant_a,data/ventura_2025_hbdi.py,never_examined,no harvest log was ever built for this script
-ventura_2025_quadrant_b,data/ventura_2025_hbdi.py,never_examined,no harvest log was ever built for this script
-ventura_2025_quadrant_c,data/ventura_2025_hbdi.py,never_examined,no harvest log was ever built for this script
-ventura_2025_quadrant_d,data/ventura_2025_hbdi.py,never_examined,no harvest log was ever built for this script
 xu_2018_authentic_leadership,data/xu_2018_teacher_burnout.py,never_examined,no harvest log was ever built for this script
 xu_2018_emotional_exhaustion,data/xu_2018_teacher_burnout.py,never_examined,no harvest log was ever built for this script
 xu_2018_psych_empowerment,data/xu_2018_teacher_burnout.py,never_examined,no harvest log was ever built for this script

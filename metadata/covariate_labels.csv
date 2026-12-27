@@ -330,6 +330,22 @@ ahmed_2025_pcl5,cov_time_in_conflict_area,1,less than 1 month
 ahmed_2025_pcl5,cov_time_in_conflict_area,2,1-3 months
 ahmed_2025_pcl5,cov_time_in_conflict_area,3,3-6 months
 ahmed_2025_pcl5,cov_time_in_conflict_area,4,More than 6 months
+aksin_2023_big_five,cov_department,1,FEN
+aksin_2023_big_five,cov_department,2,Ingilizce
+aksin_2023_big_five,cov_department,3,Mat
+aksin_2023_big_five,cov_department,4,Okul_Oncesi
+aksin_2023_big_five,cov_department,5,PDR
+aksin_2023_big_five,cov_department,6,SOP
+aksin_2023_big_five,cov_department,7,Sosyal
+aksin_2023_big_five,cov_department,8,Turkce
+aksin_2023_intercultural_sensitivity,cov_department,1,FEN
+aksin_2023_intercultural_sensitivity,cov_department,2,Ingilizce
+aksin_2023_intercultural_sensitivity,cov_department,3,Mat
+aksin_2023_intercultural_sensitivity,cov_department,4,Okul_Oncesi
+aksin_2023_intercultural_sensitivity,cov_department,5,PDR
+aksin_2023_intercultural_sensitivity,cov_department,6,SOP
+aksin_2023_intercultural_sensitivity,cov_department,7,Sosyal
+aksin_2023_intercultural_sensitivity,cov_department,8,Turkce
 alamri_2026_ck,cov_age_band,1,20-30 years
 alamri_2026_ck,cov_age_band,2,31-40 years
 alamri_2026_ck,cov_age_band,3,41-50 years
@@ -4729,6 +4745,34 @@ dagdelen_2026_ierq,cov_gender,1,kadın
 dagdelen_2026_ierq,cov_gender,2,erkek
 dagdelen_2026_mspss,cov_gender,1,kadın
 dagdelen_2026_mspss,cov_gender,2,erkek
+dai_2024_acculturation_index,cov_gender,0,female
+dai_2024_acculturation_index,cov_gender,1,male
+dai_2024_acculturation_index,cov_province,1,北京
+dai_2024_acculturation_index,cov_province,2,上海
+dai_2024_acculturation_index,cov_province,3,廣東
+dai_2024_acculturation_index,cov_province,4,陝西
+dai_2024_acculturation_index,cov_province,5,四川
+dai_2024_cultural_difference,cov_gender,0,female
+dai_2024_cultural_difference,cov_gender,1,male
+dai_2024_cultural_difference,cov_province,1,北京
+dai_2024_cultural_difference,cov_province,2,上海
+dai_2024_cultural_difference,cov_province,3,廣東
+dai_2024_cultural_difference,cov_province,4,陝西
+dai_2024_cultural_difference,cov_province,5,四川
+dai_2024_self_esteem,cov_gender,0,female
+dai_2024_self_esteem,cov_gender,1,male
+dai_2024_self_esteem,cov_province,1,北京
+dai_2024_self_esteem,cov_province,2,上海
+dai_2024_self_esteem,cov_province,3,廣東
+dai_2024_self_esteem,cov_province,4,陝西
+dai_2024_self_esteem,cov_province,5,四川
+dai_2024_wellbeing,cov_gender,0,female
+dai_2024_wellbeing,cov_gender,1,male
+dai_2024_wellbeing,cov_province,1,北京
+dai_2024_wellbeing,cov_province,2,上海
+dai_2024_wellbeing,cov_province,3,廣東
+dai_2024_wellbeing,cov_province,4,陝西
+dai_2024_wellbeing,cov_province,5,四川
 danielgonzalez_2020_cdrisc10,cov_gender,1,Hombre
 danielgonzalez_2020_cdrisc10,cov_gender,2,Mujer
 danielgonzalez_2020_cdrisc10,cov_program,1,Estudiante Medicina
@@ -5369,6 +5413,26 @@ doherty_2023_dass21,cov_speciality,7,Emergency Medicine
 doherty_2023_dass21,cov_speciality,9,Ophthalmology
 doherty_2023_dass21,cov_speciality,10,Pathology
 doherty_2023_dass21,cov_speciality,12,Radiology
+domaradzka_2018_adq_anhedonic_depression,cov_paper_excluded,0,leave
+domaradzka_2018_adq_anhedonic_depression,cov_paper_excluded,1,filter out
+domaradzka_2018_adq_anhedonic_depression,cov_sex,1,Female
+domaradzka_2018_adq_anhedonic_depression,cov_sex,2,Male
+domaradzka_2018_adq_apprehension_anxiety,cov_paper_excluded,0,leave
+domaradzka_2018_adq_apprehension_anxiety,cov_paper_excluded,1,filter out
+domaradzka_2018_adq_apprehension_anxiety,cov_sex,1,Female
+domaradzka_2018_adq_apprehension_anxiety,cov_sex,2,Male
+domaradzka_2018_adq_arousal_anxiety,cov_paper_excluded,0,leave
+domaradzka_2018_adq_arousal_anxiety,cov_paper_excluded,1,filter out
+domaradzka_2018_adq_arousal_anxiety,cov_sex,1,Female
+domaradzka_2018_adq_arousal_anxiety,cov_sex,2,Male
+domaradzka_2018_adq_valence_depression,cov_paper_excluded,0,leave
+domaradzka_2018_adq_valence_depression,cov_paper_excluded,1,filter out
+domaradzka_2018_adq_valence_depression,cov_sex,1,Female
+domaradzka_2018_adq_valence_depression,cov_sex,2,Male
+domaradzka_2018_cerq,cov_paper_excluded,0,leave
+domaradzka_2018_cerq,cov_paper_excluded,1,filter out
+domaradzka_2018_cerq,cov_sex,1,Female
+domaradzka_2018_cerq,cov_sex,2,Male
 drenth_2023_epis,cov_gender,0,Vrouw
 drenth_2023_epis,cov_gender,1,Man
 drenth_2023_epis,cov_profession,1,Zorg/Welzijn
@@ -5634,6 +5698,86 @@ elshafie_2020_edsc,cov_ses,2,Moderate
 elshafie_2020_edsc,cov_ses,3,High
 elshafie_2020_edsc,cov_sex,1,Male
 elshafie_2020_edsc,cov_sex,2,Female
+elshanhaby_2026_ai_authenticity,cov_education,1,High school or below
+elshanhaby_2026_ai_authenticity,cov_education,2,Diploma
+elshanhaby_2026_ai_authenticity,cov_education,3,Bachelor’s
+elshanhaby_2026_ai_authenticity,cov_education,4,Postgraduate
+elshanhaby_2026_ai_authenticity,cov_employment,1,Public sector
+elshanhaby_2026_ai_authenticity,cov_employment,2,Private sector
+elshanhaby_2026_ai_authenticity,cov_employment,3,Self-employed/business owner
+elshanhaby_2026_ai_authenticity,cov_employment,4,Student
+elshanhaby_2026_ai_authenticity,cov_employment,5,Not currently employed
+elshanhaby_2026_ai_authenticity,cov_employment,6,Other
+elshanhaby_2026_ai_authenticity,cov_income,1,"<5,000"
+elshanhaby_2026_ai_authenticity,cov_income,2,"5,000–9,999"
+elshanhaby_2026_ai_authenticity,cov_income,3,"10,000–14,999"
+elshanhaby_2026_ai_authenticity,cov_income,4,"15,000–19,999"
+elshanhaby_2026_ai_authenticity,cov_income,5,"20,000+"
+elshanhaby_2026_ai_authenticity,cov_income,6,Prefer not to say
+elshanhaby_2026_brand_trust,cov_education,1,High school or below
+elshanhaby_2026_brand_trust,cov_education,2,Diploma
+elshanhaby_2026_brand_trust,cov_education,3,Bachelor’s
+elshanhaby_2026_brand_trust,cov_education,4,Postgraduate
+elshanhaby_2026_brand_trust,cov_employment,1,Public sector
+elshanhaby_2026_brand_trust,cov_employment,2,Private sector
+elshanhaby_2026_brand_trust,cov_employment,3,Self-employed/business owner
+elshanhaby_2026_brand_trust,cov_employment,4,Student
+elshanhaby_2026_brand_trust,cov_employment,5,Not currently employed
+elshanhaby_2026_brand_trust,cov_employment,6,Other
+elshanhaby_2026_brand_trust,cov_income,1,"<5,000"
+elshanhaby_2026_brand_trust,cov_income,2,"5,000–9,999"
+elshanhaby_2026_brand_trust,cov_income,3,"10,000–14,999"
+elshanhaby_2026_brand_trust,cov_income,4,"15,000–19,999"
+elshanhaby_2026_brand_trust,cov_income,5,"20,000+"
+elshanhaby_2026_brand_trust,cov_income,6,Prefer not to say
+elshanhaby_2026_manipulation_check,cov_education,1,High school or below
+elshanhaby_2026_manipulation_check,cov_education,2,Diploma
+elshanhaby_2026_manipulation_check,cov_education,3,Bachelor’s
+elshanhaby_2026_manipulation_check,cov_education,4,Postgraduate
+elshanhaby_2026_manipulation_check,cov_employment,1,Public sector
+elshanhaby_2026_manipulation_check,cov_employment,2,Private sector
+elshanhaby_2026_manipulation_check,cov_employment,3,Self-employed/business owner
+elshanhaby_2026_manipulation_check,cov_employment,4,Student
+elshanhaby_2026_manipulation_check,cov_employment,5,Not currently employed
+elshanhaby_2026_manipulation_check,cov_employment,6,Other
+elshanhaby_2026_manipulation_check,cov_income,1,"<5,000"
+elshanhaby_2026_manipulation_check,cov_income,2,"5,000–9,999"
+elshanhaby_2026_manipulation_check,cov_income,3,"10,000–14,999"
+elshanhaby_2026_manipulation_check,cov_income,4,"15,000–19,999"
+elshanhaby_2026_manipulation_check,cov_income,5,"20,000+"
+elshanhaby_2026_manipulation_check,cov_income,6,Prefer not to say
+elshanhaby_2026_parasocial_interaction,cov_education,1,High school or below
+elshanhaby_2026_parasocial_interaction,cov_education,2,Diploma
+elshanhaby_2026_parasocial_interaction,cov_education,3,Bachelor’s
+elshanhaby_2026_parasocial_interaction,cov_education,4,Postgraduate
+elshanhaby_2026_parasocial_interaction,cov_employment,1,Public sector
+elshanhaby_2026_parasocial_interaction,cov_employment,2,Private sector
+elshanhaby_2026_parasocial_interaction,cov_employment,3,Self-employed/business owner
+elshanhaby_2026_parasocial_interaction,cov_employment,4,Student
+elshanhaby_2026_parasocial_interaction,cov_employment,5,Not currently employed
+elshanhaby_2026_parasocial_interaction,cov_employment,6,Other
+elshanhaby_2026_parasocial_interaction,cov_income,1,"<5,000"
+elshanhaby_2026_parasocial_interaction,cov_income,2,"5,000–9,999"
+elshanhaby_2026_parasocial_interaction,cov_income,3,"10,000–14,999"
+elshanhaby_2026_parasocial_interaction,cov_income,4,"15,000–19,999"
+elshanhaby_2026_parasocial_interaction,cov_income,5,"20,000+"
+elshanhaby_2026_parasocial_interaction,cov_income,6,Prefer not to say
+elshanhaby_2026_purchase_intention,cov_education,1,High school or below
+elshanhaby_2026_purchase_intention,cov_education,2,Diploma
+elshanhaby_2026_purchase_intention,cov_education,3,Bachelor’s
+elshanhaby_2026_purchase_intention,cov_education,4,Postgraduate
+elshanhaby_2026_purchase_intention,cov_employment,1,Public sector
+elshanhaby_2026_purchase_intention,cov_employment,2,Private sector
+elshanhaby_2026_purchase_intention,cov_employment,3,Self-employed/business owner
+elshanhaby_2026_purchase_intention,cov_employment,4,Student
+elshanhaby_2026_purchase_intention,cov_employment,5,Not currently employed
+elshanhaby_2026_purchase_intention,cov_employment,6,Other
+elshanhaby_2026_purchase_intention,cov_income,1,"<5,000"
+elshanhaby_2026_purchase_intention,cov_income,2,"5,000–9,999"
+elshanhaby_2026_purchase_intention,cov_income,3,"10,000–14,999"
+elshanhaby_2026_purchase_intention,cov_income,4,"15,000–19,999"
+elshanhaby_2026_purchase_intention,cov_income,5,"20,000+"
+elshanhaby_2026_purchase_intention,cov_income,6,Prefer not to say
 ercan_2026_ai_anxiety,cov_age_band,1,20-24 yaş arası
 ercan_2026_ai_anxiety,cov_age_band,2,25-29 yaş arası
 ercan_2026_ai_anxiety,cov_age_band,3,30-34 yaş arası
@@ -8373,6 +8517,160 @@ hitlan_2025_dirty_dozen,cov_relationship_status,9,Cohabitate
 hitlan_2025_dirty_dozen,cov_relationship_status,10,In a relationship
 hitlan_2025_dirty_dozen,cov_sex,1,Male
 hitlan_2025_dirty_dozen,cov_sex,2,Female
+hoai_2026_academic_achievement,cov_age_band,1,Under 20
+hoai_2026_academic_achievement,cov_age_band,2,20–21
+hoai_2026_academic_achievement,cov_age_band,3,22–23
+hoai_2026_academic_achievement,cov_age_band,4,Above 23
+hoai_2026_academic_achievement,cov_gender,1,Male
+hoai_2026_academic_achievement,cov_gender,2,Female
+hoai_2026_academic_achievement,cov_gender,3,Other
+hoai_2026_academic_achievement,cov_major,1,Engineering/Technology
+hoai_2026_academic_achievement,cov_major,2,Economics/Management
+hoai_2026_academic_achievement,cov_major,3,Science
+hoai_2026_academic_achievement,cov_major,4,Other
+hoai_2026_academic_achievement,cov_program,1,Standard program
+hoai_2026_academic_achievement,cov_program,2,Advanced/High-quality program
+hoai_2026_academic_achievement,cov_program,3,Part-time/Work-study program
+hoai_2026_academic_achievement,cov_university_type,1,Technical university
+hoai_2026_academic_achievement,cov_university_type,2,Multidisciplinary university (engineering-oriented)
+hoai_2026_academic_achievement,cov_university_type,3,Regional/National university
+hoai_2026_academic_achievement,cov_year_of_study,1,Year 1
+hoai_2026_academic_achievement,cov_year_of_study,2,Year 2
+hoai_2026_academic_achievement,cov_year_of_study,3,Year 3
+hoai_2026_academic_achievement,cov_year_of_study,4,Year 4
+hoai_2026_academic_achievement,cov_year_of_study,5,Above Year 4
+hoai_2026_cognitive_presence,cov_age_band,1,Under 20
+hoai_2026_cognitive_presence,cov_age_band,2,20–21
+hoai_2026_cognitive_presence,cov_age_band,3,22–23
+hoai_2026_cognitive_presence,cov_age_band,4,Above 23
+hoai_2026_cognitive_presence,cov_gender,1,Male
+hoai_2026_cognitive_presence,cov_gender,2,Female
+hoai_2026_cognitive_presence,cov_gender,3,Other
+hoai_2026_cognitive_presence,cov_major,1,Engineering/Technology
+hoai_2026_cognitive_presence,cov_major,2,Economics/Management
+hoai_2026_cognitive_presence,cov_major,3,Science
+hoai_2026_cognitive_presence,cov_major,4,Other
+hoai_2026_cognitive_presence,cov_program,1,Standard program
+hoai_2026_cognitive_presence,cov_program,2,Advanced/High-quality program
+hoai_2026_cognitive_presence,cov_program,3,Part-time/Work-study program
+hoai_2026_cognitive_presence,cov_university_type,1,Technical university
+hoai_2026_cognitive_presence,cov_university_type,2,Multidisciplinary university (engineering-oriented)
+hoai_2026_cognitive_presence,cov_university_type,3,Regional/National university
+hoai_2026_cognitive_presence,cov_year_of_study,1,Year 1
+hoai_2026_cognitive_presence,cov_year_of_study,2,Year 2
+hoai_2026_cognitive_presence,cov_year_of_study,3,Year 3
+hoai_2026_cognitive_presence,cov_year_of_study,4,Year 4
+hoai_2026_cognitive_presence,cov_year_of_study,5,Above Year 4
+hoai_2026_instructional_design_quality,cov_age_band,1,Under 20
+hoai_2026_instructional_design_quality,cov_age_band,2,20–21
+hoai_2026_instructional_design_quality,cov_age_band,3,22–23
+hoai_2026_instructional_design_quality,cov_age_band,4,Above 23
+hoai_2026_instructional_design_quality,cov_gender,1,Male
+hoai_2026_instructional_design_quality,cov_gender,2,Female
+hoai_2026_instructional_design_quality,cov_gender,3,Other
+hoai_2026_instructional_design_quality,cov_major,1,Engineering/Technology
+hoai_2026_instructional_design_quality,cov_major,2,Economics/Management
+hoai_2026_instructional_design_quality,cov_major,3,Science
+hoai_2026_instructional_design_quality,cov_major,4,Other
+hoai_2026_instructional_design_quality,cov_program,1,Standard program
+hoai_2026_instructional_design_quality,cov_program,2,Advanced/High-quality program
+hoai_2026_instructional_design_quality,cov_program,3,Part-time/Work-study program
+hoai_2026_instructional_design_quality,cov_university_type,1,Technical university
+hoai_2026_instructional_design_quality,cov_university_type,2,Multidisciplinary university (engineering-oriented)
+hoai_2026_instructional_design_quality,cov_university_type,3,Regional/National university
+hoai_2026_instructional_design_quality,cov_year_of_study,1,Year 1
+hoai_2026_instructional_design_quality,cov_year_of_study,2,Year 2
+hoai_2026_instructional_design_quality,cov_year_of_study,3,Year 3
+hoai_2026_instructional_design_quality,cov_year_of_study,4,Year 4
+hoai_2026_instructional_design_quality,cov_year_of_study,5,Above Year 4
+hoai_2026_learning_experience,cov_age_band,1,Under 20
+hoai_2026_learning_experience,cov_age_band,2,20–21
+hoai_2026_learning_experience,cov_age_band,3,22–23
+hoai_2026_learning_experience,cov_age_band,4,Above 23
+hoai_2026_learning_experience,cov_gender,1,Male
+hoai_2026_learning_experience,cov_gender,2,Female
+hoai_2026_learning_experience,cov_gender,3,Other
+hoai_2026_learning_experience,cov_major,1,Engineering/Technology
+hoai_2026_learning_experience,cov_major,2,Economics/Management
+hoai_2026_learning_experience,cov_major,3,Science
+hoai_2026_learning_experience,cov_major,4,Other
+hoai_2026_learning_experience,cov_program,1,Standard program
+hoai_2026_learning_experience,cov_program,2,Advanced/High-quality program
+hoai_2026_learning_experience,cov_program,3,Part-time/Work-study program
+hoai_2026_learning_experience,cov_university_type,1,Technical university
+hoai_2026_learning_experience,cov_university_type,2,Multidisciplinary university (engineering-oriented)
+hoai_2026_learning_experience,cov_university_type,3,Regional/National university
+hoai_2026_learning_experience,cov_year_of_study,1,Year 1
+hoai_2026_learning_experience,cov_year_of_study,2,Year 2
+hoai_2026_learning_experience,cov_year_of_study,3,Year 3
+hoai_2026_learning_experience,cov_year_of_study,4,Year 4
+hoai_2026_learning_experience,cov_year_of_study,5,Above Year 4
+hoai_2026_social_presence,cov_age_band,1,Under 20
+hoai_2026_social_presence,cov_age_band,2,20–21
+hoai_2026_social_presence,cov_age_band,3,22–23
+hoai_2026_social_presence,cov_age_band,4,Above 23
+hoai_2026_social_presence,cov_gender,1,Male
+hoai_2026_social_presence,cov_gender,2,Female
+hoai_2026_social_presence,cov_gender,3,Other
+hoai_2026_social_presence,cov_major,1,Engineering/Technology
+hoai_2026_social_presence,cov_major,2,Economics/Management
+hoai_2026_social_presence,cov_major,3,Science
+hoai_2026_social_presence,cov_major,4,Other
+hoai_2026_social_presence,cov_program,1,Standard program
+hoai_2026_social_presence,cov_program,2,Advanced/High-quality program
+hoai_2026_social_presence,cov_program,3,Part-time/Work-study program
+hoai_2026_social_presence,cov_university_type,1,Technical university
+hoai_2026_social_presence,cov_university_type,2,Multidisciplinary university (engineering-oriented)
+hoai_2026_social_presence,cov_university_type,3,Regional/National university
+hoai_2026_social_presence,cov_year_of_study,1,Year 1
+hoai_2026_social_presence,cov_year_of_study,2,Year 2
+hoai_2026_social_presence,cov_year_of_study,3,Year 3
+hoai_2026_social_presence,cov_year_of_study,4,Year 4
+hoai_2026_social_presence,cov_year_of_study,5,Above Year 4
+hoai_2026_student_engagement,cov_age_band,1,Under 20
+hoai_2026_student_engagement,cov_age_band,2,20–21
+hoai_2026_student_engagement,cov_age_band,3,22–23
+hoai_2026_student_engagement,cov_age_band,4,Above 23
+hoai_2026_student_engagement,cov_gender,1,Male
+hoai_2026_student_engagement,cov_gender,2,Female
+hoai_2026_student_engagement,cov_gender,3,Other
+hoai_2026_student_engagement,cov_major,1,Engineering/Technology
+hoai_2026_student_engagement,cov_major,2,Economics/Management
+hoai_2026_student_engagement,cov_major,3,Science
+hoai_2026_student_engagement,cov_major,4,Other
+hoai_2026_student_engagement,cov_program,1,Standard program
+hoai_2026_student_engagement,cov_program,2,Advanced/High-quality program
+hoai_2026_student_engagement,cov_program,3,Part-time/Work-study program
+hoai_2026_student_engagement,cov_university_type,1,Technical university
+hoai_2026_student_engagement,cov_university_type,2,Multidisciplinary university (engineering-oriented)
+hoai_2026_student_engagement,cov_university_type,3,Regional/National university
+hoai_2026_student_engagement,cov_year_of_study,1,Year 1
+hoai_2026_student_engagement,cov_year_of_study,2,Year 2
+hoai_2026_student_engagement,cov_year_of_study,3,Year 3
+hoai_2026_student_engagement,cov_year_of_study,4,Year 4
+hoai_2026_student_engagement,cov_year_of_study,5,Above Year 4
+hoai_2026_teaching_presence,cov_age_band,1,Under 20
+hoai_2026_teaching_presence,cov_age_band,2,20–21
+hoai_2026_teaching_presence,cov_age_band,3,22–23
+hoai_2026_teaching_presence,cov_age_band,4,Above 23
+hoai_2026_teaching_presence,cov_gender,1,Male
+hoai_2026_teaching_presence,cov_gender,2,Female
+hoai_2026_teaching_presence,cov_gender,3,Other
+hoai_2026_teaching_presence,cov_major,1,Engineering/Technology
+hoai_2026_teaching_presence,cov_major,2,Economics/Management
+hoai_2026_teaching_presence,cov_major,3,Science
+hoai_2026_teaching_presence,cov_major,4,Other
+hoai_2026_teaching_presence,cov_program,1,Standard program
+hoai_2026_teaching_presence,cov_program,2,Advanced/High-quality program
+hoai_2026_teaching_presence,cov_program,3,Part-time/Work-study program
+hoai_2026_teaching_presence,cov_university_type,1,Technical university
+hoai_2026_teaching_presence,cov_university_type,2,Multidisciplinary university (engineering-oriented)
+hoai_2026_teaching_presence,cov_university_type,3,Regional/National university
+hoai_2026_teaching_presence,cov_year_of_study,1,Year 1
+hoai_2026_teaching_presence,cov_year_of_study,2,Year 2
+hoai_2026_teaching_presence,cov_year_of_study,3,Year 3
+hoai_2026_teaching_presence,cov_year_of_study,4,Year 4
+hoai_2026_teaching_presence,cov_year_of_study,5,Above Year 4
 hofmann_2017_hope_symptoms,cov_brain_tumor,0,non or no data
 hofmann_2017_hope_symptoms,cov_brain_tumor,1,primary or secondary braim tumor
 hofmann_2017_hope_symptoms,cov_ecog,0,fully active
@@ -13191,6 +13489,471 @@ meden_2026_podcast_learning,cov_listening_frequency,1,Nekajkrat na leto
 meden_2026_podcast_learning,cov_listening_frequency,2,Nekajkrat na mesec
 meden_2026_podcast_learning,cov_listening_frequency,3,Nekajkrat na teden
 meden_2026_podcast_learning,cov_listening_frequency,4,Vask dan
+mellat_2022_absolute_thought,cov_age_band,1,20-29
+mellat_2022_absolute_thought,cov_age_band,2,30-39
+mellat_2022_absolute_thought,cov_age_band,3,40-49
+mellat_2022_absolute_thought,cov_age_band,4,50-60
+mellat_2022_absolute_thought,cov_degree,1,compeletly
+mellat_2022_absolute_thought,cov_degree,2,normal
+mellat_2022_absolute_thought,cov_degree,3,not at all
+mellat_2022_absolute_thought,cov_economic,1,weak
+mellat_2022_absolute_thought,cov_economic,2,medium
+mellat_2022_absolute_thought,cov_economic,3,good
+mellat_2022_absolute_thought,cov_education,1,diplom
+mellat_2022_absolute_thought,cov_education,2,karshenasi
+mellat_2022_absolute_thought,cov_education,3,takmili
+mellat_2022_absolute_thought,cov_job,1,unemployment
+mellat_2022_absolute_thought,cov_job,2,free
+mellat_2022_absolute_thought,cov_job,3,employee
+mellat_2022_absolute_thought,cov_job,4,worker
+mellat_2022_absolute_thought,cov_job,5,doctor
+mellat_2022_absolute_thought,cov_job,6,master
+mellat_2022_absolute_thought,cov_life_event,0,nothing
+mellat_2022_absolute_thought,cov_life_event,1,death
+mellat_2022_absolute_thought,cov_life_event,2,divorce
+mellat_2022_absolute_thought,cov_life_event,3,illness
+mellat_2022_absolute_thought,cov_life_event,4,bankruptcy
+mellat_2022_absolute_thought,cov_life_event,5,medication
+mellat_2022_absolute_thought,cov_life_event,6,more than 1
+mellat_2022_absolute_thought,cov_religion,1,islam
+mellat_2022_absolute_thought,cov_religion,2,cristian
+mellat_2022_absolute_thought,cov_religion,3,jewish
+mellat_2022_absolute_thought,cov_sex,1,men
+mellat_2022_absolute_thought,cov_sex,2,women
+mellat_2022_aggression,cov_age_band,1,20-29
+mellat_2022_aggression,cov_age_band,2,30-39
+mellat_2022_aggression,cov_age_band,3,40-49
+mellat_2022_aggression,cov_age_band,4,50-60
+mellat_2022_aggression,cov_degree,1,compeletly
+mellat_2022_aggression,cov_degree,2,normal
+mellat_2022_aggression,cov_degree,3,not at all
+mellat_2022_aggression,cov_economic,1,weak
+mellat_2022_aggression,cov_economic,2,medium
+mellat_2022_aggression,cov_economic,3,good
+mellat_2022_aggression,cov_education,1,diplom
+mellat_2022_aggression,cov_education,2,karshenasi
+mellat_2022_aggression,cov_education,3,takmili
+mellat_2022_aggression,cov_job,1,unemployment
+mellat_2022_aggression,cov_job,2,free
+mellat_2022_aggression,cov_job,3,employee
+mellat_2022_aggression,cov_job,4,worker
+mellat_2022_aggression,cov_job,5,doctor
+mellat_2022_aggression,cov_job,6,master
+mellat_2022_aggression,cov_life_event,0,nothing
+mellat_2022_aggression,cov_life_event,1,death
+mellat_2022_aggression,cov_life_event,2,divorce
+mellat_2022_aggression,cov_life_event,3,illness
+mellat_2022_aggression,cov_life_event,4,bankruptcy
+mellat_2022_aggression,cov_life_event,5,medication
+mellat_2022_aggression,cov_life_event,6,more than 1
+mellat_2022_aggression,cov_religion,1,islam
+mellat_2022_aggression,cov_religion,2,cristian
+mellat_2022_aggression,cov_religion,3,jewish
+mellat_2022_aggression,cov_sex,1,men
+mellat_2022_aggression,cov_sex,2,women
+mellat_2022_altruism,cov_age_band,1,20-29
+mellat_2022_altruism,cov_age_band,2,30-39
+mellat_2022_altruism,cov_age_band,3,40-49
+mellat_2022_altruism,cov_age_band,4,50-60
+mellat_2022_altruism,cov_degree,1,compeletly
+mellat_2022_altruism,cov_degree,2,normal
+mellat_2022_altruism,cov_degree,3,not at all
+mellat_2022_altruism,cov_economic,1,weak
+mellat_2022_altruism,cov_economic,2,medium
+mellat_2022_altruism,cov_economic,3,good
+mellat_2022_altruism,cov_education,1,diplom
+mellat_2022_altruism,cov_education,2,karshenasi
+mellat_2022_altruism,cov_education,3,takmili
+mellat_2022_altruism,cov_job,1,unemployment
+mellat_2022_altruism,cov_job,2,free
+mellat_2022_altruism,cov_job,3,employee
+mellat_2022_altruism,cov_job,4,worker
+mellat_2022_altruism,cov_job,5,doctor
+mellat_2022_altruism,cov_job,6,master
+mellat_2022_altruism,cov_life_event,0,nothing
+mellat_2022_altruism,cov_life_event,1,death
+mellat_2022_altruism,cov_life_event,2,divorce
+mellat_2022_altruism,cov_life_event,3,illness
+mellat_2022_altruism,cov_life_event,4,bankruptcy
+mellat_2022_altruism,cov_life_event,5,medication
+mellat_2022_altruism,cov_life_event,6,more than 1
+mellat_2022_altruism,cov_religion,1,islam
+mellat_2022_altruism,cov_religion,2,cristian
+mellat_2022_altruism,cov_religion,3,jewish
+mellat_2022_altruism,cov_sex,1,men
+mellat_2022_altruism,cov_sex,2,women
+mellat_2022_depression,cov_age_band,1,20-29
+mellat_2022_depression,cov_age_band,2,30-39
+mellat_2022_depression,cov_age_band,3,40-49
+mellat_2022_depression,cov_age_band,4,50-60
+mellat_2022_depression,cov_degree,1,compeletly
+mellat_2022_depression,cov_degree,2,normal
+mellat_2022_depression,cov_degree,3,not at all
+mellat_2022_depression,cov_economic,1,weak
+mellat_2022_depression,cov_economic,2,medium
+mellat_2022_depression,cov_economic,3,good
+mellat_2022_depression,cov_education,1,diplom
+mellat_2022_depression,cov_education,2,karshenasi
+mellat_2022_depression,cov_education,3,takmili
+mellat_2022_depression,cov_job,1,unemployment
+mellat_2022_depression,cov_job,2,free
+mellat_2022_depression,cov_job,3,employee
+mellat_2022_depression,cov_job,4,worker
+mellat_2022_depression,cov_job,5,doctor
+mellat_2022_depression,cov_job,6,master
+mellat_2022_depression,cov_life_event,0,nothing
+mellat_2022_depression,cov_life_event,1,death
+mellat_2022_depression,cov_life_event,2,divorce
+mellat_2022_depression,cov_life_event,3,illness
+mellat_2022_depression,cov_life_event,4,bankruptcy
+mellat_2022_depression,cov_life_event,5,medication
+mellat_2022_depression,cov_life_event,6,more than 1
+mellat_2022_depression,cov_religion,1,islam
+mellat_2022_depression,cov_religion,2,cristian
+mellat_2022_depression,cov_religion,3,jewish
+mellat_2022_depression,cov_sex,1,men
+mellat_2022_depression,cov_sex,2,women
+mellat_2022_dialectical_thought,cov_age_band,1,20-29
+mellat_2022_dialectical_thought,cov_age_band,2,30-39
+mellat_2022_dialectical_thought,cov_age_band,3,40-49
+mellat_2022_dialectical_thought,cov_age_band,4,50-60
+mellat_2022_dialectical_thought,cov_degree,1,compeletly
+mellat_2022_dialectical_thought,cov_degree,2,normal
+mellat_2022_dialectical_thought,cov_degree,3,not at all
+mellat_2022_dialectical_thought,cov_economic,1,weak
+mellat_2022_dialectical_thought,cov_economic,2,medium
+mellat_2022_dialectical_thought,cov_economic,3,good
+mellat_2022_dialectical_thought,cov_education,1,diplom
+mellat_2022_dialectical_thought,cov_education,2,karshenasi
+mellat_2022_dialectical_thought,cov_education,3,takmili
+mellat_2022_dialectical_thought,cov_job,1,unemployment
+mellat_2022_dialectical_thought,cov_job,2,free
+mellat_2022_dialectical_thought,cov_job,3,employee
+mellat_2022_dialectical_thought,cov_job,4,worker
+mellat_2022_dialectical_thought,cov_job,5,doctor
+mellat_2022_dialectical_thought,cov_job,6,master
+mellat_2022_dialectical_thought,cov_life_event,0,nothing
+mellat_2022_dialectical_thought,cov_life_event,1,death
+mellat_2022_dialectical_thought,cov_life_event,2,divorce
+mellat_2022_dialectical_thought,cov_life_event,3,illness
+mellat_2022_dialectical_thought,cov_life_event,4,bankruptcy
+mellat_2022_dialectical_thought,cov_life_event,5,medication
+mellat_2022_dialectical_thought,cov_life_event,6,more than 1
+mellat_2022_dialectical_thought,cov_religion,1,islam
+mellat_2022_dialectical_thought,cov_religion,2,cristian
+mellat_2022_dialectical_thought,cov_religion,3,jewish
+mellat_2022_dialectical_thought,cov_sex,1,men
+mellat_2022_dialectical_thought,cov_sex,2,women
+mellat_2022_egocentrism,cov_age_band,1,20-29
+mellat_2022_egocentrism,cov_age_band,2,30-39
+mellat_2022_egocentrism,cov_age_band,3,40-49
+mellat_2022_egocentrism,cov_age_band,4,50-60
+mellat_2022_egocentrism,cov_degree,1,compeletly
+mellat_2022_egocentrism,cov_degree,2,normal
+mellat_2022_egocentrism,cov_degree,3,not at all
+mellat_2022_egocentrism,cov_economic,1,weak
+mellat_2022_egocentrism,cov_economic,2,medium
+mellat_2022_egocentrism,cov_economic,3,good
+mellat_2022_egocentrism,cov_education,1,diplom
+mellat_2022_egocentrism,cov_education,2,karshenasi
+mellat_2022_egocentrism,cov_education,3,takmili
+mellat_2022_egocentrism,cov_job,1,unemployment
+mellat_2022_egocentrism,cov_job,2,free
+mellat_2022_egocentrism,cov_job,3,employee
+mellat_2022_egocentrism,cov_job,4,worker
+mellat_2022_egocentrism,cov_job,5,doctor
+mellat_2022_egocentrism,cov_job,6,master
+mellat_2022_egocentrism,cov_life_event,0,nothing
+mellat_2022_egocentrism,cov_life_event,1,death
+mellat_2022_egocentrism,cov_life_event,2,divorce
+mellat_2022_egocentrism,cov_life_event,3,illness
+mellat_2022_egocentrism,cov_life_event,4,bankruptcy
+mellat_2022_egocentrism,cov_life_event,5,medication
+mellat_2022_egocentrism,cov_life_event,6,more than 1
+mellat_2022_egocentrism,cov_religion,1,islam
+mellat_2022_egocentrism,cov_religion,2,cristian
+mellat_2022_egocentrism,cov_religion,3,jewish
+mellat_2022_egocentrism,cov_sex,1,men
+mellat_2022_egocentrism,cov_sex,2,women
+mellat_2022_emotion_regulation,cov_age_band,1,20-29
+mellat_2022_emotion_regulation,cov_age_band,2,30-39
+mellat_2022_emotion_regulation,cov_age_band,3,40-49
+mellat_2022_emotion_regulation,cov_age_band,4,50-60
+mellat_2022_emotion_regulation,cov_degree,1,compeletly
+mellat_2022_emotion_regulation,cov_degree,2,normal
+mellat_2022_emotion_regulation,cov_degree,3,not at all
+mellat_2022_emotion_regulation,cov_economic,1,weak
+mellat_2022_emotion_regulation,cov_economic,2,medium
+mellat_2022_emotion_regulation,cov_economic,3,good
+mellat_2022_emotion_regulation,cov_education,1,diplom
+mellat_2022_emotion_regulation,cov_education,2,karshenasi
+mellat_2022_emotion_regulation,cov_education,3,takmili
+mellat_2022_emotion_regulation,cov_job,1,unemployment
+mellat_2022_emotion_regulation,cov_job,2,free
+mellat_2022_emotion_regulation,cov_job,3,employee
+mellat_2022_emotion_regulation,cov_job,4,worker
+mellat_2022_emotion_regulation,cov_job,5,doctor
+mellat_2022_emotion_regulation,cov_job,6,master
+mellat_2022_emotion_regulation,cov_life_event,0,nothing
+mellat_2022_emotion_regulation,cov_life_event,1,death
+mellat_2022_emotion_regulation,cov_life_event,2,divorce
+mellat_2022_emotion_regulation,cov_life_event,3,illness
+mellat_2022_emotion_regulation,cov_life_event,4,bankruptcy
+mellat_2022_emotion_regulation,cov_life_event,5,medication
+mellat_2022_emotion_regulation,cov_life_event,6,more than 1
+mellat_2022_emotion_regulation,cov_religion,1,islam
+mellat_2022_emotion_regulation,cov_religion,2,cristian
+mellat_2022_emotion_regulation,cov_religion,3,jewish
+mellat_2022_emotion_regulation,cov_sex,1,men
+mellat_2022_emotion_regulation,cov_sex,2,women
+mellat_2022_empathy,cov_age_band,1,20-29
+mellat_2022_empathy,cov_age_band,2,30-39
+mellat_2022_empathy,cov_age_band,3,40-49
+mellat_2022_empathy,cov_age_band,4,50-60
+mellat_2022_empathy,cov_degree,1,compeletly
+mellat_2022_empathy,cov_degree,2,normal
+mellat_2022_empathy,cov_degree,3,not at all
+mellat_2022_empathy,cov_economic,1,weak
+mellat_2022_empathy,cov_economic,2,medium
+mellat_2022_empathy,cov_economic,3,good
+mellat_2022_empathy,cov_education,1,diplom
+mellat_2022_empathy,cov_education,2,karshenasi
+mellat_2022_empathy,cov_education,3,takmili
+mellat_2022_empathy,cov_job,1,unemployment
+mellat_2022_empathy,cov_job,2,free
+mellat_2022_empathy,cov_job,3,employee
+mellat_2022_empathy,cov_job,4,worker
+mellat_2022_empathy,cov_job,5,doctor
+mellat_2022_empathy,cov_job,6,master
+mellat_2022_empathy,cov_life_event,0,nothing
+mellat_2022_empathy,cov_life_event,1,death
+mellat_2022_empathy,cov_life_event,2,divorce
+mellat_2022_empathy,cov_life_event,3,illness
+mellat_2022_empathy,cov_life_event,4,bankruptcy
+mellat_2022_empathy,cov_life_event,5,medication
+mellat_2022_empathy,cov_life_event,6,more than 1
+mellat_2022_empathy,cov_religion,1,islam
+mellat_2022_empathy,cov_religion,2,cristian
+mellat_2022_empathy,cov_religion,3,jewish
+mellat_2022_empathy,cov_sex,1,men
+mellat_2022_empathy,cov_sex,2,women
+mellat_2022_gratitude,cov_age_band,1,20-29
+mellat_2022_gratitude,cov_age_band,2,30-39
+mellat_2022_gratitude,cov_age_band,3,40-49
+mellat_2022_gratitude,cov_age_band,4,50-60
+mellat_2022_gratitude,cov_degree,1,compeletly
+mellat_2022_gratitude,cov_degree,2,normal
+mellat_2022_gratitude,cov_degree,3,not at all
+mellat_2022_gratitude,cov_economic,1,weak
+mellat_2022_gratitude,cov_economic,2,medium
+mellat_2022_gratitude,cov_economic,3,good
+mellat_2022_gratitude,cov_education,1,diplom
+mellat_2022_gratitude,cov_education,2,karshenasi
+mellat_2022_gratitude,cov_education,3,takmili
+mellat_2022_gratitude,cov_job,1,unemployment
+mellat_2022_gratitude,cov_job,2,free
+mellat_2022_gratitude,cov_job,3,employee
+mellat_2022_gratitude,cov_job,4,worker
+mellat_2022_gratitude,cov_job,5,doctor
+mellat_2022_gratitude,cov_job,6,master
+mellat_2022_gratitude,cov_life_event,0,nothing
+mellat_2022_gratitude,cov_life_event,1,death
+mellat_2022_gratitude,cov_life_event,2,divorce
+mellat_2022_gratitude,cov_life_event,3,illness
+mellat_2022_gratitude,cov_life_event,4,bankruptcy
+mellat_2022_gratitude,cov_life_event,5,medication
+mellat_2022_gratitude,cov_life_event,6,more than 1
+mellat_2022_gratitude,cov_religion,1,islam
+mellat_2022_gratitude,cov_religion,2,cristian
+mellat_2022_gratitude,cov_religion,3,jewish
+mellat_2022_gratitude,cov_sex,1,men
+mellat_2022_gratitude,cov_sex,2,women
+mellat_2022_hedonism,cov_age_band,1,20-29
+mellat_2022_hedonism,cov_age_band,2,30-39
+mellat_2022_hedonism,cov_age_band,3,40-49
+mellat_2022_hedonism,cov_age_band,4,50-60
+mellat_2022_hedonism,cov_degree,1,compeletly
+mellat_2022_hedonism,cov_degree,2,normal
+mellat_2022_hedonism,cov_degree,3,not at all
+mellat_2022_hedonism,cov_economic,1,weak
+mellat_2022_hedonism,cov_economic,2,medium
+mellat_2022_hedonism,cov_economic,3,good
+mellat_2022_hedonism,cov_education,1,diplom
+mellat_2022_hedonism,cov_education,2,karshenasi
+mellat_2022_hedonism,cov_education,3,takmili
+mellat_2022_hedonism,cov_job,1,unemployment
+mellat_2022_hedonism,cov_job,2,free
+mellat_2022_hedonism,cov_job,3,employee
+mellat_2022_hedonism,cov_job,4,worker
+mellat_2022_hedonism,cov_job,5,doctor
+mellat_2022_hedonism,cov_job,6,master
+mellat_2022_hedonism,cov_life_event,0,nothing
+mellat_2022_hedonism,cov_life_event,1,death
+mellat_2022_hedonism,cov_life_event,2,divorce
+mellat_2022_hedonism,cov_life_event,3,illness
+mellat_2022_hedonism,cov_life_event,4,bankruptcy
+mellat_2022_hedonism,cov_life_event,5,medication
+mellat_2022_hedonism,cov_life_event,6,more than 1
+mellat_2022_hedonism,cov_religion,1,islam
+mellat_2022_hedonism,cov_religion,2,cristian
+mellat_2022_hedonism,cov_religion,3,jewish
+mellat_2022_hedonism,cov_sex,1,men
+mellat_2022_hedonism,cov_sex,2,women
+mellat_2022_relativistic_thought,cov_age_band,1,20-29
+mellat_2022_relativistic_thought,cov_age_band,2,30-39
+mellat_2022_relativistic_thought,cov_age_band,3,40-49
+mellat_2022_relativistic_thought,cov_age_band,4,50-60
+mellat_2022_relativistic_thought,cov_degree,1,compeletly
+mellat_2022_relativistic_thought,cov_degree,2,normal
+mellat_2022_relativistic_thought,cov_degree,3,not at all
+mellat_2022_relativistic_thought,cov_economic,1,weak
+mellat_2022_relativistic_thought,cov_economic,2,medium
+mellat_2022_relativistic_thought,cov_economic,3,good
+mellat_2022_relativistic_thought,cov_education,1,diplom
+mellat_2022_relativistic_thought,cov_education,2,karshenasi
+mellat_2022_relativistic_thought,cov_education,3,takmili
+mellat_2022_relativistic_thought,cov_job,1,unemployment
+mellat_2022_relativistic_thought,cov_job,2,free
+mellat_2022_relativistic_thought,cov_job,3,employee
+mellat_2022_relativistic_thought,cov_job,4,worker
+mellat_2022_relativistic_thought,cov_job,5,doctor
+mellat_2022_relativistic_thought,cov_job,6,master
+mellat_2022_relativistic_thought,cov_life_event,0,nothing
+mellat_2022_relativistic_thought,cov_life_event,1,death
+mellat_2022_relativistic_thought,cov_life_event,2,divorce
+mellat_2022_relativistic_thought,cov_life_event,3,illness
+mellat_2022_relativistic_thought,cov_life_event,4,bankruptcy
+mellat_2022_relativistic_thought,cov_life_event,5,medication
+mellat_2022_relativistic_thought,cov_life_event,6,more than 1
+mellat_2022_relativistic_thought,cov_religion,1,islam
+mellat_2022_relativistic_thought,cov_religion,2,cristian
+mellat_2022_relativistic_thought,cov_religion,3,jewish
+mellat_2022_relativistic_thought,cov_sex,1,men
+mellat_2022_relativistic_thought,cov_sex,2,women
+mellat_2022_resilience,cov_age_band,1,20-29
+mellat_2022_resilience,cov_age_band,2,30-39
+mellat_2022_resilience,cov_age_band,3,40-49
+mellat_2022_resilience,cov_age_band,4,50-60
+mellat_2022_resilience,cov_degree,1,compeletly
+mellat_2022_resilience,cov_degree,2,normal
+mellat_2022_resilience,cov_degree,3,not at all
+mellat_2022_resilience,cov_economic,1,weak
+mellat_2022_resilience,cov_economic,2,medium
+mellat_2022_resilience,cov_economic,3,good
+mellat_2022_resilience,cov_education,1,diplom
+mellat_2022_resilience,cov_education,2,karshenasi
+mellat_2022_resilience,cov_education,3,takmili
+mellat_2022_resilience,cov_job,1,unemployment
+mellat_2022_resilience,cov_job,2,free
+mellat_2022_resilience,cov_job,3,employee
+mellat_2022_resilience,cov_job,4,worker
+mellat_2022_resilience,cov_job,5,doctor
+mellat_2022_resilience,cov_job,6,master
+mellat_2022_resilience,cov_life_event,0,nothing
+mellat_2022_resilience,cov_life_event,1,death
+mellat_2022_resilience,cov_life_event,2,divorce
+mellat_2022_resilience,cov_life_event,3,illness
+mellat_2022_resilience,cov_life_event,4,bankruptcy
+mellat_2022_resilience,cov_life_event,5,medication
+mellat_2022_resilience,cov_life_event,6,more than 1
+mellat_2022_resilience,cov_religion,1,islam
+mellat_2022_resilience,cov_religion,2,cristian
+mellat_2022_resilience,cov_religion,3,jewish
+mellat_2022_resilience,cov_sex,1,men
+mellat_2022_resilience,cov_sex,2,women
+mellat_2022_spiritual_weakness,cov_age_band,1,20-29
+mellat_2022_spiritual_weakness,cov_age_band,2,30-39
+mellat_2022_spiritual_weakness,cov_age_band,3,40-49
+mellat_2022_spiritual_weakness,cov_age_band,4,50-60
+mellat_2022_spiritual_weakness,cov_degree,1,compeletly
+mellat_2022_spiritual_weakness,cov_degree,2,normal
+mellat_2022_spiritual_weakness,cov_degree,3,not at all
+mellat_2022_spiritual_weakness,cov_economic,1,weak
+mellat_2022_spiritual_weakness,cov_economic,2,medium
+mellat_2022_spiritual_weakness,cov_economic,3,good
+mellat_2022_spiritual_weakness,cov_education,1,diplom
+mellat_2022_spiritual_weakness,cov_education,2,karshenasi
+mellat_2022_spiritual_weakness,cov_education,3,takmili
+mellat_2022_spiritual_weakness,cov_job,1,unemployment
+mellat_2022_spiritual_weakness,cov_job,2,free
+mellat_2022_spiritual_weakness,cov_job,3,employee
+mellat_2022_spiritual_weakness,cov_job,4,worker
+mellat_2022_spiritual_weakness,cov_job,5,doctor
+mellat_2022_spiritual_weakness,cov_job,6,master
+mellat_2022_spiritual_weakness,cov_life_event,0,nothing
+mellat_2022_spiritual_weakness,cov_life_event,1,death
+mellat_2022_spiritual_weakness,cov_life_event,2,divorce
+mellat_2022_spiritual_weakness,cov_life_event,3,illness
+mellat_2022_spiritual_weakness,cov_life_event,4,bankruptcy
+mellat_2022_spiritual_weakness,cov_life_event,5,medication
+mellat_2022_spiritual_weakness,cov_life_event,6,more than 1
+mellat_2022_spiritual_weakness,cov_religion,1,islam
+mellat_2022_spiritual_weakness,cov_religion,2,cristian
+mellat_2022_spiritual_weakness,cov_religion,3,jewish
+mellat_2022_spiritual_weakness,cov_sex,1,men
+mellat_2022_spiritual_weakness,cov_sex,2,women
+mellat_2022_spiritual_wellbeing,cov_age_band,1,20-29
+mellat_2022_spiritual_wellbeing,cov_age_band,2,30-39
+mellat_2022_spiritual_wellbeing,cov_age_band,3,40-49
+mellat_2022_spiritual_wellbeing,cov_age_band,4,50-60
+mellat_2022_spiritual_wellbeing,cov_degree,1,compeletly
+mellat_2022_spiritual_wellbeing,cov_degree,2,normal
+mellat_2022_spiritual_wellbeing,cov_degree,3,not at all
+mellat_2022_spiritual_wellbeing,cov_economic,1,weak
+mellat_2022_spiritual_wellbeing,cov_economic,2,medium
+mellat_2022_spiritual_wellbeing,cov_economic,3,good
+mellat_2022_spiritual_wellbeing,cov_education,1,diplom
+mellat_2022_spiritual_wellbeing,cov_education,2,karshenasi
+mellat_2022_spiritual_wellbeing,cov_education,3,takmili
+mellat_2022_spiritual_wellbeing,cov_job,1,unemployment
+mellat_2022_spiritual_wellbeing,cov_job,2,free
+mellat_2022_spiritual_wellbeing,cov_job,3,employee
+mellat_2022_spiritual_wellbeing,cov_job,4,worker
+mellat_2022_spiritual_wellbeing,cov_job,5,doctor
+mellat_2022_spiritual_wellbeing,cov_job,6,master
+mellat_2022_spiritual_wellbeing,cov_life_event,0,nothing
+mellat_2022_spiritual_wellbeing,cov_life_event,1,death
+mellat_2022_spiritual_wellbeing,cov_life_event,2,divorce
+mellat_2022_spiritual_wellbeing,cov_life_event,3,illness
+mellat_2022_spiritual_wellbeing,cov_life_event,4,bankruptcy
+mellat_2022_spiritual_wellbeing,cov_life_event,5,medication
+mellat_2022_spiritual_wellbeing,cov_life_event,6,more than 1
+mellat_2022_spiritual_wellbeing,cov_religion,1,islam
+mellat_2022_spiritual_wellbeing,cov_religion,2,cristian
+mellat_2022_spiritual_wellbeing,cov_religion,3,jewish
+mellat_2022_spiritual_wellbeing,cov_sex,1,men
+mellat_2022_spiritual_wellbeing,cov_sex,2,women
+mellat_2022_stress,cov_age_band,1,20-29
+mellat_2022_stress,cov_age_band,2,30-39
+mellat_2022_stress,cov_age_band,3,40-49
+mellat_2022_stress,cov_age_band,4,50-60
+mellat_2022_stress,cov_degree,1,compeletly
+mellat_2022_stress,cov_degree,2,normal
+mellat_2022_stress,cov_degree,3,not at all
+mellat_2022_stress,cov_economic,1,weak
+mellat_2022_stress,cov_economic,2,medium
+mellat_2022_stress,cov_economic,3,good
+mellat_2022_stress,cov_education,1,diplom
+mellat_2022_stress,cov_education,2,karshenasi
+mellat_2022_stress,cov_education,3,takmili
+mellat_2022_stress,cov_job,1,unemployment
+mellat_2022_stress,cov_job,2,free
+mellat_2022_stress,cov_job,3,employee
+mellat_2022_stress,cov_job,4,worker
+mellat_2022_stress,cov_job,5,doctor
+mellat_2022_stress,cov_job,6,master
+mellat_2022_stress,cov_life_event,0,nothing
+mellat_2022_stress,cov_life_event,1,death
+mellat_2022_stress,cov_life_event,2,divorce
+mellat_2022_stress,cov_life_event,3,illness
+mellat_2022_stress,cov_life_event,4,bankruptcy
+mellat_2022_stress,cov_life_event,5,medication
+mellat_2022_stress,cov_life_event,6,more than 1
+mellat_2022_stress,cov_religion,1,islam
+mellat_2022_stress,cov_religion,2,cristian
+mellat_2022_stress,cov_religion,3,jewish
+mellat_2022_stress,cov_sex,1,men
+mellat_2022_stress,cov_sex,2,women
 mendezlopez_2023_bfi10,cov_education,0,Sin estudios o primarios
 mendezlopez_2023_bfi10,cov_education,1,Estudios secundarios y/ o terciarios
 mendezlopez_2023_bfi10,cov_gender,0,Hombre
@@ -17697,6 +18460,20 @@ tandoh_2022_top_mgmt_commitment,cov_work_area,3,Finance
 tandoh_2022_top_mgmt_commitment,cov_work_area,4,Insurance
 tandoh_2022_top_mgmt_commitment,cov_work_area,5,Accounting
 tandoh_2022_top_mgmt_commitment,cov_work_area,7,Other:
+tantia_2024_ats_course,cov_prior_statistics,0,No
+tantia_2024_ats_course,cov_prior_statistics,1,Yes
+tantia_2024_ats_course,cov_programme,1,Social Sciences
+tantia_2024_ats_course,cov_programme,2,Education
+tantia_2024_ats_course,cov_programme,3,Commerce and Management
+tantia_2024_ats_course,cov_year_of_study,1,Year 1
+tantia_2024_ats_course,cov_year_of_study,2,Year 2
+tantia_2024_ats_field,cov_prior_statistics,0,No
+tantia_2024_ats_field,cov_prior_statistics,1,Yes
+tantia_2024_ats_field,cov_programme,1,Social Sciences
+tantia_2024_ats_field,cov_programme,2,Education
+tantia_2024_ats_field,cov_programme,3,Commerce and Management
+tantia_2024_ats_field,cov_year_of_study,1,Year 1
+tantia_2024_ats_field,cov_year_of_study,2,Year 2
 tao_2026_mpai,cov_ethnicity,1,汉族
 tao_2026_mpai,cov_ethnicity,2,少数民族
 tao_2026_mpai,cov_gender,1,男
