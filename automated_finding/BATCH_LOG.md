@@ -30861,7 +30861,7 @@ OpenNeuro ds004395 v2.0.0 (CC0), handed over from the count search above. Built 
 
 ## 2026-12-26g — the 2026-12-25 leads file: 192 tables from 38 deposits (#4100)
 
-Read all 179 open rows of `leads/repos_leads_2026-12-25.csv` that could be downloaded. 1,403,276 responses. Every script is in `data/`; the table names are in `script_at_ingest.csv`.
+Read the 181 open rows of `leads/repos_leads_2026-12-25.csv` that could be downloaded. 1,403,276 responses. Every script is in `data/`; the table names are in `script_at_ingest.csv`.
 
 | Script | Tables | People | Item text |
 |---|---|---|---|
