@@ -63,3 +63,11 @@ soylemezkarakoc_2026_party_thermometer,curated:new table 2026-12-26,feeling ther
 bunce_2025_emotion_norms,curated:new table 2026-12-26,slider 0-100
 bunce_2025_emotion_attribution,curated:new table 2026-12-26,slider 0-100
 olszanecka_2026_seniors_thermometer,curated:new table 2026-12-26,thermometer from -50 to 50
+odonoghue_2026_headline_curiosity,all items,0-100 slider
+odonoghue_2026_image_curiosity,all items,0-100 slider
+odonoghue_2026_trivia_curiosity,all items,0-100 slider
+odonoghue_2026_trivia_confidence,all items,0-100 slider
+odonoghue_2026_animal_feelings,all items,0-100 slider
+odonoghue_2026_magic_curiosity,all items,0-100 slider
+odonoghue_2026_lottery_curiosity,all items,0-100 slider
+whiting_2026_mbct_concerns,all items,0-100 slider
