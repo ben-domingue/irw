@@ -672,17 +672,10 @@ yin_2026_socialmedia_seller,cov_age_band,data/yin_2026_socialmedia.py,Q10,includ
 yin_2026_socialmedia_seller,cov_gender_code,data/yin_2026_socialmedia.py,Q9,included,,2,2,
 yin_2026_socialmedia_seller,cov_income,data/yin_2026_socialmedia.py,Q11,included,,5,5,
 yu_2020_paternal,cov_gender,data/yu_2020_paternal.py,,text,shipped as label text; nothing to label,2,0,
-yuan_2026_sportstourism_effects,cov_firm_place,data/yuan_2026_sportstourism.py,,excluded,"ambiguous source column: Q1,Q10_Row1,Q10_Row2,Q10_Row3,Q11_Row1",11,0,
 yuan_2026_sportstourism_effects,cov_firm_size,data/yuan_2026_sportstourism.py,Q2,included,,6,4,7|9
-yuan_2026_sportstourism_firms,cov_firm_place,data/yuan_2026_sportstourism.py,,excluded,"ambiguous source column: Q1,Q10_Row1,Q10_Row2,Q10_Row3,Q11_Row1",11,0,
 yuan_2026_sportstourism_firms,cov_firm_size,data/yuan_2026_sportstourism.py,Q2,included,,6,4,7|9
-yuan_2026_sportstourism_government,cov_firm_place,data/yuan_2026_sportstourism.py,,excluded,"ambiguous source column: Q1,Q10_Row1,Q10_Row2,Q10_Row3,Q11_Row1",11,0,
 yuan_2026_sportstourism_government,cov_firm_size,data/yuan_2026_sportstourism.py,Q2,included,,6,4,7|9
-yuan_2026_sportstourism_problems,cov_firm_place,data/yuan_2026_sportstourism.py,,excluded,"ambiguous source column: Q1,Q10_Row1,Q10_Row2,Q10_Row3,Q11_Row1",11,0,
 yuan_2026_sportstourism_problems,cov_firm_size,data/yuan_2026_sportstourism.py,Q2,included,,6,4,7|9
-yuan_2026_sportstourism_resources,cov_firm_place,data/yuan_2026_sportstourism.py,,excluded,"ambiguous source column: Q1,Q10_Row1,Q10_Row2,Q10_Row3,Q11_Row1",11,0,
 yuan_2026_sportstourism_resources,cov_firm_size,data/yuan_2026_sportstourism.py,Q2,included,,6,4,7|9
-yuan_2026_sportstourism_staff,cov_firm_place,data/yuan_2026_sportstourism.py,,excluded,"ambiguous source column: Q1,Q10_Row1,Q10_Row2,Q10_Row3,Q11_Row1",11,0,
 yuan_2026_sportstourism_staff,cov_firm_size,data/yuan_2026_sportstourism.py,Q2,included,,6,4,7|9
-yuan_2026_sportstourism_technology,cov_firm_place,data/yuan_2026_sportstourism.py,,excluded,"ambiguous source column: Q1,Q10_Row1,Q10_Row2,Q10_Row3,Q11_Row1",11,0,
 yuan_2026_sportstourism_technology,cov_firm_size,data/yuan_2026_sportstourism.py,Q2,included,,6,4,7|9
