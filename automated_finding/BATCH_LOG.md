@@ -31074,3 +31074,5 @@ All are PLOS ONE articles with the data as supporting information, CC BY 4.0. 41
 - `tiokhin_2019_*`: grids are the same, in the same order, for every player; few players reached the late ones.
 - Item text: not shipped. `obidzinski_2025_math_selfconcept` uses SDQ III statements (published instrument, no grant found); the Polish reasoning problems and sentences are in the logs (columns `quest`, `stimuli`). `tiokhin_2019_*` items are colour grids.
 - Five more deposits have data worth having but state no licence: see `license_blocked_candidates.csv`. The largest is osf.io/py83d.
+
+**Item text for two count-batch tables, same day.** `obidzinski_2025_number_memory__items` (117 items) and `obidzinski_2025_arithmetic__items` (157 items), uploaded 2026-12-26 by Claude to the irw_text_4 draft, 2/2 row-count verified. This corrects the batch 7 note that no item text could ship: the sentences are the authors' own, in Polish and English, and the Math4Speed authors publish the test under CC BY 4.0. Held: `obidzinski_2025_math_reasoning`, whose problems have no stated origin.
