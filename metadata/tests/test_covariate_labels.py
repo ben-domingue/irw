@@ -7,6 +7,9 @@ test_config_parity.py:
 import csv
 import importlib.util
 import json
+import sys
+import subprocess
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -241,6 +244,20 @@ class ManualPairsTest(unittest.TestCase):
 spec_p = importlib.util.spec_from_file_location("covlab_promote", META / "covariate_labels" / "promote_pending.py")
 pp = importlib.util.module_from_spec(spec_p)
 spec_p.loader.exec_module(pp)
+
+
+class HookTest(unittest.TestCase):
+    def test_a_table_saved_with_write_text_is_logged_under_its_path(self):
+        code = ("import sys, pandas as pd\nfrom pathlib import Path\n"
+                "x = pd.DataFrame({'id': [1, 2], 'item': 'a', 'resp': 1, 'cov_sex': [1, 2]})\n"
+                "Path(sys.argv[1], 't1.csv').write_text(x.to_csv(index=False))\n")
+        with tempfile.TemporaryDirectory() as d:
+            log = Path(d) / "log.jsonl"
+            env = dict(os.environ, COVLAB_LOG=str(log), PYTHONPATH=str(Path(cb.__file__).parent / "hook"))
+            subprocess.run([sys.executable, "-c", code, d], env=env, check=True)
+            _, writes = cb.load_log(log)
+        self.assertEqual(list(writes), ["t1"])
+        self.assertEqual(writes["t1"]["covs"]["cov_sex"]["values"], ["1", "2"])
 
 
 class CarryOverTest(unittest.TestCase):

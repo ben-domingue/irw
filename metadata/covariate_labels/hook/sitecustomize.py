@@ -199,7 +199,10 @@ try:
     # --- table writes ------------------------------------------------------
     _orig_to_csv = _pd.DataFrame.to_csv
 
+    _as_text = {}  # the last table turned into a string, until a file gets it
+
     def _to_csv(self, path_or_buf=None, *a, **k):
+        ev = None
         try:
             covs = {}
             has_id = "id" in self.columns
@@ -220,13 +223,31 @@ try:
                         rec["count_basis"] = "rows"
                     rec["counts"] = {str(k2): int(n) for k2, n in vc.items()}
                 covs[c] = rec
-            _emit({"ev": "write", "path": str(path_or_buf), "ncol": len(self.columns),
-                   "has_item": "item" in self.columns, "covs": covs})
+            ev = {"ev": "write", "path": str(path_or_buf), "ncol": len(self.columns),
+                  "has_item": "item" in self.columns, "covs": covs}
+            if path_or_buf is not None:
+                _emit(ev)
         except Exception as e:
             _emit({"ev": "hook_error", "where": "to_csv", "err": repr(e)})
-        return _orig_to_csv(self, path_or_buf, *a, **k)
+        out = _orig_to_csv(self, path_or_buf, *a, **k)
+        if path_or_buf is None and ev is not None:
+            _as_text.update(text=out, ev=ev)
+        return out
 
     _pd.DataFrame.to_csv = _to_csv
+
+    # Some scripts save with Path(...).write_text(df.to_csv()): the path is only
+    # known here. Without this the table was logged as written to "None".
+    from pathlib import Path as _Path
+    _orig_write_text = _Path.write_text
+
+    def _write_text(self, data, *a, **k):
+        if _as_text and data is _as_text["text"]:
+            _emit(dict(_as_text["ev"], path=str(self)))
+            _as_text.clear()
+        return _orig_write_text(self, data, *a, **k)
+
+    _Path.write_text = _write_text
 except Exception:
     pass
 
