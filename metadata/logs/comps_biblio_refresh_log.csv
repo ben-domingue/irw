@@ -1,42 +1,7 @@
 table,column,kind,was,now
-bonanni_2017_dog_packs,Original_License,fill,NA,CC0
-fausch_2020_charr,Original_License,fill,NA,CC0
-perdigao_2026_cycling_safety,Original_License,fill,NA,CC BY 4.0
-rapidata_3d_code_2026_alignment,Original_License,fill,NA,CC BY 4.0
-rapidata_3d_code_2026_coherence,Original_License,fill,NA,CC BY 4.0
-rapidata_3d_code_2026_creativity,Original_License,fill,NA,CC BY 4.0
-rapidata_3d_code_2026_preference,Original_License,fill,NA,CC BY 4.0
-rapidata_animation_2026_keep_watching,Original_License,fill,NA,CC BY 4.0
-rapidata_animation_2026_preference,Original_License,fill,NA,CC BY 4.0
-rapidata_bananas_2025,Original_License,fill,NA,CDLA-Permissive-2.0
-rapidata_camera_2026,Original_License,fill,NA,CC BY 4.0
-rapidata_camera_relative_2026,Original_License,fill,NA,CC BY 4.0
-rapidata_faces_2025,Original_License,fill,NA,CDLA-Permissive-2.0
-rapidata_identity_drift_2026,Original_License,fill,NA,CC BY-SA 4.0
-rapidata_image_to_3d_2026_appearance,Original_License,fill,NA,CC BY 4.0
-rapidata_image_to_3d_2026_geometry,Original_License,fill,NA,CC BY 4.0
-rapidata_physics_v1_2026_blind,Original_License,fill,NA,CC BY 4.0
-rapidata_physics_v1_2026_referenced,Original_License,fill,NA,CC BY 4.0
-rapidata_physics_v2_2026_blind,Original_License,fill,NA,CC BY 4.0
-rapidata_physics_v2_2026_referenced,Original_License,fill,NA,CC BY 4.0
-rapidata_realism_2026_photorealism,Original_License,fill,NA,CC BY 4.0
-rapidata_realism_2026_visual_integrity,Original_License,fill,NA,CC BY 4.0
-rapidata_robot_2026_instruction,Original_License,fill,NA,CC BY 4.0
-rapidata_robot_2026_physics,Original_License,fill,NA,CC BY 4.0
-rapidata_svg_2026_alignment,Original_License,fill,NA,CC BY 4.0
-rapidata_svg_2026_coherence,Original_License,fill,NA,CC BY 4.0
-rapidata_svg_2026_preference,Original_License,fill,NA,CC BY 4.0
-rapidata_t2i_2024_alignment,Original_License,fill,NA,CDLA-Permissive-2.0
-rapidata_t2i_2024_coherence,Original_License,fill,NA,CDLA-Permissive-2.0
-rapidata_t2i_2024_preference,Original_License,fill,NA,CDLA-Permissive-2.0
-rapidata_t2i_2025_alignment,Original_License,fill,NA,CDLA-Permissive-2.0
-rapidata_t2i_2025_coherence,Original_License,fill,NA,CDLA-Permissive-2.0
-rapidata_t2i_2025_preference,Original_License,fill,NA,CDLA-Permissive-2.0
-rapidata_t2i_2026_alignment,Original_License,fill,NA,CC BY 4.0
-rapidata_t2i_2026_coherence,Original_License,fill,NA,CC BY 4.0
-rapidata_t2i_2026_preference,Original_License,fill,NA,CC BY 4.0
-rapidata_t2i_2026_text_coherence,Original_License,fill,NA,CC BY 4.0
-rapidata_t2v_2025_alignment,Original_License,fill,NA,Apache-2.0
-rapidata_t2v_2025_coherence,Original_License,fill,NA,Apache-2.0
-rapidata_t2v_2025_preference,Original_License,fill,NA,Apache-2.0
-shizuka_2015_dominance,Original_License,fill,NA,CC0
+bonanni_2017_dog_packs,Derived_License,conflict,CC0 1.0,CC0
+bonanni_2017_dog_packs,Original_License,conflict,CC0 1.0,CC0
+fausch_2020_charr,Derived_License,conflict,CC0 1.0,CC0
+fausch_2020_charr,Original_License,conflict,CC0 1.0,CC0
+shizuka_2015_dominance,Derived_License,conflict,CC0 1.0,CC0
+shizuka_2015_dominance,Original_License,conflict,CC0 1.0,CC0

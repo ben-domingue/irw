@@ -8,12 +8,37 @@ adamczyk_2022_selsa,data/adamczyk_2022_ras.py,considered_none_kept,"the script a
 adamczyk_2022_upps,data/adamczyk_2022_ras.py,considered_none_kept,"the script also feeds sext1 into cov_gender, and it is not labelled like GenderT1"
 adamczyk_2022_workbat,data/adamczyk_2022_ras.py,considered_none_kept,"the script also feeds sext1 into cov_gender, and it is not labelled like GenderT1"
 alan_2018_student_gender_attitudes,data/alan_2018_gender_stereotypes.py,considered_none_kept,shipped counts exceed source counts for code(s) 1: the script recoded this column
+bogerd_2025_nci,data/bogerd_2025_nci.py,considered_none_kept,"shipped counts exceed source counts for code(s) 0,1: the script recoded this column"
+drinkwater_2020_gcbs,data/drinkwater_2020_gcbs.py,considered_none_kept,"ambiguous source column: Ethnicity,GENDER,Gender"
+feldman_2020_ssvs,data/feldman_2020_values_morality.py,considered_none_kept,"ambiguous source column: Block17,DIT0,D_AGE,D_SX,Dov_game"
 fernandez_dominguez_2017_cvp,data/fernandez_dominguez_2017_hsebp.py,considered_none_kept,Acdemic_degree is unlabelled or labelled differently in another file the script read
 fernandez_dominguez_2017_ebpq,data/fernandez_dominguez_2017_hsebp.py,considered_none_kept,Acdemic_degree is unlabelled or labelled differently in another file the script read
 fernandez_dominguez_2017_hsebp72,data/fernandez_dominguez_2017_hsebp.py,considered_none_kept,Acdemic_degree is unlabelled or labelled differently in another file the script read
 fernandez_dominguez_2017_hsebp73,data/fernandez_dominguez_2017_hsebp.py,considered_none_kept,Acdemic_degree is unlabelled or labelled differently in another file the script read
 fernandez_dominguez_2017_mbi,data/fernandez_dominguez_2017_hsebp.py,considered_none_kept,Acdemic_degree is unlabelled or labelled differently in another file the script read
 fernandez_dominguez_2017_rtc,data/fernandez_dominguez_2017_hsebp.py,considered_none_kept,Acdemic_degree is unlabelled or labelled differently in another file the script read
+garciabacete_2023_eqi_yv,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_harter,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_harter_pictorial,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_merrell_home,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_merrell_school,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_parenting,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_pti_parent,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_pti_teacher,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_qti_p,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_sdq_parent,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_sdq_teacher,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_tops,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+held_2024_energy_collective,data/held_2024_energy.py,considered_none_kept,"ambiguous source column: Beschaeftigung,Bildungsniveau,ECMembership,Education,Gender"
+held_2024_energy_individual,data/held_2024_energy.py,considered_none_kept,"ambiguous source column: Beschaeftigung,Bildungsniveau,ECMembership,Education,Gender"
+hou_2017_locus_of_control,data/hou_2017_wechat_use.py,considered_none_kept,11 distinct values: not a coded categorical
+hou_2017_loneliness,data/hou_2017_wechat_use.py,considered_none_kept,11 distinct values: not a coded categorical
+hou_2017_microblog_use,data/hou_2017_wechat_use.py,considered_none_kept,11 distinct values: not a coded categorical
+hou_2017_mobile_phone_use,data/hou_2017_wechat_use.py,considered_none_kept,11 distinct values: not a coded categorical
+hou_2017_personality,data/hou_2017_wechat_use.py,considered_none_kept,11 distinct values: not a coded categorical
+hou_2017_social_interaction,data/hou_2017_wechat_use.py,considered_none_kept,11 distinct values: not a coded categorical
+hou_2017_social_support,data/hou_2017_wechat_use.py,considered_none_kept,11 distinct values: not a coded categorical
+hou_2017_wechat_use,data/hou_2017_wechat_use.py,considered_none_kept,11 distinct values: not a coded categorical
 karas_2022_cetscale_en,data/karas_2022_cetscale.py,considered_none_kept,P1 is unlabelled or labelled differently in another file the script read
 karas_2022_cetscale_pl,data/karas_2022_cetscale.py,considered_none_kept,P1 is unlabelled or labelled differently in another file the script read
 kemp_2019_mss_disorganized,data/kemp_2019_mss_schizotypy.py,considered_none_kept,shipped as label text; nothing to label
@@ -23,6 +48,9 @@ lv_2026_mobility_check,data/lv_2026_social_mobility.py,considered_none_kept,ship
 lv_2026_sense_of_gain_s1,data/lv_2026_social_mobility.py,considered_none_kept,age is unlabelled or labelled differently in another file the script read
 lv_2026_sense_of_gain_s2,data/lv_2026_social_mobility.py,considered_none_kept,shipped as label text; nothing to label
 lv_2026_social_trust,data/lv_2026_social_mobility.py,considered_none_kept,shipped as label text; nothing to label
+mairean_2023_cerq,data/mairean_2023_posttraumatic_growth.py,considered_none_kept,43 distinct values: not a coded categorical
+mairean_2023_pcl5,data/mairean_2023_posttraumatic_growth.py,considered_none_kept,43 distinct values: not a coded categorical
+mairean_2023_ptgi,data/mairean_2023_posttraumatic_growth.py,considered_none_kept,43 distinct values: not a coded categorical
 makransky_2016_mcq_correct,data/makransky_2016_virtual_lab_sim.py,considered_none_kept,shipped as label text; nothing to label
 makransky_2016_motivation,data/makransky_2016_virtual_lab_sim.py,considered_none_kept,shipped as label text; nothing to label
 makransky_2016_self_efficacy,data/makransky_2016_virtual_lab_sim.py,considered_none_kept,shipped as label text; nothing to label
@@ -41,6 +69,13 @@ miyagawa_2024_scs,data/miyagawa_2024_compassion.py,considered_none_kept,shipped 
 miyagawa_2024_scs_sf,data/miyagawa_2024_compassion.py,considered_none_kept,"the script also feeds sex into cov_sex, and it is not labelled like SEX"
 miyagawa_2024_srs18,data/miyagawa_2024_compassion.py,considered_none_kept,"the script also feeds sex into cov_sex, and it is not labelled like SEX"
 miyagawa_2024_swls,data/miyagawa_2024_compassion.py,considered_none_kept,"the script also feeds sex into cov_sex, and it is not labelled like SEX"
+moes_2024_film_check_nl,data/moes_2024_impulse_buying.py,considered_none_kept,shipped as label text; nothing to label
+moes_2024_impulse_buying_nl,data/moes_2024_impulse_buying.py,considered_none_kept,shipped as label text; nothing to label
+moes_2024_materialism_nl,data/moes_2024_impulse_buying.py,considered_none_kept,"shipped counts exceed source counts for code(s) 3,4,5,6: the script recoded this column"
+moes_2024_mindfulness_nl,data/moes_2024_impulse_buying.py,considered_none_kept,shipped as label text; nothing to label
+moes_2024_product_interest_nl,data/moes_2024_impulse_buying.py,considered_none_kept,"shipped counts exceed source counts for code(s) 3,4,5,6: the script recoded this column"
+moes_2024_purchase_happiness_nl,data/moes_2024_impulse_buying.py,considered_none_kept,"shipped counts exceed source counts for code(s) 3,4,5,6: the script recoded this column"
+moes_2024_purchase_regret_nl,data/moes_2024_impulse_buying.py,considered_none_kept,"shipped counts exceed source counts for code(s) 3,4,5,6: the script recoded this column"
 neuroqolw2_anxiety,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
 neuroqolw2_assistive_devices,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
 neuroqolw2_barthel,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
@@ -71,6 +106,7 @@ neuroqolw2_social_roles,data/neuroqol_w2.py,considered_none_kept,"ambiguous sour
 neuroqolw2_social_satisfaction,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
 neuroqolw2_stigma,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
 neuroqolw2_upper_extremity,data/neuroqol_w2.py,considered_none_kept,"ambiguous source column: ALSAQ01,ALSAQ02,ALSAQ03,ALSAQ04,ALSAQ05"
+ordonezcarrasco_2018_inq12,data/ordonezcarrasco_2018_inq12.py,considered_none_kept,"ambiguous source column: A1,A2,A3,A4,A5"
 perez_hernandez_2021_cesd7,data/perez_hernandez_2021_encovid.py,considered_none_kept,shipped as label text; nothing to label
 perez_hernandez_2021_elcsa,data/perez_hernandez_2021_encovid.py,considered_none_kept,shipped as label text; nothing to label
 perez_hernandez_2021_gad7,data/perez_hernandez_2021_encovid.py,considered_none_kept,shipped as label text; nothing to label
@@ -91,11 +127,45 @@ sahin_2026_life_satisfaction,data/sahin_2026_pmas_ai.py,considered_none_kept,"am
 sahin_2026_mind_attribution,data/sahin_2026_pmas_ai.py,considered_none_kept,"ambiguous source column: cinsiyet_gender,edu,egitim_educatıon,gelir_ıncome,ıncome"
 sahin_2026_pmas,data/sahin_2026_pmas_ai.py,considered_none_kept,"ambiguous source column: cinsiyet_gender,edu,egitim_educatıon,gelir_ıncome,ıncome"
 sahin_2026_social_desirability,data/sahin_2026_pmas_ai.py,considered_none_kept,"ambiguous source column: cinsiyet_gender,edu,egitim_educatıon,gelir_ıncome,ıncome"
+setiawan_2024_ocb,data/setiawan_2024_quiet_quitting.py,considered_none_kept,"ambiguous source column: City,Job"
+setiawan_2024_org_identification,data/setiawan_2024_quiet_quitting.py,considered_none_kept,"ambiguous source column: City,Job"
+setiawan_2024_org_sustainability,data/setiawan_2024_quiet_quitting.py,considered_none_kept,"ambiguous source column: City,Job"
+setiawan_2024_quiet_quitting,data/setiawan_2024_quiet_quitting.py,considered_none_kept,"ambiguous source column: City,Job"
+setiawan_2024_relational_wellbeing,data/setiawan_2024_quiet_quitting.py,considered_none_kept,"ambiguous source column: City,Job"
+setiawan_2024_turnover_intention,data/setiawan_2024_quiet_quitting.py,considered_none_kept,"ambiguous source column: City,Job"
+setiawan_2024_uwes9,data/setiawan_2024_quiet_quitting.py,considered_none_kept,"ambiguous source column: City,Job"
 stahl_2016_importance_rationality,data/stahl_2016_moralized_rationality.py,considered_none_kept,"ambiguous source column: Anger,Authority1,Authority2,Authority3,Authority4"
 stahl_2016_mfq30,data/stahl_2016_moralized_rationality.py,considered_none_kept,"ambiguous source column: Anger,Authority1,Authority2,Authority3,Authority4"
+stahl_2021_amorality,data/stahl_2021_amoral_atheist.py,considered_none_kept,"ambiguous source column: BeliefDummy,Country,CountryDummy"
 stahl_2021_bfas,data/stahl_2021_epistemic_values.py,considered_none_kept,"ambiguous source column: Ass1,Ass10R,Ass2,Ass3R,Ass4"
+stahl_2021_consequentialist_thinking,data/stahl_2021_amoral_atheist.py,considered_none_kept,"ambiguous source column: Amorality1,Amorality2,Amorality3,Amorality4,Amorality5"
+stahl_2021_dangerous_world,data/stahl_2021_amoral_atheist.py,considered_none_kept,"ambiguous source column: Amorality1,Amorality2,Amorality3,Amorality4,Amorality5"
+stahl_2021_desirable_responding,data/stahl_2021_amoral_atheist.py,considered_none_kept,"ambiguous source column: BeliefDummy,Country,CountryDummy"
+stahl_2021_empathy_quotient,data/stahl_2021_amoral_atheist.py,considered_none_kept,"ambiguous source column: Amorality1,Amorality2,Amorality3,Amorality4,Amorality5"
 stahl_2021_irs,data/stahl_2021_epistemic_values.py,considered_none_kept,"ambiguous source column: Ass1,Ass10R,Ass2,Ass3R,Ass4"
+stahl_2021_moral_foundations,data/stahl_2021_amoral_atheist.py,considered_none_kept,"ambiguous source column: Amorality1,Amorality2,Amorality3,Amorality4,Amorality5"
+stahl_2021_moralized_rationality,data/stahl_2021_amoral_atheist.py,considered_none_kept,"ambiguous source column: Amorality1,Amorality2,Amorality3,Amorality4,Amorality5"
 stahl_2021_mrs,data/stahl_2021_epistemic_values.py,considered_none_kept,"ambiguous source column: Ass1,Ass10R,Ass2,Ass3R,Ass4"
+stahl_2021_religious_exposure,data/stahl_2021_amoral_atheist.py,considered_none_kept,"ambiguous source column: Amorality1,Amorality2,Amorality3,Amorality4,Amorality5"
+to_2018_smartbuilding_ease,data/to_2018_smartbuilding.py,considered_none_kept,"ambiguous source column: Age,BI1,BI2,BI3,Education"
+to_2018_smartbuilding_facilitating,data/to_2018_smartbuilding.py,considered_none_kept,"ambiguous source column: Age,BI1,BI2,BI3,Education"
+to_2018_smartbuilding_features,data/to_2018_smartbuilding.py,considered_none_kept,"ambiguous source column: Age,BI1,BI2,BI3,Education"
+to_2018_smartbuilding_image,data/to_2018_smartbuilding.py,considered_none_kept,"ambiguous source column: Age,BI1,BI2,BI3,Education"
+to_2018_smartbuilding_intention,data/to_2018_smartbuilding.py,considered_none_kept,"ambiguous source column: Age,BI1,BI2,BI3,Education"
+to_2018_smartbuilding_job_relevance,data/to_2018_smartbuilding.py,considered_none_kept,"ambiguous source column: Age,BI1,BI2,BI3,Education"
+to_2018_smartbuilding_norms,data/to_2018_smartbuilding.py,considered_none_kept,"ambiguous source column: Age,BI1,BI2,BI3,Education"
+to_2018_smartbuilding_usefulness,data/to_2018_smartbuilding.py,considered_none_kept,"ambiguous source column: Age,BI1,BI2,BI3,Education"
+ubah_2026_k10,data/ubah_2026_adolescent_sleep.py,considered_none_kept,"ambiguous source column: @_13_Cannot_fall_asleep_within_30_minutes,@_14_Wake_up_in,@_15_Need_to_get_up_to_use,@_16_Cannot_breathe_comfort,@_17_Cough_or_snore_lo"
+ubah_2026_psqi,data/ubah_2026_adolescent_sleep.py,considered_none_kept,"ambiguous source column: @_13_Cannot_fall_asleep_within_30_minutes,@_14_Wake_up_in,@_15_Need_to_get_up_to_use,@_16_Cannot_breathe_comfort,@_17_Cough_or_snore_lo"
+ubah_2026_sleep_hygiene,data/ubah_2026_adolescent_sleep.py,considered_none_kept,"ambiguous source column: @_13_Cannot_fall_asleep_within_30_minutes,@_14_Wake_up_in,@_15_Need_to_get_up_to_use,@_16_Cannot_breathe_comfort,@_17_Cough_or_snore_lo"
+wu_2024_competitiveness,data/wu_2024_academic_procrastination.py,considered_none_kept,9 distinct values: not a coded categorical
+wu_2024_expectancy_value,data/wu_2024_academic_procrastination.py,considered_none_kept,9 distinct values: not a coded categorical
+wu_2024_fear_of_failure,data/wu_2024_academic_procrastination.py,considered_none_kept,9 distinct values: not a coded categorical
+wu_2024_parental_authority,data/wu_2024_academic_procrastination.py,considered_none_kept,9 distinct values: not a coded categorical
+wu_2024_perfectionism,data/wu_2024_academic_procrastination.py,considered_none_kept,9 distinct values: not a coded categorical
+wu_2024_procrastination,data/wu_2024_academic_procrastination.py,considered_none_kept,9 distinct values: not a coded categorical
+wu_2024_social_support,data/wu_2024_academic_procrastination.py,considered_none_kept,9 distinct values: not a coded categorical
+wu_2024_wellbeing,data/wu_2024_academic_procrastination.py,considered_none_kept,9 distinct values: not a coded categorical
 alcoholhealthwarninglabel_brennan_2022_awareness_harms_followup,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
 alcoholhealthwarninglabel_brennan_2022_emotional_arousal_followup,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
 alcoholhealthwarninglabel_brennan_2022_intentions_postexposure,data/alcoholhealthwarninglabel_brennan_2022.py,harvest_empty,the raw source file was not on disk when the harvest ran
@@ -400,6 +470,7 @@ yang_2026_ai_uncanny,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the th
 yang_2026_ai_warmth,data/yang_2026_ai_anthropomorphism.py,harvest_empty,"the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years"
 abbasi_2024_bfi,data/abbasi_2024_paternal_ppd.py,never_examined,no harvest log was ever built for this script
 abbasi_2024_epds,data/abbasi_2024_paternal_ppd.py,never_examined,no harvest log was ever built for this script
+abdelnasser_2026_asrs,data/abdelnasser_2026_asrs.py,never_examined,no harvest log was ever built for this script
 abdelrheem_2026_eci,data/abdelrheem_2026_mindfulness.py,never_examined,no harvest log was ever built for this script
 abdelrheem_2026_ffmq,data/abdelrheem_2026_mindfulness.py,never_examined,no harvest log was ever built for this script
 abdollahi_2026_aps,data/abdollahi_2026_procrastination.py,never_examined,no harvest log was ever built for this script
@@ -415,6 +486,10 @@ abdullah_2024_hpbbloat_physact,data/abdullah_2024_bloating.py,never_examined,no 
 abdullah_2024_hpbbloat_stress,data/abdullah_2024_bloating.py,never_examined,no harvest log was ever built for this script
 abdullah_2024_hpbbloat_treat,data/abdullah_2024_bloating.py,never_examined,no harvest log was ever built for this script
 abdullah_2024_ssbloat,data/abdullah_2024_bloating.py,never_examined,no harvest log was ever built for this script
+addis_2021_epilepsy_adherence,data/addis_2021_epilepsy.py,never_examined,no harvest log was ever built for this script
+addis_2021_epilepsy_hads,data/addis_2021_epilepsy.py,never_examined,no harvest log was ever built for this script
+addis_2021_epilepsy_qolie31,data/addis_2021_epilepsy.py,never_examined,no harvest log was ever built for this script
+addis_2021_epilepsy_stigma,data/addis_2021_epilepsy.py,never_examined,no harvest log was ever built for this script
 aghaei_2025_emotional_intelligence,data/aghaei_2025_internet_addiction.py,never_examined,no harvest log was ever built for this script
 aghaei_2025_impulse_buying,data/aghaei_2025_internet_addiction.py,never_examined,no harvest log was ever built for this script
 aghaei_2025_mindfulness,data/aghaei_2025_internet_addiction.py,never_examined,no harvest log was ever built for this script
@@ -469,6 +544,9 @@ atmadja_2026_social_media_marketing,data/atmadja_2026_green_cosmetics.py,never_e
 bacon_2025_cfni45,data/bacon_2025_self_silencing.py,never_examined,no harvest log was ever built for this script
 bacon_2025_phq9,data/bacon_2025_self_silencing.py,never_examined,no harvest log was ever built for this script
 bacon_2025_stss,data/bacon_2025_self_silencing.py,never_examined,no harvest log was ever built for this script
+barreraverdugo_2024_startup_intention,data/barreraverdugo_2024_startup.py,never_examined,no harvest log was ever built for this script
+barreraverdugo_2024_startup_resilience,data/barreraverdugo_2024_startup.py,never_examined,no harvest log was ever built for this script
+barreraverdugo_2024_startup_support,data/barreraverdugo_2024_startup.py,never_examined,no harvest log was ever built for this script
 batool_2024_ai_attitudes,data/batool_2024_big_five.py,never_examined,no harvest log was ever built for this script
 bauwens_2022_autonomy,data/bauwens_2022_childcare.py,never_examined,no harvest log was ever built for this script
 bauwens_2022_empowering_leadership,data/bauwens_2022_childcare.py,never_examined,no harvest log was ever built for this script
@@ -484,6 +562,17 @@ bauwens_2022_technostress_inhibitors,data/bauwens_2022_childcare.py,never_examin
 bauwens_2022_work_pressure,data/bauwens_2022_childcare.py,never_examined,no harvest log was ever built for this script
 baysan_2026_ai_attitudes,data/baysan_2026_nursing_ai.py,never_examined,no harvest log was ever built for this script
 baysan_2026_self_directed_learning,data/baysan_2026_nursing_ai.py,never_examined,no harvest log was ever built for this script
+benning_2018_ads,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_bhrq,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_crs,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_dospert_perception,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_dospert_taking,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_sdast,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_shart_perception,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_shart_taking,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_sss,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_tripm,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
+benning_2018_uppsp,data/benning_2018_risk_taking.py,never_examined,no harvest log was ever built for this script
 berg_2025_tamilnadu_ef,data/berg_2025_tamilnadu.py,never_examined,no harvest log was ever built for this script
 berg_2025_tamilnadu_math,data/berg_2025_tamilnadu.py,never_examined,no harvest log was ever built for this script
 berg_2025_tamilnadu_tamil,data/berg_2025_tamilnadu.py,never_examined,no harvest log was ever built for this script
@@ -569,7 +658,15 @@ dai_2024_cultural_difference,data/dai_2024_multicultural_wellbeing.py,never_exam
 dai_2024_self_esteem,data/dai_2024_multicultural_wellbeing.py,never_examined,no harvest log was ever built for this script
 dai_2024_wellbeing,data/dai_2024_multicultural_wellbeing.py,never_examined,no harvest log was ever built for this script
 dass21_2026_22766055,data/autoestima_corporal_2026_22766055.py,never_examined,no harvest log was ever built for this script
+degroot_2022_drawing_support,data/degroot_2022_drawing_support.py,never_examined,no harvest log was ever built for this script
 deoliveira_2024_mbi,data/deoliveira_2024_anaesthesiologist_mbi.py,never_examined,no harvest log was ever built for this script
+dolenc_2021_online_teaching_attitude,data/dolenc_2021_online_teaching.py,never_examined,no harvest log was ever built for this script
+dolenc_2021_online_teaching_ease_of_use,data/dolenc_2021_online_teaching.py,never_examined,no harvest log was ever built for this script
+dolenc_2021_online_teaching_future_use,data/dolenc_2021_online_teaching.py,never_examined,no harvest log was ever built for this script
+dolenc_2021_online_teaching_innovation,data/dolenc_2021_online_teaching.py,never_examined,no harvest log was ever built for this script
+dolenc_2021_online_teaching_outcomes,data/dolenc_2021_online_teaching.py,never_examined,no harvest log was ever built for this script
+dolenc_2021_online_teaching_support,data/dolenc_2021_online_teaching.py,never_examined,no harvest log was ever built for this script
+dolenc_2021_online_teaching_usefulness,data/dolenc_2021_online_teaching.py,never_examined,no harvest log was ever built for this script
 domaradzka_2018_adq_anhedonic_depression,data/domaradzka_2018_cerq_adq.py,never_examined,no harvest log was ever built for this script
 domaradzka_2018_adq_apprehension_anxiety,data/domaradzka_2018_cerq_adq.py,never_examined,no harvest log was ever built for this script
 domaradzka_2018_adq_arousal_anxiety,data/domaradzka_2018_cerq_adq.py,never_examined,no harvest log was ever built for this script
@@ -595,6 +692,11 @@ enke_2023_anchoring,data/enke_2023_cognitive_biases.py,never_examined,no harvest
 enke_2023_brn,data/enke_2023_cognitive_biases.py,never_examined,no harvest log was ever built for this script
 enke_2023_crt,data/enke_2023_cognitive_biases.py,never_examined,no harvest log was ever built for this script
 enke_2023_wason,data/enke_2023_cognitive_biases.py,never_examined,no harvest log was ever built for this script
+epstein_2022_transgressions,data/epstein_2022_transgressions.py,never_examined,no harvest log was ever built for this script
+erdemir_2026_students_digital_addiction,data/erdemir_2026_students.py,never_examined,no harvest log was ever built for this script
+erdemir_2026_students_resilience,data/erdemir_2026_students.py,never_examined,no harvest log was ever built for this script
+erdemir_2026_students_self_efficacy,data/erdemir_2026_students.py,never_examined,no harvest log was ever built for this script
+erdemir_2026_students_social_anxiety,data/erdemir_2026_students.py,never_examined,no harvest log was ever built for this script
 erguvan_2022_questionnaire,data/erguvan_2022_rasch_gender.py,never_examined,no harvest log was ever built for this script
 esmaeilzadeh_2018_info_attitudes,data/esmaeilzadeh_2018_health_info_seeking.py,never_examined,no harvest log was ever built for this script
 esmaeilzadeh_2018_info_for_whom,data/esmaeilzadeh_2018_health_info_seeking.py,never_examined,no harvest log was ever built for this script
@@ -605,6 +707,11 @@ esteves_2026_dddt,data/esteves_2026_sexual_disgust_dark_triad.py,never_examined,
 esteves_2026_sdi,data/esteves_2026_sexual_disgust_dark_triad.py,never_examined,no harvest log was ever built for this script
 esteves_pairazaman_2022_meds_attitude,data/esteves_pairazaman_2022_medicine_disposal.py,never_examined,no harvest log was ever built for this script
 esteves_pairazaman_2022_meds_knowledge,data/esteves_pairazaman_2022_medicine_disposal.py,never_examined,no harvest log was ever built for this script
+fatollahzadeh_2023_dass21,data/fatollahzadeh_2023_battery.py,never_examined,no harvest log was ever built for this script
+fatollahzadeh_2023_paranoia_scale,data/fatollahzadeh_2023_battery.py,never_examined,no harvest log was ever built for this script
+fatollahzadeh_2023_rses,data/fatollahzadeh_2023_battery.py,never_examined,no harvest log was ever built for this script
+fatollahzadeh_2023_scl90,data/fatollahzadeh_2023_battery.py,never_examined,no harvest log was ever built for this script
+fatollahzadeh_2023_scs,data/fatollahzadeh_2023_battery.py,never_examined,no harvest log was ever built for this script
 figalova_2021_bdi,data/figalova_2021_pss_bdi_stai.py,never_examined,no harvest log was ever built for this script
 figalova_2021_stai_state,data/figalova_2021_pss_bdi_stai.py,never_examined,no harvest log was ever built for this script
 figalova_2021_stai_trait,data/figalova_2021_pss_bdi_stai.py,never_examined,no harvest log was ever built for this script
@@ -637,8 +744,10 @@ gao2025_attachment_anxiety,data/gao2025_family_support.py,never_examined,no harv
 gao2025_attachment_avoidance,data/gao2025_family_support.py,never_examined,no harvest log was ever built for this script
 gao2025_spiritual_wellbeing,data/gao2025_family_support.py,never_examined,no harvest log was ever built for this script
 gao2025_sse,data/gao2025_family_support.py,never_examined,no harvest log was ever built for this script
+gao_2023_fle,data/gao_2023_fle.py,never_examined,no harvest log was ever built for this script
 garciabacete_2023_qti_ep,data/garciabacete_2023_teacher_relationship.py,never_examined,no harvest log was ever built for this script
 garciabacete_2023_tsr_cr,data/garciabacete_2023_teacher_relationship.py,never_examined,no harvest log was ever built for this script
+georgantzis_2017_prp,data/georgantzis_2017_prp.py,never_examined,no harvest log was ever built for this script
 gerbig_2023_ctq,data/gerbig_2023_loneliness_ace.py,never_examined,no harvest log was ever built for this script
 gerbig_2023_ucla,data/gerbig_2023_loneliness_ace.py,never_examined,no harvest log was ever built for this script
 gerbig_2023_who5,data/gerbig_2023_loneliness_ace.py,never_examined,no harvest log was ever built for this script
@@ -687,6 +796,7 @@ gray_2026_efq,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was e
 gray_2026_iri,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was ever built for this script
 gray_2026_pwb,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was ever built for this script
 gray_2026_see,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was ever built for this script
+hamza_2024_greenspace_perma,data/hamza_2024_greenspace_perma.py,never_examined,no harvest log was ever built for this script
 hart_2021_covid_concern,data/hart_2021_trump_pandemic.py,never_examined,no harvest log was ever built for this script
 hart_2021_trump_support,data/hart_2021_trump_pandemic.py,never_examined,no harvest log was ever built for this script
 hazell_2022_aq,data/hazell_2022_stigma_campaign.py,never_examined,no harvest log was ever built for this script
@@ -719,6 +829,11 @@ jackson_2020_aes_pool,data/jackson_2020_academic_entitlement.py,never_examined,n
 jackson_2020_kopp_aeq,data/jackson_2020_academic_entitlement.py,never_examined,no harvest log was ever built for this script
 jackson_2020_leq,data/jackson_2020_academic_entitlement.py,never_examined,no harvest log was ever built for this script
 jackson_2020_pni,data/jackson_2020_academic_entitlement.py,never_examined,no harvest log was ever built for this script
+jetten_2016_collective_self_esteem,data/jetten_2016_group_identity.py,never_examined,no harvest log was ever built for this script
+jetten_2016_gender_identity,data/jetten_2016_group_identity.py,never_examined,no harvest log was ever built for this script
+jetten_2016_patriotism,data/jetten_2016_group_identity.py,never_examined,no harvest log was ever built for this script
+jetten_2016_self_esteem,data/jetten_2016_group_identity.py,never_examined,no harvest log was ever built for this script
+jetten_2016_team_identity,data/jetten_2016_group_identity.py,never_examined,no harvest log was ever built for this script
 jutte_2024_loneliness,data/jutte_2024_loneliness_battery.py,never_examined,no harvest log was ever built for this script
 jutte_2024_personality,data/jutte_2024_loneliness_battery.py,never_examined,no harvest log was ever built for this script
 karim_2022_phq9,data/karim_2022_covid_hcw.py,never_examined,no harvest log was ever built for this script
@@ -728,6 +843,8 @@ khoa_2023_knowledge_acquisition,data/khoa_2023_knowledge_management.py,never_exa
 khoa_2023_knowledge_dissemination,data/khoa_2023_knowledge_management.py,never_examined,no harvest log was ever built for this script
 khoa_2023_knowledge_use,data/khoa_2023_knowledge_management.py,never_examined,no harvest log was ever built for this script
 khoa_2023_teaching_materials,data/khoa_2023_knowledge_management.py,never_examined,no harvest log was ever built for this script
+knopik_2023_achievement,data/knopik_2023_achievement.py,never_examined,no harvest log was ever built for this script
+knopik_2023_climate,data/knopik_2023_climate.py,never_examined,no harvest log was ever built for this script
 kopczynski_2021_core_self_evaluations,data/kopczynski_2021_covid_wellbeing.py,never_examined,no harvest log was ever built for this script
 kopczynski_2021_fcv19s,data/kopczynski_2021_covid_wellbeing.py,never_examined,no harvest log was ever built for this script
 kopczynski_2021_mspss,data/kopczynski_2021_covid_wellbeing.py,never_examined,no harvest log was ever built for this script
@@ -769,6 +886,7 @@ lin_2026_depression,data/lin_2026_passion_depression.py,never_examined,no harves
 lin_2026_flow_trait,data/lin_2026_passion_depression.py,never_examined,no harvest log was ever built for this script
 lin_2026_harmonious_passion,data/lin_2026_passion_depression.py,never_examined,no harvest log was ever built for this script
 lin_2026_sport_participation,data/lin_2026_passion_depression.py,never_examined,no harvest log was ever built for this script
+lins_2023_covid_work,data/lins_2023_covid_dentists.py,never_examined,no harvest log was ever built for this script
 liu_2017_benefit_finding,data/liu_2017_cancer_exercise.py,never_examined,no harvest log was ever built for this script
 liu_2017_communication,data/liu_2017_cancer_exercise.py,never_examined,no harvest log was ever built for this script
 liu_2017_mcmq_coping,data/liu_2017_cancer_exercise.py,never_examined,no harvest log was ever built for this script
@@ -810,6 +928,8 @@ luttenberger_2021_madrs,data/luttenberger_2021_bouldering.py,never_examined,no h
 luttenberger_2021_phq9,data/luttenberger_2021_bouldering.py,never_examined,no harvest log was ever built for this script
 luttenberger_2021_rses,data/luttenberger_2021_bouldering.py,never_examined,no harvest log was ever built for this script
 luttenberger_2021_scl_social,data/luttenberger_2021_bouldering.py,never_examined,no harvest log was ever built for this script
+mackewn_2026_mtpi,data/mackewn_2026_mtpi.py,never_examined,no harvest log was ever built for this script
+maeder_2015_juror_ethnocentrism,data/maeder_2015_juror.py,never_examined,no harvest log was ever built for this script
 mahajan_2023_college_choice_factors,data/mahajan_2023_college_choice.py,never_examined,no harvest log was ever built for this script
 mairean_2023_ctq,data/mairean_2023_childhood_trauma.py,never_examined,no harvest log was ever built for this script
 mairean_2023_life_events,data/mairean_2023_childhood_trauma.py,never_examined,no harvest log was ever built for this script
@@ -821,6 +941,15 @@ mairean_2024_das,data/mairean_2024_health_death_anxiety.py,never_examined,no har
 mairean_2024_hscm,data/mairean_2024_health_death_anxiety.py,never_examined,no harvest log was ever built for this script
 mairean_2024_panas,data/mairean_2024_health_death_anxiety.py,never_examined,no harvest log was ever built for this script
 mairean_2024_shai,data/mairean_2024_health_death_anxiety.py,never_examined,no harvest log was ever built for this script
+mamcarz_2025_dropout_intention,data/mamcarz_2025_mental_toughness.py,never_examined,no harvest log was ever built for this script
+mamcarz_2025_mental_toughness,data/mamcarz_2025_mental_toughness.py,never_examined,no harvest log was ever built for this script
+manuoglu_2023_workdiary_autonomy,data/manuoglu_2023_workdiary.py,never_examined,no harvest log was ever built for this script
+manuoglu_2023_workdiary_fearfailure,data/manuoglu_2023_workdiary.py,never_examined,no harvest log was ever built for this script
+manuoglu_2023_workdiary_leisure,data/manuoglu_2023_workdiary.py,never_examined,no harvest log was ever built for this script
+manuoglu_2023_workdiary_needs,data/manuoglu_2023_workdiary.py,never_examined,no harvest log was ever built for this script
+manuoglu_2023_workdiary_rumination,data/manuoglu_2023_workdiary.py,never_examined,no harvest log was ever built for this script
+mbuthia_2020_tb_felt_stigma,data/mbuthia_2020_tb.py,never_examined,no harvest log was ever built for this script
+mbuthia_2020_tb_perceived_stigma,data/mbuthia_2020_tb.py,never_examined,no harvest log was ever built for this script
 mccall_2026_anxiety,data/mccall_2026_climate_anxiety_students.py,never_examined,no harvest log was ever built for this script
 mccall_2026_bfi10,data/mccall_2026_climate_anxiety_students.py,never_examined,no harvest log was ever built for this script
 mccall_2026_climate_anxiety,data/mccall_2026_climate_anxiety_students.py,never_examined,no harvest log was ever built for this script
@@ -854,6 +983,10 @@ mendezlopez_2023_soc13,data/mendezlopez_2023_ict_mental_health.py,never_examined
 moe2025_erq,data/moe2025_selfcompassion.py,never_examined,no harvest log was ever built for this script
 moe2025_scs,data/moe2025_selfcompassion.py,never_examined,no harvest log was ever built for this script
 moe2025_sis,data/moe2025_selfcompassion.py,never_examined,no harvest log was ever built for this script
+morrison_2019_climate_behaviour,data/morrison_2019_climate_survey.py,never_examined,no harvest log was ever built for this script
+morrison_2019_climate_beliefs,data/morrison_2019_climate_survey.py,never_examined,no harvest log was ever built for this script
+morrison_2019_climate_involvement,data/morrison_2019_climate_survey.py,never_examined,no harvest log was ever built for this script
+morrison_2019_climate_policy,data/morrison_2019_climate_survey.py,never_examined,no harvest log was ever built for this script
 muscio_2022_drivers,data/muscio_2022_phd_entrepreneurship.py,never_examined,no harvest log was ever built for this script
 muscio_2022_obstacles,data/muscio_2022_phd_entrepreneurship.py,never_examined,no harvest log was ever built for this script
 muscio_2022_phd_rating,data/muscio_2022_phd_entrepreneurship.py,never_examined,no harvest log was ever built for this script
@@ -863,10 +996,14 @@ nguyen_2025_green_purchase_intention,data/nguyen_2025_green_soft_drinks.py,never
 nguyen_2025_ima,data/nguyen_2025_green_soft_drinks.py,never_examined,no harvest log was ever built for this script
 nguyen_2025_knowledge,data/nguyen_2025_green_soft_drinks.py,never_examined,no harvest log was ever built for this script
 nguyen_2025_mar,data/nguyen_2025_green_soft_drinks.py,never_examined,no harvest log was ever built for this script
+oniszczenko_2020_meteoropathy,data/oniszczenko_2020.py,never_examined,no harvest log was ever built for this script
 oskooii_2024_amid,data/oskooii_2024_anti_muslim_policy.py,never_examined,no harvest log was ever built for this script
 oskooii_2024_muslim_resentment,data/oskooii_2024_anti_muslim_policy.py,never_examined,no harvest log was ever built for this script
 park_2021_pss10,data/park_2021_pss_swls.py,never_examined,no harvest log was ever built for this script
 park_2021_swls,data/park_2021_pss_swls.py,never_examined,no harvest log was ever built for this script
+perezortiz_2026_hiv_adherence,data/perezortiz_2026_hiv.py,never_examined,no harvest log was ever built for this script
+perezortiz_2026_hiv_happiness,data/perezortiz_2026_hiv.py,never_examined,no harvest log was ever built for this script
+perezortiz_2026_hiv_self_stigma,data/perezortiz_2026_hiv.py,never_examined,no harvest log was ever built for this script
 prilyasinta_2025_balinese_attitudes,data/prilyasinta_2025_balinese_attitudes.py,never_examined,no harvest log was ever built for this script
 prilyasinta_2025_parental_involvement,data/prilyasinta_2025_balinese_attitudes.py,never_examined,no harvest log was ever built for this script
 rahmah_2026_brand_experience,data/rahmah_2026_wardah_skincare.py,never_examined,no harvest log was ever built for this script
@@ -885,6 +1022,7 @@ rees_2017_anger_beliefs,data/rees_2017_timor_grief_anger.py,never_examined,no ha
 rees_2017_anger_physiological,data/rees_2017_timor_grief_anger.py,never_examined,no harvest log was ever built for this script
 rees_2017_anger_reactions,data/rees_2017_timor_grief_anger.py,never_examined,no harvest log was ever built for this script
 rees_2017_grief,data/rees_2017_timor_grief_anger.py,never_examined,no harvest log was ever built for this script
+render_2019_substances,data/render_2019_substances.py,never_examined,no harvest log was ever built for this script
 roelen_2020_dietary_diversity,data/roelen_2020_haiti_battery.py,never_examined,no harvest log was ever built for this script
 roelen_2020_k6,data/roelen_2020_haiti_battery.py,never_examined,no harvest log was ever built for this script
 roelen_2020_rses,data/roelen_2020_haiti_battery.py,never_examined,no harvest log was ever built for this script
@@ -926,6 +1064,10 @@ sestino_2023_brand_personality_appeal,data/sestino_2023_luxury_intelligent_tech.
 sestino_2023_involvement,data/sestino_2023_luxury_intelligent_tech.py,never_examined,no harvest log was ever built for this script
 sestino_2023_status_consumption,data/sestino_2023_luxury_intelligent_tech.py,never_examined,no harvest log was ever built for this script
 sestino_2023_willingness_to_buy,data/sestino_2023_luxury_intelligent_tech.py,never_examined,no harvest log was ever built for this script
+shen_2026_teens_camm,data/shen_2026_mindfulness_teens.py,never_examined,no harvest log was ever built for this script
+shen_2026_teens_cdi,data/shen_2026_mindfulness_teens.py,never_examined,no harvest log was ever built for this script
+shen_2026_teens_scas,data/shen_2026_mindfulness_teens.py,never_examined,no harvest log was ever built for this script
+shen_2026_teens_self_efficacy,data/shen_2026_mindfulness_teens.py,never_examined,no harvest log was ever built for this script
 shi_2025_brums,data/shi_2025_mindfulness.py,never_examined,no harvest log was ever built for this script
 shi_2025_dass21,data/shi_2025_mindfulness.py,never_examined,no harvest log was ever built for this script
 shi_2025_maas,data/shi_2025_mindfulness.py,never_examined,no harvest log was ever built for this script
@@ -1014,6 +1156,7 @@ west_2020_partisan_traits,data/west_2020_partisan_identity.py,never_examined,no 
 west_2020_trump_approval,data/west_2020_partisan_identity.py,never_examined,no harvest log was ever built for this script
 west_2020_trump_feel,data/west_2020_partisan_identity.py,never_examined,no harvest log was ever built for this script
 west_2020_trump_qualities,data/west_2020_partisan_identity.py,never_examined,no harvest log was ever built for this script
+woodall_2021_bfi44,data/woodall_2021_bfi44.py,never_examined,no harvest log was ever built for this script
 wu_2015_bsrs5,data/wu_2015_internet_addiction.py,never_examined,no harvest log was ever built for this script
 wu_2015_cias,data/wu_2015_internet_addiction.py,never_examined,no harvest log was ever built for this script
 wu_2015_mpi_lie,data/wu_2015_internet_addiction.py,never_examined,no harvest log was ever built for this script
@@ -1060,6 +1203,7 @@ yao_2023_distress_intolerance,data/yao_2023_tiktok.py,never_examined,no harvest 
 yao_2023_social_anxiety,data/yao_2023_tiktok.py,never_examined,no harvest log was ever built for this script
 yao_2023_tiktok_problem_use,data/yao_2023_tiktok.py,never_examined,no harvest log was ever built for this script
 yao_2023_tiktok_use_frequency,data/yao_2023_tiktok.py,never_examined,no harvest log was ever built for this script
+yount_2025_witness,data/yount_2025_witness.py,never_examined,no harvest log was ever built for this script
 yu_2021_domain_satisfaction,data/yu_2021_shopping_travel.py,never_examined,no harvest log was ever built for this script
 yu_2021_financial_security,data/yu_2021_shopping_travel.py,never_examined,no harvest log was ever built for this script
 yu_2021_money_stress,data/yu_2021_shopping_travel.py,never_examined,no harvest log was ever built for this script
@@ -1071,6 +1215,13 @@ yu_2021_trip_meaning,data/yu_2021_shopping_travel.py,never_examined,no harvest l
 yu_2021_trip_pleasure,data/yu_2021_shopping_travel.py,never_examined,no harvest log was ever built for this script
 yu_2021_trip_reflection,data/yu_2021_shopping_travel.py,never_examined,no harvest log was ever built for this script
 yu_2021_trip_satisfaction,data/yu_2021_shopping_travel.py,never_examined,no harvest log was ever built for this script
+yu_2026_verification_digital,data/yu_2026_verification.py,never_examined,no harvest log was ever built for this script
+yu_2026_verification_information,data/yu_2026_verification.py,never_examined,no harvest log was ever built for this script
+yu_2026_verification_institutional,data/yu_2026_verification.py,never_examined,no harvest log was ever built for this script
+yu_2026_verification_interpersonal,data/yu_2026_verification.py,never_examined,no harvest log was ever built for this script
+yu_2026_verification_media,data/yu_2026_verification.py,never_examined,no harvest log was ever built for this script
+yu_2026_verification_news,data/yu_2026_verification.py,never_examined,no harvest log was ever built for this script
+yu_2026_verification_socialmedia,data/yu_2026_verification.py,never_examined,no harvest log was ever built for this script
 zeilinger_2020_emotional_reactions,data/zeilinger_2020_id_literacy.py,never_examined,no harvest log was ever built for this script
 zeilinger_2020_idls_causes,data/zeilinger_2020_id_literacy.py,never_examined,no harvest log was ever built for this script
 zeilinger_2020_idls_interventions,data/zeilinger_2020_id_literacy.py,never_examined,no harvest log was ever built for this script
@@ -1081,6 +1232,13 @@ zeng_2025_motivation_for_learning,data/zeng_2025_flipped_learning.py,never_exami
 zeng_2025_online_comm_self_efficacy,data/zeng_2025_flipped_learning.py,never_examined,no harvest log was ever built for this script
 zeng_2025_self_directed_learning,data/zeng_2025_flipped_learning.py,never_examined,no harvest log was ever built for this script
 zeng_2025_technology_readiness,data/zeng_2025_flipped_learning.py,never_examined,no harvest log was ever built for this script
+zhang_2023_parks_attitude,data/zhang_2023_parks.py,never_examined,no harvest log was ever built for this script
+zhang_2023_parks_awareness,data/zhang_2023_parks.py,never_examined,no harvest log was ever built for this script
+zhang_2023_parks_control,data/zhang_2023_parks.py,never_examined,no harvest log was ever built for this script
+zhang_2023_parks_intention,data/zhang_2023_parks.py,never_examined,no harvest log was ever built for this script
+zhang_2023_parks_norm,data/zhang_2023_parks.py,never_examined,no harvest log was ever built for this script
+zhang_2023_parks_personal_norm,data/zhang_2023_parks.py,never_examined,no harvest log was ever built for this script
+zhang_2023_parks_responsibility,data/zhang_2023_parks.py,never_examined,no harvest log was ever built for this script
 zhang_2026_pe_burnout,data/zhang_2026_pe_teacher_burnout.py,never_examined,no harvest log was ever built for this script
 zhang_2026_pe_identity,data/zhang_2026_pe_teacher_burnout.py,never_examined,no harvest log was ever built for this script
 zhang_2026_pe_uwes9,data/zhang_2026_pe_teacher_burnout.py,never_examined,no harvest log was ever built for this script
