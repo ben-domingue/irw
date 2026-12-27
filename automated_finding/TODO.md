@@ -13,7 +13,7 @@ Full write-up in `BATCH_LOG.md` (2026-12-26u). CSVs in `~/irw-wt/sweep-1226e/aut
 - [x] Published by Ben 2026-12-27: shard 14 (v1.1, 988 tables), shard 15 (v1.0, 988), shard 16 (v1.0, 565), irw_text_4 (v1.25, 941).
 - [x] Statistics Canada literacy test of 1989 (doi:10.5683/SP3/QTOJLZ): left out for now (ben-domingue, 2026-12-26). The record states the Statistics Canada Open Licence and also Data Liberation Initiative conditions.
 - [ ] 57 `unworked` rows in `leads/repos_leads_2026-12-26e.csv`: 40 Mendeley files and 11 Dataverse files need a person with a browser.
-- [ ] Item-text issues page: one entry for the 11 `fouqueray_2024_*` tables (sentence in `public_note`). Written in datapages/irw#536; close this when it is merged.
+- [x] Item-text issues page: one entry for the 11 `fouqueray_2024_*` tables (sentence in `public_note`). Done 2026-12-27 (datapages/irw#536).
 
 ## Backlog 2026-12-26p, q, r, s and t, 2026-12-27, 27b, 27c, 27d, 27e and 27f (#4100) -- 1,411 tables, 243 item text tables
 
@@ -42,8 +42,8 @@ Full write-up in `BATCH_LOG.md` (2026-12-26i). CSVs in `~/irw-wt/sweep-1226c/aut
 - [x] Re-open the ledger keys closed as `no_usable_file` that sit on a Dataverse site other than Harvard's; the resolver can open them now. Done in 2026-12-26u.
 - [ ] 5 leads open in `leads/repos_leads_2026-12-26c.csv`, and the rows this run added to `human_review/human_review_zenodo_2026-12-26.csv` and `human_review_dataverse_2026-12-26.csv`.
 - [x] Uploaded 2026-12-26 by Claude: 7 more item text tables (irw_text_4 draft; 2026-12-26m), row counts verified.
-- [ ] Item-text issues page: one entry for `esmero_2026_saq` (sentence in its `public_note`). Written in datapages/irw#536; close this when it is merged.
-- [ ] Item-text issues page: one entry for the 73 tables whose English was written by IRW (sentence in the `public_note` column of `itemtext_provenance.csv`). Written in datapages/irw#536; close this when it is merged.
+- [x] Item-text issues page: one entry for `esmero_2026_saq` (sentence in its `public_note`). Done 2026-12-27 (datapages/irw#536).
+- [x] Item-text issues page: one entry for the 73 tables whose English was written by IRW (sentence in the `public_note` column of `itemtext_provenance.csv`). Done 2026-12-27 (datapages/irw#536).
 - [ ] Unicamp QNJTHA has six answer categories without an order: a candidate for the nominal tables.
 
 ## Profiled leads on hand, second group (#4100) — 102 tables from 25 deposits, 5 item text tables
