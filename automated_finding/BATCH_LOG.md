@@ -31265,7 +31265,7 @@ The first 120 of 638 articles in `leads/plos_leads_2026-10-30.csv` whose supplem
 
 **QC:** `irw-validate --profile upload` has no failure on 46/46. Item text: 20/20 PASS on `validate_items.R`; `midorikawa_2021_fcv19s` is numbered only and rests on a PARTIAL check of its two factors. 14 hold rows added to the rights register.
 
-## 2026-12-26o -- Dataverse deposits an old bug had skipped: 142 tables from 41 deposits (mode 3, #4100)
+## 2026-12-26p -- Dataverse deposits an old bug had skipped: 142 tables from 41 deposits (mode 3, #4100)
 
 635 Dataverse deposits stood in the seen ledger as "no usable file" from before the file listing was fixed. They were dropped from the ledger and read again. 1,529,921 responses.
 
