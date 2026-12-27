@@ -31564,3 +31564,53 @@ Read the open Zenodo and figshare rows of `leads/repos_leads_2026-12-23c.csv` an
 - **Scored:** the HADS answers of `bellofatto_2024_cmt_hads` are words in the file; the scores give back the file's own totals for 99% of the people.
 - **Closed without a table:** 7 rows with totals only, too few people or no item answers, 1 without a licence, and 1 already built (`beckwith_2026_homeownership`).
 - **Item text audit:** one warning, on `ferrin_2025_genpol_party_vote_propensity`: numbers of answers differ by party because the list depends on the region, and only the ends of the 0 to 10 scale have words.
+
+## 2026-12-27b -- profiled leads, last group: 188 tables from 34 deposits (#4100)
+
+Read the 170 open rows, in 19 leads files, that the pool of profiled leads still had. No new search terms. 188 response tables (6,015,054 responses) and 49 item text tables. Item text built by `itemtext_verification/make_itemtext_leads_2026_12_27b.py`, order checks in `verify_martinsantana_2024.py`.
+
+| script | source | tables | people (largest table) | item text |
+|---|---|---|---|---|
+| `tusl_2024_czech_wellbeing` | 10.6084/m9.figshare.25903874.v1 | 6 | 500 | not shipped -- the file has item codes only; the paper names published scales |
+| `xie_2024_nurse_burnout` | 10.3389/fpubh.2024.1363450.s002 | 3 | 529 | not shipped -- the headings have the Chinese wording of the Maslach Burnout Inventory-General Survey, the General Self-Efficacy Scale and the future scale of the Zimbardo Time Perspective Inventory, published scales with no grant found |
+| `bayir_2024_supplements` | 10.3389/fnut.2023.1305964.s001 | 6 | 327 | shipped for attitude, norms and intention (the column headings, in English as deposited); not shipped for health consciousness, safety knowledge and safety concern, which are published items |
+| `baidoo_2024_blood_donation` | 10.1371/journal.pone.0295600.s002 | 2 | 382 | shipped (the headings are the statements) |
+| `odonoghue_2026_curiosity` | 10.5281/zenodo.24196755 | 11 | 326 | shipped for the headline, image and trivia tables (sheet Variables). Not shipped for the animal, magic and lottery tables, whose descriptions do not name the picture, trick or lottery, nor for the published 5DCR, openness and Need for Cognition scales |
+| `gao_2024_ageing_aaq` | 10.6084/m9.figshare.26700232.v1 | 4 | 1,378 | not shipped -- the files have item codes only; published scales |
+| `moes_2024_impulse_buying` | 10.21943/auas.27094669.v1 | 16 | 1,335 | shipped for the entitlement and promotion attitude tables (variable labels). Not shipped for the published scales (mindfulness, materialism, impulse buying, scarcity, frugality, simplicity) nor for the purchase happiness, regret, film and product blocks, whose wording was not traced or is shortened in the labels |
+| `chen_2024_career_calling` | 10.3389/fmed.2024.1418879.s003 | 3 | 173 | not shipped -- the file has item codes only; published scales |
+| `gideon_2016_edeqs` | 10.1371/journal.pone.0152744 | 7 | 1,048 | not shipped -- published scales; S1 and S2 of the article print the EDE-QS itself, for which no grant beyond the article was found |
+| `doring_2024_data_literacy` | 10.5281/zenodo.12200702 | 9 | 581 | shipped (sheet Codebuch; German, English by IRW) |
+| `distefano_2024_ai_awareness` | 10.5281/zenodo.13890780 | 4 | 3,995 | shipped (descriptive_analysis.xlsx gives the wording by question number and order, checked against the answer counts) |
+| `halim_2024_chatbot` | 10.5281/zenodo.14172293 | 10 | 132 | not shipped -- the file has item codes only |
+| `martinsantana_2024_blood` | 10.5281/zenodo.14281018 | 18 | 35,982 | shipped for the donor tables and the staff tables on orientation, job facets and resources (questionnaires of the deposit; Spanish, English by IRW). Not shipped for the other staff scales, which look adapted from published ones; the wording is in the staff questionnaire |
+| `blanc_2024_tasb` | 10.5281/zenodo.14513966 | 2 | 526 | shipped (variable and value labels, the authors' own scale; English by IRW) |
+| `aryanto_2025_msme` | 10.5281/zenodo.15590902 | 3 | 299 | not shipped -- the file has item codes only |
+| `hutagalung_2025_gamification` | 10.5281/zenodo.17113429 | 7 | 204 | shipped (the headings are the statements, Indonesian and English) |
+| `sugandi_2025_brand` | 10.5281/zenodo.17758129 | 9 | 337 | not shipped -- the file has item codes only |
+| `sanchezgomez_2026_autism_qol` | 10.5281/zenodo.18252900 | 1 | 242 | not shipped -- a published scale of quality of life of students with autism (KidsLife family), no grant found |
+| `polishchuk_2026_cyber` | 10.5281/zenodo.19692560 | 2 | 315 | not shipped -- the sheet Legend describes each question but does not give its wording |
+| `harahap_2026_farmers` | 10.5281/zenodo.20680402 | 11 | 315 | not shipped -- the file has item codes only |
+| `zambrano_2011_faces` | 10.5281/zenodo.20855 | 1 | 150 | not shipped -- no variable or value labels for the items; FACES, a published scale |
+| `escate_2012_reading` | 10.5281/zenodo.21070 | 1 | 457 | not shipped -- the variable labels have the question stems of a published reading test (ACL family), no grant found |
+| `lukman_2026_ai_learning` | 10.5281/zenodo.23645200 | 5 | 445 | not shipped -- the file has item codes only |
+| `whiting_2026_mbct` | 10.5281/zenodo.23227074 | 6 | 1,010 | not shipped -- the files have item codes only |
+| `granada_2026_tciem` | 10.5281/zenodo.23857269 | 2 | 801 | not shipped -- the headings hold the Spanish wording; the second block is a version of the Attitudes toward Enterprise test (Athayde) and the source of the first was not traced |
+| `franck_2026_migrant_emotions` | 10.5281/zenodo.24552618 | 3 | 320 | not shipped -- the file has item codes only |
+| `hudson_2026_paq` | 10.5281/zenodo.25129217 | 1 | 260 | not shipped -- the file has item codes only; the Perth Alexithymia Questionnaire is a published scale |
+| `dai_2026_paradox` | 10.5281/zenodo.25278070 | 9 | 882 | not shipped -- the files have item codes only |
+| `ayllon_2019_teaching` | 10.5061/dryad.601k960 | 1 | 86,038 | not shipped -- six items of the evaluation form of the university; the README gives short descriptions only |
+| `sit_2019_icoap` | 10.5061/dryad.30r34f7 | 2 | 110 | not shipped -- no wording in the file; ICOAP and SF-12 are published scales |
+| `bengtsson_2018_shild` | 10.5061/dryad.qd2nj | 7 | 18,957 | not shipped -- the variable labels are English and cut off at 80 characters; the full Danish wording is in the SHILD 2012 questionnaire |
+| `abraham_2021_water` | 10.5281/zenodo.5676551 | 3 | 244 | shipped for the attitude table (sheet Questionnaire, Indonesian and English). Not shipped for the BFI and CVSCALE, which are published scales |
+| `barzykowski_2019_cqs` | 10.1371/journal.pone.0225240 | 11 | 385 | shipped for the marriage and refugees tables (headings, in English only). Not shipped for the published scales; the headings give only scale names and numbers |
+| `panduro_2026_flood` | 10.5281/zenodo.19368526 | 2 | 2,236 | shipped for the flood measures (Danish questionnaire, English by IRW). Not shipped for the PSS-10 |
+
+- **Answers turned back:** `abraham_2021_water` (17 items) and `gideon_2016_edeqs` (WHOQOL items 3, 4 and 26) were stored reversed and are returned to the answer given.
+- **Not built, repeated answer rows:** figshare 8240669 (40% of the varied rows of an 11-item scale), zenodo 4969502 (8%, next to each other in one group), zenodo 20373 (about 6%).
+- **Repeats that shipped:** in `whiting_2026_mbct_crs_study2`, 7.6% of the varied rows repeat; the repeated rows lie at the low end of a religiosity scale (mean 1.3 against 2.4).
+- **Already held:** zenodo 25231042 is a newer copy of 24677008 (`sun_2026_hiking_wellbeing`); zenodo 4944935 and 2643227.
+- **Personal data:** zenodo 8295724 and 7758164 skipped (names or email addresses). In `panduro_2026_flood`, four street names typed into the household size question are not carried over.
+- **Closed without a table:** 28 rows without an open licence, 2 with personal data, 11 with documents only, and the rest with totals, too few people or no key to the items. The two rows zenodo 10070265 and 21475889 stay open.
+- **Item text audit:** three warnings. `doring_2024_data_practice_students`: one item has no line in the codebook, so its text is blank. That table, `doring_2024_data_practice_phd` and `panduro_2026_flood_measures` have items with far fewer answers than the rest, because "cannot judge" and "do not know" are missing.
+- **Rights:** four new hold rows (Attitudes toward Enterprise test in Spanish, food safety and health consciousness items, staff scales of ORCETRASA, scales of the impulse buying study).
