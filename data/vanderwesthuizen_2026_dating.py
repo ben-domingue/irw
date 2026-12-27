@@ -8,7 +8,7 @@
 # 337 people, asked about their favourite app. 1 strongly disagree to 7 strongly agree; for the similarity items 1 not at all to 7 very much. The item is the question number at the start of the heading.
 # The answers are text that starts with the number; the number is kept.
 # The data set's DataCite record gives CC BY 4.0.
-# Item text: not shipped -- the headings carry the wording; brand experience is the published scale of Brakus et al. (2009), and the other three were not traced.
+# Item text: not shipped -- the headings carry the wording; brand experience is the published scale of Brakus et al. (2009), the other three look adapted from published scales, and no grant was found.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

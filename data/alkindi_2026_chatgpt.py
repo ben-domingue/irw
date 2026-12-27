@@ -7,7 +7,7 @@
 # Codebook: none
 # 220 people, 22 items.
 # 1 strongly disagree to 5 strongly agree, as the deposit says.
-# Item text: not shipped -- the Indonesian wording of 21 items is in the sheet Keterangan Kode (PEOU1 is the header row); it was not translated in this pass.
+# Item text: shipped for legal_csr, privacy_concern and trust (sheet Keterangan Kode, Indonesian; English by the IRW). Not shipped for ease_of_use: technology acceptance wording, and PEOU1 has no text.
 # PII: a column with names masked to first letters is in the file; it is not used.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

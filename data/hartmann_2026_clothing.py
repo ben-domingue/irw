@@ -7,7 +7,7 @@
 # Codebook: none
 # 600 people. Green trust (GT) and purchase behaviour (PB) have two items each and are left out.
 # The deposit does not say which end of the scale is agreement.
-# Item text: not shipped -- the variable labels carry the English wording; the items are adapted from published scales the deposit does not name, and they were not traced.
+# Item text: not shipped -- the variable labels carry the English wording; the status and greenwashing items look adapted from published scales (Marcoux et al. 1997; Chen & Chang 2013), the others were not traced, and no grant was found.
 # PII: the survey company's respondent code is replaced by the row position.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
