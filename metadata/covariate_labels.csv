@@ -330,6 +330,14 @@ ahmed_2025_pcl5,cov_time_in_conflict_area,1,less than 1 month
 ahmed_2025_pcl5,cov_time_in_conflict_area,2,1-3 months
 ahmed_2025_pcl5,cov_time_in_conflict_area,3,3-6 months
 ahmed_2025_pcl5,cov_time_in_conflict_area,4,More than 6 months
+akkus_cutuk_2025_cognitive_flexibility,cov_sex,1,kadın
+akkus_cutuk_2025_cognitive_flexibility,cov_sex,2,erkek
+akkus_cutuk_2025_digital_literacy,cov_sex,1,kadın
+akkus_cutuk_2025_digital_literacy,cov_sex,2,erkek
+akkus_cutuk_2025_digital_wellbeing,cov_sex,1,kadın
+akkus_cutuk_2025_digital_wellbeing,cov_sex,2,erkek
+akkus_cutuk_2025_metacognitive_awareness,cov_sex,1,kadın
+akkus_cutuk_2025_metacognitive_awareness,cov_sex,2,erkek
 aksin_2023_big_five,cov_department,1,FEN
 aksin_2023_big_five,cov_department,2,Ingilizce
 aksin_2023_big_five,cov_department,3,Mat
@@ -1258,6 +1266,165 @@ asadollahi_2022_short_fesi,cov_marital_status,4,Never married
 asadollahi_2022_short_fesi,cov_marital_status,5,Lives far from his wife
 asadollahi_2022_short_fesi,cov_needs_adl_support,1,yes
 asadollahi_2022_short_fesi,cov_needs_adl_support,2,no
+ashik_2026_paus,cov_gender,1,Boys
+ashik_2026_paus,cov_gender,2,Girls
+ashik_2026_paus,cov_grade,1,Eight
+ashik_2026_paus,cov_grade,2,Nine
+ashik_2026_paus,cov_grade,3,Ten
+ashik_2026_paus,cov_residence,1,Rural
+ashik_2026_paus,cov_residence,2,Urban
+ashik_2026_paus,cov_ses,1,Upper-Middle Class
+ashik_2026_paus,cov_ses,2,Middle Class
+ashik_2026_paus,cov_ses,3,Lower Class
+ashik_2026_phq9,cov_gender,1,Boys
+ashik_2026_phq9,cov_gender,2,Girls
+ashik_2026_phq9,cov_grade,1,Eight
+ashik_2026_phq9,cov_grade,2,Nine
+ashik_2026_phq9,cov_grade,3,Ten
+ashik_2026_phq9,cov_residence,1,Rural
+ashik_2026_phq9,cov_residence,2,Urban
+ashik_2026_phq9,cov_ses,1,Upper-Middle Class
+ashik_2026_phq9,cov_ses,2,Middle Class
+ashik_2026_phq9,cov_ses,3,Lower Class
+ashik_2026_sas_sv,cov_gender,1,Boys
+ashik_2026_sas_sv,cov_gender,2,Girls
+ashik_2026_sas_sv,cov_grade,1,Eight
+ashik_2026_sas_sv,cov_grade,2,Nine
+ashik_2026_sas_sv,cov_grade,3,Ten
+ashik_2026_sas_sv,cov_residence,1,Rural
+ashik_2026_sas_sv,cov_residence,2,Urban
+ashik_2026_sas_sv,cov_ses,1,Upper-Middle Class
+ashik_2026_sas_sv,cov_ses,2,Middle Class
+ashik_2026_sas_sv,cov_ses,3,Lower Class
+ashik_2026_sds,cov_gender,1,Boys
+ashik_2026_sds,cov_gender,2,Girls
+ashik_2026_sds,cov_grade,1,Eight
+ashik_2026_sds,cov_grade,2,Nine
+ashik_2026_sds,cov_grade,3,Ten
+ashik_2026_sds,cov_residence,1,Rural
+ashik_2026_sds,cov_residence,2,Urban
+ashik_2026_sds,cov_ses,1,Upper-Middle Class
+ashik_2026_sds,cov_ses,2,Middle Class
+ashik_2026_sds,cov_ses,3,Lower Class
+aspell_2019_bas,cov_analysis_subsample,1,EFA
+aspell_2019_bas,cov_analysis_subsample,2,CFA
+aspell_2019_bas,cov_education,1,Sekolah rendah
+aspell_2019_bas,cov_education,2,Sekolah menengah
+aspell_2019_bas,cov_education,3,Ijazah sarjana muda
+aspell_2019_bas,cov_education,4,Ijazah sarjana
+aspell_2019_bas,cov_education,5,Lain-lain
+aspell_2019_bas,cov_gender,1,Lelaki
+aspell_2019_bas,cov_gender,2,Perempuan
+aspell_2019_bas,cov_marital_status,1,Bujang
+aspell_2019_bas,cov_marital_status,2,Berkahwin
+aspell_2019_bas,cov_marital_status,3,Bercerai
+aspell_2019_bas,cov_marital_status,4,Lain-lain
+aspell_2019_bas,cov_religion,1,Islam
+aspell_2019_bas,cov_religion,2,Buddha
+aspell_2019_bas,cov_religion,4,Kristian
+aspell_2019_bas,cov_religion,5,Lain-lain
+aspell_2019_dms,cov_analysis_subsample,1,EFA
+aspell_2019_dms,cov_analysis_subsample,2,CFA
+aspell_2019_dms,cov_education,1,Sekolah rendah
+aspell_2019_dms,cov_education,2,Sekolah menengah
+aspell_2019_dms,cov_education,3,Ijazah sarjana muda
+aspell_2019_dms,cov_education,4,Ijazah sarjana
+aspell_2019_dms,cov_education,5,Lain-lain
+aspell_2019_dms,cov_gender,1,Lelaki
+aspell_2019_dms,cov_gender,2,Perempuan
+aspell_2019_dms,cov_marital_status,1,Bujang
+aspell_2019_dms,cov_marital_status,2,Berkahwin
+aspell_2019_dms,cov_marital_status,3,Bercerai
+aspell_2019_dms,cov_marital_status,4,Lain-lain
+aspell_2019_dms,cov_religion,1,Islam
+aspell_2019_dms,cov_religion,2,Buddha
+aspell_2019_dms,cov_religion,4,Kristian
+aspell_2019_dms,cov_religion,5,Lain-lain
+aspell_2019_fas,cov_analysis_subsample,1,EFA
+aspell_2019_fas,cov_analysis_subsample,2,CFA
+aspell_2019_fas,cov_education,1,Sekolah rendah
+aspell_2019_fas,cov_education,2,Sekolah menengah
+aspell_2019_fas,cov_education,3,Ijazah sarjana muda
+aspell_2019_fas,cov_education,4,Ijazah sarjana
+aspell_2019_fas,cov_education,5,Lain-lain
+aspell_2019_fas,cov_gender,1,Lelaki
+aspell_2019_fas,cov_gender,2,Perempuan
+aspell_2019_fas,cov_marital_status,1,Bujang
+aspell_2019_fas,cov_marital_status,2,Berkahwin
+aspell_2019_fas,cov_marital_status,3,Bercerai
+aspell_2019_fas,cov_marital_status,4,Lain-lain
+aspell_2019_fas,cov_religion,1,Islam
+aspell_2019_fas,cov_religion,2,Buddha
+aspell_2019_fas,cov_religion,4,Kristian
+aspell_2019_fas,cov_religion,5,Lain-lain
+aspell_2019_maas,cov_analysis_subsample,1,EFA
+aspell_2019_maas,cov_analysis_subsample,2,CFA
+aspell_2019_maas,cov_education,1,Sekolah rendah
+aspell_2019_maas,cov_education,2,Sekolah menengah
+aspell_2019_maas,cov_education,3,Ijazah sarjana muda
+aspell_2019_maas,cov_education,4,Ijazah sarjana
+aspell_2019_maas,cov_education,5,Lain-lain
+aspell_2019_maas,cov_gender,1,Lelaki
+aspell_2019_maas,cov_gender,2,Perempuan
+aspell_2019_maas,cov_marital_status,1,Bujang
+aspell_2019_maas,cov_marital_status,2,Berkahwin
+aspell_2019_maas,cov_marital_status,3,Bercerai
+aspell_2019_maas,cov_marital_status,4,Lain-lain
+aspell_2019_maas,cov_religion,1,Islam
+aspell_2019_maas,cov_religion,2,Buddha
+aspell_2019_maas,cov_religion,4,Kristian
+aspell_2019_maas,cov_religion,5,Lain-lain
+aspell_2019_maia,cov_analysis_subsample,1,EFA
+aspell_2019_maia,cov_analysis_subsample,2,CFA
+aspell_2019_maia,cov_education,1,Sekolah rendah
+aspell_2019_maia,cov_education,2,Sekolah menengah
+aspell_2019_maia,cov_education,3,Ijazah sarjana muda
+aspell_2019_maia,cov_education,4,Ijazah sarjana
+aspell_2019_maia,cov_education,5,Lain-lain
+aspell_2019_maia,cov_gender,1,Lelaki
+aspell_2019_maia,cov_gender,2,Perempuan
+aspell_2019_maia,cov_marital_status,1,Bujang
+aspell_2019_maia,cov_marital_status,2,Berkahwin
+aspell_2019_maia,cov_marital_status,3,Bercerai
+aspell_2019_maia,cov_marital_status,4,Lain-lain
+aspell_2019_maia,cov_religion,1,Islam
+aspell_2019_maia,cov_religion,2,Buddha
+aspell_2019_maia,cov_religion,4,Kristian
+aspell_2019_maia,cov_religion,5,Lain-lain
+aspell_2019_rses,cov_analysis_subsample,1,EFA
+aspell_2019_rses,cov_analysis_subsample,2,CFA
+aspell_2019_rses,cov_education,1,Sekolah rendah
+aspell_2019_rses,cov_education,2,Sekolah menengah
+aspell_2019_rses,cov_education,3,Ijazah sarjana muda
+aspell_2019_rses,cov_education,4,Ijazah sarjana
+aspell_2019_rses,cov_education,5,Lain-lain
+aspell_2019_rses,cov_gender,1,Lelaki
+aspell_2019_rses,cov_gender,2,Perempuan
+aspell_2019_rses,cov_marital_status,1,Bujang
+aspell_2019_rses,cov_marital_status,2,Berkahwin
+aspell_2019_rses,cov_marital_status,3,Bercerai
+aspell_2019_rses,cov_marital_status,4,Lain-lain
+aspell_2019_rses,cov_religion,1,Islam
+aspell_2019_rses,cov_religion,2,Buddha
+aspell_2019_rses,cov_religion,4,Kristian
+aspell_2019_rses,cov_religion,5,Lain-lain
+aspell_2019_sataq,cov_analysis_subsample,1,EFA
+aspell_2019_sataq,cov_analysis_subsample,2,CFA
+aspell_2019_sataq,cov_education,1,Sekolah rendah
+aspell_2019_sataq,cov_education,2,Sekolah menengah
+aspell_2019_sataq,cov_education,3,Ijazah sarjana muda
+aspell_2019_sataq,cov_education,4,Ijazah sarjana
+aspell_2019_sataq,cov_education,5,Lain-lain
+aspell_2019_sataq,cov_gender,1,Lelaki
+aspell_2019_sataq,cov_gender,2,Perempuan
+aspell_2019_sataq,cov_marital_status,1,Bujang
+aspell_2019_sataq,cov_marital_status,2,Berkahwin
+aspell_2019_sataq,cov_marital_status,3,Bercerai
+aspell_2019_sataq,cov_marital_status,4,Lain-lain
+aspell_2019_sataq,cov_religion,1,Islam
+aspell_2019_sataq,cov_religion,2,Buddha
+aspell_2019_sataq,cov_religion,4,Kristian
+aspell_2019_sataq,cov_religion,5,Lain-lain
 atalay_2024_pozqol,cov_education,1,non literate
 atalay_2024_pozqol,cov_education,2,primary
 atalay_2024_pozqol,cov_education,3,mid_school
@@ -1787,6 +1954,36 @@ basinska_2023_work_overload,cov_province,13,Świętokrzyskie
 basinska_2023_work_overload,cov_province,14,Warmińsko-Mazurskie
 basinska_2023_work_overload,cov_province,15,Wielkopolskie
 basinska_2023_work_overload,cov_province,16,Zachodniopomorskie
+batool_2024_ai_attitudes,cov_gender,1,Woman
+batool_2024_ai_attitudes,cov_gender,2,Man
+batool_2024_ai_attitudes,cov_major,1,Social Sciences
+batool_2024_ai_attitudes,cov_major,2,Natural Sciences
+batool_2024_ai_attitudes,cov_major,3,Humanities
+batool_2024_ai_attitudes,cov_major,4,Business
+batool_2024_ai_attitudes,cov_major,5,Undeclared
+batool_2024_ai_attitudes,cov_major,6,PharmD
+batool_2024_ai_attitudes,cov_major,7,Computer Science
+batool_2024_ai_attitudes,cov_university_type,1,Private
+batool_2024_ai_attitudes,cov_university_type,2,Public
+batool_2024_ai_attitudes,cov_year_of_study,1,Freshman
+batool_2024_ai_attitudes,cov_year_of_study,2,Sophomore
+batool_2024_ai_attitudes,cov_year_of_study,3,Junior
+batool_2024_ai_attitudes,cov_year_of_study,4,Senior
+batool_2024_big_five,cov_gender,1,Woman
+batool_2024_big_five,cov_gender,2,Man
+batool_2024_big_five,cov_major,1,Social Sciences
+batool_2024_big_five,cov_major,2,Natural Sciences
+batool_2024_big_five,cov_major,3,Humanities
+batool_2024_big_five,cov_major,4,Business
+batool_2024_big_five,cov_major,5,Undeclared
+batool_2024_big_five,cov_major,6,PharmD
+batool_2024_big_five,cov_major,7,Computer Science
+batool_2024_big_five,cov_university_type,1,Private
+batool_2024_big_five,cov_university_type,2,Public
+batool_2024_big_five,cov_year_of_study,1,Freshman
+batool_2024_big_five,cov_year_of_study,2,Sophomore
+batool_2024_big_five,cov_year_of_study,3,Junior
+batool_2024_big_five,cov_year_of_study,4,Senior
 bauwens_2022_autonomy,cov_children,1,"Ja, namelijk:"
 bauwens_2022_autonomy,cov_children,2,Nee
 bauwens_2022_autonomy,cov_education,2,VMBO
@@ -2283,6 +2480,13 @@ bertani_2024_afccq,cov_respiratory,1,yes
 bertani_2024_afccq,cov_respiratory,2,no
 bertani_2024_afccq,cov_walking_aid,1,yes
 bertani_2024_afccq,cov_walking_aid,2,no
+besaa_s_2026_22766055,cov_partner_status,1,No
+besaa_s_2026_22766055,cov_partner_status,2,"Sí, pareja ocasional"
+besaa_s_2026_22766055,cov_partner_status,3,"Sí, pareja estable"
+besaa_s_2026_22766055,cov_sexual_orientation,1,Heterosexual
+besaa_s_2026_22766055,cov_sexual_orientation,2,Homosexual
+besaa_s_2026_22766055,cov_sexual_orientation,3,Bisexual
+besaa_s_2026_22766055,cov_sexual_orientation,4,Otra
 bilotta_2018_scl90,cov_diagnosis_group,0,No PD
 bilotta_2018_scl90,cov_diagnosis_group,1,Other PD
 bilotta_2018_scl90,cov_diagnosis_group,2,Narcissistic PD
@@ -3054,6 +3258,13 @@ calla_2010_self_esteem,cov_grade,1,5to primaria
 calla_2010_self_esteem,cov_grade,2,6to primaria
 calla_2010_self_esteem,cov_sex,1,Masculino
 calla_2010_self_esteem,cov_sex,2,Femenino
+camir_security_2026_22766055,cov_partner_status,1,No
+camir_security_2026_22766055,cov_partner_status,2,"Sí, pareja ocasional"
+camir_security_2026_22766055,cov_partner_status,3,"Sí, pareja estable"
+camir_security_2026_22766055,cov_sexual_orientation,1,Heterosexual
+camir_security_2026_22766055,cov_sexual_orientation,2,Homosexual
+camir_security_2026_22766055,cov_sexual_orientation,3,Bisexual
+camir_security_2026_22766055,cov_sexual_orientation,4,Otra
 cao_2024_mbi,cov_age_band,1,25~30岁
 cao_2024_mbi,cov_age_band,2,31~35岁
 cao_2024_mbi,cov_age_band,3,36-40岁
@@ -4827,6 +5038,13 @@ daoultzis_2026_same_sex_marriage,cov_education,3,Μεταλυκειακή εκπ
 daoultzis_2026_same_sex_marriage,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
 daoultzis_2026_same_sex_marriage,cov_education,5,Μεταπτυχιακές σπουδές
 daoultzis_2026_same_sex_marriage,cov_education,6,Διδακτορικό
+dass21_2026_22766055,cov_partner_status,1,No
+dass21_2026_22766055,cov_partner_status,2,"Sí, pareja ocasional"
+dass21_2026_22766055,cov_partner_status,3,"Sí, pareja estable"
+dass21_2026_22766055,cov_sexual_orientation,1,Heterosexual
+dass21_2026_22766055,cov_sexual_orientation,2,Homosexual
+dass21_2026_22766055,cov_sexual_orientation,3,Bisexual
+dass21_2026_22766055,cov_sexual_orientation,4,Otra
 dassean_2025_bsmas,cov_gender,1,male
 dassean_2025_bsmas,cov_gender,2,femal
 dassean_2025_bsmas,cov_sample,1,school students
@@ -6940,6 +7158,16 @@ galanis_2025_conspiracy,cov_job,2,other healthcare worker
 galanis_2025_conspiracy,cov_job,3,teacher
 galanis_2025_conspiracy,cov_job,5,non healthcare workers
 galanis_2025_conspiracy,cov_job,6,unemployed
+galanis_2025_gaslighting_work,cov_education,0,ΑΕΙ-ΤΕΙ
+galanis_2025_gaslighting_work,cov_education,1,Μεταπτυχιακό/διδακτορικό δίπλωμα
+galanis_2025_gaslighting_work,cov_gender,0,Άνδρας
+galanis_2025_gaslighting_work,cov_gender,1,Γυναίκα
+galanis_2025_gaslighting_work,cov_turnover_intention,1,Ποτέ
+galanis_2025_gaslighting_work,cov_turnover_intention,2,Σπάνια
+galanis_2025_gaslighting_work,cov_turnover_intention,3,Μερικές φορές
+galanis_2025_gaslighting_work,cov_turnover_intention,4,Συχνά
+galanis_2025_gaslighting_work,cov_turnover_intention,5,Αρκετά συχνά
+galanis_2025_gaslighting_work,cov_turnover_intention,6,Εξαιρετικά συχνά
 galanis_2025_misinfo_judgment,cov_education,3,high school
 galanis_2025_misinfo_judgment,cov_education,4,university
 galanis_2025_misinfo_judgment,cov_education,5,msc
@@ -6962,6 +7190,36 @@ galanis_2025_miss,cov_job,2,other healthcare worker
 galanis_2025_miss,cov_job,3,teacher
 galanis_2025_miss,cov_job,5,non healthcare workers
 galanis_2025_miss,cov_job,6,unemployed
+galanis_2025_phq4,cov_education,0,ΑΕΙ-ΤΕΙ
+galanis_2025_phq4,cov_education,1,Μεταπτυχιακό/διδακτορικό δίπλωμα
+galanis_2025_phq4,cov_gender,0,Άνδρας
+galanis_2025_phq4,cov_gender,1,Γυναίκα
+galanis_2025_phq4,cov_turnover_intention,1,Ποτέ
+galanis_2025_phq4,cov_turnover_intention,2,Σπάνια
+galanis_2025_phq4,cov_turnover_intention,3,Μερικές φορές
+galanis_2025_phq4,cov_turnover_intention,4,Συχνά
+galanis_2025_phq4,cov_turnover_intention,5,Αρκετά συχνά
+galanis_2025_phq4,cov_turnover_intention,6,Εξαιρετικά συχνά
+galanis_2025_quiet_quitting,cov_education,0,ΑΕΙ-ΤΕΙ
+galanis_2025_quiet_quitting,cov_education,1,Μεταπτυχιακό/διδακτορικό δίπλωμα
+galanis_2025_quiet_quitting,cov_gender,0,Άνδρας
+galanis_2025_quiet_quitting,cov_gender,1,Γυναίκα
+galanis_2025_quiet_quitting,cov_turnover_intention,1,Ποτέ
+galanis_2025_quiet_quitting,cov_turnover_intention,2,Σπάνια
+galanis_2025_quiet_quitting,cov_turnover_intention,3,Μερικές φορές
+galanis_2025_quiet_quitting,cov_turnover_intention,4,Συχνά
+galanis_2025_quiet_quitting,cov_turnover_intention,5,Αρκετά συχνά
+galanis_2025_quiet_quitting,cov_turnover_intention,6,Εξαιρετικά συχνά
+galanis_2025_resilience,cov_education,0,ΑΕΙ-ΤΕΙ
+galanis_2025_resilience,cov_education,1,Μεταπτυχιακό/διδακτορικό δίπλωμα
+galanis_2025_resilience,cov_gender,0,Άνδρας
+galanis_2025_resilience,cov_gender,1,Γυναίκα
+galanis_2025_resilience,cov_turnover_intention,1,Ποτέ
+galanis_2025_resilience,cov_turnover_intention,2,Σπάνια
+galanis_2025_resilience,cov_turnover_intention,3,Μερικές φορές
+galanis_2025_resilience,cov_turnover_intention,4,Συχνά
+galanis_2025_resilience,cov_turnover_intention,5,Αρκετά συχνά
+galanis_2025_resilience,cov_turnover_intention,6,Εξαιρετικά συχνά
 galanis_2025_trust_scientists,cov_education,3,high school
 galanis_2025_trust_scientists,cov_education,4,university
 galanis_2025_trust_scientists,cov_education,5,msc
@@ -6973,6 +7231,16 @@ galanis_2025_trust_scientists,cov_job,2,other healthcare worker
 galanis_2025_trust_scientists,cov_job,3,teacher
 galanis_2025_trust_scientists,cov_job,5,non healthcare workers
 galanis_2025_trust_scientists,cov_job,6,unemployed
+galanis_2025_work_engagement,cov_education,0,ΑΕΙ-ΤΕΙ
+galanis_2025_work_engagement,cov_education,1,Μεταπτυχιακό/διδακτορικό δίπλωμα
+galanis_2025_work_engagement,cov_gender,0,Άνδρας
+galanis_2025_work_engagement,cov_gender,1,Γυναίκα
+galanis_2025_work_engagement,cov_turnover_intention,1,Ποτέ
+galanis_2025_work_engagement,cov_turnover_intention,2,Σπάνια
+galanis_2025_work_engagement,cov_turnover_intention,3,Μερικές φορές
+galanis_2025_work_engagement,cov_turnover_intention,4,Συχνά
+galanis_2025_work_engagement,cov_turnover_intention,5,Αρκετά συχνά
+galanis_2025_work_engagement,cov_turnover_intention,6,Εξαιρετικά συχνά
 galindo_2025_amotivation,cov_degree,1,Grado en Educación Infantil
 galindo_2025_amotivation,cov_degree,2,Grado en Educación Primaria
 galindo_2025_amotivation,cov_degree,3,Máster
@@ -11634,6 +11902,126 @@ kolanska_stronka_2026_gses,cov_sex,1,Woman
 kolanska_stronka_2026_gses,cov_sex,2,Man
 kolanska_stronka_2026_mini_cope,cov_sex,1,Woman
 kolanska_stronka_2026_mini_cope,cov_sex,2,Man
+kopczynski_2021_core_self_evaluations,cov_close_contact_had_covid,1,tak
+kopczynski_2021_core_self_evaluations,cov_close_contact_had_covid,2,nie
+kopczynski_2021_core_self_evaluations,cov_contact_illness_course,1,Bezobjawowo
+kopczynski_2021_core_self_evaluations,cov_contact_illness_course,2,Lekko
+kopczynski_2021_core_self_evaluations,cov_contact_illness_course,3,Ciężko
+kopczynski_2021_core_self_evaluations,cov_contact_illness_course,4,Bardzo ciężko
+kopczynski_2021_core_self_evaluations,cov_contact_illness_course,5,Niestety śmiertelnie
+kopczynski_2021_core_self_evaluations,cov_field_group,1,Społeczno-humanistyczne
+kopczynski_2021_core_self_evaluations,cov_field_group,2,Ścisłe i techniczne
+kopczynski_2021_core_self_evaluations,cov_had_covid,1,tak
+kopczynski_2021_core_self_evaluations,cov_had_covid,2,nie
+kopczynski_2021_core_self_evaluations,cov_occupational_status,3,Studiuję
+kopczynski_2021_core_self_evaluations,cov_occupational_status,4,Studiuję i pracuję
+kopczynski_2021_core_self_evaluations,cov_own_illness_course,1,Bezobjawowo
+kopczynski_2021_core_self_evaluations,cov_own_illness_course,2,Lekko
+kopczynski_2021_core_self_evaluations,cov_own_illness_course,3,Ciężko
+kopczynski_2021_core_self_evaluations,cov_own_illness_course,4,Bardzo ciężko
+kopczynski_2021_core_self_evaluations,cov_sex,1,kobieta
+kopczynski_2021_core_self_evaluations,cov_sex,2,mężczyzna
+kopczynski_2021_core_self_evaluations,cov_study_level,1,licencjackie/inżynierskie
+kopczynski_2021_core_self_evaluations,cov_study_level,2,jednolite magisterskie
+kopczynski_2021_core_self_evaluations,cov_study_level,3,magisterskie uzupełniające
+kopczynski_2021_core_self_evaluations,cov_university,1,publiczna
+kopczynski_2021_core_self_evaluations,cov_university,2,niepubliczna
+kopczynski_2021_fcv19s,cov_close_contact_had_covid,1,tak
+kopczynski_2021_fcv19s,cov_close_contact_had_covid,2,nie
+kopczynski_2021_fcv19s,cov_contact_illness_course,1,Bezobjawowo
+kopczynski_2021_fcv19s,cov_contact_illness_course,2,Lekko
+kopczynski_2021_fcv19s,cov_contact_illness_course,3,Ciężko
+kopczynski_2021_fcv19s,cov_contact_illness_course,4,Bardzo ciężko
+kopczynski_2021_fcv19s,cov_contact_illness_course,5,Niestety śmiertelnie
+kopczynski_2021_fcv19s,cov_field_group,1,Społeczno-humanistyczne
+kopczynski_2021_fcv19s,cov_field_group,2,Ścisłe i techniczne
+kopczynski_2021_fcv19s,cov_had_covid,1,tak
+kopczynski_2021_fcv19s,cov_had_covid,2,nie
+kopczynski_2021_fcv19s,cov_occupational_status,3,Studiuję
+kopczynski_2021_fcv19s,cov_occupational_status,4,Studiuję i pracuję
+kopczynski_2021_fcv19s,cov_own_illness_course,1,Bezobjawowo
+kopczynski_2021_fcv19s,cov_own_illness_course,2,Lekko
+kopczynski_2021_fcv19s,cov_own_illness_course,3,Ciężko
+kopczynski_2021_fcv19s,cov_own_illness_course,4,Bardzo ciężko
+kopczynski_2021_fcv19s,cov_sex,1,kobieta
+kopczynski_2021_fcv19s,cov_sex,2,mężczyzna
+kopczynski_2021_fcv19s,cov_study_level,1,licencjackie/inżynierskie
+kopczynski_2021_fcv19s,cov_study_level,2,jednolite magisterskie
+kopczynski_2021_fcv19s,cov_study_level,3,magisterskie uzupełniające
+kopczynski_2021_fcv19s,cov_university,1,publiczna
+kopczynski_2021_fcv19s,cov_university,2,niepubliczna
+kopczynski_2021_mspss,cov_close_contact_had_covid,1,tak
+kopczynski_2021_mspss,cov_close_contact_had_covid,2,nie
+kopczynski_2021_mspss,cov_contact_illness_course,1,Bezobjawowo
+kopczynski_2021_mspss,cov_contact_illness_course,2,Lekko
+kopczynski_2021_mspss,cov_contact_illness_course,3,Ciężko
+kopczynski_2021_mspss,cov_contact_illness_course,4,Bardzo ciężko
+kopczynski_2021_mspss,cov_contact_illness_course,5,Niestety śmiertelnie
+kopczynski_2021_mspss,cov_field_group,1,Społeczno-humanistyczne
+kopczynski_2021_mspss,cov_field_group,2,Ścisłe i techniczne
+kopczynski_2021_mspss,cov_had_covid,1,tak
+kopczynski_2021_mspss,cov_had_covid,2,nie
+kopczynski_2021_mspss,cov_occupational_status,3,Studiuję
+kopczynski_2021_mspss,cov_occupational_status,4,Studiuję i pracuję
+kopczynski_2021_mspss,cov_own_illness_course,1,Bezobjawowo
+kopczynski_2021_mspss,cov_own_illness_course,2,Lekko
+kopczynski_2021_mspss,cov_own_illness_course,3,Ciężko
+kopczynski_2021_mspss,cov_own_illness_course,4,Bardzo ciężko
+kopczynski_2021_mspss,cov_sex,1,kobieta
+kopczynski_2021_mspss,cov_sex,2,mężczyzna
+kopczynski_2021_mspss,cov_study_level,1,licencjackie/inżynierskie
+kopczynski_2021_mspss,cov_study_level,2,jednolite magisterskie
+kopczynski_2021_mspss,cov_study_level,3,magisterskie uzupełniające
+kopczynski_2021_mspss,cov_university,1,publiczna
+kopczynski_2021_mspss,cov_university,2,niepubliczna
+kopczynski_2021_pandemic_appraisal,cov_close_contact_had_covid,1,tak
+kopczynski_2021_pandemic_appraisal,cov_close_contact_had_covid,2,nie
+kopczynski_2021_pandemic_appraisal,cov_contact_illness_course,1,Bezobjawowo
+kopczynski_2021_pandemic_appraisal,cov_contact_illness_course,2,Lekko
+kopczynski_2021_pandemic_appraisal,cov_contact_illness_course,3,Ciężko
+kopczynski_2021_pandemic_appraisal,cov_contact_illness_course,4,Bardzo ciężko
+kopczynski_2021_pandemic_appraisal,cov_contact_illness_course,5,Niestety śmiertelnie
+kopczynski_2021_pandemic_appraisal,cov_field_group,1,Społeczno-humanistyczne
+kopczynski_2021_pandemic_appraisal,cov_field_group,2,Ścisłe i techniczne
+kopczynski_2021_pandemic_appraisal,cov_had_covid,1,tak
+kopczynski_2021_pandemic_appraisal,cov_had_covid,2,nie
+kopczynski_2021_pandemic_appraisal,cov_occupational_status,3,Studiuję
+kopczynski_2021_pandemic_appraisal,cov_occupational_status,4,Studiuję i pracuję
+kopczynski_2021_pandemic_appraisal,cov_own_illness_course,1,Bezobjawowo
+kopczynski_2021_pandemic_appraisal,cov_own_illness_course,2,Lekko
+kopczynski_2021_pandemic_appraisal,cov_own_illness_course,3,Ciężko
+kopczynski_2021_pandemic_appraisal,cov_own_illness_course,4,Bardzo ciężko
+kopczynski_2021_pandemic_appraisal,cov_sex,1,kobieta
+kopczynski_2021_pandemic_appraisal,cov_sex,2,mężczyzna
+kopczynski_2021_pandemic_appraisal,cov_study_level,1,licencjackie/inżynierskie
+kopczynski_2021_pandemic_appraisal,cov_study_level,2,jednolite magisterskie
+kopczynski_2021_pandemic_appraisal,cov_study_level,3,magisterskie uzupełniające
+kopczynski_2021_pandemic_appraisal,cov_university,1,publiczna
+kopczynski_2021_pandemic_appraisal,cov_university,2,niepubliczna
+kopczynski_2021_whoqol_bref,cov_close_contact_had_covid,1,tak
+kopczynski_2021_whoqol_bref,cov_close_contact_had_covid,2,nie
+kopczynski_2021_whoqol_bref,cov_contact_illness_course,1,Bezobjawowo
+kopczynski_2021_whoqol_bref,cov_contact_illness_course,2,Lekko
+kopczynski_2021_whoqol_bref,cov_contact_illness_course,3,Ciężko
+kopczynski_2021_whoqol_bref,cov_contact_illness_course,4,Bardzo ciężko
+kopczynski_2021_whoqol_bref,cov_contact_illness_course,5,Niestety śmiertelnie
+kopczynski_2021_whoqol_bref,cov_field_group,1,Społeczno-humanistyczne
+kopczynski_2021_whoqol_bref,cov_field_group,2,Ścisłe i techniczne
+kopczynski_2021_whoqol_bref,cov_had_covid,1,tak
+kopczynski_2021_whoqol_bref,cov_had_covid,2,nie
+kopczynski_2021_whoqol_bref,cov_occupational_status,3,Studiuję
+kopczynski_2021_whoqol_bref,cov_occupational_status,4,Studiuję i pracuję
+kopczynski_2021_whoqol_bref,cov_own_illness_course,1,Bezobjawowo
+kopczynski_2021_whoqol_bref,cov_own_illness_course,2,Lekko
+kopczynski_2021_whoqol_bref,cov_own_illness_course,3,Ciężko
+kopczynski_2021_whoqol_bref,cov_own_illness_course,4,Bardzo ciężko
+kopczynski_2021_whoqol_bref,cov_sex,1,kobieta
+kopczynski_2021_whoqol_bref,cov_sex,2,mężczyzna
+kopczynski_2021_whoqol_bref,cov_study_level,1,licencjackie/inżynierskie
+kopczynski_2021_whoqol_bref,cov_study_level,2,jednolite magisterskie
+kopczynski_2021_whoqol_bref,cov_study_level,3,magisterskie uzupełniające
+kopczynski_2021_whoqol_bref,cov_university,1,publiczna
+kopczynski_2021_whoqol_bref,cov_university,2,niepubliczna
 kubicka_2025_bas2c,cov_child_sex,1,chłopiec
 kubicka_2025_bas2c,cov_child_sex,2,dziewczynka
 kubicka_2025_bas2c,cov_father_education,1,podstawowe
@@ -22396,6 +22784,36 @@ yang_2026_appreciative_education,cov_years_teaching,1,1 年
 yang_2026_appreciative_education,cov_years_teaching,2,2 年
 yang_2026_appreciative_education,cov_years_teaching,3,3 年
 yang_2026_appreciative_education,cov_years_teaching,4,4年及以上
+yao_2023_boredom_proneness,cov_educ,1,high school and below
+yao_2023_boredom_proneness,cov_educ,2,bachelor's degree
+yao_2023_boredom_proneness,cov_educ,3,master's degree and above
+yao_2023_boredom_proneness,cov_sex,1,male
+yao_2023_boredom_proneness,cov_sex,2,female
+yao_2023_depression,cov_educ,1,high school and below
+yao_2023_depression,cov_educ,2,bachelor's degree
+yao_2023_depression,cov_educ,3,master's degree and above
+yao_2023_depression,cov_sex,1,male
+yao_2023_depression,cov_sex,2,female
+yao_2023_distress_intolerance,cov_educ,1,high school and below
+yao_2023_distress_intolerance,cov_educ,2,bachelor's degree
+yao_2023_distress_intolerance,cov_educ,3,master's degree and above
+yao_2023_distress_intolerance,cov_sex,1,male
+yao_2023_distress_intolerance,cov_sex,2,female
+yao_2023_social_anxiety,cov_educ,1,high school and below
+yao_2023_social_anxiety,cov_educ,2,bachelor's degree
+yao_2023_social_anxiety,cov_educ,3,master's degree and above
+yao_2023_social_anxiety,cov_sex,1,male
+yao_2023_social_anxiety,cov_sex,2,female
+yao_2023_tiktok_problem_use,cov_educ,1,high school and below
+yao_2023_tiktok_problem_use,cov_educ,2,bachelor's degree
+yao_2023_tiktok_problem_use,cov_educ,3,master's degree and above
+yao_2023_tiktok_problem_use,cov_sex,1,male
+yao_2023_tiktok_problem_use,cov_sex,2,female
+yao_2023_tiktok_use_frequency,cov_educ,1,high school and below
+yao_2023_tiktok_use_frequency,cov_educ,2,bachelor's degree
+yao_2023_tiktok_use_frequency,cov_educ,3,master's degree and above
+yao_2023_tiktok_use_frequency,cov_sex,1,male
+yao_2023_tiktok_use_frequency,cov_sex,2,female
 yin_2026_socialmedia_consumers,cov_age_band,1,18岁及以下
 yin_2026_socialmedia_consumers,cov_age_band,2,19-30岁
 yin_2026_socialmedia_consumers,cov_age_band,3,31-40岁
