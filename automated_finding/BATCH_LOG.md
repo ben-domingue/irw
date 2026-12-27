@@ -31317,3 +31317,50 @@ From `leads/plos_leads_2026-10-30.csv`. PLOS ONE CC BY 4.0. 1,029,334 responses.
 - **Rejected:** 27 articles, reasons in the leads file.
 
 **QC:** `irw-validate --profile upload` has no failure on 132/132. Item text: 9/9 PASS on `validate_items.R` and `audit_batch.R`. 18 hold rows added to the rights register.
+
+## 2026-12-26q -- PLOS ONE backlog, third group: 56 tables from 30 articles (#4100)
+
+From `leads/plos_leads_2026-10-30.csv`. PLOS ONE CC BY 4.0. 328,170 responses. This finishes the articles whose files are attached to the article.
+
+| Tables | DOI | n | People | Item text |
+|---|---|---|---|---|
+| `rienstra_2015_mpdq` | 10.1371/journal.pone.0146117 | 2 | 278 | not shipped -- a published questionnaire (painDETECT, modified for hip and knee); the variable labels are short names only. |
+| `sousa_2016_ponds` | 10.1371/journal.pone.0154440 | 4 | 341 | not shipped -- S1 Appendix has the authors' English wording for Q7 without question numbers, and the order of the pond statements differs from the file. Q3 is a published scale (NEP). |
+| `hara_2016_zcq` | 10.1371/journal.pone.0160183 | 3 | 180 | not shipped -- a published questionnaire (Zurich Claudication Questionnaire, Japanese version); the file has item codes only. |
+| `neureiter_2017_ppst` | 10.1371/journal.pone.0187859 | 1 | 134 | not shipped -- the file has short names only. |
+| `render_2019_substances` | 10.1371/journal.pone.0214069 | 1 | 209 | not shipped -- the file has the names of the substances only. |
+| `yu_2020_paternal` | 10.1371/journal.pone.0221383 | 1 | 539 | not shipped -- a published questionnaire (Parental Bonding Instrument); the file has item numbers only. |
+| `cameron_2020_sciencecomm` | 10.1371/journal.pone.0228197 | 2 | 156 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `murakami_2020_foodfreq` | 10.1371/journal.pone.0228852 | 1 | 441 | not shipped -- the file has the names of the foods only. |
+| `wietlisbach_2020_pa` | 10.1371/journal.pone.0229296 | 3 | 111 | not shipped -- the file has short names for the motives and barriers; EQ-5D is a published questionnaire with no grant found. |
+| `reckersdroog_2020_youthcare` | 10.1371/journal.pone.0238858 | 2 | 167 | not shipped -- published questionnaires (SDQ, and the T-ASI from which the ASC T-ASI was made). |
+| `jones_2021_trust` | 10.1371/journal.pone.0256159 | 2 | 15,699 | not shipped -- the file has short names only. |
+| `jicol_2023_vr` | 10.1371/journal.pone.0280390 | 3 | 126 | not shipped -- published questionnaires (Big Five Inventory; the presence questions of Egan et al. 2016 and of University College London). |
+| `sanchezgarcia_2023_proximity` | 10.1371/journal.pone.0283557 | 1 | 197 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `carvachefranco_2023_galapagos` | 10.1371/journal.pone.0293480 | 2 | 407 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `carvachefranco_2025_recreation` | 10.1371/journal.pone.0316614 | 1 | 407 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `vukovic_2024_sast` | 10.1371/journal.pone.0304565 | 1 | 240 | not shipped -- the test is described but not printed in the article; the file has task numbers only. |
+| `wu_2025_logosymmetry` | 10.1371/journal.pone.0317229 | 2 | 499 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `yount_2025_witness` | 10.1371/journal.pone.0320014 | 1 | 1,143 | not shipped -- the file has box numbers only. |
+| `harsono_2026_hivcovid` | 10.1371/journal.pone.0342667 | 3 | 283 | not shipped -- the coping items are the Brief COPE and the distress items follow published scales; the file has short names only. |
+| `dongying_2026_aiteaching` | 10.1371/journal.pone.0343002 | 3 | 600 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `wu_2016_eq5d` | 10.1371/journal.pone.0164334 | 1 | 2,984 | not shipped -- a published questionnaire (EQ-5D). |
+| `williams_2017_obama` | 10.1371/journal.pone.0180676 | 1 | 336 | not shipped -- the file has one-word names only. |
+| `miranda_2021_release` | 10.1371/journal.pone.0252319 | 3 | 213 | not shipped -- published scales (Preference for the Merit Principle; Social Dominance Orientation); their Portuguese wording is in the variable labels. The cases are not in the file. |
+| `varga_2021_empatia` | 10.1371/journal.pone.0257719 | 1 | 336 | not shipped -- the file has item numbers only; the statements are listed in the article. |
+| `torrance_2022_inplay` | 10.1371/journal.pone.0264000 | 2 | 165 | not shipped -- the file describes the features and does not give the questions. |
+| `figatalamanca_2022_robo` | 10.1371/journal.pone.0269454 | 3 | 216 | not shipped -- items adapted from published technology acceptance scales; the wording is in the codebook sheet of the file. |
+| `yamada_2022_pdi` | 10.1371/journal.pone.0274445 | 1 | 600 | not shipped -- a published questionnaire (Pain Disability Index); the file has item numbers only. |
+| `hamilton_2025_menopause` | 10.1371/journal.pone.0335738 | 3 | 187 | not shipped -- a published questionnaire (Menopause Rating Scale); the file has short names only. |
+| `atehortua_2025_ethics` | 10.1371/journal.pone.0337068 | 1 | 418 | not shipped -- the file has item numbers only. |
+| `jeong_2020_hads` | 10.1371/journal.pone.0242130 | 1 | 129 | not shipped -- a published questionnaire (Hospital Anxiety and Depression Scale), owned by a publisher. |
+
+- **No item text ships:** the scales are published ones, or the files have codes or short names only. Each script says where the wording is.
+- **Copied rows:** four deposits were built and then dropped: 10.1371/journal.pone.0260248 (81% of the varied answer rows of one sample also occur in the other), 10.1371/journal.pone.0170231 (five people appear a second time in the other group), .0258588 (73 full copies among 513 rows) and .0270843 (29 full copies among 400, and one item that is a recoded copy of another). `neureiter_2017_ppst` keeps the first of five repeated patients.
+- **Same people in two articles:** `carvachefranco_2023_galapagos` and `carvachefranco_2025_recreation`; the four shared questions are in the first only. 10.1371/journal.pone.0255526 has most of the people of `murakami_2020_foodfreq` and is not built.
+- **Not built from these files:** the PIA items of `figatalamanca_2022_robo` (reliability .27); the knowledge questions of `sousa_2016_ponds` (no key); the second survey of `jeong_2020_hads` (patients cannot be matched); the second survey of 58 boys in `yount_2025_witness` (zeros throughout, no other data).
+- **Repeated answer rows** are common where most answers are the same (`yu_2020_paternal`, `yount_2025_witness`); no other deposit read over all its items has more than 7% among varied rows.
+- **Personal data:** 2968 columns screened, no names, e-mail addresses, IP addresses or dates of birth in the files built. Survey dates and texts on conditions and medicines are not kept. One article is skipped because its file has names.
+- **Leads:** every PLOS ONE row with a readable attached file now has a verdict; the reasons are in the leads file. What stays open there has its data in an outside repository, or an old Excel format that could not be read.
+
+**QC:** `irw-validate --profile upload` has no failure on 56/56. 16 hold rows added to the rights register.
