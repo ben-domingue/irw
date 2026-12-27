@@ -3569,6 +3569,12 @@ nunes_2021_briefcope14,cov,data/covariance/pmc_article_tables_bg.py,2026-12-17
 nzaji_2024_covid_response,core,data/nzaji_2024_covid_vaccine_kap.py,2026-12-24
 nzaji_2024_vaccine_motivators,core,data/nzaji_2024_covid_vaccine_kap.py,2026-12-24
 oanceamatei_2023_bionic11,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
+obidzinski_2025_arithmetic,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_dot_comparison,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_math4speed,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_math_reasoning,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_math_selfconcept,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_number_memory,core,data/obidzinski_2025_number_battery.py,2026-12-26
 ocal_2026_innovative_work,core,data/ocal_2026_micromanagement.py,2026-11-23
 ocal_2026_micromanagement,core,data/ocal_2026_micromanagement.py,2026-11-23
 ocal_2026_org_silence,core,data/ocal_2026_micromanagement.py,2026-11-23

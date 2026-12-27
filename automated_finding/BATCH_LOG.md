@@ -30804,3 +30804,21 @@ About 460 more deposits opened. Four more tables, uploaded 2026-12-26 by Claude 
 - `herlitz_2026_bfi2` is reverse scored in the source; checked against the wording and the domain scores.
 - `loenneker_2025_math4speed_more`: no `exposure_sec`, because the component does not state the limit for these samples. No answer pattern is shared with the published table.
 - Item text: not shipped. The Swedish BFI-2 and interest wording is in the deposit's variables_spreadsheet.xlsx; BFI-2 and RMET are blocked in the rights register, and the interest items adapt a named scale with no grant found. The other tables have pictures, letters, words or subtests as items.
+
+**Count tables from two more open deposits (batch 7, second part), same day.** Uploaded 2026-12-26 by Claude to the item_response_warehouse_14 draft, 8/8 row-count verified. Ben publishes.
+
+| Table | Responses | People | Items | Exposure |
+|---|---|---|---|---|
+| `tiokhin_2019_tile_sampling` | 14,611 | 269 | 191 | 25 tiles; `rt` |
+| `tiokhin_2019_majority_guess` | 14,611 | 269 | 191 | core table |
+| `obidzinski_2025_math4speed` | 456 | 114 | 4 | 120 s, 50 problems |
+| `obidzinski_2025_arithmetic` | 8,421 | 114 | 157 | core table |
+| `obidzinski_2025_number_memory` | 5,130 | 114 | 117 | core table |
+| `obidzinski_2025_dot_comparison` | 10,944 | 114 | 96 | core table |
+| `obidzinski_2025_math_reasoning` | 2,280 | 114 | 20 | core table |
+| `obidzinski_2025_math_selfconcept` | 456 | 114 | 4 | core table |
+
+- `obidzinski_2025_*`: built from the raw logs. Scores rebuilt from them equal the authors' file except 4 division, 1 dot and 3 reasoning scores. One old sentence was keyed wrongly in some versions of the program; with the right key all 114 memory scores match.
+- `tiokhin_2019_*`: grids are the same, in the same order, for every player; few players reached the late ones.
+- Item text: not shipped. `obidzinski_2025_math_selfconcept` uses SDQ III statements (published instrument, no grant found); the Polish reasoning problems and sentences are in the logs (columns `quest`, `stimuli`). `tiokhin_2019_*` items are colour grids.
+- Five more deposits have data worth having but state no licence: see `license_blocked_candidates.csv`. The largest is osf.io/py83d.
