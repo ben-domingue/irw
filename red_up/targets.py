@@ -248,10 +248,10 @@ def newest_shard(targets: list[Target]) -> Target:
 #: with shard 12 at 966; left unpinned, so new tables go to shard 13.
 #: 2026-12-26: item_response_warehouse_14 (5zgg) registered with shard 13 at 990
 #: tables; still unpinned, so new tables go to shard 14.
-#: 2026-12-26: item_response_warehouse_15 (72gb) registered with shard 14 at 919
-#: tables in its draft; pinned to shard 14 until that is full. Then set this back
-#: to None, or pass --dataset item_response_warehouse_15.
-CORE_DEFAULT: str | None = "item_response_warehouse_14"
+#: 2026-12-27: item_response_warehouse_15 (72gb) and item_response_warehouse_16
+#: (cnee) registered, with shard 14 at 988 tables in its draft; unpinned, so new
+#: tables go to shard 16.
+CORE_DEFAULT: str | None = None
 
 
 def core_target(targets: list[Target]) -> Target:
