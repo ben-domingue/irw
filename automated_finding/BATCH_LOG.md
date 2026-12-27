@@ -30817,3 +30817,28 @@ Rejected mostly because the file holds totals or summary tables only, or animal 
 - `prentice_2023_guppy_detour`, `fowlerfinn_2016_treehopper_preference`: no wording.
 
 **QC:** `irw-validate --profile upload` has no failure on 29/29. Item text: 6/6 PASS on `validate_items.R`; audit 4 PASS, 2 WARN (children, pets and child care were skipped by people who have none). 5 rows added to the rights register.
+
+## 2026-12-26d — `human_review` rows of the two 2026-12-26 sweeps: 9 tables from 6 deposits (#4100)
+
+Read the 50 rows of `human_review_figshare_2026-12-26.csv` (22), `human_review_zenodo_2026-12-26.csv` (11) and `human_review_repos_2026-12-26b.csv` (17).
+
+| Result | Rows |
+|---|---|
+| Built | 6 (9 tables): dryad t76hdr88q, dryad 8645, zenodo 14920238, figshare 22044404, zenodo 14904164, zenodo 23686268 |
+| Already built | 2: zenodo 24948157 (`anonymous_2026_ad_avoidance`), zenodo 25625184 (`setiawati_2026_genai_crafting`) |
+| No licence | 1: osf nt254, 491 people, in `license_blocked_candidates.csv` |
+| Rejected | 41: reviews, codebooks, model output, interview coding, physical measurements, or under 100 people |
+
+- `bunce_2025_emotion_norms` follows the stimulus-norming form: `id` is the word, `rater` the person. It is in `stimulus_norms`, `word_norms` and `continuous_response`.
+- `korcz_2024_green_visits`: the answers are text and the order is ours. "Weekends only" is put below "1-2 times a week" because people who chose it visit less often by the other three questions.
+- `grace_2011_cricket_song_preference`: some 2004 females were run twice; `wave` numbers the run.
+
+**Item text:**
+- `bunce_2025_emotion_attribution`: shipped (column headings; only the ends of the 0-100 scale are labelled).
+- `korcz_2024_green_visits`: shipped (sheet Question code; English only, the survey was in Poland).
+- `bunce_2025_emotion_norms`, `bunce_2025_emotion_familiarity`: not shipped -- the codes are the dimensions and the words; the exact questions are not in the deposit.
+- `caretto_2026_rmeq`, `caretto_2026_seasonality`: held -- Italian wording is in the sheet Domande; published questionnaires with no grant found (two register rows added).
+- `ding_2023_theory_of_mind`: not shipped -- task names only.
+- `grace_2011_cricket_song_preference`, `manet_2025_hen_detour`: no wording.
+
+**QC:** `irw-validate --profile upload` has no failure on 9/9. Item text: 2/2 PASS on `validate_items.R` and on the audit.

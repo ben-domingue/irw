@@ -664,6 +664,9 @@ budi_2026_biospheric_concern,core,data/budi_2026_environmental_concern.py,2026-1
 budi_2026_egoistic_concern,core,data/budi_2026_environmental_concern.py,2026-12-08
 budi_2026_pro_env_self_identity,core,data/budi_2026_environmental_concern.py,2026-12-08
 budi_2026_sustainable_consumption_int,core,data/budi_2026_environmental_concern.py,2026-12-08
+bunce_2025_emotion_attribution,core,data/bunce_2025_emotion_words.py,2026-12-26
+bunce_2025_emotion_familiarity,core,data/bunce_2025_emotion_words.py,2026-12-26
+bunce_2025_emotion_norms,core,data/bunce_2025_emotion_words.py,2026-12-26
 burro_2021_pldq8,cov,data/covariance/pmc_article_tables_bg.py,2026-12-17
 burt_1915_emotions11,cov,data/covariance/pilot_rpackages.R,2026-11-17
 cabrerapommiez_2023_lecdis,core,data/national_exams_3498/cabrerapommiez_2023_lecdis.py,2026-11-25
@@ -738,6 +741,8 @@ carballo_2026_ps,core,data/carballo_2026_tactical_leadership.py,2026-11-25
 carballo_2026_sl,core,data/carballo_2026_tactical_leadership.py,2026-11-25
 carballo_2026_tc,core,data/carballo_2026_tactical_leadership.py,2026-11-25
 carcaustohuamani_2026_imevid7,cov,data/covariance/pmc_article_tables_at.py,2026-11-19
+caretto_2026_rmeq,core,data/caretto_2026_obesity_chronotype.py,2026-12-26
+caretto_2026_seasonality,core,data/caretto_2026_obesity_chronotype.py,2026-12-26
 carneiro_2015_ves13,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
 carrillolabella_2026_autonomy,core,data/carrillolabella_2026_genai_scaffolding.py,2026-11-28
 carrillolabella_2026_data_literacy,core,data/carrillolabella_2026_genai_scaffolding.py,2026-11-28
@@ -1098,6 +1103,7 @@ dimaro_2024_angola_math,core,data/national_exams_3498/dimaro_2024_angola.py,2026
 dimaro_2024_angola_math_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
 dimaro_2024_angola_portuguese,core,data/national_exams_3498/dimaro_2024_angola.py,2026-12-18
 dimaro_2024_angola_portuguese_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
+ding_2023_theory_of_mind,core,data/ding_2023_theory_of_mind.py,2026-12-26
 ding_2026_ai_dependence,core,data/ding_2026_authenticity_ai.py,2026-11-25
 ding_2026_authenticity_offline,core,data/ding_2026_authenticity_ai.py,2026-11-25
 ding_2026_authenticity_online,core,data/ding_2026_authenticity_ai.py,2026-11-25
@@ -1465,6 +1471,7 @@ gonzalezgarcia_2026_perfection_s2,core,data/gonzalezgarcia_2026_coach_behaviour.
 gonzalezluna_2026_distributed_leadership,core,data/gonzalezluna_2026_ei_leadership.py,2026-12-08
 gonzalezluna_2026_emotional_intelligence,core,data/gonzalezluna_2026_ei_leadership.py,2026-12-08
 gottfried_2019_bdi2,core,data/gottfried_2019_bdi2.py,2026-12-24
+grace_2011_cricket_song_preference,core,data/grace_2011_cricket_song_preference.py,2026-12-26
 grace_2026_concentration,core,data/grace_2026_live_commerce.py,2026-11-23
 grace_2026_enjoyment,core,data/grace_2026_live_commerce.py,2026-11-23
 grace_2026_entertainment,core,data/grace_2026_live_commerce.py,2026-11-23
@@ -2523,6 +2530,7 @@ koka_2019_pecontrol16,cov,data/covariance/pmc_article_tables_al.py,2026-11-19
 komarc_2020_sport_motivation,core,data/komarc_2020_sport_motivation.py,2026-12-25
 konishi_2019_dualtask,core,data/confidence_db/confidence_db_perception_n50.R,2026-11-23
 koo_2022_hostileattrib7,cov,data/covariance/pmc_article_tables_aw.py,2026-11-19
+korcz_2024_green_visits,core,data/korcz_2024_green_visits.py,2026-12-26
 kornelia_2026_brand_trust,core,data/kornelia_2026_florist_ewom.py,2026-11-23
 kornelia_2026_ewom,core,data/kornelia_2026_florist_ewom.py,2026-11-23
 kornelia_2026_key_opinion_leader,core,data/kornelia_2026_florist_ewom.py,2026-11-23
@@ -2886,6 +2894,8 @@ lodeiros_2025_customer_engagement,core,data/lodeiros_2025_banking_csr.py,2026-12
 lodeiros_2025_satisfaction,core,data/lodeiros_2025_banking_csr.py,2026-12-08
 lodeiros_2025_service_quality,core,data/lodeiros_2025_banking_csr.py,2026-12-08
 lodeiros_2025_trust,core,data/lodeiros_2025_banking_csr.py,2026-12-08
+loenneker_2025_math4speed,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26
+loenneker_2025_ttr,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26
 loera_2016_usersupport4,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
 loera_2016_usersupportburnout5,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
 logistics_ghrm_2025_gca,core,data/logistics_ghrm_2025_green_motivation.py,2026-12-08
@@ -3030,6 +3040,7 @@ mandagie_2026_ce,core,data/mandagie_2026_content_authenticity.py,2026-12-08
 mandagie_2026_pca,core,data/mandagie_2026_content_authenticity.py,2026-12-08
 mandagie_2026_pi,core,data/mandagie_2026_content_authenticity.py,2026-12-08
 mandera_2020_ecp,core,data/mandera_2020_ecp.py,2026-11-27
+manet_2025_hen_detour,core,data/manet_2025_hen_detour.py,2026-12-26
 manley_2018_coach_mental_toughness,core,data/manley_2018_thai_athletes.py,2026-12-26
 manley_2018_narq,core,data/manley_2018_thai_athletes.py,2026-12-26
 manley_2018_rses,core,data/manley_2018_thai_athletes.py,2026-12-26
@@ -5699,5 +5710,3 @@ zuniga_2026_filter_filter_use,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_purchase_int,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_skepticism,core,data/zuniga_2026_beauty_filter.py,2026-12-08
-loenneker_2025_math4speed,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26
-loenneker_2025_ttr,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26

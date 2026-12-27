@@ -74,3 +74,18 @@ for r, side in ((1, 0), (7, 1)):  # the end points are the two words
     d.loc[m, "option_text"] = d.loc[m, "item"].map(lambda k: g[k][side])
     d.loc[m, "option_text_translated"] = d.loc[m, "item"].map(lambda k: e[k][side])
 d.to_csv(f"{OUT}/{t}__items.csv", index=False)
+
+# Emotions attributed to two groups (0-100 slider, only the ends are labelled): the column heading is the question
+h = [str(v).strip() for v in pd.read_excel(src("r3", "infrahumanization_experiment.xlsx"), header=None).iloc[1]]
+code = {}
+for i, q in enumerate(h[26:98]):
+    group, word = re.fullmatch(r"How strongly do you think (Christians|Muslims) typically feel (?:feels )?(\w+)\?", q).groups()
+    code[f"{'most' if i < 40 else 'least'}_{group.lower()}_{word}"] = q.replace("feel feels", "feel")
+build("bunce_2025_emotion_attribution", "Emotion attribution ratings, Christians and Muslims", code,
+      {v: {0: "Not at all", 100: "Very strongly"}.get(v) for v in range(101)})
+
+# Visits to green areas and forests: sheet "Question code" gives each question by its code, in English (asked in Polish)
+q = pd.read_excel(src("r4", "forests.xlsx"), sheet_name="Question code")
+q = dict(zip(q["Question code"], q["Question"]))
+build("korcz_2024_green_visits", "Frequency of visits to green and forest areas", {c: q[c] for c in ("A1", "A2", "A3", "A4")},
+      dict(enumerate(["never", "weekends only", "1-2 times a week", "3-4 times a week", "5-6 times a week", "every day"])), language="Polish")
