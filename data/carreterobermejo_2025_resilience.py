@@ -8,7 +8,7 @@
 # Students in Spain in an experimental study on resilience and well-being. The file has 255 rows, of which 124 repeat another row on every column; one row of each is kept, 131 people.
 # Five instruments, item codes as in the file: R1-R29 psychological well-being (the total is bienestarTOTAL; 1-6), PANAS1-PANAS20 (1-5), TEI1-TEI30 trait emotional intelligence (1-7; the total is IERASGO), RO1-RO9 and R010 (written with a zero in the file) self-esteem (1-4; the total is AUTOESTIMA), RE1-RE14 resilience (1-7; the total is RESILIENCIA).
 # Cells outside those ranges (8, 22, 33, 77 and similar) are dropped as typing errors. Totals are left out. Rows that repeat an earlier row on every answer (three or more different values) are left out. The file does not say whether any item was reversed, and no recoded copies are present.
-# Item text: not shipped -- no variable labels; value labels only on condition, gender and course.
+# Item text: not shipped -- no variable labels; value labels only on condition, gender and course. Rosenberg: the item order could not be established (see itemtext_provenance.csv).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
