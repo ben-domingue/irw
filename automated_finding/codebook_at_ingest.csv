@@ -1034,6 +1034,7 @@ blaszyk_2023_tipi,core,https://data.mendeley.com/public-files/datasets/x2rxtpzg4
 blauberger_2025_sanctions_bg,conj,https://dataverse.harvard.edu/api/access/datafile/13130463,2026-10-09
 blauberger_2025_sanctions_hu,conj,https://dataverse.harvard.edu/api/access/datafile/13130463,2026-10-09
 blauberger_2025_sanctions_pl,conj,https://dataverse.harvard.edu/api/access/datafile/13130463,2026-10-09
+blom_2019_sf36,core,none,2026-12-26
 blotner_2026_bes,core,none,2026-10-21
 blotner_2026_hexaco60,core,none,2026-10-21
 blotner_2026_lsrp,core,none,2026-10-21
@@ -1095,6 +1096,9 @@ bottesi_2019_pswq,core,none,2026-10-21
 bottesi_2019_sps,core,none,2026-10-21
 bottesi_2019_ww37,core,none,2026-10-21
 bouhnik_2017_genetic_testing_attitudes,core,none,2026-12-25
+bouman_2017_trauma_fim,core,none,2026-12-26
+bouman_2017_trauma_hads,core,none,2026-12-26
+bouman_2017_trauma_sf36,core,none,2026-12-26
 bowen_2023_nuclear_strikes,conj,https://dataverse.harvard.edu/api/access/datafile/5720437,2026-10-07
 bozoyan_2016_trust_vignettes,core,none,2026-12-26
 brabcova_2018_epilepsy_stigma,core,none,2026-12-23
@@ -1102,6 +1106,9 @@ bracic_2023_judge_fairness,conj,https://dataverse.harvard.edu/api/access/datafil
 bradley_2020_animal_attitude,core,none,2026-12-25
 bradley_2020_animal_mind,core,none,2026-12-25
 bradley_2020_animal_purpose,core,none,2026-12-25
+braekman_2018_mode_ghq12,core,none,2026-12-26
+braekman_2018_mode_scl90r,core,none,2026-12-26
+braekman_2018_mode_vitality,core,none,2026-12-26
 bramastya_2026_environmental_concern,core,none,2026-11-27
 bramastya_2026_environmental_knowledge,core,none,2026-11-27
 bramastya_2026_green_merchant_trust,core,none,2026-11-27
@@ -1672,6 +1679,7 @@ chilton_2020_fdi_reciprocity_us,conj,none,2026-10-08
 chinvararak_2022_gad7,core,none,2026-11-08
 chinvararak_2022_mbi_gs,core,none,2026-11-08
 chinvararak_2022_phq9,core,none,2026-11-08
+chiu_2016_pss14,core,none,2026-12-26
 chiu_2025_perceived_control,core,none,2026-12-24
 chiu_2025_plastic_attitude,core,none,2026-12-24
 chiu_2025_plastic_intention,core,none,2026-12-24
@@ -2088,6 +2096,9 @@ diazgarcia_2018_oasis,core,none,2026-10-18
 diazgarcia_2018_panas,core,none,2026-10-18
 diazgarcia_2018_phq9,core,none,2026-10-18
 diazguerra_2024_uef1,core,none,2026-10-19
+dickinson_2017_sleep_epworth,core,none,2026-12-26
+dickinson_2017_sleep_gad7,core,none,2026-12-26
+dickinson_2017_sleep_rmeq,core,none,2026-12-26
 diehl_2025_campus_speakers,conj,https://osf.io/download/2r6av/,2026-10-09
 diessner_2026_welfare_deservingness,conj,none,2026-10-07
 dietrich_2023_welfare_priority,conj,none,2026-10-09
@@ -2163,6 +2174,7 @@ doherty_2019_party_chairs,conj,https://dataverse.harvard.edu/api/access/datafile
 doherty_2020_blame_inaction,conj,https://dataverse.harvard.edu/api/access/datafile/3452460,2026-10-14
 doi_2018_phq9,core,none,2026-12-25
 doidge_2019_vet_antimicrobials,conj,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0213855.s001,2026-10-08
+dolenc_2021_firstaid,core,none,2026-12-26
 dolenc_2021_online_teaching_attitude,core,https://zenodo.org/api/records/5797748/files/FODE_UM_Instrument_educators_SI_Dolenc-PlojVirtic-Sorgo(2020).pdf/content,2026-12-26
 dolenc_2021_online_teaching_ease_of_use,core,https://zenodo.org/api/records/5797748/files/FODE_UM_Instrument_educators_SI_Dolenc-PlojVirtic-Sorgo(2020).pdf/content,2026-12-26
 dolenc_2021_online_teaching_future_use,core,https://zenodo.org/api/records/5797748/files/FODE_UM_Instrument_educators_SI_Dolenc-PlojVirtic-Sorgo(2020).pdf/content,2026-12-26
@@ -3391,9 +3403,11 @@ hawks_2023_panas_na,core,https://zenodo.org/records/17347390/files/0003_hawks_co
 hawks_2023_panas_pa,core,https://zenodo.org/records/17347390/files/0003_hawks_codebook.pdf,2026-11-18
 hawlader_2021_postcovid_symptoms,core,none,2026-11-07
 hawlader_2021_whoqol_bref,core,none,2026-11-07
+hayashi_2017_msbs,core,none,2026-12-26
 hayashi_2024_nuclear_waste_site,conj,https://dataverse.harvard.edu/api/access/datafile/9267232,2026-10-08
 hazell_2022_aq,core,none,2026-11-02
 hazell_2022_iasmhs,core,none,2026-11-02
+hazzah_2017_lions,core,none,2026-12-26
 he_2024_excessive_celebrity_worship,core,none,2026-12-25
 he_2024_idol_worship,core,none,2026-12-25
 he_2026_aftersales_support,core,none,2026-12-26
@@ -7043,6 +7057,11 @@ ogunfowokan_2023_wb_stu_subj_norm,core,https://zenodo.org/records/10019951/files
 ogura_2022_partisan_labels,conj,https://dataverse.harvard.edu/api/access/datafile/5257951,2026-10-08
 ohmura_2022_covid_vaccination_lucid,conj,none,2026-10-08
 ohmura_2022_covid_vaccination_ycs,conj,none,2026-10-08
+ojeda_2016_pain_hads,core,none,2026-12-26
+ojeda_2016_pain_mmse,core,none,2026-12-26
+ojeda_2016_pain_mos_sleep,core,none,2026-12-26
+ojeda_2016_pain_sf12,core,none,2026-12-26
+ojeda_2016_pain_tym,core,none,2026-12-26
 okan_2019_cervical_leaflet_knowledge,core,https://osf.io/download/u9rh6/,2026-11-13
 okan_2019_numeracy,core,https://osf.io/download/u9rh6/,2026-11-13
 okan_2024_cervical_results_affect,core,https://osf.io/download/y6urw/,2026-11-13
@@ -9651,6 +9670,7 @@ silva_2026_calculus_efficacy,core,none,2026-12-26
 silva_2026_digital_technology,core,none,2026-12-26
 silva_2026_jss,core,none,2026-12-26
 simanjuntak_2026_waste_behavior,core,none,2026-11-25
+simon_2016_epilepsy,core,none,2026-12-26
 sinaga_2026_ca,core,https://zenodo.org/api/records/19720989/files/Survey%20Instrument.pdf/content,2026-12-23
 sinaga_2026_effort_expectancy,core,https://zenodo.org/api/records/19720989/files/Survey%20Instrument.pdf/content,2026-12-23
 sinaga_2026_facilitating_conditions,core,https://zenodo.org/api/records/19720989/files/Survey%20Instrument.pdf/content,2026-12-23
@@ -10855,6 +10875,9 @@ wan_sulaiman_2023_depression,core,none,2026-10-28
 wan_sulaiman_2023_resilience,core,none,2026-10-28
 wang_2016_cultural_orientation,core,none,2026-11-07
 wang_2018_driving_style,core,none,2026-12-25
+wang_2018_parkinson_panas,core,none,2026-12-26
+wang_2018_parkinson_pdq,core,none,2026-12-26
+wang_2018_parkinson_updrs_motor,core,none,2026-12-26
 wang_2021_enjoyment,core,none,2026-10-19
 wang_2021_grit_interest,core,none,2026-10-19
 wang_2021_grit_perseverance,core,none,2026-10-19

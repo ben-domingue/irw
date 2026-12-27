@@ -31191,3 +31191,31 @@ Shard 14's 919 tables all have dictionary, tags, codebook and script records; 16
 - **Held on rights:** `fan_2021_sme`, `an_2025_cosmetics`, `xiong_2024_transformation` (the articles say the scales are adapted or established), `hartmann_2026_clothing`, `vanderwesthuizen_2026_*`, `suryanegara_2026_omnichannel`, `perezortiz_2026_hiv`, `alkindi_2026_chatgpt_ease_of_use`; `maxfield_2026_sentence_interpretation` (origin of the sentences not stated).
 
 **QC:** `validate_items.R` 16/16 PASS, `irw-validate` nothing to report, `audit_batch.R` only the expected WARNs (no scoring key; mid-scale points without labels). Issues page: datapages/irw#532.
+
+## 2026-12-26n -- profiled leads on hand, reopened files: 23 tables from 11 deposits (#4100)
+
+The files of `leads/onhand_profiled_2026-12-25.csv` that the third group left open. PLOS ONE and PeerJ, all CC BY 4.0. 154,138 responses. Builder for the item text: `itemtext_verification/make_itemtext_leads_2026_12_26n.py`.
+
+| Tables | DOI | n | People | Item text |
+|---|---|---|---|---|
+| `blom_2019_sf36` | 10.1371/journal.pone.0226613 | 1 | 923 | shipped in English (RAND 36-Item Health Survey 1.0, free to use with credit). The SPSS labels hold part of the Norwegian wording, a translation with no grant found. |
+| `bouman_2017_trauma` | 10.1371/journal.pone.0170047 | 3 | 116 | shipped for the SF-36, in English (RAND 36-Item Health Survey 1.0, free to use with credit; the labels of the file say that R1 to R36 follow the English version). Not shipped for the FIM and the HADS, published instruments with no grant found. |
+| `braekman_2018_mode` | 10.1371/journal.pone.0197434 | 3 | 149 | not shipped -- the scales are published ones (GHQ-12, SCL-90-R, SF-36 vitality) and the file holds codes only. |
+| `chiu_2016_pss14` | 10.7717/peerj.2790 | 1 | 242 | not shipped -- the Perceived Stress Scale is a published instrument; the file has item codes only. |
+| `dickinson_2017_sleep` | 10.1371/journal.pone.0174367 | 3 | 256 | shipped for the GAD-7 (wording and answers in the file; free to use). Not shipped for the Epworth scale and the reduced morningness-eveningness questionnaire, published instruments with no grant found; the wording is in the file. |
+| `dolenc_2021_firstaid` | 10.1371/journal.pone.0255964 | 1 | 850 | shipped (English headings and answer lists in the file; the interviews were in Slovenian). |
+| `hayashi_2017_msbs` | 10.1371/journal.pone.0176565 | 1 | 155 | not shipped -- the file has item numbers only; some motives come from earlier inventories. |
+| `hazzah_2017_lions` | 10.1371/journal.pone.0170796 | 1 | 123 | not shipped -- the article prints a selection of the statements without the codes of the file. |
+| `ojeda_2016_pain` | 10.1371/journal.pone.0154240 | 5 | 326 | not shipped -- the TYM, the Mini-Mental test, the HADS, the SF-12 and the MOS sleep scale are published instruments with no grant found; the file has Spanish answer labels only. |
+| `simon_2016_epilepsy` | 10.1371/journal.pone.0150014 | 1 | 168 | shipped (the headings hold the English wording of the authors' own questions; the pupils read them in German). |
+| `wang_2018_parkinson` | 10.1371/journal.pone.0199886 | 3 | 105 | not shipped -- the PDQ-39, the PANAS and the UPDRS are published instruments; the file has short codes for the items. |
+
+- **Repeated answer rows:** `braekman_2018_mode_ghq12` has 22% repeats among varied rows. Most people give one of two answers to each of the 12 items, and over the 30 SCL-90-R items of the same people no row repeats, so it is kept. `ojeda_2016_pain_sf12` has 5.7%, with none on the HADS or the sleep scale.
+- **Checks against the source:** the shares of right answers in `dolenc_2021_firstaid` match Tables 2 and 3 of the article; the scores given to the text answers of `ojeda_2016_pain` add up to the file's own totals (HADS and Mini-Mental 326/326; TYM all but five people).
+- **`hazzah_2017_lions`:** only the block on killing lions is built. The shares that agree fit the article's Table 1 for that block; the other two blocks do not fit their statements.
+- **`blom_2019_sf36`:** 35 of 36 items. The column in the place of question 11 is a copy of question 10.
+- **Personal data:** `dickinson_2017_sleep` has headings for name and e-mail address with no entries; checked by the script. `hazzah_2017_lions`: clan, home area and interviewer not kept.
+- **Rejected:** 10.1371/journal.pone.0132421 (112 people, multiply imputed), 10.7717/peerj.17741 (8% repeated rows over ten items).
+- **Leads file:** 12 rows stay open (files to download again; one OSF, five Dryad).
+
+**QC:** `irw-validate --profile upload` has no failure on 23/23. Item text: 5/5 PASS on `validate_items.R`; 8 hold rows added to the rights register.
