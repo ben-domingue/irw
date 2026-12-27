@@ -31845,3 +31845,11 @@ Opened the OSF deposits behind the open leads of `repos_leads_2026-12-23c.csv` a
 - Permission requested by email 2026-12-27 for osf.io/py83d, osf.io/tszeg and osf.io/94pb3. The other leads without a licence were not asked.
 
 **Uploaded 2026-12-27 by Claude** (Ben, in-session): the backlog of 2026-12-26p to 2026-12-27f. 846 tables to the item_response_warehouse_15 draft (142 -> 988), 565 to the item_response_warehouse_16 draft (0 -> 565) and 243 item text tables to the irw_text_4 draft (698 -> 941), all row-count verified. A fresh listing of the drafts afterwards holds every file, no table is empty, and no table is in two of shards 13 to 16. Ben publishes.
+
+## 2026-12-27k -- 119 new terms on Zenodo, figshare, OSF and DataCite: search only (mode 3, #4100)
+
+- **Terms:** 41 untried terms were scouted; the 27 whose new hits were comparable to the controls or whose titles were survey or test data were run, with eight-language translations for 12 of them (119 terms in all). Harvard Dataverse still refuses requests. DataCite did not answer 12 terms and Zenodo 8; `search_terms_log.csv` names them.
+- **Found:** 1,230 deposits, 497 of them not triaged before. Triage: 2 good, 111 human_assistance, 298 without a usable file, 44 downloads failed (25 of them 404), 15 below the size floor, 15 not item responses, 4 with an ND licence, 4 flagged for personal data (3 are lists of articles), 3 errors, 1 over the size limit.
+- **Step 2b:** 54 recoverable_format, 21 human_review (archived), 20 worth_retrying, 8 aggregate_continuous, 8 not_item_response. No conjoint.
+- **Leads:** 109 rows in `leads/repos_leads_2026-12-27k.csv`: 103 unworked, 6 settled in an earlier leads file. None is cited in a data script or the dictionary yet.
+- **Not built:** Ben asked to keep these for later work, so that the uploads of 2026-12-27 could be closed.
