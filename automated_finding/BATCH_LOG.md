@@ -30785,7 +30785,7 @@ About 460 more deposits opened. Four more tables, uploaded 2026-12-26 by Claude 
 - Still owed: most of the 710 OSF links from papers (`https://osf.io` allows few anonymous requests an hour; a token would clear it), Harvard Dataverse, and Mendeley files.
 ## 2026-12-26d — count tables: PEERS free recall (#4135)
 
-OpenNeuro ds004395 v2.0.0 (CC0), handed over from the count search above. Built from the 3,633 behavioural event files of task `ltpFR`; script `data/kahana_2022_peers_recall.py`. Not uploaded yet.
+OpenNeuro ds004395 v2.0.0 (CC0), handed over from the count search above. Built from the 3,633 behavioural event files of task `ltpFR`; script `data/kahana_2022_peers_recall.py`. **Uploaded 2026-12-26 by Claude** (Ben: "ok merge and upload") to the item_response_warehouse_14 draft (77 -> 80), 3/3 row-count verified. Ben publishes.
 
 | Table | Responses | People | Items | Exposure |
 |---|---|---|---|---|
