@@ -3411,6 +3411,14 @@ herlina_2025_hl,core,none,2026-11-23
 herlina_2025_innovative_work,core,none,2026-11-23
 herlina_2025_kh,core,none,2026-11-23
 herlina_2025_ms,core,none,2026-11-23
+herlitz_2026_bfi2,core,https://osf.io/download/68a5c9ff008095da2bc7e4b3/,2026-12-26
+herlitz_2026_emotion_eyes,core,https://osf.io/download/68a5c9ff008095da2bc7e4b3/,2026-12-26
+herlitz_2026_face_memory,core,https://osf.io/download/68a5c9ff008095da2bc7e4b3/,2026-12-26
+herlitz_2026_interest_people,core,https://osf.io/download/68a5c9ff008095da2bc7e4b3/,2026-12-26
+herlitz_2026_interest_things,core,https://osf.io/download/68a5c9ff008095da2bc7e4b3/,2026-12-26
+herlitz_2026_line_angle,core,https://osf.io/download/68a5c9ff008095da2bc7e4b3/,2026-12-26
+herlitz_2026_mental_rotation,core,https://osf.io/download/68a5c9ff008095da2bc7e4b3/,2026-12-26
+herlitz_2026_verbal_fluency,core,https://osf.io/download/68a5c9ff008095da2bc7e4b3/,2026-12-26
 hernandez_martinez_2025_math_attitudes,core,none,2026-10-11
 hernandezamaro_2026_fcd,core,none,2026-11-10
 hernandezencuentra_2026_eheals,core,https://ndownloader.figshare.com/files/61363801,2026-10-19
@@ -4497,6 +4505,7 @@ kam_2016_ad_emotions,core,https://dataverse.harvard.edu/api/access/datafile/2809
 kamalov_2026_emigrant_aid,conj,none,2026-10-07
 kamaludin_2025_refrigerator_energy_label,conj,none,2026-10-14
 kamata_2022_orf_passages,core,https://github.com/kamataak/orfr/blob/HEAD/R/data.R,2026-12-26
+kamata_2022_orf_sentences,core,none,2026-12-26
 kamijo_2025_fairness,core,none,2026-11-28
 kamijo_2025_loyalty,core,none,2026-11-28
 kamijo_2025_machiavellianism,core,none,2026-11-28
@@ -5530,6 +5539,7 @@ lodeiros_2025_satisfaction,core,none,2026-12-08
 lodeiros_2025_service_quality,core,none,2026-12-08
 lodeiros_2025_trust,core,none,2026-12-08
 loenneker_2025_math4speed,core,none,2026-12-26
+loenneker_2025_math4speed_more,core,none,2026-12-26
 loenneker_2025_ttr,core,none,2026-12-26
 loewen_2019_depression_incumbent_ca,conj,https://dataverse.harvard.edu/api/access/datafile/3324192,2026-10-09
 loewen_2019_depression_incumbent_us,conj,https://dataverse.harvard.edu/api/access/datafile/3324185,2026-10-09
@@ -5802,6 +5812,7 @@ mairean_2026_police_humor,core,none,2026-12-26
 mairean_2026_police_sts,core,none,2026-12-26
 mairean_2026_police_whoqol,core,none,2026-12-26
 mak_2024_drm_recall,core,https://osf.io/p5jrh/files/osfstorage/662a94d880d25c1ba9f9198b,2026-12-26
+mak_2024_drm_words,core,https://osf.io/p5jrh/files/osfstorage/662a94d880d25c1ba9f9198b,2026-12-26
 makesh_2023_anger_expression,core,none,2026-12-23
 makesh_2023_driving_anger,core,none,2026-12-23
 makesh_2023_empathy,core,none,2026-12-23
@@ -6833,6 +6844,12 @@ oanh_2021_sssc,core,none,2026-11-09
 oanh_2024_ctsq,core,none,2026-11-09
 oanh_2024_gses,core,none,2026-11-09
 oanh_2024_psi,core,none,2026-11-09
+obidzinski_2025_arithmetic,core,none,2026-12-26
+obidzinski_2025_dot_comparison,core,none,2026-12-26
+obidzinski_2025_math4speed,core,none,2026-12-26
+obidzinski_2025_math_reasoning,core,none,2026-12-26
+obidzinski_2025_math_selfconcept,core,none,2026-12-26
+obidzinski_2025_number_memory,core,none,2026-12-26
 obrian_2025_doctor_choice,conj,https://dataverse.harvard.edu/api/access/datafile/10547355,2026-11-10
 ocal_2026_innovative_work,core,https://ndownloader.figshare.com/files/68350900,2026-11-23
 ocal_2026_micromanagement,core,https://ndownloader.figshare.com/files/68350900,2026-11-23
@@ -10130,6 +10147,8 @@ tinghog_2016_moral_dilemmas,core,none,2026-12-26
 tingley_2021_paris_reply,conj,https://dataverse.harvard.edu/api/access/datafile/4898253,2026-10-11
 tingley_2021_paris_shamers,conj,https://dataverse.harvard.edu/api/access/datafile/4898253,2026-10-11
 tingley_2021_paris_shaming,conj,https://dataverse.harvard.edu/api/access/datafile/4898253,2026-10-11
+tiokhin_2019_majority_guess,core,https://osf.io/download/zhqw9/,2026-12-26
+tiokhin_2019_tile_sampling,core,https://osf.io/download/zhqw9/,2026-12-26
 tipples_2019_bisection,core,https://osf.io/vrwjz,2026-11-25
 tirachini_2017_metro_crowding,conj,none,2026-10-14
 tiradocastro_2026_gender_affinity,conj,https://dataverse.harvard.edu/api/access/datafile/13592353,2026-10-08
