@@ -30784,7 +30784,7 @@ About 460 more deposits opened. Four more tables, uploaded 2026-12-26 by Claude 
 - Rejected: figshare 4499645 (scaled scores only). Blocked: osf tszeg (748 people, "No license").
 - Still owed: most of the 710 OSF links from papers (`https://osf.io` allows few anonymous requests an hour; a token would clear it), Harvard Dataverse, and Mendeley files.
 
-## 2026-12-26c — leads left by the two 2026-12-26 sweeps: 29 tables from 12 deposits (#4100)
+## 2026-12-26e — leads left by the two 2026-12-26 sweeps: 29 tables from 12 deposits (#4100)
 
 Opened the 129 rows still `unworked` in `leads/repos_leads_2026-12-26.csv` (103) and `leads/repos_leads_2026-12-26b.csv` (26). Every row now has a status and a reason in those files.
 
@@ -30818,7 +30818,7 @@ Rejected mostly because the file holds totals or summary tables only, or animal 
 
 **QC:** `irw-validate --profile upload` has no failure on 29/29. Item text: 6/6 PASS on `validate_items.R`; audit 4 PASS, 2 WARN (children, pets and child care were skipped by people who have none). 5 rows added to the rights register.
 
-## 2026-12-26d — `human_review` rows of the two 2026-12-26 sweeps: 9 tables from 6 deposits (#4100)
+## 2026-12-26f — `human_review` rows of the two 2026-12-26 sweeps: 9 tables from 6 deposits (#4100)
 
 Read the 50 rows of `human_review_figshare_2026-12-26.csv` (22), `human_review_zenodo_2026-12-26.csv` (11) and `human_review_repos_2026-12-26b.csv` (17).
 
