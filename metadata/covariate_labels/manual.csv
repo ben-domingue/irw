@@ -850,3 +850,9 @@ wolfs_2020_itat,cov_test_version,2,version 2,data/wolfs_2020_itat.py,Processed_D
 wolfs_2020_itat,cov_test_version,3,version 3,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
 janzing_2024_side_effects,cov_gender,1,male,data/janzing_2024_side_effects.py,Effectiveness_PITA_study_DEF.sav,Gender
 janzing_2024_side_effects,cov_gender,2,female,data/janzing_2024_side_effects.py,Effectiveness_PITA_study_DEF.sav,Gender
+degroot_2022_drawing_support,cov_language,1,Dutch(NL),data/degroot_2022_drawing_support.py,7.Readme.txt,UserLanguage
+degroot_2022_drawing_support,cov_language,2,English(EN),data/degroot_2022_drawing_support.py,7.Readme.txt,UserLanguage
+degroot_2022_drawing_support,cov_parent_gender,1,Female,data/degroot_2022_drawing_support.py,7.Readme.txt,Demoparentgender
+degroot_2022_drawing_support,cov_parent_gender,2,Male,data/degroot_2022_drawing_support.py,7.Readme.txt,Demoparentgender
+degroot_2022_drawing_support,cov_child_gender,1,Female,data/degroot_2022_drawing_support.py,7.Readme.txt,Demochildgender
+degroot_2022_drawing_support,cov_child_gender,2,Male,data/degroot_2022_drawing_support.py,7.Readme.txt,Demochildgender

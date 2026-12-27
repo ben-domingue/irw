@@ -83,6 +83,12 @@ MIN_COVERAGE = 0.5
 MAX_UNLABELLED_SHARE = 0.5
 
 NO_LABELS = "source file carries no value labels for this column"
+#: Ends the reason for a column of numbers. audit_gaps.py reads it as nothing owed.
+NOT_CODED = "not a coded categorical"
+#: Names of columns that hold a number whatever their range (cov_age, not cov_age_group),
+#: and cov_repeated_row, the 0/1 mark our own scripts add.
+NUMBER_NAME_RX = re.compile(r"(^cov|_)_?(age|years?|time_s|score|repeated_row)$", re.I)
+MAX_CODES = 20
 
 MISSING_RX = re.compile(
     r"^(missing|no answer|n/?a|na|refused|don'?t know|sin respuesta|sysmis|not asked|-?9+)$", re.I)
@@ -155,6 +161,8 @@ def add_manual(rows, record, manual, live):
         for m in ms:
             rows.append(dict(table=table, covariate=cov, code=norm(m["code"]), label=m["label"].strip()))
         m = ms[0]
+        # The harvest records the pair too, as having no labels in its file.
+        record[:] = [r for r in record if (r["table"], r["covariate"]) != (table, cov)]
         record.append(dict(table=table, covariate=cov, script=m["script"], source_column=m["source_column"],
                            status="included", reason=f"entered by hand from {m['source_file']} (manual.csv)",
                            n_codes=len(ms), n_labelled=len(ms), unlabelled_codes=""))
@@ -301,7 +309,7 @@ def assess(cov, info, labels, src_counts):
     """Decide one table x covariate pair. Returns (status, reason, unlabelled codes)."""
     vals = info.get("values")
     if vals is None:
-        return "excluded", f"{info.get('n_unique')} distinct values: not a coded categorical", []
+        return "excluded", f"{info.get('n_unique')} distinct values: {NOT_CODED}", []
     substantive = {k: v for k, v in labels.items() if not MISSING_RX.match(v)}
     if not substantive:
         return "excluded", "source labels mark missing values only", []
@@ -361,8 +369,8 @@ def build(logs, live, rules, script_dir, only=None):
                 if col is None:
                     # Always recorded: a pair dropped in silence made its table read
                     # as never_examined in audit_gaps.py, harvested or not.
-                    if vals is None:
-                        why = f"{info.get('n_unique')} distinct values: not a coded categorical"
+                    if vals is None or len(vals) > MAX_CODES or NUMBER_NAME_RX.search(cov):
+                        why = f"{info.get('n_unique') or len(vals)} distinct values: {NOT_CODED}"
                     elif not why.startswith("ambiguous"):
                         why = NO_LABELS
                     record.append(dict(table=table, covariate=cov, script=f"data/{b}.py", source_column="",
