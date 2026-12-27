@@ -30785,18 +30785,17 @@ About 460 more deposits opened. Four more tables, uploaded 2026-12-26 by Claude 
 - Still owed: most of the 710 OSF links from papers (`https://osf.io` allows few anonymous requests an hour; a token would clear it), Harvard Dataverse, and Mendeley files.
 ## 2026-12-26d — count tables: PEERS free recall (#4135)
 
-OpenNeuro ds004395 v2.0.0 (CC0), handed over from the count search above. Built from the 6,102 behavioural event files of tasks `ltpFR` and `ltpFR2`; script `data/kahana_2022_peers_recall.py`. Not uploaded yet.
+OpenNeuro ds004395 v2.0.0 (CC0), handed over from the count search above. Built from the 3,633 behavioural event files of task `ltpFR`; script `data/kahana_2022_peers_recall.py`. Not uploaded yet.
 
 | Table | Responses | People | Items | Exposure |
 |---|---|---|---|---|
-| `kahana_2022_peers1_recall` | 25,305 | 237 | 16 | 16 words, 75 s |
-| `kahana_2022_peers2_recall` | 15,316 | 166 | 14 | 16 words, 75 s |
-| `kahana_2022_peers3_recall` | 12,832 | 156 | 16 | 16 words, 75 s |
-| `kahana_2022_peers4_recall` | 59,170 | 127 | 24 | 24 words, 75 s |
+| `kahana_2022_peers1_recall` | 25,305 | 237 | 4 | 16 words, 75 s |
+| `kahana_2022_peers2_recall` | 15,304 | 166 | 5 | 16 words, 75 s |
+| `kahana_2022_peers3_recall` | 12,832 | 156 | 4 | 16 words, 75 s |
 
-- An item is a list's position in the session, not its content; `wave` is the session.
-- Experiments 1-3 share one task name and are split by session number and lists per session. The logged arithmetic times give the five distractor conditions of Experiment 2 in the paper's numbers.
+- **Ben's ruling 2026-12-26:** the item is the condition a list was studied under, not its position in the session. Position is a trial index (`trial_number`). Better to lose a large table that does not fit than to bend the standard.
+- So there is no table for Experiment 4 (`ltpFR2`, 59,170 lists): its only list condition has two levels, under the three-item floor. Experiment 5 (`VFFR`) has no recall of single lists.
+- Experiments 1-3 share one task name and are split by session number and lists per session. The logged arithmetic times give the five distractor conditions of Experiment 2 in the paper's numbers. One session with no arithmetic log is dropped.
 - `cov_recall_instruction` (Experiment 3) is inferred from the session schedule. It gives the paper's 60 standard-recall people (96 externalized, against 92 in the paper).
-- 23 lists at the end of three Experiment 4 sessions have no recall event of any kind and are dropped. Other empty lists are kept as 0.
-- Experiment 5 (`VFFR`) has no recall of single lists, so there is no table.
-- Item text: none; the items are list positions.
+- Item text: none; the items are list conditions.
+- Not built: word-level 0/1 recall (item = the word), which would also cover Experiment 4. It is a separate job and not count data.
