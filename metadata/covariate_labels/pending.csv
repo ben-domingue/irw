@@ -379,107 +379,30 @@ yin_2026_socialmedia_seller,cov_income,2,2001-5000元
 yin_2026_socialmedia_seller,cov_income,3,5001-7000元
 yin_2026_socialmedia_seller,cov_income,4,7001-9000元
 yin_2026_socialmedia_seller,cov_income,5,9001元及以上
-yuan_2026_sportstourism_effects,cov_firm_place,1,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,2,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,3,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,4,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,5,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,6,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,7,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,8,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,9,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,10,[institution name withheld]
-yuan_2026_sportstourism_effects,cov_firm_place,11,[institution name withheld]
 yuan_2026_sportstourism_effects,cov_firm_size,1,大型企业（职工>500人）
 yuan_2026_sportstourism_effects,cov_firm_size,2,中型企业（职工100-500人）
 yuan_2026_sportstourism_effects,cov_firm_size,3,小型企业（职工100-10人）
 yuan_2026_sportstourism_effects,cov_firm_size,4,微型企业（职工＜10人）
-yuan_2026_sportstourism_firms,cov_firm_place,1,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,2,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,3,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,4,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,5,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,6,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,7,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,8,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,9,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,10,[institution name withheld]
-yuan_2026_sportstourism_firms,cov_firm_place,11,[institution name withheld]
 yuan_2026_sportstourism_firms,cov_firm_size,1,大型企业（职工>500人）
 yuan_2026_sportstourism_firms,cov_firm_size,2,中型企业（职工100-500人）
 yuan_2026_sportstourism_firms,cov_firm_size,3,小型企业（职工100-10人）
 yuan_2026_sportstourism_firms,cov_firm_size,4,微型企业（职工＜10人）
-yuan_2026_sportstourism_government,cov_firm_place,1,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,2,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,3,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,4,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,5,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,6,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,7,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,8,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,9,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,10,[institution name withheld]
-yuan_2026_sportstourism_government,cov_firm_place,11,[institution name withheld]
 yuan_2026_sportstourism_government,cov_firm_size,1,大型企业（职工>500人）
 yuan_2026_sportstourism_government,cov_firm_size,2,中型企业（职工100-500人）
 yuan_2026_sportstourism_government,cov_firm_size,3,小型企业（职工100-10人）
 yuan_2026_sportstourism_government,cov_firm_size,4,微型企业（职工＜10人）
-yuan_2026_sportstourism_problems,cov_firm_place,1,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,2,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,3,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,4,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,5,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,6,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,7,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,8,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,9,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,10,[institution name withheld]
-yuan_2026_sportstourism_problems,cov_firm_place,11,[institution name withheld]
 yuan_2026_sportstourism_problems,cov_firm_size,1,大型企业（职工>500人）
 yuan_2026_sportstourism_problems,cov_firm_size,2,中型企业（职工100-500人）
 yuan_2026_sportstourism_problems,cov_firm_size,3,小型企业（职工100-10人）
 yuan_2026_sportstourism_problems,cov_firm_size,4,微型企业（职工＜10人）
-yuan_2026_sportstourism_resources,cov_firm_place,1,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,2,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,3,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,4,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,5,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,6,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,7,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,8,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,9,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,10,[institution name withheld]
-yuan_2026_sportstourism_resources,cov_firm_place,11,[institution name withheld]
 yuan_2026_sportstourism_resources,cov_firm_size,1,大型企业（职工>500人）
 yuan_2026_sportstourism_resources,cov_firm_size,2,中型企业（职工100-500人）
 yuan_2026_sportstourism_resources,cov_firm_size,3,小型企业（职工100-10人）
 yuan_2026_sportstourism_resources,cov_firm_size,4,微型企业（职工＜10人）
-yuan_2026_sportstourism_staff,cov_firm_place,1,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,2,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,3,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,4,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,5,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,6,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,7,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,8,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,9,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,10,[institution name withheld]
-yuan_2026_sportstourism_staff,cov_firm_place,11,[institution name withheld]
 yuan_2026_sportstourism_staff,cov_firm_size,1,大型企业（职工>500人）
 yuan_2026_sportstourism_staff,cov_firm_size,2,中型企业（职工100-500人）
 yuan_2026_sportstourism_staff,cov_firm_size,3,小型企业（职工100-10人）
 yuan_2026_sportstourism_staff,cov_firm_size,4,微型企业（职工＜10人）
-yuan_2026_sportstourism_technology,cov_firm_place,1,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,2,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,3,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,4,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,5,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,6,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,7,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,8,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,9,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,10,[institution name withheld]
-yuan_2026_sportstourism_technology,cov_firm_place,11,[institution name withheld]
 yuan_2026_sportstourism_technology,cov_firm_size,1,大型企业（职工>500人）
 yuan_2026_sportstourism_technology,cov_firm_size,2,中型企业（职工100-500人）
 yuan_2026_sportstourism_technology,cov_firm_size,3,小型企业（职工100-10人）
