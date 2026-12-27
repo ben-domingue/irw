@@ -31036,3 +31036,34 @@ All are PLOS ONE articles with the data as supporting information, CC BY 4.0. 41
 - **Personal data:** one file holds postal codes (`saw_2015_parks`) and one hospital visit numbers (`ye_2015_prosthesis`); neither is used.
 
 **QC:** `irw-validate --profile upload` has no failure on 102/102. Item text: 5/5 PASS on `validate_items.R`.
+
+## 2026-12-26l — profiled leads on hand, third group: 73 tables from 17 deposits (#4100)
+
+PLOS ONE supporting information, Zenodo and figshare, all CC BY 4.0. 1,093,454 responses. Builder for the item text: `itemtext_verification/make_itemtext_leads_2026_12_26l.py`.
+
+| Tables | DOI | n | People | Item text |
+|---|---|---|---|---|
+| `heinimaki_2026_teachers` | 10.5281/zenodo.22081410 | 22 | 6,545 | shipped for stress, digital_skills, interaction, remote_teaching, satisfaction and changes (the deposit's scale documentation gives Finnish and English wording by variable name, no source named). Not shipped for the other tables, which use published scales with no grant found; their wording is in the same workbook. |
+| `walecki_2026_hmd` | 10.5281/zenodo.24157188 | 3 | 118 | shipped (the column headings hold the wording and the cells the answer labels; the questionnaire is the author's own). |
+| `lajoie_2022_sewer` | 10.1371/journal.pone.0275075 | 4 | 3,083 | shipped for awareness and support (the article's S1 file; the data file's own recoded copies, such as AirPollution for Q3.1_1, name each item). Not shipped for privacy, a published scale with no grant found, nor for self_other, where the file does not tie codes to wording; both are in S1 in the order of the codes. |
+| `felsberg_2025_vr` | 10.1371/journal.pone.0320215 | 5 | 658 | not shipped -- the statements head the columns; they belong to the ADOPT-VR2, used with the authors' permission, and no grant for others was found. |
+| `sun_2026_sleep` | 10.1371/journal.pone.0356270 | 1 | 201 | not shipped -- codes only; the GSAQ is a published instrument and the article's S1 file holds the wording, no grant found. |
+| `geiger_2024_bodychecking` | 10.1371/journal.pone.0316190 | 6 | 179 | not shipped -- codes only; the scales are published instruments with no grant found. |
+| `mbuthia_2020_tb` | 10.1371/journal.pone.0240457 | 2 | 208 | not shipped -- the stigma items are a published scale (Van Rie et al.) with no grant found; the file holds item codes that abridge the statements. |
+| `perezortiz_2026_hiv` | 10.5281/zenodo.19711940 | 3 | 211 | not shipped -- the SPSS variable labels hold the Spanish wording; whether the scales are the authors' own or published ones is not stated on the deposit. |
+| `caetanosantos_2024_interview` | 10.5281/zenodo.11528510 | 4 | 100 | not shipped -- the codebook has the wording; the scales are published instruments (LSAS, STAI, PANAS) with no grant found. |
+| `olszanecka_2026_seniors` | 10.5281/zenodo.18995995 | 7 | 379 | shipped for trust, thermometer and vote_motives (SPSS variable and value labels, Polish). Not shipped for wellbeing, nat_narcissism and populism, published scales with no grant found, nor for engagement, whose source is not stated and whose labels are damaged (the letters 'nie' are replaced by '2'). |
+| `mamanibenito_2026_early_relations` | 10.5281/zenodo.19872801 | 1 | 995 | not shipped -- the headings hold only the instruction. |
+| `reckersdroog_2018_priorities` | 10.1371/journal.pone.0198761 | 1 | 261 | not shipped -- codes only in the file; the 14 statements are in Table 1 of the article, without the codes. |
+| `iyer_2026_ehealth_literacy` | 10.6084/m9.figshare.30995812 | 1 | 213 | not shipped -- the statements head the columns; they are the eHEALS (Norman & Skinner 2006), on hold in the rights register. |
+| `zhang_2019_leadership` | 10.1371/journal.pone.0225706 | 3 | 247 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `suryanegara_2026_omnichannel` | 10.6084/m9.figshare.32356992 | 3 | 230 | not shipped -- the wording heads the columns; the deposit does not say whether the scales are published ones. |
+| `bozoyan_2016_trust_vignettes` | 10.1371/journal.pone.0149542 | 1 | 116 | not shipped -- the vignettes are described in Table 1 of the article; the full German wording is not in the deposit. |
+| `karimi_2026_entrepreneurship` | 10.1371/journal.pone.0348903 | 6 | 190 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+
+- **Item text:** 14 tables: six of `heinimaki_2026_teachers`, three of `walecki_2026_hmd`, two of `lajoie_2022_sewer`, three of `olszanecka_2026_seniors`. 8 hold rows added to the rights register.
+- **`heinimaki_2026_teachers`:** six anonymous surveys that cannot be linked, so each answer sheet is its own id and `cov_survey` gives the survey. The numbering of the stress sources changed between surveys, so the item codes name the source. The influence items were stored the other way round in spring 2020 and are turned. In autumn 2022 the digital skills columns ask about interaction skills (SPSS labels) and form their own table.
+- **Columns left out:** `zhang_2019_leadership`: in the sheet for Thailand RL21-RL25 and MI1-MI5 hold the same answers, so both sets are missing there and moral identity is not built. `perezortiz_2026_hiv`: quality of life (five pairs of neighbouring rows with different ages hold the same 35 answers) and the unkeyed knowledge questions. `mbuthia_2020_tb`: 23 questions coded 0/1 with no key. `lajoie_2022_sewer`: confidence questions whose codes do not match the questionnaire.
+- **Leads file:** 17 rows shipped, 44 rejected, 1 skipped for personal data, 25 still open (13 files to download again, 11 to read again, 1 without a download address). Reasons are in the `note` column. 23 of the rejected rows are further waves of the GREI series.
+
+**QC:** `irw-validate --profile upload` has no failure on 73/73. Item text: 14/14 PASS on `validate_items.R`.
