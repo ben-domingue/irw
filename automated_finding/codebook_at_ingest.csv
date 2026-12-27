@@ -2693,6 +2693,7 @@ ghasemy_2021_poly_work_motivation,core,none,2026-10-09
 ghasemy_2025_ipanas_sf,core,none,2026-10-19
 ghekiere_2022_housing_discrimination,core,none,2026-10-30
 gherghina_2024_clientelism_romania,conj,none,2026-11-10
+ghita_2026_word_encryption,core,none,2026-12-26
 ghosh_2020_cas,core,none,2026-10-18
 ghosh_2020_jaws,core,none,2026-10-18
 ghosh_2020_ocs,core,none,2026-10-18
@@ -4237,6 +4238,10 @@ kadlera_2025_pops,core,none,2026-11-23
 kadlera_2025_ppis,core,none,2026-11-23
 kage_2019_elect_politician,conj,https://dataverse.harvard.edu/api/access/datafile/12515434,2026-10-09
 kage_2019_promote_politician,conj,https://dataverse.harvard.edu/api/access/datafile/12515434,2026-10-09
+kahana_2022_peers1_recall,core,https://s3.amazonaws.com/openneuro.org/ds004395/sub-LTP063/ses-0/beh/sub-LTP063_ses-0_task-ltpFR_beh.json,2026-12-26
+kahana_2022_peers2_recall,core,https://s3.amazonaws.com/openneuro.org/ds004395/sub-LTP063/ses-0/beh/sub-LTP063_ses-0_task-ltpFR_beh.json,2026-12-26
+kahana_2022_peers3_recall,core,https://s3.amazonaws.com/openneuro.org/ds004395/sub-LTP063/ses-0/beh/sub-LTP063_ses-0_task-ltpFR_beh.json,2026-12-26
+kahana_2022_peers4_recall,core,https://s3.amazonaws.com/openneuro.org/ds004395/sub-LTP093/ses-3/beh/sub-LTP093_ses-3_task-ltpFR2_beh.json,2026-12-26
 kahraman_2026_bai,core,none,2026-10-10
 kahraman_2026_zbi,core,none,2026-10-10
 kalenyuk_2026_barriers,core,none,2026-11-28
@@ -4251,6 +4256,7 @@ kam_2015_tipi,core,none,2026-10-15
 kam_2016_ad_emotions,core,https://dataverse.harvard.edu/api/access/datafile/2809491,2026-10-19
 kamalov_2026_emigrant_aid,conj,none,2026-10-07
 kamaludin_2025_refrigerator_energy_label,conj,none,2026-10-14
+kamata_2022_orf_passages,core,https://github.com/kamataak/orfr/blob/HEAD/R/data.R,2026-12-26
 kamijo_2025_fairness,core,none,2026-11-28
 kamijo_2025_loyalty,core,none,2026-11-28
 kamijo_2025_machiavellianism,core,none,2026-11-28
@@ -5223,6 +5229,8 @@ lodeiros_2025_customer_engagement,core,none,2026-12-08
 lodeiros_2025_satisfaction,core,none,2026-12-08
 lodeiros_2025_service_quality,core,none,2026-12-08
 lodeiros_2025_trust,core,none,2026-12-08
+loenneker_2025_math4speed,core,none,2026-12-26
+loenneker_2025_ttr,core,none,2026-12-26
 loewen_2019_depression_incumbent_ca,conj,https://dataverse.harvard.edu/api/access/datafile/3324192,2026-10-09
 loewen_2019_depression_incumbent_us,conj,https://dataverse.harvard.edu/api/access/datafile/3324185,2026-10-09
 loewen_2019_depression_open_ca,conj,https://dataverse.harvard.edu/api/access/datafile/3324192,2026-10-09
@@ -5464,6 +5472,7 @@ mairean_2024b_lec,core,none,2026-10-18
 mairean_2024c_bce,core,none,2026-10-18
 mairean_2024c_des,core,none,2026-10-18
 mairean_2024c_ices,core,none,2026-10-18
+mak_2024_drm_recall,core,https://osf.io/p5jrh/files/osfstorage/662a94d880d25c1ba9f9198b,2026-12-26
 makesh_2023_anger_expression,core,none,2026-12-23
 makesh_2023_driving_anger,core,none,2026-12-23
 makesh_2023_empathy,core,none,2026-12-23
@@ -5629,6 +5638,7 @@ martinezlopez_2020_interest,core,none,2026-12-08
 martinezlopez_2020_trust,core,none,2026-12-08
 martineztomas_2026_pseudoword_ld,core,https://osf.io/download/m2bgw/,2026-11-27
 martini_2021_good_politician,conj,none,2026-10-07
+martini_2025_word_recall,core,none,2026-12-26
 maruyama_2023_madagascar_math,core,https://dataverse.harvard.edu/api/access/datafile/7120464,2026-11-04
 marveli_2026_brand_perception,core,https://zenodo.org/records/20419368/files/codebook_hff_survey.pdf,2026-11-21
 marveli_2026_brand_trust,core,https://zenodo.org/records/20419368/files/codebook_hff_survey.pdf,2026-11-21
@@ -6279,6 +6289,7 @@ nguyen_2026_student_wellbeing,core,none,2026-10-18
 nguyen_2026_teacher_responsibility,core,none,2026-10-18
 nguyen_2026_urine_sanitation,conj,none,2026-11-10
 nhanes_phq9,core,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DPQ_I.htm,2026-12-16
+nhanes_word_recall,core,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/CFQ_G.htm,2026-12-26
 nicholson_2023_paediatric_care,conj,https://zenodo.org/api/records/6572717/files/Parent_Decision_Making_DCE_Survey.docx/content,2026-10-09
 nicholson_crotty_2021_psm,core,none,2026-10-09
 nicoli_2025_defense_union,conj,none,2026-10-07
@@ -6820,6 +6831,8 @@ plohl_2025_media_literacy,core,none,2026-10-28
 plohl_2025_pdtq_climate,core,none,2026-10-28
 plohl_2025_pdtq_immigration,core,none,2026-10-28
 plohl_2025_trust,core,none,2026-10-28
+poldrack_2016_letter_fluency,core,https://s3.amazonaws.com/openneuro.org/ds000030/phenotype/dkefs.json,2026-12-26
+poldrack_2016_word_recall,core,https://s3.amazonaws.com/openneuro.org/ds000030/phenotype/cvlt.json,2026-12-26
 polgahecimovich_2021_admissions,conj,https://dataverse.harvard.edu/api/access/datafile/3256917,2026-10-08
 polgahecimovich_2021_faculty,conj,https://dataverse.harvard.edu/api/access/datafile/3256917,2026-10-08
 polin_2026_crt,core,https://ndownloader.figshare.com/files/71745574,2026-11-25
@@ -8517,6 +8530,7 @@ sanchezgarcia_2025_sd4,core,none,2026-10-02
 sanchezgarcia_2025_vassip_bfi2s,core,none,2026-10-02
 sanchezmoreno_2024_loneliness,core,none,2026-10-18
 sanchezmoreno_2024_social_support,core,none,2026-10-18
+sandkuhler_2023_word_recall,core,https://osf.io/xpwkc/files/osfstorage/6845f453b89b583bc4539289,2026-12-26
 sanz_martos_2024_stai_state,core,none,2026-10-09
 sanz_martos_2024_stai_trait,core,none,2026-10-09
 sanzmartos_2023_nursing_knowledge,core,none,2026-11-28
@@ -10964,13 +10978,3 @@ zuniga_2026_filter_filter_use,core,none,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,none,2026-12-08
 zuniga_2026_filter_purchase_int,core,none,2026-12-08
 zuniga_2026_filter_skepticism,core,none,2026-12-08
-ghita_2026_word_encryption,core,none,2026-12-26
-kamata_2022_orf_passages,core,https://github.com/kamataak/orfr/blob/HEAD/R/data.R,2026-12-26
-loenneker_2025_math4speed,core,none,2026-12-26
-loenneker_2025_ttr,core,none,2026-12-26
-nhanes_word_recall,core,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/CFQ_G.htm,2026-12-26
-poldrack_2016_letter_fluency,core,https://s3.amazonaws.com/openneuro.org/ds000030/phenotype/dkefs.json,2026-12-26
-mak_2024_drm_recall,core,https://osf.io/p5jrh/files/osfstorage/662a94d880d25c1ba9f9198b,2026-12-26
-martini_2025_word_recall,core,none,2026-12-26
-poldrack_2016_word_recall,core,https://s3.amazonaws.com/openneuro.org/ds000030/phenotype/cvlt.json,2026-12-26
-sandkuhler_2023_word_recall,core,https://osf.io/xpwkc/files/osfstorage/6845f453b89b583bc4539289,2026-12-26
