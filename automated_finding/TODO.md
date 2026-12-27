@@ -7,7 +7,7 @@ Full write-up in `BATCH_LOG.md` (2026-12-26p). CSVs in `~/irw-wt/sweep-1226e/aut
 - [ ] Ben publishes shard 15.
 - [ ] Upload `janzing_2024_side_effects` (`irw_output/batch3/`) to the next draft of shard 15, after that release.
 - [ ] Upload the 18 item text tables to irw_text_4 after Ben has published its present draft; then fill in `uploaded`.
-- [ ] Ruling: may the Statistics Canada literacy test of 1989 ship (doi:10.5683/SP3/QTOJLZ)? The record states the Statistics Canada Open Licence and also Data Liberation Initiative conditions.
+- [x] Statistics Canada literacy test of 1989 (doi:10.5683/SP3/QTOJLZ): left out for now (ben-domingue, 2026-12-26). The record states the Statistics Canada Open Licence and also Data Liberation Initiative conditions.
 - [ ] 58 `unworked` rows in `leads/repos_leads_2026-12-26e.csv`: 40 Mendeley files and 11 Dataverse files need a person with a browser.
 - [ ] Item-text issues page: one entry for the 11 `fouqueray_2024_*` tables (sentence in `public_note`).
 

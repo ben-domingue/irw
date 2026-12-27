@@ -31325,6 +31325,6 @@ The first 120 of 638 articles in `leads/plos_leads_2026-10-30.csv` whose supplem
 - **Scales left out:** `guilera_2021_procrastination`: the Irrational Procrastination Scale and the BFI-44 are stored with reversed items already turned, without saying which. `tempelaar_2021_personality`: three self-efficacy items whose codes do not match their labels.
 - **Not built:** doi:10.21950/A5KLNV (1,009 children, robotics and AI): about 600 children share their answers to all 14 questions with others, 261 of them one pattern.
 
-- **Statistics Canada:** doi:10.5683/SP3/QTOJLZ (1989 literacy test, 9,455 people, 48 scored results) is not built. The record states an open licence and also other licence conditions; it needs a ruling.
+- **Statistics Canada:** doi:10.5683/SP3/QTOJLZ (1989 literacy test, 9,455 people, 48 scored results) is not built. The record states an open licence and also other licence conditions; ben-domingue left it out for now (2026-12-26).
 
 **QC:** `irw-validate --profile upload` has no failure on 142/142. Item text: 18/18 PASS on `validate_items.R` and `audit_batch.R`.
