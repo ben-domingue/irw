@@ -31702,6 +31702,16 @@ Read the open rows of the leads files that sit on Dryad (345 leads) and the 26 l
 - **Rights:** eleven new hold rows (physician trust and empathy, collective self-esteem and fan identity, restorativeness of sounds, Six Americas, FERUS, DMSQ, WLEIS, Impact of Event, PACIC and CSSES, QUIP-RS, PedsQL fatigue). The Rosenberg scale ships.
 - **Tags corrected:** construct type of three tables of 27c (asthma control, EQ-5D, symptoms at work) from personality to physical health.
 
+## 2026-12-27e -- last open Dryad leads: 29 tables from one deposit (#4100)
+
+Read the four Dryad leads that 27d left open. One builds: `clark_2023_memory_imagery` (10.5061/dryad.2v6wwpzt3, CC0, 217 people), 29 response tables (251,937 responses) and 11 item text tables, built by `itemtext_verification/make_itemtext_clark_2023_strategies.py`.
+
+- **What it holds:** eight questionnaires on imagery and memory; the Scene Construction Test, the Future Thinking Test and the Autobiographical Interview scored event by event; yes/no lists of the mental strategies used in 38 tests, put together in 11 tables.
+- **Not reversed:** items marked for reverse scoring are as answered. Their correlations with the other items are negative, as they should be.
+- **Not used:** totals, scaled copies, spatial coherence, strategy ranks, test totals and brain scan measures. The text of "Other Description" is not carried.
+- **Item text:** shipped for the 11 strategy tables (written for this study). Held for the eight questionnaires; the headings of the source have the wording. Seven new hold rows; the Plymouth questionnaire already had one. The trial scores have short names only.
+- **Closed without tables:** kprr4xhft (29 and 31 people), 3tx95x6dp (brain scan measures), 0p2ngf285 (national health survey variables). No Dryad lead of these files is open now.
+
 ## 2026-12-26u -- Dataverse deposits an old bug had skipped: 142 tables from 41 deposits (mode 3, #4100)
 
 635 Dataverse deposits stood in the seen ledger as "no usable file" from before the file listing was fixed. They were dropped from the ledger and read again. 1,529,921 responses.
@@ -31766,7 +31776,7 @@ Read the open rows of the leads files that sit on Dryad (345 leads) and the 26 l
 
 **QC:** `irw-validate --profile upload` has no failure on 142/142. Item text: 18/18 PASS on `validate_items.R` and `audit_batch.R`.
 
-## 2026-12-27e -- OSF with the 83 non-English terms it had refused: no table (mode 3, #4100)
+## 2026-12-27g -- OSF with the 83 non-English terms it had refused: no table (mode 3, #4100)
 
 - **Search:** the 83 Portuguese, Indonesian, Turkish, Polish and Russian terms of 2026-12-26i that OSF had blocked. All 83 were answered. OSF is searched by tag only, and no Turkish, Polish or Russian term had a hit.
 - **Found:** 222 projects not seen before (a few of them came from the six terms OSF had answered on 2026-12-26). 81 have no licence, an unnamed one or an ND one; their files were not listed. For the other 141, every file in OSF storage was listed (not files on linked services such as GitHub or Google Drive).
