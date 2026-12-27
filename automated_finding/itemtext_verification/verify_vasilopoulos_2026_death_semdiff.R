@@ -2,7 +2,7 @@
 # the questionnaire prints no numbers. Check: the three pairs that name a plainly good and a plainly bad pole
 # under that order (Q1 pleasant-unpleasant, Q4 good-bad, Q7 sweet-sour) should agree with each other more than
 # they agree with the pairs that carry no such pole (Q2 big-small, Q3 fast-slow, Q9 noisy-calm).
-TABLE <- "vasilopoulos_2026_death_semantic_differential"
+TABLE <- "vasilopoulos_2026_death_semdiff"
 staged <- file.path("..", "irw_output", paste0(TABLE, ".csv"))
 if (!file.exists(staged)) staged <- file.path("irw_output", paste0(TABLE, ".csv"))
 d <- if (file.exists(staged)) read.csv(staged) else as.data.frame(irw::irw_fetch(TABLE))

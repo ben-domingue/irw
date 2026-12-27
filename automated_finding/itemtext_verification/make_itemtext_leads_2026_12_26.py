@@ -63,7 +63,7 @@ EN = """PLEASANT UNPLEASANT BIG SMALL FAST SLOW GOOD BAD STRONG WEAK ALIVE DEAD 
 IMPORTANT TRIVIAL YOUNG OLD""".split()
 pair = lambda w: {f"Q{i + 1}": (w[2 * i], w[2 * i + 1]) for i in range(12)}
 g, e = pair(GR), pair(EN)
-t = "vasilopoulos_2026_death_semantic_differential"
+t = "vasilopoulos_2026_death_semdiff"
 build(t, "Osgood semantic differential, meaning of death", {k: " - ".join(v) for k, v in g.items()}, dict.fromkeys(range(1, 8)), language="Greek",
       instructions="Η προκείμενη βαθμονόμηση αναφέρεται στη συσχέτιση που αποδίδεις στη σημασία της έννοιας ΘΑΝΑΤΟΣ με τα εννοιολογικά δίπολα που ακολουθούν.",
       instr_en="The scoring refers to the correlation you attribute to the meaning of DEATH with the conceptual dipoles that follow.",

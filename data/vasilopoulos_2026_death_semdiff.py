@@ -24,7 +24,7 @@ sys.path.insert(0, ROOT)
 from irw_validate._checks import run_qc  # noqa: E402
 
 OUT = os.path.join(ROOT, "automated_finding", "irw_output")
-CACHE = os.path.join(ROOT, "automated_finding", "runs", "raw_cache", "vasilopoulos_2026_death_semantic_differential")
+CACHE = os.path.join(ROOT, "automated_finding", "runs", "raw_cache", "vasilopoulos_2026_death_semdiff")
 FILES = {
     '01_Patients_Dataset.xlsx': ('https://ndownloader.figshare.com/files/66492530',
         '0659273b3e6e1dc6ddc97ae53b9c37715c7e4f31a3af8fc0b7c2c1878d131b13'),
@@ -96,7 +96,7 @@ def main():
     d = pd.concat(parts, ignore_index=True)
     d["cov_age"] = d["Age"]
     d["cov_gender"] = d["Sex"].map({1: "male", 2: "female"})
-    write("vasilopoulos_2026_death_semantic_differential", d, [f"Q{i}" for i in range(1, 13)], [1, 2, 3, 4, 5, 6, 7],
+    write("vasilopoulos_2026_death_semdiff", d, [f"Q{i}" for i in range(1, 13)], [1, 2, 3, 4, 5, 6, 7],
           ["cov_group", "cov_age", "cov_gender"])
 
 
