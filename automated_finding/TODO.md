@@ -1,8 +1,8 @@
 # IRW Automated Finding — TODO
 
-## Third repos sweep 2026-12-26h, new languages (mode 3, 89 terms, #4100) — 149 tables, 74 item text tables
+## Third repos sweep 2026-12-26i, new languages (mode 3, 89 terms, #4100) — 149 tables, 74 item text tables
 
-Full write-up in `BATCH_LOG.md` (2026-12-26h). CSVs in `~/irw-wt/sweep-1226c/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+Full write-up in `BATCH_LOG.md` (2026-12-26i). CSVs in `~/irw-wt/sweep-1226c/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
 - [x] Uploaded 2026-12-26 by Claude: 149 tables (item_response_warehouse_14 draft) and 74 item text tables (irw_text_4 draft), row counts verified.
 - [ ] Publish the item_response_warehouse_14 draft, then the irw_text_4 draft (Ben).
 - [ ] Search OSF with the 83 terms it refused, and Harvard Dataverse with all 89 (`search_terms_log.csv`, 2026-12-26, `not_searched=`).
@@ -11,10 +11,18 @@ Full write-up in `BATCH_LOG.md` (2026-12-26h). CSVs in `~/irw-wt/sweep-1226c/aut
 - [ ] Item-text issues page: one entry for the 73 tables whose English was written by IRW (sentence in the `public_note` column of `itemtext_provenance.csv`).
 - [ ] Unicamp QNJTHA has six answer categories without an order: a candidate for the nominal tables.
 
-## Leads of 2026-12-25 (#4100) — 192 tables from 38 deposits, 35 item text tables
+## Profiled leads on hand, first group (#4100) — 277 tables from 57 deposits, 21 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26h). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] Uploaded 2026-12-26 by Claude: 277 tables (item_response_warehouse_14 draft) and 21 item text tables (irw_text_4 draft), row counts verified.
+- [ ] Ben: release both drafts.
+- [ ] Issues-page entry for `knopik_2023_climate` (English by IRW); text is in `public_note`.
+- [ ] 123 rows of `leads/onhand_profiled_2026-12-25.csv` still open.
+
+## Leads of 2026-12-25 (#4100) — 192 tables from 38 deposits, 27 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26g). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
-- [x] Uploaded 2026-12-26 by Claude: 192 tables (item_response_warehouse_14 draft) and 35 item text tables (irw_text_4 draft).
+- [x] Uploaded 2026-12-26 by Claude: 192 tables (item_response_warehouse_14 draft) and 27 item text tables (irw_text_4 draft); 8 `latif_2024_hotel_brand_*` item text tables were taken off the draft again (adapted scales, held).
 - [ ] Ben: release both drafts.
 - [ ] Issues-page entry for `candra_2026_cosmetics_*` and `rumangkit_2025_audit_ai_*` (English by IRW); text is in `public_note`.
 - [ ] 41 rows of `leads/repos_leads_2026-12-25.csv` still open: OSF, Dryad (API), one file too large, one refused by its host.
