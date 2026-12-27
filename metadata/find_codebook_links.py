@@ -128,6 +128,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import http.client
 import io
 import json
 import os
@@ -331,7 +332,7 @@ def get(url: str, host: str, method: str = "GET", tries: int = 5):
                 time.sleep(min(120, 10 * 2 ** attempt))
                 continue
             return e.code, None
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+        except (urllib.error.URLError, http.client.HTTPException, OSError, json.JSONDecodeError) as e:
             if attempt < tries - 1:
                 time.sleep(10 * (attempt + 1))
                 continue
@@ -357,7 +358,7 @@ def get_raw(url: str, host: str, tries: int = 3, accept: str = "*/*"):
                 time.sleep(15 * (attempt + 1))
                 continue
             return e.code, None
-        except (urllib.error.URLError, TimeoutError):
+        except (urllib.error.URLError, http.client.HTTPException, OSError):
             if attempt < tries - 1:
                 time.sleep(10)
                 continue
@@ -917,7 +918,7 @@ def get_capped(url: str, host: str, cap: int = SUPP_CAP, timeout: int = 180,
                 time.sleep(30 * (attempt + 1))
                 continue
             return e.code, None
-        except (urllib.error.URLError, TimeoutError, OSError):
+        except (urllib.error.URLError, http.client.HTTPException, OSError):
             if attempt < tries - 1:
                 time.sleep(15)
                 continue
@@ -1156,7 +1157,7 @@ def readme_text(link: dict, cache: Dict[str, str], offline: bool) -> Optional[st
                 continue
             cache[link["url"]] = ""     ##e.g. a guestbook-gated Dataverse file
             return ""
-        except (urllib.error.URLError, TimeoutError):
+        except (urllib.error.URLError, http.client.HTTPException, OSError):
             if attempt < 2:
                 time.sleep(10)
                 continue
