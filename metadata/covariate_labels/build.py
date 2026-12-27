@@ -82,6 +82,8 @@ MIN_COVERAGE = 0.5
 #: respondents in the column. Ruled on #3203 (2026-10-23).
 MAX_UNLABELLED_SHARE = 0.5
 
+NO_LABELS = "source file carries no value labels for this column"
+
 MISSING_RX = re.compile(
     r"^(missing|no answer|n/?a|na|refused|don'?t know|sin respuesta|sysmis|not asked|-?9+)$", re.I)
 # Covariate names that usually hold one institution per code.
@@ -339,8 +341,8 @@ def build(logs, live, rules, script_dir, only=None):
         reads, writes = load_log(log)
         lab, cnt = source_columns(reads)
         pres = column_presence(reads)
-        if not lab:
-            continue
+        if not reads:
+            continue  # the hook saw no labelled file opened: this log settles nothing
         for table, w in sorted(writes.items()):
             if table not in live:
                 continue
@@ -357,10 +359,16 @@ def build(logs, live, rules, script_dir, only=None):
                     continue
                 col, why = pick_source(cov, vals or [], lab, src) if vals is not None else (None, "")
                 if col is None:
-                    if why.startswith("ambiguous"):
-                        record.append(dict(table=table, covariate=cov, script=f"data/{b}.py", source_column="",
-                                           status="excluded", reason=why, n_codes=len(vals or []),
-                                           n_labelled=0, unlabelled_codes=""))
+                    # Always recorded: a pair dropped in silence made its table read
+                    # as never_examined in audit_gaps.py, harvested or not.
+                    if vals is None:
+                        why = f"{info.get('n_unique')} distinct values: not a coded categorical"
+                    elif not why.startswith("ambiguous"):
+                        why = NO_LABELS
+                    record.append(dict(table=table, covariate=cov, script=f"data/{b}.py", source_column="",
+                                       status="excluded", reason=why,
+                                       n_codes=info.get("n_unique") if vals is None else len(vals),
+                                       n_labelled=0, unlabelled_codes=""))
                     continue
                 labels = lab[col]
                 status, reason, unl = assess(cov, info, labels, cnt.get(col))
@@ -401,6 +409,20 @@ def read_csv(path):
         return []
     with open(path, encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
+
+
+def carry_over(rows, record, old_rows, old_record, live):
+    """Keep the committed rows of live tables this build has nothing on.
+
+    Harvest logs are machine-local, so a table harvested elsewhere has no log
+    here; rebuilding without this would delete its labels. Returns the tables kept."""
+    have = {r["table"] for r in record}
+    kept = {r["table"] for r in old_record if r["table"] in live} - have
+    rows += [r for r in old_rows if r["table"] in kept]
+    record += [r for r in old_record if r["table"] in kept]
+    rows.sort(key=lambda r: (r["table"], r["covariate"], code_key(r["code"])))
+    record.sort(key=lambda r: (r["table"], r["covariate"]))
+    return kept
 
 
 def logged_tables(logs, stems):
@@ -454,6 +476,10 @@ def main(argv=None):
         return
     rows, record, flagged = build(a.logs, live, rules, REPO / "data")
     add_manual(rows, record, read_manual(HERE / "manual.csv"), live)
+    kept = carry_over(rows, record, read_csv(REPO / "metadata" / "covariate_labels.csv"),
+                      read_csv(HERE / "coverage.csv"), live)
+    if kept:
+        print(f"{len(kept)} table(s) with no harvest log here keep their committed rows")
     write_csv(a.out, rows, COLUMNS)
     write_csv(a.coverage, record, COVERAGE_COLUMNS)
     pairs = {(r["table"], r["covariate"]) for r in rows}
