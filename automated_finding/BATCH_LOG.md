@@ -31181,3 +31181,13 @@ PLOS ONE supporting information, Zenodo and figshare, all CC BY 4.0. 1,093,454 r
 - **Leads file:** 17 rows shipped, 44 rejected, 1 skipped for personal data, 25 still open (13 files to download again, 11 to read again, 1 without a download address). Reasons are in the `note` column. 23 of the rejected rows are further waves of the GREI series.
 
 **QC:** `irw-validate --profile upload` has no failure on 73/73. Item text: 14/14 PASS on `validate_items.R`.
+
+## 2026-12-26 -- Item text for shard 14 tables first left without a full check (#4100)
+
+Shard 14's 919 tables all have dictionary, tags, codebook and script records; 161 had item text. 49 tables from 12 scripts had wording at the source that an earlier pass had not matched, translated or traced. Checked now:
+
+- **Shipped, 16 tables** (irw_text_4 draft, 16/16 row-count verified): `yuan_2025_fooddelivery_*` (7), `lin_2022_shortvideo_{value,satisfaction,loyalty,repurchase}`, `alkindi_2026_chatgpt_{legal_csr,privacy_concern,trust}` (English by the IRW), `manavopoulos_2025_pb_{local_government,process}`.
+- **Held on order:** `lin_2022_shortvideo_{content,experience}`: article Table 1 gives the wording of IMV1-3 and UE1-3 in another order than the S1 questionnaire and the data columns.
+- **Held on rights:** `fan_2021_sme`, `an_2025_cosmetics`, `xiong_2024_transformation` (the articles say the scales are adapted or established), `hartmann_2026_clothing`, `vanderwesthuizen_2026_*`, `suryanegara_2026_omnichannel`, `perezortiz_2026_hiv`, `alkindi_2026_chatgpt_ease_of_use`; `maxfield_2026_sentence_interpretation` (origin of the sentences not stated).
+
+**QC:** `validate_items.R` 16/16 PASS, `irw-validate` nothing to report, `audit_batch.R` only the expected WARNs (no scoring key; mid-scale points without labels). Issues page: datapages/irw#532.

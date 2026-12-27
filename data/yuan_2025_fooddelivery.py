@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0326617.s002
 # 222 users, 30 items; the code is the topic and a number.
-# Item text: not shipped -- the article's S2 file has the English wording, three statements for each topic and no codes; the match by order was not checked in this pass.
+# Item text: shipped (article S2 File, English; three statements for each topic, matched by order).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

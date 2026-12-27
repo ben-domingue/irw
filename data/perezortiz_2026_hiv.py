@@ -8,7 +8,7 @@
 # 217 men. Self-stigma: 1 totally agree to 5 totally disagree. Adherence: 1 never to 5 always. Happiness: 1 disagree to 6 totally agree. Some items run the other way and are as given.
 # The number before the dot in the variable name is the item code. The code 9 is no answer and is dropped.
 # Not built: the knowledge questions (true, false, don't know; no key) and the quality of life questions (five pairs of neighbouring rows with different ages hold the same 35 answers). Open answers are dropped.
-# Item text: not shipped -- the SPSS variable labels hold the Spanish wording; whether the scales are the authors' own or published ones is not stated on the deposit.
+# Item text: not shipped -- the SPSS variable labels hold the Spanish wording; adherence looks like the ARMS scale, and the source of the stigma and happiness scales was not found.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

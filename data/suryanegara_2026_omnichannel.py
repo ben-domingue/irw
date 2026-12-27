@@ -7,7 +7,7 @@
 # Codebook: https://ndownloader.figshare.com/files/66375971
 # 230 patients. 1 strongly disagree to 5 strongly agree. The item codes come from the deposit's second file, which has the same columns in the same order.
 # The facility and the free comments are not used.
-# Item text: not shipped -- the wording heads the columns; the deposit does not say whether the scales are published ones.
+# Item text: not shipped -- the wording heads the columns; the trust items look adapted from Chaudhuri & Holbrook (2001) and the others from published scales, and no grant was found.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
