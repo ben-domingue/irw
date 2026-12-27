@@ -31320,7 +31320,7 @@ From `leads/plos_leads_2026-10-30.csv`. PLOS ONE CC BY 4.0. 1,029,334 responses.
 
 ## 2026-12-26q -- PLOS ONE backlog, third group: 56 tables from 30 articles (#4100)
 
-From `leads/plos_leads_2026-10-30.csv`. PLOS ONE CC BY 4.0. 328,170 responses. This finishes the articles whose files are attached to the article.
+From `leads/plos_leads_2026-10-30.csv`. PLOS ONE CC BY 4.0. 328,170 responses.
 
 | Tables | DOI | n | People | Item text |
 |---|---|---|---|---|
@@ -31361,6 +31361,6 @@ From `leads/plos_leads_2026-10-30.csv`. PLOS ONE CC BY 4.0. 328,170 responses. T
 - **Not built from these files:** the PIA items of `figatalamanca_2022_robo` (reliability .27); the knowledge questions of `sousa_2016_ponds` (no key); the second survey of `jeong_2020_hads` (patients cannot be matched); the second survey of 58 boys in `yount_2025_witness` (zeros throughout, no other data).
 - **Repeated answer rows** are common where most answers are the same (`yu_2020_paternal`, `yount_2025_witness`); no other deposit read over all its items has more than 7% among varied rows.
 - **Personal data:** 2968 columns screened, no names, e-mail addresses, IP addresses or dates of birth in the files built. Survey dates and texts on conditions and medicines are not kept. One article is skipped because its file has names.
-- **Leads:** every PLOS ONE row with a readable attached file now has a verdict; the reasons are in the leads file. What stays open there has its data in an outside repository, or an old Excel format that could not be read.
+- **Leads:** 545 rows have a verdict; the reasons are in the leads file. 248 stay open: 229 whose data file is in an outside repository, 15 with an attached file that was not opened (most of them very large), and 4 in an old Excel format that could not be read.
 
 **QC:** `irw-validate --profile upload` has no failure on 56/56. 16 hold rows added to the rights register.

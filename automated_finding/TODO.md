@@ -6,7 +6,7 @@ Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/run
 
 - [ ] Upload the 188 tables (132 + 56) to a new draft of item_response_warehouse_15 once its first version is published.
 - [ ] Then upload the 9 item text tables of 26p to a new draft of irw_text_4, after its release, and stamp `uploaded`.
-- [ ] 248 rows of `leads/plos_leads_2026-10-30.csv` still open: data in outside repositories, or old Excel files that could not be read.
+- [ ] 248 rows of `leads/plos_leads_2026-10-30.csv` still open: 229 with data in outside repositories, 15 attached files not opened yet, 4 old Excel files that could not be read.
 
 ## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
 
