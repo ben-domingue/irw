@@ -46,7 +46,7 @@ import sys
 import argparse
 import subprocess
 from collections import defaultdict
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 import requests
 import pandas as pd
@@ -340,12 +340,22 @@ def _dataverse_instance(url: str, doi: str) -> str:
 
 
 def _dataverse_files(url: str, doi: str) -> tuple:
-    pid = f"doi:{doi}" if doi else None
+    # The URL's own identifier first: `doi` is lowercased, and Telkom University's
+    # installation 404s on anything but the original case. It also covers
+    # installations that mint handles (BRIN: hdl:20.500.12690/...).
+    m = re.search(r"persistentId=((?:doi|hdl):[^&#]+)", unquote(url))
+    pid = m.group(1) if m else (f"doi:{doi}" if doi else None)
     if not pid:
         return [], "", []
     base = _dataverse_instance(url, doi)
     r = requests.get(f"{base}/api/datasets/:persistentId/",
                      params={"persistentId": pid}, headers=UA, timeout=30)
+    if getattr(r, "status_code", 200) == 404 and "/file.xhtml" in url and pid.count("/") >= 2:
+        # A file-level DOI (.../DATASET/FILE) has no file listing of its own;
+        # its dataset, one segment up, does.
+        r = requests.get(f"{base}/api/datasets/:persistentId/",
+                         params={"persistentId": pid.rsplit("/", 1)[0]},
+                         headers=UA, timeout=30)
     if r.headers.get("x-amzn-waf-action") == "challenge":
         raise SourceBlocked(
             f"dataverse.harvard.edu is behind an AWS WAF JS bot-challenge "
@@ -689,6 +699,13 @@ def _resolve_data_files_any_order(row: dict) -> tuple:
             # SURF/DANS and Scholars Portal/Borealis are Dataverse
             # installations; without these names they matched no branch at
             # all and fell through to the empty-list return below.
+            return _dataverse_files(url, doi)
+        if re.search(r"persistentId=(?:doi|hdl):", unquote(url)):
+            # Any Dataverse installation, whatever index surfaced it. DataCite
+            # rows carry ".../citation?persistentId=doi:..." and matched no
+            # branch here, so 135 of the 207 rows of the 2026-12-26 pt/id
+            # sweep (Unicamp, SciELO Data, Fiocruz, Telkom, ...) were retired
+            # as no_usable_file unopened.
             return _dataverse_files(url, doi)
         if src == "osf":
             return _osf_files(url)
