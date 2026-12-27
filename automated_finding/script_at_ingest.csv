@@ -332,6 +332,7 @@ anonymous_2026_social_media_ownership,core,data/anonymous_2026_ad_avoidance.py,2
 anonymous_2026_socs_s,core,data/anonymous_2026_inpatient_battery.py,2026-12-14
 anonymous_2026_time_scarcity,core,data/anonymous_2026_time_scarcity.py,2026-12-26
 anonymous_2026_wellbeing,core,data/anonymous_2026_inpatient_battery.py,2026-12-14
+antelman_2025_hiv_knowledge,core,data/antelman_2025_hiv_knowledge.py,2026-12-27
 ao_2023_teacherwellbeing7,cov,data/covariance/pmc_article_tables_ar.py,2026-11-19
 apsari_2025_risk_preference,core,data/apsari_2025_tax_compliance.py,2026-11-21
 apsari_2025_tax_compliance,core,data/apsari_2025_tax_compliance.py,2026-11-21
@@ -394,6 +395,10 @@ arruda_2025_open_education,core,data/arruda_2025_open_science.py,2026-12-26
 arruda_2025_open_science,core,data/arruda_2025_open_science.py,2026-12-26
 arruda_2025_open_science_rewards,core,data/arruda_2025_open_science.py,2026-12-26
 arruda_2025_research_metrics,core,data/arruda_2025_open_science.py,2026-12-26
+arthur_2022_ebola_knowledge,core,data/arthur_2022_ebola_liberia.py,2026-12-27
+arthur_2022_ebola_social_capital,core,data/arthur_2022_ebola_liberia.py,2026-12-27
+arthur_2022_ebola_trust_periods,core,data/arthur_2022_ebola_liberia.py,2026-12-27
+arthur_2022_ebola_trust_sources,core,data/arthur_2022_ebola_liberia.py,2026-12-27
 arum_2025_behavioral_intention,core,data/arum_2025_gopay_tam.py,2026-11-27
 arum_2025_perceived_ease_of_use,core,data/arum_2025_gopay_tam.py,2026-11-27
 arum_2025_perceived_usefulness,core,data/arum_2025_gopay_tam.py,2026-11-27
@@ -740,6 +745,7 @@ bethelmy_2019_sublimenature9,cov,data/covariance/pmc_article_tables_aq.py,2026-1
 bhatt_2025_dass21,core,data/bhatt_2025_parenting_mental_health.py,2026-12-24
 bhatt_2025_psdq,core,data/bhatt_2025_parenting_mental_health.py,2026-12-24
 bhatt_2025_rses,core,data/bhatt_2025_parenting_mental_health.py,2026-12-24
+bhatti_2025_field_course_confidence,core,data/bhatti_2025_field_course_confidence.py,2026-12-27
 bhutto_2024_env_literacy,core,data/bhutto_2024_organic_lithuania.py,2026-11-23
 bhutto_2024_env_self_identity,core,data/bhutto_2024_organic_lithuania.py,2026-11-23
 bhutto_2024_health_consciousness,core,data/bhutto_2024_organic_lithuania.py,2026-11-23
@@ -833,6 +839,9 @@ bratt_2026_discrimination_experiences,core,data/bratt_2026_discrimination_experi
 bratzke_2019_reproduction_e1,core,data/timing_db/timing_db.R,2026-11-25
 bratzke_2019_reproduction_e2,core,data/timing_db/timing_db.R,2026-11-25
 brena_2018_sharks,comps,data/competitions/brena_2018_sharks.py,2026-12-24
+brenkfranz_2016_dmsq,core,data/brenkfranz_2016_self_management.py,2026-12-27
+brenkfranz_2016_ecr,core,data/brenkfranz_2016_self_management.py,2026-12-27
+brenkfranz_2016_ferus,core,data/brenkfranz_2016_self_management.py,2026-12-27
 brennan_2015_rumination5,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
 brestovansky_2026_ethical_school_climate,core,data/brestovansky_2026_tepace_climate.py,2026-12-08
 brigham_1932_ability9,cov,data/covariance/pilot_rpackages.R,2026-11-17
@@ -998,6 +1007,9 @@ carley_2018_beer_activities,core,data/carley_2018_beer.py,2026-12-26
 carley_2018_beer_environment,core,data/carley_2018_beer_environment.py,2026-12-26
 carley_2018_beer_green_behavior,core,data/carley_2018_beer.py,2026-12-26
 carneiro_2015_ves13,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
+carreira_2021_physician_clothing,core,data/carreira_2021_white_coat.py,2026-12-27
+carreira_2021_physician_empathy,core,data/carreira_2021_white_coat.py,2026-12-27
+carreira_2021_physician_trust,core,data/carreira_2021_white_coat.py,2026-12-27
 carreterobermejo_2025_panas,core,data/carreterobermejo_2025_resilience.py,2026-12-26
 carreterobermejo_2025_resilience,core,data/carreterobermejo_2025_resilience.py,2026-12-26
 carreterobermejo_2025_rses,core,data/carreterobermejo_2025_resilience.py,2026-12-26
@@ -1078,6 +1090,8 @@ chandra_2026_mv_sie,core,data/chandra_2026_metaverse_adoption.py,2026-12-16
 chandra_2026_mv_tru,core,data/chandra_2026_metaverse_adoption.py,2026-12-16
 chandra_2026_switch_point_efficacy,core,data/chandra_2026_ai_ecrm.py,2026-11-21
 chang_2018_eheals8,cov,data/covariance/pmc_article_tables_ah.py,2026-11-18
+chang_2018_health_literacy_know,core,data/chang_2018_health_literacy_staff.py,2026-12-27
+chang_2018_health_literacy_practice,core,data/chang_2018_health_literacy_staff.py,2026-12-27
 chang_2021_hkpolstress14,cov,data/covariance/pmc_article_tables_al.py,2026-11-19
 chang_2026_jeju_altruistic,core,data/chang_2026_jeju.py,2026-12-26
 chang_2026_jeju_attitude,core,data/chang_2026_jeju.py,2026-12-26
@@ -1872,6 +1886,7 @@ foulkes_2017_apsd_cu,core,data/foulkes_2017_adolescents_battery.py,2026-12-26
 foulkes_2017_srqa,core,data/foulkes_2017_adolescents_battery.py,2026-12-26
 foulkes_2017_tipi,core,data/foulkes_2017_adolescents_battery.py,2026-12-26
 fowlerfinn_2016_treehopper_preference,core,data/fowlerfinn_2016_treehopper_preference.py,2026-12-26
+francis_2020_perceived_restoration,core,data/francis_2020_perceived_restoration.py,2026-12-27
 francisco_2023_eqvcpmdci8,cov,data/covariance/pmc_article_tables_au.py,2026-11-19
 franck_2026_migrant_control,core,data/franck_2026_migrant_emotions.py,2026-12-26
 franck_2026_migrant_emotions,core,data/franck_2026_migrant_emotions.py,2026-12-26
@@ -1881,6 +1896,8 @@ fransisca_2026_brand_credibility,core,data/fransisca_2026_co_branding.py,2026-11
 fransisca_2026_brand_equity,core,data/fransisca_2026_co_branding.py,2026-11-21
 fransisca_2026_brand_familiarity,core,data/fransisca_2026_co_branding.py,2026-11-21
 fransisca_2026_brand_fit,core,data/fransisca_2026_co_branding.py,2026-11-21
+frantz_2024_climate_efficacy,core,data/frantz_2024_climate_threat_efficacy.py,2026-12-27
+frantz_2024_climate_threat,core,data/frantz_2024_climate_threat_efficacy.py,2026-12-27
 frerichs_2025_se12gconfidence12,cov,data/covariance/pmc_article_tables_bl.py,2026-12-22
 frerichs_2025_se12gimportance12,cov,data/covariance/pmc_article_tables_bl.py,2026-12-22
 freudenthaler_2017_mindfulness5,cov,data/covariance/pmc_article_tables_bb.py,2026-12-17
@@ -1949,6 +1966,11 @@ gaspodini_2023_minority_stress,core,data/gaspodini_2023_lgbt.py,2026-12-26
 gaspodini_2023_outness,core,data/gaspodini_2023_lgbt.py,2026-12-26
 gaspodini_2023_victimization,core,data/gaspodini_2023_lgbt.py,2026-12-26
 gavrilova_2026_playadaptation12,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
+gazu_2025_leishmaniasis_body_parts,core,data/gazu_2025_leishmaniasis_kap.py,2026-12-27
+gazu_2025_leishmaniasis_breeding_places,core,data/gazu_2025_leishmaniasis_kap.py,2026-12-27
+gazu_2025_leishmaniasis_prevention,core,data/gazu_2025_leishmaniasis_kap.py,2026-12-27
+gazu_2025_leishmaniasis_signs,core,data/gazu_2025_leishmaniasis_kap.py,2026-12-27
+gazu_2025_leishmaniasis_treatments,core,data/gazu_2025_leishmaniasis_kap.py,2026-12-27
 gbade_2026_eg,core,data/gbade_2026_tax_compliance.py,2026-11-27
 gbade_2026_fl,core,data/gbade_2026_tax_compliance.py,2026-11-27
 gbade_2026_tax_compliance,core,data/gbade_2026_tax_compliance.py,2026-11-27
@@ -2476,6 +2498,9 @@ hollis_2021_author_recognition,core,data/hollis_2021_reading_critical_thinking.p
 hollis_2021_critical_thinking_disp,core,data/hollis_2021_reading_critical_thinking.py,2026-12-22
 hollis_2021_epistemic_orientation,core,data/hollis_2021_reading_critical_thinking.py,2026-12-22
 hollis_2021_narrative_transport,core,data/hollis_2021_reading_critical_thinking.py,2026-12-22
+holt_2022_mhr_benefits,core,data/holt_2022_my_health_record.py,2026-12-27
+holt_2022_mhr_optout_reasons,core,data/holt_2022_my_health_record.py,2026-12-27
+holt_2022_mhr_useful,core,data/holt_2022_my_health_record.py,2026-12-27
 holtrop_2020_fidelity8,cov,data/covariance/pmc_article_tables_as.py,2026-11-19
 holzinger_1937_bifactor14,cov,data/covariance/pilot_rpackages.R,2026-11-17
 holzinger_1939_grantwhite24,cov,data/covariance/pilot_rpackages.R,2026-11-17
@@ -3197,6 +3222,11 @@ jeon_2026_genai_use_intention,core,data/jeon_2026_genai.py,2026-12-16
 jeong_2020_hads,core,data/jeong_2020_hads.py,2026-12-26
 jeong_2022_nursing_professionalism,core,data/jeong_2022_nursing_professionalism.py,2026-12-26
 jeong_2022_nursing_psycap,core,data/jeong_2022_nursing_psycap.py,2026-12-26
+jetten_2016_collective_self_esteem,core,data/jetten_2016_group_identity.py,2026-12-27
+jetten_2016_gender_identity,core,data/jetten_2016_group_identity.py,2026-12-27
+jetten_2016_patriotism,core,data/jetten_2016_group_identity.py,2026-12-27
+jetten_2016_self_esteem,core,data/jetten_2016_group_identity.py,2026-12-27
+jetten_2016_team_identity,core,data/jetten_2016_group_identity.py,2026-12-27
 ji_2021_esuper6,cov,data/covariance/pmc_article_tables_au.py,2026-11-19
 ji_2024_environmental_concern,core,data/ji_2024_mindful_tourists.py,2026-11-27
 ji_2024_ethical_identity,core,data/ji_2024_mindful_tourists.py,2026-11-27
@@ -3400,6 +3430,10 @@ kilavlevin_2025_final,core,data/kilavlevin_2025_flipped_anatomy.py,2026-11-29
 kilavlevin_2025_session_rating,core,data/kilavlevin_2025_flipped_anatomy.py,2026-11-29
 kilic_2026_teacherclimate12,cov,data/covariance/pmc_article_tables_p.py,2026-11-18
 kim_2017_writing11,cov,data/covariance/batch_rpackages6.R,2026-12-24
+kim_2021_cancer_csses,core,data/kim_2021_cancer_survivor_care.py,2026-12-27
+kim_2021_cancer_gse,core,data/kim_2021_cancer_survivor_care.py,2026-12-27
+kim_2021_cancer_pacic,core,data/kim_2021_cancer_survivor_care.py,2026-12-27
+kim_2021_cancer_sf36,core,data/kim_2021_cancer_survivor_care.py,2026-12-27
 kim_2021_crane_habitat,conj,data/conjoint/kim_2021.R,2026-12-14
 kim_2025_caregivers_needs,core,data/kim_2025_caregivers_needs.py,2026-12-26
 kim_2025_caregivers_whoqol,core,data/kim_2025_caregivers_whoqol.py,2026-12-26
@@ -3488,6 +3522,8 @@ kristianingsih_2026_x2,core,data/kristianingsih_2026_genz_adaptability.py,2026-1
 kristianingsih_2026_y,core,data/kristianingsih_2026_genz_adaptability.py,2026-11-23
 kristianingsih_2026_z1,core,data/kristianingsih_2026_genz_adaptability.py,2026-11-23
 kristianingsih_2026_z2,core,data/kristianingsih_2026_genz_adaptability.py,2026-11-23
+kruger_2025_ai_attitudes,core,data/kruger_2025_public_sector_ai.py,2026-12-27
+kruger_2025_ai_management_support,core,data/kruger_2025_public_sector_ai.py,2026-12-27
 krutli_2016_allocation_fairness,core,data/krutli_2016_allocation_fairness.py,2026-12-25
 kucuksonmez_2026_cinema_genres,core,data/kucuksonmez_2026_cinema.py,2026-12-26
 kucuksonmez_2026_cinema_influences,core,data/kucuksonmez_2026_cinema.py,2026-12-26
@@ -4522,6 +4558,10 @@ morillosarto_2025_adolescentdistress5,cov,data/covariance/pmc_article_tables.py,
 moro_2013_serengeti_bushmeat,conj,data/conjoint/moro_2013.py,2026-12-24
 moros_2025_koospf11,cov,data/covariance/pmc_article_tables_n.py,2026-11-17
 morrison_2015_motivation11,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
+morrison_2019_climate_behaviour,core,data/morrison_2019_climate_survey.py,2026-12-27
+morrison_2019_climate_beliefs,core,data/morrison_2019_climate_survey.py,2026-12-27
+morrison_2019_climate_involvement,core,data/morrison_2019_climate_survey.py,2026-12-27
+morrison_2019_climate_policy,core,data/morrison_2019_climate_survey.py,2026-12-27
 morrison_2020_socialability5,cov,data/covariance/pmc_article_tables_be.py,2026-12-17
 mouraz_2025_school_inclusion,core,data/mouraz_2025_school_inclusion.py,2026-12-26
 moyo_2021_sweetpotato_gh_adv_community,rank,data/rankings/moyo_2021_sweetpotato_tricot.py,2026-12-24
@@ -5034,6 +5074,7 @@ pamungkas_2026_claims_self_efficacy,core,data/pamungkas_2026_claims.py,2026-12-2
 pamungkas_2026_claims_severity,core,data/pamungkas_2026_claims.py,2026-12-26
 pamungkas_2026_claims_si,core,data/pamungkas_2026_claims.py,2026-12-26
 pamungkas_2026_claims_trust,core,data/pamungkas_2026_claims.py,2026-12-26
+pan_2015_emotional_intelligence,core,data/pan_2015_emotional_intelligence.py,2026-12-27
 pan_2026_aniq,core,data/pan_2026_narrative_identity.py,2026-12-25
 pan_2026_cesd,core,data/pan_2026_narrative_identity.py,2026-12-25
 pan_2026_forbiddencity_aesthetics,core,data/pan_2026_forbiddencity.py,2026-12-26
@@ -5320,6 +5361,8 @@ prihatna_2026_usefulness,core,data/prihatna_2026_digital_payment.py,2026-11-21
 prike_2022_migration_drivers,conj,data/conjoint/prike_2022.R,2026-12-14
 prilyasinta_2025_balinese_attitudes,core,data/prilyasinta_2025_balinese_attitudes.py,2026-11-23
 prilyasinta_2025_parental_involvement,core,data/prilyasinta_2025_balinese_attitudes.py,2026-11-23
+pritchard_2024_macaque_general,core,data/pritchard_2024_macaque_personality.R,2026-12-27
+pritchard_2024_macaque_to_humans,core,data/pritchard_2024_macaque_personality.R,2026-12-27
 proano_2026_tax_attitude,core,data/proano_2026_tax_culture.py,2026-12-14
 proano_2026_tax_compliance,core,data/proano_2026_tax_culture.py,2026-12-14
 proano_2026_tax_efficiency,core,data/proano_2026_tax_culture.py,2026-12-14
@@ -5614,6 +5657,17 @@ rich_2021_hdrcare_jobsat,core,data/rich_2021_hdrcare.py,2026-12-26
 rich_2021_hdrcare_satisfaction,core,data/rich_2021_hdrcare.py,2026-12-26
 rich_2021_hdrcare_space,core,data/rich_2021_hdrcare.py,2026-12-26
 rich_2021_hdrcare_wayfinding,core,data/rich_2021_hdrcare.py,2026-12-26
+ridenhour_2022_covid_activities_before,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_activities_comfort,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_activities_now,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_contact_tracing,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_informed,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_media_use,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_social_influence,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_symptom_response,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_threat,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_trust_sources,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
+ridenhour_2022_covid_worry,core,data/ridenhour_2022_covid_rural_states.py,2026-12-27
 ridinger_2015_rmet,core,data/ridinger_2015_rmet.py,2026-12-26
 rienstra_2015_mpdq,core,data/rienstra_2015_mpdq.py,2026-12-26
 rienstra_2015_mpdq_pain,core,data/rienstra_2015_mpdq.py,2026-12-26
@@ -6162,6 +6216,8 @@ sheng_2024_cow_replacements,comps,data/competitions/sheng_2024_cow_replacements.
 sheng_2025_cow_lameness,comps,data/competitions/sheng_2025_cow_lameness.py,2026-12-24
 shi_2016_biatcoke5,cov,data/covariance/pmc_article_tables_bb.py,2026-12-22
 shi_2016_biatflowers5,cov,data/covariance/pmc_article_tables_bb.py,2026-12-22
+shi_2023_screen_time,core,data/shi_2023_adolescent_fitness.py,2026-12-27
+shi_2023_self_rated_fitness,core,data/shi_2023_adolescent_fitness.py,2026-12-27
 shi_2025_museum_authenticity,core,data/shi_2025_museum.py,2026-12-26
 shi_2025_museum_continuance,core,data/shi_2025_museum.py,2026-12-26
 shi_2025_museum_enjoyment,core,data/shi_2025_museum.py,2026-12-26
@@ -6181,6 +6237,13 @@ shi_2025_stroke_social_influence,core,data/shi_2025_stroke.py,2026-12-26
 shi_2025_stroke_usefulness,core,data/shi_2025_stroke.py,2026-12-26
 shi_2026_shoppingcircle5,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
 shirabe_2023_praqr2_10,cov,data/covariance/pmc_article_tables_af.py,2026-11-18
+shitu_2022_covid_barriers,core,data/shitu_2022_covid_health_belief.py,2026-12-27
+shitu_2022_covid_behavior,core,data/shitu_2022_covid_health_belief.py,2026-12-27
+shitu_2022_covid_benefits,core,data/shitu_2022_covid_health_belief.py,2026-12-27
+shitu_2022_covid_cues,core,data/shitu_2022_covid_health_belief.py,2026-12-27
+shitu_2022_covid_self_efficacy,core,data/shitu_2022_covid_health_belief.py,2026-12-27
+shitu_2022_covid_severity,core,data/shitu_2022_covid_health_belief.py,2026-12-27
+shitu_2022_covid_susceptibility,core,data/shitu_2022_covid_health_belief.py,2026-12-27
 shizuka_2015_dominance,comps,data/competitions/shizuka_2015_dominance.py,2026-12-24
 shnu_2024_el,core,data/shnu_2024_knowledge_hiding.py,2026-12-08
 shnu_2024_knowledge_hiding,core,data/shnu_2024_knowledge_hiding.py,2026-12-08
@@ -6256,6 +6319,7 @@ slobodin_2025_brief_a,core,data/slobodin_2025_adhd_emotion.py,2026-12-25
 slobodin_2025_ders16,core,data/slobodin_2025_adhd_emotion.py,2026-12-25
 slobodin_2025_panas,core,data/slobodin_2025_adhd_emotion.py,2026-12-25
 slobodin_2025_tas20,core,data/slobodin_2025_adhd_emotion.py,2026-12-25
+small_2026_ai_draft_challenges,core,data/small_2026_ai_draft_challenges.py,2026-12-27
 sme_2013_provinha_g02_math,core,data/national_exams_3498/sme_sao_paulo.py,2026-12-18
 sme_2013_provinha_g02_math_nom,nom,data/nominal/national_exams_3498.py,2026-12-18
 sme_2013_provinha_g02_portuguese,core,data/national_exams_3498/sme_sao_paulo.py,2026-12-18
@@ -6349,6 +6413,7 @@ soylemezkarakoc_2026_populist,core,data/soylemezkarakoc_2026_populism.py,2026-12
 soylemezkarakoc_2026_undemocratic,core,data/soylemezkarakoc_2026_populism.py,2026-12-26
 spahn_2026_pqm10,cov,data/covariance/pmc_article_tables_x.py,2026-11-18
 sparks_2026_inqorder4,cov,data/covariance/pmc_article_tables_bl.py,2026-12-22
+spence_2022_zoonosis_perception,core,data/spence_2022_zoonosis_perception.py,2026-12-27
 spinner_2018_toyflex6,cov,data/covariance/pmc_article_tables_ax.py,2026-11-25
 sreen_2017_attitude,core,data/sreen_2017_green_purchase.py,2026-11-27
 sreen_2017_collectivism,core,data/sreen_2017_green_purchase.py,2026-11-27
@@ -6427,6 +6492,7 @@ suherman_2025_computational_thinking,core,data/suherman_2025_stem_ct.py,2026-12-
 suherman_2025_creativity,core,data/suherman_2025_stem_ct.py,2026-12-08
 suherman_2025_stem_attitude,core,data/suherman_2025_stem_ct.py,2026-12-08
 sukkariehharaty_2018_fatalism,core,data/sukkariehharaty_2018_fatalism.py,2026-12-25
+sultan_2023_pedsql_fatigue,core,data/sultan_2023_leukaemia_fatigue.py,2026-12-27
 sultana_2022_gdssf16,cov,data/covariance/pmc_article_tables_ac.py,2026-11-18
 sun_2021_eflwriting5,cov,data/covariance/pmc_article_tables_bd.py,2026-12-17
 sun_2024_gad7,core,data/sun_2024_anxiety_depression.py,2026-12-24
@@ -6735,6 +6801,9 @@ tran_2026_disclosure_rec,core,data/tran_2026_influencer_disclosure.py,2026-12-08
 tran_2026_disclosure_skepticism,core,data/tran_2026_influencer_disclosure.py,2026-12-08
 tran_2026_disclosure_ta,core,data/tran_2026_influencer_disclosure.py,2026-12-08
 trekels_2024_socialmedia8,cov,data/covariance/pmc_article_tables_bg.py,2026-12-17
+triplette_2023_impact_of_event,core,data/triplette_2023_lung_screening.py,2026-12-27
+triplette_2023_information_wishes,core,data/triplette_2023_lung_screening.py,2026-12-27
+triplette_2023_scan_understanding,core,data/triplette_2023_lung_screening.py,2026-12-27
 trisnajaya_2026_green_practices,core,data/trisnajaya_2026_lean_green.py,2026-12-16
 trisnajaya_2026_leadership,core,data/trisnajaya_2026_lean_green.py,2026-12-16
 trisnajaya_2026_lean_practices,core,data/trisnajaya_2026_lean_green.py,2026-12-16
@@ -6966,6 +7035,8 @@ verma_2026_welfare_access,core,data/verma_2026_construction_gig_workers.py,2026-
 verma_2026_working_conditions,core,data/verma_2026_construction_gig_workers.py,2026-11-23
 verschuere_2018_pclr20,cov,data/covariance/osf_verschuere2018_pclr.py,2026-12-25
 vettore_2022_gohai12,cov,data/covariance/pmc_article_tables_bl.py,2026-12-22
+vicentin_2026_hexaco60,core,data/vicentin_2026_parkinson_personality.py,2026-12-27
+vicentin_2026_impulse_control,core,data/vicentin_2026_parkinson_personality.py,2026-12-27
 vieira_2025_culture_info_sources,core,data/vieira_2025_cultural_practices.py,2026-12-26
 vieira_2025_desired_activities,core,data/vieira_2025_cultural_practices.py,2026-12-26
 vieira_2025_exhibition_tastes,core,data/vieira_2025_cultural_practices.py,2026-12-26

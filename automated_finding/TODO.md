@@ -1,12 +1,12 @@
 # IRW Automated Finding — TODO
 
-## Backlog 2026-12-26p, q, r, s and t, 2026-12-27, 27b and 27c (#4100) -- 1,166 tables, 157 item text tables
+## Backlog 2026-12-26p, q, r, s and t, 2026-12-27, 27b, 27c and 27d (#4100) -- 1,237 tables, 195 item text tables
 
-Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` and `runs/pending14/` and `runs/pending15/` and `runs/pending16/` and `runs/pending17/` and `runs/pending18/` and `runs/pending19/` on Ben's machine; every script rebuilds its tables from the article's files.
+Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` and `runs/pending14/` and `runs/pending15/` and `runs/pending16/` and `runs/pending17/` `runs/pending18/`, `runs/pending19/` and `runs/pending20/` on Ben's machine; every script rebuilds its tables from the article's files.
 
-- [ ] Upload the 1,166 tables (132 + 56 + 200 + 208 + 273 + 38 + 188 + 71) to a new draft of item_response_warehouse_15 once its first version is published. A shard holds about 1,000 tables, so a further shard is needed for the rest.
-- [ ] Then upload the 157 item text tables (9 of 26p, 21 of 26r, 34 of 26t, 12 of 12-27, 49 of 12-27b, 32 of 12-27c) to a new draft of irw_text_4, after its release, and stamp `uploaded`.
-- [ ] Issues page (datapages/irw) after the release: `machulska_2015_smoking`, `beall_2017_scientist_motives`, `yuan_2026_sportstourism_*`, `kucuksonmez_2026_cinema_*`, `pernin_2022_dropout_*`, `arndt_2024_organ_donor_*`, `garridodonoso_2026_genai_*`, `kai_2026_posture_health_literacy`, `ferrin_2025_genpol_*`, and the tables of 12-27b and 12-27c with a `public_note`; text is in `public_note`.
+- [ ] Upload the 1,237 tables (132 + 56 + 200 + 208 + 273 + 38 + 188 + 71 + 71) to a new draft of item_response_warehouse_15 once its first version is published. A shard holds about 1,000 tables, so a further shard is needed for the rest.
+- [ ] Then upload the 195 item text tables (9 of 26p, 21 of 26r, 34 of 26t, 12 of 12-27, 49 of 12-27b, 32 of 12-27c, 38 of 12-27d) to a new draft of irw_text_4, after its release, and stamp `uploaded`.
+- [ ] Issues page (datapages/irw) after the release: `machulska_2015_smoking`, `beall_2017_scientist_motives`, `yuan_2026_sportstourism_*`, `kucuksonmez_2026_cinema_*`, `pernin_2022_dropout_*`, `arndt_2024_organ_donor_*`, `garridodonoso_2026_genai_*`, `kai_2026_posture_health_literacy`, `ferrin_2025_genpol_*`, and the tables of 12-27b, 12-27c and 12-27d with a `public_note`; text is in `public_note`.
 - [ ] 85 rows of `leads/plos_leads_2026-10-30.csv` still open: 38 on OSF, 37 on Harvard Dataverse, 3 on PsychArchives, 7 whose host refused the download.
 - [ ] 79 rows of `leads/repos_leads_2026-12-23c.csv` still open, most of them on OSF, Dryad and PsychArchives.
 
