@@ -115,13 +115,30 @@ garciabacete_2023_merrell_school,data/garciabacete_2023_grei_battery.py,consider
 garciabacete_2023_parenting,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
 garciabacete_2023_pti_parent,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
 garciabacete_2023_pti_teacher,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_qti_ep,data/garciabacete_2023_teacher_relationship.py,considered_none_kept,shipped as label text; nothing to label
 garciabacete_2023_qti_p,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
 garciabacete_2023_sdq_parent,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
 garciabacete_2023_sdq_teacher,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
 garciabacete_2023_tops,data/garciabacete_2023_grei_battery.py,considered_none_kept,shipped as label text; nothing to label
+garciabacete_2023_tsr_cr,data/garciabacete_2023_teacher_relationship.py,considered_none_kept,shipped as label text; nothing to label
 garciabatista_2021_erq,data/garciabatista_2021_erq_covid_healthworkers.py,considered_none_kept,36 distinct values: not a coded categorical
 georgantzis_2017_prp,data/georgantzis_2017_prp.py,considered_none_kept,source file carries no value labels for this column
 gottfried_2019_bdi2,data/gottfried_2019_bdi2.py,considered_none_kept,9 distinct values: not a coded categorical
+gracio_michelon_2026_ambiguity_reaction,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_decontextualization,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_emotional_reaction,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_eval_intelligence,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_eval_likeability,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_evaluator_trust,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_fairness,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_job_pursuit,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_litigation,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_org_attractiveness,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_org_prestige,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_org_trust,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_quantification,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_reapplication,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
+gracio_michelon_2026_xai_satisfaction_s2,data/gracio_michelon_2026_applicant_reactions.py,considered_none_kept,Age is unlabelled or labelled differently in another file the script read
 hart_2021_covid_concern,data/hart_2021_trump_pandemic.py,considered_none_kept,60 distinct values: not a coded categorical
 hart_2021_trump_support,data/hart_2021_trump_pandemic.py,considered_none_kept,60 distinct values: not a coded categorical
 held_2024_energy_collective,data/held_2024_energy.py,considered_none_kept,42 distinct values: not a coded categorical
@@ -795,44 +812,6 @@ galindo_2026_social_support,data/galindo_2026_ai_uses.py,never_examined,no harve
 galindo_2026_suicidal_ideation,data/galindo_2026_ai_uses.py,never_examined,no harvest log was ever built for this script
 gambin_2020_pandemic_diff,data/gambin_2020_covid_poland.py,never_examined,no harvest log was ever built for this script
 gambin_2020_phq9,data/gambin_2020_covid_poland.py,never_examined,no harvest log was ever built for this script
-garciabacete_2023_qti_ep,data/garciabacete_2023_teacher_relationship.py,never_examined,no harvest log was ever built for this script
-garciabacete_2023_tsr_cr,data/garciabacete_2023_teacher_relationship.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_ambiguity_reaction,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_decontextualization,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_emotional_reaction,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_eval_intelligence,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_eval_likeability,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_evaluator_trust,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_fairness,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_job_pursuit,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_litigation,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_org_attractiveness,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_org_prestige,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_org_trust,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_panas_na,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_panas_pa,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_quantification,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_reapplication,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_reductionism_qual,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_reductionism_quant,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_spjs_chance_perform,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_spjs_consistency,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_spjs_feedback,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_spjs_job_info,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_spjs_openness,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_spjs_propriety,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_spjs_reconsider,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_spjs_treatment,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_spjs_two_way_comm,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_xai_satisfaction_s1,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_xai_satisfaction_s2,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gracio_michelon_2026_xai_trust_s1,data/gracio_michelon_2026_applicant_reactions.py,never_examined,no harvest log was ever built for this script
-gray_2026_bes,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was ever built for this script
-gray_2026_bpns,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was ever built for this script
-gray_2026_efq,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was ever built for this script
-gray_2026_iri,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was ever built for this script
-gray_2026_pwb,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was ever built for this script
-gray_2026_see,data/gray_2026_empathy_bpns.py,never_examined,no harvest log was ever built for this script
 hoai_2026_academic_achievement,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
 hoai_2026_cognitive_presence,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
 hoai_2026_instructional_design_quality,data/hoai_2026_blended_learning.py,never_examined,no harvest log was ever built for this script
