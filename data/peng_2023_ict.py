@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: none
 # 685 teachers, 27 items. The scale means are not used.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- no wording in the file, the article or its supplements; the items are adapted from published scales.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

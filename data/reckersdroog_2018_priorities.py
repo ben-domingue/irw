@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: none
 # 261 people. 1 completely disagree to 7 completely agree. The panel's respondent number is replaced by the row position. The scenario choices are not used.
-# Item text: not shipped -- codes only in the file; the 14 statements are in Table 1 of the article, without the codes.
+# Item text: not shipped -- Table 1 of the article prints the 14 statements in another order than the file. Published means and the view assignment settle ten; Q1_1, Q1_3, Q1_4 and Q1_6 fit several orders.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

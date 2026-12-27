@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated on the deposit)
 # Codebook: none
 # Adults in Brazil, 324 people. Mental accounting scale (MASc) validation, ten items CM01-CM10 with two answers coded 1 and 2. The deposit does not say which answer is which; the codes are kept.
-# Item text: not shipped -- codes only; the deposit has no questionnaire.
+# Item text: not shipped -- codes only; the deposit has no questionnaire and no article was found (searched 2026-12-26).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

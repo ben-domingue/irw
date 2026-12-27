@@ -31203,6 +31203,10 @@ The 75 tables of the third sweep that had no item text were read again against t
 - **Records:** `itemtext_provenance.csv` now has a row for each of the 68 tables without item text, saying why. The 57 blank `Sample` tags of the sweep are filled.
 - **QC:** `validate_items.R` and `irw-validate` have no error on 7/7; the audit has 6 PASS and 1 WARN (the two blank SAQ items).
 
+**Item text for two count-batch tables, same day.** `obidzinski_2025_number_memory__items` (117 items) and `obidzinski_2025_arithmetic__items` (157 items), uploaded 2026-12-26 by Claude to the irw_text_4 draft, 2/2 row-count verified. This corrects the batch 7 note that no item text could ship: the sentences are the authors' own, in Polish and English, and the Math4Speed authors publish the test under CC BY 4.0. Held: `obidzinski_2025_math_reasoning`, whose problems have no stated origin.
+
+**Item text, second look at shard 14 "codes only" sources (pilot), 2026-12-26.** Twelve scripts checked against the article, its supplements and the deposit. Shipped 3 tables, uploaded by Claude to the irw_text_4 draft, 3/3 row-count verified: `bozoyan_2016_trust_vignettes` (9 items), `missanga_2026_dp_knowledge` (11), `armijo_2025_mini_ipip` (20). The other scripts now say what was checked: adapted scales with no grant (zheng_2022, chen_2023, peng_2023, cao_2024, most of hu_2024), order not settled (reckersdroog_2018, hu_2024 digital HRM), or no article found (kabil_2026, marquessilva_2026, missanga attitude).
+
 ## 2026-12-26n -- profiled leads on hand, reopened files: 23 tables from 11 deposits (#4100)
 
 The files of `leads/onhand_profiled_2026-12-25.csv` that the third group left open. PLOS ONE and PeerJ, all CC BY 4.0. 154,138 responses. Builder for the item text: `itemtext_verification/make_itemtext_leads_2026_12_26n.py`.

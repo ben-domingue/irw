@@ -8,7 +8,7 @@
 # Students at four higher education institutions in Chile, 1,097 people. Big Five personality, 20 items (IPIP), 1-5.
 # Items whose code ends in i are stored reversed (they agree in sign with the rest of their trait, and trait totals are plain sums) and are returned to the answer given.
 # The other tests are totals only. Family support and expectation items have codes but no description in the deposit, and are left out.
-# Item text: not shipped -- item numbers only, no codebook; the Spanish wording is not in the deposit.
+# Item text: shipped (public domain English Mini-IPIP in its published order, checked on the responses; the Spanish wording is not in the deposit).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

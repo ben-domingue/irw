@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: none
 # 498 tourists, 26 items.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- Table 2 of the article has the English wording by item code; all scales are taken or adapted from published ones, no grant found.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

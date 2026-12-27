@@ -9,7 +9,7 @@
 # self_mental_toughness: A_01-08, 1-5. rses: Rosenberg Self-Esteem Scale, D_01-10, 1-4; items 2, 5, 6 and 9 are deposited reversed and are turned back to the answer given, 5 - x.
 # narq: Narcissistic Admiration and Rivalry Questionnaire, E_01-18, 1-6. coach_mental_toughness: the coach rates the athlete, S_01-06, 1-7; rater is the coach's number.
 # Sport is a number without labels and is left out, as is disability.
-# Item text: not shipped -- item codes only.
+# Item text: not shipped -- item codes only in the deposit; the article (Personality and Individual Differences 148, 2019) is not open. The Rosenberg scale is public domain, but which Thai version was used is not stated.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
