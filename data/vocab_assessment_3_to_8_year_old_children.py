@@ -31,6 +31,9 @@ import sys
 
 import pandas as pd
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from irw_validate._checks import run_qc  # noqa: E402
+
 TABLE = "vocab_assessment_3_to_8_year_old_children"
 
 src = sys.argv[1]
@@ -64,5 +67,7 @@ cols = ["id", "item", "resp", "rt", "position",
         "itemcov_source",
         "subjid", "targetword", "chosenword", "chosencategory", "chosenposition"]
 d = d[cols].sort_values(["id", "position"])
+fails = [(c.name, c.detail) for c in run_qc(d, permitted_values=[0, 1]) if c.status == "fail"]
+assert not fails, fails
 d.to_csv(os.path.join(outdir, TABLE + ".csv"), index=False)
 print(f"{TABLE}: rows={len(d)} ids={d['id'].nunique()} items={d['item'].nunique()}")
