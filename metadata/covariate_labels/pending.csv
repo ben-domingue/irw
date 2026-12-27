@@ -1,4 +1,61 @@
 table,covariate,code,label
+boonstra_2024_bcaq,cov_group,1,Anorexia
+boonstra_2024_bcaq,cov_group,2,Comparison
+boonstra_2024_dpss_r,cov_group,1,Anorexia
+boonstra_2024_dpss_r,cov_group,2,Comparison
+boonstra_2024_ede_q,cov_group,1,Anorexia
+boonstra_2024_ede_q,cov_group,2,Comparison
+boonstra_2024_sdes,cov_group,1,Anorexia
+boonstra_2024_sdes,cov_group,2,Comparison
+bourbonnais_2026_acme,cov_country,1,Canada
+bourbonnais_2026_acme,cov_country,2,United Kingdom
+bourbonnais_2026_acme,cov_country,3,United States
+bourbonnais_2026_acme,cov_gender,1,Man
+bourbonnais_2026_acme,cov_gender,2,Woman
+bourbonnais_2026_acme,cov_gender,3,Another gender identity
+bourbonnais_2026_acme,cov_gender,4,Prefer not to answer
+bourbonnais_2026_cast12,cov_country,1,Canada
+bourbonnais_2026_cast12,cov_country,2,United Kingdom
+bourbonnais_2026_cast12,cov_country,3,United States
+bourbonnais_2026_cast12,cov_gender,1,Man
+bourbonnais_2026_cast12,cov_gender,2,Woman
+bourbonnais_2026_cast12,cov_gender,3,Another gender identity
+bourbonnais_2026_cast12,cov_gender,4,Prefer not to answer
+bourbonnais_2026_instagram_intensity,cov_country,1,Canada
+bourbonnais_2026_instagram_intensity,cov_country,2,United Kingdom
+bourbonnais_2026_instagram_intensity,cov_country,3,United States
+bourbonnais_2026_instagram_intensity,cov_gender,1,Man
+bourbonnais_2026_instagram_intensity,cov_gender,2,Woman
+bourbonnais_2026_instagram_intensity,cov_gender,3,Another gender identity
+bourbonnais_2026_instagram_intensity,cov_gender,4,Prefer not to answer
+bourbonnais_2026_paum,cov_country,1,Canada
+bourbonnais_2026_paum,cov_country,2,United Kingdom
+bourbonnais_2026_paum,cov_country,3,United States
+bourbonnais_2026_paum,cov_gender,1,Man
+bourbonnais_2026_paum,cov_gender,2,Woman
+bourbonnais_2026_paum,cov_gender,3,Another gender identity
+bourbonnais_2026_paum,cov_gender,4,Prefer not to answer
+bourbonnais_2026_profile_ratings,cov_country,1,Canada
+bourbonnais_2026_profile_ratings,cov_country,2,United Kingdom
+bourbonnais_2026_profile_ratings,cov_country,3,United States
+bourbonnais_2026_profile_ratings,cov_gender,1,Man
+bourbonnais_2026_profile_ratings,cov_gender,2,Woman
+bourbonnais_2026_profile_ratings,cov_gender,3,Another gender identity
+bourbonnais_2026_profile_ratings,cov_gender,4,Prefer not to answer
+bourbonnais_2026_sd4,cov_country,1,Canada
+bourbonnais_2026_sd4,cov_country,2,United Kingdom
+bourbonnais_2026_sd4,cov_country,3,United States
+bourbonnais_2026_sd4,cov_gender,1,Man
+bourbonnais_2026_sd4,cov_gender,2,Woman
+bourbonnais_2026_sd4,cov_gender,3,Another gender identity
+bourbonnais_2026_sd4,cov_gender,4,Prefer not to answer
+bourbonnais_2026_victim_accuracy,cov_country,1,Canada
+bourbonnais_2026_victim_accuracy,cov_country,2,United Kingdom
+bourbonnais_2026_victim_accuracy,cov_country,3,United States
+bourbonnais_2026_victim_accuracy,cov_gender,1,Man
+bourbonnais_2026_victim_accuracy,cov_gender,2,Woman
+bourbonnais_2026_victim_accuracy,cov_gender,3,Another gender identity
+bourbonnais_2026_victim_accuracy,cov_gender,4,Prefer not to answer
 daoultzis_2026_atlg,cov_education,0,Μέχρι 6 τάξεις υποχρεωτικής εκπαίδευσης
 daoultzis_2026_atlg,cov_education,1,Τουλάχιστον 9 τάξεις υποχρεωτικής εκπαίδευσης
 daoultzis_2026_atlg,cov_education,2,Λύκειο (ενιαίο ή άλλο)
@@ -41,12 +98,112 @@ daoultzis_2026_same_sex_marriage,cov_education,3,Μεταλυκειακή εκπ
 daoultzis_2026_same_sex_marriage,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
 daoultzis_2026_same_sex_marriage,cov_education,5,Μεταπτυχιακές σπουδές
 daoultzis_2026_same_sex_marriage,cov_education,6,Διδακτορικό
+delasablonniere_2019_life_satisfaction,cov_gender,1,Femme
+delasablonniere_2019_life_satisfaction,cov_gender,2,Homme
+delasablonniere_2019_policy_clarity,cov_gender,1,Femme
+delasablonniere_2019_policy_clarity,cov_gender,2,Homme
+delasablonniere_2019_policy_endorse,cov_gender,1,Femme
+delasablonniere_2019_policy_endorse,cov_gender,2,Homme
+delasablonniere_2019_policy_norms,cov_gender,1,Femme
+delasablonniere_2019_policy_norms,cov_gender,2,Homme
+delasablonniere_2019_prejudice,cov_gender,1,Femme
+delasablonniere_2019_prejudice,cov_gender,2,Homme
+drenth_2023_epis,cov_gender,0,Vrouw
+drenth_2023_epis,cov_gender,1,Man
+drenth_2023_epis,cov_profession,1,Zorg/Welzijn
+drenth_2023_epis,cov_profession,2,Behandelaar
+drenth_2023_quickscan,cov_gender,0,Vrouw
+drenth_2023_quickscan,cov_gender,1,Man
+drenth_2023_quickscan,cov_profession,1,Zorg/Welzijn
+drenth_2023_quickscan,cov_profession,2,Behandelaar
+horcajo_2022_doping_certainty,cov_sex,1,Hombre
+horcajo_2022_doping_certainty,cov_sex,2,Mujer
+horcajo_2022_doping_intention,cov_sex,1,Hombre
+horcajo_2022_doping_intention,cov_sex,2,Mujer
+horcajo_2022_legalize_attitude,cov_sex,1,Hombre
+horcajo_2022_legalize_attitude,cov_sex,2,Mujer
+horcajo_2022_legalize_certainty,cov_sex,1,Hombre
+horcajo_2022_legalize_certainty,cov_sex,2,Mujer
+horcajo_2022_legalize_intention,cov_sex,1,Hombre
+horcajo_2022_legalize_intention,cov_sex,2,Mujer
+horcajo_2022_peas,cov_sex,1,Hombre
+horcajo_2022_peas,cov_sex,2,Mujer
+kiltz_2023_bpnsnf,cov_relationship,1,No
+kiltz_2023_bpnsnf,cov_relationship,2,"Yes, for more than a year"
+kiltz_2023_bpnsnf,cov_relationship,3,"Yes, for less than a year"
+kiltz_2023_bpnsnf,cov_relationship,4,Prefer not to say
+kiltz_2023_bpnsnf,cov_studies,1,Bachelor student
+kiltz_2023_bpnsnf,cov_studies,2,Pre-master student
+kiltz_2023_bpnsnf,cov_studies,3,Master student
+kiltz_2023_bpnsnf,cov_studies,4,Prefer not to say
+kiltz_2023_brs,cov_relationship,1,No
+kiltz_2023_brs,cov_relationship,2,"Yes, for more than a year"
+kiltz_2023_brs,cov_relationship,3,"Yes, for less than a year"
+kiltz_2023_brs,cov_relationship,4,Prefer not to say
+kiltz_2023_brs,cov_studies,1,Bachelor student
+kiltz_2023_brs,cov_studies,2,Pre-master student
+kiltz_2023_brs,cov_studies,3,Master student
+kiltz_2023_brs,cov_studies,4,Prefer not to say
+kiltz_2023_ius12,cov_relationship,1,No
+kiltz_2023_ius12,cov_relationship,2,"Yes, for more than a year"
+kiltz_2023_ius12,cov_relationship,3,"Yes, for less than a year"
+kiltz_2023_ius12,cov_relationship,4,Prefer not to say
+kiltz_2023_ius12,cov_studies,1,Bachelor student
+kiltz_2023_ius12,cov_studies,2,Pre-master student
+kiltz_2023_ius12,cov_studies,3,Master student
+kiltz_2023_ius12,cov_studies,4,Prefer not to say
+kiltz_2023_panas,cov_relationship,1,No
+kiltz_2023_panas,cov_relationship,2,"Yes, for more than a year"
+kiltz_2023_panas,cov_relationship,3,"Yes, for less than a year"
+kiltz_2023_panas,cov_relationship,4,Prefer not to say
+kiltz_2023_panas,cov_studies,1,Bachelor student
+kiltz_2023_panas,cov_studies,2,Pre-master student
+kiltz_2023_panas,cov_studies,3,Master student
+kiltz_2023_panas,cov_studies,4,Prefer not to say
+kiltz_2023_pgi_sf,cov_relationship,1,No
+kiltz_2023_pgi_sf,cov_relationship,2,"Yes, for more than a year"
+kiltz_2023_pgi_sf,cov_relationship,3,"Yes, for less than a year"
+kiltz_2023_pgi_sf,cov_relationship,4,Prefer not to say
+kiltz_2023_pgi_sf,cov_studies,1,Bachelor student
+kiltz_2023_pgi_sf,cov_studies,2,Pre-master student
+kiltz_2023_pgi_sf,cov_studies,3,Master student
+kiltz_2023_pgi_sf,cov_studies,4,Prefer not to say
+kiltz_2023_scs_sf,cov_relationship,1,No
+kiltz_2023_scs_sf,cov_relationship,2,"Yes, for more than a year"
+kiltz_2023_scs_sf,cov_relationship,3,"Yes, for less than a year"
+kiltz_2023_scs_sf,cov_relationship,4,Prefer not to say
+kiltz_2023_scs_sf,cov_studies,1,Bachelor student
+kiltz_2023_scs_sf,cov_studies,2,Pre-master student
+kiltz_2023_scs_sf,cov_studies,3,Master student
+kiltz_2023_scs_sf,cov_studies,4,Prefer not to say
+kiltz_2023_self_regulation,cov_relationship,1,No
+kiltz_2023_self_regulation,cov_relationship,2,"Yes, for more than a year"
+kiltz_2023_self_regulation,cov_relationship,3,"Yes, for less than a year"
+kiltz_2023_self_regulation,cov_relationship,4,Prefer not to say
+kiltz_2023_self_regulation,cov_studies,1,Bachelor student
+kiltz_2023_self_regulation,cov_studies,2,Pre-master student
+kiltz_2023_self_regulation,cov_studies,3,Master student
+kiltz_2023_self_regulation,cov_studies,4,Prefer not to say
+kiltz_2023_who5,cov_relationship,1,No
+kiltz_2023_who5,cov_relationship,2,"Yes, for more than a year"
+kiltz_2023_who5,cov_relationship,3,"Yes, for less than a year"
+kiltz_2023_who5,cov_relationship,4,Prefer not to say
+kiltz_2023_who5,cov_studies,1,Bachelor student
+kiltz_2023_who5,cov_studies,2,Pre-master student
+kiltz_2023_who5,cov_studies,3,Master student
+kiltz_2023_who5,cov_studies,4,Prefer not to say
 missanga_2026_dp_attitude,cov_year_of_study,1,Third year
 missanga_2026_dp_attitude,cov_year_of_study,2,Fourth year
 missanga_2026_dp_attitude,cov_year_of_study,3,Fifth year
 missanga_2026_dp_knowledge,cov_year_of_study,1,Third year
 missanga_2026_dp_knowledge,cov_year_of_study,2,Fourth year
 missanga_2026_dp_knowledge,cov_year_of_study,3,Fifth year
+mostert_2023_fraction_concepts,cov_grade,0,PO
+mostert_2023_fraction_concepts,cov_grade,1,VO1
+mostert_2023_fraction_concepts,cov_grade,2,VO2
+mostert_2023_fractions,cov_grade,0,PO
+mostert_2023_fractions,cov_grade,1,VO1
+mostert_2023_fractions,cov_grade,2,VO2
 olszanecka_2026_seniors_engagement,cov_education,1,bez wykształcenia
 olszanecka_2026_seniors_engagement,cov_education,2,podstawowe/gimnazjalne
 olszanecka_2026_seniors_engagement,cov_education,3,zawodowe
@@ -82,6 +239,16 @@ olszanecka_2026_seniors_wellbeing,cov_education,2,podstawowe/gimnazjalne
 olszanecka_2026_seniors_wellbeing,cov_education,3,zawodowe
 olszanecka_2026_seniors_wellbeing,cov_education,4,średnie/policealne
 olszanecka_2026_seniors_wellbeing,cov_education,5,wyższe (ukończone studia licencjackie lub magisterskie)
+smeets_2026_burnout,cov_clerkship_year,1,1st year clerkship
+smeets_2026_burnout,cov_clerkship_year,2,2nd year clerkship
+smeets_2026_burnout,cov_clerkship_year,3,3rd year clerkship
+smeets_2026_burnout,cov_gender,1,Male
+smeets_2026_burnout,cov_gender,2,Female
+smeets_2026_udrq,cov_clerkship_year,1,1st year clerkship
+smeets_2026_udrq,cov_clerkship_year,2,2nd year clerkship
+smeets_2026_udrq,cov_clerkship_year,3,3rd year clerkship
+smeets_2026_udrq,cov_gender,1,Male
+smeets_2026_udrq,cov_gender,2,Female
 soylemezkarakoc_2026_party_thermometer,cov_education,1,Hiçbir resmi eğitim almamış
 soylemezkarakoc_2026_party_thermometer,cov_education,2,İlkokul mezunu (5 yıllık)
 soylemezkarakoc_2026_party_thermometer,cov_education,3,Ortaokul mezunu/İlköğretim mezunu (8 yıllık ilköğretim ya da 5 yıl sonrası 3 yıllık ortaokul mezunu)
@@ -100,7 +267,120 @@ soylemezkarakoc_2026_undemocratic,cov_education,3,Ortaokul mezunu/İlköğretim 
 soylemezkarakoc_2026_undemocratic,cov_education,4,Lise mezunu
 soylemezkarakoc_2026_undemocratic,cov_education,5,Lise’den mezun olup yükseköğretime devam etmiş ama bitirememiş veya devam ediyor
 soylemezkarakoc_2026_undemocratic,cov_education,6,Üniversite mezunu
+spiridonova_2025_antisocial,cov_condition,0,Trusting
+spiridonova_2025_antisocial,cov_condition,1,Cynical
+spiridonova_2025_antisocial,cov_gender,1,Male
+spiridonova_2025_antisocial,cov_gender,2,Female
+spiridonova_2025_antisocial,cov_gender,3,Other
+spiridonova_2025_deception_detect,cov_condition,0,Trusting
+spiridonova_2025_deception_detect,cov_condition,1,Cynical
+spiridonova_2025_deception_detect,cov_gender,1,Male
+spiridonova_2025_deception_detect,cov_gender,2,Female
+spiridonova_2025_deception_detect,cov_gender,3,Other
+spiridonova_2025_manager_effect,cov_condition,0,Trusting
+spiridonova_2025_manager_effect,cov_condition,1,Cynical
+spiridonova_2025_manager_effect,cov_gender,1,Male
+spiridonova_2025_manager_effect,cov_gender,2,Female
+spiridonova_2025_manager_effect,cov_gender,3,Other
+spiridonova_2025_prosocial,cov_condition,0,Trusting
+spiridonova_2025_prosocial,cov_condition,1,Cynical
+spiridonova_2025_prosocial,cov_gender,1,Male
+spiridonova_2025_prosocial,cov_gender,2,Female
+spiridonova_2025_prosocial,cov_gender,3,Other
+spiridonova_2025_punitiveness,cov_condition,0,Trusting
+spiridonova_2025_punitiveness,cov_condition,1,Cynical
+spiridonova_2025_punitiveness,cov_gender,1,Male
+spiridonova_2025_punitiveness,cov_gender,2,Female
+spiridonova_2025_punitiveness,cov_gender,3,Other
+stavropoulos_2020_asrs,cov_country,1,Australia
+stavropoulos_2020_asrs,cov_country,2,United States
+stavropoulos_2020_asrs,cov_country,3,United Kingdom
+stavropoulos_2020_asrs,cov_country,4,New  Zealand
+stavropoulos_2020_asrs,cov_country,5,Other Globally
+stavropoulos_2020_asrs,cov_education,1,Primary school
+stavropoulos_2020_asrs,cov_education,2,Secondary school
+stavropoulos_2020_asrs,cov_education,3,Intermediate between secondary level and university (eg technical training)
+stavropoulos_2020_asrs,cov_education,4,University/College or equivalent
+stavropoulos_2020_asrs,cov_gender,0,Female
+stavropoulos_2020_asrs,cov_gender,1,Male
+stavropoulos_2020_culture,cov_country,1,Australia
+stavropoulos_2020_culture,cov_country,2,United States
+stavropoulos_2020_culture,cov_country,3,United Kingdom
+stavropoulos_2020_culture,cov_country,4,New  Zealand
+stavropoulos_2020_culture,cov_country,5,Other Globally
+stavropoulos_2020_culture,cov_education,1,Primary school
+stavropoulos_2020_culture,cov_education,2,Secondary school
+stavropoulos_2020_culture,cov_education,3,Intermediate between secondary level and university (eg technical training)
+stavropoulos_2020_culture,cov_education,4,University/College or equivalent
+stavropoulos_2020_culture,cov_gender,0,Female
+stavropoulos_2020_culture,cov_gender,1,Male
+stavropoulos_2020_dass21,cov_country,1,Australia
+stavropoulos_2020_dass21,cov_country,2,United States
+stavropoulos_2020_dass21,cov_country,3,United Kingdom
+stavropoulos_2020_dass21,cov_country,4,New  Zealand
+stavropoulos_2020_dass21,cov_country,5,Other Globally
+stavropoulos_2020_dass21,cov_education,1,Primary school
+stavropoulos_2020_dass21,cov_education,2,Secondary school
+stavropoulos_2020_dass21,cov_education,3,Intermediate between secondary level and university (eg technical training)
+stavropoulos_2020_dass21,cov_education,4,University/College or equivalent
+stavropoulos_2020_dass21,cov_gender,0,Female
+stavropoulos_2020_dass21,cov_gender,1,Male
+stavropoulos_2020_igds9,cov_country,1,Australia
+stavropoulos_2020_igds9,cov_country,2,United States
+stavropoulos_2020_igds9,cov_country,3,United Kingdom
+stavropoulos_2020_igds9,cov_country,4,New  Zealand
+stavropoulos_2020_igds9,cov_country,5,Other Globally
+stavropoulos_2020_igds9,cov_education,1,Primary school
+stavropoulos_2020_igds9,cov_education,2,Secondary school
+stavropoulos_2020_igds9,cov_education,3,Intermediate between secondary level and university (eg technical training)
+stavropoulos_2020_igds9,cov_education,4,University/College or equivalent
+stavropoulos_2020_igds9,cov_gender,0,Female
+stavropoulos_2020_igds9,cov_gender,1,Male
 tefera_2020_whoqol_bref,cov_education,0,not education
 tefera_2020_whoqol_bref,cov_education,1,primary
 tefera_2020_whoqol_bref,cov_education,2,secondary
 tefera_2020_whoqol_bref,cov_education,3,college and university
+vanderloo_2019_self_efficacy,cov_method,1,OL
+vanderloo_2019_self_efficacy,cov_method,2,LbyD
+vanderloo_2019_writing_style,cov_method,1,OL
+vanderloo_2019_writing_style,cov_method,2,LbyD
+vaneersel_2022_latent_needs,cov_education,1,Low
+vaneersel_2022_latent_needs,cov_education,2,Middle
+vaneersel_2022_latent_needs,cov_education,3,High
+vaneersel_2022_latent_needs,cov_gender,1,male
+vaneersel_2022_latent_needs,cov_gender,2,female
+vonkeman_2018_impulse_urge,cov_gender,1,Man
+vonkeman_2018_impulse_urge,cov_gender,2,Vrouw
+vonkeman_2018_interactivity,cov_gender,1,Man
+vonkeman_2018_interactivity,cov_gender,2,Vrouw
+vonkeman_2018_involvement,cov_gender,1,Man
+vonkeman_2018_involvement,cov_gender,2,Vrouw
+vonkeman_2018_local_presence,cov_gender,1,Man
+vonkeman_2018_local_presence,cov_gender,2,Vrouw
+vonkeman_2018_perceived_risk,cov_gender,1,Man
+vonkeman_2018_perceived_risk,cov_gender,2,Vrouw
+vonkeman_2018_product_affect,cov_gender,1,Man
+vonkeman_2018_product_affect,cov_gender,2,Vrouw
+vonkeman_2018_tangibility,cov_gender,1,Man
+vonkeman_2018_tangibility,cov_gender,2,Vrouw
+vonkeman_2018_vividness,cov_gender,1,Man
+vonkeman_2018_vividness,cov_gender,2,Vrouw
+vonkeman_2018_website_affect,cov_gender,1,Man
+vonkeman_2018_website_affect,cov_gender,2,Vrouw
+wolfs_2020_itat,cov_age,6,age 6
+wolfs_2020_itat,cov_age,7,age 7
+wolfs_2020_itat,cov_age,8,age 8
+wolfs_2020_itat,cov_age,9,age 9
+wolfs_2020_itat,cov_age,10,age 10
+wolfs_2020_itat,cov_age,11,age 11-12
+wolfs_2020_itat,cov_gender,0,male
+wolfs_2020_itat,cov_gender,1,female
+wolfs_2020_itat,cov_grade,3,= Group 3 - 1st grade US
+wolfs_2020_itat,cov_grade,4,Group 4 - 2nd grade US
+wolfs_2020_itat,cov_grade,5,Group 5 - 3rd grade US
+wolfs_2020_itat,cov_grade,6,Group 6 - 4th grade US
+wolfs_2020_itat,cov_grade,7,Group 7 - 5th grade US
+wolfs_2020_itat,cov_grade,8,Group 8 - 6th grade US
+wolfs_2020_itat,cov_test_version,1,version 1
+wolfs_2020_itat,cov_test_version,2,version 2
+wolfs_2020_itat,cov_test_version,3,version 3
