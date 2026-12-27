@@ -780,3 +780,73 @@ fox_2023_gad7,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Surve
 fox_2023_pss10,cov_country,1,Australia,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
 fox_2023_pss10,cov_country,2,New Zealand,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
 fox_2023_pss10,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Survey Materials.docx,Country (1 = USA in the source; the script recodes it to 4)
+spiridonova_2025_antisocial,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_antisocial,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_deception_detect,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_deception_detect,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_manager_effect,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_manager_effect,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_prosocial,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_prosocial,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_punitiveness,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_punitiveness,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_antisocial,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_antisocial,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_antisocial,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_deception_detect,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_deception_detect,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_deception_detect,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_manager_effect,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_manager_effect,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_manager_effect,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_prosocial,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_prosocial,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_prosocial,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_punitiveness,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_punitiveness,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_punitiveness,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+smeets_2026_burnout,cov_clerkship_year,1,1st year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_burnout,cov_clerkship_year,2,2nd year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_burnout,cov_clerkship_year,3,3rd year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_udrq,cov_clerkship_year,1,1st year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_udrq,cov_clerkship_year,2,2nd year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_udrq,cov_clerkship_year,3,3rd year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+stavropoulos_2020_asrs,cov_education,1,Primary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_asrs,cov_education,2,Secondary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_asrs,cov_education,3,Intermediate between secondary level and university (eg technical training),data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_asrs,cov_education,4,University/College or equivalent,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_culture,cov_education,1,Primary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_culture,cov_education,2,Secondary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_culture,cov_education,3,Intermediate between secondary level and university (eg technical training),data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_culture,cov_education,4,University/College or equivalent,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_dass21,cov_education,1,Primary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_dass21,cov_education,2,Secondary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_dass21,cov_education,3,Intermediate between secondary level and university (eg technical training),data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_dass21,cov_education,4,University/College or equivalent,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_igds9,cov_education,1,Primary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_igds9,cov_education,2,Secondary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_igds9,cov_education,3,Intermediate between secondary level and university (eg technical training),data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_igds9,cov_education,4,University/College or equivalent,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+delasablonniere_2019_life_satisfaction,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_life_satisfaction,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_clarity,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_clarity,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_endorse,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_endorse,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_norms,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_norms,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_prejudice,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_prejudice,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+drenth_2023_epis,cov_gender,0,Vrouw,data/drenth_2023_collaboration.py,1b_IPS.sav,Geslacht
+drenth_2023_epis,cov_gender,1,Man,data/drenth_2023_collaboration.py,1b_IPS.sav,Geslacht
+drenth_2023_quickscan,cov_gender,0,Vrouw,data/drenth_2023_collaboration.py,1b_IPS.sav,Geslacht
+drenth_2023_quickscan,cov_gender,1,Man,data/drenth_2023_collaboration.py,1b_IPS.sav,Geslacht
+drenth_2023_epis,cov_profession,1,Zorg/Welzijn,data/drenth_2023_collaboration.py,1b_IPS.sav,Professional
+drenth_2023_epis,cov_profession,2,Behandelaar,data/drenth_2023_collaboration.py,1b_IPS.sav,Professional
+drenth_2023_quickscan,cov_profession,1,Zorg/Welzijn,data/drenth_2023_collaboration.py,1b_IPS.sav,Professional
+drenth_2023_quickscan,cov_profession,2,Behandelaar,data/drenth_2023_collaboration.py,1b_IPS.sav,Professional
+wolfs_2020_itat,cov_test_version,1,version 1,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
+wolfs_2020_itat,cov_test_version,2,version 2,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
+wolfs_2020_itat,cov_test_version,3,version 3,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
+janzing_2024_side_effects,cov_gender,1,male,data/janzing_2024_side_effects.py,Effectiveness_PITA_study_DEF.sav,Gender
+janzing_2024_side_effects,cov_gender,2,female,data/janzing_2024_side_effects.py,Effectiveness_PITA_study_DEF.sav,Gender
