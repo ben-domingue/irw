@@ -41,6 +41,12 @@ daoultzis_2026_same_sex_marriage,cov_education,3,Μεταλυκειακή εκπ
 daoultzis_2026_same_sex_marriage,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
 daoultzis_2026_same_sex_marriage,cov_education,5,Μεταπτυχιακές σπουδές
 daoultzis_2026_same_sex_marriage,cov_education,6,Διδακτορικό
+hennessey_2021_protest,cov_trump_voter,0,Other voters
+hennessey_2021_protest,cov_trump_voter,1,Trump voters
+martinelli_2022_vaccines_confidence,cov_female,0,Male
+martinelli_2022_vaccines_confidence,cov_female,1,Female
+martinelli_2022_vaccines_risk,cov_female,0,Male
+martinelli_2022_vaccines_risk,cov_female,1,Female
 missanga_2026_dp_attitude,cov_year_of_study,1,Third year
 missanga_2026_dp_attitude,cov_year_of_study,2,Fourth year
 missanga_2026_dp_attitude,cov_year_of_study,3,Fifth year

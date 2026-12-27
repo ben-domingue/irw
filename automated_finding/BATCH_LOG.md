@@ -31230,3 +31230,37 @@ The files of `leads/onhand_profiled_2026-12-25.csv` that the third group left op
 - **Leads file:** 12 rows stay open (files to download again; one OSF, five Dryad).
 
 **QC:** `irw-validate --profile upload` has no failure on 23/23. Item text: 5/5 PASS on `validate_items.R`; 8 hold rows added to the rights register.
+
+## 2026-12-26o -- PLOS ONE backlog and three Dryad deposits: 46 tables from 18 deposits (#4100)
+
+The first 120 of 638 articles in `leads/plos_leads_2026-10-30.csv` whose supplementary files had never been opened, and the five Dryad rows of `leads/onhand_profiled_2026-12-25.csv`. PLOS ONE CC BY 4.0, Dryad CC0. 291,189 responses. Builder for the item text: `itemtext_verification/make_itemtext_leads_2026_12_26o.py`.
+
+| Tables | DOI | n | People | Item text |
+|---|---|---|---|---|
+| `claycomb_2015_trauma` | 10.1371/journal.pone.0118435 | 3 | 409 | not shipped -- published instruments (PTSD Symptom Scale, Ruminative Thought Style Questionnaire, Stressful Life Events Screening Questionnaire) with no grant found; the file has item codes only. |
+| `midorikawa_2021_fcv19s` | 10.1371/journal.pone.0246840 | 1 | 6,750 | shipped in English (the scale's authors allow use; see the rights register). The survey was in Japanese; the file has item numbers only. |
+| `babickawirkus_2021_minicope` | 10.1371/journal.pone.0255041 | 1 | 577 | not shipped -- the Mini-COPE (Brief COPE, Polish version) is a published instrument whose terms do not allow it; the file has short labels only. |
+| `schunter_2022_vetstudents` | 10.1371/journal.pone.0270912 | 2 | 913 | shipped for the PHQ-9 (English wording and answers are in the SPSS labels; free to use). Not shipped for the SBQ-R, a published instrument with no grant found; its wording is in the SPSS labels. |
+| `martinelli_2022_vaccines` | 10.1371/journal.pone.0276519 | 2 | 1,002 | shipped (English translation in S1 Table; the survey was in Italian). |
+| `addis_2021_epilepsy` | 10.1371/journal.pone.0257942 | 4 | 370 | not shipped -- published instruments (HADS, QOLIE-31, Kilifi stigma scale, Morisky scale) with no grant found; the file has short item names. |
+| `rich_2021_hdrcare` | 10.1371/journal.pone.0258815 | 7 | 357 | shipped for the HDR CARE Scale, satisfaction, space and finding the way (sheet "Variables" of the file). Not shipped for collaboration, team coordination and job satisfaction, taken from published scales with no grant found; their wording is in the same sheet. |
+| `manuoglu_2023_workdiary` | 10.1371/journal.pone.0291312 | 5 | 111 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `bucht_2024_environment` | 10.1371/journal.pone.0296327 | 2 | 482 | not shipped -- published scales (Two Major Environmental Values model; affective-motivational beliefs towards sustainability) with no grant found; the file has item codes only. |
+| `kuiper_2020_sinusitis` | 10.1371/journal.pone.0235432 | 1 | 646 | not shipped -- the file has short symptom names only. |
+| `bushuven_2020_handhygiene` | 10.1371/journal.pone.0239444 | 4 | 1,095 | shipped (English headings of the file; the survey was in German). |
+| `loeffler_2025_borderhealth` | 10.1371/journal.pone.0316105 | 5 | 480 | shipped for the PHQ-4 (German wording in the file; free to use) and the stressors (written for the study). Not shipped for the Brief Resilience Scale, the Resilience at Work scale and the Benchmark Resilience Tool, published instruments with no grant found; their German wording is in the file. |
+| `hennessey_2021_protest` | 10.1371/journal.pone.0259416 | 1 | 351 | shipped (SPSS labels). |
+| `brown_2017_adl` | 10.1371/journal.pone.0178726 | 1 | 252 | not shipped -- the file has the names of the activities only. |
+| `ridinger_2015_rmet` | 10.1371/journal.pone.0143973 | 1 | 238 | not shipped -- the Reading the Mind in the Eyes Test is held by its authors (rights register: block). |
+| `koodamara_2024_engagement` | 10.5061/dryad.h18931zvj | 1 | 206 | not shipped -- the scale of Burch et al. (2015) is a published one with no grant found; the wording is in the README. |
+| `orounla_2025_covid_risk` | 10.16929/as/2025.4363.350 | 4 | 609 | shipped (sheet "metadata" of the file, in English). |
+| `altman_2024_exclusion_mood` | 10.1037/emo0001338 | 1 | 134 | shipped (the words themselves, listed in the README). |
+
+- **Repeated answer rows:** no scale of ten items or more has more than 3.5% among varied rows, except `rich_2021_hdrcare_jobsat` (15 of 58 varied rows; nearly all answers are 4 or 5). The PHQ-9 of `schunter_2022_vetstudents` has 9%, in people with low totals.
+- **Rebuilt to the answer given:** the fourth SBQ-R item of `schunter_2022_vetstudents` was stretched to 0-7 and is put back to 0-6; `martinelli_2022_vaccines` drops "do not know" (88), which the authors recode to 4; the first stigma item of `addis_2021_epilepsy` is coded one lower than the others.
+- **Not built from these files:** the personality items of `koodamara_2024_engagement` (some reversed before deposit, not saying which); the pilot of `altman_2024_exclusion_mood` (67 people).
+- **Personal data:** 1,321 columns screened in the 18 files, no names, e-mail addresses, dates of birth or IP addresses. Qualtrics response codes (`rich_2021_hdrcare`), pupils' code words and parents' jobs (`bucht_2024_environment`) and free answers are not kept.
+- **Rejected:** nine PLOS articles and two Dryad deposits, reasons in the leads files.
+- **Leads file:** rows of the PLOS file that were already built or judged elsewhere now say so.
+
+**QC:** `irw-validate --profile upload` has no failure on 46/46. Item text: 20/20 PASS on `validate_items.R`; `midorikawa_2021_fcv19s` is numbered only and rests on a PARTIAL check of its two factors. 14 hold rows added to the rights register.
