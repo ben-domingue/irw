@@ -1,5 +1,13 @@
 # IRW Automated Finding — TODO
 
+## PLOS ONE backlog 2026-12-26p and q (#4100) -- 188 tables, 9 item text tables
+
+Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` on Ben's machine; every script rebuilds its tables from the article's files.
+
+- [ ] Upload the 188 tables (132 + 56) to a new draft of item_response_warehouse_15 once its first version is published.
+- [ ] Then upload the 9 item text tables of 26p to a new draft of irw_text_4, after its release, and stamp `uploaded`.
+- [ ] 248 rows of `leads/plos_leads_2026-10-30.csv` still open: data in outside repositories, or old Excel files that could not be read.
+
 ## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
 
 - [x] Uploaded 2026-12-26 by Claude: 73 tables (item_response_warehouse_14 draft) and 14 item text tables (irw_text_4 draft), row counts verified.
