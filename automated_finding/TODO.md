@@ -1,5 +1,13 @@
 # IRW Automated Finding — TODO
 
+## Leads of 2026-12-25 (#4100) — 192 tables from 38 deposits, 35 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26g). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [ ] Upload to the shard 14 and irw_text_4 drafts.
+- [ ] Ben: release both drafts.
+- [ ] Issues-page entry for `candra_2026_cosmetics_*` and `rumangkit_2025_audit_ai_*` (English by IRW); text is in `public_note`.
+- [ ] 41 rows of `leads/repos_leads_2026-12-25.csv` still open: OSF, Dryad (API), one file too large, one refused by its host.
+
 ## Leads left by the two 2026-12-26 sweeps (129 leads and 50 `human_review` rows, #4100) — 38 tables from 18 deposits, 8 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26e and 26f). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
@@ -38,7 +46,7 @@ Closed for now by Ben, 2026-12-25. Write-ups in `BATCH_LOG.md`, 2026-12-25 to 20
 - [x] Published by Ben 2026-12-25: `item_response_warehouse_13` (239 tables), `irw_text_4` (10 item text tables) and `irw_text` (1).
 - [x] Issues-page entries for `ahsanuddin_2026_arabic_needs` and `stahl_2021_moralized_rationality` merged 2026-12-25 (datapages/irw#527).
 - [ ] `leads/onhand_profiled_2026-12-25.csv`: 215 unworked. Skip further GREI waves of an instrument already built, unless Ben wants the series built longitudinally.
-- [ ] `leads/repos_leads_2026-12-25.csv`: 213 unworked. Work `good` first, then worth_retrying and recoverable_format; 10 `pii_suspected` rows need the column read.
+- [x] `leads/repos_leads_2026-12-25.csv`: worked 2026-12-26 (see the leads section at the top).
 - [ ] `human_review/human_review_zenodo_2026-12-25.csv`: unread.
 - [ ] **Dataverse, PsychArchives and Mendeley legs owed** for the 59 terms (rows of this date in `search_terms_log.csv`), and the rest of DataCite; no translations run. Harvard Dataverse was still down on 2026-12-25.
 - [ ] Rights check for item text whose wording is at hand: `garciabacete_2023_*`, `olivasosuna_2024_*`, `fatur_2026_*`, `krutli_2016_allocation_fairness`, `feldman_2020_*`, `scheffers_2017_dbiq`.

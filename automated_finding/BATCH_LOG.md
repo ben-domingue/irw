@@ -30858,3 +30858,57 @@ OpenNeuro ds004395 v2.0.0 (CC0), handed over from the count search above. Built 
 - `cov_recall_instruction` (Experiment 3) is inferred from the session schedule. It gives the paper's 60 standard-recall people (96 externalized, against 92 in the paper).
 - Item text: none; the items are list conditions.
 - Not built: word-level 0/1 recall (item = the word), which would also cover Experiment 4. It is a separate job and not count data.
+
+## 2026-12-26g — the 2026-12-25 leads file: 192 tables from 38 deposits (#4100)
+
+Read all 179 open rows of `leads/repos_leads_2026-12-25.csv` that could be downloaded. 1,403,276 responses. Every script is in `data/`; the table names are in `script_at_ingest.csv`.
+
+| Script | Tables | People | Item text |
+|---|---|---|---|
+| `aini_2026_ai_chatbot` | 5 | 375 | not shipped - the deposit holds item codes only, no wording. |
+| `alkindi_2026_chatgpt` | 4 | 220 | not shipped - the Indonesian wording of 21 items is in the sheet Keterangan Kode (PEOU1 is the header row); it was not translated in this pass. |
+| `angelica_2026_fashion` | 5 | 311 | shipped (column headings, English as deposited; the deposit does not say in which language people were asked). |
+| `anita_2026_culinary` | 5 | 200 | not shipped - the deposit holds item codes only, no wording. |
+| `candra_2026_cosmetics` | 4 | 183 | shipped (column headings in Indonesian; the English is ours). |
+| `dolenc_2021_online_teaching` | 7 | 331 | not shipped - the Slovenian wording is in FODE_UM_Instrument_educators_SI (deposit PDF); parts are adapted from published technology acceptance scales. |
+| `evans_2026_ecommerce` | 5 | 390 | not shipped - the deposit holds item codes only, no wording. |
+| `febrianty_2026_ai_chatbot` | 6 | 352 | not shipped - the Indonesian wording of every item is in Sheet1 of the workbook; the items are adapted from published technology acceptance scales and were not translated in this pass. |
+| `ferdianto_2026_langapp` | 5 | 426 | not shipped - the deposit holds item codes only, no wording. |
+| `hardanti_2026_erp` | 6 | 281 | not shipped - the data dictionary the description mentions is not in the deposit. |
+| `hartmann_2026_clothing` | 4 | 600 | not shipped - the variable labels carry the English wording; the items are adapted from published scales the deposit does not name, and they were not traced. |
+| `hossain_2026_brand` | 3 | 403 | not shipped - the deposit holds item codes only, no wording. |
+| `kabil_2026_planning_ai` | 11 | 200 | not shipped - the description says the English and Arabic wording is in the article's supplement; the article was not found. |
+| `kaya_2026_digital` | 3 | 206 | not shipped - the headings carry the Turkish wording, but these are published scales with no grant found and the deposit does not name them. |
+| `kosasih_2026_food_delivery` | 8 | 415 | not shipped - the deposit holds item codes only, no wording. |
+| `langhans_2026_birds` | 1 | 3,628 | not shipped - the file has item numbers only. |
+| `latif_2024_hotel_brand` | 9 | 299 | shipped for eight scales (questionnaire). Tourism management is held: its five sentences read like a published tourism impact scale and were not traced. |
+| `li_2025_musical` | 11 | 311 | not shipped - the file has codes only. |
+| `lie_2026_spotify` | 5 | 400 | not shipped - the deposit holds item codes only, no wording. |
+| `mahayana_2025_bnpl` | 9 | 451 | not shipped - the headings carry the Indonesian wording; the items are adapted from published technology acceptance and system success scales and were not translated in this pass. |
+| `manavopoulos_2025_participatory_budgeting` | 6 | 644 | shipped for three tables (codebook, English). Political efficacy is close to European Social Survey wording and is held; the sources of the local authority and process items were not traced. |
+| `missanga_2026_digital_professionalism` | 2 | 405 | not shipped - the variable labels carry the cases, but SPSS cuts long labels short; the full questionnaire is not in the deposit. |
+| `mojabi_2025_agile` | 1 | 121 | not shipped - the headings name the practice, not the question asked. |
+| `ni_2026_otome` | 6 | 320 | enablers and inhibitors shipped (codebook, English; the survey was in Chinese). The other four scales have a placeholder instead of wording in the codebook. |
+| `presaghi_2015_dating_violence` | 4 | 416 | not shipped - the file has item numbers only; the DVQ-Italian version has a PsycTESTS record (10.1037/t46662-000) and the EPQ-R is a commercial test. |
+| `qing_2026_preservice` | 4 | 6,546 | not shipped - the headings describe the topic of each item, not the question. |
+| `rumangkit_2025_audit_ai` | 5 | 106 | shipped (column headings in Indonesian; the English is ours). |
+| `rumangkit_2026_sme_ai` | 4 | 200 | not shipped - the deposit holds item codes only, no wording. |
+| `setiawan_2021_jakarta_image` | 2 | 311 | not shipped as a table - the item is the heading, a short attribute name. |
+| `stano_2024_fjs` | 1 | 111 | not shipped - the file has item numbers only; the Forgotten Joint Score is a licensed instrument. |
+| `susanto_2026_omnichannel` | 9 | 279 | not shipped - the deposit holds item codes only, no wording. |
+| `syed_2026_czech_media` | 4 | 3,073 | not shipped - the README describes the blocks, not the items; the PHQ wording is not in the deposit. |
+| `tsuji_2026_mental_state_language` | 1 | 5,424 | shipped (word list in Japanese with the authors' English, MSL_97item_Bilingual_Japanese_English_updated.xlsx). |
+| `vanderwesthuizen_2026_dating` | 4 | 337 | not shipped - the headings carry the wording; brand experience is the published scale of Brakus et al. (2009), and the other three were not traced. |
+| `welcome_2018_arhq` | 1 | 458 | not shipped - the file has question numbers only, and the ARHQ (Lefly & Pennington) is a published instrument with no grant found. |
+| `yang_2026_design_genai` | 10 | 515 | not shipped - the deposit holds item codes only, no wording. |
+| `yao_2026_exhibit` | 7 | 597 | shipped (S3 questionnaire, English; the survey was in Chinese). |
+| `yi_2026_music_app` | 5 | 587 | not shipped - the deposit holds item codes only, no wording. |
+
+- **Item text:** 35 tables shipped. The English for `candra_2026_cosmetics_*` and `rumangkit_2025_audit_ai_*` is ours. 11 hold rows added to the rights register.
+- **Scales left out** because the deposit does not name them: IQ and PP (kosasih), CO, ICTS and ICTI (hardanti), BPO (hossain), EC and PI (yang), AIC (rumangkit).
+- **Repeated answer rows:** a script with 20 or more items gives `cov_repeated_row` when any row repeats an earlier one. Deposits with more than 5% of such rows were not built (six: see the leads file).
+- **Already built, found on the way:** Loughborough 30085600 (`robinson_2025_music_teaching`).
+- **Personal data:** eleven rows skipped for names, e-mail addresses, phone or student numbers.
+- **Open:** 41 rows (24 osf, 11 dryad, 5 zenodo, 1 figshare). OSF waits for another run to finish; Dryad needs the API.
+
+**QC:** `irw-validate --profile upload` has no failure on 192/192. Item text: 35/35 PASS on `validate_items.R` and on the audit.
