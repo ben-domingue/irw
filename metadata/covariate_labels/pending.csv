@@ -343,6 +343,70 @@ tran_2022_fashion_satisfaction,cov_income,3,"7,500,000 ??n 14,999,999 VN?"
 tran_2022_fashion_satisfaction,cov_income,4,"15,000,000 ??n 29,999,999 VN?"
 tran_2022_fashion_satisfaction,cov_income,5,"30,000,000 ??n 44,999,999 VN?"
 tran_2022_fashion_satisfaction,cov_income,6,"Thu nh?p trên 45,000,000 VN?"
+walczok_2025_ai_attitudes,cov_ai_expertise,1,Sehr wenig Expertise
+walczok_2025_ai_attitudes,cov_ai_expertise,2,Eher wenig Expertise
+walczok_2025_ai_attitudes,cov_ai_expertise,3,Eher hohe Expertise
+walczok_2025_ai_attitudes,cov_ai_expertise,4,Sehr hohe Expertise
+walczok_2025_ai_attitudes,cov_law_expertise,1,Sehr wenig Expertise
+walczok_2025_ai_attitudes,cov_law_expertise,2,Eher wenig Expertise
+walczok_2025_ai_attitudes,cov_law_expertise,3,Eher hohe Expertise
+walczok_2025_ai_attitudes,cov_law_expertise,4,Sehr hohe Expertise
+walczok_2025_ai_trust_propensity,cov_ai_expertise,1,Sehr wenig Expertise
+walczok_2025_ai_trust_propensity,cov_ai_expertise,2,Eher wenig Expertise
+walczok_2025_ai_trust_propensity,cov_ai_expertise,3,Eher hohe Expertise
+walczok_2025_ai_trust_propensity,cov_ai_expertise,4,Sehr hohe Expertise
+walczok_2025_ai_trust_propensity,cov_law_expertise,1,Sehr wenig Expertise
+walczok_2025_ai_trust_propensity,cov_law_expertise,2,Eher wenig Expertise
+walczok_2025_ai_trust_propensity,cov_law_expertise,3,Eher hohe Expertise
+walczok_2025_ai_trust_propensity,cov_law_expertise,4,Sehr hohe Expertise
+walczok_2025_anthropomorphism,cov_ai_expertise,1,Sehr wenig Expertise
+walczok_2025_anthropomorphism,cov_ai_expertise,2,Eher wenig Expertise
+walczok_2025_anthropomorphism,cov_ai_expertise,3,Eher hohe Expertise
+walczok_2025_anthropomorphism,cov_ai_expertise,4,Sehr hohe Expertise
+walczok_2025_anthropomorphism,cov_law_expertise,1,Sehr wenig Expertise
+walczok_2025_anthropomorphism,cov_law_expertise,2,Eher wenig Expertise
+walczok_2025_anthropomorphism,cov_law_expertise,3,Eher hohe Expertise
+walczok_2025_anthropomorphism,cov_law_expertise,4,Sehr hohe Expertise
+walczok_2025_judging_as_human_task,cov_ai_expertise,1,Sehr wenig Expertise
+walczok_2025_judging_as_human_task,cov_ai_expertise,2,Eher wenig Expertise
+walczok_2025_judging_as_human_task,cov_ai_expertise,3,Eher hohe Expertise
+walczok_2025_judging_as_human_task,cov_ai_expertise,4,Sehr hohe Expertise
+walczok_2025_judging_as_human_task,cov_law_expertise,1,Sehr wenig Expertise
+walczok_2025_judging_as_human_task,cov_law_expertise,2,Eher wenig Expertise
+walczok_2025_judging_as_human_task,cov_law_expertise,3,Eher hohe Expertise
+walczok_2025_judging_as_human_task,cov_law_expertise,4,Sehr hohe Expertise
+walczok_2025_justice_satisfaction,cov_ai_expertise,1,Sehr wenig Expertise
+walczok_2025_justice_satisfaction,cov_ai_expertise,2,Eher wenig Expertise
+walczok_2025_justice_satisfaction,cov_ai_expertise,3,Eher hohe Expertise
+walczok_2025_justice_satisfaction,cov_ai_expertise,4,Sehr hohe Expertise
+walczok_2025_justice_satisfaction,cov_law_expertise,1,Sehr wenig Expertise
+walczok_2025_justice_satisfaction,cov_law_expertise,2,Eher wenig Expertise
+walczok_2025_justice_satisfaction,cov_law_expertise,3,Eher hohe Expertise
+walczok_2025_justice_satisfaction,cov_law_expertise,4,Sehr hohe Expertise
+walczok_2025_manipulation_check,cov_ai_expertise,1,Sehr wenig Expertise
+walczok_2025_manipulation_check,cov_ai_expertise,2,Eher wenig Expertise
+walczok_2025_manipulation_check,cov_ai_expertise,3,Eher hohe Expertise
+walczok_2025_manipulation_check,cov_ai_expertise,4,Sehr hohe Expertise
+walczok_2025_manipulation_check,cov_law_expertise,1,Sehr wenig Expertise
+walczok_2025_manipulation_check,cov_law_expertise,2,Eher wenig Expertise
+walczok_2025_manipulation_check,cov_law_expertise,3,Eher hohe Expertise
+walczok_2025_manipulation_check,cov_law_expertise,4,Sehr hohe Expertise
+walczok_2025_trust_in_judge,cov_ai_expertise,1,Sehr wenig Expertise
+walczok_2025_trust_in_judge,cov_ai_expertise,2,Eher wenig Expertise
+walczok_2025_trust_in_judge,cov_ai_expertise,3,Eher hohe Expertise
+walczok_2025_trust_in_judge,cov_ai_expertise,4,Sehr hohe Expertise
+walczok_2025_trust_in_judge,cov_law_expertise,1,Sehr wenig Expertise
+walczok_2025_trust_in_judge,cov_law_expertise,2,Eher wenig Expertise
+walczok_2025_trust_in_judge,cov_law_expertise,3,Eher hohe Expertise
+walczok_2025_trust_in_judge,cov_law_expertise,4,Sehr hohe Expertise
+walczok_2025_verdict_acceptance,cov_ai_expertise,1,Sehr wenig Expertise
+walczok_2025_verdict_acceptance,cov_ai_expertise,2,Eher wenig Expertise
+walczok_2025_verdict_acceptance,cov_ai_expertise,3,Eher hohe Expertise
+walczok_2025_verdict_acceptance,cov_ai_expertise,4,Sehr hohe Expertise
+walczok_2025_verdict_acceptance,cov_law_expertise,1,Sehr wenig Expertise
+walczok_2025_verdict_acceptance,cov_law_expertise,2,Eher wenig Expertise
+walczok_2025_verdict_acceptance,cov_law_expertise,3,Eher hohe Expertise
+walczok_2025_verdict_acceptance,cov_law_expertise,4,Sehr hohe Expertise
 weinhandl_2026_ai_school_act,cov_parent_education,1,Pflichtschule
 weinhandl_2026_ai_school_act,cov_parent_education,2,Lehre
 weinhandl_2026_ai_school_act,cov_parent_education,3,Matura
