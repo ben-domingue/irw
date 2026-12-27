@@ -30783,3 +30783,24 @@ About 460 more deposits opened. Four more tables, uploaded 2026-12-26 by Claude 
 - Item text: none for these four; the items are lists, trials or conditions.
 - Rejected: figshare 4499645 (scaled scores only). Blocked: osf tszeg (748 people, "No license").
 - Still owed: most of the 710 OSF links from papers (`https://osf.io` allows few anonymous requests an hour; a token would clear it), Harvard Dataverse, and Mendeley files.
+
+**OSF paper links, with a token (batch 7), same day.** The rest of the OSF links in papers with count tasks, now read with an OSF token, plus three leads the first two passes had left. Uploaded 2026-12-26 by Claude to the item_response_warehouse_14 draft (66 -> 77), 11/11 row-count verified. Ben publishes.
+
+| Table | Responses | People | Items | Exposure |
+|---|---|---|---|---|
+| `herlitz_2026_verbal_fluency` | 8,015 | 2,680 | 3 | 60 s |
+| `loenneker_2025_math4speed_more` | 1,684 | 421 | 4 | 50 problems |
+| `kamata_2022_orf_sentences` | 1,334 | 58 | 23 | words in the sentence; `rt` |
+| `mak_2024_drm_words` | 78,080 | 488 | 160 | core table |
+| `herlitz_2026_line_angle` | 55,235 | 2,764 | 20 | core table |
+| `herlitz_2026_mental_rotation` | 26,238 | 2,631 | 10 | core table |
+| `herlitz_2026_face_memory` | 107,393 | 2,687 | 40 | core table |
+| `herlitz_2026_emotion_eyes` | 94,010 | 2,614 | 36 | core table |
+| `herlitz_2026_bfi2` | 156,540 | 2,609 | 60 | core table |
+| `herlitz_2026_interest_things` | 13,700 | 2,740 | 5 | core table |
+| `herlitz_2026_interest_people` | 21,920 | 2,740 | 8 | core table |
+
+- `herlitz_2026_interest_*`: the paper and codebook say 1-5; the test screenshots in the deposit show six options and the data hold six. Shipped 1-6.
+- `herlitz_2026_bfi2` is reverse scored in the source; checked against the wording and the domain scores.
+- `loenneker_2025_math4speed_more`: no `exposure_sec`, because the component does not state the limit for these samples. No answer pattern is shared with the published table.
+- Item text: not shipped. The Swedish BFI-2 and interest wording is in the deposit's variables_spreadsheet.xlsx; BFI-2 and RMET are blocked in the rights register, and the interest items adapt a named scale with no grant found. The other tables have pictures, letters, words or subtests as items.
