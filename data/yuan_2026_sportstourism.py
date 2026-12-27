@@ -5,7 +5,7 @@
 # Data: Questionnaire_of_sports_tourism_enterprises_in_Guangdong-Hong_Kong-Macao_Greater_Bay_Area.sav
 # License: CC BY 4.0 (stated on the deposit)
 # Codebook: none
-# 1 (strongly disagree) to 7 (strongly agree). The block on market demand (Q8) has two items, too few for a table.
+# 1 (strongly disagree) to 7 (strongly agree). The block on market demand (Q8) has two items, too few for a table. The city of the firm is not used.
 # 4 later rows that repeat the whole of an earlier row are dropped.
 # Item text: shipped (variable and value labels of the file, in Chinese).
 # PII: none in the file.
@@ -89,9 +89,8 @@ def main():
     d = d[~(d.drop(columns=['index', 'totalseconds']).duplicated() & (d[items].nunique(axis=1) >= 3))].reset_index(drop=True)
     assert len(d) == 1464
     d["id"] = range(1, 1465)
-    d["cov_firm_place"] = d["Q1"]
     d["cov_firm_size"] = d["Q2"]
-    covs = ['cov_firm_place', 'cov_firm_size']
+    covs = ['cov_firm_size']
     write("yuan_2026_sportstourism_government", d, [f"Q5_Row{i}" for i in range(1, 7)], list(range(1, 8)), covs)
     write("yuan_2026_sportstourism_resources", d, [f"Q6_Row{i}" for i in range(1, 5)], list(range(1, 8)), covs)
     write("yuan_2026_sportstourism_firms", d, [f"Q7_Row{i}" for i in range(1, 5)], list(range(1, 8)), covs)

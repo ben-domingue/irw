@@ -1,4 +1,14 @@
 table,covariate,code,label
+beall_2017_scientist_credibility,cov_education,1,Less than high school
+beall_2017_scientist_credibility,cov_education,2,High school graduate
+beall_2017_scientist_credibility,cov_education,3,Some college/tech
+beall_2017_scientist_credibility,cov_education,4,College graduate
+beall_2017_scientist_credibility,cov_education,5,Post graduate
+beall_2017_scientist_motives,cov_education,1,Less than high school
+beall_2017_scientist_motives,cov_education,2,High school graduate
+beall_2017_scientist_motives,cov_education,3,Some college/tech
+beall_2017_scientist_motives,cov_education,4,College graduate
+beall_2017_scientist_motives,cov_education,5,Post graduate
 daoultzis_2026_atlg,cov_education,0,Μέχρι 6 τάξεις υποχρεωτικής εκπαίδευσης
 daoultzis_2026_atlg,cov_education,1,Τουλάχιστον 9 τάξεις υποχρεωτικής εκπαίδευσης
 daoultzis_2026_atlg,cov_education,2,Λύκειο (ενιαίο ή άλλο)
@@ -41,6 +51,8 @@ daoultzis_2026_same_sex_marriage,cov_education,3,Μεταλυκειακή εκπ
 daoultzis_2026_same_sex_marriage,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
 daoultzis_2026_same_sex_marriage,cov_education,5,Μεταπτυχιακές σπουδές
 daoultzis_2026_same_sex_marriage,cov_education,6,Διδακτορικό
+gonzalezdeartaza_2018_sisr,cov_sex_code,0,men
+gonzalezdeartaza_2018_sisr,cov_sex_code,1,women
 hennessey_2021_protest,cov_trump_voter,0,Other voters
 hennessey_2021_protest,cov_trump_voter,1,Trump voters
 martinelli_2022_vaccines_confidence,cov_female,0,Male
@@ -53,6 +65,123 @@ missanga_2026_dp_attitude,cov_year_of_study,3,Fifth year
 missanga_2026_dp_knowledge,cov_year_of_study,1,Third year
 missanga_2026_dp_knowledge,cov_year_of_study,2,Fourth year
 missanga_2026_dp_knowledge,cov_year_of_study,3,Fifth year
+modic_2018_stp_ads,cov_age_band,1,18 - 21
+modic_2018_stp_ads,cov_age_band,2,22 - 25
+modic_2018_stp_ads,cov_age_band,3,26 - 30
+modic_2018_stp_ads,cov_age_band,4,31 - 40
+modic_2018_stp_ads,cov_age_band,5,41 - 50
+modic_2018_stp_ads,cov_age_band,6,51 - 60
+modic_2018_stp_ads,cov_age_band,7,61 and over
+modic_2018_stp_ads,cov_education,1,Left education at 16 or younger
+modic_2018_stp_ads,cov_education,2,Left education at about 18
+modic_2018_stp_ads,cov_education,3,Some post-school education but not a degree
+modic_2018_stp_ads,cov_education,4,"A degree (BA, BSc or similar)"
+modic_2018_stp_ads,cov_education,5,"Postgraduate (Masters or professional degree - e.g. MD, JD)"
+modic_2018_stp_ads,cov_education,6,Doctoral Degree
+modic_2018_stp_aiss,cov_age_band,1,18 - 21
+modic_2018_stp_aiss,cov_age_band,2,22 - 25
+modic_2018_stp_aiss,cov_age_band,3,26 - 30
+modic_2018_stp_aiss,cov_age_band,4,31 - 40
+modic_2018_stp_aiss,cov_age_band,5,41 - 50
+modic_2018_stp_aiss,cov_age_band,6,51 - 60
+modic_2018_stp_aiss,cov_age_band,7,61 and over
+modic_2018_stp_aiss,cov_education,1,Left education at 16 or younger
+modic_2018_stp_aiss,cov_education,2,Left education at about 18
+modic_2018_stp_aiss,cov_education,3,Some post-school education but not a degree
+modic_2018_stp_aiss,cov_education,4,"A degree (BA, BSc or similar)"
+modic_2018_stp_aiss,cov_education,5,"Postgraduate (Masters or professional degree - e.g. MD, JD)"
+modic_2018_stp_aiss,cov_education,6,Doctoral Degree
+modic_2018_stp_bscs,cov_age_band,1,18 - 21
+modic_2018_stp_bscs,cov_age_band,2,22 - 25
+modic_2018_stp_bscs,cov_age_band,3,26 - 30
+modic_2018_stp_bscs,cov_age_band,4,31 - 40
+modic_2018_stp_bscs,cov_age_band,5,41 - 50
+modic_2018_stp_bscs,cov_age_band,6,51 - 60
+modic_2018_stp_bscs,cov_age_band,7,61 and over
+modic_2018_stp_bscs,cov_education,1,Left education at 16 or younger
+modic_2018_stp_bscs,cov_education,2,Left education at about 18
+modic_2018_stp_bscs,cov_education,3,Some post-school education but not a degree
+modic_2018_stp_bscs,cov_education,4,"A degree (BA, BSc or similar)"
+modic_2018_stp_bscs,cov_education,5,"Postgraduate (Masters or professional degree - e.g. MD, JD)"
+modic_2018_stp_bscs,cov_education,6,Doctoral Degree
+modic_2018_stp_cfc,cov_age_band,1,18 - 21
+modic_2018_stp_cfc,cov_age_band,2,22 - 25
+modic_2018_stp_cfc,cov_age_band,3,26 - 30
+modic_2018_stp_cfc,cov_age_band,4,31 - 40
+modic_2018_stp_cfc,cov_age_band,5,41 - 50
+modic_2018_stp_cfc,cov_age_band,6,51 - 60
+modic_2018_stp_cfc,cov_age_band,7,61 and over
+modic_2018_stp_cfc,cov_education,1,Left education at 16 or younger
+modic_2018_stp_cfc,cov_education,2,Left education at about 18
+modic_2018_stp_cfc,cov_education,3,Some post-school education but not a degree
+modic_2018_stp_cfc,cov_education,4,"A degree (BA, BSc or similar)"
+modic_2018_stp_cfc,cov_education,5,"Postgraduate (Masters or professional degree - e.g. MD, JD)"
+modic_2018_stp_cfc,cov_education,6,Doctoral Degree
+modic_2018_stp_cnfu,cov_age_band,1,18 - 21
+modic_2018_stp_cnfu,cov_age_band,2,22 - 25
+modic_2018_stp_cnfu,cov_age_band,3,26 - 30
+modic_2018_stp_cnfu,cov_age_band,4,31 - 40
+modic_2018_stp_cnfu,cov_age_band,5,41 - 50
+modic_2018_stp_cnfu,cov_age_band,6,51 - 60
+modic_2018_stp_cnfu,cov_age_band,7,61 and over
+modic_2018_stp_cnfu,cov_education,1,Left education at 16 or younger
+modic_2018_stp_cnfu,cov_education,2,Left education at about 18
+modic_2018_stp_cnfu,cov_education,3,Some post-school education but not a degree
+modic_2018_stp_cnfu,cov_education,4,"A degree (BA, BSc or similar)"
+modic_2018_stp_cnfu,cov_education,5,"Postgraduate (Masters or professional degree - e.g. MD, JD)"
+modic_2018_stp_cnfu,cov_education,6,Doctoral Degree
+modic_2018_stp_dospert,cov_age_band,1,18 - 21
+modic_2018_stp_dospert,cov_age_band,2,22 - 25
+modic_2018_stp_dospert,cov_age_band,3,26 - 30
+modic_2018_stp_dospert,cov_age_band,4,31 - 40
+modic_2018_stp_dospert,cov_age_band,5,41 - 50
+modic_2018_stp_dospert,cov_age_band,6,51 - 60
+modic_2018_stp_dospert,cov_age_band,7,61 and over
+modic_2018_stp_dospert,cov_education,1,Left education at 16 or younger
+modic_2018_stp_dospert,cov_education,2,Left education at about 18
+modic_2018_stp_dospert,cov_education,3,Some post-school education but not a degree
+modic_2018_stp_dospert,cov_education,4,"A degree (BA, BSc or similar)"
+modic_2018_stp_dospert,cov_education,5,"Postgraduate (Masters or professional degree - e.g. MD, JD)"
+modic_2018_stp_dospert,cov_education,6,Doctoral Degree
+modic_2018_stp_nfc,cov_age_band,1,18 - 21
+modic_2018_stp_nfc,cov_age_band,2,22 - 25
+modic_2018_stp_nfc,cov_age_band,3,26 - 30
+modic_2018_stp_nfc,cov_age_band,4,31 - 40
+modic_2018_stp_nfc,cov_age_band,5,41 - 50
+modic_2018_stp_nfc,cov_age_band,6,51 - 60
+modic_2018_stp_nfc,cov_age_band,7,61 and over
+modic_2018_stp_nfc,cov_education,1,Left education at 16 or younger
+modic_2018_stp_nfc,cov_education,2,Left education at about 18
+modic_2018_stp_nfc,cov_education,3,Some post-school education but not a degree
+modic_2018_stp_nfc,cov_education,4,"A degree (BA, BSc or similar)"
+modic_2018_stp_nfc,cov_education,5,"Postgraduate (Masters or professional degree - e.g. MD, JD)"
+modic_2018_stp_nfc,cov_education,6,Doctoral Degree
+modic_2018_stp_nfco,cov_age_band,1,18 - 21
+modic_2018_stp_nfco,cov_age_band,2,22 - 25
+modic_2018_stp_nfco,cov_age_band,3,26 - 30
+modic_2018_stp_nfco,cov_age_band,4,31 - 40
+modic_2018_stp_nfco,cov_age_band,5,41 - 50
+modic_2018_stp_nfco,cov_age_band,6,51 - 60
+modic_2018_stp_nfco,cov_age_band,7,61 and over
+modic_2018_stp_nfco,cov_education,1,Left education at 16 or younger
+modic_2018_stp_nfco,cov_education,2,Left education at about 18
+modic_2018_stp_nfco,cov_education,3,Some post-school education but not a degree
+modic_2018_stp_nfco,cov_education,4,"A degree (BA, BSc or similar)"
+modic_2018_stp_nfco,cov_education,5,"Postgraduate (Masters or professional degree - e.g. MD, JD)"
+modic_2018_stp_nfco,cov_education,6,Doctoral Degree
+modic_2018_stp_sni,cov_age_band,1,18 - 21
+modic_2018_stp_sni,cov_age_band,2,22 - 25
+modic_2018_stp_sni,cov_age_band,3,26 - 30
+modic_2018_stp_sni,cov_age_band,4,31 - 40
+modic_2018_stp_sni,cov_age_band,5,41 - 50
+modic_2018_stp_sni,cov_age_band,6,51 - 60
+modic_2018_stp_sni,cov_age_band,7,61 and over
+modic_2018_stp_sni,cov_education,1,Left education at 16 or younger
+modic_2018_stp_sni,cov_education,2,Left education at about 18
+modic_2018_stp_sni,cov_education,3,Some post-school education but not a degree
+modic_2018_stp_sni,cov_education,4,"A degree (BA, BSc or similar)"
+modic_2018_stp_sni,cov_education,5,"Postgraduate (Masters or professional degree - e.g. MD, JD)"
+modic_2018_stp_sni,cov_education,6,Doctoral Degree
 olszanecka_2026_seniors_engagement,cov_education,1,bez wykształcenia
 olszanecka_2026_seniors_engagement,cov_education,2,podstawowe/gimnazjalne
 olszanecka_2026_seniors_engagement,cov_education,3,zawodowe
@@ -106,9 +235,252 @@ soylemezkarakoc_2026_undemocratic,cov_education,3,Ortaokul mezunu/İlköğretim 
 soylemezkarakoc_2026_undemocratic,cov_education,4,Lise mezunu
 soylemezkarakoc_2026_undemocratic,cov_education,5,Lise’den mezun olup yükseköğretime devam etmiş ama bitirememiş veya devam ediyor
 soylemezkarakoc_2026_undemocratic,cov_education,6,Üniversite mezunu
+stonawski_2025_csi,cov_age_group,1,18-29
+stonawski_2025_csi,cov_age_group,2,30-44
+stonawski_2025_csi,cov_age_group,3,45+
+stonawski_2025_csi,cov_education,1,Primary or lower
+stonawski_2025_csi,cov_education,2,Secondary
+stonawski_2025_csi,cov_education,3,Postsecondary+
+stonawski_2025_csi,cov_sex_code,1,Male
+stonawski_2025_csi,cov_sex_code,2,Female
 tefera_2020_whoqol_bref,cov_education,0,not education
 tefera_2020_whoqol_bref,cov_education,1,primary
 tefera_2020_whoqol_bref,cov_education,2,secondary
 tefera_2020_whoqol_bref,cov_education,3,college and university
+tran_2022_fashion_control,cov_education,1,No Formal Education
+tran_2022_fashion_control,cov_education,2,Graduated from Middle School
+tran_2022_fashion_control,cov_education,3,Graduated from High School
+tran_2022_fashion_control,cov_education,4,Graduated from Undergraduate program
+tran_2022_fashion_control,cov_income,1,0 ??n 1.499.999 VN?
+tran_2022_fashion_control,cov_income,2,"1,500,000 ??n 7,499,999 VN?"
+tran_2022_fashion_control,cov_income,3,"7,500,000 ??n 14,999,999 VN?"
+tran_2022_fashion_control,cov_income,4,"15,000,000 ??n 29,999,999 VN?"
+tran_2022_fashion_control,cov_income,5,"30,000,000 ??n 44,999,999 VN?"
+tran_2022_fashion_control,cov_income,6,"Thu nh?p trên 45,000,000 VN?"
+tran_2022_fashion_environment,cov_education,1,No Formal Education
+tran_2022_fashion_environment,cov_education,2,Graduated from Middle School
+tran_2022_fashion_environment,cov_education,3,Graduated from High School
+tran_2022_fashion_environment,cov_education,4,Graduated from Undergraduate program
+tran_2022_fashion_environment,cov_income,1,0 ??n 1.499.999 VN?
+tran_2022_fashion_environment,cov_income,2,"1,500,000 ??n 7,499,999 VN?"
+tran_2022_fashion_environment,cov_income,3,"7,500,000 ??n 14,999,999 VN?"
+tran_2022_fashion_environment,cov_income,4,"15,000,000 ??n 29,999,999 VN?"
+tran_2022_fashion_environment,cov_income,5,"30,000,000 ??n 44,999,999 VN?"
+tran_2022_fashion_environment,cov_income,6,"Thu nh?p trên 45,000,000 VN?"
+tran_2022_fashion_fulfilment,cov_education,1,No Formal Education
+tran_2022_fashion_fulfilment,cov_education,2,Graduated from Middle School
+tran_2022_fashion_fulfilment,cov_education,3,Graduated from High School
+tran_2022_fashion_fulfilment,cov_education,4,Graduated from Undergraduate program
+tran_2022_fashion_fulfilment,cov_income,1,0 ??n 1.499.999 VN?
+tran_2022_fashion_fulfilment,cov_income,2,"1,500,000 ??n 7,499,999 VN?"
+tran_2022_fashion_fulfilment,cov_income,3,"7,500,000 ??n 14,999,999 VN?"
+tran_2022_fashion_fulfilment,cov_income,4,"15,000,000 ??n 29,999,999 VN?"
+tran_2022_fashion_fulfilment,cov_income,5,"30,000,000 ??n 44,999,999 VN?"
+tran_2022_fashion_fulfilment,cov_income,6,"Thu nh?p trên 45,000,000 VN?"
+tran_2022_fashion_intention,cov_education,1,No Formal Education
+tran_2022_fashion_intention,cov_education,2,Graduated from Middle School
+tran_2022_fashion_intention,cov_education,3,Graduated from High School
+tran_2022_fashion_intention,cov_education,4,Graduated from Undergraduate program
+tran_2022_fashion_intention,cov_income,1,0 ??n 1.499.999 VN?
+tran_2022_fashion_intention,cov_income,2,"1,500,000 ??n 7,499,999 VN?"
+tran_2022_fashion_intention,cov_income,3,"7,500,000 ??n 14,999,999 VN?"
+tran_2022_fashion_intention,cov_income,4,"15,000,000 ??n 29,999,999 VN?"
+tran_2022_fashion_intention,cov_income,5,"30,000,000 ??n 44,999,999 VN?"
+tran_2022_fashion_intention,cov_income,6,"Thu nh?p trên 45,000,000 VN?"
+tran_2022_fashion_loyalty,cov_education,1,No Formal Education
+tran_2022_fashion_loyalty,cov_education,2,Graduated from Middle School
+tran_2022_fashion_loyalty,cov_education,3,Graduated from High School
+tran_2022_fashion_loyalty,cov_education,4,Graduated from Undergraduate program
+tran_2022_fashion_loyalty,cov_income,1,0 ??n 1.499.999 VN?
+tran_2022_fashion_loyalty,cov_income,2,"1,500,000 ??n 7,499,999 VN?"
+tran_2022_fashion_loyalty,cov_income,3,"7,500,000 ??n 14,999,999 VN?"
+tran_2022_fashion_loyalty,cov_income,4,"15,000,000 ??n 29,999,999 VN?"
+tran_2022_fashion_loyalty,cov_income,5,"30,000,000 ??n 44,999,999 VN?"
+tran_2022_fashion_loyalty,cov_income,6,"Thu nh?p trên 45,000,000 VN?"
+tran_2022_fashion_price,cov_education,1,No Formal Education
+tran_2022_fashion_price,cov_education,2,Graduated from Middle School
+tran_2022_fashion_price,cov_education,3,Graduated from High School
+tran_2022_fashion_price,cov_education,4,Graduated from Undergraduate program
+tran_2022_fashion_price,cov_income,1,0 ??n 1.499.999 VN?
+tran_2022_fashion_price,cov_income,2,"1,500,000 ??n 7,499,999 VN?"
+tran_2022_fashion_price,cov_income,3,"7,500,000 ??n 14,999,999 VN?"
+tran_2022_fashion_price,cov_income,4,"15,000,000 ??n 29,999,999 VN?"
+tran_2022_fashion_price,cov_income,5,"30,000,000 ??n 44,999,999 VN?"
+tran_2022_fashion_price,cov_income,6,"Thu nh?p trên 45,000,000 VN?"
+tran_2022_fashion_satisfaction,cov_education,1,No Formal Education
+tran_2022_fashion_satisfaction,cov_education,2,Graduated from Middle School
+tran_2022_fashion_satisfaction,cov_education,3,Graduated from High School
+tran_2022_fashion_satisfaction,cov_education,4,Graduated from Undergraduate program
+tran_2022_fashion_satisfaction,cov_income,1,0 ??n 1.499.999 VN?
+tran_2022_fashion_satisfaction,cov_income,2,"1,500,000 ??n 7,499,999 VN?"
+tran_2022_fashion_satisfaction,cov_income,3,"7,500,000 ??n 14,999,999 VN?"
+tran_2022_fashion_satisfaction,cov_income,4,"15,000,000 ??n 29,999,999 VN?"
+tran_2022_fashion_satisfaction,cov_income,5,"30,000,000 ??n 44,999,999 VN?"
+tran_2022_fashion_satisfaction,cov_income,6,"Thu nh?p trên 45,000,000 VN?"
 wilson_2020_scdselfcare,cov_male,0,Female
 wilson_2020_scdselfcare,cov_male,1,Male
+yin_2026_socialmedia_consumers,cov_age_band,1,18岁及以下
+yin_2026_socialmedia_consumers,cov_age_band,2,19-30岁
+yin_2026_socialmedia_consumers,cov_age_band,3,31-40岁
+yin_2026_socialmedia_consumers,cov_age_band,4,41-50岁
+yin_2026_socialmedia_consumers,cov_age_band,5,51岁及以上
+yin_2026_socialmedia_consumers,cov_gender_code,1,男
+yin_2026_socialmedia_consumers,cov_gender_code,2,女
+yin_2026_socialmedia_consumers,cov_income,1,2000元及以下
+yin_2026_socialmedia_consumers,cov_income,2,2001-5000元
+yin_2026_socialmedia_consumers,cov_income,3,5001-7000元
+yin_2026_socialmedia_consumers,cov_income,4,7001-9000元
+yin_2026_socialmedia_consumers,cov_income,5,9001元及以上
+yin_2026_socialmedia_engagement,cov_age_band,1,18岁及以下
+yin_2026_socialmedia_engagement,cov_age_band,2,19-30岁
+yin_2026_socialmedia_engagement,cov_age_band,3,31-40岁
+yin_2026_socialmedia_engagement,cov_age_band,4,41-50岁
+yin_2026_socialmedia_engagement,cov_age_band,5,51岁及以上
+yin_2026_socialmedia_engagement,cov_gender_code,1,男
+yin_2026_socialmedia_engagement,cov_gender_code,2,女
+yin_2026_socialmedia_engagement,cov_income,1,2000元及以下
+yin_2026_socialmedia_engagement,cov_income,2,2001-5000元
+yin_2026_socialmedia_engagement,cov_income,3,5001-7000元
+yin_2026_socialmedia_engagement,cov_income,4,7001-9000元
+yin_2026_socialmedia_engagement,cov_income,5,9001元及以上
+yin_2026_socialmedia_leaders,cov_age_band,1,18岁及以下
+yin_2026_socialmedia_leaders,cov_age_band,2,19-30岁
+yin_2026_socialmedia_leaders,cov_age_band,3,31-40岁
+yin_2026_socialmedia_leaders,cov_age_band,4,41-50岁
+yin_2026_socialmedia_leaders,cov_age_band,5,51岁及以上
+yin_2026_socialmedia_leaders,cov_gender_code,1,男
+yin_2026_socialmedia_leaders,cov_gender_code,2,女
+yin_2026_socialmedia_leaders,cov_income,1,2000元及以下
+yin_2026_socialmedia_leaders,cov_income,2,2001-5000元
+yin_2026_socialmedia_leaders,cov_income,3,5001-7000元
+yin_2026_socialmedia_leaders,cov_income,4,7001-9000元
+yin_2026_socialmedia_leaders,cov_income,5,9001元及以上
+yin_2026_socialmedia_ownership,cov_age_band,1,18岁及以下
+yin_2026_socialmedia_ownership,cov_age_band,2,19-30岁
+yin_2026_socialmedia_ownership,cov_age_band,3,31-40岁
+yin_2026_socialmedia_ownership,cov_age_band,4,41-50岁
+yin_2026_socialmedia_ownership,cov_age_band,5,51岁及以上
+yin_2026_socialmedia_ownership,cov_gender_code,1,男
+yin_2026_socialmedia_ownership,cov_gender_code,2,女
+yin_2026_socialmedia_ownership,cov_income,1,2000元及以下
+yin_2026_socialmedia_ownership,cov_income,2,2001-5000元
+yin_2026_socialmedia_ownership,cov_income,3,5001-7000元
+yin_2026_socialmedia_ownership,cov_income,4,7001-9000元
+yin_2026_socialmedia_ownership,cov_income,5,9001元及以上
+yin_2026_socialmedia_seller,cov_age_band,1,18岁及以下
+yin_2026_socialmedia_seller,cov_age_band,2,19-30岁
+yin_2026_socialmedia_seller,cov_age_band,3,31-40岁
+yin_2026_socialmedia_seller,cov_age_band,4,41-50岁
+yin_2026_socialmedia_seller,cov_age_band,5,51岁及以上
+yin_2026_socialmedia_seller,cov_gender_code,1,男
+yin_2026_socialmedia_seller,cov_gender_code,2,女
+yin_2026_socialmedia_seller,cov_income,1,2000元及以下
+yin_2026_socialmedia_seller,cov_income,2,2001-5000元
+yin_2026_socialmedia_seller,cov_income,3,5001-7000元
+yin_2026_socialmedia_seller,cov_income,4,7001-9000元
+yin_2026_socialmedia_seller,cov_income,5,9001元及以上
+yuan_2026_sportstourism_effects,cov_firm_place,1,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,2,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,3,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,4,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,5,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,6,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,7,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,8,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,9,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,10,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_place,11,[institution name withheld]
+yuan_2026_sportstourism_effects,cov_firm_size,1,大型企业（职工>500人）
+yuan_2026_sportstourism_effects,cov_firm_size,2,中型企业（职工100-500人）
+yuan_2026_sportstourism_effects,cov_firm_size,3,小型企业（职工100-10人）
+yuan_2026_sportstourism_effects,cov_firm_size,4,微型企业（职工＜10人）
+yuan_2026_sportstourism_firms,cov_firm_place,1,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,2,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,3,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,4,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,5,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,6,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,7,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,8,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,9,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,10,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_place,11,[institution name withheld]
+yuan_2026_sportstourism_firms,cov_firm_size,1,大型企业（职工>500人）
+yuan_2026_sportstourism_firms,cov_firm_size,2,中型企业（职工100-500人）
+yuan_2026_sportstourism_firms,cov_firm_size,3,小型企业（职工100-10人）
+yuan_2026_sportstourism_firms,cov_firm_size,4,微型企业（职工＜10人）
+yuan_2026_sportstourism_government,cov_firm_place,1,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,2,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,3,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,4,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,5,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,6,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,7,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,8,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,9,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,10,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_place,11,[institution name withheld]
+yuan_2026_sportstourism_government,cov_firm_size,1,大型企业（职工>500人）
+yuan_2026_sportstourism_government,cov_firm_size,2,中型企业（职工100-500人）
+yuan_2026_sportstourism_government,cov_firm_size,3,小型企业（职工100-10人）
+yuan_2026_sportstourism_government,cov_firm_size,4,微型企业（职工＜10人）
+yuan_2026_sportstourism_problems,cov_firm_place,1,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,2,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,3,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,4,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,5,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,6,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,7,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,8,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,9,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,10,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_place,11,[institution name withheld]
+yuan_2026_sportstourism_problems,cov_firm_size,1,大型企业（职工>500人）
+yuan_2026_sportstourism_problems,cov_firm_size,2,中型企业（职工100-500人）
+yuan_2026_sportstourism_problems,cov_firm_size,3,小型企业（职工100-10人）
+yuan_2026_sportstourism_problems,cov_firm_size,4,微型企业（职工＜10人）
+yuan_2026_sportstourism_resources,cov_firm_place,1,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,2,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,3,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,4,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,5,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,6,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,7,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,8,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,9,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,10,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_place,11,[institution name withheld]
+yuan_2026_sportstourism_resources,cov_firm_size,1,大型企业（职工>500人）
+yuan_2026_sportstourism_resources,cov_firm_size,2,中型企业（职工100-500人）
+yuan_2026_sportstourism_resources,cov_firm_size,3,小型企业（职工100-10人）
+yuan_2026_sportstourism_resources,cov_firm_size,4,微型企业（职工＜10人）
+yuan_2026_sportstourism_staff,cov_firm_place,1,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,2,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,3,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,4,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,5,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,6,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,7,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,8,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,9,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,10,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_place,11,[institution name withheld]
+yuan_2026_sportstourism_staff,cov_firm_size,1,大型企业（职工>500人）
+yuan_2026_sportstourism_staff,cov_firm_size,2,中型企业（职工100-500人）
+yuan_2026_sportstourism_staff,cov_firm_size,3,小型企业（职工100-10人）
+yuan_2026_sportstourism_staff,cov_firm_size,4,微型企业（职工＜10人）
+yuan_2026_sportstourism_technology,cov_firm_place,1,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,2,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,3,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,4,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,5,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,6,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,7,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,8,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,9,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,10,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_place,11,[institution name withheld]
+yuan_2026_sportstourism_technology,cov_firm_size,1,大型企业（职工>500人）
+yuan_2026_sportstourism_technology,cov_firm_size,2,中型企业（职工100-500人）
+yuan_2026_sportstourism_technology,cov_firm_size,3,小型企业（职工100-10人）
+yuan_2026_sportstourism_technology,cov_firm_size,4,微型企业（职工＜10人）
