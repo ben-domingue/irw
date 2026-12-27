@@ -2398,6 +2398,9 @@ kadi_2025_tiktok_ad_response,core,data/kadi_2025_tiktok_cosmetics.py,2026-11-21
 kadlera_2025_pops,core,data/kadlera_2025_pops.py,2026-11-23
 kadlera_2025_ppis,core,data/kadlera_2025_ppis.py,2026-11-23
 kahaki_2022_wdq23,cov,data/covariance/pmc_article_tables_ae.py,2026-11-18
+kahana_2022_peers1_recall,core,data/kahana_2022_peers_recall.py,2026-12-26
+kahana_2022_peers2_recall,core,data/kahana_2022_peers_recall.py,2026-12-26
+kahana_2022_peers3_recall,core,data/kahana_2022_peers_recall.py,2026-12-26
 kalenyuk_2026_barriers,core,data/kalenyuk_2026_smart_university.py,2026-11-28
 kalenyuk_2026_business_ties,core,data/kalenyuk_2026_smart_university.py,2026-11-28
 kalenyuk_2026_government_ties,core,data/kalenyuk_2026_smart_university.py,2026-11-28
@@ -2876,6 +2879,8 @@ lodeiros_2025_customer_engagement,core,data/lodeiros_2025_banking_csr.py,2026-12
 lodeiros_2025_satisfaction,core,data/lodeiros_2025_banking_csr.py,2026-12-08
 lodeiros_2025_service_quality,core,data/lodeiros_2025_banking_csr.py,2026-12-08
 lodeiros_2025_trust,core,data/lodeiros_2025_banking_csr.py,2026-12-08
+loenneker_2025_math4speed,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26
+loenneker_2025_ttr,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26
 loera_2016_usersupport4,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
 loera_2016_usersupportburnout5,cov,data/covariance/pmc_article_tables_bc.py,2026-12-17
 logistics_ghrm_2025_gca,core,data/logistics_ghrm_2025_green_motivation.py,2026-12-08
@@ -5670,5 +5675,3 @@ zuniga_2026_filter_filter_use,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_purchase_int,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_skepticism,core,data/zuniga_2026_beauty_filter.py,2026-12-08
-loenneker_2025_math4speed,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26
-loenneker_2025_ttr,core,data/loenneker_2025_arithmetic_fluency.py,2026-12-26
