@@ -147,3 +147,7 @@ poldrack_2016_letter_fluency,verbal,Verbal fluency
 sandkuhler_2023_word_recall,memory,Memory or working-memory test
 martini_2025_word_recall,memory,Memory or working-memory test
 poldrack_2016_word_recall,memory,Memory or working-memory test
+herlitz_2026_verbal_fluency,verbal,Verbal fluency
+herlitz_2026_line_angle,spatial,Spatial test
+herlitz_2026_mental_rotation,spatial,Spatial test
+herlitz_2026_face_memory,memory,Memory or working-memory test
