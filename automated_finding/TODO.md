@@ -1,5 +1,12 @@
 # IRW Automated Finding — TODO
 
+## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
+
+- [x] Uploaded 2026-12-26 by Claude: 73 tables (item_response_warehouse_14 draft) and 14 item text tables (irw_text_4 draft), row counts verified.
+- [ ] Ben publishes shard 14 and irw_text_4.
+- [ ] Issues page (datapages/irw) after the release: `heinimaki_2026_teachers_stress`, `heinimaki_2026_teachers_interaction`, `olszanecka_2026_seniors_{trust,thermometer,vote_motives}`; text is in `public_note`.
+- [ ] 25 rows of `leads/onhand_profiled_2026-12-25.csv` still open; the note says why.
+
 ## Third repos sweep 2026-12-26i, new languages (mode 3, 89 terms, #4100) — 149 tables, 74 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26i). CSVs in `~/irw-wt/sweep-1226c/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
@@ -17,7 +24,7 @@ Full write-up in `BATCH_LOG.md` (2026-12-26k). CSVs in `~/irw-wt/leads-1226b/aut
 - [x] Uploaded 2026-12-26 by Claude: 102 tables (item_response_warehouse_14 draft) and 5 item text tables (irw_text_4 draft), row counts verified.
 - [ ] Ben: release both drafts.
 - [ ] Issues page: merge datapages/irw#532 after the release of irw_text_4. Entry for `hosaka_2017_wildlife_boar` (the questionnaire prints "the wasp" for wild boar); text is in `public_note`.
-- [ ] 87 rows of `leads/onhand_profiled_2026-12-25.csv` still open.
+- [x] The 87 open rows of `leads/onhand_profiled_2026-12-25.csv` were worked in the third group.
 
 ## Profiled leads on hand, first group (#4100) — 277 tables from 57 deposits, 21 item text tables
 
