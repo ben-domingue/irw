@@ -33,7 +33,8 @@ Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/run
 Full write-up in `BATCH_LOG.md` (2026-12-26i). CSVs in `~/irw-wt/sweep-1226c/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
 - [x] Uploaded 2026-12-26 by Claude: 149 tables (item_response_warehouse_14 draft) and 74 item text tables (irw_text_4 draft), row counts verified.
 - [ ] Publish the item_response_warehouse_14 draft, then the irw_text_4 draft (Ben).
-- [ ] Search OSF with the 83 terms it refused, and Harvard Dataverse with all 89 (`search_terms_log.csv`, 2026-12-26, `not_searched=`).
+- [x] Search OSF with the 83 terms it refused: done 2026-12-27, no table (`BATCH_LOG.md`, 2026-12-27e).
+- [ ] Search Harvard Dataverse with all 89 terms (`search_terms_log.csv`, 2026-12-26, `not_searched=`).
 - [x] Re-open the ledger keys closed as `no_usable_file` that sit on a Dataverse site other than Harvard's; the resolver can open them now. Done in 2026-12-26u.
 - [ ] 5 leads open in `leads/repos_leads_2026-12-26c.csv`, and the rows this run added to `human_review/human_review_zenodo_2026-12-26.csv` and `human_review_dataverse_2026-12-26.csv`.
 - [x] Uploaded 2026-12-26 by Claude: 7 more item text tables (irw_text_4 draft; 2026-12-26m), row counts verified.

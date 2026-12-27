@@ -31765,3 +31765,11 @@ Read the open rows of the leads files that sit on Dryad (345 leads) and the 26 l
 - **Statistics Canada:** doi:10.5683/SP3/QTOJLZ (1989 literacy test, 9,455 people, 48 scored results) is not built. The record states an open licence and also other licence conditions; ben-domingue left it out for now (2026-12-26).
 
 **QC:** `irw-validate --profile upload` has no failure on 142/142. Item text: 18/18 PASS on `validate_items.R` and `audit_batch.R`.
+
+## 2026-12-27e -- OSF with the 83 non-English terms it had refused: no table (mode 3, #4100)
+
+- **Search:** the 83 Portuguese, Indonesian, Turkish, Polish and Russian terms of 2026-12-26i that OSF had blocked. All 83 were answered. OSF is searched by tag only, and no Turkish, Polish or Russian term had a hit.
+- **Found:** 222 projects not seen before (a few of them came from the six terms OSF had answered on 2026-12-26). 81 have no licence, an unnamed one or an ND one; their files were not listed. For the other 141, every file in OSF storage was listed (not files on linked services such as GitHub or Google Drive).
+- **Verdicts:** 135 hold no data file, only PDFs, Word documents or nothing. 6 hold a spreadsheet, zip or jamovi file, and by title and file name all are reviews, a meta-analysis or a concept paper. One spreadsheet and the zip were opened, and they agree.
+- **What they are:** most Portuguese projects are protocols of literature reviews; the Indonesian ones are mostly articles.
+- **Next time:** on OSF, search for these languages has a low yield; put the terms on Zenodo, figshare and Dataverse first.
