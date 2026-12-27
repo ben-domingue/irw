@@ -110,3 +110,5 @@ tefera_2020_whoqol_bref,cov_education,0,not education
 tefera_2020_whoqol_bref,cov_education,1,primary
 tefera_2020_whoqol_bref,cov_education,2,secondary
 tefera_2020_whoqol_bref,cov_education,3,college and university
+wilson_2020_scdselfcare,cov_male,0,Female
+wilson_2020_scdselfcare,cov_male,1,Male
