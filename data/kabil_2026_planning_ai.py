@@ -7,7 +7,7 @@
 # Codebook: none
 # 200 students, 47 items in 11 scales named in the deposit's description.
 # 1 strongly disagree to 7 strongly agree, as the deposit says.
-# Item text: not shipped -- the description says the English and Arabic wording is in the article's supplement; the article was not found.
+# Item text: not shipped -- the description says the English and Arabic wording is in the article's supplement; the article was not online on 2026-12-26 (searched by title).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

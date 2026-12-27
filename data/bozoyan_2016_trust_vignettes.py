@@ -7,7 +7,7 @@
 # Codebook: none
 # 116 students in Zurich and Munich decided in nine vignettes whether to trust the seller of a concert ticket (1 yes, 0 no). id is the file's own number.
 # The item code is the vignette: who speaks about the seller (friend or stranger), whether well or badly (pos, neg), and the last letter the reliability of the source as coded in the file; no_information is the vignette without a third party.
-# Item text: not shipped -- the vignettes are described in Table 1 of the article; the full German wording is not in the deposit.
+# Item text: shipped (the authors' English in Table 1 of the article, keyed by the same three factors as the item codes; the German is not published).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: none
 # 297 counsellors. About one row in six gives the same answer to every item.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- no wording in the file, the article or its supplements; both scales are adapted from published ones.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
