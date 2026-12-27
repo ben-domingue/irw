@@ -31701,3 +31701,13 @@ Read the open rows of the leads files that sit on Dryad (345 leads) and the 26 l
 - **Item text audit:** one warning, `arthur_2022_ebola_trust_sources`: many people do not get text messages, so that source has fewer answers.
 - **Rights:** eleven new hold rows (physician trust and empathy, collective self-esteem and fan identity, restorativeness of sounds, Six Americas, FERUS, DMSQ, WLEIS, Impact of Event, PACIC and CSSES, QUIP-RS, PedsQL fatigue). The Rosenberg scale ships.
 - **Tags corrected:** construct type of three tables of 27c (asthma control, EQ-5D, symptoms at work) from personality to physical health.
+
+## 2026-12-27e -- last open Dryad leads: 29 tables from one deposit (#4100)
+
+Read the four Dryad leads that 27d left open. One builds: `clark_2023_memory_imagery` (10.5061/dryad.2v6wwpzt3, CC0, 217 people), 29 response tables (251,937 responses) and 11 item text tables, built by `itemtext_verification/make_itemtext_clark_2023_strategies.py`.
+
+- **What it holds:** eight questionnaires on imagery and memory; the Scene Construction Test, the Future Thinking Test and the Autobiographical Interview scored event by event; yes/no lists of the mental strategies used in 38 tests, put together in 11 tables.
+- **Not reversed:** items marked for reverse scoring are as answered. Their correlations with the other items are negative, as they should be.
+- **Not used:** totals, scaled copies, spatial coherence, strategy ranks, test totals and brain scan measures. The text of "Other Description" is not carried.
+- **Item text:** shipped for the 11 strategy tables (written for this study). Held for the eight questionnaires; the headings of the source have the wording. Seven new hold rows; the Plymouth questionnaire already had one. The trial scores have short names only.
+- **Closed without tables:** kprr4xhft (29 and 31 people), 3tx95x6dp (brain scan measures), 0p2ngf285 (national health survey variables). No Dryad lead of these files is open now.
