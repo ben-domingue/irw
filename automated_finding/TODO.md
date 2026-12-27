@@ -3,7 +3,8 @@
 ## Leads left by the two 2026-12-26 sweeps (129 leads and 50 `human_review` rows, #4100) — 38 tables from 18 deposits, 8 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26e and 26f). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
-- [ ] Upload: 38 tables to shard 14 and 8 item text tables to irw_text_4 (approved by Ben, 2026-12-26).
+- [x] 38 tables on the shard 14 draft and 8 item text tables on the irw_text_4 draft, 2026-12-26.
+- [ ] Ben: release both drafts.
 - [ ] 18 leads still open in `leads/repos_leads_2026-12-26.csv`: 14 Mendeley (file downloads answer 403), 2 PsychArchives (503), 2 rows of one Monash deposit (30673622, file host times out).
 
 ## Second repos sweep 2026-12-26b (mode 3, 66 terms, #4100) — 95 tables on the shard 13 and 14 drafts, 16 item text tables
