@@ -4975,6 +4975,8 @@ tilahun_2026_trustoncologist18,cov,data/covariance/pmc_article_tables_p.py,2026-
 tillman_2018_moraldiseng10,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
 tinghog_2016_dictator_games,core,data/tinghog_2016_moral_decisions.py,2026-12-26
 tinghog_2016_moral_dilemmas,core,data/tinghog_2016_moral_decisions.py,2026-12-26
+tiokhin_2019_majority_guess,core,data/tiokhin_2019_tile_sampling.py,2026-12-26
+tiokhin_2019_tile_sampling,core,data/tiokhin_2019_tile_sampling.py,2026-12-26
 tipples_2019_bisection,core,data/timing_db/timing_db.R,2026-11-25
 tirta_2026_leadership7,cov,data/covariance/zenodo_tirta2026_leadership.py,2026-12-24
 tomasjimenez_2022_qpcops9,cov,data/covariance/pmc_article_tables_ao.py,2026-11-19
