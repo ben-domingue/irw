@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0356536.s001
 # 318 designers. In the last four scales only the answers 1 to 6 occur.
-# Item text: shipped (the article's Appendix A, English, with the item codes, COM there and COMP in the file; the survey was in Chinese).
+# Item text: not shipped -- the scales are adapted from published ones (UTAUT, basic psychological needs) with no grant found; the English wording is in the article's Appendix A, with the item codes, COM there and COMP in the file.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

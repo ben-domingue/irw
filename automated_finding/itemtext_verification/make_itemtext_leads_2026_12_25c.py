@@ -13,6 +13,9 @@ import pandas as pd
 import pyreadstat
 
 OUT = "itemtext_output"
+# Built, but not shipped: adapted from published scales, no grant (instrument_rights_register.csv, 2026-12-26)
+HELD = re.compile(r"akther_2022_vaccine_(?!conspiracy)|varian_2026|wang_2026_datasharing|ma_2026_aigc|cao_2024|jiang_2026|wang_2026_soundscape_(?!authenticity)")
+HELD_OUT = "runs/itemtext_held"
 COLS = ["table", "section_id", "item", "instrument", "language", "instructions", "section_prompt", "item_text", "correct_response",
         "option_text", "resp", "instructions_translated", "section_prompt_translated", "item_text_translated", "option_text_translated"]
 
@@ -38,7 +41,7 @@ def build(table, instrument, stems, options, language=None, instructions=None, s
                              option_text_translated=tr.get("options_en", {}).get(v)))
     d = pd.DataFrame(rows, columns=COLS)
     drop = [] if tr else [c for c in COLS if c.endswith("_translated")]
-    d.drop(columns=drop + ([] if language else ["language"])).to_csv(f"{OUT}/{table}__items.csv", index=False)
+    d.drop(columns=drop + ([] if language else ["language"])).to_csv(f"{HELD_OUT if HELD.match(table) else OUT}/{table}__items.csv", index=False)
     print(table, len(stems), "items")
 
 

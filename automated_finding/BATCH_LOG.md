@@ -30919,13 +30919,13 @@ Read the open rows of `leads/onhand_profiled_2026-12-25.csv` that could be downl
 
 | Script | Tables | Respondents | Item text |
 |---|---|---|---|
-| `akther_2022_vaccine` | 6 | 351 | shipped (the column headings). |
+| `akther_2022_vaccine` | 6 | 351 | shipped for conspiracy (the column headings; the original scale is CC BY). Not shipped for the other scales, adapted from published ones with no grant found; the wording is in the column headings. |
 | `an_2025_cosmetics` | 5 | 315 | not shipped - the article's S1 file has the English wording without the item codes. |
 | `atik_2026_connectedness` | 1 | 858 | not shipped - no variable labels for the items; the scale is not named. |
 | `bacon_2021_conspiracy` | 1 | 212 | not shipped - no variable labels; published instrument. |
 | `bacon_2021_vax` | 2 | 212 | not shipped - no variable labels; the VAX scale (Martin & Petrie) is a published instrument. |
 | `cao_2024_counsellors` | 2 | 297 | not shipped - the deposit holds item codes only, no wording. |
-| `cao_2024_livecommerce` | 7 | 391 | shipped for all scales but resilience (the article's Appendix B, English, with the item codes; the survey was in Chinese). Resilience follows a published resilience scale. |
+| `cao_2024_livecommerce` | 7 | 391 | not shipped - the scales are adapted from published ones with no grant found; the English wording is in the article's Appendix B, with the item codes. |
 | `carvachefranco_2026_instagram` | 1 | 355 | not shipped - the first row of the file has the English wording; the motives are adapted from published lists. |
 | `chapman_2023_forensic_cope` | 1 | 102 | not shipped - codes only; published instruments. |
 | `chapman_2023_forensic_ecr` | 1 | 100 | not shipped - codes only; published instruments. |
@@ -30950,13 +30950,13 @@ Read the open rows of `leads/onhand_profiled_2026-12-25.csv` that could be downl
 | `jeong_2022_nursing_psycap` | 1 | 154 | not shipped - the file has codes only, and the PCQ is sold by Mind Garden. |
 | `jiandong_2022_hpws` | 4 | 360 | not shipped - the deposit holds item codes only, no wording. |
 | `jiang_2025_trustai` | 4 | 408 | not shipped - the deposit holds item codes only, no wording. |
-| `jiang_2026_residents` | 6 | 870 | shipped for all scales but emotional solidarity (the article's S1 Table, English, with the item codes; the survey was in Chinese). Emotional solidarity is a published scale (Woosnam) with no grant found. |
+| `jiang_2026_residents` | 6 | 870 | not shipped - the scales are adapted from published ones with no grant found; the English wording is in the article's S1 Table, with the item codes. |
 | `karki_2022_academic` | 1 | 168 | not shipped - no labels; the UWES is a published instrument. |
 | `knopik_2023_achievement` | 1 | 156 | not shipped - the variable labels hold the Polish wording; the statements match a published achievement motivation inventory (LMI), which is sold. |
 | `knopik_2023_climate` | 1 | 307 | shipped (SPSS variable labels, in Polish). |
 | `liao_2025_autonomous` | 4 | 412 | not shipped - the deposit holds item codes only, no wording. |
 | `lin_2022_shortvideo` | 6 | 199 | not shipped - the article's S1 file has the English wording without the item codes. |
-| `ma_2026_aigc` | 7 | 318 | shipped (the article's Appendix A, English, with the item codes, COM there and COMP in the file; the survey was in Chinese). |
+| `ma_2026_aigc` | 7 | 318 | not shipped - the scales are adapted from published ones (UTAUT, basic psychological needs) with no grant found; the English wording is in the article's Appendix A, with the item codes, COM there and COMP in the file. |
 | `mairean_2024_bodyshame` | 1 | 362 | not shipped - no variable labels; published instrument. |
 | `mairean_2024_scales` | 3 | 362 | not shipped - no variable labels; value labels only; published instruments. |
 | `mairean_2026_police` | 3 | 147 | not shipped - no variable labels; value labels only; published instruments. |
@@ -30974,23 +30974,23 @@ Read the open rows of `leads/onhand_profiled_2026-12-25.csv` that could be downl
 | `tjandra_2026_finance` | 4 | 142 | not shipped - the response sheet has the Indonesian wording as headings; the items are adaptations of published scales (support, autonomy, burnout) and no grant was found. |
 | `vally_2024_socialanxiety` | 7 | 129 | not shipped - codes only; published instruments. |
 | `vandyke_2023_genetictest` | 5 | 203 | not shipped - the second heading row holds the full wording; the scales are adapted from published ones (ADTRUST and others) with no grant found. |
-| `varian_2026_aitools` | 10 | 235 | shipped (Questionnaire List.docx, in Indonesian, code by code). |
+| `varian_2026_aitools` | 10 | 235 | not shipped - the scales are adapted from published ones with no grant found; the wording is in Questionnaire List.docx, in Indonesian, code by code. |
 | `wang_2024_sustained` | 8 | 803 | not shipped - the questionnaire in the article's S1 file has the English wording without the item codes; the items are adapted from the innovation diffusion and technology acceptance scales. |
 | `wang_2025_marriage_exposure` | 2 | 1,390 | shipped (the English headings of the sheet answers, which is the same data with labels; the survey was in Chinese). |
 | `wang_2025_marriage_values` | 2 | 1,390 | shipped (the English headings of the sheet answers, which is the same data with labels; the survey was in Chinese). |
 | `wang_2026_aidesign` | 5 | 483 | not shipped - the deposit holds item codes only, no wording. |
-| `wang_2026_datasharing` | 10 | 478 | shipped (the article's S1 file, English, with the item codes; the survey was in Chinese). |
-| `wang_2026_soundscape` | 3 | 502 | shipped (the article's S1 Table, Chinese and English, with the item codes; the table writes REBA where the file has REBE). |
+| `wang_2026_datasharing` | 10 | 478 | not shipped - each scale is adapted from a published article with no grant found; the English wording is in the article's S1 file, with the item codes. |
+| `wang_2026_soundscape` | 3 | 502 | shipped for authenticity, which was written for the study (the article's S1 Table, Chinese and English, with the item codes). Not shipped for perception and restorative experience, adapted from published scales with no grant found; the wording is in the same table, which writes REBA where the file has REBE. |
 | `xiong_2024_transformation` | 3 | 203 | not shipped - the article's S1 file has the English wording, numbered within each scale; the match to the codes was not checked in this pass. |
 | `yuan_2025_fooddelivery` | 7 | 222 | not shipped - the article's S2 file has the English wording, three statements for each topic and no codes; the match by order was not checked in this pass. |
 | `zhang_2026_genai` | 6 | 366 | not shipped - the article's S1 file has the English wording without the item codes; the scales are adapted from published ones. |
 | `zheng_2022_endorser` | 4 | 498 | not shipped - the deposit holds item codes only, no wording. |
 | `zhu_2026_slowfashion` | 7 | 311 | not shipped - the deposit holds item codes only, no wording. |
 
-- **Item text:** 66 tables shipped. The English for `knopik_2023_climate` and `varian_2026_aitools_*` is ours. 7 hold rows added to the rights register.
+- **Item text:** 21 tables shipped. The English for `knopik_2023_climate` is ours. 45 more were built and held, because their articles adapt published scales; they are in the Dropbox `data/itemtext/` store. 14 hold rows added to the rights register.
 - **Repeated answer rows:** checked for each scale as well as for the whole file. In one file each half repeats while the whole row does not, so the whole-row check is not enough.
 - **Dropped after building:** the smoking trial, overqualification, ethical leadership and state-owned enterprise files (repeated rows), live streamers (repeated halves), distance learning (directions of the scales contradict each other).
 - **Personal data:** three deposits skipped (dates of birth, names, IP addresses).
 - **Open:** 123 rows. The second group is downloaded and screened but not read; seven rows have no file yet; the Dryad rows need the API.
 
-**QC:** `irw-validate --profile upload` has no failure on 277/277. Item text: 66/66 PASS on `validate_items.R` and on the audit.
+**QC:** `irw-validate --profile upload` has no failure on 277/277. Item text: 21/21 PASS on `validate_items.R` and on the audit.

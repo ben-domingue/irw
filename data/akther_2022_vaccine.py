@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: none
 # 351 students. Each heading is a code and the statement; the code is the item. University, place and health condition are not used.
-# Item text: shipped (the column headings).
+# Item text: shipped for conspiracy (the column headings; the original scale is CC BY). Not shipped for the other scales, adapted from published ones with no grant found; the wording is in the column headings.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

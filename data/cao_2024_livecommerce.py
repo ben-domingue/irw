@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0305585.s002
 # 391 viewers. 
-# Item text: shipped for all scales but resilience (the article's Appendix B, English, with the item codes; the survey was in Chinese). Resilience follows a published resilience scale.
+# Item text: not shipped -- the scales are adapted from published ones with no grant found; the English wording is in the article's Appendix B, with the item codes.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

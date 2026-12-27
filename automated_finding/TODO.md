@@ -1,11 +1,11 @@
 # IRW Automated Finding — TODO
 
-## Profiled leads on hand, first group (#4100) — 277 tables from 57 deposits, 66 item text tables
+## Profiled leads on hand, first group (#4100) — 277 tables from 57 deposits, 21 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26h). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
 - [ ] Upload to the shard 14 and irw_text_4 drafts.
 - [ ] Ben: release both drafts.
-- [ ] Issues-page entry for `knopik_2023_climate` and `varian_2026_aitools_*` (English by IRW); text is in `public_note`.
+- [ ] Issues-page entry for `knopik_2023_climate` (English by IRW); text is in `public_note`.
 - [ ] 123 rows of `leads/onhand_profiled_2026-12-25.csv` still open.
 
 ## Leads of 2026-12-25 (#4100) — 192 tables from 38 deposits, 35 item text tables

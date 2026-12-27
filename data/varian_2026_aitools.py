@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated on the deposit)
 # Codebook: https://zenodo.org/api/records/21004222/files/Questionnaire%20List.docx/content
 # 235 students, 38 items in ten scales named in Questionnaire List.docx.
-# Item text: shipped (Questionnaire List.docx, in Indonesian, code by code).
+# Item text: not shipped -- the scales are adapted from published ones with no grant found; the wording is in Questionnaire List.docx, in Indonesian, code by code.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
