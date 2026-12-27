@@ -3,9 +3,9 @@
 ## Profiled leads on hand, second group (#4100) — 102 tables from 25 deposits, 5 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26k). CSVs in `~/irw-wt/leads-1226b/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
-- [ ] Upload to the shard 14 and irw_text_4 drafts.
+- [x] Uploaded 2026-12-26 by Claude: 102 tables (item_response_warehouse_14 draft) and 5 item text tables (irw_text_4 draft), row counts verified.
 - [ ] Ben: release both drafts.
-- [ ] Issues-page entry for `hosaka_2017_wildlife_boar` (the questionnaire prints "the wasp" for wild boar); text is in `public_note`.
+- [ ] Issues page: merge datapages/irw#532 after the release of irw_text_4. Entry for `hosaka_2017_wildlife_boar` (the questionnaire prints "the wasp" for wild boar); text is in `public_note`.
 - [ ] 87 rows of `leads/onhand_profiled_2026-12-25.csv` still open.
 
 ## Profiled leads on hand, first group (#4100) — 277 tables from 57 deposits, 21 item text tables
@@ -13,14 +13,14 @@ Full write-up in `BATCH_LOG.md` (2026-12-26k). CSVs in `~/irw-wt/leads-1226b/aut
 Full write-up in `BATCH_LOG.md` (2026-12-26h). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
 - [x] Uploaded 2026-12-26 by Claude: 277 tables (item_response_warehouse_14 draft) and 21 item text tables (irw_text_4 draft), row counts verified.
 - [ ] Ben: release both drafts.
-- [ ] Issues-page entry for `knopik_2023_climate` (English by IRW); text is in `public_note`.
+- [ ] Issues page: merge datapages/irw#532 after the release of irw_text_4. Entry for `knopik_2023_climate` (English by IRW); text is in `public_note`.
 
 ## Leads of 2026-12-25 (#4100) — 192 tables from 38 deposits, 27 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26g). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
 - [x] Uploaded 2026-12-26 by Claude: 192 tables (item_response_warehouse_14 draft) and 27 item text tables (irw_text_4 draft); 8 `latif_2024_hotel_brand_*` item text tables were taken off the draft again (adapted scales, held).
 - [ ] Ben: release both drafts.
-- [ ] Issues-page entry for `candra_2026_cosmetics_*` and `rumangkit_2025_audit_ai_*` (English by IRW); text is in `public_note`.
+- [ ] Issues page: merge datapages/irw#532 after the release of irw_text_4. Entry for `candra_2026_cosmetics_*` and `rumangkit_2025_audit_ai_*` (English by IRW); text is in `public_note`.
 - [ ] 41 rows of `leads/repos_leads_2026-12-25.csv` still open: OSF, Dryad (API), one file too large, one refused by its host.
 
 ## Leads left by the two 2026-12-26 sweeps (129 leads and 50 `human_review` rows, #4100) — 38 tables from 18 deposits, 8 item text tables
