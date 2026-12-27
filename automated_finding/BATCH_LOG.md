@@ -31712,6 +31712,56 @@ Read the four Dryad leads that 27d left open. One builds: `clark_2023_memory_ima
 - **Item text:** shipped for the 11 strategy tables (written for this study). Held for the eight questionnaires; the headings of the source have the wording. Seven new hold rows; the Plymouth questionnaire already had one. The trial scores have short names only.
 - **Closed without tables:** kprr4xhft (29 and 31 people), 3tx95x6dp (brain scan measures), 0p2ngf285 (national health survey variables). No Dryad lead of these files is open now.
 
+## 2026-12-27f -- OSF leads: 145 tables from 27 deposits (#4100)
+
+Opened the OSF deposits behind the open leads of `repos_leads_2026-12-23c.csv` and `repos_leads_2026-12-25.csv` and the PLOS papers of `plos_leads_2026-10-30.csv` whose data are on OSF. 27 build: 145 response tables (1,211,151 responses) and 37 item text tables, built by `itemtext_verification/make_itemtext_leads_2026_12_27f.py`.
+
+| Script | Source | Tables | Largest N | Item text |
+|---|---|---|---|---|
+| `neumann_2021_fomo` | 10.17605/OSF.IO/254QE | 22 | 832 | fomo_pool, fomo_33, fomo_19, image_*, bisbas and bisbas_fffs shipped (survey documents, by item code). decision_satisf not shipped: the scenarios are not in the survey document. The other tables hold published scales without a located grant, or are held in the register |
+| `tinhof_2026_online_personality` | 10.17605/OSF.IO/26AE8 | 3 | 430 | not shipped -- the file has item codes only; the Big Five Inventory-2 is held in the register |
+| `buvar_2022_influencer` | 10.17605/OSF.IO/2EB4K | 4 | 365 | not shipped -- the file has item codes only; the scales are named in the paper |
+| `tavani_2020_science` | 10.17605/OSF.IO/32B4X | 6 | 1,334 | not shipped -- the files have item codes only; the Credibility of Science scale is printed in the paper |
+| `spark_2020_forecasted_affect` | osf.io/3yhrz | 2 | 795 | shipped (the item codes are the adjectives themselves; Variable_Book.xlsx names the scale range) |
+| `shevlin_2021_phq9_gad7` | osf.io/462bf | 2 | 4,029 | shipped (SPSS variable and value labels) |
+| `ejelov_2020_norm_attribution` | 10.17605/OSF.IO/4HX9Y | 3 | 1,432 | norm_attribution not shipped -- items adapted from the Motivation Toward the Environment Scale, a published scale without a located grant (wording in the SPSS labels). choice_exp2 shipped for the questions with labels |
+| `benning_2018_risk_taking` | 10.1371/journal.pone.0258826 | 11 | 225 | not shipped -- the file has no labels; all are published questionnaires |
+| `yong_2025_hads` | 10.17605/OSF.IO/73HBA | 1 | 611 | not shipped -- held: the Hospital Anxiety and Depression Scale is a licensed instrument |
+| `teichmann_2024_ethics` | 10.1371/journal.pone.0319937 | 4 | 263 | not shipped -- the headings have the German wording of published scales without a located grant (BFI-10, Consequentialist Scale, Ethical Standards of Judgment Questionnaire, Ethics Position Questionnaire) |
+| `nehyba_2026_ai_grief` | 10.17605/OSF.IO/EXHS6 | 7 | 304 | shipped from codebook.csv, except atai (Attitudes Towards Artificial Intelligence scale, no located grant) |
+| `grondal_2021_covid_anger` | 10.17605/OSF.IO/F8Y3N | 8 | 471 | not shipped -- the codebook names the scales and subscales but not the wording |
+| `vongal_2025_ecological_behavior` | 10.17605/OSF.IO/HWP2F | 2 | 398 | not shipped -- the file has item codes only |
+| `morenobella_2019_org_diversity` | 10.1371/journal.pone.0271356 | 5 | 635 | shipped from the SPSS labels, except diversity_climate (items of the Campbell Organizational Survey, no located grant) |
+| `oliveira_2025_student_competence` | 10.17605/OSF.IO/MZYHG | 3 | 767 | not shipped -- the labels do not have the wording |
+| `altenmuller_2020_mesearch` | 10.1371/journal.pone.0253911 | 3 | 774 | not shipped -- Materials_german.pdf has the wording, but the scoring scripts show that the item numbers do not follow its order |
+| `tsomokos_2025_social_safety` | 10.17605/OSF.IO/QAEH3 | 11 | 428 | shipped where the wording is the authors own or free to use; the other scales are held (see itemtext_provenance.csv) |
+| `domenechrodriguez_2022_askg` | 10.17605/OSF.IO/QUXA3 | 7 | 204 | shipped for the study-authored item pool and group ratings from the labels; the published scales are held (see itemtext_provenance.csv) |
+| `walczok_2025_ai_judges` | osf.io/rqy2f | 8 | 287 | not shipped -- Codebook_Study 1.xlsx has the German wording; several lists look adapted from published trust and anthropomorphism scales and no source is named |
+| `ansah_2021_ethics` | 10.17605/OSF.IO/SXMGU | 5 | 264 | shipped (SPSS variable and value labels) |
+| `mattingley_2024_maori_words` | 10.1371/journal.pone.0339325 | 4 | 183 | none needed: the items are the words |
+| `hanfstingl_2021_brief_cope` | osf.io/tkvq8 | 1 | 529 | not shipped -- the file has item codes only |
+| `emerson_2026_ai_writing` | 10.17605/OSF.IO/U8V4A | 3 | 293 | not shipped -- 08_questionnaire_supplement/questionnaire_supplement.pdf has the wording in Japanese and English: items adapted from the BPNSFS and from Skinner et al. (2009), without a located grant |
+| `fleischhauer_2026_diabetes_distress` | 10.17605/OSF.IO/VJ3DP | 1 | 169 | not shipped -- the file has item numbers only |
+| `demeyer_2023_cognitive_control` | 10.17605/OSF.IO/VTPJB | 6 | 284 | none needed: the item codes describe the stimuli |
+| `inman_2021_environmental_identity` | 10.17605/OSF.IO/YMB2V | 2 | 461 | not shipped -- the deposit has item codes only |
+| `frank_2020_covid_ai` | 10.17605/OSF.IO/6BM5K | 11 | 1,168 | not shipped -- the files have item codes only |
+
+- **Not built, hidden reversals:** the five statement lists of `altenmuller_2020_*` (credibility, attitudes to LGBTQ topics and veganism, research on veganism). Statements for and against correlate positively, so the file stores some of them reversed and nothing says which.
+- **Not built:** the three sleepiness items of Oliveira (they correlate at .96) and the adjective Bashful of Spark & O'Connor: it is not part of the authors' extraversion score, and nothing shows whether it was reversed.
+- **Returned to the answer given:** five adjectives of `spark_2020_trait_adjectives`, stored reversed. The file's own scale scores confirm which.
+- **Published scales already scored:** negatively worded items of the TIPI, BFI-2, BFI-10, HADS and others correlate negatively with the rest, so they are as answered.
+- **Repeats that shipped:** `emerson_2026_*`, where 29% of the answer rows repeat because many people chose an end point throughout, and `neumann_2021_social_desirability` (5.5% on 20 true/false items).
+- **Below 100, word tasks:** `mattingley_2024_word_definitions` (62 people) and `mattingley_2024_word_identif_exp3` (64), under the floor for lexical tasks.
+- **Mapping check:** the survey document and the data of `neumann_2021_fomo_19` name the blocks of the scale differently. `verify_neumann_2021_fomo_19.R` compares 18 statements with sample B, where the codes agree: item means agree at r = .98.
+- **Rights:** 13 new hold rows (counterfactual thinking, risk aversion, FOMO scale of Abel, SSPS, childhood environment, childhood discrimination, concealment, CoBRAS, SEE, SDO, MTES, ATAI, Campbell diversity climate). BIS/BAS, PHQ, GAD, MSPSS and the Everyday Discrimination Scale ship.
+- **Personal data, skipped:** OSF wt4b3 (birth dates) and uzj5m (IP addresses, coordinates).
+- **No licence:** 37 OSF nodes; the 24 with survey answers are in `license_blocked_candidates.csv`. Three more do not allow derivatives.
+- **Conjoint:** OSF gkjt6 (10.1371/journal.pone.0278416) is in `data/conjoint/candidates.csv`.
+- **Same data as before:** OSF 7aszj, hwpa9, w3anh and the SD3 file of wxdk7.
+- **Closed after opening:** scale scores only, fewer than 100 people, no common set of items, or answers by AI models; the notes in the leads files say which.
+- **Item text audit:** one warning, `ejelov_2020_choice_exp2`: two of its six questions have no label in the source.
+- **Still open:** 47 PLOS leads whose data are on Harvard Dataverse, Mendeley Data or PsychArchives, which do not answer downloads now.
+
 ## 2026-12-26u -- Dataverse deposits an old bug had skipped: 142 tables from 41 deposits (mode 3, #4100)
 
 635 Dataverse deposits stood in the seen ledger as "no usable file" from before the file listing was fixed. They were dropped from the ledger and read again. 1,529,921 responses.
