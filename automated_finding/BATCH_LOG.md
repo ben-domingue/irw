@@ -31843,3 +31843,5 @@ Opened the OSF deposits behind the open leads of `repos_leads_2026-12-23c.csv` a
 - All 710 OSF links in the count-data search list were tried. The last part gave no usable count file. The scan opened at most eight data files per project, so a file deep in a large project could be missed.
 - About 70 links are private, deleted or not data projects. 217 links are video stimuli of one sign-language project.
 - Permission requested by email 2026-12-27 for osf.io/py83d, osf.io/tszeg and osf.io/94pb3. The other leads without a licence were not asked.
+
+**Uploaded 2026-12-27 by Claude** (Ben, in-session): the backlog of 2026-12-26p to 2026-12-27f. 846 tables to the item_response_warehouse_15 draft (142 -> 988), 565 to the item_response_warehouse_16 draft (0 -> 565) and 243 item text tables to the irw_text_4 draft (698 -> 941), all row-count verified. A fresh listing of the drafts afterwards holds every file, no table is empty, and no table is in two of shards 13 to 16. Ben publishes.

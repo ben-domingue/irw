@@ -13,11 +13,11 @@ Full write-up in `BATCH_LOG.md` (2026-12-26u). CSVs in `~/irw-wt/sweep-1226e/aut
 
 Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` and `runs/pending14/` and `runs/pending15/` and `runs/pending16/` and `runs/pending17/` `runs/pending18/`, `runs/pending19/`, `runs/pending20/`, `runs/pending21/` and `runs/pending22/` on Ben's machine; every script rebuilds its tables from the article's files.
 
-- [ ] Upload the 1,411 tables (132 + 56 + 200 + 208 + 273 + 38 + 188 + 71 + 71 + 29 + 145) to a new draft of item_response_warehouse_15 once its first version is published. A shard holds about 1,000 tables, so a further shard is needed for the rest.
-- [ ] Then upload the 243 item text tables (9 of 26p, 21 of 26r, 34 of 26t, 12 of 12-27, 49 of 12-27b, 32 of 12-27c, 38 of 12-27d, 11 of 12-27e, 37 of 12-27f) to a new draft of irw_text_4, after its release, and stamp `uploaded`.
+- [x] 1,411 tables uploaded 2026-12-27: 846 to the item_response_warehouse_15 draft (142 -> 988: 26q, r, s, t, 12-27, 27c) and 565 to the item_response_warehouse_16 draft (0 -> 565: 26p, 27b, 27d, 27e, 27f). Row counts verified. Ben publishes.
+- [x] 243 item text tables uploaded 2026-12-27 to the irw_text_4 draft (698 -> 941), row counts verified, `uploaded` stamped.
 - [ ] Issues page (datapages/irw) after the release: `machulska_2015_smoking`, `beall_2017_scientist_motives`, `yuan_2026_sportstourism_*`, `kucuksonmez_2026_cinema_*`, `pernin_2022_dropout_*`, `arndt_2024_organ_donor_*`, `garridodonoso_2026_genai_*`, `kai_2026_posture_health_literacy`, `ferrin_2025_genpol_*`, and the tables of 12-27b, 12-27c and 12-27d with a `public_note`; text is in `public_note`.
-- [ ] 85 rows of `leads/plos_leads_2026-10-30.csv` still open: 38 on OSF, 37 on Harvard Dataverse, 3 on PsychArchives, 7 whose host refused the download.
-- [ ] 79 rows of `leads/repos_leads_2026-12-23c.csv` still open, most of them on OSF, Dryad and PsychArchives.
+- [ ] 47 rows of `leads/plos_leads_2026-10-30.csv` still open, on Harvard Dataverse, Mendeley Data and PsychArchives.
+- [ ] 13 rows of `leads/repos_leads_2026-12-23c.csv` still open, on hosts that refuse downloads now.
 
 ## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
 
