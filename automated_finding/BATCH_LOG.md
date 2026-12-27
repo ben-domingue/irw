@@ -31614,3 +31614,45 @@ Read the 170 open rows, in 19 leads files, that the pool of profiled leads still
 - **Closed without a table:** 28 rows without an open licence, 2 with personal data, 11 with documents only, and the rest with totals, too few people or no key to the items. The two rows zenodo 10070265 and 21475889 stay open.
 - **Item text audit:** three warnings. `doring_2024_data_practice_students`: one item has no line in the codebook, so its text is blank. That table, `doring_2024_data_practice_phd` and `panduro_2026_flood_measures` have items with far fewer answers than the rest, because "cannot judge" and "do not know" are missing.
 - **Rights:** four new hold rows (Attitudes toward Enterprise test in Spanish, food safety and health consciousness items, staff scales of ORCETRASA, scales of the impulse buying study).
+
+## 2026-12-27c -- open Zenodo and figshare leads of the older files: 71 tables from 23 deposits (#4100)
+
+Read the open rows of the older leads files that sit on Zenodo and figshare (216 leads; 48 more on Mendeley, which refuses downloads, stay open). No new search terms. 71 response tables (1,194,131 responses) and 32 item text tables, built by `itemtext_verification/make_itemtext_leads_2026_12_27c.py`.
+
+| script | source | tables | people (largest table) | item text |
+|---|---|---|---|---|
+| `rodriguezillera_2024_online_posting` | 10.5281/zenodo.11046476 | 6 | 835 | shipped (variable and value labels; Spanish, English by IRW) |
+| `alqerem_2025_asthma_vaccine_survey` | 10.5281/zenodo.15189146 | 2 | 400 | not shipped -- published scales (GINA symptom control, EQ-5D); the Arabic wording is in the variable labels |
+| `halim_2024_qris_payment` | 10.5281/zenodo.12734476 | 9 | 220 | not shipped -- the statements follow published batteries (habit, continuance, expectation confirmation, protection motivation); the wording is in the headings, Indonesian and English |
+| `benitezmoreno_2026_eheals_oral` | 10.5281/zenodo.22867192 | 1 | 172 | not shipped -- eHEALS adapted to oral health, no grant; the Spanish wording is in the headings |
+| `tan_2026_ai_readiness` | 10.5281/zenodo.18993680 | 1 | 235 | shipped (headings; Indonesian, English by IRW) |
+| `demirel_2026_ai_awareness` | 10.5281/zenodo.18617769 | 1 | 122 | shipped (headings; Turkish, English by IRW) |
+| `unterfrauner_2020_drawing_creativity` | 10.5281/zenodo.4058389 | 1 | 632 | not shipped -- the file has short names only, for a published test |
+| `oonsivilai_2025_learning_burnout` | 10.5281/zenodo.15479507 | 3 | 507 | shipped (translation file of the deposit; Thai and English) |
+| `inga_2025_socioemotional` | 10.5281/zenodo.17268374 | 2 | 110 | not shipped -- the file has item numbers only |
+| `chowdhury_2026_gaming` | 10.5281/zenodo.22260237 | 4 | 131 | shipped for the first three blocks (dataset_codebook.pdf). Not shipped for game addiction, whose questions follow the Game Addiction Scale (Lemmens et al. 2009) |
+| `duplaga_2026_misinformation` | 10.5281/zenodo.19646193 | 5 | 2,701 | not shipped -- the file names the items by position only |
+| `vierkant_2021_organisation_ids` | 10.5281/zenodo.5467980 | 3 | 183 | shipped (headings; German, English by IRW) |
+| `roy_2024_teacher_burnout` | 10.5281/zenodo.13766822 | 2 | 242 | shipped for the block on effects (variable and value labels). Not shipped for the Maslach Burnout Inventory, which has codes only |
+| `soto_2015_teacher_mbi` | 10.5281/zenodo.22658 | 1 | 153 | not shipped -- the file has item codes only (Maslach Burnout Inventory) |
+| `mairean_2022_medical_humor` | 10.5281/zenodo.6984974 | 3 | 189 | not shipped -- the file has item codes only (Compassion Scale, short work-related Humor Styles Questionnaire, ProQOL) |
+| `vasquez_velasquez_2026_ai_perception` | 10.5281/zenodo.20534497 | 1 | 221 | shipped (sheets Instrumento and Libreria; Spanish, English by IRW) |
+| `rodriguez_lima_2023_cdrisc25` | 10.5281/zenodo.8172838 | 1 | 225 | not shipped -- Connor-Davidson Resilience Scale; the file has item numbers only |
+| `cremades_2026_inclusive_language` | 10.5281/zenodo.19442866 | 1 | 1,114 | shipped (headings and the questionnaire PDF; Spanish, English by IRW). The three newspaper texts are not reproduced |
+| `kerr_2026_numeracy` | 10.5281/zenodo.22699877 | 8 | 74,984 | shipped for Need for Cognition (codebook; English, the surveys ran in the language of each country). Not shipped for the other scales, which are published and have no grant; the wording is in the codebook |
+| `leon_rubio_2025_campro` | 10.5281/zenodo.17938265 | 4 | 285 | not shipped -- named scales (ANACT questionnaire, General Self-Efficacy Scale, prosocial motivation questionnaire). The variable labels have Spanish wording; the nurses answered in Portugal |
+| `cotter_2023_black_coffee` | 10.5281/zenodo.7542610 | 4 | 118 | shipped (README.txt describes brews, attributes and scales) |
+| `trzmielewski_2025_allergy_terms` | 10.5281/zenodo.15547217 | 1 | 196 | not shipped -- the file has short names of the terms, not the question |
+| `hernandezcastro_2026_values` | 10.5281/zenodo.21475889 | 7 | 373 | shipped (headings; Spanish, English by IRW) |
+
+- **File and title disagree:** the file of zenodo 4058389 is called "Self-efficacy results" but holds the scored criteria of a drawing test of creativity (`unterfrauner_2020_tct_dp`). The title of zenodo 12734476 names m-health; its statements are about contactless payment.
+- **Same people in two scripts:** `alqerem_2025_asthma_vaccine_survey` and `alqerem_2025_vaccine_literacy`; time stamps agree for all 400, and `id` names the same person.
+- **Left out:** in `tan_2026_ai_readiness`, a second column headed AIR1, unrelated to every other item; in `duplaga_2026_users_eheals`, the two introductory questions, which have other answer words; in `trzmielewski_2025_allergy_terms`, the term anaphylaxie for the first 25 people.
+- **Recoded:** the experts' codes in `trzmielewski_2025_allergy_terms` (1 correct, 2 partly correct) are put in order.
+- **Not built, repeated answer rows:** zenodo 22307257 (14%), 21147915 (13%), 8410967 (12%), 10403640 (11%), 6844831 (8%).
+- **Repeats that shipped:** `mairean_2022_*` (8 of 189 people), `rodriguez_lima_2023_cdrisc25` (10 of 225) and `hernandezcastro_2026_values_*` (21 of 373), the last two almost all at the highest answer.
+- **Already held:** zenodo 13859258, 22685656, 21717373, 19323245 and figshare 18731749.
+- **Personal data:** 7 deposits skipped (names, email addresses or dates of birth).
+- **The file `leads/repos_leads_2026-10-20.csv`** is mostly closed (25 rows open): journal tables, documents and deposits without an open licence.
+- **Item text audit:** one warning, `vierkant_2021_org_ids_used`: people answered only for the identifiers they know, so counts differ by item.
+- **Rights:** five new hold rows (contactless payment battery, Game Addiction Scale reworded, Cultural Cognition Worldview Scales, ANACT, prosocial motives).
