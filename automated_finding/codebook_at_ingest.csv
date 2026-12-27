@@ -4249,6 +4249,9 @@ kadlera_2025_pops,core,none,2026-11-23
 kadlera_2025_ppis,core,none,2026-11-23
 kage_2019_elect_politician,conj,https://dataverse.harvard.edu/api/access/datafile/12515434,2026-10-09
 kage_2019_promote_politician,conj,https://dataverse.harvard.edu/api/access/datafile/12515434,2026-10-09
+kahana_2022_peers1_recall,core,https://s3.amazonaws.com/openneuro.org/ds004395/sub-LTP063/ses-0/beh/sub-LTP063_ses-0_task-ltpFR_beh.json,2026-12-26
+kahana_2022_peers2_recall,core,https://s3.amazonaws.com/openneuro.org/ds004395/sub-LTP063/ses-0/beh/sub-LTP063_ses-0_task-ltpFR_beh.json,2026-12-26
+kahana_2022_peers3_recall,core,https://s3.amazonaws.com/openneuro.org/ds004395/sub-LTP063/ses-0/beh/sub-LTP063_ses-0_task-ltpFR_beh.json,2026-12-26
 kahraman_2026_bai,core,none,2026-10-10
 kahraman_2026_zbi,core,none,2026-10-10
 kakoulidou_2021_conners_teacher,core,none,2026-12-26
