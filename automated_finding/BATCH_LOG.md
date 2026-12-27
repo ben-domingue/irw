@@ -30745,3 +30745,41 @@ Built by `itemtext_verification/make_itemtext_sweep_2026_12_26.py`; mapping chec
 **Uploaded 2026-12-26 by Claude** (Ben: "add to _13 until it hits 990 and then [...] i have prepared _14"): 33 tables to the item_response_warehouse_13 draft (957 -> 990, 33/33 row-count verified: `aledi_2026_*`, `anonymous_2026_*`, `both_2026_*`, `dantas_2025_*`, `daoultzis_2026_*`, `manojsanthi_2025_*`, `marcussonclavertz_2019_*`, `ramolale_2021_*`, `saeed_2026_*`, `soylemezkarakoc_2026_*`, `tefera_2020_*`, `tunca_2026_*`), the other 62 to the item_response_warehouse_14 draft (5zgg, 0 -> 62, 62/62 verified), and the 16 item text tables to the irw_text_4 draft (462 -> 478, 16/16 verified). Deposits were kept whole. Ben publishes.
 
 **Ben's rulings 2026-12-26:** OSF bwzty and figshare 34943728 stay skipped.
+## 2026-12-26c — count tables, batch 5: six tables from five sources (#4135)
+
+A search for count-valued data for the `count` collection: 55 terms on the repository connectors and 64 on Zenodo and DataCite, plus the repository links of about 660 PMC papers that mention a count task. Deposits were opened and screened for columns of
+non-negative integers (three or more per person). Leads, with status and notes: `leads/count_leads_2026-12-26.csv`.
+
+**Built and uploaded 2026-12-26 by Claude** (Ben: "you can also upload") to the item_response_warehouse_13 draft (990 -> 996), 6/6 row-count verified. Ben publishes.
+
+| Table | Responses | People | Items | Exposure |
+|---|---|---|---|---|
+| `loenneker_2025_math4speed` | 5,044 | 1,155 | 4 | 120 s, 50 problems |
+| `loenneker_2025_ttr` | 1,860 | 372 | 5 | 40 s, 45 problems |
+| `kamata_2022_orf_passages` | 6,151 | 375 | 150 | words in the passage; `rt` |
+| `nhanes_word_recall` | 12,547 | 3,149 | 4 | 10 words |
+| `poldrack_2016_letter_fluency` | 3,264 | 272 | 12 | 15 s |
+| `ghita_2026_word_encryption` | 488 | 122 | 4 | 320 s; `rt` |
+
+- `loenneker_2025_*`: one Belgian sample (437 rows) is in the file twice under two study names; one copy dropped. The Spanish and Greek samples share id numbers, so ids carry the study.
+- `kamata_2022_orf_passages` joins the example data of two R packages (GPL >= 3). Three id numbers occur in both for different children, so ids carry the sample.
+- `nhanes_word_recall`: same terms and handling as `nhanes_phq9`.
+- Item text: none for any of the six; the items are subtests, trials, time intervals or passages whose text is not in the source.
+- Not searched: Harvard Dataverse (down), OpenAIRE (405), Mendeley (files blocked). OSF rate-limited the paper-link pass after about 50 of 710 links.
+- PEERS free recall (OpenNeuro ds004395) is with a separate session.
+
+**Second search, same day.** 91 terms on DataCite and figshare: count tasks in 11 other languages, and kinds of count not tried before (fitness repetitions, self-reported frequencies, error counts, words recalled, timed test scores).
+About 460 more deposits opened. Four more tables, uploaded 2026-12-26 by Claude to the item_response_warehouse_14 draft (62 -> 66), 4/4 row-count verified. Ben publishes. (Batch 5 went out with the release of shard 13 the same day.)
+
+| Table | Responses | People | Items | Exposure |
+|---|---|---|---|---|
+| `mak_2024_drm_recall` | 9,760 | 488 | 20 | 8 words |
+| `sandkuhler_2023_word_recall` | 3,149 | 144 | 8 | 15 words; none for list B |
+| `poldrack_2016_word_recall` | 2,176 | 272 | 8 | 16 words |
+| `martini_2025_word_recall` | 324 | 108 | 3 | 30 words |
+
+- `mak_2024_drm_recall` was logged as licence-blocked on 2026-11-12. Its data paper says "License CC0" of the dataset itself, which is a statement about the data and not the article's licence.
+- `martini_2025_word_recall` leaves out recall after one day: the authors imputed 11 people's scores with whole numbers and the file does not mark them.
+- Item text: none for these four; the items are lists, trials or conditions.
+- Rejected: figshare 4499645 (scaled scores only). Blocked: osf tszeg (748 people, "No license").
+- Still owed: most of the 710 OSF links from papers (`https://osf.io` allows few anonymous requests an hour; a token would clear it), Harvard Dataverse, and Mendeley files.

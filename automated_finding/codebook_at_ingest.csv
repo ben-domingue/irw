@@ -10964,3 +10964,13 @@ zuniga_2026_filter_filter_use,core,none,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,none,2026-12-08
 zuniga_2026_filter_purchase_int,core,none,2026-12-08
 zuniga_2026_filter_skepticism,core,none,2026-12-08
+ghita_2026_word_encryption,core,none,2026-12-26
+kamata_2022_orf_passages,core,https://github.com/kamataak/orfr/blob/HEAD/R/data.R,2026-12-26
+loenneker_2025_math4speed,core,none,2026-12-26
+loenneker_2025_ttr,core,none,2026-12-26
+nhanes_word_recall,core,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/CFQ_G.htm,2026-12-26
+poldrack_2016_letter_fluency,core,https://s3.amazonaws.com/openneuro.org/ds000030/phenotype/dkefs.json,2026-12-26
+mak_2024_drm_recall,core,https://osf.io/p5jrh/files/osfstorage/662a94d880d25c1ba9f9198b,2026-12-26
+martini_2025_word_recall,core,none,2026-12-26
+poldrack_2016_word_recall,core,https://s3.amazonaws.com/openneuro.org/ds000030/phenotype/cvlt.json,2026-12-26
+sandkuhler_2023_word_recall,core,https://osf.io/xpwkc/files/osfstorage/6845f453b89b583bc4539289,2026-12-26
