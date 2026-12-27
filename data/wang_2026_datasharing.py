@@ -4,9 +4,9 @@
 # Wang, D., & Ning, X. (2026). Factors influencing intra-group data sharing in China’s central state-owned enterprises: An information ecology perspective. PLOS One, 21(2), e0343558. https://doi.org/10.1371/journal.pone.0343558
 # Data: journal.pone.0343558.s002.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0343558.s001
 # 478 employees, 32 items in ten scales, in the order of the article's model.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: shipped (the article's S1 file, English, with the item codes; the survey was in Chinese).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

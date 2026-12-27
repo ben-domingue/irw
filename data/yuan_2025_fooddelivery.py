@@ -4,9 +4,9 @@
 # Yuan, H., & Wang, J. (2025). Study on the influence of customers’ consumption intention in online food delivery service: Calorie label as the moderator variable. PLOS One, 20(6), e0326617. https://doi.org/10.1371/journal.pone.0326617
 # Data: journal.pone.0326617.s001.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0326617.s002
 # 222 users, 30 items; the code is the topic and a number.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the article's S2 file has the English wording, three statements for each topic and no codes; the match by order was not checked in this pass.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

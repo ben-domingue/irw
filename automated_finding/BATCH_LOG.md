@@ -30912,3 +30912,85 @@ Read the 181 open rows of `leads/repos_leads_2026-12-25.csv` that could be downl
 - **Open:** 41 rows (24 osf, 11 dryad, 5 zenodo, 1 figshare). OSF waits for another run to finish; Dryad needs the API.
 
 **QC:** `irw-validate --profile upload` has no failure on 192/192. Item text: 35/35 PASS on `validate_items.R` and on the audit.
+
+## 2026-12-26h — profiled leads on hand, first group: 277 tables from 57 deposits (#4100)
+
+Read the open rows of `leads/onhand_profiled_2026-12-25.csv` that could be downloaded, and built the first group. 769,660 responses. The table names are in `script_at_ingest.csv`.
+
+| Script | Tables | Respondents | Item text |
+|---|---|---|---|
+| `akther_2022_vaccine` | 6 | 351 | shipped (the column headings). |
+| `an_2025_cosmetics` | 5 | 315 | not shipped - the article's S1 file has the English wording without the item codes. |
+| `atik_2026_connectedness` | 1 | 858 | not shipped - no variable labels for the items; the scale is not named. |
+| `bacon_2021_conspiracy` | 1 | 212 | not shipped - no variable labels; published instrument. |
+| `bacon_2021_vax` | 2 | 212 | not shipped - no variable labels; the VAX scale (Martin & Petrie) is a published instrument. |
+| `cao_2024_counsellors` | 2 | 297 | not shipped - the deposit holds item codes only, no wording. |
+| `cao_2024_livecommerce` | 7 | 391 | shipped for all scales but resilience (the article's Appendix B, English, with the item codes; the survey was in Chinese). Resilience follows a published resilience scale. |
+| `carvachefranco_2026_instagram` | 1 | 355 | not shipped - the first row of the file has the English wording; the motives are adapted from published lists. |
+| `chapman_2023_forensic_cope` | 1 | 102 | not shipped - codes only; published instruments. |
+| `chapman_2023_forensic_ecr` | 1 | 100 | not shipped - codes only; published instruments. |
+| `chapman_2023_forensic_mbi` | 1 | 101 | not shipped - codes only; published instruments. |
+| `chapman_2023_forensic_sts` | 1 | 101 | not shipped - codes only; published instruments. |
+| `chen_2023_smartclothing` | 7 | 225 | not shipped - the deposit holds item codes only, no wording. |
+| `cui_2024_liveshopping` | 6 | 200 | not shipped - the deposit holds item codes only, no wording. |
+| `dehaas_2020_screening` | 3 | 250 | not shipped - the headings hold the full wording; the items are adapted from a published trust-in-technology scale and no grant was found. |
+| `do_2025_greenfashion` | 6 | 467 | not shipped - the deposit holds item codes only, no wording. |
+| `fan_2021_sme` | 6 | 423 | not shipped - the article's S1 file has the English wording without the item codes. |
+| `ganesh_2023_csr` | 1 | 247 | not shipped - Raw Data File has the wording as headings; the PRESOR scale (Singhapakdi et al.) is a published instrument with no grant found. |
+| `hamza_2024_greenspace_engagement` | 6 | 600 | shipped for active and affective engagement (SPSS labels). Not shipped for the safety and access questions, which are adapted from published scales, nor for the CNS (Mayer & Frantz), no grant found. The wording is in the variable labels of the file. |
+| `hamza_2024_greenspace_perma` | 1 | 600 | not shipped - the PERMA-Profiler (Butler & Kern) is a published instrument and no grant for reposting was found; the wording is in the variable labels. |
+| `hamza_2024_greenspace_visits` | 2 | 600 | shipped (SPSS variable and value labels). |
+| `hu_2023_cancer` | 1 | 178 | not shipped - no labels; the QLQ-ELD14 is licensed by the EORTC. |
+| `hu_2024_digitalhrm` | 6 | 487 | not shipped - the article's S2 file has the English wording without the item codes; the scales are adapted from published ones. |
+| `hu_2026_agentplanning` | 6 | 210 | shipped (codebook.csv, Chinese and English). |
+| `ibanez_2026_water` | 6 | 814 | shipped for the two behavior lists, emotions and effectiveness (English labels of variable_dictionary.csv; the survey was in Spanish). Not shipped for sacrifice and reactance (published scales). |
+| `indrayanti_2022_work` | 3 | 153 | not shipped - the questionnaire file gives English wording of published scales (Janssen; Authentic Leadership Questionnaire, sold by Mind Garden). |
+| `jannatunnesa_2026` | 8 | 640 | not shipped - the deposit holds item codes only, no wording. |
+| `jeong_2022_nursing_professionalism` | 1 | 154 | not shipped - the deposit holds item codes only, no wording. |
+| `jeong_2022_nursing_psycap` | 1 | 154 | not shipped - the file has codes only, and the PCQ is sold by Mind Garden. |
+| `jiandong_2022_hpws` | 4 | 360 | not shipped - the deposit holds item codes only, no wording. |
+| `jiang_2025_trustai` | 4 | 408 | not shipped - the deposit holds item codes only, no wording. |
+| `jiang_2026_residents` | 6 | 870 | shipped for all scales but emotional solidarity (the article's S1 Table, English, with the item codes; the survey was in Chinese). Emotional solidarity is a published scale (Woosnam) with no grant found. |
+| `karki_2022_academic` | 1 | 168 | not shipped - no labels; the UWES is a published instrument. |
+| `knopik_2023_achievement` | 1 | 156 | not shipped - the variable labels hold the Polish wording; the statements match a published achievement motivation inventory (LMI), which is sold. |
+| `knopik_2023_climate` | 1 | 307 | shipped (SPSS variable labels, in Polish). |
+| `liao_2025_autonomous` | 4 | 412 | not shipped - the deposit holds item codes only, no wording. |
+| `lin_2022_shortvideo` | 6 | 199 | not shipped - the article's S1 file has the English wording without the item codes. |
+| `ma_2026_aigc` | 7 | 318 | shipped (the article's Appendix A, English, with the item codes, COM there and COMP in the file; the survey was in Chinese). |
+| `mairean_2024_bodyshame` | 1 | 362 | not shipped - no variable labels; published instrument. |
+| `mairean_2024_scales` | 3 | 362 | not shipped - no variable labels; value labels only; published instruments. |
+| `mairean_2026_police` | 3 | 147 | not shipped - no variable labels; value labels only; published instruments. |
+| `mlouki_2026_hiv` | 2 | 216 | not shipped - the article's S1 file has the English wording; the stigma items are a published instrument with no grant found, and the two questionnaires print no codes. |
+| `ngo_2025_fulfillment` | 10 | 495 | not shipped - the article's S1 file has the English wording but fewer statements than the data has items for several scales (for example 4 for timeliness, 5 in the data), so codes cannot be matched. |
+| `ngo_2025_impulse` | 4 | 438 | not shipped - the article's S1 file has the English wording with the codes; the experience items follow Oh, Fiore & Jeoung (2007) and the others published emotion and impulse buying scales, no grant found. |
+| `pan_2026_forbiddencity` | 7 | 403 | not shipped - the deposit holds item codes only, no wording. |
+| `peng_2023_ict` | 5 | 685 | not shipped - the deposit holds item codes only, no wording. |
+| `pinilih_2026_coffeeapp` | 4 | 309 | not shipped - the deposit holds item codes only, no wording. |
+| `ratnapuri_2026_ecommerce` | 5 | 302 | not shipped - the deposit holds item codes only, no wording. |
+| `setiawati_2026_aiwork` | 4 | 200 | not shipped - the deposit holds item codes only, no wording. |
+| `shakhshir_2026_esg` | 3 | 390 | not shipped - the deposit holds item codes only, no wording. |
+| `shi_2025_museum` | 6 | 414 | not shipped - the deposit holds item codes only, no wording. |
+| `sun_2026_livestream` | 4 | 311 | not shipped - the deposit holds item codes only, no wording. |
+| `tjandra_2026_finance` | 4 | 142 | not shipped - the response sheet has the Indonesian wording as headings; the items are adaptations of published scales (support, autonomy, burnout) and no grant was found. |
+| `vally_2024_socialanxiety` | 7 | 129 | not shipped - codes only; published instruments. |
+| `vandyke_2023_genetictest` | 5 | 203 | not shipped - the second heading row holds the full wording; the scales are adapted from published ones (ADTRUST and others) with no grant found. |
+| `varian_2026_aitools` | 10 | 235 | shipped (Questionnaire List.docx, in Indonesian, code by code). |
+| `wang_2024_sustained` | 8 | 803 | not shipped - the questionnaire in the article's S1 file has the English wording without the item codes; the items are adapted from the innovation diffusion and technology acceptance scales. |
+| `wang_2025_marriage_exposure` | 2 | 1,390 | shipped (the English headings of the sheet answers, which is the same data with labels; the survey was in Chinese). |
+| `wang_2025_marriage_values` | 2 | 1,390 | shipped (the English headings of the sheet answers, which is the same data with labels; the survey was in Chinese). |
+| `wang_2026_aidesign` | 5 | 483 | not shipped - the deposit holds item codes only, no wording. |
+| `wang_2026_datasharing` | 10 | 478 | shipped (the article's S1 file, English, with the item codes; the survey was in Chinese). |
+| `wang_2026_soundscape` | 3 | 502 | shipped (the article's S1 Table, Chinese and English, with the item codes; the table writes REBA where the file has REBE). |
+| `xiong_2024_transformation` | 3 | 203 | not shipped - the article's S1 file has the English wording, numbered within each scale; the match to the codes was not checked in this pass. |
+| `yuan_2025_fooddelivery` | 7 | 222 | not shipped - the article's S2 file has the English wording, three statements for each topic and no codes; the match by order was not checked in this pass. |
+| `zhang_2026_genai` | 6 | 366 | not shipped - the article's S1 file has the English wording without the item codes; the scales are adapted from published ones. |
+| `zheng_2022_endorser` | 4 | 498 | not shipped - the deposit holds item codes only, no wording. |
+| `zhu_2026_slowfashion` | 7 | 311 | not shipped - the deposit holds item codes only, no wording. |
+
+- **Item text:** 66 tables shipped. The English for `knopik_2023_climate` and `varian_2026_aitools_*` is ours. 7 hold rows added to the rights register.
+- **Repeated answer rows:** checked for each scale as well as for the whole file. In one file each half repeats while the whole row does not, so the whole-row check is not enough.
+- **Dropped after building:** the smoking trial, overqualification, ethical leadership and state-owned enterprise files (repeated rows), live streamers (repeated halves), distance learning (directions of the scales contradict each other).
+- **Personal data:** three deposits skipped (dates of birth, names, IP addresses).
+- **Open:** 123 rows. The second group is downloaded and screened but not read; seven rows have no file yet; the Dryad rows need the API.
+
+**QC:** `irw-validate --profile upload` has no failure on 277/277. Item text: 66/66 PASS on `validate_items.R` and on the audit.

@@ -4,9 +4,9 @@
 # Lin, B., Chen, Y., & Zhang, L. (2022). Research on the factors influencing the re-purchase intention on short video platforms: A case of China. PLOS ONE, 17(3), e0265090. https://doi.org/10.1371/journal.pone.0265090
 # Data: journal.pone.0265090.s002.sav
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0265090.s001
 # 199 users. The variable labels of Q9 to Q26 give the item codes used here; the constructs follow the article's hypotheses in order. Value labels: 1 strongly disagree to 5 strongly agree (in Chinese).
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the article's S1 file has the English wording without the item codes.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

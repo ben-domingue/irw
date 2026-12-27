@@ -4,9 +4,9 @@
 # Cao, J., Zhong, L., Liu, D., Zhang, G., & Shang, M. (2024). Offense and defense between streamers and customers in live commerce marketing: Protection motivation and information overload. PLOS ONE, 19(9), e0305585. https://doi.org/10.1371/journal.pone.0305585
 # Data: journal.pone.0305585.s004.csv
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
-# 391 viewers. The article names all codes but PII, which is not used.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0305585.s002
+# 391 viewers. 
+# Item text: shipped for all scales but resilience (the article's Appendix B, English, with the item codes; the survey was in Chinese). Resilience follows a published resilience scale.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
@@ -91,10 +91,12 @@ def main():
         'efficacy': [f"EEY{i}" for i in range(1, 4)],
         'cost': [f"RCT{i}" for i in range(1, 4)],
         'overload': [f"IOD{i}" for i in range(1, 4)],
+        'interrupt': [f"PII{i}" for i in range(1, 4)],
         'resilience': [f"CRE{i}" for i in range(1, 4)],
     }
     every = [c for v in scales.values() for c in v]
-    covs = []
+    d["cov_repeated_row"] = repeated(d, every)
+    covs = ['cov_repeated_row']
     for name, items in scales.items():
         write("cao_2024_livecommerce_" + name, d, items, list(range(1, 6)), covs)
 

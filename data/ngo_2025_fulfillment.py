@@ -4,9 +4,9 @@
 # Ngo, T. T. A., An, G. K., Dao, D. K., Nguyen, N. Q. N., Nguyen, N. Y. V., & Phong, B. H. (2025). Roles of logistics service quality in shaping generation Z customers’ repurchase intention and electronic word of mouth in E-commerce industry. PLOS One, 20(5), e0323962. https://doi.org/10.1371/journal.pone.0323962
 # Data: journal.pone.0323962.s002.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0323962.s001
 # 495 shoppers, 45 items in ten scales.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the article's S1 file has the English wording but fewer statements than the data has items for several scales (for example 4 for timeliness, 5 in the data), so codes cannot be matched.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

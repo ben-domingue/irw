@@ -4,9 +4,9 @@
 # Hu, D., & Lan, Y. (2024). The dual path effect mechanism study of digital-HRM on employee innovative performance and cyberloafing. PLOS ONE, 19(8), e0307195. https://doi.org/10.1371/journal.pone.0307195
 # Data: journal.pone.0307195.s001.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0307195.s002
 # 487 employees, time-lagged survey.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the article's S2 file has the English wording without the item codes; the scales are adapted from published ones.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

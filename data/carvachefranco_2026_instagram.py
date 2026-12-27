@@ -4,9 +4,9 @@
 # Carvache-Franco, M., Hernández-Lara, A. B., Carvache-Franco, O., & Carvache-Franco, W. (2026). Motivations and segmentation of instagram users as a social network site: Their sociodemographic profiles, satisfaction and loyalty. PLOS One, 21(7), e0354487. https://doi.org/10.1371/journal.pone.0354487
 # Data: journal.pone.0354487.s003.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0354487.s001
 # 355 users after the row with the questions. The two single questions on satisfaction and loyalty are not used.
-# Item text: not shipped -- the first row of the file has the English wording; the motives are adapted from published lists, left for a later pass.
+# Item text: not shipped -- the first row of the file has the English wording; the motives are adapted from published lists.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

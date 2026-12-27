@@ -4,9 +4,9 @@
 # Jiang, X. (2026). Balancing benefits and challenges: Tourism’s associations with residents’ quality of life, solidarity, and support across development stages. PLOS One, 21(3), e0344995. https://doi.org/10.1371/journal.pone.0344995
 # Data: journal.pone.0344995.s004.xls, journal.pone.0344995.s005.xls
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0344995.s001
 # 508 residents of Qingdao and 362 of Zhoushan, the same questionnaire. The columns va1 to va11 are scale means.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: shipped for all scales but emotional solidarity (the article's S1 Table, English, with the item codes; the survey was in Chinese). Emotional solidarity is a published scale (Woosnam) with no grant found.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

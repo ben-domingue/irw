@@ -4,9 +4,9 @@
 # Fan, M., Qalati, S. A., Khan, M. A. S., Shah, S. M. M., Ramzan, M., & Khan, R. S. (2021). Effects of entrepreneurial orientation on social media adoption and SME performance: The moderating role of innovation capabilities. PLOS ONE, 16(4), e0247320. https://doi.org/10.1371/journal.pone.0247320
 # Data: journal.pone.0247320.s002.csv
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0247320.s001
 # 423 enterprises, one answer each.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the article's S1 file has the English wording without the item codes.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

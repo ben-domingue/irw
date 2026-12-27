@@ -4,7 +4,7 @@
 # Bacon, A., & Taylor, S. (2021). Vaccination hesitancy and conspiracy beliefs in the UK during the Covid-19 pandemic [Data set]. Zenodo. https://doi.org/10.5281/zenodo.4518697
 # Data: Covid_vacc_data.sav
 # License: CC BY 4.0 (stated on the deposit)
-# Codebook: none
+# Codebook: https://zenodo.org/api/records/4518697/files/Qualtrics%20Survey.pdf/content
 # 212 people. The mean of the five items is the file's CMQ score.
 # Item text: not shipped -- no variable labels; published instrument.
 # PII: none in the file.

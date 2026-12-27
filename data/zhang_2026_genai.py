@@ -4,9 +4,9 @@
 # Zhang, H., Zhu, L., Zhang, A., & Shohruh, K. (2026). The influence of generative artificial intelligence usage on employees’ innovative job performance. PLOS One, 21(1), e0327786. https://doi.org/10.1371/journal.pone.0327786
 # Data: journal.pone.0327786.s002.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0327786.s001
 # 366 employees. The codes CX, MYD, ZS and ZY are Chinese abbreviations of the constructs (chuangxin, manyidu, zhishi, ziyuan).
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the article's S1 file has the English wording without the item codes; the scales are adapted from published ones.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

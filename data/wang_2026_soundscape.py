@@ -4,9 +4,9 @@
 # Wang, H., Azizui, M. F. A., Liu, H., Hong, J., Zhou, P., & Yang, M. (2026). How soundscape shapes restorative experience in a world heritage site: The mediating role of cultural authenticity at Mount Emei, China. PLOS One, 21(8), e0354957. https://doi.org/10.1371/journal.pone.0354957
 # Data: journal.pone.0354957.s002.csv
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0354957.s001
 # 502 visitors at ten sampling points. The article gives a seven-point scale, 1 strongly disagree to 7 strongly agree.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: shipped (the article's S1 Table, Chinese and English, with the item codes; the table writes REBA where the file has REBE).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

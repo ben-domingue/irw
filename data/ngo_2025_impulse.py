@@ -4,9 +4,9 @@
 # Ngo, T. T. A., Nguyen, H. L. T., Mai, H. T. A., Nguyen, H. P., Mai, T. H. T., & Hoang, P. L. (2025). Analyzing the role of customers’ experiences and emotional responses in shaping Generation Z’s impulse buying behavior on Shopee video platform. PLOS One, 20(5), e0322866. https://doi.org/10.1371/journal.pone.0322866
 # Data: journal.pone.0322866.s002.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0322866.s001
 # 438 shoppers, 28 items. The article gives ET entertainment, ED educational, ES escapist and EH esthetic experience.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the article's S1 file has the English wording with the codes; the experience items follow Oh, Fiore & Jeoung (2007) and the others published emotion and impulse buying scales, no grant found.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

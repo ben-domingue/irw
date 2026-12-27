@@ -4,7 +4,7 @@
 # Sunder Raju Ganesh (2023). Corporate Social Responsibility &amp; Students' Perceptions: Evidence from Indian Higher Education Institutions [Data set]. Zenodo. https://doi.org/10.5281/zenodo.8328583
 # Data: Data_File_.csv, Raw_Data_File.csv
 # License: CC BY 4.0 (stated on the deposit)
-# Codebook: none
+# Codebook: https://zenodo.org/api/records/8328583/files/Coding%20File.csv/content
 # 247 students; Data File and Raw Data File are the same answers. Coding File names the background codes.
 # Item text: not shipped -- Raw Data File has the wording as headings; the PRESOR scale (Singhapakdi et al.) is a published instrument with no grant found.
 # PII: none in the file.

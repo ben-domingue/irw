@@ -4,9 +4,9 @@
 # Xiong, X. (2024). Examining the influence of knowledge transfer and dynamic capabilities on enterprise digital transformation. PLOS ONE, 19(12), e0311176. https://doi.org/10.1371/journal.pone.0311176
 # Data: journal.pone.0311176.s002.csv
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0311176.s001
 # 203 respondents. The scale sums and factor scores are not used.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the article's S1 file has the English wording, numbered within each scale; the match to the codes was not checked in this pass.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

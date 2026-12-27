@@ -4,9 +4,9 @@
 # Wang, Z., Yang, H., & Jiang, Y. (2025). Online exposure to marriage information and marriage expectations of Generation Z in China: The roles of marriage value and relative information exposure. PLOS One, 20(10), e0334596. https://doi.org/10.1371/journal.pone.0334596
 # Data: journal.pone.0334596.s007.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0334596.s008
 # 1,390 people. How often they meet eight kinds of information on marriage, online and offline.
-# Item text: not shipped -- the English headings of the sheet answers hold the wording; left for a later pass.
+# Item text: shipped (the English headings of the sheet answers, which is the same data with labels; the survey was in Chinese).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

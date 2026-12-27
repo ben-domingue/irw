@@ -4,9 +4,9 @@
 # Wang, X., Abdul Razak, R., & Hajar Halili, S. (2024). Investigating the factors that influence Chinese undergraduate students’ sustained use of open source communities. PLOS ONE, 19(12), e0308005. https://doi.org/10.1371/journal.pone.0308005
 # Data: journal.pone.0308005.s002.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0308005.s001
 # 803 students, 38 items in eight scales. The scale means are not used.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the questionnaire in the article's S1 file has the English wording without the item codes; the items are adapted from the innovation diffusion and technology acceptance scales.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

@@ -4,7 +4,7 @@
 # Jeong, S., & Kim, J. (2022). Factors influencing nurses’ intention to care for patients with COVID-19: Focusing on positive psychological capital and nursing professionalism. PLOS ONE, 17(1), e0262786. https://doi.org/10.1371/journal.pone.0262786
 # Data: journal.pone.0262786.s002.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0262786.s001
 # 154 nurses, 25 items.
 # Item text: not shipped -- the deposit holds item codes only, no wording.
 # PII: none in the file.

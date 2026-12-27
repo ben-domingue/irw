@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-# Source: https://doi.org/10.1371/journal.pone.0293065
-# DOI: 10.1371/journal.pone.0293065
-# Steyn, A. A., van Slyke, C., Dick, G., Twinomurinzi, H., & Amusa, L. B. (2024). Student intentions to continue with distance learning post-COVID: An empirical analysis. PLOS ONE, 19(1), e0293065. https://doi.org/10.1371/journal.pone.0293065
-# Data: journal.pone.0293065.s002.csv
-# License: CC BY 4.0 (stated in the article)
+# Source: https://zenodo.org/records/22038064
+# DOI: 10.5281/zenodo.22038064
+# Rini Setiawati (2026). From AI Readiness to Innovative Work Behavior: The Sequential Mediating Roles of Human-AI Collaboration and AI Self-Efficacy [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22038064
+# Data: DATA_.xlsx
+# License: CC BY 4.0 (stated on the deposit)
 # Codebook: none
-# 463 students who passed the attention checks. The construct names expand the codes of the file. Social isolation, resource inadequacy and autonomy are stored as 8 to 14; 7 is taken off.
-# Not used: the attention checks, the marker items (Blue), abruptness, mandatoriness, status and the two scales whose content could not be settled (SatDL, Distress).
+# 200 employees, 19 items. The description names the four constructs.
 # Item text: not shipped -- the deposit holds item codes only, no wording.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
@@ -23,10 +22,10 @@ sys.path.insert(0, ROOT)
 from irw_validate._checks import run_qc  # noqa: E402
 
 OUT = os.path.join(ROOT, "automated_finding", "irw_output")
-CACHE = os.path.join(ROOT, "automated_finding", "runs", "raw_cache", "steyn_2024_distance")
+CACHE = os.path.join(ROOT, "automated_finding", "runs", "raw_cache", "setiawati_2026_aiwork")
 FILES = {
-    'journal.pone.0293065.s002.csv': ('https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0293065.s002',
-        '412f7d782dc9000817ba5f1cbe9819e89853bd34a36732cdefd4e9fd0632938a'),
+    'DATA_.xlsx': ('https://zenodo.org/api/records/22038064/files/DATA%20.xlsx/content',
+        '08e313624439a518071cd7f338cda4df4737809f157f0fa9aadd8736b469791c'),
 }
 
 
@@ -83,45 +82,19 @@ def write(table, wide, items, allowed, covs, undo=(), top=None):
 
 
 def main():
-    d = pd.read_csv(raw('journal.pone.0293065.s002.csv'))
-    sub = "SocIso ResInad Auto".split()
-    d[[c + str(i) for c in sub for i in (1, 2, 3)]] -= 7
-    assert len(d) == 463
-    d["id"] = range(1, 464)
-    d["cov_country"] = d["Country"].map({"SA": "South Africa", "USA": "USA"})
+    d = pd.read_excel(raw('DATA_.xlsx'))
+    assert len(d) == 200
+    d["id"] = range(1, 201)
     scales = {
-        'int_continue': [f"DL_Int{i}" for i in range(1, 4)],
-        'performance': [f"Perf{i}" for i in range(1, 7)],
-        'satisfaction': [f"Sat{i}" for i in range(1, 5)],
-        'conflict': [f"SchFamCon{i}" for i in range(1, 4)],
-        'strain': [f"Strain{i}" for i in range(1, 5)],
-        'discontinuance': [f"Discont{i}" for i in range(1, 5)],
-        'overload': [f"WorkOverload{i}" for i in range(1, 5)],
-        'env_barriers': [f"EnvBar{i}" for i in range(1, 4)],
-        'tech_barriers': [f"TechBar{i}" for i in range(1, 5)],
-        'faculty_support': [f"FacSup{i}" for i in range(1, 5)],
-        'tech_support': [f"TechSup{i}" for i in range(1, 4)],
-        'inst_support': [f"InstSup{i}" for i in range(1, 4)],
-        'social_support': [f"Sersonalsocialsupp_{i}" for i in range(1, 4)],
-        'self_efficacy': [f"SelfEff{i}" for i in range(1, 4)],
-        'compat_style': [f"CT_PWS{i}" for i in range(1, 5)],
-        'compat_values': [f"CT_Val{i}" for i in range(1, 6)],
-        'resilience': [f"Res{i}" for i in range(1, 5)],
-        'self_regulation': [f"SelfReg{i}" for i in range(1, 5)],
-        'tech_experience': [f"TechExp{i}" for i in range(1, 5)],
-        'task_experience': [f"TaskExp{i}" for i in range(1, 5)],
-        'positive_emotion': [f"PosEmo_{i}" for i in range(1, 7)],
-        'negative_emotion': [f"NegEmo_{i}" for i in range(1, 7)],
-        'venting': [f"Vent{i}" for i in range(1, 4)],
-        'seeking': [f"AsstSeek{i}" for i in range(1, 4)],
-        'isolation': [f"SocIso{i}" for i in range(1, 4)],
-        'resources': [f"ResInad{i}" for i in range(1, 4)],
-        'autonomy': [f"Auto{i}" for i in range(1, 4)],
+        'readiness': [f"AIR{i}" for i in range(1, 6)],
+        'collaboration': [f"HAC{i}" for i in range(1, 6)],
+        'self_efficacy': [f"AISE{i}" for i in range(1, 6)],
+        'innovative_work': [f"IWB{i}" for i in range(1, 5)],
     }
     every = [c for v in scales.values() for c in v]
-    covs = ['cov_country']
+    covs = []
     for name, items in scales.items():
-        write("steyn_2024_distance_" + name, d, items, list(range(1, 8)), covs)
+        write("setiawati_2026_aiwork_" + name, d, items, list(range(1, 6)), covs)
 
 
 if __name__ == "__main__":

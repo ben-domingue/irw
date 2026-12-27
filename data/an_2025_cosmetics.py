@@ -4,9 +4,9 @@
 # An, G. K., & Ngo, T. T. A. (2025). Uncovering the influence of social media marketing activities on Generation Z’s purchase intentions and eWOM for organic cosmetics. PLOS One, 20(6), e0325953. https://doi.org/10.1371/journal.pone.0325953
 # Data: journal.pone.0325953.s002.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0325953.s001
 # 315 consumers, 25 items.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: not shipped -- the article's S1 file has the English wording without the item codes.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

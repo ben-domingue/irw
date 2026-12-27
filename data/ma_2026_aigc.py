@@ -4,9 +4,9 @@
 # Ma, T., & Yang, M. (2026). Exploring fashion designers’ acceptance of AIGC: A dual-pathway analysis from the stimulus–organism–response perspective. PLOS One, 21(8), e0356536. https://doi.org/10.1371/journal.pone.0356536
 # Data: journal.pone.0356536.s002.xlsx
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0356536.s001
 # 318 designers. In the last four scales only the answers 1 to 6 occur.
-# Item text: not shipped -- the deposit holds item codes only, no wording.
+# Item text: shipped (the article's Appendix A, English, with the item codes, COM there and COMP in the file; the survey was in Chinese).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

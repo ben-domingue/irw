@@ -4,8 +4,9 @@
 # Mlouki, I., Baoueb, E., Hariz, E., Blout, A. A., Ayachi, H., Moustafa, A., & Mhamdi, S. E. (2026). Stigma against people living with Human Immunodeficiency Virus: A quasi-experimental evaluation of active stigma reduction workshops among medical students in Tunisia. PLOS One, 21(6), e0350810. https://doi.org/10.1371/journal.pone.0350810
 # Data: journal.pone.0350810.s002.csv
 # License: CC BY 4.0 (stated in the article)
-# Codebook: none
+# Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0350810.s001
 # 216 students, before (wave 1) and after (wave 2). The knowledge answers are already scored, 1 right and 0 wrong. The sexual behaviour and background questions are not used.
+# Item text: not shipped -- the article's S1 file has the English wording; the stigma items are a published instrument with no grant found, and the two questionnaires print no codes.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
