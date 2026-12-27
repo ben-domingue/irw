@@ -11924,8 +11924,8 @@ kopczynski_2021_core_self_evaluations,cov_sex,2,mężczyzna
 kopczynski_2021_core_self_evaluations,cov_study_level,1,licencjackie/inżynierskie
 kopczynski_2021_core_self_evaluations,cov_study_level,2,jednolite magisterskie
 kopczynski_2021_core_self_evaluations,cov_study_level,3,magisterskie uzupełniające
-kopczynski_2021_core_self_evaluations,cov_university,1,[institution name withheld]
-kopczynski_2021_core_self_evaluations,cov_university,2,[institution name withheld]
+kopczynski_2021_core_self_evaluations,cov_university,1,publiczna
+kopczynski_2021_core_self_evaluations,cov_university,2,niepubliczna
 kopczynski_2021_fcv19s,cov_close_contact_had_covid,1,tak
 kopczynski_2021_fcv19s,cov_close_contact_had_covid,2,nie
 kopczynski_2021_fcv19s,cov_contact_illness_course,1,Bezobjawowo
@@ -11948,8 +11948,8 @@ kopczynski_2021_fcv19s,cov_sex,2,mężczyzna
 kopczynski_2021_fcv19s,cov_study_level,1,licencjackie/inżynierskie
 kopczynski_2021_fcv19s,cov_study_level,2,jednolite magisterskie
 kopczynski_2021_fcv19s,cov_study_level,3,magisterskie uzupełniające
-kopczynski_2021_fcv19s,cov_university,1,[institution name withheld]
-kopczynski_2021_fcv19s,cov_university,2,[institution name withheld]
+kopczynski_2021_fcv19s,cov_university,1,publiczna
+kopczynski_2021_fcv19s,cov_university,2,niepubliczna
 kopczynski_2021_mspss,cov_close_contact_had_covid,1,tak
 kopczynski_2021_mspss,cov_close_contact_had_covid,2,nie
 kopczynski_2021_mspss,cov_contact_illness_course,1,Bezobjawowo
@@ -11972,8 +11972,8 @@ kopczynski_2021_mspss,cov_sex,2,mężczyzna
 kopczynski_2021_mspss,cov_study_level,1,licencjackie/inżynierskie
 kopczynski_2021_mspss,cov_study_level,2,jednolite magisterskie
 kopczynski_2021_mspss,cov_study_level,3,magisterskie uzupełniające
-kopczynski_2021_mspss,cov_university,1,[institution name withheld]
-kopczynski_2021_mspss,cov_university,2,[institution name withheld]
+kopczynski_2021_mspss,cov_university,1,publiczna
+kopczynski_2021_mspss,cov_university,2,niepubliczna
 kopczynski_2021_pandemic_appraisal,cov_close_contact_had_covid,1,tak
 kopczynski_2021_pandemic_appraisal,cov_close_contact_had_covid,2,nie
 kopczynski_2021_pandemic_appraisal,cov_contact_illness_course,1,Bezobjawowo
@@ -11996,8 +11996,8 @@ kopczynski_2021_pandemic_appraisal,cov_sex,2,mężczyzna
 kopczynski_2021_pandemic_appraisal,cov_study_level,1,licencjackie/inżynierskie
 kopczynski_2021_pandemic_appraisal,cov_study_level,2,jednolite magisterskie
 kopczynski_2021_pandemic_appraisal,cov_study_level,3,magisterskie uzupełniające
-kopczynski_2021_pandemic_appraisal,cov_university,1,[institution name withheld]
-kopczynski_2021_pandemic_appraisal,cov_university,2,[institution name withheld]
+kopczynski_2021_pandemic_appraisal,cov_university,1,publiczna
+kopczynski_2021_pandemic_appraisal,cov_university,2,niepubliczna
 kopczynski_2021_whoqol_bref,cov_close_contact_had_covid,1,tak
 kopczynski_2021_whoqol_bref,cov_close_contact_had_covid,2,nie
 kopczynski_2021_whoqol_bref,cov_contact_illness_course,1,Bezobjawowo
@@ -12020,8 +12020,8 @@ kopczynski_2021_whoqol_bref,cov_sex,2,mężczyzna
 kopczynski_2021_whoqol_bref,cov_study_level,1,licencjackie/inżynierskie
 kopczynski_2021_whoqol_bref,cov_study_level,2,jednolite magisterskie
 kopczynski_2021_whoqol_bref,cov_study_level,3,magisterskie uzupełniające
-kopczynski_2021_whoqol_bref,cov_university,1,[institution name withheld]
-kopczynski_2021_whoqol_bref,cov_university,2,[institution name withheld]
+kopczynski_2021_whoqol_bref,cov_university,1,publiczna
+kopczynski_2021_whoqol_bref,cov_university,2,niepubliczna
 kubicka_2025_bas2c,cov_child_sex,1,chłopiec
 kubicka_2025_bas2c,cov_child_sex,2,dziewczynka
 kubicka_2025_bas2c,cov_father_education,1,podstawowe
