@@ -31364,3 +31364,74 @@ From `leads/plos_leads_2026-10-30.csv`. PLOS ONE CC BY 4.0. 328,170 responses.
 - **Leads:** 545 rows have a verdict; the reasons are in the leads file. 248 stay open: 229 whose data file is in an outside repository, 15 with an attached file that was not opened (most of them very large), and 4 in an old Excel format that could not be read.
 
 **QC:** `irw-validate --profile upload` has no failure on 56/56. 16 hold rows added to the rights register.
+
+## 2026-12-26r -- PLOS ONE backlog, fourth group: 200 tables from 53 articles (#4100)
+
+From `leads/plos_leads_2026-10-30.csv`: articles whose data are on figshare, Zenodo and other repositories, and three with attached files not read before. 2,188,752 responses.
+
+| Tables | DOI | n | People | Item text |
+|---|---|---|---|---|
+| `modic_2018_stp` | 10.1371/journal.pone.0194119 | 9 | 779 | not shipped -- published scales with no grant found; their wording is in the variable labels of the file. |
+| `bruchmann_2018_mfq` | 10.1371/journal.pone.0202101 | 5 | 650 | not shipped -- a published questionnaire (Moral Foundations Questionnaire); its wording is in the variable labels. |
+| `drinkwater_2020_gcbs` | 10.1371/journal.pone.0230365 | 4 | 1,215 | not shipped -- published scales with no grant found; the files have item codes only. |
+| `beall_2017_scientist` | 10.1371/journal.pone.0187511 | 2 | 2,452 | shipped for the motives (S1 Appendix of the article, tied to the columns by the variable labels). Credibility is adapted from a published scale (McCroskey and Teven) and is not shipped. |
+| `kleijn_2018_neis` | 10.1371/journal.pone.0197277 | 2 | 107 | not shipped -- published questionnaires with no grant found (NEIS, HADS); the file has item numbers only. |
+| `cannizzaro_2020_smarthome` | 10.1371/journal.pone.0231615 | 1 | 2,101 | not shipped -- the file has item codes only; the statements are described in the article but not matched to the exact wording. |
+| `vallejomedina_2016_sos` | 10.1371/journal.pone.0162531 | 1 | 1,166 | not shipped -- a published scale with no grant found; neither variable nor value labels carry the wording. |
+| `carignano_2016_forest` | 10.1371/journal.pone.0167691 | 1 | 366 | not shipped -- the file has the kind of statement only. |
+| `machulska_2015_smoking` | 10.1371/journal.pone.0116464 | 1 | 139 | shipped (value labels of the file, both ends of each word pair). |
+| `mozid_2022_cope` | 10.1371/journal.pone.0270877 | 1 | 208 | not shipped -- a published questionnaire (Brief COPE); the columns are numbered only. |
+| `tran_2022_fashion` | 10.1371/journal.pone.0272789 | 7 | 313 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `tasneem_2023_voice` | 10.1371/journal.pone.0285104 | 4 | 136 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `ong_2023_loyalty` | 10.1371/journal.pone.0286185 | 14 | 1,202 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `zhang_2023_parks` | 10.1371/journal.pone.0287227 | 7 | 920 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `xu_2023_lowspeed` | 10.1371/journal.pone.0287489 | 1 | 374 | not shipped -- the wording is in the column headings (Chinese) and in Table 3 of the article (English), but the habit items follow the Self-Report Habit Index, for which no grant was found. |
+| `barreraverdugo_2024_startup` | 10.1371/journal.pone.0301178 | 3 | 433 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `ong_2024_staysafe` | 10.1371/journal.pone.0306701 | 12 | 599 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `belo_2024_elearning` | 10.1371/journal.pone.0308180 | 12 | 503 | not shipped -- the scales are adapted from published ones, with no grant found; the wording is in Table 1 of the article. |
+| `mobarak_2024_residents` | 10.1371/journal.pone.0308897 | 6 | 110 | not shipped -- published questionnaires with no grant found (MBI is sold; BPNSFS); the PHQ-4 wording is in the headings, without its answer options. |
+| `abdulrazak_2025_flood` | 10.1371/journal.pone.0318996 | 4 | 351 | shipped (the column headings are the full English wording). |
+| `liu_2025_voice` | 10.1371/journal.pone.0320431 | 5 | 418 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `ulhaq_2025_mi` | 10.1371/journal.pone.0323904 | 2 | 203 | not shipped -- published questionnaires (HAM-A, Brief COPE); the Brief COPE is held. |
+| `petrescumag_2025_tourism` | 10.1371/journal.pone.0324444 | 6 | 1,007 | not shipped -- the file has the names of the blocks only. |
+| `madi_2025_frekaq` | 10.1371/journal.pone.0328228 | 1 | 197 | not shipped -- a published questionnaire (Fremantle Knee Awareness Questionnaire); the columns are numbered only. |
+| `stonawski_2025_csi` | 10.1371/journal.pone.0332084 | 1 | 305 | not shipped -- a published questionnaire; the variable labels give the item number only. |
+| `kurt_2026_genai` | 10.1371/journal.pone.0342853 | 2 | 723 | not shipped -- published scales in Turkish with no grant found; neither the variable labels nor the value labels carry the wording. |
+| `yuan_2026_sportstourism` | 10.1371/journal.pone.0344124 | 7 | 1,464 | shipped (variable and value labels of the file, in Chinese). |
+| `fang_2026_sculpture` | 10.1371/journal.pone.0344501 | 7 | 326 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `kursunel_2026_barriers` | 10.1371/journal.pone.0348527 | 2 | 212 | not shipped -- published scales in Turkish with no grant found; the columns are numbered only. |
+| `zhang_2026_homestay` | 10.1371/journal.pone.0348785 | 3 | 103 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `nghia_2026_hotel` | 10.1371/journal.pone.0350418 | 7 | 428 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `kucuksonmez_2026_cinema` | 10.1371/journal.pone.0350548 | 5 | 1,180 | shipped (the column headings and the answers are the full Turkish wording). The motives scale was written for this study. |
+| `yin_2026_socialmedia` | 10.1371/journal.pone.0353292 | 5 | 590 | not shipped -- the scales are adapted from published ones, with no grant found; the variable labels are codes only. |
+| `paudel_2026_ssp` | 10.1371/journal.pone.0354745 | 3 | 199 | not shipped -- the file has question numbers only. |
+| `albrekkan_2026_caregivers` | 10.1371/journal.pone.0355872 | 4 | 120 | not shipped -- published questionnaires; the file has item numbers only, and the Arabic versions are not in the deposit. |
+| `adnans_2026_bloom` | 10.1371/journal.pone.0356609 | 3 | 532 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file has item codes only. |
+| `aichberger_2026_tracing` | 10.1371/journal.pone.0357004 | 14 | 700 | not shipped -- the German wording is in the variable labels, but most blocks are published scales or adapted from them, and the labels are cut short. |
+| `minicuci_2020_values` | 10.1371/journal.pone.0244303 | 1 | 365 | not shipped -- the headings are short names only. |
+| `tam_2023_substances` | 10.1371/journal.pone.0289413 | 1 | 460 | not shipped -- the headings are the names of the substances only. |
+| `eze_2025_sari` | 10.1371/journal.pone.0327741 | 1 | 631 | not shipped -- a published scale (SARI Stigma Scale) with no grant found; the headings are short names only. |
+| `canessa_2023_forensic` | 10.1371/journal.pone.0289152 | 2 | 393 | not shipped -- published instruments (the PANSS is sold); the headings are short names. |
+| `vijverberg_2020_cansas` | 10.1371/journal.pone.0228049 | 1 | 105 | not shipped -- a published schedule (CANSAS) with no grant found; short English names are in the variable labels. |
+| `vanstraaten_2026_risk` | 10.1371/journal.pone.0343851 | 2 | 107 | not shipped -- the headings are short German names only. |
+| `huber_2015_katrina` | 10.1371/journal.pone.0139193 | 3 | 115 | shipped (the first row of the file has the full wording of each question). |
+| `nguyen_2021_enhancers` | 10.1371/journal.pone.0244865 | 5 | 148 | not shipped -- the DOSPERT is a published scale; for the other blocks the headings are short names only. |
+| `epstein_2022_transgressions` | 10.1371/journal.pone.0263097 | 1 | 1,578 | not shipped -- the headings are short names only. |
+| `manengela_2026_ghq28` | 10.1371/journal.pone.0354025 | 1 | 385 | not shipped -- a sold questionnaire (GHQ-28); the headings are numbers only. |
+| `kurt_2026_quietquitting` | 10.1371/journal.pone.0357582 | 1 | 150 | not shipped -- a published scale; the headings are damaged and cut short. |
+| `darmadi_2023_sexual` | 10.1371/journal.pone.0280915 | 1 | 220 | not shipped -- a published scale (New Sexual Satisfaction Scale) in Indonesian; the wording is in the second row of the file. |
+| `gonzalezdeartaza_2018_sisr` | 10.1371/journal.pone.0192373 | 1 | 185 | not shipped -- a published interview (SIS-R) with no grant found; short English names are in the variable labels. |
+| `andrei_2025_covid_hospital` | 10.1371/journal.pone.0332804 | 3 | 293 | not shipped -- the headings are short names; the questionnaire is adapted from the World Health Organization. |
+| `badrasawi_2022_engagement` | 10.1371/journal.pone.0276967 | 1 | 200 | not shipped -- the file has item numbers only. |
+| `ajam_2023_radiology` | 10.1371/journal.pone.0285288 | 1 | 69,319 | not shipped -- a sold questionnaire (Press Ganey); the headings are item codes only. |
+
+- **Item text:** 21 tables (`huber_2015_katrina_*`, `machulska_2015_smoking`, `beall_2017_scientist_motives`, `abdulrazak_2025_flood_*`, `yuan_2026_sportstourism_*`, `kucuksonmez_2026_cinema_*`), study-authored wording; 14 of them need a line on the issues page (translation by IRW, one item cut short).
+- **Built and then dropped for repeated answer rows:** 10.1371/journal.pone.0247006 (in blocks of 6 to 14 questions up to 60% of the varied answer rows repeat exactly), .0253497 (23%, often in neighbouring rows), .0293698 (7.6%) and .0170474 (five of 65). The second round of `eze_2025_sari` is not built: 101 of its 543 people have the same 21 answers.
+- **Copied rows dropped:** `ong_2024_staysafe` 47, `ong_2023_loyalty` 22, `andrei_2025_covid_hospital` 19, `eze_2025_sari` 4, `yuan_2026_sportstourism` 4, `mozid_2022_cope` 2, `kucuksonmez_2026_cinema` 2, `liu_2025_voice` 1. Copied rows with one answer throughout are kept, because they can be different people.
+- **Retest in `madi_2025_frekaq`:** the ID numbers of the second round do not agree with the rows of the first; 65 of 70 people were matched by age, sex, weight and height.
+- **Not built from these files:** the closure, dangerous world, dominance and system justification items of `bruchmann_2018_mfq` (reversed or not is not said); PIL items of `adnans_2026_bloom` and II, A items of `ong_2023_loyalty` (names not explained); knowledge questions of `petrescumag_2025_tourism` (no key).
+- **Personal data:** 4471 columns screened. Six articles are skipped for it (see the leads file). Of the files built, `tasneem_2023_voice` has the last digits of telephone numbers, which are not kept; survey dates, states, counties of birth and free texts are not kept either.
+- **Old Excel:** four files the triage could not read are in the BIFF2 format; `xlrd` opens them with `ignore_workbook_corruption=True`. Two of them are built here.
+- **Leads:** 121 rows stay open: 38 on OSF and 37 on Harvard Dataverse (neither could be read today), 3 on PsychArchives without a file list, and 43 smaller or odd deposits still to be read, among them 10.1371/journal.pone.0291016, which can be built.
+
+**QC:** `irw-validate --profile upload` has no failure on 200/200. 37 hold rows added to the rights register.
