@@ -66,3 +66,4 @@ tsukahara_2020_discrimination,curated:psychophysics #3686,"adaptive pitch, loudn
 poole_2020_toj,curated:timing_db #3686,auditory temporal order judgement with silent / noise / click-train gaps; item = gap condition x SOA
 motion,curated:audit 2026-12-25,random-dot motion discrimination
 rr98_accuracy,curated:audit 2026-12-25,luminosity discrimination
+obidzinski_2025_dot_comparison,curated:psychophysics,dot-number comparison; item = image (Obidziński et al. 2025)

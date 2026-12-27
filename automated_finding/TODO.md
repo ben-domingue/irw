@@ -563,7 +563,7 @@ Full write-up in `BATCH_LOG.md` (2026-11-20 — repos sweep).
   58 shipped (307 tables), 35 rejected, 5 blocked_licence, 4 skipped_pii; the 2 holds below stay unworked.
 - [ ] Holds: Novela (Zenodo 17302208, blocks observed 1-4 vs 2-5 -- a shifted 4-point scale?) and Rigglets (Mendeley
   wv525y5dn2, anchors printed Strongly agree..Strongly disagree; which end is 1?). Both need the paper or the authors.
-- [ ] Item text later, cheap from deposit files: fransisca_2026_*, prihatna_2025/2026_* (stems are the headers,
+- [ ] Item text later, cheap from deposit files: prihatna_2025/2026_* (stems are the headers,
   anchors the option labels), apsari_2025_* (form PDF), endeshaw_2026_healthperf (codebook PDF), ghulman_2025_*
   (.sav labels + key), setiawan_2026_* (codebook). CAS / HEAS / EGuiQ / UTAUT2 need register rows first.
 

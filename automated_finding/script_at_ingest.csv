@@ -1906,6 +1906,14 @@ herlina_2025_hl,core,data/herlina_2025_ei_iwb.py,2026-11-23
 herlina_2025_innovative_work,core,data/herlina_2025_ei_iwb.py,2026-11-23
 herlina_2025_kh,core,data/herlina_2025_ei_iwb.py,2026-11-23
 herlina_2025_ms,core,data/herlina_2025_ei_iwb.py,2026-11-23
+herlitz_2026_bfi2,core,data/herlitz_2026_cognitive_battery.py,2026-12-26
+herlitz_2026_emotion_eyes,core,data/herlitz_2026_cognitive_battery.py,2026-12-26
+herlitz_2026_face_memory,core,data/herlitz_2026_cognitive_battery.py,2026-12-26
+herlitz_2026_interest_people,core,data/herlitz_2026_cognitive_battery.py,2026-12-26
+herlitz_2026_interest_things,core,data/herlitz_2026_cognitive_battery.py,2026-12-26
+herlitz_2026_line_angle,core,data/herlitz_2026_cognitive_battery.py,2026-12-26
+herlitz_2026_mental_rotation,core,data/herlitz_2026_cognitive_battery.py,2026-12-26
+herlitz_2026_verbal_fluency,core,data/herlitz_2026_cognitive_battery.py,2026-12-26
 herr_2023_meaningfulwork7,cov,data/covariance/pmc_article_tables_ba.py,2026-11-25
 herrera_2026_accounting_digitalization,core,data/herrera_2026_market_traders.py,2026-11-25
 herrera_2026_business_formalization,core,data/herrera_2026_market_traders.py,2026-11-25
@@ -4042,6 +4050,12 @@ nunes_2021_briefcope14,cov,data/covariance/pmc_article_tables_bg.py,2026-12-17
 nzaji_2024_covid_response,core,data/nzaji_2024_covid_vaccine_kap.py,2026-12-24
 nzaji_2024_vaccine_motivators,core,data/nzaji_2024_covid_vaccine_kap.py,2026-12-24
 oanceamatei_2023_bionic11,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
+obidzinski_2025_arithmetic,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_dot_comparison,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_math4speed,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_math_reasoning,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_math_selfconcept,core,data/obidzinski_2025_number_battery.py,2026-12-26
+obidzinski_2025_number_memory,core,data/obidzinski_2025_number_battery.py,2026-12-26
 ocal_2026_innovative_work,core,data/ocal_2026_micromanagement.py,2026-11-23
 ocal_2026_micromanagement,core,data/ocal_2026_micromanagement.py,2026-11-23
 ocal_2026_org_silence,core,data/ocal_2026_micromanagement.py,2026-11-23
@@ -5576,6 +5590,8 @@ tilahun_2026_trustoncologist18,cov,data/covariance/pmc_article_tables_p.py,2026-
 tillman_2018_moraldiseng10,cov,data/covariance/pmc_article_tables_bi.py,2026-12-22
 tinghog_2016_dictator_games,core,data/tinghog_2016_moral_decisions.py,2026-12-26
 tinghog_2016_moral_dilemmas,core,data/tinghog_2016_moral_decisions.py,2026-12-26
+tiokhin_2019_majority_guess,core,data/tiokhin_2019_tile_sampling.py,2026-12-26
+tiokhin_2019_tile_sampling,core,data/tiokhin_2019_tile_sampling.py,2026-12-26
 tipples_2019_bisection,core,data/timing_db/timing_db.R,2026-11-25
 tirta_2026_leadership7,cov,data/covariance/zenodo_tirta2026_leadership.py,2026-12-24
 tjandra_2026_finance_autonomy,core,data/tjandra_2026_finance.py,2026-12-26

@@ -150,3 +150,8 @@ poldrack_2016_word_recall,memory,Memory or working-memory test
 kahana_2022_peers1_recall,memory,Memory or working-memory test
 kahana_2022_peers2_recall,memory,Memory or working-memory test
 kahana_2022_peers3_recall,memory,Memory or working-memory test
+herlitz_2026_verbal_fluency,verbal,Verbal fluency
+herlitz_2026_line_angle,spatial,Spatial test
+herlitz_2026_mental_rotation,spatial,Spatial test
+herlitz_2026_face_memory,memory,Memory or working-memory test
+obidzinski_2025_number_memory,memory,Memory or working-memory test

@@ -31036,6 +31036,44 @@ All are PLOS ONE articles with the data as supporting information, CC BY 4.0. 41
 - **Personal data:** one file holds postal codes (`saw_2015_parks`) and one hospital visit numbers (`ye_2015_prosthesis`); neither is used.
 
 **QC:** `irw-validate --profile upload` has no failure on 102/102. Item text: 5/5 PASS on `validate_items.R`.
+**OSF paper links, with a token (batch 7), same day.** The rest of the OSF links in papers with count tasks, now read with an OSF token, plus three leads the first two passes had left. Uploaded 2026-12-26 by Claude to the item_response_warehouse_14 draft (66 -> 77), 11/11 row-count verified. Ben publishes.
+
+| Table | Responses | People | Items | Exposure |
+|---|---|---|---|---|
+| `herlitz_2026_verbal_fluency` | 8,015 | 2,680 | 3 | 60 s |
+| `loenneker_2025_math4speed_more` | 1,684 | 421 | 4 | 50 problems |
+| `kamata_2022_orf_sentences` | 1,334 | 58 | 23 | words in the sentence; `rt` |
+| `mak_2024_drm_words` | 78,080 | 488 | 160 | core table |
+| `herlitz_2026_line_angle` | 55,235 | 2,764 | 20 | core table |
+| `herlitz_2026_mental_rotation` | 26,238 | 2,631 | 10 | core table |
+| `herlitz_2026_face_memory` | 107,393 | 2,687 | 40 | core table |
+| `herlitz_2026_emotion_eyes` | 94,010 | 2,614 | 36 | core table |
+| `herlitz_2026_bfi2` | 156,540 | 2,609 | 60 | core table |
+| `herlitz_2026_interest_things` | 13,700 | 2,740 | 5 | core table |
+| `herlitz_2026_interest_people` | 21,920 | 2,740 | 8 | core table |
+
+- `herlitz_2026_interest_*`: the paper and codebook say 1-5; the test screenshots in the deposit show six options and the data hold six. Shipped 1-6.
+- `herlitz_2026_bfi2` is reverse scored in the source; checked against the wording and the domain scores.
+- `loenneker_2025_math4speed_more`: no `exposure_sec`, because the component does not state the limit for these samples. No answer pattern is shared with the published table.
+- Item text: not shipped. The Swedish BFI-2 and interest wording is in the deposit's variables_spreadsheet.xlsx; BFI-2 and RMET are blocked in the rights register, and the interest items adapt a named scale with no grant found. The other tables have pictures, letters, words or subtests as items.
+
+**Count tables from two more open deposits (batch 7, second part), same day.** Uploaded 2026-12-26 by Claude to the item_response_warehouse_14 draft, 8/8 row-count verified. Ben publishes.
+
+| Table | Responses | People | Items | Exposure |
+|---|---|---|---|---|
+| `tiokhin_2019_tile_sampling` | 14,611 | 269 | 191 | 25 tiles; `rt` |
+| `tiokhin_2019_majority_guess` | 14,611 | 269 | 191 | core table |
+| `obidzinski_2025_math4speed` | 456 | 114 | 4 | 120 s, 50 problems |
+| `obidzinski_2025_arithmetic` | 8,421 | 114 | 157 | core table |
+| `obidzinski_2025_number_memory` | 5,130 | 114 | 117 | core table |
+| `obidzinski_2025_dot_comparison` | 10,944 | 114 | 96 | core table |
+| `obidzinski_2025_math_reasoning` | 2,280 | 114 | 20 | core table |
+| `obidzinski_2025_math_selfconcept` | 456 | 114 | 4 | core table |
+
+- `obidzinski_2025_*`: built from the raw logs. Scores rebuilt from them equal the authors' file except 4 division, 1 dot and 3 reasoning scores. One old sentence was keyed wrongly in some versions of the program; with the right key all 114 memory scores match.
+- `tiokhin_2019_*`: grids are the same, in the same order, for every player; few players reached the late ones.
+- Item text: not shipped. `obidzinski_2025_math_selfconcept` uses SDQ III statements (published instrument, no grant found); the Polish reasoning problems and sentences are in the logs (columns `quest`, `stimuli`). `tiokhin_2019_*` items are colour grids.
+- Five more deposits have data worth having but state no licence: see `license_blocked_candidates.csv`. The largest is osf.io/py83d.
 
 ## 2026-12-26i — third repos sweep, new languages: 149 tables from 47 build scripts (mode 3, #4100)
 
