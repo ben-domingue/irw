@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0247320.s001
 # 423 enterprises, one answer each.
-# Item text: not shipped -- the article's S1 file has the English wording without the item codes.
+# Item text: not shipped -- the article says the scales are adapted from published ones, and no grant was found; the English wording is in the article's S1 file.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

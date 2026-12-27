@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0307195.s002
 # 487 employees, time-lagged survey.
-# Item text: not shipped -- the article's S2 file has the English wording without the item codes; the scales are adapted from published ones.
+# Item text: not shipped -- the article's S2 file has the English wording without item codes. Five scales are adapted from published ones; the digital HRM scale is the authors' own, but nothing ties its order to DHRM1-6.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

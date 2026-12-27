@@ -31,9 +31,10 @@
 #   equal the authors' file except for 4 division, 1 dot and 3 reasoning scores, where
 #   the logs are followed.
 # id is a row index. Not carried over: the free-text field of study.
-# Item text: not shipped. Self-concept statements are from a published instrument
-#   (SDQ III); the reasoning problems and sentences are in the logs (columns "quest" and
-#   "stimuli", Polish) and the sentences also in "Memory task stimuli - English version.xlsx".
+# Item text: shipped for number_memory and arithmetic (make_itemtext_obidzinski_2025.py).
+#   Not shipped: self-concept (SDQ III, held in the rights register); math_reasoning (20
+#   Polish school-type problems whose origin the deposit does not state, some with figures;
+#   wording in the logs, columns "quest" and "a" to "e"). The other two have no text.
 
 import io
 import os

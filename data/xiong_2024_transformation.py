@@ -6,7 +6,7 @@
 # License: CC BY 4.0 (stated in the article)
 # Codebook: https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0311176.s001
 # 203 respondents. The scale sums and factor scores are not used.
-# Item text: not shipped -- the article's S1 file has the English wording, numbered within each scale; the match to the codes was not checked in this pass.
+# Item text: not shipped -- the article says it uses established scales, and no grant was found; the English wording is in the article's S1 file, numbered within each scale.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

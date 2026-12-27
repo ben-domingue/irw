@@ -9,7 +9,7 @@
 # resp is as recorded; the DASS-21 is stored 1-4 (the usual 0-3 plus one).
 # Partner behaviour (Revised Conflict Tactics Scales, 1a-39b, and four further pairs 40a-43b on identity-related abuse): 0 never, 1 once, 2 twice, 3 3-5 times, 4 6-10 times, 5 11-20 times, 6 more than 20 times in the last year. "It happened, but not in the last year" is outside that order and is left out. a = the respondent did it, b = the partner did it. Questions 12b, 24a, 28b and 31a have no other answer than "never" once that category is gone and are left out.
 # State of residence, religion named, relationship label and the time stamp are left out. Rows that repeat an earlier row on every answer (three or more different values) are left out.
-# Item text: not shipped -- the headings hold the Portuguese wording of published instruments (CTS2, Brief COPE, DASS-21 and minority stress scales) whose terms are not established; the wording is in the deposit's column headings.
+# Item text: shipped for DASS-21 in the official English, which the Portuguese headings match item by item; not shipped for the others -- the headings hold the Portuguese wording of published instruments (CTS2, Brief COPE and minority stress scales) whose terms are not established; the wording is in the deposit's column headings.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

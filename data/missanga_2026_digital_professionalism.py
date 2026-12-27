@@ -9,7 +9,7 @@
 # Knowledge: 11 short cases, scored 0 wrong, 1 right (whether the online behaviour is professional). The value labels show the answer behind the score: 0 is "Yes" for the six cases of bad conduct and "No" for the others.
 # Attitudes: 8 cases with a statement, stored 1 to 3. For Obesity_people the labels run 1 agree to 3 disagree; it is returned to 1 disagree, 2 neutral, 3 agree like the other seven.
 # The definition question, the use of social media and the totals are not used. The questionnaire number repeats across people, so the id is the row.
-# Item text: not shipped -- the variable labels carry the cases, but SPSS cuts long labels short; the full questionnaire is not in the deposit.
+# Item text: shipped for knowledge (SPSS labels; one is cut short). Not shipped for attitude -- four of the eight labels are cut inside the case or question, and no article was found.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
