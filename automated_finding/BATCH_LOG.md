@@ -31478,7 +31478,7 @@ From `leads/repos_leads_2026-12-23c.csv`: Zenodo and figshare deposits whose fil
 | `kurniasari_2023_efulfil` | 10.5281/zenodo.8207786 | 6 | 254 |
 
 - **Item text:** none shipped. The files hold item codes, and where a questionnaire is in the deposit it is adapted from published scales with no grant. 37 hold rows in the rights register, with where the wording is.
-- **Constructs not named by the deposit are not built** (for instance PR and TR in `parengkuan_2026_genai`, PM in `humaira_2024_chatbot`, DE in `cao_2026_concert`). Three deposits name none of them and are rejected: 10.5281/zenodo entries in the leads file.
+- **Constructs not named by the deposit are not built** (for instance PR and TR in `parengkuan_2026_genai`, PM in `humaira_2024_chatbot`, DE in `cao_2026_concert`). Three deposits name none of them and are rejected (see the leads file).
 - **`verina_2026_tax`:** ME could be memorability or minimized errors. Of the two, only MR has next to no weight on satisfaction, which is what the description says of memorability; so MR is memorability.
 - **`candra_2024_mhealth`:** BI1 and SI1 run against the other items of their scale; stored as recorded.
 - **Copied rows dropped:** 15 in `anonymous_2026_genai`, 5 in `asante_2026_nev`, 1 or 2 in ten others.

@@ -55,6 +55,14 @@ gonzalezdeartaza_2018_sisr,cov_sex_code,0,men
 gonzalezdeartaza_2018_sisr,cov_sex_code,1,women
 hennessey_2021_protest,cov_trump_voter,0,Other voters
 hennessey_2021_protest,cov_trump_voter,1,Trump voters
+ismail_2026_research_attitude,cov_same_answer,0,Retained
+ismail_2026_research_attitude,cov_same_answer,1,Excluded
+ismail_2026_research_competence,cov_same_answer,0,Retained
+ismail_2026_research_competence,cov_same_answer,1,Excluded
+ismail_2026_research_critical,cov_same_answer,0,Retained
+ismail_2026_research_critical,cov_same_answer,1,Excluded
+ismail_2026_research_self_regulation,cov_same_answer,0,Retained
+ismail_2026_research_self_regulation,cov_same_answer,1,Excluded
 martinelli_2022_vaccines_confidence,cov_female,0,Male
 martinelli_2022_vaccines_confidence,cov_female,1,Female
 martinelli_2022_vaccines_risk,cov_female,0,Male
