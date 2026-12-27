@@ -31075,4 +31075,110 @@ All are PLOS ONE articles with the data as supporting information, CC BY 4.0. 41
 - Item text: not shipped. `obidzinski_2025_math_selfconcept` uses SDQ III statements (published instrument, no grant found); the Polish reasoning problems and sentences are in the logs (columns `quest`, `stimuli`). `tiokhin_2019_*` items are colour grids.
 - Five more deposits have data worth having but state no licence: see `license_blocked_candidates.csv`. The largest is osf.io/py83d.
 
+## 2026-12-26i — third repos sweep, new languages: 149 tables from 47 build scripts (mode 3, #4100)
+
+89 terms in five languages that the search had hardly used: 45 Portuguese, 32 Indonesian, 4 Turkish, 4 Polish, 4 Russian. The title filter (`TRANSLATED_TERMS_LATIN`) got words for the same five. 1,048,261 responses.
+
+| Language of the deposit | Scripts | Tables |
+|---|---|---|
+| Indonesian | 17 | 67 |
+| Portuguese | 21 | 61 |
+| Spanish (found with Portuguese and Indonesian terms) | 8 | 20 |
+| Quechua | 1 | 1 |
+
+The Turkish, Polish and Russian terms gave no table.
+
+- **Searched:** Zenodo, figshare and DataCite with all 89 terms. The Dataverse sites of Unicamp, Minho, Telkom, Fiocruz and BRIN were also listed directly. 876 deposits triaged, 5 more leads left open.
+- **Not searched:** Harvard Dataverse, SciELO Data, RepOD, UI and UGM did not answer. OSF answered 6 of the 89 terms before its rate limit; those 20 hits are nearly all review protocols and were not triaged. Dryad, Mendeley and PsychArchives were not asked.
+- **Resolver fix:** a DataCite row that points at a Dataverse page (`...persistentId=doi:`) was closed as `no_usable_file` without being opened, unless the site was Harvard's. 140 of this run's 229 DataCite rows have that form. Such rows now go to the Dataverse resolver, with the identifier in its original case, and a file-level DOI falls back to its data set. Older ledger keys closed this way are in TODO.
+- Unicamp's direct file links lead to a storage server that did not answer; the server's own zip download did.
+
+| Script | Tables | People | Item text |
+|---|---|---|---|
+| `ariyanti_2022_linkaja` | 3 | 361 | not shipped -- the first row holds the Indonesian statements, whose service and loyalty blocks follow the published E-S-QUAL, E-RecS-QUAL and loyalty scales; terms not established. |
+| `arruda_2025_open_science` | 7 | 395 | shipped (column headings). |
+| `athazu_2026_sme` | 3 | 299 | shipped (the column headings are the statements). |
+| `berrocalvillegas_2024_research_culture` | 1 | 288 | not shipped -- numbers only; the deposit has no questionnaire. |
+| `caramori_2025_minicex` | 1 | 121 | not shipped -- the domains are codes; the wording of the rating form is not in the file. |
+| `carreterobermejo_2025_resilience` | 5 | 128 | not shipped -- no variable labels; value labels only on condition, gender and course. |
+| `dsouzali_2026_school_climate` | 1 | 413 | not shipped -- the columns are numbers only. |
+| `esmero_2026_hospital_workers` | 3 | 330 | not shipped -- item numbers only. |
+| `fitzadryl_2026_finance` | 6 | 504 | shipped (the column headings are the statements). |
+| `gasparino_2026_hweat` | 3 | 317 | not shipped -- the Portuguese versions of these published instruments are not in the deposit; codes only. |
+| `gaspodini_2023_lgbt` | 8 | 459 | not shipped -- the headings hold the Portuguese wording of published instruments (CTS2, Brief COPE, DASS-21 and minority stress scales) whose terms are not established; the wording is in the deposit's column headings. |
+| `gomesdesouza_2022_souvenir` | 3 | 647 | not shipped -- codes only; the deposit has no questionnaire. |
+| `guirardello_2022_primary_care` | 3 | 148 | not shipped -- the Portuguese versions of these published instruments are not in the deposit; codes only. |
+| `gusti_2026_auditor` | 3 | 100 | not shipped -- the headings hold Indonesian statements that also appear in earlier theses on auditor competence, so they are not the depositors' own; the wording is in the RESPONSES (GFORM) sheet. |
+| `hardiyansyah_2025_ditreville` | 5 | 125 | not shipped -- codes only; the deposit has no questionnaire. |
+| `hatammimi_2023_brownie` | 2 | 342 | shipped (the column headings are the statements). |
+| `khairan_2026_ai` | 3 | 314 | shipped (the column headings are the statements). |
+| `kinasih_2025_instagram` | 3 | 500 | shipped (the column headings are the statements). |
+| `larosa_2025_streaming` | 6 | 238 | shipped (the column headings are the statements). |
+| `lim_2025_work` | 4 | 340 | not shipped -- the headings hold Indonesian statements that follow published scales (psychological safety, employee creativity) whose terms are not established |
+| `lins_2023_covid_dentists` | 1 | 251 | not shipped -- the variable labels are short forms of the questions, not the wording. |
+| `mamanibenito_2026_extortion_stress` | 1 | 1,192 | not shipped -- codes only; the deposit has no questionnaire. |
+| `mamanibenito_2026_quechua_ras` | 1 | 305 | not shipped -- codes only; the Quechua wording is not in the deposit. |
+| `mamanibenito_2026_thesis` | 3 | 512 | supervision styles shipped (glossary sheet, the authors' own scale); DASS-21 shipped in English (the Spanish version is not named); EMAT not shipped, no wording in the deposit. |
+| `marcel_2026_work` | 3 | 111 | shipped (the column headings are the statements). |
+| `marquessilva_2026_mental_accounting` | 1 | 324 | not shipped -- codes only; the deposit has no questionnaire. |
+| `martineztorres_2026_phq_gad` | 2 | 821 | not shipped -- item numbers only and the Spanish version is not named. |
+| `martineztorres_2026_stressors` | 5 | 687 | not shipped -- item numbers only for the scales; the software columns name the kind of software, not the question asked. |
+| `maryani_2024_site` | 5 | 201 | shipped for design, brand relationship and brand experience (column headings); not for usability and information, whose headings are Indonesian versions of WebQual 4.0 items (Barnes and Vidgen), terms not established. |
+| `moraes_2025_nurse_teachers` | 4 | 162 | not shipped -- the Portuguese versions of these published instruments are not in the deposit; codes only. |
+| `mouraz_2025_school_inclusion` | 1 | 122 | shipped (SPSS variable labels and value labels). |
+| `nicolaunetto_2022_culture` | 3 | 5,116 | shipped (column headings). |
+| `pantigosoleython_2024_self_esteem` | 1 | 209 | not shipped -- item numbers only; no questionnaire in the deposit. |
+| `rizal_2026_pay` | 2 | 100 | shipped (the column headings are the statements). |
+| `rodrigues_2026_child_snacks` | 1 | 125 | shipped (column headings). |
+| `sampaio_2024_older_adults` | 4 | 423 | not shipped -- the activity columns carry English translations of short stems from a published index; the WHOQOL terms bar reproduction. |
+| `setta_2025_digital_stressors` | 1 | 139 | not shipped -- the headings hold a translation of a published scale whose terms are not established. |
+| `silva_2026_cadets` | 2 | 416 | shipped (column headings). |
+| `syamdra_2025_ecommerce` | 6 | 301 | shipped (the column headings are the statements). |
+| `uminho_2013_library_service` | 1 | 1,738 | shipped (column headings of the 2015-2021 files). |
+| `uminho_2014_libqual` | 1 | 3,297 | not shipped -- the headings hold the Portuguese LibQUAL+ items, an instrument of the Association of Research Libraries. |
+| `vazquezlara_2026_organisation` | 2 | 152 | not shipped -- the statements are in Codificación.csv, but which published culture and climate questionnaires they come from is not established. |
+| `vieira_2025_cultural_practices` | 10 | 601 | shipped (column headings hold the stem and the row; answer labels are in the cells). |
+| `wardani_2022_telecom` | 3 | 227 | not shipped -- codes only. |
+| `wudarta_2024_marketing` | 5 | 110 | shipped (the column headings are the statements). |
+| `zezzo_2025_climate` | 2 | 1,113 | not shipped -- the headings hold Portuguese versions of International Social Survey Programme environment items and similar survey questions, terms not established. |
+| `zulfi_2026_ai` | 5 | 304 | shipped (the column headings are the statements). |
+
+- **Item text:** 74 tables shipped. The English in the `_translated` columns is ours, except for `mamanibenito_2026_dass21`, which ships the public English form. Held: 6 new rows in the rights register (WebQual, ISSP environment, LibQUAL+, Digital Stressors Scale, auditor statements, Peruvian DASS-21).
+- **Built, then dropped (8 deposits):** repeated answer rows (Zenodo 17729287, 17399413, Telkom SRNSZH) or answers with little or no structure (Zenodo 21152044, 21932749, 20519160, Telkom TP0LLX, U5DETI). Reasons are in the leads file.
+- **Repeated rows left out:** rows that repeat an earlier row on every answer, in `zulfi_2026_ai`, `mamanibenito_2026_thesis`, `gomesdesouza_2022_souvenir`, `carreterobermejo_2025_resilience`, `gaspodini_2023_lgbt` and `nicolaunetto_2022_culture`; 35 rows identical to the row above in `mamanibenito_2026_extortion_stress`.
+- **Personal data:** 16 rows skipped for names, e-mail addresses, phone numbers or birth dates.
+- **Conjoint:** one Unicamp discrete choice experiment (CC BY-NC) to the conjoint ledger, to do.
+
+**QC:** `irw-validate --profile upload` has no error on 149/149. Item text: 74/74 pass `validate_items.R`; the audit has 68 PASS and 6 WARN (items asked of only part of the sample, or with a "don't know" option).
+
+## 2026-12-26l — profiled leads on hand, third group: 73 tables from 17 deposits (#4100)
+
+PLOS ONE supporting information, Zenodo and figshare, all CC BY 4.0. 1,093,454 responses. Builder for the item text: `itemtext_verification/make_itemtext_leads_2026_12_26l.py`.
+
+| Tables | DOI | n | People | Item text |
+|---|---|---|---|---|
+| `heinimaki_2026_teachers` | 10.5281/zenodo.22081410 | 22 | 6,545 | shipped for stress, digital_skills, interaction, remote_teaching, satisfaction and changes (the deposit's scale documentation gives Finnish and English wording by variable name, no source named). Not shipped for the other tables, which use published scales with no grant found; their wording is in the same workbook. |
+| `walecki_2026_hmd` | 10.5281/zenodo.24157188 | 3 | 118 | shipped (the column headings hold the wording and the cells the answer labels; the questionnaire is the author's own). |
+| `lajoie_2022_sewer` | 10.1371/journal.pone.0275075 | 4 | 3,083 | shipped for awareness and support (the article's S1 file; the data file's own recoded copies, such as AirPollution for Q3.1_1, name each item). Not shipped for privacy, a published scale with no grant found, nor for self_other, where the file does not tie codes to wording; both are in S1 in the order of the codes. |
+| `felsberg_2025_vr` | 10.1371/journal.pone.0320215 | 5 | 658 | not shipped -- the statements head the columns; they belong to the ADOPT-VR2, used with the authors' permission, and no grant for others was found. |
+| `sun_2026_sleep` | 10.1371/journal.pone.0356270 | 1 | 201 | not shipped -- codes only; the GSAQ is a published instrument and the article's S1 file holds the wording, no grant found. |
+| `geiger_2024_bodychecking` | 10.1371/journal.pone.0316190 | 6 | 179 | not shipped -- codes only; the scales are published instruments with no grant found. |
+| `mbuthia_2020_tb` | 10.1371/journal.pone.0240457 | 2 | 208 | not shipped -- the stigma items are a published scale (Van Rie et al.) with no grant found; the file holds item codes that abridge the statements. |
+| `perezortiz_2026_hiv` | 10.5281/zenodo.19711940 | 3 | 211 | not shipped -- the SPSS variable labels hold the Spanish wording; whether the scales are the authors' own or published ones is not stated on the deposit. |
+| `caetanosantos_2024_interview` | 10.5281/zenodo.11528510 | 4 | 100 | not shipped -- the codebook has the wording; the scales are published instruments (LSAS, STAI, PANAS) with no grant found. |
+| `olszanecka_2026_seniors` | 10.5281/zenodo.18995995 | 7 | 379 | shipped for trust, thermometer and vote_motives (SPSS variable and value labels, Polish). Not shipped for wellbeing, nat_narcissism and populism, published scales with no grant found, nor for engagement, whose source is not stated and whose labels are damaged (the letters 'nie' are replaced by '2'). |
+| `mamanibenito_2026_early_relations` | 10.5281/zenodo.19872801 | 1 | 995 | not shipped -- the headings hold only the instruction. |
+| `reckersdroog_2018_priorities` | 10.1371/journal.pone.0198761 | 1 | 261 | not shipped -- codes only in the file; the 14 statements are in Table 1 of the article, without the codes. |
+| `iyer_2026_ehealth_literacy` | 10.6084/m9.figshare.30995812 | 1 | 213 | not shipped -- the statements head the columns; they are the eHEALS (Norman & Skinner 2006), on hold in the rights register. |
+| `zhang_2019_leadership` | 10.1371/journal.pone.0225706 | 3 | 247 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `suryanegara_2026_omnichannel` | 10.6084/m9.figshare.32356992 | 3 | 230 | not shipped -- the wording heads the columns; the deposit does not say whether the scales are published ones. |
+| `bozoyan_2016_trust_vignettes` | 10.1371/journal.pone.0149542 | 1 | 116 | not shipped -- the vignettes are described in Table 1 of the article; the full German wording is not in the deposit. |
+| `karimi_2026_entrepreneurship` | 10.1371/journal.pone.0348903 | 6 | 190 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+
+- **Item text:** 14 tables: six of `heinimaki_2026_teachers`, three of `walecki_2026_hmd`, two of `lajoie_2022_sewer`, three of `olszanecka_2026_seniors`. 8 hold rows added to the rights register.
+- **`heinimaki_2026_teachers`:** six anonymous surveys that cannot be linked, so each answer sheet is its own id and `cov_survey` gives the survey. The numbering of the stress sources changed between surveys, so the item codes name the source. The influence items were stored the other way round in spring 2020 and are turned. In autumn 2022 the digital skills columns ask about interaction skills (SPSS labels) and form their own table.
+- **Columns left out:** `zhang_2019_leadership`: in the sheet for Thailand RL21-RL25 and MI1-MI5 hold the same answers, so both sets are missing there and moral identity is not built. `perezortiz_2026_hiv`: quality of life (five pairs of neighbouring rows with different ages hold the same 35 answers) and the unkeyed knowledge questions. `mbuthia_2020_tb`: 23 questions coded 0/1 with no key. `lajoie_2022_sewer`: confidence questions whose codes do not match the questionnaire.
+- **Leads file:** 17 rows shipped, 44 rejected, 1 skipped for personal data, 25 still open (13 files to download again, 11 to read again, 1 without a download address). Reasons are in the `note` column. 23 of the rejected rows are further waves of the GREI series.
+
+**QC:** `irw-validate --profile upload` has no failure on 73/73. Item text: 14/14 PASS on `validate_items.R`.
 **Item text for two count-batch tables, same day.** `obidzinski_2025_number_memory__items` (117 items) and `obidzinski_2025_arithmetic__items` (157 items), uploaded 2026-12-26 by Claude to the irw_text_4 draft, 2/2 row-count verified. This corrects the batch 7 note that no item text could ship: the sentences are the authors' own, in Polish and English, and the Math4Speed authors publish the test under CC BY 4.0. Held: `obidzinski_2025_math_reasoning`, whose problems have no stated origin.

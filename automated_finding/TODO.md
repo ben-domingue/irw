@@ -1,12 +1,30 @@
 # IRW Automated Finding — TODO
 
+## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
+
+- [x] Uploaded 2026-12-26 by Claude: 73 tables (item_response_warehouse_14 draft) and 14 item text tables (irw_text_4 draft), row counts verified.
+- [ ] Ben publishes shard 14 and irw_text_4.
+- [ ] Issues page (datapages/irw) after the release: `heinimaki_2026_teachers_stress`, `heinimaki_2026_teachers_interaction`, `olszanecka_2026_seniors_{trust,thermometer,vote_motives}`; text is in `public_note`.
+- [ ] 25 rows of `leads/onhand_profiled_2026-12-25.csv` still open; the note says why.
+
+## Third repos sweep 2026-12-26i, new languages (mode 3, 89 terms, #4100) — 149 tables, 74 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26i). CSVs in `~/irw-wt/sweep-1226c/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] Uploaded 2026-12-26 by Claude: 149 tables (item_response_warehouse_14 draft) and 74 item text tables (irw_text_4 draft), row counts verified.
+- [ ] Publish the item_response_warehouse_14 draft, then the irw_text_4 draft (Ben).
+- [ ] Search OSF with the 83 terms it refused, and Harvard Dataverse with all 89 (`search_terms_log.csv`, 2026-12-26, `not_searched=`).
+- [ ] Re-open the ledger keys closed as `no_usable_file` that sit on a Dataverse site other than Harvard's; the resolver can open them now.
+- [ ] 5 leads open in `leads/repos_leads_2026-12-26c.csv`, and the rows this run added to `human_review/human_review_zenodo_2026-12-26.csv` and `human_review_dataverse_2026-12-26.csv`.
+- [ ] Item-text issues page: one entry for the 73 tables whose English was written by IRW (sentence in the `public_note` column of `itemtext_provenance.csv`).
+- [ ] Unicamp QNJTHA has six answer categories without an order: a candidate for the nominal tables.
+
 ## Profiled leads on hand, second group (#4100) — 102 tables from 25 deposits, 5 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26k). CSVs in `~/irw-wt/leads-1226b/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
 - [x] Uploaded 2026-12-26 by Claude: 102 tables (item_response_warehouse_14 draft) and 5 item text tables (irw_text_4 draft), row counts verified.
 - [ ] Ben: release both drafts.
 - [ ] Issues page: merge datapages/irw#532 after the release of irw_text_4. Entry for `hosaka_2017_wildlife_boar` (the questionnaire prints "the wasp" for wild boar); text is in `public_note`.
-- [ ] 87 rows of `leads/onhand_profiled_2026-12-25.csv` still open.
+- [x] The 87 open rows of `leads/onhand_profiled_2026-12-25.csv` were worked in the third group.
 
 ## Profiled leads on hand, first group (#4100) — 277 tables from 57 deposits, 21 item text tables
 
@@ -552,7 +570,7 @@ Full write-up in `BATCH_LOG.md` (2026-11-20 — repos sweep).
   58 shipped (307 tables), 35 rejected, 5 blocked_licence, 4 skipped_pii; the 2 holds below stay unworked.
 - [ ] Holds: Novela (Zenodo 17302208, blocks observed 1-4 vs 2-5 -- a shifted 4-point scale?) and Rigglets (Mendeley
   wv525y5dn2, anchors printed Strongly agree..Strongly disagree; which end is 1?). Both need the paper or the authors.
-- [ ] Item text later, cheap from deposit files: fransisca_2026_*, prihatna_2025/2026_* (stems are the headers,
+- [ ] Item text later, cheap from deposit files: prihatna_2025/2026_* (stems are the headers,
   anchors the option labels), apsari_2025_* (form PDF), endeshaw_2026_healthperf (codebook PDF), ghulman_2025_*
   (.sav labels + key), setiawan_2026_* (codebook). CAS / HEAS / EGuiQ / UTAUT2 need register rows first.
 
