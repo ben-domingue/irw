@@ -1368,6 +1368,7 @@ foster_2019_ncq16,cov,data/covariance/pmc_article_tables_bn.py,2026-12-22
 foulkes_2017_apsd_cu,core,data/foulkes_2017_adolescents_battery.py,2026-12-26
 foulkes_2017_srqa,core,data/foulkes_2017_adolescents_battery.py,2026-12-26
 foulkes_2017_tipi,core,data/foulkes_2017_adolescents_battery.py,2026-12-26
+fowlerfinn_2016_treehopper_preference,core,data/fowlerfinn_2016_treehopper_preference.py,2026-12-26
 francisco_2023_eqvcpmdci8,cov,data/covariance/pmc_article_tables_au.py,2026-11-19
 fransisca_2026_alliance_attitude,core,data/fransisca_2026_co_branding.py,2026-11-21
 fransisca_2026_brand_credibility,core,data/fransisca_2026_co_branding.py,2026-11-21
@@ -3147,6 +3148,7 @@ max_2023_motivation,core,data/max_2023_tpack_makerspace.py,2026-12-24
 max_2023_self_efficacy,core,data/max_2023_tpack_makerspace.py,2026-12-24
 max_2023_tech_acceptance,core,data/max_2023_tpack_makerspace.py,2026-12-24
 max_2023_tpack,core,data/max_2023_tpack_makerspace.py,2026-12-24
+maxfield_2026_sentence_interpretation,core,data/maxfield_2026_sentence_interpretation.py,2026-12-26
 maxwell_2025_racestress6,cov,data/covariance/pmc_article_tables_az.py,2026-11-25
 maydeline_2026_advertisement,core,data/maydeline_2026_korean_skincare.py,2026-11-23
 maydeline_2026_brand_benefits,core,data/maydeline_2026_korean_skincare.py,2026-11-23

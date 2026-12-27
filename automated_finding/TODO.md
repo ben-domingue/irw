@@ -1,5 +1,11 @@
 # IRW Automated Finding — TODO
 
+## Leads left by the two 2026-12-26 sweeps (129 opened, #4100) — 29 tables from 12 deposits, 6 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26c). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [ ] Upload: 29 tables to the newest shard and 6 item text tables to irw_text_4 (needs Ben's word).
+- [ ] 18 leads still open in `leads/repos_leads_2026-12-26.csv`: 14 Mendeley (file downloads answer 403), 2 PsychArchives (503), 2 rows of one Monash deposit (30673622, file host times out).
+
 ## Second repos sweep 2026-12-26b (mode 3, 66 terms, #4100) — 95 tables on the shard 13 and 14 drafts, 16 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26b). CSVs in `~/irw-wt/sweep-1226b/automated_finding/irw_output/` on Ben's machine; every script rebuilds its tables from the deposit.
@@ -8,7 +14,8 @@ Full write-up in `BATCH_LOG.md` (2026-12-26b). CSVs in `~/irw-wt/sweep-1226b/aut
 - [x] Shard 14 registered 2026-12-26: itemresponsewarehouse/Rpkg#262, Python-pkg#178, ben-domingue/irw#4176, datapages/irw#530.
 - [x] Issues-page entries merged 2026-12-26 (datapages/irw#531): `edora_2026_attitude`, `edora_2026_practice`, `olivasosuna_2024_eurosceptic` (sentences in the `public_note` column of `itemtext_provenance.csv`).
 - [x] OSF bwzty and figshare 34943728 stay skipped (Ben, 2026-12-26).
-- [ ] `leads/repos_leads_2026-12-26b.csv`: 26 unworked, mostly animal behaviour data; and `human_review/human_review_repos_2026-12-26b.csv` (17 rows), unread.
+- [x] `leads/repos_leads_2026-12-26b.csv`: all worked 2026-12-26 (see the leads section above).
+- [ ] `human_review/human_review_repos_2026-12-26b.csv` (17 rows), unread.
 - [ ] **PsychArchives, Dataverse and Mendeley legs owed** for the 66 terms.
 
 ## Repos sweep 2026-12-26 (mode 3, 97 terms, #4100) — 133 tables on the shard 13 draft, 21 item text tables on the irw_text_4 draft
@@ -18,7 +25,7 @@ Full write-up in `BATCH_LOG.md` (2026-12-26). CSVs in `~/irw-wt/sweep-1226/autom
 - [x] Published by Ben 2026-12-26.
 - [x] Uploaded 2026-12-26 by Claude: 20 more item text tables (irw_text_4 draft; batch `sweep_2026-12-26` in `itemtext/mapping_verification.csv`).
 - [x] Item-text issues page lines merged 2026-12-26 (datapages/irw#531) for `nakyaze_2025_srq20` (WHO credit), `candika_2025_quiet_quitting` and `setiawan_2024_quiet_quitting` (English by IRW), `liang_2026_hd_care_dependency`; text is in `public_note`.
-- [ ] `leads/repos_leads_2026-12-26.csv`: 103 unworked, mostly worth_retrying and recoverable_format.
+- [x] `leads/repos_leads_2026-12-26.csv`: worked 2026-12-26 (see the leads section above); 18 left, 14 of them Mendeley.
 - [ ] `human_review/human_review_figshare_2026-12-26.csv` (22 rows) and `human_review_zenodo_2026-12-26.csv`: unread.
 - [ ] `irw_discover_updated.py`: quote search terms that contain `/` for Zenodo. Such a term is logged as UNAVAILABLE and never answers; earlier terms with a slash are probably owed that leg.
 - [ ] **PsychArchives, Dataverse and Mendeley legs owed** for the 97 terms.
