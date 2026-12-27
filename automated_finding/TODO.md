@@ -8,8 +8,9 @@ Full write-up in `BATCH_LOG.md` (2026-12-26u). CSVs in `~/irw-wt/sweep-1226e/aut
 - [ ] Upload `janzing_2024_side_effects` (`irw_output/batch3/`) to the next draft of shard 15, after that release.
 - [ ] Upload the 18 item text tables to irw_text_4 after Ben has published its present draft; then fill in `uploaded`.
 - [x] Statistics Canada literacy test of 1989 (doi:10.5683/SP3/QTOJLZ): left out for now (ben-domingue, 2026-12-26). The record states the Statistics Canada Open Licence and also Data Liberation Initiative conditions.
-- [ ] 58 `unworked` rows in `leads/repos_leads_2026-12-26e.csv`: 40 Mendeley files and 11 Dataverse files need a person with a browser.
+- [ ] 57 `unworked` rows in `leads/repos_leads_2026-12-26e.csv`: 40 Mendeley files and 11 Dataverse files need a person with a browser.
 - [ ] Item-text issues page: one entry for the 11 `fouqueray_2024_*` tables (sentence in `public_note`).
+
 ## Backlog 2026-12-26p, q, r, s and t, 2026-12-27, 27b, 27c and 27d (#4100) -- 1,237 tables, 195 item text tables
 
 Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` and `runs/pending14/` and `runs/pending15/` and `runs/pending16/` and `runs/pending17/` `runs/pending18/`, `runs/pending19/` and `runs/pending20/` on Ben's machine; every script rebuilds its tables from the article's files.
