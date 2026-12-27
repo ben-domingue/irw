@@ -3,7 +3,7 @@
 ## Third repos sweep 2026-12-26h, new languages (mode 3, 89 terms, #4100) — 149 tables, 74 item text tables
 
 Full write-up in `BATCH_LOG.md` (2026-12-26h). CSVs in `~/irw-wt/sweep-1226c/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
-- [ ] Upload running 2026-12-26: 149 tables (item_response_warehouse_14 draft), then 74 item text tables (irw_text_4 draft).
+- [x] Uploaded 2026-12-26 by Claude: 149 tables (item_response_warehouse_14 draft) and 74 item text tables (irw_text_4 draft), row counts verified.
 - [ ] Publish the item_response_warehouse_14 draft, then the irw_text_4 draft (Ben).
 - [ ] Search OSF with the 83 terms it refused, and Harvard Dataverse with all 89 (`search_terms_log.csv`, 2026-12-26, `not_searched=`).
 - [ ] Re-open the ledger keys closed as `no_usable_file` that sit on a Dataverse site other than Harvard's; the resolver can open them now.
