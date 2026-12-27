@@ -31656,3 +31656,48 @@ Read the open rows of the older leads files that sit on Zenodo and figshare (216
 - **The file `leads/repos_leads_2026-10-20.csv`** is mostly closed (25 rows open): journal tables, documents and deposits without an open licence.
 - **Item text audit:** one warning, `vierkant_2021_org_ids_used`: people answered only for the identifiers they know, so counts differ by item.
 - **Rights:** five new hold rows (contactless payment battery, Game Addiction Scale reworded, Cultural Cognition Worldview Scales, ANACT, prosocial motives).
+
+## 2026-12-27d -- open Dryad leads and leads on other hosts: 71 tables from 24 deposits (#4100)
+
+Read the open rows of the leads files that sit on Dryad (345 leads) and the 26 leads on smaller hosts and in PMC articles. No new search terms. 71 response tables (766,980 responses) and 38 item text tables, built by `itemtext_verification/make_itemtext_leads_2026_12_27d.py`. 80 Dryad deposits were looked up; the rest was closed from the title. Files came from the Zenodo copies of Dryad deposits where there is one; scripts for the others need a Dryad API token in `DRYAD_TOKEN`.
+
+| script | source | tables | people (largest table) | item text |
+|---|---|---|---|---|
+| `spence_2022_zoonosis_perception` | 10.5061/dryad.dncjsxm32 | 1 | 727 | not shipped -- the deposit has short names of the characteristics only; the wording is in the paper (10.1098/rsbl.2022.0148) |
+| `ridenhour_2022_covid_rural_states` | 10.5061/dryad.0cfxpnw4c | 11 | 1,020 | shipped (questionnaire in the README) |
+| `carreira_2021_white_coat` | 10.5061/dryad.0rxwdbs1b | 3 | 285 | not shipped -- Trust in Physician Scale (Anderson & Dedrick 1990) and Jefferson Scale of Patient Perceptions of Physician Empathy, no grant; the three clothing statements ship |
+| `holt_2022_my_health_record` | 10.5061/dryad.r2280gbgq | 3 | 1,100 | shipped (README) |
+| `jetten_2016_group_identity` | 10.5061/dryad.3h46r | 5 | 302 | shipped for the Rosenberg scale (variable labels; public domain); not shipped for the other published scales (Collective Self-Esteem Scale, Sport Spectator Identification Scale, patriotism scale); the variable labels have the wording |
+| `francis_2020_perceived_restoration` | 10.5061/dryad.wwpzgmsgx | 1 | 665 | not shipped -- items after a published perceived restorativeness scale for sounds; the file has numbers only |
+| `morrison_2019_climate_survey` | 10.5061/dryad.sf0fc75 | 4 | 4,205 | not shipped -- the questionnaire follows the Six Americas survey of the Yale and George Mason programs, no grant; the variable and value labels have short wording |
+| `brenkfranz_2016_self_management` | 10.5061/dryad.987j2 | 3 | 219 | not shipped -- published scales (FERUS, ECR-RD short form, DMSQ); the file has item numbers only |
+| `pan_2015_emotional_intelligence` | 10.5061/dryad.1dm02 | 1 | 161 | not shipped -- Wong and Law Emotional Intelligence Scale, no grant; the file has item numbers only |
+| `chang_2018_health_literacy_staff` | 10.5061/dryad.s1634 | 2 | 736 | not shipped -- the file has question numbers only |
+| `triplette_2023_lung_screening` | 10.5061/dryad.280gb5mv2 | 3 | 232 | shipped for the statements on the scan and the wishes for information (headings); not shipped for the Impact of Event Scale, no grant |
+| `shitu_2022_covid_health_belief` | 10.5061/dryad.dbrv15f2x | 7 | 370 | shipped for benefits, barriers, cues and behaviour (README); not for susceptibility, severity and self-efficacy, where the numbers of statements in the README and of columns in the file or their names differ |
+| `arthur_2022_ebola_liberia` | 10.5061/dryad.h44j0zpmv | 4 | 1,433 | shipped for the statements on Ebola and the sources of information (README); the README lists neither the social capital questions nor the five periods of the last trust block |
+| `kim_2021_cancer_survivor_care` | 10.5061/dryad.v6wwpzgw5 | 4 | 204 | not shipped -- published scales (PACIC, SF-36, General Self-Efficacy Scale, cancer survivor self-efficacy scale); the file has item numbers only |
+| `bhatti_2025_field_course_confidence` | 10.5061/dryad.zcrjdfnqs | 1 | 568 | shipped (README) |
+| `antelman_2025_hiv_knowledge` | 10.5061/dryad.cnp5hqc5n | 1 | 154 | shipped (short wording of the data dictionary) |
+| `small_2026_ai_draft_challenges` | 10.5061/dryad.1vhhmgr9q | 1 | 103 | shipped (README) |
+| `frantz_2024_climate_threat_efficacy` | 10.5061/dryad.3j9kd51tc | 2 | 3,772 | shipped (metadata file) |
+| `kruger_2025_public_sector_ai` | 10.25403/upresearchdata.28322483 | 2 | 205 | shipped (instrument and headings of the second data file) |
+| `gazu_2025_leishmaniasis_kap` | 10.1038/s41598-025-30623-z | 5 | 422 | shipped (labels in the data file, spelling after the questionnaire) |
+| `vicentin_2026_parkinson_personality` | 10.7717/peerj.20725 | 2 | 239 | not shipped -- HEXACO-60 and QUIP-RS, no grant; the file has item names only |
+| `shi_2023_adolescent_fitness` | 10.7717/peerj.16174 | 2 | 2,407 | not shipped -- the variable labels name the topic of each question only; the answers are in the value labels |
+| `sultan_2023_leukaemia_fatigue` | 10.5683/sp3/wlahqq | 1 | 285 | not shipped -- PedsQL Multidimensional Fatigue Scale, no grant |
+| `pritchard_2024_macaque_personality` | 10.5061/dryad.z612jm6kj | 2 | 328 | shipped (the adjectives) |
+
+- **Animals:** `pritchard_2024_macaque_*`: 328 macaques rated on adjectives by people who know them; `rater` is the column of the source, so the same rater number in two species is two people.
+- **Answer scales that differ between studies:** `frantz_2024_climate_threat` holds studies 1, 2 and 7 only. In the others some or all threat questions run from 1 to 6 where the metadata lists eight answers. In `frantz_2024_climate_efficacy`, 32 answers of 7 have no label and are dropped.
+- **Returned to the answer given:** four ECR items in `brenkfranz_2016_ecr`, stored inverted. Decimal answers in the three `brenkfranz_2016_*` tables are dropped (72 cells).
+- **Put together:** `triplette_2023_*`: four tick boxes per statement become one answer.
+- **Coded from 2 to 0:** the "no" answers in `ridenhour_2022_covid_*` and `gazu_2025_leishmaniasis_*`.
+- **Repeats that shipped:** `carreira_2021_*` (4% of the answer rows on 19 items) and `shi_2023_*` (4% on all 23 questions, under 0.1% with the background questions).
+- **Not built, repeated answer rows:** Dryad 6hdr7sr9f (304 of 333), 612jm6434 (71%), t4b8gtjj6 (36%), xsj3tx9ch (12%).
+- **Same data as before:** Dryad tb2rbnzwt, h18931zvj, dv41ns279, s07g6, v6wwpzh2v, SP3/WM4BDU and 10.1038/s41598-022-11515-y are already held.
+- **Not used:** the other study files of Dryad 3h46r (dates of birth, repeated rows or few people).
+- **Not reached:** Dryad 2v6wwpzt3 and kprr4xhft (download limit), 3tx95x6dp and 0p2ngf285; PMC articles 10.7717/peerj.9039 and peerj.18306 (server errors); 10.26180/30673622; 10.18167/dvn1/um7yus. They stay open.
+- **Item text audit:** one warning, `arthur_2022_ebola_trust_sources`: many people do not get text messages, so that source has fewer answers.
+- **Rights:** eleven new hold rows (physician trust and empathy, collective self-esteem and fan identity, restorativeness of sounds, Six Americas, FERUS, DMSQ, WLEIS, Impact of Event, PACIC and CSSES, QUIP-RS, PedsQL fatigue). The Rosenberg scale ships.
+- **Tags corrected:** construct type of three tables of 27c (asthma control, EQ-5D, symptoms at work) from personality to physical health.

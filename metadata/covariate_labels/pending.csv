@@ -229,6 +229,18 @@ olszanecka_2026_seniors_wellbeing,cov_education,2,podstawowe/gimnazjalne
 olszanecka_2026_seniors_wellbeing,cov_education,3,zawodowe
 olszanecka_2026_seniors_wellbeing,cov_education,4,średnie/policealne
 olszanecka_2026_seniors_wellbeing,cov_education,5,wyższe (ukończone studia licencjackie lub magisterskie)
+shi_2023_screen_time,cov_grade,5,五年级
+shi_2023_screen_time,cov_grade,6,六年级
+shi_2023_screen_time,cov_grade,7,初一
+shi_2023_screen_time,cov_grade,8,初二
+shi_2023_screen_time,cov_grade,10,高一
+shi_2023_screen_time,cov_grade,11,高二
+shi_2023_self_rated_fitness,cov_grade,5,五年级
+shi_2023_self_rated_fitness,cov_grade,6,六年级
+shi_2023_self_rated_fitness,cov_grade,7,初一
+shi_2023_self_rated_fitness,cov_grade,8,初二
+shi_2023_self_rated_fitness,cov_grade,10,高一
+shi_2023_self_rated_fitness,cov_grade,11,高二
 soylemezkarakoc_2026_party_thermometer,cov_education,1,Hiçbir resmi eğitim almamış
 soylemezkarakoc_2026_party_thermometer,cov_education,2,İlkokul mezunu (5 yıllık)
 soylemezkarakoc_2026_party_thermometer,cov_education,3,Ortaokul mezunu/İlköğretim mezunu (8 yıllık ilköğretim ya da 5 yıl sonrası 3 yıllık ortaokul mezunu)
@@ -255,6 +267,8 @@ stonawski_2025_csi,cov_education,2,Secondary
 stonawski_2025_csi,cov_education,3,Postsecondary+
 stonawski_2025_csi,cov_sex_code,1,Male
 stonawski_2025_csi,cov_sex_code,2,Female
+sultan_2023_pedsql_fatigue,cov_sex_code,0,female
+sultan_2023_pedsql_fatigue,cov_sex_code,1,male
 tefera_2020_whoqol_bref,cov_education,0,not education
 tefera_2020_whoqol_bref,cov_education,1,primary
 tefera_2020_whoqol_bref,cov_education,2,secondary
