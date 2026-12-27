@@ -7,7 +7,7 @@
 # Codebook: none
 # Cuban university students, 821 people. PHQ-9 and GAD-7, each item 0-3. Totals and severity classes are left out.
 # The same author's Cuba and Ecuador study (figshare 31445362, martineztorres_2026_stressors) is another sample.
-# Item text: not shipped -- item numbers only and the Spanish version is not named.
+# Item text: shipped in the official English; the deposit has item numbers only and does not name the Spanish version.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 

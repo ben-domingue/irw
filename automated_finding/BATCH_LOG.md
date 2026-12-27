@@ -31191,3 +31191,14 @@ Shard 14's 919 tables all have dictionary, tags, codebook and script records; 16
 - **Held on rights:** `fan_2021_sme`, `an_2025_cosmetics`, `xiong_2024_transformation` (the articles say the scales are adapted or established), `hartmann_2026_clothing`, `vanderwesthuizen_2026_*`, `suryanegara_2026_omnichannel`, `perezortiz_2026_hiv`, `alkindi_2026_chatgpt_ease_of_use`; `maxfield_2026_sentence_interpretation` (origin of the sentences not stated).
 
 **QC:** `validate_items.R` 16/16 PASS, `irw-validate` nothing to report, `audit_batch.R` only the expected WARNs (no scoring key; mid-scale points without labels). Issues page: datapages/irw#532.
+
+## 2026-12-26m — item text follow-up to 2026-12-26i: 7 tables (#4100)
+
+The 75 tables of the third sweep that had no item text were read again against the rights register. Seven have an instrument the register clears, so the official English form ships in place of the wording that was given (irw#2121).
+
+- **Shipped:** `martineztorres_2026_phq9`, `_cuba_phq9`, `_gad7`, `_cuba_gad7`, `esmero_2026_dass21`, `esmero_2026_saq`, `gaspodini_2023_dass21`.
+- **Order:** only `gaspodini_2023_dass21` has the wording in its file; it was read item by item. The other six have item numbers only, and the answers were tested against the standard order (`verify_sweep_2026_12_26d.py`, all pass). The tests fix some items or their subscale, not every position. The weakest is `martineztorres_2026_gad7`: its restlessness item correlates more with two other PHQ items than with the PHQ restlessness item.
+- **`esmero_2026_saq`:** items 24-28 are there twice, for two levels of management, and the file does not say which is which. Answer labels are blank for the reverse-worded items 11 and 36.
+- **Not shipped:** `carreterobermejo_2025_rses`. The answers fit neither English order of the Rosenberg scale. They split items 1-5 from 6-10, as one Spanish form does, but no citable copy settles the order inside each half.
+- **Records:** `itemtext_provenance.csv` now has a row for each of the 68 tables without item text, saying why. The 57 blank `Sample` tags of the sweep are filled.
+- **QC:** `validate_items.R` and `irw-validate` have no error on 7/7; the audit has 6 PASS and 1 WARN (the two blank SAQ items).

@@ -8,7 +8,7 @@
 # Workers at a public hospital in southern Brazil, 330 people. Safety Attitudes Questionnaire (SAQ, 1-5), DASS-21 (0-3) and the four CAGE alcohol questions (0/1).
 # SAQ: 0 is outside the 1-5 scale (it is used on every item) and is dropped, as is one 7. Item 2 is left out: it takes only the values 1 to 3 where every other item runs 1 to 5. Items 24 to 28 were asked twice, about two levels of management; the second column carries _1.
 # Item codes are the column names. Work sector and job codes are left out (no key).
-# Item text: not shipped -- item numbers only.
+# Item text: shipped for DASS-21 and SAQ in the official English (the deposit has item numbers only); CAGE not shipped, terms not established.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
 
