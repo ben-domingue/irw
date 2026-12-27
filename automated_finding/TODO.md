@@ -1,13 +1,14 @@
 # IRW Automated Finding — TODO
 
-## PLOS ONE backlog 2026-12-26p, q and r (#4100) -- 388 tables, 30 item text tables
+## Backlog 2026-12-26p, q, r and s (#4100) -- 596 tables, 30 item text tables
 
-Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` and `runs/pending14/` on Ben's machine; every script rebuilds its tables from the article's files.
+Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` and `runs/pending14/` and `runs/pending15/` on Ben's machine; every script rebuilds its tables from the article's files.
 
-- [ ] Upload the 388 tables (132 + 56 + 200) to a new draft of item_response_warehouse_15 once its first version is published.
+- [ ] Upload the 596 tables (132 + 56 + 200 + 208) to a new draft of item_response_warehouse_15 once its first version is published.
 - [ ] Then upload the 30 item text tables (9 of 26p, 21 of 26r) to a new draft of irw_text_4, after its release, and stamp `uploaded`.
 - [ ] Issues page (datapages/irw) after the release: `machulska_2015_smoking`, `beall_2017_scientist_motives`, `yuan_2026_sportstourism_*`, `kucuksonmez_2026_cinema_*`; text is in `public_note`.
 - [ ] 121 rows of `leads/plos_leads_2026-10-30.csv` still open: 38 on OSF, 37 on Harvard Dataverse, 3 on PsychArchives, 43 other deposits not read yet (10.1371/journal.pone.0291016 can be built).
+- [ ] 133 rows of `leads/repos_leads_2026-12-23c.csv` still open, about 45 of them with full questionnaires that can be built.
 
 ## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
 

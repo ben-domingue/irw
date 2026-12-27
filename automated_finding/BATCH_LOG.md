@@ -31435,3 +31435,54 @@ From `leads/plos_leads_2026-10-30.csv`: articles whose data are on figshare, Zen
 - **Leads:** 121 rows stay open: 38 on OSF and 37 on Harvard Dataverse (neither could be read today), 3 on PsychArchives without a file list, and 43 smaller or odd deposits still to be read, among them 10.1371/journal.pone.0291016, which can be built.
 
 **QC:** `irw-validate --profile upload` has no failure on 200/200. 37 hold rows added to the rights register.
+
+## 2026-12-26s -- repository leads: 208 tables from 34 deposits (#4100)
+
+From `leads/repos_leads_2026-12-23c.csv`: Zenodo and figshare deposits whose files have coded headers, mostly technology acceptance surveys. One table per named construct with at least 3 items. 331,736 responses.
+
+| Tables | Deposit | n | People |
+|---|---|---|---|
+| `parengkuan_2026_genai` | 10.5281/zenodo.18365593 | 7 | 100 |
+| `ikhsan_2025_ai_msme` | 10.6084/m9.figshare.30231046 | 9 | 322 |
+| `hendraja_2025_ai_learning` | 10.5281/zenodo.17449102 | 8 | 474 |
+| `le_2026_genai` | 10.5281/zenodo.21702989 | 8 | 355 |
+| `giang_2026_genai_trust` | 10.6084/m9.figshare.35459557 | 3 | 821 |
+| `humaira_2024_chatbot` | 10.5281/zenodo.14564840 | 4 | 154 |
+| `magdits_2025_issm` | 10.5281/zenodo.14963701 | 6 | 374 |
+| `wiryadi_2025_game_learning` | 10.5281/zenodo.15174750 | 5 | 194 |
+| `setiadi_2026_cement` | 10.5281/zenodo.24296472 | 6 | 159 |
+| `ikhsan_2026_medical_ai` | 10.6084/m9.figshare.31891921 | 6 | 467 |
+| `ismail_2026_research` | 10.6084/m9.figshare.35286649 | 4 | 337 |
+| `chang_2026_jeju` | 10.6084/m9.figshare.35235940 | 12 | 300 |
+| `asante_2026_nev` | 10.6084/m9.figshare.35044306 | 4 | 523 |
+| `afdi_2026_genai` | 10.6084/m9.figshare.31095583 | 6 | 421 |
+| `candra_2024_mhealth` | 10.5281/zenodo.14048695 | 5 | 147 |
+| `susanto_2026_digital_twin` | 10.5281/zenodo.23801410 | 5 | 159 |
+| `mailangkay_2026_social_media` | 10.5281/zenodo.21963648 | 5 | 562 |
+| `chandra_2026_genai_he` | 10.5281/zenodo.22929627 | 7 | 247 |
+| `aryawangsa_2026_invest` | 10.5281/zenodo.21586732 | 7 | 219 |
+| `alsaber_2025_ai_edu` | 10.5281/zenodo.17499857 | 6 | 222 |
+| `huang_2026_mobile_pay` | 10.5281/zenodo.23330523 | 10 | 130 |
+| `buckle_2026_genai` | 10.5281/zenodo.22211845 | 4 | 800 |
+| `prihandoko_2026_cloud_erp` | 10.5281/zenodo.20502037 | 5 | 390 |
+| `cao_2026_concert` | 10.5281/zenodo.21886311 | 5 | 502 |
+| `verina_2026_tax` | 10.5281/zenodo.21881401 | 6 | 238 |
+| `iman_2026_genai_work` | 10.5281/zenodo.24114081 | 10 | 442 |
+| `ertemel_2024_platform` | 10.5281/zenodo.10974564 | 2 | 270 |
+| `pamungkas_2026_claims` | 10.5281/zenodo.23234365 | 10 | 267 |
+| `anonymous_2026_genai` | 10.5281/zenodo.23423973 | 4 | 545 |
+| `erdemir_2026_students` | 10.5281/zenodo.18601476 | 4 | 508 |
+| `prasetyo_2025_ai_project` | 10.5281/zenodo.17605078 | 7 | 222 |
+| `metrinesya_2025_blockchain` | 10.5281/zenodo.15073827 | 8 | 132 |
+| `khouia_2026_audit` | 10.5281/zenodo.24517715 | 4 | 150 |
+| `kurniasari_2023_efulfil` | 10.5281/zenodo.8207786 | 6 | 254 |
+
+- **Item text:** none shipped. The files hold item codes, and where a questionnaire is in the deposit it is adapted from published scales with no grant. 37 hold rows in the rights register, with where the wording is.
+- **Constructs not named by the deposit are not built** (for instance PR and TR in `parengkuan_2026_genai`, PM in `humaira_2024_chatbot`, DE in `cao_2026_concert`). Three deposits name none of them and are rejected: 10.5281/zenodo entries in the leads file.
+- **`verina_2026_tax`:** ME could be memorability or minimized errors. Of the two, only MR has next to no weight on satisfaction, which is what the description says of memorability; so MR is memorability.
+- **`candra_2024_mhealth`:** BI1 and SI1 run against the other items of their scale; stored as recorded.
+- **Copied rows dropped:** 15 in `anonymous_2026_genai`, 5 in `asante_2026_nev`, 1 or 2 in ten others.
+- **Leads:** 122 rows get a verdict: 34 shipped, 75 rejected, 11 skipped for personal data, 2 without an open licence. 133 stay open: 48 deposits with full questionnaires are next, the rest are on OSF, PsychArchives, Dryad and other hosts.
+- **Personal data:** 1,463 source columns screened; survey times are not kept.
+
+**QC:** `irw-validate --profile upload` has no failure on 208/208.
