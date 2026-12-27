@@ -30995,3 +30995,44 @@ Read the open rows of `leads/onhand_profiled_2026-12-25.csv` that could be downl
 - **Open:** 123 rows. The second group is downloaded and screened but not read; seven rows have no file yet; the Dryad rows need the API.
 
 **QC:** `irw-validate --profile upload` has no failure on 277/277. Item text: 21/21 PASS on `validate_items.R` and on the audit.
+
+## 2026-12-26k — profiled leads on hand, second group: 102 tables from 25 deposits (#4100)
+
+All are PLOS ONE articles with the data as supporting information, CC BY 4.0. 412,975 responses. Builder for the item text: `itemtext_verification/make_itemtext_leads_2026_12_26k.py`.
+
+| Tables | DOI | n | People | Item text |
+|---|---|---|---|---|
+| `parasbravo_2017_factg` | 10.1371/journal.pone.0184147 | 1 | 272 | not shipped -- codes only; the FACT-G is licensed by FACIT. |
+| `carley_2018_beer` | 10.1371/journal.pone.0204917 | 3 | 1,206 | not shipped -- the lists are based on published ones (article's reference 11) with no grant found; the questionnaire is the article's S1 file. / not shipped -- the statements are from the New Environmental Paradigm, no grant found; the questionnaire is the article's S1 file. |
+| `hosaka_2017_wildlife` | 10.1371/journal.pone.0175243 | 3 | 1,030 | shipped (the article's S1 Table is the questionnaire and prints the item codes). |
+| `to_2018_smartbuilding` | 10.1371/journal.pone.0201625 | 8 | 543 | shipped for the 17 features (SPSS variable and value labels). Not shipped for the other scales, adapted from technology acceptance scales with no grant found; the wording is in the SPSS variable labels. |
+| `song_2018_smoking_eq5d` | 10.1371/journal.pone.0205992 | 1 | 1,406 | not shipped -- codes only; the EQ-5D is licensed by EuroQol. |
+| `ye_2015_prosthesis` | 10.1371/journal.pone.0136460 | 3 | 195 | not shipped -- the sheet holds numbers or short names only. |
+| `harerimana_2025_youth` | 10.1371/journal.pone.0314507 | 5 | 158 | not shipped -- codes only; published instruments. |
+| `tang_2025_musiccourse` | 10.1371/journal.pone.0326037 | 10 | 315 | not shipped -- the scales are adapted from published ones with no grant found; the English wording heads the columns of the first sheet, in the same order. |
+| `mitima_2023_commemoration` | 10.1371/journal.pone.0284763 | 2 | 307 | not shipped -- the item code is the adjective. / shipped (SPSS variable and value labels, in English; the survey was in Dutch). |
+| `takagi_2022_solution` | 10.1371/journal.pone.0267107 | 2 | 127 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `shi_2025_stroke` | 10.1371/journal.pone.0321791 | 11 | 230 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `jung_2022_passion` | 10.1371/journal.pone.0269298 | 5 | 250 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `jang_2017_safety` | 10.1371/journal.pone.0183536 | 4 | 144 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `metregiste_2020` | 10.1371/journal.pone.0229246 | 2 | 262 | not shipped -- the column headings hold the wording; no grant found for the PCL-S text used here. / not shipped -- the column headings hold the wording; no grant found for the CBI text used here. |
+| `kim_2025_caregivers` | 10.1371/journal.pone.0321900 | 2 | 129 | not shipped -- codes only; published instruments. |
+| `li_2021_voice` | 10.1371/journal.pone.0251850 | 4 | 168 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `maeder_2015_juror_ethnocentrism` | 10.1371/journal.pone.0137799 | 1 | 198 | not shipped -- the SPSS labels hold the wording, a published ethnocentrism scale with no grant found. |
+| `lucas_2024_justice` | 10.1371/journal.pone.0297762 | 2 | 305 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. / not shipped -- codes only; the PANAS is a published instrument. |
+| `cerjak_2025_intolerance` | 10.1371/journal.pone.0325607 | 13 | 1,088 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `eleftheriou_2019` | 10.1371/journal.pone.0217152 | 6 | 480 | not shipped -- the items are photographs; the five questions are in the article. / not shipped -- a published instrument with no grant found; the wording is in the column headings. |
+| `saw_2015_parks` | 10.1371/journal.pone.0133781 | 4 | 497 | not shipped -- published instruments; the wording is in the column headings. |
+| `oniszczenko_2020_meteoropathy` | 10.1371/journal.pone.0232725 | 1 | 450 | not shipped -- codes only; published instrument. |
+| `alruthia_2020_diabetes` | 10.1371/journal.pone.0239035 | 3 | 364 | not shipped -- codes only; published instruments. |
+| `fu_2018_adolescents_p` | 10.1371/journal.pone.0208473 | 2 | 434 | not shipped -- the SPSS file labels the answers, not the items; the scales are adapted from published ones. |
+| `rubbab_2020_voice` | 10.1371/journal.pone.0238451 | 4 | 271 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+
+- **Item text:** 5 tables: three of `hosaka_2017_wildlife`, `to_2018_smartbuilding_features`, `mitima_2023_commemoration_meaning`. The rest use published scales or items adapted from them; 6 hold rows added to the rights register.
+- **Reversals undone:** `maeder_2015_juror_ethnocentrism` (8 items) and `metregiste_2020_burnout` (question 38). The wording shows which items they are.
+- **Scales left out because some items are already reversed and the file does not say which:** loneliness (`harerimana`), career commitment (`jung`), cognitive flexibility (`li_2021`).
+- **Not built:** 10.1371/journal.pone.0315451 (16-27% of the varied answer rows of two scales repeat); 10.1371/journal.pone.0256558 (18 of 108 respondents have identical answers to 60 adjectives; the other scales are partly reversed without saying which); 10.1371/journal.pone.0204747 (reversed items not identifiable; answers outside the stated range); 10.1371/journal.pone.0295305 (starred items seem reversed, not stated; printed answer labels contradict the codes); 10.1371/journal.pone.0250220 (29% repeated answer rows); 10.1371/journal.pone.0344655 (10% repeated answer rows); 10.1371/journal.pone.0190292 (50 people); 10.1371/journal.pone.0242075 (3 items, mostly repeated rows); 10.1371/journal.pone.0221799 (14% repeated answer rows); 10.1371/journal.pone.0187941 (5% repeated rows; undocumented zeros); 10.1371/journal.pone.0198488 (48% repeated answer rows).
+- **Repeated rows:** also checked within each scale, counting only rows without a dominant answer. That is what ruled out pone.0315451 and pone.0256558; over all columns their rows looked different.
+- **Personal data:** one file holds postal codes (`saw_2015_parks`) and one hospital visit numbers (`ye_2015_prosthesis`); neither is used.
+
+**QC:** `irw-validate --profile upload` has no failure on 102/102. Item text: 5/5 PASS on `validate_items.R`.
