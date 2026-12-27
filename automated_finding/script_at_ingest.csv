@@ -1592,6 +1592,18 @@ foster_2019_ncq16,cov,data/covariance/pmc_article_tables_bn.py,2026-12-22
 foulkes_2017_apsd_cu,core,data/foulkes_2017_adolescents_battery.py,2026-12-26
 foulkes_2017_srqa,core,data/foulkes_2017_adolescents_battery.py,2026-12-26
 foulkes_2017_tipi,core,data/foulkes_2017_adolescents_battery.py,2026-12-26
+fouqueray_2024_assistance,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_barriers,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_change_reasons,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_climate_beliefs,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_efficacy,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_events,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_impacts,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_info_sources,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_intentions,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_norms,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_outlook,core,data/fouqueray_2024_forest_owners.py,2026-12-26
+fouqueray_2024_reasons,core,data/fouqueray_2024_forest_owners.py,2026-12-26
 fowlerfinn_2016_treehopper_preference,core,data/fowlerfinn_2016_treehopper_preference.py,2026-12-26
 francisco_2023_eqvcpmdci8,cov,data/covariance/pmc_article_tables_au.py,2026-11-19
 fransisca_2026_alliance_attitude,core,data/fransisca_2026_co_branding.py,2026-11-21
@@ -2691,6 +2703,7 @@ jannatunnesa_2026_media,core,data/jannatunnesa_2026.py,2026-12-26
 jannatunnesa_2026_overconfidence,core,data/jannatunnesa_2026.py,2026-12-26
 jannatunnesa_2026_self_reflection,core,data/jannatunnesa_2026.py,2026-12-26
 jannatunnesa_2026_social_influence,core,data/jannatunnesa_2026.py,2026-12-26
+janzing_2024_side_effects,core,data/janzing_2024_side_effects.py,2026-12-26
 jaquiery_2018_dots,core,data/confidence_db/confidence_db_perception.R,2026-11-23
 jasmine_2026_digital_collaboration,core,data/jasmine_2026_msme_agility.py,2026-12-08
 jasmine_2026_digital_technology,core,data/jasmine_2026_msme_agility.py,2026-12-08

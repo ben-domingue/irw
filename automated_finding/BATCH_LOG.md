@@ -31230,3 +31230,67 @@ The files of `leads/onhand_profiled_2026-12-25.csv` that the third group left op
 - **Leads file:** 12 rows stay open (files to download again; one OSF, five Dryad).
 
 **QC:** `irw-validate --profile upload` has no failure on 23/23. Item text: 5/5 PASS on `validate_items.R`; 8 hold rows added to the rights register.
+
+## 2026-12-26o -- Dataverse deposits an old bug had skipped: 142 tables from 41 deposits (mode 3, #4100)
+
+635 Dataverse deposits stood in the seen ledger as "no usable file" from before the file listing was fixed. They were dropped from the ledger and read again. 1,529,921 responses.
+
+- **Read:** 454 are now closed in the ledger. 115 were looked at by hand; 41 built, 3 were already in the IRW, the rest are in `leads/repos_leads_2026-12-26e.csv` with the reason.
+- **Not closed:** 180 deposits, nearly all on sites that did not answer, stay out of the ledger, so the next run tries them again.
+- **Not downloaded:** 11 deposits ask the reader to accept terms or fill in a form first (`unworked` in the leads file). A person has to do that in a browser.
+- **File format:** `vanbusschbach_2023_eqhwb` comes from an `.ods` file, which the triage cannot read.
+- **Mendeley:** all 89 terms of 2026-12-26i were searched there, 19 of them twice after a time-out. 54 new deposits; 40 could not be opened because Mendeley refuses file downloads by script (403) and are `unworked` in the leads file.
+- **Still not searched:** Harvard Dataverse refuses the search (403, tried three times). OSF is waiting for another run to finish.
+
+| Script | DOI | Tables | People | Item text |
+|---|---|---|---|---|
+| `alamenciak_2024_volunteers` | 10.5683/SP3/V47GLQ | 4 | 143 | not shipped; the wording is in the first data row, but the engagement items follow the Utrecht Work Engagement Scale, which may not be copied, and the source of the other three lists is not stated. |
+| `albasbollit_2026_roses` | 10.34810/DATA3552 | 4 | 2,210 | not shipped; the deposit has item codes only (the questionnaire is ROSES, whose codebook is published separately). |
+| `ashbaugh_2026_rumination` | 10.5683/SP4/KJT2FX | 7 | 121 | not shipped; the codebook names the scale of each column and gives no wording except for the manipulation checks, which are not shipped. |
+| `bernabe_2026_perfectionism` | 10.21950/Z9ZCOO | 3 | 545 | not shipped; the readme lists the variables without wording. |
+| `bogerd_2025_nci` | 10.34894/MK0MSG | 1 | 3,336 | not shipped; the Dutch wording is in the SPSS variable labels, but no permission to copy the Nature Connection Index was found. |
+| `boonstra_2024_disgust` | 10.34894/AULILF | 4 | 126 | not shipped; the Dutch wording is in the variable labels, but the terms of the four instruments' Dutch versions were not established. |
+| `bourbonnais_2026_cybervictim` | 10.5683/SP4/RGBMZ9 | 7 | 811 | ACME shipped (SPSS variable and value labels) |
+| `degroot_2022_drawing_support` | 10.34894/ENKWIA | 1 | 203 | not shipped; the variable labels are positional. |
+| `delasablonniere_2019_integration` | 10.5683/SP2/JSSZW9 | 5 | 1,852 | not shipped; the variable labels give the topic of each block and the position only, no wording. |
+| `drenth_2023_collaboration` | 10.34894/EUXHA2 | 2 | 152 | not shipped; the variable labels are positional (the forms are PDFs of third-party instruments). |
+| `fouqueray_2024_forest_owners` | 10.5683/SP3/YYKRDC | 12 | 611 | shipped for eleven tables, from the column headings of the file (English wording) |
+| `guilera_2021_procrastination` | 10.34810/DATA58 | 2 | 365 | not shipped; the file has item numbers only. |
+| `horcajo_2022_doping` | 10.21950/9SX6GY | 6 | 166 | not shipped; the variable labels are positional. |
+| `janzing_2024_side_effects` | 10.17026/LS/SASAYB | 1 | 107 | not shipped; the labels give item numbers only (FIBSER item 1-3), no wording. |
+| `kiltz_2023_wellbeing` | 10.34894/WLTWCQ | 8 | 763 | not shipped; all eight are published scales with their own terms |
+| `klosowska_2024_interoception` | 10.57903/UJ/DFKYZF | 4 | 136 | not shipped; the codebook gives item numbers. |
+| `klosowska_2026_dass21` | 10.57903/UJ/FSFDHG | 1 | 122 | not shipped; the codebook gives item numbers only. |
+| `klosowska_2026_pusps` | 10.57903/UJ/FEMCMH | 3 | 131 | not shipped; the codebook gives item numbers. |
+| `manchini_2024_wellbeing` | 10.60895/REDATA/C8AEZV | 2 | 1,071 | not shipped; the dictionary gives one word or a number for each item. |
+| `marino_2026_ai_teaching` | 10.82358/PLKGEK | 2 | 1,412 | shipped for the teaching items (column headings) |
+| `mostert_2023_fractions` | 10.34894/WDDQXR | 2 | 485 | not shipped; the test booklets are in the deposit as PDFs. |
+| `pestana_2022_whoqol` | 10.34810/DATA221 | 2 | 2,868 | not shipped; WHO's terms bar redistribution of the WHOQOL-BREF, and the SWLS wording is not in the deposit. |
+| `questa_2026_digital_competence` | 10.60895/REDATA/ONQLWS | 1 | 187 | not shipped; the questionnaire is the European Commission's DigCompEdu Check-In in Spanish and is in the deposit as a PDF. |
+| `salinas_2026_journalists` | 10.21950/SIEZ93 | 4 | 758 | not shipped; the codebook names the scales and gives no wording. |
+| `senar_2026_efl_teachers` | 10.34810/DATA3119 | 5 | 199 | not shipped; the readme describes the scales, not the items. |
+| `senthilkumaran_2026_climate_games` | 10.5683/SP3/IG0A4Y | 3 | 113 | not shipped; the data dictionary describes each column and does not give the wording. |
+| `smeets_2026_clinical_clerks` | 10.34894/NQHB6W | 2 | 120 | not shipped; the wording is in the SPSS variable labels and no permission to copy either scale was found. |
+| `spiridonova_2025_cynical_leaders` | 10.34894/0FYUXA | 5 | 658 | not shipped; the wording is in the SPSS variable labels, but most items are adapted from published scales and no permission to copy was found. |
+| `stavropoulos_2020_gaming` | 10.17026/DANS-X3E-4452 | 4 | 1,032 | DASS-21 shipped (SPSS variable and value labels) |
+| `tempelaar_2021_personality` | 10.34894/LVXSKZ | 3 | 1,112 | not shipped; the Stata variable labels name published scales and no permission to copy was found. |
+| `trias_2025_teacher_regulation` | 10.60895/REDATA/QISYM1 | 4 | 175 | not shipped; the file has item codes only. |
+| `tucholska_2023_climate` | 10.57903/UJ/PNWSTH | 5 | 333 | not shipped; the file has scale names and item numbers, and the emotion words without the question. |
+| `vanbusschbach_2023_eqhwb` | 10.17026/DANS-X9U-HUCA | 2 | 500 | not shipped; the file has short column names only, and EuroQol does not allow its questionnaires to be copied. |
+| `vanderham_2023_navigation` | 10.34894/C7WCZW | 3 | 11,887 | not shipped; the desktop column headings carry the Dutch questions but cut the long ones short. |
+| `vanderloo_2019_writing` | 10.34894/IQD8MT | 2 | 155 | not shipped; the variable labels are positional. |
+| `vandijk_2022_teacher_efficacy` | 10.34894/KEIQRD | 1 | 201 | shipped (questionnaire PDF in the deposit, matched through the SPSS variable labels). |
+| `vaneersel_2022_latent_needs` | 10.34894/3O5HNB | 1 | 236 | not shipped; the variable labels name the need and not the question. |
+| `vonkeman_2018_local_presence` | 10.34894/WAHJYG | 9 | 212 | not shipped; the Dutch wording is in the SPSS variable labels, but the scales are adapted from published ones and no permission to copy was found. |
+| `wismans_2025_covid_risk` | 10.34894/YTLSCC | 1 | 7,351 | not shipped; the file has column names only. |
+| `wojnarowska_2026_consumption` | 10.58116/UEK/4VB1UN | 3 | 506 | shipped (column headings and the answers in words). |
+| `wolfs_2020_itat` | 10.17026/DANS-Z9E-ME73 | 1 | 233 | not shipped; the items are sound clips |
+
+- **Item text:** 18 tables: `fouqueray_2024_*` (11; people answered in French or English, the English wording is shown), `bourbonnais_2026_acme`, `stavropoulos_2020_dass21`, `marino_2026_ai_teaching`, `wojnarowska_2026_food_*` (3), `vandijk_2022_teacher_efficacy`. 8 hold rows added to the rights register.
+- **Rows left out:** `drenth_2023_collaboration` 37 (staff on two wards are entered once per ward with the same answers); `manchini_2024_wellbeing` 11 and `senar_2026_efl_teachers` 1 (repeat an earlier row in every column); `senthilkumaran_2026_climate_games` 2 (one participant code used twice).
+- **Scales left out:** `guilera_2021_procrastination`: the Irrational Procrastination Scale and the BFI-44 are stored with reversed items already turned, without saying which. `tempelaar_2021_personality`: three self-efficacy items whose codes do not match their labels.
+- **Not built:** doi:10.21950/A5KLNV (1,009 children, robotics and AI): about 600 children share their answers to all 14 questions with others, 261 of them one pattern.
+
+- **Statistics Canada:** doi:10.5683/SP3/QTOJLZ (1989 literacy test, 9,455 people, 48 scored results) is not built. The record states an open licence and also other licence conditions; it needs a ruling.
+
+**QC:** `irw-validate --profile upload` has no failure on 142/142. Item text: 18/18 PASS on `validate_items.R` and `audit_batch.R`.

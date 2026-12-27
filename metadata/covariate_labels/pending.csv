@@ -128,6 +128,8 @@ horcajo_2022_legalize_intention,cov_sex,1,Hombre
 horcajo_2022_legalize_intention,cov_sex,2,Mujer
 horcajo_2022_peas,cov_sex,1,Hombre
 horcajo_2022_peas,cov_sex,2,Mujer
+janzing_2024_side_effects,cov_gender,1,male
+janzing_2024_side_effects,cov_gender,2,female
 kiltz_2023_bpnsnf,cov_relationship,1,No
 kiltz_2023_bpnsnf,cov_relationship,2,"Yes, for more than a year"
 kiltz_2023_bpnsnf,cov_relationship,3,"Yes, for less than a year"

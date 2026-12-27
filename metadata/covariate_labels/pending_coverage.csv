@@ -285,6 +285,7 @@ hou_2017_social_interaction,cov_age,data/hou_2017_wechat_use.py,,excluded,11 dis
 hou_2017_social_support,cov_age,data/hou_2017_wechat_use.py,,excluded,11 distinct values: not a coded categorical,11,0,
 hou_2017_wechat_use,cov_age,data/hou_2017_wechat_use.py,,excluded,11 distinct values: not a coded categorical,11,0,
 hu_2023_cancer_eortc_eld14,cov_sex,data/hu_2023_cancer.py,,text,shipped as label text; nothing to label,2,0,
+janzing_2024_side_effects,cov_gender,data/janzing_2024_side_effects.py,Gender,included,entered by hand from Effectiveness_PITA_study_DEF.sav (manual.csv),2,2,
 jooste_2026_dass21,cov_gender,data/jooste_2026_student_athletes.py,,text,shipped as label text; nothing to label,2,0,
 jooste_2026_dass21,cov_sport_type,data/jooste_2026_student_athletes.py,,text,shipped as label text; nothing to label,2,0,
 jooste_2026_rumination,cov_gender,data/jooste_2026_student_athletes.py,,text,shipped as label text; nothing to label,2,0,

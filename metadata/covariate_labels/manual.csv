@@ -848,3 +848,5 @@ drenth_2023_quickscan,cov_profession,2,Behandelaar,data/drenth_2023_collaboratio
 wolfs_2020_itat,cov_test_version,1,version 1,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
 wolfs_2020_itat,cov_test_version,2,version 2,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
 wolfs_2020_itat,cov_test_version,3,version 3,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
+janzing_2024_side_effects,cov_gender,1,male,data/janzing_2024_side_effects.py,Effectiveness_PITA_study_DEF.sav,Gender
+janzing_2024_side_effects,cov_gender,2,female,data/janzing_2024_side_effects.py,Effectiveness_PITA_study_DEF.sav,Gender
