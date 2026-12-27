@@ -31264,3 +31264,56 @@ The first 120 of 638 articles in `leads/plos_leads_2026-10-30.csv` whose supplem
 - **Leads file:** rows of the PLOS file that were already built or judged elsewhere now say so.
 
 **QC:** `irw-validate --profile upload` has no failure on 46/46. Item text: 20/20 PASS on `validate_items.R`; `midorikawa_2021_fcv19s` is numbered only and rests on a PARTIAL check of its two factors. 14 hold rows added to the rights register.
+
+## 2026-12-26p -- PLOS ONE backlog, second group: 132 tables from 37 articles (#4100)
+
+From `leads/plos_leads_2026-10-30.csv`. PLOS ONE CC BY 4.0. 1,029,334 responses. Builder for the item text: `itemtext_verification/make_itemtext_leads_2026_12_26p.py`.
+
+| Tables | DOI | n | People | Item text |
+|---|---|---|---|---|
+| `sturmbauer_2019_strain` | 10.1371/journal.pone.0216419 | 10 | 298 | not shipped -- published questionnaires; the file has item codes only. |
+| `vanderelst_2019_worksps` | 10.1371/journal.pone.0225103 | 7 | 1,019 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `burghardt_2021_psyrehab` | 10.1371/journal.pone.0256916 | 3 | 2,986 | not shipped -- published questionnaires (BSCL, SCL-90, WHOQOL-BREF); the file has item numbers only. |
+| `kerzic_2019_blended` | 10.1371/journal.pone.0223767 | 3 | 3,334 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `kircova_2026_escooter` | 10.1371/journal.pone.0341194 | 6 | 338 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `itani_2026_pms` | 10.1371/journal.pone.0354807 | 4 | 1,338 | not shipped -- published questionnaires (PSST, Bergen Social Media Addiction Scale, PSS-4); their wording is in the column headings of the file. |
+| `ma_2023_fengshui` | 10.1371/journal.pone.0281436 | 7 | 471 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `han_2024_livestream` | 10.1371/journal.pone.0298388 | 6 | 365 | not shipped -- the scales are adapted from published ones, with no grant found; the Chinese wording is in the column headings of the file. |
+| `hasebrook_2023_telemedicine` | 10.1371/journal.pone.0280956 | 5 | 325 | not shipped -- the scales are adapted from published ones, with no grant found; the file has item codes only. |
+| `yu_2026_verification` | 10.1371/journal.pone.0359202 | 7 | 405 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `li_2024_translationtech` | 10.1371/journal.pone.0297297 | 6 | 370 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `guo_2024_arshopping` | 10.1371/journal.pone.0309468 | 8 | 202 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `ranjith_2025_skincare` | 10.1371/journal.pone.0334126 | 5 | 384 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `kim_2025_healthplatform` | 10.1371/journal.pone.0332072 | 7 | 200 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `ha_2022_greenwash` | 10.1371/journal.pone.0277421 | 6 | 436 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `xiao_2023_livebroadcast` | 10.1371/journal.pone.0286967 | 2 | 603 | not shipped -- the scales are published ones or adapted from them, with no grant found; the file holds item codes only. |
+| `kelly_2022_luciddream` | 10.1371/journal.pone.0273281 | 3 | 1,773 | not shipped -- the Insomnia Severity Index is a published instrument with no grant found; for the others the file has short names only (in Portuguese). |
+| `florez_2020_psychopathy` | 10.1371/journal.pone.0228384 | 2 | 204 | not shipped -- published rating scales (PCL-R, CAPP); the file has item numbers only. |
+| `li_2022_onlinemuseum` | 10.1371/journal.pone.0261607 | 1 | 212 | shipped (English, from the column headings). |
+| `urbaniak_2022_supplierrisk` | 10.1371/journal.pone.0272157 | 1 | 151 | not shipped -- the file has short codes only (QualDef, TimDel and so on). |
+| `rubio_2018_epiperception` | 10.1371/journal.pone.0202769 | 1 | 255 | not shipped -- the file has item numbers only; the article quotes four of the nine items. |
+| `korakakis_2019_lefs` | 10.1371/journal.pone.0217791 | 1 | 217 | not shipped -- a published questionnaire (Lower Extremity Functional Scale); the file has item numbers only. |
+| `chuang_2018_mfi` | 10.1371/journal.pone.0189850 | 3 | 123 | not shipped -- published questionnaires (MFI-20, SF-36 Taiwan form, PSQI); the file has item numbers only. |
+| `suzuki_2015_preq` | 10.1371/journal.pone.0143946 | 1 | 363 | shipped (English, from the column headings; the mothers answered in Japanese). |
+| `georgantzis_2017_prp` | 10.1371/journal.pone.0174724 | 1 | 578 | not shipped -- the file has short names and var16 to var26 only. |
+| `kirby_2019_sciencecompetence` | 10.1371/journal.pone.0209311 | 4 | 261 | shipped (column headings). |
+| `xin_2019_bikesharing` | 10.1371/journal.pone.0210964 | 6 | 315 | not shipped -- the scales are adapted from published ones, with no grant found; the English wording is in the column headings of the file. |
+| `menninghaus_2015_beingmoved` | 10.1371/journal.pone.0128451 | 1 | 895 | shipped (the word pairs are the column names; English from Table 4 of the article). |
+| `peng_2021_mobilegov` | 10.1371/journal.pone.0246483 | 3 | 509 | not shipped -- the scales are adapted from published ones, with no grant found; the English wording is in S1 Table of the article. |
+| `stewart_2023_medai` | 10.1371/journal.pone.0290642 | 1 | 132 | shipped (first row of the file). |
+| `li_2025_hpv` | 10.1371/journal.pone.0337518 | 2 | 250 | not shipped -- the file has question numbers only. |
+| `aljassem_2024_b12` | 10.1371/journal.pone.0297976 | 3 | 482 | not shipped -- no item wording in the file (PHQ-9, Insomnia Severity Index, GAD-7). |
+| `radovic_2023_facitts` | 10.1371/journal.pone.0294339 | 1 | 154 | not shipped -- a published questionnaire (FACIT-TS-PS); the file has item codes only. |
+| `aldhorman_2025_artskills` | 10.1371/journal.pone.0329483 | 2 | 102 | shipped in Arabic for the artistic skills (column headings), with the English of Table 3 of the article. Not shipped for engagement: several items follow the Utrecht Work Engagement Scale for students, a published instrument with no grant found. |
+| `galdikiene_2022_trust` | 10.1371/journal.pone.0278060 | 1 | 1,000 | not shipped -- the file has short names only. |
+| `wilson_2020_scdselfcare` | 10.1371/journal.pone.0235192 | 1 | 291 | not shipped -- the file has item numbers only. |
+| `loyolairizarry_2026_mentoring` | 10.1371/journal.pone.0355290 | 1 | 1,492 | not shipped -- a published questionnaire (College Student Mentoring Scale); the wording is in the column headings of the file. |
+
+- **Duplicate submissions:** 84 of the 1,857 rows of `kelly_2022_luciddream` are full copies of another row in all 93 columns and are left out.
+- **Repeated answer rows:** among varied rows, no deposit read over all its items has more than 3.5%, except `rubio_2018_epiperception` (6 of 86, nine items with four answers).
+- **Not built from these files:** the seven CS questions of `kerzic_2019_blended` (one set of answers per student, copied to every course judged); APR, AFR and AFNR of `kircova_2026_escooter` (match no scale of the article); hedonic value and self-censorship of `peng_2021_mobilegov` (standardised scores only); the retest of `korakakis_2019_lefs` (totals only).
+- **Ids:** `kerzic_2019_blended` counts course judgements and `hasebrook_2023_telemedicine` questionnaires, because the files do not say reliably which belong to one person. The two rounds of `rubio_2018_epiperception` are different ids for the same reason.
+- **Personal data:** 2,236 columns of the 37 files screened, no names, e-mail addresses, IP addresses or dates of birth of participants. Admission, assessment and interview dates, places, diagnoses, medicines and free answers are not kept.
+- **Rejected:** 27 articles, reasons in the leads file.
+
+**QC:** `irw-validate --profile upload` has no failure on 132/132. Item text: 9/9 PASS on `validate_items.R` and `audit_batch.R`. 18 hold rows added to the rights register.
