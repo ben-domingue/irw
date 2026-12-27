@@ -40,7 +40,9 @@ def raw(name):
     os.makedirs(CACHE, exist_ok=True)
     path = os.path.join(CACHE, name)
     if not os.path.exists(path):
-        req = urllib.request.Request(url, headers={"User-Agent": "irw-pipeline/1.0", "Authorization": "Bearer " + os.environ["DRYAD_TOKEN"]})
+        req = urllib.request.Request(url, headers={"User-Agent": "irw-pipeline/1.0"})
+        # Not sent on to the storage host Dryad redirects to, which refuses it with a 400.
+        req.add_unredirected_header("Authorization", "Bearer " + os.environ["DRYAD_TOKEN"])
         with urllib.request.urlopen(req, timeout=1200) as r:
             body = r.read()
         assert hashlib.sha256(body).hexdigest() == sha, name + " changed at the source"

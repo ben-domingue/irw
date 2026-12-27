@@ -4293,6 +4293,12 @@ dassean_2025_dass21,cov_sm_hours,4,5-6 Hours daily
 dassean_2025_dass21,cov_sm_hours,5,More than 6 hours daily
 decamp_2022_online_discussion,cov_female,0,Male
 decamp_2022_online_discussion,cov_female,1,Female
+degroot_2022_drawing_support,cov_child_gender,1,Female
+degroot_2022_drawing_support,cov_child_gender,2,Male
+degroot_2022_drawing_support,cov_language,1,Dutch(NL)
+degroot_2022_drawing_support,cov_language,2,English(EN)
+degroot_2022_drawing_support,cov_parent_gender,1,Female
+degroot_2022_drawing_support,cov_parent_gender,2,Male
 deilkas_2019_collaboration,cov_experience_here_years,1,2 yrs or less
 deilkas_2019_collaboration,cov_experience_here_years,2,3-5 yrs
 deilkas_2019_collaboration,cov_experience_here_years,3,6-10 yrs

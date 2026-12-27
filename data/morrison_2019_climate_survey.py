@@ -25,7 +25,7 @@ from irw_validate._checks import run_qc  # noqa: E402
 OUT = os.path.join(ROOT, "automated_finding", "irw_output")
 CACHE = os.path.join(ROOT, "automated_finding", "runs", "raw_cache", "morrison_2019_climate_survey")
 FILES = {
-    'data.sav': ('https://zenodo.org/api/records/4960768/files/Plos One data 2011 and 2016 Climate Change Survey 060618.sav/content',
+    'data.sav': ('https://zenodo.org/api/records/4960768/files/Plos%20One%20data%202011%20and%202016%20Climate%20Change%20Survey%20060618.sav/content',
         'b334aabe2322bd77aefa1077eeed9963dfbdde772d1f1b88d290d79da443b829'),
 }
 

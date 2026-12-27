@@ -90,6 +90,9 @@ READS_PY = re.compile(r"pyreadstat|read_spss|read_stata")
 # The R equivalents. haven::read_sav / read_dta, foreign::read.spss.
 READS_R = re.compile(r"read_sav|read_dta|read\.spss|read\.dta|haven|foreign")
 
+# build.py's NOT_CODED: how it marks a column of numbers. Pinned by the tests.
+NOT_CODED = "not a coded categorical"
+
 CLASSES = ("never_examined", "harvest_empty", "r_script",
            "considered_none_kept")
 
@@ -189,8 +192,9 @@ def main() -> int:
         if table in considered:
             if table in kept:
                 continue                  # some pairs kept, just not all
-            if all(r["status"] == "text" for r in coverage if r["table"] == table):
-                continue                  # every covariate ships as label text
+            if all(r["status"] == "text" or r["reason"].endswith(NOT_CODED)
+                   for r in coverage if r["table"] == table):
+                continue                  # every covariate is label text or a number
             why = sorted({r["reason"] for r in coverage
                           if r["table"] == table and r["reason"]})
             rows.append(dict(table=table, scripts=";".join(rel),
