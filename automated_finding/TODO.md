@@ -4,7 +4,7 @@
 
 Full write-up in `BATCH_LOG.md` (2026-12-26u). CSVs in `~/irw-wt/sweep-1226e/automated_finding/` (`irw_output/`, `itemtext_output/` and their `batch2`, `batch3` folders) on Ben's machine; every script rebuilds its tables from the deposit.
 - [x] Uploaded 2026-12-26 and 2026-12-27 by Claude: 142 tables (item_response_warehouse_15 draft) and 18 item text tables (irw_text_4 draft), row counts verified.
-- [ ] Ben publishes shard 15 and irw_text_4 when all uploads are in.
+- [x] Published by Ben 2026-12-27: shard 14 (v1.1, 988 tables), shard 15 (v1.0, 988), shard 16 (v1.0, 565), irw_text_4 (v1.25, 941).
 - [x] Statistics Canada literacy test of 1989 (doi:10.5683/SP3/QTOJLZ): left out for now (ben-domingue, 2026-12-26). The record states the Statistics Canada Open Licence and also Data Liberation Initiative conditions.
 - [ ] 57 `unworked` rows in `leads/repos_leads_2026-12-26e.csv`: 40 Mendeley files and 11 Dataverse files need a person with a browser.
 - [ ] Item-text issues page: one entry for the 11 `fouqueray_2024_*` tables (sentence in `public_note`).
@@ -22,7 +22,7 @@ Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/run
 ## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
 
 - [x] Uploaded 2026-12-26 by Claude: 73 tables (item_response_warehouse_14 draft) and 14 item text tables (irw_text_4 draft), row counts verified.
-- [ ] Ben publishes shard 14 and irw_text_4.
+- [x] Published by Ben 2026-12-27.
 - [ ] Issues page (datapages/irw) after the release: `heinimaki_2026_teachers_stress`, `heinimaki_2026_teachers_interaction`, `olszanecka_2026_seniors_{trust,thermometer,vote_motives}`; text is in `public_note`.
 - [ ] 25 rows of `leads/onhand_profiled_2026-12-25.csv` still open; the note says why.
 
@@ -30,7 +30,7 @@ Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/run
 
 Full write-up in `BATCH_LOG.md` (2026-12-26i). CSVs in `~/irw-wt/sweep-1226c/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
 - [x] Uploaded 2026-12-26 by Claude: 149 tables (item_response_warehouse_14 draft) and 74 item text tables (irw_text_4 draft), row counts verified.
-- [ ] Publish the item_response_warehouse_14 draft, then the irw_text_4 draft (Ben).
+- [x] Published by Ben 2026-12-27.
 - [x] Search OSF with the 83 terms it refused: done 2026-12-27, no table (`BATCH_LOG.md`, 2026-12-27g).
 - [ ] Search Harvard Dataverse with all 89 terms (`search_terms_log.csv`, 2026-12-26, `not_searched=`).
 - [x] Re-open the ledger keys closed as `no_usable_file` that sit on a Dataverse site other than Harvard's; the resolver can open them now. Done in 2026-12-26u.
