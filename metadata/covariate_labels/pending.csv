@@ -41,6 +41,12 @@ daoultzis_2026_same_sex_marriage,cov_education,3,Μεταλυκειακή εκπ
 daoultzis_2026_same_sex_marriage,cov_education,4,Πανεπιστημιακή εκπαίδευση (ΤΕΙ ή ΑΕΙ)
 daoultzis_2026_same_sex_marriage,cov_education,5,Μεταπτυχιακές σπουδές
 daoultzis_2026_same_sex_marriage,cov_education,6,Διδακτορικό
+missanga_2026_dp_attitude,cov_year_of_study,1,Third year
+missanga_2026_dp_attitude,cov_year_of_study,2,Fourth year
+missanga_2026_dp_attitude,cov_year_of_study,3,Fifth year
+missanga_2026_dp_knowledge,cov_year_of_study,1,Third year
+missanga_2026_dp_knowledge,cov_year_of_study,2,Fourth year
+missanga_2026_dp_knowledge,cov_year_of_study,3,Fifth year
 soylemezkarakoc_2026_party_thermometer,cov_education,1,Hiçbir resmi eğitim almamış
 soylemezkarakoc_2026_party_thermometer,cov_education,2,İlkokul mezunu (5 yıllık)
 soylemezkarakoc_2026_party_thermometer,cov_education,3,Ortaokul mezunu/İlköğretim mezunu (8 yıllık ilköğretim ya da 5 yıl sonrası 3 yıllık ortaokul mezunu)
