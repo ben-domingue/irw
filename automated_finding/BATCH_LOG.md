@@ -31837,3 +31837,9 @@ Opened the OSF deposits behind the open leads of `repos_leads_2026-12-23c.csv` a
 - **Verdicts:** 135 hold no data file, only PDFs, Word documents or nothing. 6 hold a spreadsheet, zip or jamovi file, and by title and file name all are reviews, a meta-analysis or a concept paper. One spreadsheet and the zip were opened, and they agree.
 - **What they are:** most Portuguese projects are protocols of literature reviews; the Indonesian ones are mostly articles.
 - **Next time:** on OSF, search for these languages has a low yield; put the terms on Zenodo, figshare and Dataverse first.
+
+## 2026-12-27 -- OSF count scan closed: no new tables (#4135)
+
+- All 710 OSF links in the count-data search list were tried. The last part gave no usable count file. The scan opened at most eight data files per project, so a file deep in a large project could be missed.
+- About 70 links are private, deleted or not data projects. 217 links are video stimuli of one sign-language project.
+- Permission requested by email 2026-12-27 for osf.io/py83d, osf.io/tszeg and osf.io/94pb3. The other leads without a licence were not asked.
