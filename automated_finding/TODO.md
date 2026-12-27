@@ -1,14 +1,14 @@
 # IRW Automated Finding — TODO
 
-## Backlog 2026-12-26p, q, r, s and t (#4100) -- 869 tables, 64 item text tables
+## Backlog 2026-12-26p, q, r, s and t and 2026-12-27 (#4100) -- 907 tables, 76 item text tables
 
-Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` and `runs/pending14/` and `runs/pending15/` and `runs/pending16/` on Ben's machine; every script rebuilds its tables from the article's files.
+Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` and `runs/pending14/` and `runs/pending15/` and `runs/pending16/` and `runs/pending17/` on Ben's machine; every script rebuilds its tables from the article's files.
 
-- [ ] Upload the 869 tables (132 + 56 + 200 + 208 + 273) to a new draft of item_response_warehouse_15 once its first version is published.
-- [ ] Then upload the 64 item text tables (9 of 26p, 21 of 26r, 34 of 26t) to a new draft of irw_text_4, after its release, and stamp `uploaded`.
-- [ ] Issues page (datapages/irw) after the release: `machulska_2015_smoking`, `beall_2017_scientist_motives`, `yuan_2026_sportstourism_*`, `kucuksonmez_2026_cinema_*`, `pernin_2022_dropout_*`, `arndt_2024_organ_donor_*`, `garridodonoso_2026_genai_*`, `kai_2026_posture_health_literacy`; text is in `public_note`.
-- [ ] 121 rows of `leads/plos_leads_2026-10-30.csv` still open: 38 on OSF, 37 on Harvard Dataverse, 3 on PsychArchives, 43 other deposits not read yet (10.1371/journal.pone.0291016 can be built).
-- [ ] 133 rows of `leads/repos_leads_2026-12-23c.csv` still open, about 45 of them with full questionnaires that can be built.
+- [ ] Upload the 907 tables (132 + 56 + 200 + 208 + 273 + 38) to a new draft of item_response_warehouse_15 once its first version is published.
+- [ ] Then upload the 76 item text tables (9 of 26p, 21 of 26r, 34 of 26t, 12 of 12-27) to a new draft of irw_text_4, after its release, and stamp `uploaded`.
+- [ ] Issues page (datapages/irw) after the release: `machulska_2015_smoking`, `beall_2017_scientist_motives`, `yuan_2026_sportstourism_*`, `kucuksonmez_2026_cinema_*`, `pernin_2022_dropout_*`, `arndt_2024_organ_donor_*`, `garridodonoso_2026_genai_*`, `kai_2026_posture_health_literacy`, `ferrin_2025_genpol_*`; text is in `public_note`.
+- [ ] 85 rows of `leads/plos_leads_2026-10-30.csv` still open: 38 on OSF, 37 on Harvard Dataverse, 3 on PsychArchives, 7 whose host refused the download.
+- [ ] 79 rows of `leads/repos_leads_2026-12-23c.csv` still open, most of them on OSF, Dryad and PsychArchives.
 
 ## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
 
