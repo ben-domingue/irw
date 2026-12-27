@@ -116,6 +116,8 @@ drenth_2023_quickscan,cov_gender,0,Vrouw
 drenth_2023_quickscan,cov_gender,1,Man
 drenth_2023_quickscan,cov_profession,1,Zorg/Welzijn
 drenth_2023_quickscan,cov_profession,2,Behandelaar
+hennessey_2021_protest,cov_trump_voter,0,Other voters
+hennessey_2021_protest,cov_trump_voter,1,Trump voters
 horcajo_2022_doping_certainty,cov_sex,1,Hombre
 horcajo_2022_doping_certainty,cov_sex,2,Mujer
 horcajo_2022_doping_intention,cov_sex,1,Hombre
@@ -194,6 +196,10 @@ kiltz_2023_who5,cov_studies,1,Bachelor student
 kiltz_2023_who5,cov_studies,2,Pre-master student
 kiltz_2023_who5,cov_studies,3,Master student
 kiltz_2023_who5,cov_studies,4,Prefer not to say
+martinelli_2022_vaccines_confidence,cov_female,0,Male
+martinelli_2022_vaccines_confidence,cov_female,1,Female
+martinelli_2022_vaccines_risk,cov_female,0,Male
+martinelli_2022_vaccines_risk,cov_female,1,Female
 missanga_2026_dp_attitude,cov_year_of_study,1,Third year
 missanga_2026_dp_attitude,cov_year_of_study,2,Fourth year
 missanga_2026_dp_attitude,cov_year_of_study,3,Fifth year
@@ -369,12 +375,12 @@ vonkeman_2018_vividness,cov_gender,1,Man
 vonkeman_2018_vividness,cov_gender,2,Vrouw
 vonkeman_2018_website_affect,cov_gender,1,Man
 vonkeman_2018_website_affect,cov_gender,2,Vrouw
+wolfs_2020_itat,cov_age,10,age 10
+wolfs_2020_itat,cov_age,11,age 11-12
 wolfs_2020_itat,cov_age,6,age 6
 wolfs_2020_itat,cov_age,7,age 7
 wolfs_2020_itat,cov_age,8,age 8
 wolfs_2020_itat,cov_age,9,age 9
-wolfs_2020_itat,cov_age,10,age 10
-wolfs_2020_itat,cov_age,11,age 11-12
 wolfs_2020_itat,cov_gender,0,male
 wolfs_2020_itat,cov_gender,1,female
 wolfs_2020_itat,cov_grade,3,= Group 3 - 1st grade US
