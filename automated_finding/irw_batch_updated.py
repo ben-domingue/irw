@@ -574,9 +574,8 @@ def _psycharchives_files(url: str, doi: str) -> tuple:
 
 
 # Hosts we can resolve regardless of which index surfaced the candidate.
-# Deliberately narrow: _dataverse_files() hardcodes the Harvard API base,
-# so other Dataverse installations (entrepot.recherche.data.gouv.fr,
-# data.ru.nl, ...) must NOT be routed here.
+# Dataverse installations are not listed: a URL with persistentId=doi: or hdl:
+# goes to _dataverse_files() from any host, in _resolve_data_files_any_order().
 _HOST_RESOLVERS = [
     ("data.mendeley.com", lambda url, doi: _mendeley_files(url)),
     ("zenodo.org",        lambda url, doi: _zenodo_files(url)),
@@ -703,7 +702,7 @@ def _resolve_data_files_any_order(row: dict) -> tuple:
         if re.search(r"persistentId=(?:doi|hdl):", unquote(url)):
             # Any Dataverse installation, whatever index surfaced it. DataCite
             # rows carry ".../citation?persistentId=doi:..." and matched no
-            # branch here, so 135 of the 207 rows of the 2026-12-26 pt/id
+            # branch here, so 140 of the 229 DataCite rows of the 2026-12-26 pt/id
             # sweep (Unicamp, SciELO Data, Fiocruz, Telkom, ...) were retired
             # as no_usable_file unopened.
             return _dataverse_files(url, doi)
