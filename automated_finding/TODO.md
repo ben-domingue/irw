@@ -2,7 +2,7 @@
 
 ## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
 
-- [ ] Upload to the item_response_warehouse_14 and irw_text_4 drafts; stamp after.
+- [x] Uploaded 2026-12-26 by Claude: 73 tables (item_response_warehouse_14 draft) and 14 item text tables (irw_text_4 draft), row counts verified.
 - [ ] Ben publishes shard 14 and irw_text_4.
 - [ ] Issues page (datapages/irw) after the release: `heinimaki_2026_teachers_stress`, `heinimaki_2026_teachers_interaction`, `olszanecka_2026_seniors_{trust,thermometer,vote_motives}`; text is in `public_note`.
 - [ ] 25 rows of `leads/onhand_profiled_2026-12-25.csv` still open; the note says why.
