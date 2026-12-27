@@ -5,7 +5,7 @@
 # Data: data.sav, validity.sav
 # License: CC BY 4.0 (stated on the deposit)
 # Codebook: labels in the files (no item wording)
-# The second file has the well-being questionnaires of the part of the sample that answered them; ids do not link the two files. The answers of the Mental Health Continuum are stored 1 to 6. Nationality and the reversed copies are not used.
+# The three sleepiness items (KSSS) are not used: they correlate at .96. The second file has the well-being questionnaires of the part of the sample that answered them; ids do not link the two files. The answers of the Mental Health Continuum are stored 1 to 6. Nationality and the reversed copies are not used.
 # Item text: not shipped -- the labels do not have the wording.
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.

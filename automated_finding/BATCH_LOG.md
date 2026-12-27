@@ -31747,7 +31747,7 @@ Opened the OSF deposits behind the open leads of `repos_leads_2026-12-23c.csv` a
 | `frank_2020_covid_ai` | 10.17605/OSF.IO/6BM5K | 11 | 1,168 | not shipped -- the files have item codes only |
 
 - **Not built, hidden reversals:** the five statement lists of `altenmuller_2020_*` (credibility, attitudes to LGBTQ topics and veganism, research on veganism). Statements for and against correlate positively, so the file stores some of them reversed and nothing says which.
-- **Not built:** the three sleepiness items of Oliveira (they correlate at .96, one answer copied) and the adjective Bashful of Spark & O'Connor, which is the authors' extraversion score.
+- **Not built:** the three sleepiness items of Oliveira (they correlate at .96) and the adjective Bashful of Spark & O'Connor: it is not part of the authors' extraversion score, and nothing shows whether it was reversed.
 - **Returned to the answer given:** five adjectives of `spark_2020_trait_adjectives`, stored reversed. The file's own scale scores confirm which.
 - **Published scales already scored:** negatively worded items of the TIPI, BFI-2, BFI-10, HADS and others correlate negatively with the rest, so they are as answered.
 - **Repeats that shipped:** `emerson_2026_*`, where 29% of the answer rows repeat because many people chose an end point throughout, and `neumann_2021_social_desirability` (5.5% on 20 true/false items).

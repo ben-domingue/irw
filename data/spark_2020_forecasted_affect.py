@@ -5,7 +5,7 @@
 # Data: study_1.csv, study_2.csv
 # License: CC BY 4.0 (stated on the deposit)
 # Codebook: Variable_Book.xlsx
-# Two studies with the same items (cov_study). Adjectives that describe extraversion or neuroticism, and the feelings people expect in social situations.
+# Two studies with the same items (cov_study). Adjectives that describe extraversion or neuroticism, and the feelings people expect in social situations. The files store Shy, Quiet, Withdrawn, Relaxed and Unenvious reversed (the scale scores E and N are the plain means of the stored columns); they are returned to the answer given as 6 minus the value. Bashful is left out: it is not part of E, and nothing shows whether it was reversed.
 # Item text: shipped (the item codes are the adjectives themselves; Variable_Book.xlsx names the scale range).
 # PII: none in the file.
 # id is the row position in the source file unless stated above; resp is as recorded unless stated above.
