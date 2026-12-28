@@ -21,8 +21,9 @@
 #       responses the authors released; a person-object pair with no rows has no
 #       row here (the file cannot say whether that is zero ideas or a task not
 #       taken).
-#       NO exposure column: the deposit does not state the time allowed per
-#       object. Add exposure_sec when it is confirmed.
+#   exposure_sec = 120: two minutes per object. The deposit does not state it;
+#       confirmed by the first author (D. Dumas, personal communication,
+#       2026-12-28; irw#4135).
 #
 # Covariates: none in the file.
 # Item text: none. The items are task prompts named by their object.
@@ -45,6 +46,7 @@ RAW_DIR = Path(os.environ.get("IRW_RAW_DIR",
 UA = {"User-Agent": "IRW-Finder/1.0"}
 API = "https://api.osf.io/v2/nodes/qcmex/files/osfstorage/"
 FILE = "dumas_organisciak_doherty_2020.csv"
+EXPOSURE_SEC = 120
 
 
 def fetch() -> Path:
@@ -95,7 +97,8 @@ def main() -> None:
     t = q.groupby(["participant", "prompt"]).size().rename("resp").reset_index()
     t = t.rename(columns={"participant": "id"})
     t["item"] = "aut_" + t["prompt"]
-    t = t[["id", "item", "resp"]]
+    t["exposure_sec"] = EXPOSURE_SEC
+    t = t[["id", "item", "resp", "exposure_sec"]]
     assert t["resp"].between(1, 21).all()
     emit({"dumas_organisciak_2022_aut_fluency":
           t.sort_values(["id", "item"]).reset_index(drop=True)})
