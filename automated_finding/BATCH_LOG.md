@@ -31853,3 +31853,9 @@ Opened the OSF deposits behind the open leads of `repos_leads_2026-12-23c.csv` a
 - **Step 2b:** 54 recoverable_format, 21 human_review (archived), 20 worth_retrying, 8 aggregate_continuous, 8 not_item_response. No conjoint.
 - **Leads:** 109 rows in `leads/repos_leads_2026-12-27k.csv`: 103 unworked, 6 settled in an earlier leads file. None is cited in a data script or the dictionary yet.
 - **Not built:** Ben asked to keep these for later work, so that the uploads of 2026-12-27 could be closed.
+
+## 2026-12-28 -- OSF 94pb3 built after permission (#4135)
+
+- Goulet-Pelletier, Beaudin & Cousineau 2025 (doi:10.1007/s44202-025-00330-x), 282 students. Permission from the first author by email, 2026-12-28.
+- Eight tables, `data/gouletpelletier_2025_creativity.py`: idea counts for four prompts (`exposure_sec` = 180), originality by judge, and six questionnaires.
+- Not built: two one-minute free-association counts (2 items, under the floor). The perfectionism (SCOPE) and openness items are in the deposit only as averages.

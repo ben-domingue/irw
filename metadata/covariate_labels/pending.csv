@@ -1,1 +1,405 @@
 table,covariate,code,label
+gouletpelletier_2025_doubts,cov_academic_standing,1,Full-time
+gouletpelletier_2025_doubts,cov_academic_standing,2,Part-time
+gouletpelletier_2025_doubts,cov_culture,1,"First Nation, Métis, or Inuit"
+gouletpelletier_2025_doubts,cov_culture,2,White
+gouletpelletier_2025_doubts,cov_culture,3,Black
+gouletpelletier_2025_doubts,cov_culture,4,Hispanic (latino)
+gouletpelletier_2025_doubts,cov_culture,5,Asian
+gouletpelletier_2025_doubts,cov_culture,6,Arabic
+gouletpelletier_2025_doubts,cov_culture,7,Other (please specify)
+gouletpelletier_2025_doubts,cov_gender,1,Man
+gouletpelletier_2025_doubts,cov_gender,2,Woman
+gouletpelletier_2025_doubts,cov_gender,3,You don’t have an option that applies to me. I identify as (please specify)
+gouletpelletier_2025_doubts,cov_gender,4,I prefer not to answer
+gouletpelletier_2025_doubts,cov_grade_highschool,1,A+ (90-100%)
+gouletpelletier_2025_doubts,cov_grade_highschool,2,A (85-89%)
+gouletpelletier_2025_doubts,cov_grade_highschool,3,A- (80-84%)
+gouletpelletier_2025_doubts,cov_grade_highschool,4,B+ (75-79%)
+gouletpelletier_2025_doubts,cov_grade_highschool,5,B (70-74%)
+gouletpelletier_2025_doubts,cov_grade_highschool,6,C+ (65-69%)
+gouletpelletier_2025_doubts,cov_grade_highschool,7,C (60-64%)
+gouletpelletier_2025_doubts,cov_grade_university,1,A+ (90-100%)
+gouletpelletier_2025_doubts,cov_grade_university,2,A (85-89%)
+gouletpelletier_2025_doubts,cov_grade_university,3,A- (80-84%)
+gouletpelletier_2025_doubts,cov_grade_university,4,B+ (75-79%)
+gouletpelletier_2025_doubts,cov_grade_university,5,B (70-74%)
+gouletpelletier_2025_doubts,cov_grade_university,6,C+ (65-69%)
+gouletpelletier_2025_doubts,cov_grade_university,7,C (60-64%)
+gouletpelletier_2025_doubts,cov_grade_university,8,D+ (55-59%)
+gouletpelletier_2025_doubts,cov_grade_university,9,D (50-54)
+gouletpelletier_2025_doubts,cov_grade_university,10,F (0-49)
+gouletpelletier_2025_doubts,cov_grade_university,11,I have not receive any grade so far.
+gouletpelletier_2025_doubts,cov_language,1,English
+gouletpelletier_2025_doubts,cov_language,2,French
+gouletpelletier_2025_doubts,cov_language,3,Other (please specify)
+gouletpelletier_2025_doubts,cov_program,1,Social sciences
+gouletpelletier_2025_doubts,cov_program,2,Natural sciences
+gouletpelletier_2025_doubts,cov_program,3,Health sciences
+gouletpelletier_2025_doubts,cov_program,6,Other (please specify)
+gouletpelletier_2025_doubts,cov_program,7,Psychology
+gouletpelletier_2025_doubts,cov_program,9,Computer sciences
+gouletpelletier_2025_doubts,cov_program,10,Management
+gouletpelletier_2025_doubts,cov_program,11,Arts
+gouletpelletier_2025_doubts,cov_sex,1,Man
+gouletpelletier_2025_doubts,cov_sex,2,Woman
+gouletpelletier_2025_doubts,cov_sex,3,I prefer not to answer.
+gouletpelletier_2025_doubts,cov_social_class,1,Lower-class
+gouletpelletier_2025_doubts,cov_social_class,2,Lower-middle
+gouletpelletier_2025_doubts,cov_social_class,3,Middle
+gouletpelletier_2025_doubts,cov_social_class,4,Upper-middle
+gouletpelletier_2025_doubts,cov_social_class,5,Upper-class
+gouletpelletier_2025_dt_emotions,cov_academic_standing,1,Full-time
+gouletpelletier_2025_dt_emotions,cov_academic_standing,2,Part-time
+gouletpelletier_2025_dt_emotions,cov_culture,1,"First Nation, Métis, or Inuit"
+gouletpelletier_2025_dt_emotions,cov_culture,2,White
+gouletpelletier_2025_dt_emotions,cov_culture,3,Black
+gouletpelletier_2025_dt_emotions,cov_culture,4,Hispanic (latino)
+gouletpelletier_2025_dt_emotions,cov_culture,5,Asian
+gouletpelletier_2025_dt_emotions,cov_culture,6,Arabic
+gouletpelletier_2025_dt_emotions,cov_culture,7,Other (please specify)
+gouletpelletier_2025_dt_emotions,cov_gender,1,Man
+gouletpelletier_2025_dt_emotions,cov_gender,2,Woman
+gouletpelletier_2025_dt_emotions,cov_gender,3,You don’t have an option that applies to me. I identify as (please specify)
+gouletpelletier_2025_dt_emotions,cov_gender,4,I prefer not to answer
+gouletpelletier_2025_dt_emotions,cov_grade_highschool,1,A+ (90-100%)
+gouletpelletier_2025_dt_emotions,cov_grade_highschool,2,A (85-89%)
+gouletpelletier_2025_dt_emotions,cov_grade_highschool,3,A- (80-84%)
+gouletpelletier_2025_dt_emotions,cov_grade_highschool,4,B+ (75-79%)
+gouletpelletier_2025_dt_emotions,cov_grade_highschool,5,B (70-74%)
+gouletpelletier_2025_dt_emotions,cov_grade_highschool,6,C+ (65-69%)
+gouletpelletier_2025_dt_emotions,cov_grade_highschool,7,C (60-64%)
+gouletpelletier_2025_dt_emotions,cov_grade_university,1,A+ (90-100%)
+gouletpelletier_2025_dt_emotions,cov_grade_university,2,A (85-89%)
+gouletpelletier_2025_dt_emotions,cov_grade_university,3,A- (80-84%)
+gouletpelletier_2025_dt_emotions,cov_grade_university,4,B+ (75-79%)
+gouletpelletier_2025_dt_emotions,cov_grade_university,5,B (70-74%)
+gouletpelletier_2025_dt_emotions,cov_grade_university,6,C+ (65-69%)
+gouletpelletier_2025_dt_emotions,cov_grade_university,7,C (60-64%)
+gouletpelletier_2025_dt_emotions,cov_grade_university,8,D+ (55-59%)
+gouletpelletier_2025_dt_emotions,cov_grade_university,9,D (50-54)
+gouletpelletier_2025_dt_emotions,cov_grade_university,10,F (0-49)
+gouletpelletier_2025_dt_emotions,cov_grade_university,11,I have not receive any grade so far.
+gouletpelletier_2025_dt_emotions,cov_language,1,English
+gouletpelletier_2025_dt_emotions,cov_language,2,French
+gouletpelletier_2025_dt_emotions,cov_language,3,Other (please specify)
+gouletpelletier_2025_dt_emotions,cov_program,1,Social sciences
+gouletpelletier_2025_dt_emotions,cov_program,2,Natural sciences
+gouletpelletier_2025_dt_emotions,cov_program,3,Health sciences
+gouletpelletier_2025_dt_emotions,cov_program,6,Other (please specify)
+gouletpelletier_2025_dt_emotions,cov_program,7,Psychology
+gouletpelletier_2025_dt_emotions,cov_program,9,Computer sciences
+gouletpelletier_2025_dt_emotions,cov_program,10,Management
+gouletpelletier_2025_dt_emotions,cov_program,11,Arts
+gouletpelletier_2025_dt_emotions,cov_sex,1,Man
+gouletpelletier_2025_dt_emotions,cov_sex,2,Woman
+gouletpelletier_2025_dt_emotions,cov_sex,3,I prefer not to answer.
+gouletpelletier_2025_dt_emotions,cov_social_class,1,Lower-class
+gouletpelletier_2025_dt_emotions,cov_social_class,2,Lower-middle
+gouletpelletier_2025_dt_emotions,cov_social_class,3,Middle
+gouletpelletier_2025_dt_emotions,cov_social_class,4,Upper-middle
+gouletpelletier_2025_dt_emotions,cov_social_class,5,Upper-class
+gouletpelletier_2025_dt_fluency,cov_academic_standing,1,Full-time
+gouletpelletier_2025_dt_fluency,cov_academic_standing,2,Part-time
+gouletpelletier_2025_dt_fluency,cov_culture,1,"First Nation, Métis, or Inuit"
+gouletpelletier_2025_dt_fluency,cov_culture,2,White
+gouletpelletier_2025_dt_fluency,cov_culture,3,Black
+gouletpelletier_2025_dt_fluency,cov_culture,4,Hispanic (latino)
+gouletpelletier_2025_dt_fluency,cov_culture,5,Asian
+gouletpelletier_2025_dt_fluency,cov_culture,6,Arabic
+gouletpelletier_2025_dt_fluency,cov_culture,7,Other (please specify)
+gouletpelletier_2025_dt_fluency,cov_gender,1,Man
+gouletpelletier_2025_dt_fluency,cov_gender,2,Woman
+gouletpelletier_2025_dt_fluency,cov_gender,3,You don’t have an option that applies to me. I identify as (please specify)
+gouletpelletier_2025_dt_fluency,cov_gender,4,I prefer not to answer
+gouletpelletier_2025_dt_fluency,cov_grade_highschool,1,A+ (90-100%)
+gouletpelletier_2025_dt_fluency,cov_grade_highschool,2,A (85-89%)
+gouletpelletier_2025_dt_fluency,cov_grade_highschool,3,A- (80-84%)
+gouletpelletier_2025_dt_fluency,cov_grade_highschool,4,B+ (75-79%)
+gouletpelletier_2025_dt_fluency,cov_grade_highschool,5,B (70-74%)
+gouletpelletier_2025_dt_fluency,cov_grade_highschool,6,C+ (65-69%)
+gouletpelletier_2025_dt_fluency,cov_grade_highschool,7,C (60-64%)
+gouletpelletier_2025_dt_fluency,cov_grade_university,1,A+ (90-100%)
+gouletpelletier_2025_dt_fluency,cov_grade_university,2,A (85-89%)
+gouletpelletier_2025_dt_fluency,cov_grade_university,3,A- (80-84%)
+gouletpelletier_2025_dt_fluency,cov_grade_university,4,B+ (75-79%)
+gouletpelletier_2025_dt_fluency,cov_grade_university,5,B (70-74%)
+gouletpelletier_2025_dt_fluency,cov_grade_university,6,C+ (65-69%)
+gouletpelletier_2025_dt_fluency,cov_grade_university,7,C (60-64%)
+gouletpelletier_2025_dt_fluency,cov_grade_university,8,D+ (55-59%)
+gouletpelletier_2025_dt_fluency,cov_grade_university,9,D (50-54)
+gouletpelletier_2025_dt_fluency,cov_grade_university,10,F (0-49)
+gouletpelletier_2025_dt_fluency,cov_grade_university,11,I have not receive any grade so far.
+gouletpelletier_2025_dt_fluency,cov_language,1,English
+gouletpelletier_2025_dt_fluency,cov_language,2,French
+gouletpelletier_2025_dt_fluency,cov_language,3,Other (please specify)
+gouletpelletier_2025_dt_fluency,cov_program,1,Social sciences
+gouletpelletier_2025_dt_fluency,cov_program,2,Natural sciences
+gouletpelletier_2025_dt_fluency,cov_program,3,Health sciences
+gouletpelletier_2025_dt_fluency,cov_program,6,Other (please specify)
+gouletpelletier_2025_dt_fluency,cov_program,7,Psychology
+gouletpelletier_2025_dt_fluency,cov_program,9,Computer sciences
+gouletpelletier_2025_dt_fluency,cov_program,10,Management
+gouletpelletier_2025_dt_fluency,cov_program,11,Arts
+gouletpelletier_2025_dt_fluency,cov_sex,1,Man
+gouletpelletier_2025_dt_fluency,cov_sex,2,Woman
+gouletpelletier_2025_dt_fluency,cov_sex,3,I prefer not to answer.
+gouletpelletier_2025_dt_fluency,cov_social_class,1,Lower-class
+gouletpelletier_2025_dt_fluency,cov_social_class,2,Lower-middle
+gouletpelletier_2025_dt_fluency,cov_social_class,3,Middle
+gouletpelletier_2025_dt_fluency,cov_social_class,4,Upper-middle
+gouletpelletier_2025_dt_fluency,cov_social_class,5,Upper-class
+gouletpelletier_2025_dt_originality,cov_academic_standing,1,Full-time
+gouletpelletier_2025_dt_originality,cov_academic_standing,2,Part-time
+gouletpelletier_2025_dt_originality,cov_culture,1,"First Nation, Métis, or Inuit"
+gouletpelletier_2025_dt_originality,cov_culture,2,White
+gouletpelletier_2025_dt_originality,cov_culture,3,Black
+gouletpelletier_2025_dt_originality,cov_culture,4,Hispanic (latino)
+gouletpelletier_2025_dt_originality,cov_culture,5,Asian
+gouletpelletier_2025_dt_originality,cov_culture,6,Arabic
+gouletpelletier_2025_dt_originality,cov_culture,7,Other (please specify)
+gouletpelletier_2025_dt_originality,cov_gender,1,Man
+gouletpelletier_2025_dt_originality,cov_gender,2,Woman
+gouletpelletier_2025_dt_originality,cov_gender,3,You don’t have an option that applies to me. I identify as (please specify)
+gouletpelletier_2025_dt_originality,cov_gender,4,I prefer not to answer
+gouletpelletier_2025_dt_originality,cov_grade_highschool,1,A+ (90-100%)
+gouletpelletier_2025_dt_originality,cov_grade_highschool,2,A (85-89%)
+gouletpelletier_2025_dt_originality,cov_grade_highschool,3,A- (80-84%)
+gouletpelletier_2025_dt_originality,cov_grade_highschool,4,B+ (75-79%)
+gouletpelletier_2025_dt_originality,cov_grade_highschool,5,B (70-74%)
+gouletpelletier_2025_dt_originality,cov_grade_highschool,6,C+ (65-69%)
+gouletpelletier_2025_dt_originality,cov_grade_highschool,7,C (60-64%)
+gouletpelletier_2025_dt_originality,cov_grade_university,1,A+ (90-100%)
+gouletpelletier_2025_dt_originality,cov_grade_university,2,A (85-89%)
+gouletpelletier_2025_dt_originality,cov_grade_university,3,A- (80-84%)
+gouletpelletier_2025_dt_originality,cov_grade_university,4,B+ (75-79%)
+gouletpelletier_2025_dt_originality,cov_grade_university,5,B (70-74%)
+gouletpelletier_2025_dt_originality,cov_grade_university,6,C+ (65-69%)
+gouletpelletier_2025_dt_originality,cov_grade_university,7,C (60-64%)
+gouletpelletier_2025_dt_originality,cov_grade_university,8,D+ (55-59%)
+gouletpelletier_2025_dt_originality,cov_grade_university,9,D (50-54)
+gouletpelletier_2025_dt_originality,cov_grade_university,10,F (0-49)
+gouletpelletier_2025_dt_originality,cov_grade_university,11,I have not receive any grade so far.
+gouletpelletier_2025_dt_originality,cov_language,1,English
+gouletpelletier_2025_dt_originality,cov_language,2,French
+gouletpelletier_2025_dt_originality,cov_language,3,Other (please specify)
+gouletpelletier_2025_dt_originality,cov_program,1,Social sciences
+gouletpelletier_2025_dt_originality,cov_program,2,Natural sciences
+gouletpelletier_2025_dt_originality,cov_program,3,Health sciences
+gouletpelletier_2025_dt_originality,cov_program,6,Other (please specify)
+gouletpelletier_2025_dt_originality,cov_program,7,Psychology
+gouletpelletier_2025_dt_originality,cov_program,9,Computer sciences
+gouletpelletier_2025_dt_originality,cov_program,10,Management
+gouletpelletier_2025_dt_originality,cov_program,11,Arts
+gouletpelletier_2025_dt_originality,cov_sex,1,Man
+gouletpelletier_2025_dt_originality,cov_sex,2,Woman
+gouletpelletier_2025_dt_originality,cov_sex,3,I prefer not to answer.
+gouletpelletier_2025_dt_originality,cov_social_class,1,Lower-class
+gouletpelletier_2025_dt_originality,cov_social_class,2,Lower-middle
+gouletpelletier_2025_dt_originality,cov_social_class,3,Middle
+gouletpelletier_2025_dt_originality,cov_social_class,4,Upper-middle
+gouletpelletier_2025_dt_originality,cov_social_class,5,Upper-class
+gouletpelletier_2025_dt_strategies,cov_academic_standing,1,Full-time
+gouletpelletier_2025_dt_strategies,cov_academic_standing,2,Part-time
+gouletpelletier_2025_dt_strategies,cov_culture,1,"First Nation, Métis, or Inuit"
+gouletpelletier_2025_dt_strategies,cov_culture,2,White
+gouletpelletier_2025_dt_strategies,cov_culture,3,Black
+gouletpelletier_2025_dt_strategies,cov_culture,4,Hispanic (latino)
+gouletpelletier_2025_dt_strategies,cov_culture,5,Asian
+gouletpelletier_2025_dt_strategies,cov_culture,6,Arabic
+gouletpelletier_2025_dt_strategies,cov_culture,7,Other (please specify)
+gouletpelletier_2025_dt_strategies,cov_gender,1,Man
+gouletpelletier_2025_dt_strategies,cov_gender,2,Woman
+gouletpelletier_2025_dt_strategies,cov_gender,3,You don’t have an option that applies to me. I identify as (please specify)
+gouletpelletier_2025_dt_strategies,cov_gender,4,I prefer not to answer
+gouletpelletier_2025_dt_strategies,cov_grade_highschool,1,A+ (90-100%)
+gouletpelletier_2025_dt_strategies,cov_grade_highschool,2,A (85-89%)
+gouletpelletier_2025_dt_strategies,cov_grade_highschool,3,A- (80-84%)
+gouletpelletier_2025_dt_strategies,cov_grade_highschool,4,B+ (75-79%)
+gouletpelletier_2025_dt_strategies,cov_grade_highschool,5,B (70-74%)
+gouletpelletier_2025_dt_strategies,cov_grade_highschool,6,C+ (65-69%)
+gouletpelletier_2025_dt_strategies,cov_grade_highschool,7,C (60-64%)
+gouletpelletier_2025_dt_strategies,cov_grade_university,1,A+ (90-100%)
+gouletpelletier_2025_dt_strategies,cov_grade_university,2,A (85-89%)
+gouletpelletier_2025_dt_strategies,cov_grade_university,3,A- (80-84%)
+gouletpelletier_2025_dt_strategies,cov_grade_university,4,B+ (75-79%)
+gouletpelletier_2025_dt_strategies,cov_grade_university,5,B (70-74%)
+gouletpelletier_2025_dt_strategies,cov_grade_university,6,C+ (65-69%)
+gouletpelletier_2025_dt_strategies,cov_grade_university,7,C (60-64%)
+gouletpelletier_2025_dt_strategies,cov_grade_university,8,D+ (55-59%)
+gouletpelletier_2025_dt_strategies,cov_grade_university,9,D (50-54)
+gouletpelletier_2025_dt_strategies,cov_grade_university,10,F (0-49)
+gouletpelletier_2025_dt_strategies,cov_grade_university,11,I have not receive any grade so far.
+gouletpelletier_2025_dt_strategies,cov_language,1,English
+gouletpelletier_2025_dt_strategies,cov_language,2,French
+gouletpelletier_2025_dt_strategies,cov_language,3,Other (please specify)
+gouletpelletier_2025_dt_strategies,cov_program,1,Social sciences
+gouletpelletier_2025_dt_strategies,cov_program,2,Natural sciences
+gouletpelletier_2025_dt_strategies,cov_program,3,Health sciences
+gouletpelletier_2025_dt_strategies,cov_program,6,Other (please specify)
+gouletpelletier_2025_dt_strategies,cov_program,7,Psychology
+gouletpelletier_2025_dt_strategies,cov_program,9,Computer sciences
+gouletpelletier_2025_dt_strategies,cov_program,10,Management
+gouletpelletier_2025_dt_strategies,cov_program,11,Arts
+gouletpelletier_2025_dt_strategies,cov_sex,1,Man
+gouletpelletier_2025_dt_strategies,cov_sex,2,Woman
+gouletpelletier_2025_dt_strategies,cov_sex,3,I prefer not to answer.
+gouletpelletier_2025_dt_strategies,cov_social_class,1,Lower-class
+gouletpelletier_2025_dt_strategies,cov_social_class,2,Lower-middle
+gouletpelletier_2025_dt_strategies,cov_social_class,3,Middle
+gouletpelletier_2025_dt_strategies,cov_social_class,4,Upper-middle
+gouletpelletier_2025_dt_strategies,cov_social_class,5,Upper-class
+gouletpelletier_2025_dt_thoughts,cov_academic_standing,1,Full-time
+gouletpelletier_2025_dt_thoughts,cov_academic_standing,2,Part-time
+gouletpelletier_2025_dt_thoughts,cov_culture,1,"First Nation, Métis, or Inuit"
+gouletpelletier_2025_dt_thoughts,cov_culture,2,White
+gouletpelletier_2025_dt_thoughts,cov_culture,3,Black
+gouletpelletier_2025_dt_thoughts,cov_culture,4,Hispanic (latino)
+gouletpelletier_2025_dt_thoughts,cov_culture,5,Asian
+gouletpelletier_2025_dt_thoughts,cov_culture,6,Arabic
+gouletpelletier_2025_dt_thoughts,cov_culture,7,Other (please specify)
+gouletpelletier_2025_dt_thoughts,cov_gender,1,Man
+gouletpelletier_2025_dt_thoughts,cov_gender,2,Woman
+gouletpelletier_2025_dt_thoughts,cov_gender,3,You don’t have an option that applies to me. I identify as (please specify)
+gouletpelletier_2025_dt_thoughts,cov_gender,4,I prefer not to answer
+gouletpelletier_2025_dt_thoughts,cov_grade_highschool,1,A+ (90-100%)
+gouletpelletier_2025_dt_thoughts,cov_grade_highschool,2,A (85-89%)
+gouletpelletier_2025_dt_thoughts,cov_grade_highschool,3,A- (80-84%)
+gouletpelletier_2025_dt_thoughts,cov_grade_highschool,4,B+ (75-79%)
+gouletpelletier_2025_dt_thoughts,cov_grade_highschool,5,B (70-74%)
+gouletpelletier_2025_dt_thoughts,cov_grade_highschool,6,C+ (65-69%)
+gouletpelletier_2025_dt_thoughts,cov_grade_highschool,7,C (60-64%)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,1,A+ (90-100%)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,2,A (85-89%)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,3,A- (80-84%)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,4,B+ (75-79%)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,5,B (70-74%)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,6,C+ (65-69%)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,7,C (60-64%)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,8,D+ (55-59%)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,9,D (50-54)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,10,F (0-49)
+gouletpelletier_2025_dt_thoughts,cov_grade_university,11,I have not receive any grade so far.
+gouletpelletier_2025_dt_thoughts,cov_language,1,English
+gouletpelletier_2025_dt_thoughts,cov_language,2,French
+gouletpelletier_2025_dt_thoughts,cov_language,3,Other (please specify)
+gouletpelletier_2025_dt_thoughts,cov_program,1,Social sciences
+gouletpelletier_2025_dt_thoughts,cov_program,2,Natural sciences
+gouletpelletier_2025_dt_thoughts,cov_program,3,Health sciences
+gouletpelletier_2025_dt_thoughts,cov_program,6,Other (please specify)
+gouletpelletier_2025_dt_thoughts,cov_program,7,Psychology
+gouletpelletier_2025_dt_thoughts,cov_program,9,Computer sciences
+gouletpelletier_2025_dt_thoughts,cov_program,10,Management
+gouletpelletier_2025_dt_thoughts,cov_program,11,Arts
+gouletpelletier_2025_dt_thoughts,cov_sex,1,Man
+gouletpelletier_2025_dt_thoughts,cov_sex,2,Woman
+gouletpelletier_2025_dt_thoughts,cov_sex,3,I prefer not to answer.
+gouletpelletier_2025_dt_thoughts,cov_social_class,1,Lower-class
+gouletpelletier_2025_dt_thoughts,cov_social_class,2,Lower-middle
+gouletpelletier_2025_dt_thoughts,cov_social_class,3,Middle
+gouletpelletier_2025_dt_thoughts,cov_social_class,4,Upper-middle
+gouletpelletier_2025_dt_thoughts,cov_social_class,5,Upper-class
+gouletpelletier_2025_iri,cov_academic_standing,1,Full-time
+gouletpelletier_2025_iri,cov_academic_standing,2,Part-time
+gouletpelletier_2025_iri,cov_attention_check,1,Does not describe me
+gouletpelletier_2025_iri,cov_attention_check,2,Describes me a little
+gouletpelletier_2025_iri,cov_attention_check,3,Describes me well
+gouletpelletier_2025_iri,cov_attention_check,4,Describes me totally
+gouletpelletier_2025_iri,cov_culture,1,"First Nation, Métis, or Inuit"
+gouletpelletier_2025_iri,cov_culture,2,White
+gouletpelletier_2025_iri,cov_culture,3,Black
+gouletpelletier_2025_iri,cov_culture,4,Hispanic (latino)
+gouletpelletier_2025_iri,cov_culture,5,Asian
+gouletpelletier_2025_iri,cov_culture,6,Arabic
+gouletpelletier_2025_iri,cov_culture,7,Other (please specify)
+gouletpelletier_2025_iri,cov_gender,1,Man
+gouletpelletier_2025_iri,cov_gender,2,Woman
+gouletpelletier_2025_iri,cov_gender,3,You don’t have an option that applies to me. I identify as (please specify)
+gouletpelletier_2025_iri,cov_gender,4,I prefer not to answer
+gouletpelletier_2025_iri,cov_grade_highschool,1,A+ (90-100%)
+gouletpelletier_2025_iri,cov_grade_highschool,2,A (85-89%)
+gouletpelletier_2025_iri,cov_grade_highschool,3,A- (80-84%)
+gouletpelletier_2025_iri,cov_grade_highschool,4,B+ (75-79%)
+gouletpelletier_2025_iri,cov_grade_highschool,5,B (70-74%)
+gouletpelletier_2025_iri,cov_grade_highschool,6,C+ (65-69%)
+gouletpelletier_2025_iri,cov_grade_highschool,7,C (60-64%)
+gouletpelletier_2025_iri,cov_grade_university,1,A+ (90-100%)
+gouletpelletier_2025_iri,cov_grade_university,2,A (85-89%)
+gouletpelletier_2025_iri,cov_grade_university,3,A- (80-84%)
+gouletpelletier_2025_iri,cov_grade_university,4,B+ (75-79%)
+gouletpelletier_2025_iri,cov_grade_university,5,B (70-74%)
+gouletpelletier_2025_iri,cov_grade_university,6,C+ (65-69%)
+gouletpelletier_2025_iri,cov_grade_university,7,C (60-64%)
+gouletpelletier_2025_iri,cov_grade_university,8,D+ (55-59%)
+gouletpelletier_2025_iri,cov_grade_university,9,D (50-54)
+gouletpelletier_2025_iri,cov_grade_university,10,F (0-49)
+gouletpelletier_2025_iri,cov_grade_university,11,I have not receive any grade so far.
+gouletpelletier_2025_iri,cov_language,1,English
+gouletpelletier_2025_iri,cov_language,2,French
+gouletpelletier_2025_iri,cov_language,3,Other (please specify)
+gouletpelletier_2025_iri,cov_program,1,Social sciences
+gouletpelletier_2025_iri,cov_program,2,Natural sciences
+gouletpelletier_2025_iri,cov_program,3,Health sciences
+gouletpelletier_2025_iri,cov_program,6,Other (please specify)
+gouletpelletier_2025_iri,cov_program,7,Psychology
+gouletpelletier_2025_iri,cov_program,9,Computer sciences
+gouletpelletier_2025_iri,cov_program,10,Management
+gouletpelletier_2025_iri,cov_program,11,Arts
+gouletpelletier_2025_iri,cov_sex,1,Man
+gouletpelletier_2025_iri,cov_sex,2,Woman
+gouletpelletier_2025_iri,cov_sex,3,I prefer not to answer.
+gouletpelletier_2025_iri,cov_social_class,1,Lower-class
+gouletpelletier_2025_iri,cov_social_class,2,Lower-middle
+gouletpelletier_2025_iri,cov_social_class,3,Middle
+gouletpelletier_2025_iri,cov_social_class,4,Upper-middle
+gouletpelletier_2025_iri,cov_social_class,5,Upper-class
+gouletpelletier_2025_mistakes,cov_academic_standing,1,Full-time
+gouletpelletier_2025_mistakes,cov_academic_standing,2,Part-time
+gouletpelletier_2025_mistakes,cov_culture,1,"First Nation, Métis, or Inuit"
+gouletpelletier_2025_mistakes,cov_culture,2,White
+gouletpelletier_2025_mistakes,cov_culture,3,Black
+gouletpelletier_2025_mistakes,cov_culture,4,Hispanic (latino)
+gouletpelletier_2025_mistakes,cov_culture,5,Asian
+gouletpelletier_2025_mistakes,cov_culture,6,Arabic
+gouletpelletier_2025_mistakes,cov_culture,7,Other (please specify)
+gouletpelletier_2025_mistakes,cov_gender,1,Man
+gouletpelletier_2025_mistakes,cov_gender,2,Woman
+gouletpelletier_2025_mistakes,cov_gender,3,You don’t have an option that applies to me. I identify as (please specify)
+gouletpelletier_2025_mistakes,cov_gender,4,I prefer not to answer
+gouletpelletier_2025_mistakes,cov_grade_highschool,1,A+ (90-100%)
+gouletpelletier_2025_mistakes,cov_grade_highschool,2,A (85-89%)
+gouletpelletier_2025_mistakes,cov_grade_highschool,3,A- (80-84%)
+gouletpelletier_2025_mistakes,cov_grade_highschool,4,B+ (75-79%)
+gouletpelletier_2025_mistakes,cov_grade_highschool,5,B (70-74%)
+gouletpelletier_2025_mistakes,cov_grade_highschool,6,C+ (65-69%)
+gouletpelletier_2025_mistakes,cov_grade_highschool,7,C (60-64%)
+gouletpelletier_2025_mistakes,cov_grade_university,1,A+ (90-100%)
+gouletpelletier_2025_mistakes,cov_grade_university,2,A (85-89%)
+gouletpelletier_2025_mistakes,cov_grade_university,3,A- (80-84%)
+gouletpelletier_2025_mistakes,cov_grade_university,4,B+ (75-79%)
+gouletpelletier_2025_mistakes,cov_grade_university,5,B (70-74%)
+gouletpelletier_2025_mistakes,cov_grade_university,6,C+ (65-69%)
+gouletpelletier_2025_mistakes,cov_grade_university,7,C (60-64%)
+gouletpelletier_2025_mistakes,cov_grade_university,8,D+ (55-59%)
+gouletpelletier_2025_mistakes,cov_grade_university,9,D (50-54)
+gouletpelletier_2025_mistakes,cov_grade_university,10,F (0-49)
+gouletpelletier_2025_mistakes,cov_grade_university,11,I have not receive any grade so far.
+gouletpelletier_2025_mistakes,cov_language,1,English
+gouletpelletier_2025_mistakes,cov_language,2,French
+gouletpelletier_2025_mistakes,cov_language,3,Other (please specify)
+gouletpelletier_2025_mistakes,cov_program,1,Social sciences
+gouletpelletier_2025_mistakes,cov_program,2,Natural sciences
+gouletpelletier_2025_mistakes,cov_program,3,Health sciences
+gouletpelletier_2025_mistakes,cov_program,6,Other (please specify)
+gouletpelletier_2025_mistakes,cov_program,7,Psychology
+gouletpelletier_2025_mistakes,cov_program,9,Computer sciences
+gouletpelletier_2025_mistakes,cov_program,10,Management
+gouletpelletier_2025_mistakes,cov_program,11,Arts
+gouletpelletier_2025_mistakes,cov_sex,1,Man
+gouletpelletier_2025_mistakes,cov_sex,2,Woman
+gouletpelletier_2025_mistakes,cov_sex,3,I prefer not to answer.
+gouletpelletier_2025_mistakes,cov_social_class,1,Lower-class
+gouletpelletier_2025_mistakes,cov_social_class,2,Lower-middle
+gouletpelletier_2025_mistakes,cov_social_class,3,Middle
+gouletpelletier_2025_mistakes,cov_social_class,4,Upper-middle
+gouletpelletier_2025_mistakes,cov_social_class,5,Upper-class
