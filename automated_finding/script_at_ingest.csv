@@ -8152,3 +8152,8 @@ zuniga_2026_filter_filter_use,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_hedonic_attitude,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_purchase_int,core,data/zuniga_2026_beauty_filter.py,2026-12-08
 zuniga_2026_filter_skepticism,core,data/zuniga_2026_beauty_filter.py,2026-12-08
+brandes_2021_csbsitems5,cov,data/covariance/osf_brandes2021_csbs.py,2026-12-28
+brandes_2021_csbsconvergent,cov,data/covariance/osf_brandes2021_csbs.py,2026-12-28
+brandes_2021_csbsbigfive6,cov,data/covariance/osf_brandes2021_csbs.py,2026-12-28
+brandes_2021_csbscriterion,cov,data/covariance/osf_brandes2021_csbs.py,2026-12-28
+brandes_2021_csbscrossinf,cov,data/covariance/osf_brandes2021_csbs.py,2026-12-28
