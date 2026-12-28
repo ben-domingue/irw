@@ -516,7 +516,7 @@ The rules:
 
 - A table carries whichever applies, or both (words read correctly from a 200-word passage in 60 seconds). A table with `exposure_n` is a bounded count; one with only `exposure_sec` is unbounded.
 - The value belongs to the row, so it can differ by item or by person within a table. Write it on every row it applies to, even when it is the same for the whole table: a constant is what lets two tables be compared.
-- Take the value from the source or its paper, and say which in the script header. Leave the cell empty where neither states it. Never fill in a time limit because it is the usual one for the instrument.
+- Take the value from the source, its paper or its authors, and say which in the script header. Leave the cell empty where none of them states it. Never fill in a time limit because it is the usual one for the instrument.
 - Both are positive numbers, and in a table that carries either one `resp` is a non-negative integer. `irw-validate` fails a table that breaks these, or in which a `resp` exceeds its `exposure_n`.
 - These columns are for counts. Don't add them to accuracy, rating or response-time tables: `rt` is the time a person took, `exposure_sec` the time they were given.
 
