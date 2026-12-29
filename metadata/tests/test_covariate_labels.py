@@ -338,6 +338,21 @@ class CommittedPendingTest(unittest.TestCase):
             self.assertEqual({r["table"] for r in rows} & live, set(), name)
 
 
+class TwoWritersTest(unittest.TestCase):
+    """Two scripts that write one table name: only the one that built the live table counts (#4222)."""
+
+    def test_the_script_with_the_live_columns_is_used(self):
+        with tempfile.TemporaryDirectory() as d:
+            logs = Path(d)
+            for stem, covs in (("old", ["cov_a", "cov_b"]), ("new", ["cov_a", "cov_c"]), ("solo", ["cov_z"])):
+                table = "t2" if stem == "solo" else "t1"
+                (logs / f"{stem}.jsonl").write_text(json.dumps(
+                    {"ev": "write", "path": f"/x/{table}.csv", "has_item": True, "covs": {c: {} for c in covs}}) + "\n")
+            self.assertEqual(cb.other_writers(logs, {"t1": {"cov_a", "cov_b"}, "t2": {"cov_q"}}), {("new", "t1")})
+            # neither matches: nothing is dropped, so the duplicate test below still reports it
+            self.assertEqual(cb.other_writers(logs, {"t1": {"cov_x"}}), set())
+
+
 class CommittedTableTest(unittest.TestCase):
     """The CSV the repo ships, against the rules build.py promises."""
 

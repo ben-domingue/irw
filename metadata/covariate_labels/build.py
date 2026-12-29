@@ -214,6 +214,28 @@ def source_links(src, cov):
     return adj, toks
 
 
+def read_live_covs(path):
+    """{live table: the cov_* columns it ships}, from metadata.csv."""
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return {r["table"]: {v.strip() for v in r["variables"].split("|") if v.strip().startswith("cov_")}
+                for r in csv.DictReader(f)}
+
+
+def other_writers(logs, live_covs):
+    """{(script stem, table)} to ignore: two scripts write the same live table, and this one's
+    cov_* columns are not the ones the live table ships while another's are.
+
+    data/sadish_2021_covid_beliefs.py built the live table of that name; a later script
+    writes a different one under the same name, and labelling both doubled its rows (#4222)."""
+    by = {}
+    for log in logs.glob("*.jsonl"):
+        for table, w in load_log(log)[1].items():
+            if table in live_covs:
+                by.setdefault(table, {})[log.stem] = set(w["covs"]) == live_covs[table]
+    return {(b, t) for t, m in by.items() if len(m) > 1 and any(m.values())
+            for b, same in m.items() if not same}
+
+
 def load_log(path):
     reads, writes = [], {}
     with open(path, encoding="utf-8") as f:
@@ -336,7 +358,7 @@ def assess(cov, info, labels, src_counts):
     return "included", "", unlabelled
 
 
-def build(logs, live, rules, script_dir, only=None):
+def build(logs, live, rules, script_dir, only=None, skip=frozenset()):
     rows, record, flagged = [], [], []
     for log in sorted(logs.glob("*.jsonl")):
         b = log.stem
@@ -352,7 +374,7 @@ def build(logs, live, rules, script_dir, only=None):
         if not reads:
             continue  # the hook saw no labelled file opened: this log settles nothing
         for table, w in sorted(writes.items()):
-            if table not in live:
+            if table not in live or (b, table) in skip:
                 continue
             for cov, info in sorted(w["covs"].items()):
                 vals = info.get("values")
@@ -482,7 +504,10 @@ def main(argv=None):
             print(f"REVIEW: {t} {c} looks like named institutions; withheld. Add a line to institutions.csv.",
                   file=sys.stderr)
         return
-    rows, record, flagged = build(a.logs, live, rules, REPO / "data")
+    skip = other_writers(a.logs, read_live_covs(REPO / "metadata" / "metadata.csv"))
+    for b, t in sorted(skip):
+        print(f"{t}: data/{b}.py also writes this name, but with other columns than the live table; ignored")
+    rows, record, flagged = build(a.logs, live, rules, REPO / "data", skip=skip)
     add_manual(rows, record, read_manual(HERE / "manual.csv"), live)
     kept = carry_over(rows, record, read_csv(REPO / "metadata" / "covariate_labels.csv"),
                       read_csv(HERE / "coverage.csv"), live)
