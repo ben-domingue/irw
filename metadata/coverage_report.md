@@ -1,8 +1,8 @@
-# Coverage audit -- 2026-12-27
+# Coverage audit -- 2026-12-29
 
 Denominator: **18503 live tables** (18465 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
 
-**Headline:** script 98.9%, column docs 74.9%, codebook link 76.5%, item text 22.6% of core tables, 381 tables with >= 3 gaps.
+**Headline:** script 98.9%, column docs 74.9%, codebook link 85.1%, item text 22.6% of core tables, 381 tables with >= 3 gaps.
 
 ## Per dimension (active tables)
 
@@ -15,7 +15,7 @@ Denominator: **18503 live tables** (18465 after excluding 38 withdrawn). Definit
 | page | 18465 | 18465 | 0 | 100 |
 | tag_row | 15734 | 15397 | 337 | 97.9 |
 | script | 18465 | 18261 | 204 | 98.9 |
-| codebook_link | 10507 | 8041 | 2466 | 76.5 |
+| codebook_link | 11232 | 9557 | 1675 | 85.1 |
 | column_docs | 15242 | 11409 | 3833 | 74.9 |
 | data_note (info) | 18449 | 2202 | 16247 | 11.9 |
 | has_construct_name | 15734 | 15397 | 337 | 97.9 |
