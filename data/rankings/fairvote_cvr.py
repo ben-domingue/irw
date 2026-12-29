@@ -73,7 +73,10 @@ ID_COLS = {"ballotid", "index", "cast.vote.record", "cast_vote_record", "source_
            ##Washington DC 2026: the ballot's audit number and its cast vote record hash (#4153).
            "audit_number", "tabulator_cvr",
            ##Cambridge 2025: one value per ballot (#4153).
-           "id1"}
+           "id1",
+           ##New York City 2025 and the US Virgin Islands 2024 (cvr), Moab 2021 (vote): the number of the
+           ##ballot's own record (#4153).
+           "cvr", "vote"}
 ##Alaska 2026 lists, for a first choice read as ambiguous or overvoted, the names of the candidates marked.
 ##Candidate names are not stored in the tables (see Layout), so these columns are left out (#4153).
 NAME_COLS = {"rank1_ambiguous_candidates", "rank1_overvote_candidates"}

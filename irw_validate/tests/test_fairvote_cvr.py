@@ -72,6 +72,15 @@ class NewDeposits2026(unittest.TestCase):
             out, _, _ = fv.convert(src, META)
         self.assertEqual({k for r in out for k in r if k.startswith("cov_")}, {"cov_precinct"})
 
+    def test_record_numbers_are_not_covariates(self):
+        for name in ("cvr", "vote", "id1", "id3", "Unnamed..0", "Cast Vote Record", "Cast.Vote.Record"):
+            with tempfile.TemporaryDirectory() as d:
+                src = Path(d) / "Town_20261103_Council.tab"
+                with open(src, "w", newline="") as f:
+                    csv.writer(f, delimiter="\t").writerows([[name, "Precinct", "rank1"], ["7", "38", "Alpha"]])
+                out, _, _ = fv.convert(src, META)
+            self.assertEqual({k for k in out[0] if k.startswith("cov_")}, {"cov_precinct"}, name)
+
     def test_long_dc_names_fit(self):
         self.assertEqual(fv.table_name("WashingtonDC_20261103_Delegate_to_USHouse.tab"),
                          "rcv_washingtondc_20261103_delegate")
