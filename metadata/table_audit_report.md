@@ -1,11 +1,11 @@
-# IRW table-name consistency audit -- 2026-12-27
+# IRW table-name consistency audit -- 2026-12-29
 
 Ground truth: `irw::irw_list_tables(source = c("core","comp","nom","sim"))`. 
 Dictionary sheets plus automated_finding/dictionary_auto*.csv included (Public rows only).
 
 ## A. Incomplete coverage (missing >=2 sources, tag-only rows dropped -- matches metadata/04_tables.R's `zz`)
 
-Full list, aligned columns: `table_audit_report_incomplete.txt`. Same data as CSV: `table_audit_report_incomplete.csv` (255 rows). Nothing here is auto-fixed -- triage by hand.
+Full list, aligned columns: `table_audit_report_incomplete.txt`. Same data as CSV: `table_audit_report_incomplete.csv` (263 rows). Nothing here is auto-fixed -- triage by hand.
 
 | table | category | redivis | dictionary_sheet | biblio_csv | metadata_csv | tags_csv |
 |---|---|---|---|---|---|---|
@@ -33,13 +33,13 @@ Full list, aligned columns: `table_audit_report_incomplete.txt`. Same data as CS
 | cao_2026_digital_health_literacy | core |  | 1 |  |  |  |
 | diazguerra_2024_uef1 | core |  | 1 |  |  |  |
 | dvivdtws_ppmial_marcatto_2023_cwb | core |  |  | 1 |  |  |
-| hachenberger_2025_gonogo | core |  |  | 1 |  |  |
-| hachenberger_2025_stroop_bin | core |  |  | 1 |  |  |
-| hachenberger_2025_webexec | core |  |  | 1 |  |  |
-| kazarovytska_2026_ingroup_event_attribution | core |  |  | 1 |  |  |
-| kwiatkowska_2022_bemas | core |  |  | 1 |  |  |
-| liang2026_extrinsic_motivation | core |  |  | 1 |  |  |
-_...and 225 more, see the .txt or .csv._
+| gouletpelletier_2025_doubts | core |  | 1 |  |  |  |
+| gouletpelletier_2025_dt_emotions | core |  | 1 |  |  |  |
+| gouletpelletier_2025_dt_fluency | core |  | 1 |  |  |  |
+| gouletpelletier_2025_dt_originality | core |  | 1 |  |  |  |
+| gouletpelletier_2025_dt_strategies | core |  | 1 |  |  |  |
+| gouletpelletier_2025_dt_thoughts | core |  | 1 |  |  |  |
+_...and 233 more, see the .txt or .csv._
 
 ## B. Urgent -- live in Redivis, not in any local CSV yet
 
