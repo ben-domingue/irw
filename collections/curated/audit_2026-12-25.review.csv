@@ -1,0 +1,423 @@
+collection,table,verdict,reason
+bfi10,abbasi_2024_bfi,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,alshawaf_2026_bfi2s,LEAVE,Another scale or a different form (30 items; the instrument has 10)
+bfi10,amatus_cipora_2024_bfi_n,LEAVE,Another scale or a different form (8 items; the instrument has 10)
+bfi10,batool_2024_big_five,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,belyakova_2026_bfi2s,LEAVE,Another scale or a different form (30 items; the instrument has 10)
+bfi10,bfi2_zhang_2025,LEAVE,Another scale or a different form (60 items; the instrument has 10)
+bfi10,bfi_goldberg_1992_agreeableness,LEAVE,Another scale or a different form (10 items; the instrument has 10)
+bfi10,bfi_goldberg_1992_conscientiousness,LEAVE,Another scale or a different form (10 items; the instrument has 10)
+bfi10,bfi_goldberg_1992_extraversion,LEAVE,Another scale or a different form (10 items; the instrument has 10)
+bfi10,bfi_goldberg_1992_neuroticism,LEAVE,Another scale or a different form (10 items; the instrument has 10)
+bfi10,bfi_goldberg_1992_openness_to_experience,LEAVE,Another scale or a different form (10 items; the instrument has 10)
+bfi10,celik_2026_bfi,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,conner_2017_bfi,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,CV_OASIS_ODSIS_PPE_Novak_2020_BFI,LEAVE,Another scale or a different form (8 items; the instrument has 10)
+bfi10,deltarum_2026_bfi2,LEAVE,Another scale or a different form (60 items; the instrument has 10)
+bfi10,ibrahim_2015_bfi,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,jovanovic_2026_conscientiousness_bfi,LEAVE,Another scale or a different form (21 items; the instrument has 10)
+bfi10,kushnir2017_bfi,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,manolika_2021_mini_ipip,LEAVE,Another scale or a different form (20 items; the instrument has 10)
+bfi10,muffato_2023_bfi44,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,oxfordcovid_xue_2024_bfi,LEAVE,Another scale or a different form (15 items; the instrument has 10)
+bfi10,personalitychange_kramer_2025_bfi,LEAVE,Another scale or a different form (120 items; the instrument has 10)
+bfi10,qi_2025_big_five,LEAVE,Another scale or a different form (60 items; the instrument has 10)
+bfi10,robison_2026_retesting_bfi,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,RvKDCS_Romiacg_Miroshnik_2020_BFI,LEAVE,Another scale or a different form (60 items; the instrument has 10)
+bfi10,SABFI2_Gallardo_Pujol_2018_BFI,LEAVE,Another scale or a different form (60 items; the instrument has 10)
+bfi10,shan_2024_bfi_s,LEAVE,Another scale or a different form (25 items; the instrument has 10)
+bfi10,shen_2018_bfi,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,socialstereotype_hughes_2025_personality_other,LEAVE,Another scale or a different form (28 items; the instrument has 10)
+bfi10,socialstereotype_hughes_2025_personality_self,LEAVE,Another scale or a different form (28 items; the instrument has 10)
+bfi10,teq_novak_2021_bfin,LEAVE,Another scale or a different form (8 items; the instrument has 10)
+bfi10,veramendoza_2026_bfi15p,LEAVE,Another scale or a different form (15 items; the instrument has 10)
+bfi10,vermeiren_2022_bfi,LEAVE,Another scale or a different form (150 items; the instrument has 10)
+bfi10,vigl_2022_bfi2xs,LEAVE,Another scale or a different form (15 items; the instrument has 10)
+bfi10,west_2021_aggnet_bfi2_agg_neu,LEAVE,Another scale or a different form (17 items; the instrument has 10)
+bfi10,woodall_2020_bfi44,LEAVE,Another scale or a different form (44 items; the instrument has 10)
+bfi10,zhang_2026_bfi2_compassion,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+bfi10,zhang_2026_bfi2_neuroticism,LEAVE,Another scale or a different form (3 items; the instrument has 10)
+bfi10,zhang_2026_bfi2_respect,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+bfi10,zhang_2026_bfi2_responsibility,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+bfi44,alshawaf_2026_bfi2s,LEAVE,Another scale or a different form (30 items; the instrument has 44)
+bfi44,bakker_2021_bfi15,LEAVE,Another scale or a different form (15 items; the instrument has 44)
+bfi44,belyakova_2026_bfi2s,LEAVE,Another scale or a different form (30 items; the instrument has 44)
+bfi44,bfi2_zhang_2025,LEAVE,Another scale or a different form (60 items; the instrument has 44)
+bfi44,bfi_goldberg_1992_agreeableness,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,bfi_goldberg_1992_conscientiousness,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,bfi_goldberg_1992_extraversion,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,bfi_goldberg_1992_neuroticism,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,bfi_goldberg_1992_openness_to_experience,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,bhullar_2023_bfi10,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,bullock_2023_bfi10,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,c19prc_uk_mcbride_2021_bfi10,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,christensen_2017_bfi10,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,cormier_2024_personality,LEAVE,Another scale or a different form (16 items; the instrument has 44)
+bfi44,deltarum_2026_bfi2,LEAVE,Another scale or a different form (60 items; the instrument has 44)
+bfi44,doherty_2023_bfi10,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,goldberg_2018_spa_bfi_forced_choice,LEAVE,Another scale or a different form (80 items; the instrument has 44)
+bfi44,heekerens2025_bfi_extraversion,LEAVE,Another scale or a different form (2 items; the instrument has 44)
+bfi44,heekerens2025_bfi_neuroticism,LEAVE,Another scale or a different form (2 items; the instrument has 44)
+bfi44,heekerens2025_bfi_openness,LEAVE,Another scale or a different form (2 items; the instrument has 44)
+bfi44,heekerens_2025_bfi10,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,jovanovic_2026_conscientiousness_bfi,LEAVE,Another scale or a different form (21 items; the instrument has 44)
+bfi44,manolika_2021_mini_ipip,LEAVE,Another scale or a different form (20 items; the instrument has 44)
+bfi44,mendezlopez_2023_bfi10,LEAVE,Another scale or a different form (11 items; the instrument has 44)
+bfi44,meyer_2022_bfi,LEAVE,Another scale or a different form (22 items; the instrument has 44)
+bfi44,morgan_2026_music_personality_bfi,LEAVE,Another scale or a different form (30 items; the instrument has 44)
+bfi44,narcissism_schneider_2025_study2_bfi,LEAVE,Another scale or a different form (15 items; the instrument has 44)
+bfi44,offlinefriend_bigfive,LEAVE,"Right length, but nothing on record names the scale"
+bfi44,oxfordcovid_xue_2024_bfi,LEAVE,Another scale or a different form (15 items; the instrument has 44)
+bfi44,personalitychange_kramer_2025_bfi,LEAVE,Another scale or a different form (120 items; the instrument has 44)
+bfi44,psychtools_bfi,LEAVE,Another scale or a different form (25 items; the instrument has 44)
+bfi44,qi_2025_big_five,LEAVE,Another scale or a different form (60 items; the instrument has 44)
+bfi44,RvKDCS_Romiacg_Miroshnik_2020_BFI,LEAVE,Another scale or a different form (60 items; the instrument has 44)
+bfi44,SABFI2_Gallardo_Pujol_2018_BFI,LEAVE,Another scale or a different form (60 items; the instrument has 44)
+bfi44,sanchezgarcia_2025_vassip_bfi2s,LEAVE,Another scale or a different form (30 items; the instrument has 44)
+bfi44,schadelbauer_2023_bfi,LEAVE,Another scale or a different form (11 items; the instrument has 44)
+bfi44,shan_2024_bfi_s,LEAVE,Another scale or a different form (25 items; the instrument has 44)
+bfi44,socialstereotype_hughes_2025_personality_other,LEAVE,Another scale or a different form (28 items; the instrument has 44)
+bfi44,socialstereotype_hughes_2025_personality_self,LEAVE,Another scale or a different form (28 items; the instrument has 44)
+bfi44,teacherjudgements_lohmann_2026_conscientiousness,LEAVE,Another scale or a different form (4 items; the instrument has 44)
+bfi44,thiessen_2023_bfi10,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,veramendoza_2026_bfi15p,LEAVE,Another scale or a different form (15 items; the instrument has 44)
+bfi44,vermeiren_2022_bfi,LEAVE,Another scale or a different form (150 items; the instrument has 44)
+bfi44,vigl_2022_bfi2xs,LEAVE,Another scale or a different form (15 items; the instrument has 44)
+bfi44,west_2021_aggnet_bfi2_agg_neu,LEAVE,Another scale or a different form (17 items; the instrument has 44)
+bfi44,yamada_2021_covidistress_bffagr,LEAVE,Another scale or a different form (3 items; the instrument has 44)
+bfi44,yamada_2021_covidistress_bffcon,LEAVE,Another scale or a different form (3 items; the instrument has 44)
+bfi44,yamada_2021_covidistress_bffext,LEAVE,Another scale or a different form (3 items; the instrument has 44)
+bfi44,yamada_2021_covidistress_bffneu,LEAVE,Another scale or a different form (3 items; the instrument has 44)
+bfi44,yamada_2021_covidistress_bffope,LEAVE,Another scale or a different form (3 items; the instrument has 44)
+bfi44,zhang_2019_bfi10,LEAVE,Another scale or a different form (10 items; the instrument has 44)
+bfi44,zhang_2026_bfi2_compassion,LEAVE,Another scale or a different form (4 items; the instrument has 44)
+bfi44,zhang_2026_bfi2_neuroticism,LEAVE,Another scale or a different form (3 items; the instrument has 44)
+bfi44,zhang_2026_bfi2_respect,LEAVE,Another scale or a different form (4 items; the instrument has 44)
+bfi44,zhang_2026_bfi2_responsibility,LEAVE,Another scale or a different form (4 items; the instrument has 44)
+bfi44,zheng_2017_personality,LEAVE,Another scale or a different form (40 items; the instrument has 44)
+brief_cope,ashida_2021_kinki_coping,LEAVE,Another scale or a different form (7 items; the instrument has 28)
+brief_cope,choy_2022_resilience,LEAVE,Another scale or a different form (4 items; the instrument has 28)
+brief_cope,ehealth_rioux_2025_abiliti,LEAVE,Another scale or a different form (14 items; the instrument has 28)
+brief_cope,gori_2020_cope,LEAVE,Another scale or a different form (60 items; the instrument has 28)
+brief_cope,HEARD_Roch_2022_COPE,LEAVE,Another scale or a different form (24 items; the instrument has 28)
+cesd,goldberg_2018_bri_feel,LEAVE,Another scale or a different form (24 items; the instrument has 20)
+cesd,jeon_2019_cesd10,LEAVE,Another scale or a different form (10 items; the instrument has 20)
+cesd,sabrina_2026_cesd10,LEAVE,Another scale or a different form (10 items; the instrument has 20)
+cesd,weida_2020_cesd10,LEAVE,Another scale or a different form (10 items; the instrument has 20)
+continuous_response,aksoy_2026_pets,ADD,0-100 rating
+continuous_response,bailon_2020_covidaffect,ADD,"sliders, -50 to 50 for valence"
+continuous_response,bratzke_2019_reproduction_e1,ADD,duration reproduction
+continuous_response,bratzke_2019_reproduction_e2,ADD,duration reproduction
+continuous_response,camic_2021_cws,ADD,0-100 rating
+continuous_response,christensen_2017_unethical,ADD,0-100 rating
+continuous_response,claudy_2022_procedure_judgments,ADD,slider
+continuous_response,dejonckheere_2018_esm_affect,ADD,0-100 rating
+continuous_response,dora_2024_selfcontrol_demands,ADD,0-100 rating
+continuous_response,frantz_2021_mood,ADD,0-100 rating
+continuous_response,hachenberger_2025_webexec_main,ADD,0-100 rating
+continuous_response,hachenberger_2025_webexec_pilot,ADD,0-100 rating
+continuous_response,himmelstein_2025_bin_probability,ADD,"probability forecast, 0-100"
+continuous_response,himmelstein_2025_binary_probability,ADD,"probability forecast, 0-100"
+continuous_response,hoebeke_2022_rumination,ADD,0-100 rating
+continuous_response,karlsson_2023_climate_risk,ADD,0-100 rating
+continuous_response,keller_2016_odor_ratings,ADD,0-100 rating
+continuous_response,kloft_2024_conscientiousness_drs,ADD,dual-range slider; each bound is an item
+continuous_response,kloft_2024_conscientiousness_vas,ADD,1-101 visual analogue slider
+continuous_response,kloft_2024_extraversion_drs,ADD,dual-range slider; each bound is an item
+continuous_response,kloft_2024_extraversion_vas,ADD,1-101 visual analogue slider
+continuous_response,mavromoustakos_2016_probability_scale,ADD,0-100 rating
+continuous_response,mendes_2019_snycq,ADD,0-100 rating
+continuous_response,pilch_2021_preventive_vas,ADD,0-100 rating
+continuous_response,ringhand_2024_ccam_importance,ADD,0-100 rating
+continuous_response,risticdedic_2025_dhq_currentstate,ADD,0-100 rating
+continuous_response,risticdedic_2025_dhq_expectation,ADD,0-100 rating
+continuous_response,risticdedic_2025_dhq_importance,ADD,0-100 rating
+continuous_response,suarezpinilla_2019_videos,ADD,duration estimate
+continuous_response,talaifar_2025_study2_plp,ADD,"slider, -100 to 100"
+continuous_response,weil_2023_covid_risk,ADD,0-100 rating
+continuous_response,west_2020_feeling_thermometer,ADD,0-100 rating
+continuous_response,williams_2019_estimation,ADD,duration estimate
+continuous_response,xiang_2021_numerosity,ADD,typed estimate of number
+continuous_response,zhang_2020_trait_creativity_mood,ADD,0-100 rating
+continuous_response,blotner_2026_svo,LEAVE,Search word only; does not fit the definition
+continuous_response,bock_2025_responsibility,LEAVE,Search word only; does not fit the definition
+continuous_response,caselli_2023_abc,LEAVE,Search word only; does not fit the definition
+continuous_response,celikbas_2022_bpi,LEAVE,Search word only; does not fit the definition
+continuous_response,celikbas_2022_mcq30,LEAVE,Search word only; does not fit the definition
+continuous_response,celikbas_2022_pcs,LEAVE,Search word only; does not fit the definition
+continuous_response,celikbas_2022_pmq,LEAVE,Search word only; does not fit the definition
+continuous_response,conner_2017_vitality,LEAVE,Search word only; does not fit the definition
+continuous_response,dejesus_2017_womac,LEAVE,Search word only; does not fit the definition
+continuous_response,favero_2020_covid_attitudes,LEAVE,Search word only; does not fit the definition
+continuous_response,favero_2020_social_distancing,LEAVE,Search word only; does not fit the definition
+continuous_response,fireservice_2025_demand_emotional,LEAVE,Search word only; does not fit the definition
+continuous_response,fireservice_2025_demand_interpersonal,LEAVE,Search word only; does not fit the definition
+continuous_response,fireservice_2025_demand_physical,LEAVE,Search word only; does not fit the definition
+continuous_response,fireservice_2025_demand_structural,LEAVE,Search word only; does not fit the definition
+continuous_response,fireservice_2025_demand_time,LEAVE,Search word only; does not fit the definition
+continuous_response,germann_2026_national_identity,LEAVE,Stored in 11 steps
+continuous_response,heekerens_2025_des,LEAVE,Stored in 11 steps
+continuous_response,himmelstein_2025_quantile_forecasts,LEAVE,Forecasts in different units; borderline
+continuous_response,jaquiery_2018_dots,LEAVE,Search word only; does not fit the definition
+continuous_response,lena_2025_rmdq_albanian,LEAVE,Search word only; does not fit the definition
+continuous_response,lin_2026_sport_participation,LEAVE,Search word only; does not fit the definition
+continuous_response,menghini_2023_mdmq,LEAVE,Search word only; does not fit the definition
+continuous_response,neuroqolw2_eq5d,LEAVE,Search word only; does not fit the definition
+continuous_response,neuroqolw2_ped_eq5d,LEAVE,Search word only; does not fit the definition
+continuous_response,neuroqolw2_ped_eq5d_proxy,LEAVE,Search word only; does not fit the definition
+continuous_response,song_2026_irs_achievement,LEAVE,Search word only; does not fit the definition
+continuous_response,song_2026_irs_attention,LEAVE,Search word only; does not fit the definition
+continuous_response,song_2026_irs_confidence,LEAVE,Search word only; does not fit the definition
+continuous_response,song_2026_irs_learning_atmosphere,LEAVE,Search word only; does not fit the definition
+continuous_response,song_2026_irs_learning_support,LEAVE,Search word only; does not fit the definition
+continuous_response,song_2026_irs_participation,LEAVE,Search word only; does not fit the definition
+continuous_response,song_2026_irs_peer_interaction,LEAVE,Search word only; does not fit the definition
+continuous_response,song_2026_irs_teacher_interaction,LEAVE,Search word only; does not fit the definition
+dass21,dassean_2025_bsmas,LEAVE,Another scale or a different form (6 items; the instrument has 21)
+dass21,tornoczky_2026_panas,LEAVE,Another scale or a different form (20 items; the instrument has 21)
+dass21,tornoczky_2026_swls,LEAVE,Another scale or a different form (5 items; the instrument has 21)
+dass21,tornoczky_2026_who5,LEAVE,Another scale or a different form (5 items; the instrument has 21)
+erq,teriba_2026_emotion_regulation,ADD,name
+erq,bakirdemir_2020_cerq,LEAVE,Another scale or a different form (36 items; the instrument has 10)
+erq,dagdelen_2026_ierq,LEAVE,Another scale or a different form (20 items; the instrument has 10)
+erq,depue_2023_cerq,LEAVE,Another scale or a different form (18 items; the instrument has 10)
+erq,domaradzka_2018_cerq,LEAVE,Another scale or a different form (36 items; the instrument has 10)
+erq,ecps_sahm_2024_distrust,LEAVE,Another scale or a different form (13 items; the instrument has 10)
+erq,ecps_sahm_2024_dtl,LEAVE,Another scale or a different form (11 items; the instrument has 10)
+erq,ecps_sahm_2024_ia,LEAVE,Another scale or a different form (7 items; the instrument has 10)
+erq,ecps_sahm_2024_identity,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+erq,ecps_sahm_2024_moral,LEAVE,Another scale or a different form (11 items; the instrument has 10)
+erq,ecps_sahm_2024_sscd,LEAVE,Another scale or a different form (24 items; the instrument has 10)
+erq,ecps_sahm_2024_stress,LEAVE,Another scale or a different form (28 items; the instrument has 10)
+erq,ecps_sahm_2024_support,LEAVE,Another scale or a different form (3 items; the instrument has 10)
+erq,ecps_sahm_2024_trust,LEAVE,Another scale or a different form (7 items; the instrument has 10)
+erq,ecps_sahm_2024_vaccine,LEAVE,Another scale or a different form (7 items; the instrument has 10)
+erq,floreskanter_2021_cerq,LEAVE,Another scale or a different form (36 items; the instrument has 10)
+erq,lopezodar_2025_berq,LEAVE,Another scale or a different form (20 items; the instrument has 10)
+erq,van_beveren_2019_feelkj,LEAVE,Another scale or a different form (90 items; the instrument has 10)
+erq,yang_2026_pars3,LEAVE,Another scale or a different form (3 items; the instrument has 10)
+erq,yang_2026_rrs,LEAVE,Another scale or a different form (22 items; the instrument has 10)
+erq,yang_2026_stress_response,LEAVE,Another scale or a different form (32 items; the instrument has 10)
+gad7,bitew_2020_anxiety,ADD,name; partial: 6/7 items
+gad7,gilbert_meta_92,ADD,"name; 7 items, tag names the GAD"
+gad7,drain_2019_phq9,LEAVE,Another scale or a different form (9 items; the instrument has 7)
+gad7,gad_BrummerHoffman_2021,LEAVE,Another scale or a different form (35 items; the instrument has 7)
+gad7,matarboumosleh_2017_gad2,LEAVE,Another scale or a different form (2 items; the instrument has 7)
+gad7,muller_2024_phq9,LEAVE,Another scale or a different form (9 items; the instrument has 7)
+gad7,suicide_reinbergs_2025_gad,LEAVE,Another scale or a different form (2 items; the instrument has 7)
+gse,ali_2026_gses,ADD,name
+gse,kolanska_stronka_2026_gses,ADD,name
+gse,lam_2015_gses,ADD,supplied
+gse,li_2023_self_efficacy,ADD,name
+gse,lochmannova_2026_self_efficacy,ADD,name
+gse,oanh_2024_gses,ADD,name
+gse,pugliese_2023_gses,ADD,name
+gse,sierakowska_2022_gses,ADD,name
+gse,wang_2026_gses,ADD,name
+gse,auerswald_2024_online_learning,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+gse,bhullar_2023_self_efficacy,LEAVE,Another scale or a different form (11 items; the instrument has 10)
+gse,kermen_2019_self_efficacy,LEAVE,Another scale or a different form (17 items; the instrument has 10)
+gse,kuswinardi_2025_self_efficacy,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+gse,losada_2026_general_self_efficacy,LEAVE,Another scale or a different form (6 items; the instrument has 10)
+gse,mendezlopez_2023_gses12,LEAVE,Another scale or a different form (12 items; the instrument has 10)
+gse,soderberg_2024_general_selfefficacy,LEAVE,Another scale or a different form (5 items; the instrument has 10)
+gse,song_2026_self_efficacy,LEAVE,Items adapted to student life
+isi,bando_2026_ais,LEAVE,Another scale or a different form (8 items; the instrument has 7)
+lexical_decision,adelman_2014_fpp_vocab,LEAVE,Search word only; does not fit the definition
+lotr,lam_2015_clotr,ADD,name; scored items: 6/10
+lotr,abdollahi_2023_job_burnout,LEAVE,Another scale or a different form (22 items; the instrument has 10)
+lotr,comeau_2015_energy_source_knowledge,LEAVE,Another scale or a different form (11 items; the instrument has 10)
+lotr,comeau_2015_home_energy_knowledge,LEAVE,Another scale or a different form (5 items; the instrument has 10)
+lotr,corbelli_2026_ema_positivity,LEAVE,Another scale or a different form (7 items; the instrument has 10)
+lotr,courbiere_2020_mar_couple,LEAVE,Another scale or a different form (10 items; the instrument has 10)
+lotr,courbiere_2020_mar_physical,LEAVE,Another scale or a different form (12 items; the instrument has 10)
+lotr,courbiere_2020_mar_social,LEAVE,Another scale or a different form (11 items; the instrument has 10)
+lotr,degirolamo_2022_optimism_selfworth,LEAVE,Another scale or a different form (8 items; the instrument has 10)
+lotr,depue_2023_subjcog,LEAVE,Another scale or a different form (8 items; the instrument has 10)
+lotr,elson_2024_tmdlqi,LEAVE,Another scale or a different form (10 items; the instrument has 10)
+lotr,frantz_2021_env_norms,LEAVE,Another scale or a different form (19 items; the instrument has 10)
+lotr,greenhough_2021_tri2,LEAVE,Another scale or a different form (10 items; the instrument has 10)
+lotr,hung_2026e_mindset,LEAVE,Another scale or a different form (8 items; the instrument has 10)
+lotr,koc_2026_psycap,LEAVE,Another scale or a different form (24 items; the instrument has 10)
+lotr,kuhlmann_2021_schiphol_worries,LEAVE,Another scale or a different form (9 items; the instrument has 10)
+lotr,li_2017_phq15,LEAVE,Another scale or a different form (15 items; the instrument has 10)
+lotr,lochmannova_2026_restorativeness,LEAVE,Another scale or a different form (11 items; the instrument has 10)
+lotr,lorenz_2016_optimism1,LEAVE,Another scale or a different form (5 items; the instrument has 10)
+lotr,lu_2026_optimism,LEAVE,Another scale or a different form (23 items; the instrument has 10)
+lotr,neubauer_2021_paco_worry,LEAVE,Another scale or a different form (5 items; the instrument has 10)
+lotr,paraguay_2021_women_justification,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+lotr,pellerin2020_cpc_optimism,LEAVE,Another scale or a different form (3 items; the instrument has 10)
+lotr,perez_fuentes_2020_affect_balance,LEAVE,Another scale or a different form (18 items; the instrument has 10)
+lotr,pimchangthong_2026_tech_readiness,LEAVE,Another scale or a different form (13 items; the instrument has 10)
+lotr,rosli_2025_technology_optimism,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+lotr,shen_2026_cdrisc,LEAVE,Another scale or a different form (25 items; the instrument has 10)
+lotr,smith_2022_negative_partisan,LEAVE,Another scale or a different form (5 items; the instrument has 10)
+lotr,wasike_2026_signal_detection,LEAVE,Another scale or a different form (10 items; the instrument has 10)
+lotr,yi_2019_heritage_place_attachment,LEAVE,Another scale or a different form (6 items; the instrument has 10)
+lotr,zhang_2015_phq13,LEAVE,Another scale or a different form (13 items; the instrument has 10)
+lotr,zhou_2024_eq5dy3l_proxy,LEAVE,Another scale or a different form (5 items; the instrument has 10)
+lotr,zhou_2024_eq5dy3l_self,LEAVE,Another scale or a different form (5 items; the instrument has 10)
+mental_rotation,ccapsvtskhpacr_mercedes_2023_beck,LEAVE,Search word only; does not fit the definition
+mental_rotation,ccapsvtskhpacr_mercedes_2023_hada,LEAVE,Search word only; does not fit the definition
+mental_rotation,ccapsvtskhpacr_mercedes_2023_physical,LEAVE,Search word only; does not fit the definition
+mental_rotation,ccapsvtskhpacr_mercedes_2023_sf,LEAVE,Search word only; does not fit the definition
+mental_rotation,ccapsvtskhpacr_mercedes_2023_tsk,LEAVE,Search word only; does not fit the definition
+mspss,jeilani_2024_social_support,ADD,name; subscale: friends (4/12)
+mspss,jeilani_2024_social_support_family,ADD,name; subscale: family (4/12)
+mspss,dudasova_2021_social_support,LEAVE,"Right length, but nothing on record names the scale"
+mspss,eammi_grahe_2018_support,LEAVE,"Right length, but nothing on record names the scale"
+mspss,wesselmann_2018_msp,LEAVE,Another scale or a different form (14 items; the instrument has 12)
+mspss,zheng_2017_psss,LEAVE,"Right length, but nothing on record names the scale"
+panas,perez_fuentes_2020_affect_balance,LEAVE,Another scale or a different form (18 items; the instrument has 20)
+panas,wu2021_affect,LEAVE,Another scale or a different form (14 items; the instrument has 20)
+pcl5,dussel_2022_pcl,LEAVE,Another scale or a different form (17 items; the instrument has 20)
+pcl5,dussel_2022_pcl17,LEAVE,Another scale or a different form (17 items; the instrument has 20)
+pcl5,guo_2015_pcl,LEAVE,Another scale or a different form (17 items; the instrument has 20)
+pcl5,mpsycho_wenchuan,LEAVE,Another scale or a different form (17 items; the instrument has 20)
+pcl5,west_2022_psychnet_pclsv,LEAVE,"Psychopathy Checklist, not the PTSD Checklist"
+phq9,ALSECYPIAMH_WU_2022_PHQ,LEAVE,Another scale or a different form (2 items; the instrument has 9)
+phq9,auerswald_2024_online_learning,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,baseke_2026_phq8,LEAVE,Another scale or a different form (8 items; the instrument has 9)
+phq9,brederecke_2020_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,brederecke_2020_sis,LEAVE,Another scale or a different form (11 items; the instrument has 9)
+phq9,c19prc_uk_mcbride_2021_phq15,LEAVE,Another scale or a different form (14 items; the instrument has 9)
+phq9,castagnetto_2024_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,chinvararak_2021_phq15,LEAVE,Another scale or a different form (15 items; the instrument has 9)
+phq9,cormier_2024_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,cunha_2026_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,ding_2026_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,drain_2019_gad7,LEAVE,Another scale or a different form (7 items; the instrument has 9)
+phq9,figueroaquinones_2026_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,galanis_2025_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,heekerens2025_phq,LEAVE,Another scale or a different form (8 items; the instrument has 9)
+phq9,kasparek_2025_phq8,LEAVE,PHQ-8 items; the definition leaves out the PHQ-8
+phq9,li_2017_phq15,LEAVE,Another scale or a different form (15 items; the instrument has 9)
+phq9,lin_2023_phq15,LEAVE,Another scale or a different form (13 items; the instrument has 9)
+phq9,lischer_2021_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,marian_2023_gad,LEAVE,Another scale or a different form (8 items; the instrument has 9)
+phq9,marian_2023_thoughts,LEAVE,Another scale or a different form (13 items; the instrument has 9)
+phq9,matarboumosleh_2017_phq2,LEAVE,Another scale or a different form (2 items; the instrument has 9)
+phq9,muller_2024_gad7,LEAVE,Another scale or a different form (7 items; the instrument has 9)
+phq9,narcissism_schneider_2025_study2_phq,LEAVE,Another scale or a different form (15 items; the instrument has 9)
+phq9,nepal_2024_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,perez_vasquez_2026_paykel,LEAVE,Another scale or a different form (5 items; the instrument has 9)
+phq9,phq_BrummerHoffman_2021,LEAVE,Another scale or a different form (45 items; the instrument has 9)
+phq9,reinwarth_2023_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,ruck_2026_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,thoma_2018_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,villarrealzegarra_2025_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,zara_2024_phq4,LEAVE,Another scale or a different form (4 items; the instrument has 9)
+phq9,zhang_2015_phq13,LEAVE,Another scale or a different form (13 items; the instrument has 9)
+pss10,nihtbnorm_perceived_stress,ADD,"name; NIH Toolbox adult form, 10 items"
+pss10,aljabry_2026_pss4,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,amiot_2022_pss14,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,auerswald_2024_online_learning,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,bakirdemir_2020_pss,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,cormier_2024_pss4,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,danielgonzalez_2020_pss,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,eammi_grahe_2018_stress,LEAVE,"Right length, but nothing on record names the scale"
+pss10,ecps_sahm_2024_stress,LEAVE,Another scale or a different form (28 items; the instrument has 10)
+pss10,enders_2022_pss4,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,fernandeztalaverano_2026_pss,LEAVE,Another scale or a different form (5 items; the instrument has 10)
+pss10,figalova_2021_bdi,LEAVE,Another scale or a different form (21 items; the instrument has 10)
+pss10,figalova_2021_pss,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,figalova_2021_stai_state,LEAVE,Another scale or a different form (20 items; the instrument has 10)
+pss10,figalova_2021_stai_trait,LEAVE,Another scale or a different form (20 items; the instrument has 10)
+pss10,hellstrom_2019_pss14,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,huang_2025_perceived_social_support,LEAVE,Another scale or a different form (12 items; the instrument has 10)
+pss10,islam_2021_pss4,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,johansson-swedish-pss-rasch-analysis-2024,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,kabir_2021_elearning_stress,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,kfcovid_pss_Li2020,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,lukita_2026_social_support,LEAVE,Another scale or a different form (12 items; the instrument has 10)
+pss10,makowska_2023_pss4,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,manylabs3_ebersole_2016_stress,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,nihtbnorm_perceived_stress_13_17,LEAVE,Another scale or a different form (9 items; the instrument has 10)
+pss10,nihtbnorm_perceived_stress_proxy_8_12,LEAVE,Another scale or a different form (9 items; the instrument has 10)
+pss10,oxfordcovid_xue_2024_pss,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,su_2024_pss14,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,szabo_2025_pss4,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+pss10,upoma_2026_pss,LEAVE,Items reworded
+pss10,vicens_2021_pss,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,yan_2022_academic_involution,LEAVE,Another scale or a different form (15 items; the instrument has 10)
+pss10,yan_2022_anxiety,LEAVE,Another scale or a different form (7 items; the instrument has 10)
+pss10,yan_2022_need_for_closure,LEAVE,Another scale or a different form (15 items; the instrument has 10)
+pss10,zhou_2024_pssqol_impact,LEAVE,Another scale or a different form (14 items; the instrument has 10)
+pss10,zhou_2024_pssqol_symptoms,LEAVE,Another scale or a different form (30 items; the instrument has 10)
+psychophysics,motion,ADD,random-dot motion discrimination
+psychophysics,rr98_accuracy,ADD,luminosity discrimination
+rses,huisa_2026_rosenberg,ADD,name
+rses,li_2025_self_esteem,ADD,name
+rses,sun_2018_self_esteem,ADD,name; answered on a 1-7 scale
+rses,bateman_2026_prse,LEAVE,Reworded: every item rewritten positively
+rses,chen2025_self_esteem,LEAVE,"Right length, but nothing on record names the scale"
+rses,ehealth_rioux_2025_rse,LEAVE,Another scale or a different form (11 items; the instrument has 10)
+rses,gwen_2025_self_esteem,LEAVE,Another scale or a different form (2 items; the instrument has 10)
+rses,orsini_2018_self_esteem,LEAVE,Source does not name the scale
+rses,sun_2018_trust,LEAVE,Another scale or a different form (4 items; the instrument has 10)
+rses,turpochaparro_2026_self_esteem,LEAVE,"Right length, but nothing on record names the scale"
+sd3,sariyska_2019_dark_triad,ADD,supplied
+sd3,blotner_2023_sd4_germany,LEAVE,Another scale or a different form (28 items; the instrument has 27)
+sd3,blotner_2023_sd4_usa,LEAVE,Another scale or a different form (28 items; the instrument has 27)
+sd3,clemente_2024_sd4,LEAVE,Another scale or a different form (28 items; the instrument has 27)
+sd3,sanchezgarcia_2025_sd4,LEAVE,Another scale or a different form (28 items; the instrument has 27)
+sd3,sd4_silvia_2025,LEAVE,Another scale or a different form (28 items; the instrument has 27)
+stimulus_norms,psa001_jones_2021_face_traits,ADD,120 faces rated on 13 traits
+swls,argentina_2012_aging_satisfaction,ADD,name
+swls,goldberg_2018_sdv_happy,ADD,name
+swls,kern_2021_life_satisfaction,ADD,name; partial: 4/5 items
+swls,lv_2021_life_satisfaction,ADD,name
+swls,medvedev_2018_sl,ADD,name
+swls,sun_2026_life_satisfaction,ADD,name
+swls,umoru_2026_life_satisfaction,ADD,"name; adapted, answered on a 1-5 scale"
+swls,koksal_2023_life_satisfaction,LEAVE,"Right length, but nothing on record names the scale"
+swls,kotsou_2016_life_satisfaction,LEAVE,"Right length, but nothing on record names the scale"
+swls,nguyen_2024_place_satisfaction,LEAVE,Another scale or a different form (4 items; the instrument has 5)
+swls,sahin_2026_life_satisfaction,LEAVE,"Right length, but nothing on record names the scale"
+swls,spain_2011_immigrant_satisfaction,LEAVE,Another scale or a different form (7 items; the instrument has 5)
+swls,spain_2014_family_satisfaction,LEAVE,Another scale or a different form (10 items; the instrument has 5)
+swls,spain_2014_volunteering_satisfaction,LEAVE,Another scale or a different form (12 items; the instrument has 5)
+swls,spain_2016_pain_wellbeing,LEAVE,Another scale or a different form (7 items; the instrument has 5)
+swls,wellbeing_kocar_2025_ls,LEAVE,Source does not name the scale
+tipi,deryahanoglu_2024_big5_10,LEAVE,"Right length, but nothing on record names the scale"
+tipi,galindo_2026_personality,LEAVE,"Ten Big Five descriptors, not clearly the TIPI"
+tipi,jackson_2017_big_five,LEAVE,"Right length, but nothing on record names the scale"
+trials,nihtbnorm_dccs,ADD,task switching (card sort)
+trials,nihtbnorm_flanker,ADD,flanker
+trials,robison_2026_retesting_ls,ADD,letter span
+trials,robison_2026_retesting_ns,ADD,number span
+trials,adelman_2014_fpp_vocab,LEAVE,Search word only; does not fit the definition
+trials,brysbaert_2014_concreteness,LEAVE,Search word only; does not fit the definition
+trials,himmelstein-admc_raw-2025,LEAVE,Fixed-item decision-making battery
+trials,lynott_2020_sensorimotor,LEAVE,Search word only; does not fit the definition
+ucla_ls,gerbig_2023_ucla,ADD,name
+ucla_ls,shiota_2026_loneliness,ADD,name
+ucla_ls,siguenza_2025_ucla,ADD,name
+ucla_ls,talarowska_dublicka_2026_ucla,ADD,name
+ucla_ls,yuan_2024_ucla,ADD,supplied
+ucla_ls,adamczyk_2022_selsa,LEAVE,Another scale or a different form (5 items; the instrument has 20)
+ucla_ls,c19prc_uk_mcbride_2021_loneliness,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,castagnetto_2024_selsa,LEAVE,Another scale or a different form (15 items; the instrument has 20)
+ucla_ls,chen2022_cls,LEAVE,Another scale or a different form (16 items; the instrument has 20)
+ucla_ls,chen_2026_clubs_ucla_loneliness,LEAVE,Another scale or a different form (7 items; the instrument has 20)
+ucla_ls,delacruzvaldiviano_2024_djgls,LEAVE,Another scale or a different form (11 items; the instrument has 20)
+ucla_ls,dopmeijer_2022_loneliness,LEAVE,Another scale or a different form (11 items; the instrument has 20)
+ucla_ls,euls_2022_djg,LEAVE,Another scale or a different form (6 items; the instrument has 20)
+ucla_ls,euls_2022_ucla,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,galindo_2023_loneliness,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,gan_2015_ucla_loneliness,LEAVE,Another scale or a different form (8 items; the instrument has 20)
+ucla_ls,jutte_2024_loneliness,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,lavallee_2019_loneliness,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,lee_2026_loneliness,LEAVE,Another scale or a different form (11 items; the instrument has 20)
+ucla_ls,loneliness_mudfold,LEAVE,Another scale or a different form (11 items; the instrument has 20)
+ucla_ls,mhscdc_fried_2020_loneliness,LEAVE,Another scale or a different form (5 items; the instrument has 20)
+ucla_ls,reinwarth_2023_loneliness3,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,ren_2024_loneliness,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,sanchezmoreno_2024_loneliness,LEAVE,Another scale or a different form (6 items; the instrument has 20)
+ucla_ls,sevim_2026_djgls,LEAVE,Another scale or a different form (11 items; the instrument has 20)
+ucla_ls,song_2026_loneliness,LEAVE,Another scale or a different form (8 items; the instrument has 20)
+ucla_ls,tuason_2021_loneliness_emotional,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,tuason_2021_loneliness_social,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,ucla_BrummerHoffman_2021,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,yamada_2021_covidistress_slon3,LEAVE,Another scale or a different form (3 items; the instrument has 20)
+ucla_ls,yang_2025_ucla3,LEAVE,Another scale or a different form (3 items; the instrument has 20)

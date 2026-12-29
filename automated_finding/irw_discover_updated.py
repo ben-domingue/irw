@@ -219,6 +219,25 @@ TRANSLATED_TERMS_LATIN = [
     "veerkracht", "levenskwaliteit", "eenzaamheid", "burn-out", "intelligentie",
     "vaardigheidstoets*", "leerlingtoets*",
     "ruwe data", "primaire data",
+    # pt (2026-12-26, with id/tr/pl: first searches in these languages)
+    "questionário*", "psicométric*", "escala de", "autorrelato", "análise fatorial",
+    "depressão", "ansiedade", "autoestima", "bem-estar", "personalidade",
+    "motivação", "resiliência", "qualidade de vida", "solidão", "esgotamento",
+    "inteligência", "satisfação", "autoeficácia", "estresse", "letramento",
+    "desempenho escolar", "compreensão leitora", "dados brutos",
+    "dados primários", "respostas ao", "respondentes",
+    # id
+    "kuesioner", "angket", "psikometri*", "skala likert", "kecemasan", "depresi",
+    "kesejahteraan psikologis", "motivasi", "kepuasan", "kepribadian",
+    "efikasi diri", "resiliensi", "kualitas hidup", "kesepian", "literasi",
+    "kecerdasan emosional", "hasil belajar", "minat beli", "responden",
+    "data mentah", "data primer", "tabulasi data", "data penelitian",
+    # tr
+    "anket*", "ölçeği", "ölçeğinin", "psikometrik", "depresyon", "kaygı", "öz yeterlik",
+    # pl
+    "kwestionariusz*", "ankiet*", "psychometrycz*", "skala depresji", "skala lęku",
+    # ru
+    "опросник*", "анкет*", "психометрич*", "тревожност*", "депресси*",
 ]
 # Scripts with no word boundaries (\b never fires between two CJK/Arabic
 # characters, so these must be matched as bare substrings).

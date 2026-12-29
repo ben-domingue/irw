@@ -1,5 +1,117 @@
 # IRW Automated Finding — TODO
 
+## Repos sweep 2026-12-27k (mode 3, 119 terms, #4100) -- search only, leads kept for later
+
+- [ ] Work the 103 `unworked` rows of `leads/repos_leads_2026-12-27k.csv`. Ben asked on 2026-12-27 to keep them for later work, apart from the uploads of that day. 80 or so were opened by triage; the rest say in `note` why they were not read.
+- [ ] Search the terms that DataCite (12) or Zenodo (8) did not answer, and all 119 on Harvard Dataverse (`search_terms_log.csv`, 2026-12-27, `not_searched=`).
+- [ ] 21 rows added to `human_review/human_review_zenodo_2026-12-27.csv`.
+
+## Reopened Dataverse deposits 2026-12-26u (#4100) — 142 tables, 18 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26u). CSVs in `~/irw-wt/sweep-1226e/automated_finding/` (`irw_output/`, `itemtext_output/` and their `batch2`, `batch3` folders) on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] Uploaded 2026-12-26 and 2026-12-27 by Claude: 142 tables (item_response_warehouse_15 draft) and 18 item text tables (irw_text_4 draft), row counts verified.
+- [x] Published by Ben 2026-12-27: shard 14 (v1.1, 988 tables), shard 15 (v1.0, 988), shard 16 (v1.0, 565), irw_text_4 (v1.25, 941).
+- [x] Statistics Canada literacy test of 1989 (doi:10.5683/SP3/QTOJLZ): left out for now (ben-domingue, 2026-12-26). The record states the Statistics Canada Open Licence and also Data Liberation Initiative conditions.
+- [ ] 57 `unworked` rows in `leads/repos_leads_2026-12-26e.csv`: 40 Mendeley files and 11 Dataverse files need a person with a browser.
+- [x] Item-text issues page: one entry for the 11 `fouqueray_2024_*` tables (sentence in `public_note`). Done 2026-12-27 (datapages/irw#536).
+
+## Backlog 2026-12-26p, q, r, s and t, 2026-12-27, 27b, 27c, 27d, 27e and 27f (#4100) -- 1,411 tables, 243 item text tables
+
+Write-ups in `BATCH_LOG.md`. CSVs in `~/irw-wt/leads-1226b/automated_finding/runs/pending12/` and `runs/pending13/` and `runs/pending14/` and `runs/pending15/` and `runs/pending16/` and `runs/pending17/` `runs/pending18/`, `runs/pending19/`, `runs/pending20/`, `runs/pending21/` and `runs/pending22/` on Ben's machine; every script rebuilds its tables from the article's files.
+
+- [x] 1,411 tables uploaded 2026-12-27: 846 to the item_response_warehouse_15 draft (142 -> 988: 26q, r, s, t, 12-27, 27c) and 565 to the item_response_warehouse_16 draft (0 -> 565: 26p, 27b, 27d, 27e, 27f). Row counts verified. Ben publishes.
+- [x] 243 item text tables uploaded 2026-12-27 to the irw_text_4 draft (698 -> 941), row counts verified, `uploaded` stamped.
+- [x] Issues page (datapages/irw) after the release: `machulska_2015_smoking`, `beall_2017_scientist_motives`, `yuan_2026_sportstourism_*`, `kucuksonmez_2026_cinema_*`, `pernin_2022_dropout_*`, `arndt_2024_organ_donor_*`, `garridodonoso_2026_genai_*`, `kai_2026_posture_health_literacy`, `ferrin_2025_genpol_*`, and the tables of 12-27b, 12-27c and 12-27d with a `public_note`; text is in `public_note`. Done 2026-12-27 (datapages/irw#532, #535).
+- [ ] 47 rows of `leads/plos_leads_2026-10-30.csv` still open, on Harvard Dataverse, Mendeley Data and PsychArchives.
+- [ ] 13 rows of `leads/repos_leads_2026-12-23c.csv` still open, on hosts that refuse downloads now.
+
+## Profiled leads 2026-12-26l (third group, #4100) — 73 tables, 14 item text tables
+
+- [x] Uploaded 2026-12-26 by Claude: 73 tables (item_response_warehouse_14 draft) and 14 item text tables (irw_text_4 draft), row counts verified.
+- [x] Published by Ben 2026-12-27.
+- [x] Issues page (datapages/irw) after the release: `heinimaki_2026_teachers_stress`, `heinimaki_2026_teachers_interaction`, `olszanecka_2026_seniors_{trust,thermometer,vote_motives}`; text is in `public_note`. Done 2026-12-27 (datapages/irw#532, #535).
+- [ ] 25 rows of `leads/onhand_profiled_2026-12-25.csv` still open; the note says why.
+
+## Third repos sweep 2026-12-26i, new languages (mode 3, 89 terms, #4100) — 149 tables, 74 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26i). CSVs in `~/irw-wt/sweep-1226c/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] Uploaded 2026-12-26 by Claude: 149 tables (item_response_warehouse_14 draft) and 74 item text tables (irw_text_4 draft), row counts verified.
+- [x] Published by Ben 2026-12-27.
+- [x] Search OSF with the 83 terms it refused: done 2026-12-27, no table (`BATCH_LOG.md`, 2026-12-27g).
+- [ ] Search Harvard Dataverse with all 89 terms (`search_terms_log.csv`, 2026-12-26, `not_searched=`).
+- [x] Re-open the ledger keys closed as `no_usable_file` that sit on a Dataverse site other than Harvard's; the resolver can open them now. Done in 2026-12-26u.
+- [ ] 5 leads open in `leads/repos_leads_2026-12-26c.csv`, and the rows this run added to `human_review/human_review_zenodo_2026-12-26.csv` and `human_review_dataverse_2026-12-26.csv`.
+- [x] Uploaded 2026-12-26 by Claude: 7 more item text tables (irw_text_4 draft; 2026-12-26m), row counts verified.
+- [x] Item-text issues page: one entry for `esmero_2026_saq` (sentence in its `public_note`). Done 2026-12-27 (datapages/irw#536).
+- [x] Item-text issues page: one entry for the 73 tables whose English was written by IRW (sentence in the `public_note` column of `itemtext_provenance.csv`). Done 2026-12-27 (datapages/irw#536).
+- [ ] Unicamp QNJTHA has six answer categories without an order: a candidate for the nominal tables.
+
+## Profiled leads on hand, second group (#4100) — 102 tables from 25 deposits, 5 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26k). CSVs in `~/irw-wt/leads-1226b/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] Uploaded 2026-12-26 by Claude: 102 tables (item_response_warehouse_14 draft) and 5 item text tables (irw_text_4 draft), row counts verified.
+- [ ] Ben: release both drafts.
+- [x] Issues page: merge datapages/irw#532 after the release of irw_text_4. Entry for `hosaka_2017_wildlife_boar` (the questionnaire prints "the wasp" for wild boar); text is in `public_note`. Done 2026-12-27 (datapages/irw#532, #535).
+- [x] The 87 open rows of `leads/onhand_profiled_2026-12-25.csv` were worked in the third group.
+
+## Profiled leads on hand, first group (#4100) — 277 tables from 57 deposits, 21 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26h). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] Uploaded 2026-12-26 by Claude: 277 tables (item_response_warehouse_14 draft) and 21 item text tables (irw_text_4 draft), row counts verified.
+- [ ] Ben: release both drafts.
+- [x] Issues page: merge datapages/irw#532 after the release of irw_text_4. Entry for `knopik_2023_climate` (English by IRW); text is in `public_note`. Done 2026-12-27 (datapages/irw#532, #535).
+
+## Leads of 2026-12-25 (#4100) — 192 tables from 38 deposits, 27 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26g). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] Uploaded 2026-12-26 by Claude: 192 tables (item_response_warehouse_14 draft) and 27 item text tables (irw_text_4 draft); 8 `latif_2024_hotel_brand_*` item text tables were taken off the draft again (adapted scales, held).
+- [ ] Ben: release both drafts.
+- [x] Issues page: merge datapages/irw#532 after the release of irw_text_4. Entry for `candra_2026_cosmetics_*` and `rumangkit_2025_audit_ai_*` (English by IRW); text is in `public_note`. Done 2026-12-27 (datapages/irw#532, #535).
+- [ ] 41 rows of `leads/repos_leads_2026-12-25.csv` still open: OSF, Dryad (API), one file too large, one refused by its host.
+
+## Leads left by the two 2026-12-26 sweeps (129 leads and 50 `human_review` rows, #4100) — 38 tables from 18 deposits, 8 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26e and 26f). CSVs in `~/irw-wt/leads-1226/automated_finding/irw_output/` and `itemtext_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] 38 tables on the shard 14 draft and 8 item text tables on the irw_text_4 draft, 2026-12-26.
+- [ ] Ben: release both drafts.
+- [ ] 18 leads still open in `leads/repos_leads_2026-12-26.csv`: 14 Mendeley (file downloads answer 403), 2 PsychArchives (503), 2 rows of one Monash deposit (30673622, file host times out).
+
+## Second repos sweep 2026-12-26b (mode 3, 66 terms, #4100) — 95 tables on the shard 13 and 14 drafts, 16 item text tables
+
+Full write-up in `BATCH_LOG.md` (2026-12-26b). CSVs in `~/irw-wt/sweep-1226b/automated_finding/irw_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] Uploaded 2026-12-26 by Claude: 33 tables (item_response_warehouse_13 draft, now 990), 62 tables (item_response_warehouse_14 draft) and 16 item text tables (irw_text_4 draft).
+- [x] Published by Ben 2026-12-26: shard 13 (v2.3), shard 14 (v1.0, 62 tables), irw_text_4 (v1.24).
+- [x] Shard 14 registered 2026-12-26: itemresponsewarehouse/Rpkg#262, Python-pkg#178, ben-domingue/irw#4176, datapages/irw#530.
+- [x] Issues-page entries merged 2026-12-26 (datapages/irw#531): `edora_2026_attitude`, `edora_2026_practice`, `olivasosuna_2024_eurosceptic` (sentences in the `public_note` column of `itemtext_provenance.csv`).
+- [x] OSF bwzty and figshare 34943728 stay skipped (Ben, 2026-12-26).
+- [x] `leads/repos_leads_2026-12-26b.csv`: all worked 2026-12-26 (see the leads section above).
+- [x] `human_review/human_review_repos_2026-12-26b.csv` (17 rows): read 2026-12-26.
+- [ ] **PsychArchives, Dataverse and Mendeley legs owed** for the 66 terms.
+
+## Repos sweep 2026-12-26 (mode 3, 97 terms, #4100) — 133 tables on the shard 13 draft, 21 item text tables on the irw_text_4 draft
+
+Full write-up in `BATCH_LOG.md` (2026-12-26). CSVs in `~/irw-wt/sweep-1226/automated_finding/irw_output/` on Ben's machine; every script rebuilds its tables from the deposit.
+- [x] Uploaded 2026-12-26 by Claude: 133 tables (item_response_warehouse_13 draft) and `abusalim_2026_ai_writing__items` (irw_text_4 draft).
+- [x] Published by Ben 2026-12-26.
+- [x] Uploaded 2026-12-26 by Claude: 20 more item text tables (irw_text_4 draft; batch `sweep_2026-12-26` in `itemtext/mapping_verification.csv`).
+- [x] Item-text issues page lines merged 2026-12-26 (datapages/irw#531) for `nakyaze_2025_srq20` (WHO credit), `candika_2025_quiet_quitting` and `setiawan_2024_quiet_quitting` (English by IRW), `liang_2026_hd_care_dependency`; text is in `public_note`.
+- [x] `leads/repos_leads_2026-12-26.csv`: worked 2026-12-26 (see the leads section above); 18 left, 14 of them Mendeley.
+- [x] `human_review/human_review_figshare_2026-12-26.csv` (22 rows) and `human_review_zenodo_2026-12-26.csv` (11): read 2026-12-26.
+- [ ] `irw_discover_updated.py`: quote search terms that contain `/` for Zenodo. Such a term is logged as UNAVAILABLE and never answers; earlier terms with a slash are probably owed that leg.
+- [ ] **PsychArchives, Dataverse and Mendeley legs owed** for the 97 terms.
+
+## Sweep of 2026-12-25 (#4100: 59 corpus-gap terms, plus on-hand lead pools) — 239 tables on the shard 13 draft, 11 item text tables
+
+Closed for now by Ben, 2026-12-25. Write-ups in `BATCH_LOG.md`, 2026-12-25 to 2026-12-25g; start with 25g.
+
+- [x] Published by Ben 2026-12-25: `item_response_warehouse_13` (239 tables), `irw_text_4` (10 item text tables) and `irw_text` (1).
+- [x] Issues-page entries for `ahsanuddin_2026_arabic_needs` and `stahl_2021_moralized_rationality` merged 2026-12-25 (datapages/irw#527).
+- [ ] `leads/onhand_profiled_2026-12-25.csv`: 215 unworked. Skip further GREI waves of an instrument already built, unless Ben wants the series built longitudinally.
+- [x] `leads/repos_leads_2026-12-25.csv`: worked 2026-12-26 (see the leads section at the top).
+- [ ] `human_review/human_review_zenodo_2026-12-25.csv`: unread.
+- [ ] **Dataverse, PsychArchives and Mendeley legs owed** for the 59 terms (rows of this date in `search_terms_log.csv`), and the rest of DataCite; no translations run. Harvard Dataverse was still down on 2026-12-25.
+- [ ] Rights check for item text whose wording is at hand: `garciabacete_2023_*`, `olivasosuna_2024_*`, `fatur_2026_*`, `krutli_2016_allocation_fairness`, `feldman_2020_*`, `scheffers_2017_dbiq`.
+
 ## Repos sweep 2026-12-24p (mode 3, 24 corpus phrases) — 101 tables on the shard 13 draft, 21 held
 
 Full write-up in `BATCH_LOG.md` (2026-12-24p); leads in `leads/repos_leads_2026-12-24p.csv`.
@@ -486,7 +598,7 @@ Full write-up in `BATCH_LOG.md` (2026-11-20 — repos sweep).
   58 shipped (307 tables), 35 rejected, 5 blocked_licence, 4 skipped_pii; the 2 holds below stay unworked.
 - [ ] Holds: Novela (Zenodo 17302208, blocks observed 1-4 vs 2-5 -- a shifted 4-point scale?) and Rigglets (Mendeley
   wv525y5dn2, anchors printed Strongly agree..Strongly disagree; which end is 1?). Both need the paper or the authors.
-- [ ] Item text later, cheap from deposit files: fransisca_2026_*, prihatna_2025/2026_* (stems are the headers,
+- [ ] Item text later, cheap from deposit files: prihatna_2025/2026_* (stems are the headers,
   anchors the option labels), apsari_2025_* (form PDF), endeshaw_2026_healthperf (codebook PDF), ghulman_2025_*
   (.sav labels + key), setiawan_2026_* (codebook). CAS / HEAS / EGuiQ / UTAUT2 need register rows first.
 
@@ -7412,3 +7524,8 @@ do not treat the CSV's `proposed_name` column as a work list.
   because it keeps only tables in `metadata/metadata.csv`, and these 472 (shards 11 and 12, released 2026-12-09) reach
   it on the next scheduled pipeline run. After that run: `python3 metadata/covariate_labels/build.py`, commit
   `covariate_labels.csv` + `coverage.csv`. Do not re-harvest (it skips scripts with a cached log).
+
+- [ ] **One `itemtext_issues.qmd` entry owed once live** (datapages/irw): `stahl_2021_moralized_rationality`. Respondents in
+  Sweden answered a Swedish version; the wording shown is the English version used in the United States.
+- [ ] **Ben: is the Eichmeier 2019 hold on the Moralized Rationality Scale still needed?** The scale's own article
+  (10.1371/journal.pone.0166332, CC BY 4.0) prints the items, so a table held on that row could ship if its stems match.

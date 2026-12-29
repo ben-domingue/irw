@@ -112,6 +112,12 @@ lithuania_2015_nssa_g04_sk_nom,Child (<18y),Child (6-12y),Educational,Cognitive/
 mthimkhulu_2023_pirls_reading_nom,NA,NA,NA,NA,NA,NA,NA,NA
 much_tte_2025_concentrationtask_nom,NA,NA,NA,NA,NA,NA,NA,NA
 much_tte_2025_matrixreasoning_nom,NA,NA,NA,NA,NA,NA,NA,NA
+mutmainna_2026_emcs_nom,NA,NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,ind,Energy and momentum concepts
+mutmainna_2026_fci_nom,NA,NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,ind,Force and motion concepts
+mutmainna_2026_flipcoin_nom,NA,NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,ind,Flight physics concepts
+mutmainna_2026_fmce_nom,NA,NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,ind,Force and motion concepts
+mutmainna_2026_mbt_nom,NA,NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,ind,Mechanics concepts
+mutmainna_2026_rrmcs_nom,NA,NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,ind,Rotational and rolling motion concepts
 myszkowski_2018_spmls_nom,NA,NA,NA,Cognitive/educational,Test,Likert Scale/selected response,NA,"Standard Progressive Matrices, Last Series (SPM-LS)"
 navarrete_2023_policy_brazil_nom,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,por,Policy preferences (approval of candidates' policy proposals)
 navarrete_2023_policy_france_nom,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,fre,Policy preferences (approval of candidates' policy proposals)
@@ -150,6 +156,7 @@ vilkaitelozdiene_2019_associations_nom,Adult (18+),NA,General/non-specific,Cogni
 vocabulary_iq_nom,Mixed,NA,Internet-based,Personality,Test,Mixed,eng,Vocabulary IQ Test
 voropaeva_2026_health_media_nom,Adult (18+),NA,"General/non-specific, Internet-based","Affective/mental health, Opinion/attitude",Survey/questionnaire,Mixed,rus,Cognitive/emotional responses to visual anthropomorphism in health media
 wandji_2026_logic_mcq_nom,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,fre,Mathematical logic
+weil_2023_science_process_nom,Adult (18+),NA,NA,Cognitive/educational,Test,Likert Scale/selected response,eng,Scientific literacy
 wilmer-mrmet-normative-data-set-2022_nom,NA,NA,NA,NA,NA,NA,NA,NA
 wilmer-rmet-normative-data-set-2022_nom,NA,NA,NA,NA,NA,NA,NA,NA
 zorowitz_2023_marsib_nom,Adult (18+),NA,Internet-based,Cognitive/educational,Test,Likert Scale/selected response,eng,Matrix Reasoning Item Bank (MaRs-IB)

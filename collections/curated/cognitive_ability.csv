@@ -142,3 +142,19 @@ yang_2016_cdt,cognitive screening,"MMSE, clock drawing or telephone MoCA"
 yang_2016_mmse,cognitive screening,"MMSE, clock drawing or telephone MoCA"
 zhang-eye-2022,reasoning,Reasoning or matrices test
 zorowitz_2023_marsib,reasoning,Reasoning or matrices test
+nhanes_word_recall,memory,Memory or working-memory test
+poldrack_2016_letter_fluency,verbal,Verbal fluency
+sandkuhler_2023_word_recall,memory,Memory or working-memory test
+martini_2025_word_recall,memory,Memory or working-memory test
+poldrack_2016_word_recall,memory,Memory or working-memory test
+kahana_2022_peers1_recall,memory,Memory or working-memory test
+kahana_2022_peers2_recall,memory,Memory or working-memory test
+kahana_2022_peers3_recall,memory,Memory or working-memory test
+herlitz_2026_verbal_fluency,verbal,Verbal fluency
+herlitz_2026_line_angle,spatial,Spatial test
+herlitz_2026_mental_rotation,spatial,Spatial test
+herlitz_2026_face_memory,memory,Memory or working-memory test
+obidzinski_2025_number_memory,memory,Memory or working-memory test
+ojeda_2016_pain_mmse,cognitive screening,"MMSE, clock drawing or telephone MoCA"
+ojeda_2016_pain_tym,cognitive screening,Test Your Memory
+vanderham_2023_navigation,spatial navigation,"landmark, location and route tasks after a virtual route"

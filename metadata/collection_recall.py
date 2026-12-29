@@ -83,6 +83,32 @@ STOPWORDS = {
 #: nothing about whether a table has a `rater` column.
 SKIP_KINDS = {"design"}
 
+#: Other ways an instrument is written in table names and construct names. The
+#: id alone missed them: nine GSE tables sat unlisted because the study wrote
+#: "GSES" (2026-12-25 audit). Spelled as `canon()` leaves them.
+ALIASES = {
+    "bfi44": ["bigfiveinventory44"],
+    "brief_cope": ["briefcope"],
+    "cesd": ["centerforepidemiologic"],
+    "dass21": ["depressionanxietystressscales21"],
+    "erq": ["emotionregulationquestionnaire"],
+    "fcv19s": ["fearofcovid19scale"],
+    "gad7": ["generalizedanxietydisorder7"],
+    "gse": ["gses", "generalselfefficacyscale", "generalizedselfefficacyscale"],
+    "isi": ["insomniaseverityindex"],
+    "lotr": ["lifeorientationtest"],
+    "mspss": ["multidimensionalscaleofperceivedsocialsupport"],
+    "panas": ["positiveandnegativeaffectschedule"],
+    "pcl5": ["ptsdchecklistfordsm5"],
+    "phq9": ["patienthealthquestionnaire9"],
+    "pss10": ["perceivedstressscale"],
+    "rses": ["rosenberg"],
+    "sd3": ["shortdarktriad"],
+    "swls": ["satisfactionwithlifescale"],
+    "tipi": ["tenitempersonalityinventory"],
+    "ucla_ls": ["ucla", "uclaloneliness", "reviseducla"],
+}
+
 #: The tracked ledger `--report` maintains. Un-ignored by name in src/.gitignore,
 #: like every other committed pipeline output.
 LEDGER = "collection_arrears.csv"
@@ -93,6 +119,21 @@ def read_csv(name: str) -> list[dict]:
     path = HERE / name
     with path.open(encoding="utf-8-sig", newline="") as fh:
         return list(csv.DictReader(fh))
+
+
+def read_withdrawn() -> set[tuple[str, str]]:
+    """(table, dataset) of tables withdrawn whole and not reinstated.
+
+    metadata.csv can keep a withdrawn table's row, and 10_collections.R leaves
+    those tables out of every collection, so each would come back here as a new
+    miss. Same test as its `is_withdrawn()`."""
+    path = HERE.parent / "itemtext" / "withdrawals.csv"
+    if not path.exists():
+        return set()
+    with path.open(encoding="utf-8-sig", newline="") as fh:
+        return {(r["table"].strip().lower(), r["dataset"].strip())
+                for r in csv.DictReader(fh)
+                if r["kind"].strip() == "whole" and not r["reinstated"].strip()}
 
 
 def read_excluded(collection: str) -> set[str]:
@@ -149,6 +190,7 @@ def id_tokens(collection: dict) -> list[str]:
     #: is a different instrument: the prefix of an instrument id names a
     #: family, not the scale.
     toks = {canon(collection["collection"])}
+    toks.update(ALIASES.get(collection["collection"], []))
     for tok in rule_tokens(collection.get("rule", "")):
         #: a rule alternative carrying a digit is an instrument name, not a word
         if any(ch.isdigit() for ch in tok):
@@ -188,15 +230,29 @@ def matches(token: str, table: str, tag: str) -> bool:
       * the token IS one of the name's tokens -- an acronym, any length;
       * it is a substring of the whole canonical name, 5 characters or more --
         `vocabulary` inside `vocab_lexical_2021`;
-      * it is a substring of the construct-name tag, 4 or more. The tag is
-        prose written for this purpose, so a shorter token is safe there.
+      * it starts at a word of the construct-name tag, 4 or more. Punctuation
+        and spaces inside the token are ignored, so `cesd` finds "CES-D". It
+        must start at a word: as a plain substring `rses` was found in
+        "nurses" and "reverse-scored", and `cesd` in "resources: development".
     """
     toks = name_tokens(table)
     if token in toks:
         return True
     if len(token) >= 5 and token in canon(table):
         return True
-    return len(token) >= 4 and token in canon(tag)
+    if len(token) < 4:
+        return False
+    words = [w for w in re.split(r"[^a-z0-9]+", (tag or "").lower()) if w]
+    return any("".join(words[i:]).startswith(token) for i in range(len(words)))
+
+
+def rule_refuses(rule: str, tag: str) -> bool:
+    """Does the rule's own opening `(?!...)` refuse this construct name?
+
+    `math` matches tests and refuses attitudes, anxiety and self-efficacy about
+    mathematics. A table its own rule turns away on purpose is not a miss."""
+    m = re.match(r"cname:\^(\(\?!.*?\)\))", rule or "")
+    return bool(m and tag and not re.match(m.group(1), tag, re.IGNORECASE))
 
 
 def read_ledger(path: Path) -> dict[tuple[str, str], dict]:
@@ -271,7 +327,7 @@ def report(rows: list[dict], today: str, path: Path) -> int:
               "collections/README, invariant 1.")
         return 0
     print(f"\n{len(new)} NEW candidate(s) since the last run -- scout and promote "
-          f"the real ones (collections/scout_instruments.py), or leave them:")
+          f"the real ones (collections/scout_instruments.py), or exclude the rest with a reason:")
     for coll, table in new:
         print(f"  new       {coll:<16} {table}")
     return 1
@@ -292,6 +348,9 @@ def main(argv=None) -> int:
     collections = read_csv("collections.csv")
     members = read_csv("collection_members.csv")
     meta = read_csv("metadata.csv")
+    withdrawn = read_withdrawn()
+    meta = [r for r in meta
+            if (r["table"].lower(), r.get("dataset", "")) not in withdrawn]
     tags = read_csv("tags.csv")
 
     #: Case-insensitive, because `tags.table` is all-lowercase while 295
@@ -316,6 +375,8 @@ def main(argv=None) -> int:
         candidates, narrow = set(), set()
         for row in meta:
             tag = construct.get(canon(row["table"]), "")
+            if rule_refuses(coll.get("rule", ""), tag):
+                continue
             if any(matches(t, row["table"], tag) for t in toks):
                 candidates.add(row["table"])
             if any(matches(t, row["table"], tag) for t in narrow_toks):

@@ -45,6 +45,8 @@ OUT_MEM    <- "collection_members.csv"
 OUT_REPORT <- "collections_report.txt"
 RECIPES    <- "../recipes/manifest.csv"
 WITHDRAWALS <- "../itemtext/withdrawals.csv"
+##Tables built through the automated path, staged before they are released.
+BUILT      <- "../automated_finding/dictionary_auto.csv"
 OUT_RMEM   <- "recipe_collection_members.csv"
 OUT_RECIPES <- "recipes.csv"
 
@@ -126,6 +128,23 @@ is_withdrawn <- function(meta) {
     w <- w[trimws(w$kind) == "whole" & !nzchar(trimws(w$reinstated)), ]
     paste(tolower(meta$table), meta$dataset) %in%
         paste(tolower(trimws(w$table)), trimws(w$dataset))
+}
+
+##Curated names that are built but not released yet. The table-building step adds
+##a table to its collections in the same PR as its script, weeks before
+##metadata.csv can know it, so these are held back and reported, and join by
+##themselves once released. A name nobody staged (a typo) or a withdrawn table
+##is not pending, and still stops the run.
+pending_names <- function(unknown) {
+    if (length(unknown) == 0 || !file.exists(BUILT)) return(character(0))
+    b <- read.csv(BUILT, stringsAsFactors = FALSE, check.names = FALSE,
+                  colClasses = "character")
+    stop_if(!"table" %in% names(b), BUILT, ": needs a `table` column.")
+    w <- read.csv(WITHDRAWALS, stringsAsFactors = FALSE, check.names = FALSE,
+                  colClasses = "character", na.strings = character(0))
+    w <- w$table[trimws(w$kind) == "whole" & !nzchar(trimws(w$reinstated))]
+    unknown[tolower(unknown) %in% tolower(trimws(b$table)) &
+            !tolower(unknown) %in% tolower(trimws(w))]
 }
 
 read_curated <- function(slug) {
@@ -289,6 +308,15 @@ main <- function() {
             mapped <- unname(key[tolower(cur$table)])
             rmapped <- unname(rkey[tolower(cur$table)])
             unknown <- cur$table[is.na(mapped) & is.na(rmapped)]
+            pend <- pending_names(unknown)
+            if (length(pend) > 0) {
+                report <- c(report, sprintf("  %-24s %4d curated row(s) waiting for release: %s",
+                                            slug, length(pend), paste(pend, collapse = ", ")))
+                held <- cur$table %in% pend
+                cur <- cur[!held, , drop = FALSE]
+                mapped <- mapped[!held]; rmapped <- rmapped[!held]
+                unknown <- setdiff(unknown, pend)
+            }
             stop_if(length(unknown) > 0, slug, ": curated file names table(s) absent from metadata.csv ",
                     "and from ", RECIPES, ": ", paste(unknown, collapse = ", "))
             is_r <- !is.na(rmapped)

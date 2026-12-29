@@ -140,6 +140,45 @@ class ArrearsLedger(unittest.TestCase):
         self.assertEqual(out.count(b"\n"), 3)
         self.assertNotIn(b"\r\r", out)
 
+    def test_a_withdrawn_table_still_in_metadata_is_not_a_miss(self):
+        #: metadata.csv keeps some withdrawn tables' rows. The script reads
+        #: ../itemtext/withdrawals.csv, so it runs from a subfolder here.
+        sub = self.dir / "metadata"
+        sub.mkdir()
+        for f in self.dir.glob("*.*"):
+            shutil.copy(f, sub / f.name)
+        write_csv(sub / "metadata.csv",
+                  [{"table": t, "variables": "id| item| resp", "dataset": "w1"}
+                   for t in self.meta], ["table", "variables", "dataset"])
+        (self.dir / "itemtext").mkdir()
+        led = self.dir / "itemtext" / "withdrawals.csv"
+        cols = ["table", "dataset", "kind", "reinstated"]
+        for reinstated, misses in (("", 0), ("2026-12-01", 1)):
+            write_csv(led, [{"table": "beta_2021_dass21", "dataset": "w1",
+                             "kind": "whole", "reinstated": reinstated}], cols)
+            p = subprocess.run([sys.executable, "-I", "collection_recall.py",
+                                "--report", "--today", "2026-11-02"],
+                               cwd=sub, capture_output=True, text=True)
+            self.assertEqual(p.returncode, misses, p.stdout + p.stderr)
+
+    def test_an_instrument_id_must_start_at_a_word_of_the_tag(self):
+        sys.path.insert(0, str(REPO / "metadata"))
+        import collection_recall as cr
+        self.assertTrue(cr.matches("cesd", "x_2020_dep", "Depression (CES-D)"))
+        self.assertTrue(cr.matches("phq9", "x_2020_dep", "Symptoms, PHQ-9"))
+        self.assertFalse(cr.matches("rses", "x_2020_dc", "competence of nurses"))
+        self.assertFalse(cr.matches("rses", "x_2020_bes", "items reverse-scored"))
+        self.assertFalse(cr.matches("cesd", "x_2020_jr", "Resources: development"))
+
+    def test_a_table_the_rule_refuses_is_not_a_miss(self):
+        sys.path.insert(0, str(REPO / "metadata"))
+        import collection_recall as cr
+        rule = r"cname:^(?!.*(anxi|attitude)).*(\bmath|algebra)"
+        self.assertTrue(cr.rule_refuses(rule, "Math anxiety"))
+        self.assertFalse(cr.rule_refuses(rule, "Mathematics test"))
+        self.assertFalse(cr.rule_refuses(rule, ""))
+        self.assertFalse(cr.rule_refuses("curated", "Math anxiety"))
+
     def test_report_refuses_to_write_a_ledger_for_one_collection(self):
         p = subprocess.run([sys.executable, "-I", "collection_recall.py",
                             "--report", "--collection", "dass21"],

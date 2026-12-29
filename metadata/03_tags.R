@@ -179,6 +179,49 @@ read_auto_tags <- function(path, label) {
     select_tag_cols(auto, label)
 }
 
+##Corrections to a Sheet construct name (#4150), the second narrow exception to
+##human-wins, after the derived ages below. Some Sheet rows hold the title of the
+##study instead of what the table measures, and the Sheet is not writable from
+##code. A correction applies ONLY while the Sheet cell still holds the exact
+##value recorded in `sheet value`: once a person edits the cell, theirs is
+##published and the correction is reported as stale.
+##See tags/decisions/4150_construct_name_corrections.md.
+CORRECTION_COLS <- c("table", "sheet value", "construct name", "reason")
+apply_construct_corrections <- function(tag, path, label) {
+    if (is.null(path)) return(tag)
+    if (!file.exists(path)) {
+        print(paste0(label, ": no construct-name corrections at ", path))
+        return(tag)
+    }
+    cor <- readr::read_csv(path,
+                           col_types = readr::cols(.default = readr::col_character()),
+                           progress = FALSE)
+    if (!identical(names(cor), CORRECTION_COLS))
+        stop(label, ": ", path, " header does not match the expected layout: ",
+             paste(CORRECTION_COLS, collapse = ", "))
+    if (anyNA(cor[, 1:3]))
+        stop(label, ": ", path, " has a blank table, sheet value or construct name")
+    if (anyDuplicated(tolower(cor$table)))
+        stop(label, ": ", path, " names a table more than once")
+    key <- tolower(trimws(as.character(tag$table)))
+    stale <- character(); n <- 0L
+    for (i in seq_len(nrow(cor))) {
+        k <- tolower(cor$table[i])
+        rows <- which(key == k)
+        hit <- rows[trimws(tag[["construct name"]][rows]) %in% cor[["sheet value"]][i]]
+        if (!length(hit)) { stale <- c(stale, cor$table[i]); next }
+        tag[["construct name"]][hit] <- cor[["construct name"]][i]
+        auto_cells[[k]] <<- union(auto_cells[[k]], "construct name")
+        n <- n + 1L
+    }
+    print(paste0(label, ": ", n, " construct-name correction(s) applied from ", path))
+    if (length(stale))
+        print(paste0(label, ": ", length(stale), " correction(s) not applied, the ",
+                     "Sheet value has changed or the table is gone: ",
+                     paste(stale, collapse = ", ")))
+    tag
+}
+
 ##Columns of the derived age file, and the only basis value it may carry.
 DERIVED_COLS  <- c("table", "age range", "child age (for child-focused studies)",
                    "basis", "min_age", "max_age", "n_age", "share_under_18",
@@ -367,6 +410,8 @@ get_tags <- function(db) {
                      length(merged$filled), " table(s)"))
     }
 
+    tag <- apply_construct_corrections(tag, db$file.corrections, db$name)
+
     ##Derived age tags win over both the Sheet and the auto file, for their two
     ##columns only. After the union so it can override either source; before the
     ##liveness check so a derived row for a retired table is dropped like any
@@ -493,6 +538,7 @@ dbs <- list(
                 url = 'https://docs.google.com/spreadsheets/d/1V3ef0sa7HKtJJd2cgqRAkEdfbpGWDD1JIyQa6HwVK7g/edit?gid=126134123#gid=126134123',
                 file.auto = "../tags/tags_auto.csv",
                 file.derived = "../tags/age_range/age_range_derived.csv",
+                file.corrections = "../tags/construct_name_corrections.csv",
                 file.live = "metadata.csv",
                 file.out = "tags.csv"),
     ##`nom` reads tags/nominal_tags_auto.csv (claude-auto rows, same layout as

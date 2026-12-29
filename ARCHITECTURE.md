@@ -236,6 +236,8 @@ export — but they differ in *granularity*, and that difference is deliberate:
   human has already tagged, so a human entry always wins (#1723). This supersedes
   at **row** level, which strands 19–76 tables per column whose sheet row leaves
   that column blank (#1863, open).
+  One narrow exception: `tags/construct_name_corrections.csv` replaces a Sheet
+  construct name that is a study title, only while the cell is unedited (#4150).
 - **Dictionary** — automated rows land in
   `automated_finding/dictionary_auto.csv`, written by `stage_dict_row.py`. On
   export, `metadata/dict_union.R` merges it into the sheet at **column** level: a

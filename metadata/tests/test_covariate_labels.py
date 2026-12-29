@@ -7,6 +7,9 @@ test_config_parity.py:
 import csv
 import importlib.util
 import json
+import sys
+import subprocess
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -156,6 +159,31 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(rec[("t1", "cov_gender")]["status"], "text")
         self.assertEqual(rec[("t1", "cov_gender")]["n_labelled"], 0)
 
+    def test_a_column_without_labels_is_recorded(self):
+        # dropped in silence, these made a harvested table read as never_examined
+        _, rec, _ = self.run_build([
+            read({}, {}),
+            write("t1", {"cov_sex": cov(["1", "2"], {"1": 1, "2": 1}),
+                         "cov_age": {"dtype": "float64", "n_unique": 61}}),
+        ])
+        self.assertEqual(rec[("t1", "cov_sex")]["reason"], cb.NO_LABELS)
+        self.assertEqual(rec[("t1", "cov_age")]["reason"], "61 distinct values: not a coded categorical")
+        self.assertEqual({r["status"] for r in rec.values()}, {"excluded"})
+
+    def test_which_names_hold_numbers(self):
+        for name in ("cov_age", "cov_child_age", "cov_year", "cov_completion_time_s", "cov_repeated_row"):
+            self.assertTrue(cb.NUMBER_NAME_RX.search(name), name)
+        for name in ("cov_age_group", "cov_sex", "cov_language", "cov_wage", "cov_year_group"):
+            self.assertFalse(cb.NUMBER_NAME_RX.search(name), name)
+
+    def test_audit_reads_the_same_phrase(self):
+        text = (Path(cb.__file__).parent / "audit_gaps.py").read_text()
+        self.assertIn(f'NOT_CODED = "{cb.NOT_CODED}"', text)
+
+    def test_a_log_with_no_file_read_settles_nothing(self):
+        _, rec, _ = self.run_build([write("t1", {"cov_sex": cov(["1", "2"], {"1": 1, "2": 1})})])
+        self.assertEqual(rec, {})
+
     def test_second_file_unlabelled_is_left_out(self):
         # two studies feed cov_gender; only the first file labels its column
         rows, rec, _ = self.run_build([
@@ -200,6 +228,13 @@ class ManualPairsTest(unittest.TestCase):
         self.assertEqual(rows, [dict(table="t1", covariate="cov_sex", code="2", label="Female")])
         self.assertEqual(rec[0]["status"], "included")
 
+    def test_manual_pair_replaces_the_no_labels_record(self):
+        rows, record = [], [dict(table="t1", covariate="cov_x", status="excluded", reason=cb.NO_LABELS)]
+        manual = [dict(table="t1", covariate="cov_x", code="1", label="Yes", script="data/a.py",
+                       source_file="readme.txt", source_column="X")]
+        cb.add_manual(rows, record, manual, {"t1"})
+        self.assertEqual([r["status"] for r in record], ["included"])
+
     def test_harvested_pair_wins(self):
         rows = [dict(table="t1", covariate="cov_sex", code="1", label="hombre")]
         cb.add_manual(rows, [], [dict(self.M, table="t1", covariate="cov_sex", code="1", label="Male")], {"t1"})
@@ -209,6 +244,37 @@ class ManualPairsTest(unittest.TestCase):
 spec_p = importlib.util.spec_from_file_location("covlab_promote", META / "covariate_labels" / "promote_pending.py")
 pp = importlib.util.module_from_spec(spec_p)
 spec_p.loader.exec_module(pp)
+
+
+class HookTest(unittest.TestCase):
+    def test_a_table_saved_with_write_text_is_logged_under_its_path(self):
+        code = ("import sys, pandas as pd\nfrom pathlib import Path\n"
+                "x = pd.DataFrame({'id': [1, 2], 'item': 'a', 'resp': 1, 'cov_sex': [1, 2]})\n"
+                "Path(sys.argv[1], 't1.csv').write_text(x.to_csv(index=False))\n")
+        with tempfile.TemporaryDirectory() as d:
+            log = Path(d) / "log.jsonl"
+            env = dict(os.environ, COVLAB_LOG=str(log), PYTHONPATH=str(Path(cb.__file__).parent / "hook"))
+            subprocess.run([sys.executable, "-c", code, d], env=env, check=True)
+            _, writes = cb.load_log(log)
+        self.assertEqual(list(writes), ["t1"])
+        self.assertEqual(writes["t1"]["covs"]["cov_sex"]["values"], ["1", "2"])
+
+
+class CarryOverTest(unittest.TestCase):
+    """A table harvested on another machine keeps its committed rows."""
+
+    def test_only_live_tables_the_build_has_nothing_on(self):
+        def rec(t):
+            return dict(table=t, covariate="cov_sex")
+        def row(t):
+            return dict(table=t, covariate="cov_sex", code="1", label="old")
+        rows, record = [dict(row("here"), label="new")], [rec("here")]
+        old = ("here", "elsewhere", "withdrawn")
+        kept = cb.carry_over(rows, record, [row(t) for t in old], [rec(t) for t in old],
+                             {"here", "elsewhere"})
+        self.assertEqual(kept, {"elsewhere"})
+        self.assertEqual([(r["table"], r["label"]) for r in rows], [("elsewhere", "old"), ("here", "new")])
+        self.assertEqual([r["table"] for r in record], ["elsewhere", "here"])
 
 
 class PendingTest(unittest.TestCase):

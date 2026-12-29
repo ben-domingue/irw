@@ -58,3 +58,26 @@ xu_2026_influencer_motivation	0	yes	the source is Excel, not SPSS/Stata: the loa
 xue_2024_covid_study	0	yes	the raw source file was not on disk when the harvest ran	No COVID data found. Place CSV(s) in covid/Data/ or Full-dataset and coding.xlsx in covid/.
 yan_2025_supervisor_support_voice	0	yes	the .sav carries no value labels; cov_org is an organisation number	total responses 6877
 promis_copd	0	yes	the .sav carries no value labels; covariates are codes checked against the PDF dictionary	promis_copd_social_roles.csv: rows=6116 ids=184 items=14
+gultekin_2026_engagement_beauty	0	no	gultekin_2026_ebsr_efa ships only cov_age, which is years and has nothing to label; the script's other tables ship cov_gender as label text and are in coverage.csv	gultekin_2026_social_desirability 2049 158 13
+yang_2026_ai_anthropomorphism	0	no	the three .sav files carry no value labels; cov_condition (groups 1-3) ships unlabelled, cov_study is the study number, cov_age is years	yang_2026_ai_self_dehumanization 3008 376 8
+atmadja_2026_green_cosmetics	0	no	the deposit's file is .xlsx, which carries no value labels; the script's .sav/.dta reader is never reached	atmadja_2026_green_purchase_intention 1884 314 6
+huang_2026_ai_host_livestream	0	no	the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached	huang_2026_ai_host_impulse_buying 1672 418 4
+lopezlara_2026_tl_iwb	0	no	the deposit's file is .csv, which carries no value labels; the script's .sav/.dta reader is never reached	lopezlara_2026_psych_empowerment 6516 543 12
+luo_2026_ai_reliance_iwb	0	no	the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached	luo_2026_innovative_work 2856 476 6
+prilyasinta_2025_balinese_attitudes	0	no	the deposit's file is .csv, which carries no value labels; the script's .sav/.dta reader is never reached	prilyasinta_2025_balinese_attitudes 8645 665 13
+rahmah_2026_wardah_skincare	0	no	the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached	rahmah_2026_brand_loyalty 920 230 4
+rohden_2026_chatbot_empathy	0	no	the deposit's file is .xlsx, which carries no value labels; the script's .sav/.dta reader is never reached	rohden_2026_warmth 1413 471 3
+saputra_2025_digital_mastery_iwb	0	no	the deposit's file is plain-text or Excel, which carries no value labels; the script's .sav/.dta reader is never reached	saputra_2025_dm_digital_mastery 2349 261 9
+akuteye_2026_metaverse_learning	0	no	the deposit's file is .csv, which carries no value labels	akuteye_2026_cognitive_presence 1264 316 4
+deoliveira_2024_anaesthesiologist_mbi	0	no	the deposit's file is .xlsx, which carries no value labels	deoliveira_2024_mbi 23835 1084 22
+erguvan_2022_rasch_gender	0	no	the deposit's file is .xlsx, which carries no value labels	total: 11950 responses across 1 tables
+figalova_2021_pss_bdi_stai	0	no	the deposit's file is .csv, which carries no value labels	total: 46917 responses across 4 tables
+khoa_2023_knowledge_management	0	no	the deposit's file is .csv, which carries no value labels	total: 16896 responses across 5 tables
+lestari_2026_teacher_executive_function	0	no	the deposit's file is .xlsx, which carries no value labels	total: 62800 responses across 3 tables
+lika_2026_dupe_fashion	0	no	the deposit's file is .csv, which carries no value labels	lika_2026_original_brand_loyalty 1390 278 5
+nguyen_2025_green_soft_drinks	0	no	the deposit's file is .xlsx, which carries no value labels	nguyen_2025_con 1161 387 3
+ramadan_2026_genai_competency	0	no	the deposit's file is .csv, which carries no value labels	total: 4010 responses across 4 tables
+sakai_2026_brand_attachment_value	0	no	the deposit's file is .xlsx, which carries no value labels	sakai_2026_brand_loyalty 25104 2092 12
+saleem_2021_gad7_reopening	0	no	the deposit's file is .csv, which carries no value labels	saleem_2021_gad7 3864 552 7
+shorbaji_2026_ai_delegation_blame	0	no	the deposit's file is .xlsx, which carries no value labels	shorbaji_2026_switch_to_manual 1893 631 3
+ventura_2025_hbdi	0	no	the deposit's file is .xlsx, which carries no value labels	total: 23120 responses across 4 tables

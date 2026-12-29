@@ -21,3 +21,4 @@ munns_2026_flags,curated:mental_rotation,"Flags mental rotation test, 21 items (
 munns_2026_vk_mrt,curated:mental_rotation,"Vandenberg & Kuse Mental Rotations Test, 20 items (Munns & Hegarty 2026, study 2)"
 munns_2026_psvtr,curated:mental_rotation,"PSVT:R, 30 items (Munns & Hegarty 2026, study 3)"
 munns_2026_mrt_battery,curated:mental_rotation,"hybrid Flags + V&K + PSVT:R battery, 36 items (Munns & Hegarty 2026, study 4)"
+herlitz_2026_mental_rotation,curated:mental_rotation,"10 trials with two correct rotations each, scored 0-2 (Herlitz et al. 2026)"

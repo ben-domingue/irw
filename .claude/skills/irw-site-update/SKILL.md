@@ -121,6 +121,15 @@ not a false-positive nuisance** — treat every FLAG as something to actually
 look at, not auto-dismiss. See "Safeguards" below for why it exists and what
 it is *not* a substitute for.
 
+### Clear the collection waiting list
+
+After a run, if `metadata/collection_arrears.csv` has rows, clear them in a
+follow-up PR: each table goes in `collections/curated/<slug>.csv` if it fits the
+definition in `collections/registry.csv`, or in `collections/excluded/<slug>.csv`
+with a reason if it does not. Do not leave rows standing; a list nobody clears
+is a list nobody reads (it reached 138 before 2026-12-25). Do not edit the
+ledger itself, the next run rewrites it.
+
 ## Workflow 2 — Cross-table consistency audit
 
 **Prerequisite: run workflow 1 first, in the same working directory.** This

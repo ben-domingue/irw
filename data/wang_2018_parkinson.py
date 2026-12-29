@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+# Source: https://doi.org/10.1371/journal.pone.0199886
+# DOI: 10.1371/journal.pone.0199886
+# Wang, S. M., & Tickle-Degnen, L. (2018). Emotional cues from expressive behavior of women and men with Parkinson’s disease. PLOS ONE, 13(7), e0199886. https://doi.org/10.1371/journal.pone.0199886
+# Data: journal.pone.0199886.s005.sav
+# License: CC BY 4.0 (stated in the article)
+# Codebook: none
+# 105 people at the first visit. The six PDQ items are the emotional well-being scale, items 17 to 22 of the PDQ-39.
+# The motor scores were given by an examiner. The ratings of expressive behavior are not used: they are means over raters.
+# Item text: not shipped -- the PDQ-39, the PANAS and the UPDRS are published instruments; the file has short codes for the items.
+# PII: none in the file.
+# id is the row position in the source file unless stated above; resp is as recorded unless stated above.
+
+import hashlib
+import os
+import sys
+import urllib.request
+
+import pandas as pd
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+from irw_validate._checks import run_qc  # noqa: E402
+
+OUT = os.path.join(ROOT, "automated_finding", "irw_output")
+CACHE = os.path.join(ROOT, "automated_finding", "runs", "raw_cache", "wang_2018_parkinson")
+FILES = {
+    'journal.pone.0199886.s005.sav': ('https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0199886.s005',
+        '665cdb09641b3c923d05c8903df2ec0999bf701842896555fc3507180728bbfb'),
+}
+
+
+def raw(name):
+    """Download once, check the sha256, return the local path."""
+    url, sha = FILES[name]
+    os.makedirs(CACHE, exist_ok=True)
+    path = os.path.join(CACHE, name)
+    if not os.path.exists(path):
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (research data)"})
+        with urllib.request.urlopen(req, timeout=300) as r:
+            body = r.read()
+        assert hashlib.sha256(body).hexdigest() == sha, name + " changed at the source"
+        with open(path, "wb") as fh:
+            fh.write(body)
+    with open(path, "rb") as fh:
+        assert hashlib.sha256(fh.read()).hexdigest() == sha, name + " changed at the source"
+    return path
+
+
+def repeated(d, cols):
+    """1 for a later row that repeats an earlier row's answers to all of `cols` (3 or more distinct values)."""
+    x = d[cols].apply(pd.to_numeric, errors="coerce")
+    return (x.duplicated() & (x.nunique(axis=1) >= 3) & (x.notna().sum(axis=1) >= 20)).astype(int)
+
+
+def write(table, wide, items, allowed, covs, undo=(), top=None):
+    """Melt `items` ({source column: item code}) and write one IRW table.
+
+    `undo` lists item codes the deposit had reverse-coded; they are returned to the answer given (top - x).
+    """
+    items = items if isinstance(items, dict) else {c: c for c in items}
+    x = wide[list(items) + covs].rename(columns=items).copy()
+    x.insert(0, "id", wide["id"])
+    long = x.melt(id_vars=["id"] + covs, value_vars=list(items.values()), var_name="item", value_name="resp")
+    long["resp"] = pd.to_numeric(long["resp"], errors="coerce")
+    long = long.dropna(subset=["resp"])
+    bad = ~long["resp"].isin(allowed)
+    if bad.any():
+        print(table, "dropped", int(bad.sum()), "cells outside", allowed)
+    long = long[~bad]
+    long["resp"] = long["resp"].astype(int)
+    if undo:
+        assert set(undo) <= set(long["item"])
+        long["resp"] = long["resp"].where(~long["item"].isin(undo), top - long["resp"])
+    long = long[["id", "item", "resp"] + covs].sort_values(["id", "item"] + (["wave"] if "wave" in covs else []))
+    assert not long.duplicated(["id", "item"] + (["wave"] if "wave" in covs else [])).any()
+    assert long["id"].nunique() >= 100 and long["item"].nunique() == len(items)
+    fails = [c for c in run_qc(long, permitted_values=allowed) if c.status == "fail"]
+    assert not fails, fails
+    os.makedirs(OUT, exist_ok=True)
+    long.to_csv(os.path.join(OUT, table + ".csv"), index=False)
+    print(f"{table}: {long['id'].nunique()} ids, {long['item'].nunique()} items, {len(long)} rows")
+
+
+def main():
+    d = pd.read_spss(raw('journal.pone.0199886.s005.sav'), convert_categoricals=False)
+    assert len(d) == 105
+    d["id"] = range(1, 106)
+    d["cov_age"] = d["baseAge"]
+    d["cov_sex"] = d["gendnom"].map({0: "male", 1: "female"})
+    scales = {
+        "pdq": ([c for c in d.columns if c.startswith("basePDQ")], 6, 0, 4),
+        "panas": ([c for c in d.columns if c.startswith("basePANAS_") and c != "basePANAS_Visit"], 20, 1, 5),
+        "updrs_motor": ([c for c in d.columns if c.startswith("baseUPDRS_ME_")], 27, 0, 4),
+    }
+    for name, (items, n, lo, hi) in scales.items():
+        assert len(items) == n
+        write("wang_2018_parkinson_" + name, d, items, list(range(lo, hi + 1)), ["cov_age", "cov_sex"])
+
+
+if __name__ == "__main__":
+    main()

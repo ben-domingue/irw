@@ -2493,6 +2493,66 @@ much_tte_2025_concentrationtask_nom,10.5334/jopd.124,NA,"Much, S., Mutak, A., Po
 ",
 much_tte_2025_matrixreasoning_nom,10.5334/jopd.124,NA,"Much, S., Mutak, A., Pohl, S., & Ranger, J. (2025). Data From a Validation Study of Two Psychometric Models on Test-taking Behavior. Journal of Open Psychology Data, 13(1).",https://osf.io/9j6hm/,CC BY 4.0,CC BY 4.0,NA,Measures abstract reasoning ability through figural pattern completion tasks.," @article{Much_2025, title={Data From a Validation Study of Two Psychometric Models on Test-taking Behavior}, volume={13}, ISSN={2050-9863}, url={http://dx.doi.org/10.5334/jopd.124}, DOI={10.5334/jopd.124}, number={1}, journal={Journal of Open Psychology Data}, publisher={Ubiquity Press, Ltd.}, author={Much, Sören and Mutak, Augustin and Pohl, Steffi and Ranger, Jochen}, year={2025}, month=Mar, pages={1} }
 ",
+mutmainna_2026_emcs_nom,NA,10.17632/j6x6n422sh.6,"Mutmainna, Istiyono, E., & Haryanto (2026). Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset (Version 6) [Data set]. Mendeley Data. https://doi.org/10.17632/j6x6n422sh.6",https://data.mendeley.com/datasets/j6x6n422sh/6,CC BY 4.0,CC BY 4.0,NA,"Which option Indonesian physics majors chose on the Energy and Momentum Conceptual Survey (EMCS): 680 students, 25 questions, 16,999 answers. text = the option letter; resp = a code for the letter (A = 1, B = 2, ...), not a score.","@misc{https://doi.org/10.17632/j6x6n422sh.6,
+  doi = {10.17632/J6X6N422SH.6},
+  url = {https://data.mendeley.com/datasets/j6x6n422sh/6},
+  author = {Mutmainna, Mutmainna and Istiyono, Edi and Haryanto, Haryanto},
+  keywords = {Data Mining, Educational Assessment, Physics Education},
+  title = {Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+mutmainna_2026_fci_nom,NA,10.17632/j6x6n422sh.6,"Mutmainna, Istiyono, E., & Haryanto (2026). Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset (Version 6) [Data set]. Mendeley Data. https://doi.org/10.17632/j6x6n422sh.6",https://data.mendeley.com/datasets/j6x6n422sh/6,CC BY 4.0,CC BY 4.0,NA,"Which option Indonesian physics majors chose on the Force Concept Inventory (FCI), given before and after teaching: 981 students, 30 questions, 45,180 answers. text = the option letter; resp = a code for the letter (A = 1, B = 2, ...), not a score.","@misc{https://doi.org/10.17632/j6x6n422sh.6,
+  doi = {10.17632/J6X6N422SH.6},
+  url = {https://data.mendeley.com/datasets/j6x6n422sh/6},
+  author = {Mutmainna, Mutmainna and Istiyono, Edi and Haryanto, Haryanto},
+  keywords = {Data Mining, Educational Assessment, Physics Education},
+  title = {Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+mutmainna_2026_flipcoin_nom,NA,10.17632/j6x6n422sh.6,"Mutmainna, Istiyono, E., & Haryanto (2026). Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset (Version 6) [Data set]. Mendeley Data. https://doi.org/10.17632/j6x6n422sh.6",https://data.mendeley.com/datasets/j6x6n422sh/6,CC BY 4.0,CC BY 4.0,NA,"Which option Indonesian physics majors chose on the Flight Physics Concept Inventory (FliP-CoIn): 587 students, 41 questions, 24,065 answers. text = the option letter; resp = a code for the letter (A = 1, B = 2, ...), not a score.","@misc{https://doi.org/10.17632/j6x6n422sh.6,
+  doi = {10.17632/J6X6N422SH.6},
+  url = {https://data.mendeley.com/datasets/j6x6n422sh/6},
+  author = {Mutmainna, Mutmainna and Istiyono, Edi and Haryanto, Haryanto},
+  keywords = {Data Mining, Educational Assessment, Physics Education},
+  title = {Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+mutmainna_2026_fmce_nom,NA,10.17632/j6x6n422sh.6,"Mutmainna, Istiyono, E., & Haryanto (2026). Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset (Version 6) [Data set]. Mendeley Data. https://doi.org/10.17632/j6x6n422sh.6",https://data.mendeley.com/datasets/j6x6n422sh/6,CC BY 4.0,CC BY 4.0,NA,"Which option Indonesian physics majors chose on the Force and Motion Conceptual Evaluation (FMCE): 855 students, 47 questions, 40,169 answers. text = the option letter; resp = a code for the letter (A = 1, B = 2, ...), not a score.","@misc{https://doi.org/10.17632/j6x6n422sh.6,
+  doi = {10.17632/J6X6N422SH.6},
+  url = {https://data.mendeley.com/datasets/j6x6n422sh/6},
+  author = {Mutmainna, Mutmainna and Istiyono, Edi and Haryanto, Haryanto},
+  keywords = {Data Mining, Educational Assessment, Physics Education},
+  title = {Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+mutmainna_2026_mbt_nom,NA,10.17632/j6x6n422sh.6,"Mutmainna, Istiyono, E., & Haryanto (2026). Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset (Version 6) [Data set]. Mendeley Data. https://doi.org/10.17632/j6x6n422sh.6",https://data.mendeley.com/datasets/j6x6n422sh/6,CC BY 4.0,CC BY 4.0,NA,"Which option Indonesian physics majors chose on the Mechanics Baseline Test (MBT), 16 of its 26 questions: 906 students, 16 questions, 14,496 answers. text = the option letter; resp = a code for the letter (A = 1, B = 2, ...), not a score.","@misc{https://doi.org/10.17632/j6x6n422sh.6,
+  doi = {10.17632/J6X6N422SH.6},
+  url = {https://data.mendeley.com/datasets/j6x6n422sh/6},
+  author = {Mutmainna, Mutmainna and Istiyono, Edi and Haryanto, Haryanto},
+  keywords = {Data Mining, Educational Assessment, Physics Education},
+  title = {Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
+mutmainna_2026_rrmcs_nom,NA,10.17632/j6x6n422sh.6,"Mutmainna, Istiyono, E., & Haryanto (2026). Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset (Version 6) [Data set]. Mendeley Data. https://doi.org/10.17632/j6x6n422sh.6",https://data.mendeley.com/datasets/j6x6n422sh/6,CC BY 4.0,CC BY 4.0,NA,"Which option Indonesian physics majors chose on the Rotational and Rolling Motion Conceptual Survey (RRMCS): 704 students, 30 questions, 21,120 answers. text = the option letter; resp = a code for the letter (A = 1, B = 2, ...), not a score.","@misc{https://doi.org/10.17632/j6x6n422sh.6,
+  doi = {10.17632/J6X6N422SH.6},
+  url = {https://data.mendeley.com/datasets/j6x6n422sh/6},
+  author = {Mutmainna, Mutmainna and Istiyono, Edi and Haryanto, Haryanto},
+  keywords = {Data Mining, Educational Assessment, Physics Education},
+  title = {Students' Multiple Choice Responses for Learning Analytics in Physics Education Research (SMCR-LAPER) Dataset},
+  publisher = {Mendeley Data},
+  year = {2026}
+}
+",
 myszkowski_2018_spmls_nom,10.1016/j.intell.2018.03.010,10.17632/h3yhs5gy3w.1,"Myszkowski, N., & Storme, M. (2018). A snapshot of g? Binary and polytomous item-response theory investigations of the last series of the Standard Progressive Matrices (SPM-LS). Intelligence, 68, 109-116.",https://data.mendeley.com/datasets/h3yhs5gy3w/1,CC BY 4.0,CC BY 4.0,NA,"Nominal companion of myszkowski_2018_spmls: SPM-LS (last series of Raven's SPM), 12 items, 499 respondents; text = option chosen (1-8, 7 distractors + key), resp = correct."," @article{Myszkowski_2018, title={A snapshot of g ? Binary and polytomous item-response theory investigations of the last series of the Standard Progressive Matrices (SPM-LS)}, volume={68}, ISSN={0160-2896}, url={http://dx.doi.org/10.1016/j.intell.2018.03.010}, DOI={10.1016/j.intell.2018.03.010}, journal={Intelligence}, publisher={Elsevier BV}, author={Myszkowski, Nils and Storme, Martin}, year={2018}, month=May, pages={109–116} }
 ",
 navarrete_2023_policy_brazil_nom,10.1038/s41562-023-01755-x,10.7910/DVN/8E0EA4,"Navarrete C, Macedo M, Colley R, Zhang J, Ferrada N, Mello ME, Lira R, Bastos-Filho C, Grandi U, Lang J, Hidalgo CA (2023). Understanding political divisiveness using online participation data from the 2022 French and Brazilian presidential elections. Nature Human Behaviour, 8, 137-148. https://doi.org/10.1038/s41562-023-01755-x",https://doi.org/10.7910/DVN/8E0EA4,CC0 1.0,CC0 1.0,NA,"Nominal companion of navarrete_2023_policy_approval_brazil, same rows, ids, items and dates: Brazucracia (brazucracia.org), an online platform run around the 2022 Brazilian presidential election (data to 7 November 2022) offering 67 policy proposals from six candidates' programmes. 606 participants x 72 proposal ids (5 ids, with 1-5 responses each, are not in the deposit's proposal list), 25,266 rows; panels of 5. A second arm of the platform (panel size 2) was a pairwise-comparison screen and is not in this table. Participants built a personal government programme from the candidates' policy proposals: in panels of k proposals (k assigned at random per participant, cov_panel_size) they pressed approve, disapprove or blank for each. text = the button pressed, approve / disapprove / blank, all three kept as categories (blank is an observed choice here, not a missing response); resp = the core table's score, 1 approve, 0 disapprove, empty for blank. item = the deposit's proposal id; the proposal text (in three languages), its category and the candidates who proposed it are in the deposit's Dataset 5 (set_proposals_brazil.tab), keyed by the same id. Repeated id x item rows are kept as recorded (mostly a panel stored twice a fraction of a second apart; some proposals answered again later); date (Unix seconds) orders them. Covariates: panel size, platform language, the authors' bot flag (cov_suspicious) and pre-launch flag, and from the optional demographic popup (latest record) political orientation 1-5 left to right, age group, sex, urban/rural zone, education, location (municipality id and state), and from a vote-intention screen whether and (as an unkeyed candidate code) for whom the participant intended to vote, as the deposit's codes (meanings in the script header). No participant excluded (the authors drop the 37 participants here flagged as suspicious). Voluntary online participants, not a sample of the electorate. The rank screen of the same platform (Dataset 2) is not in IRW. Script data/nominal/navarrete_2023_policy.py (core table: data/navarrete_2023_policy.py)."," @article{Navarrete_2023, title={Understanding political divisiveness using online participation data from the 2022 French and Brazilian presidential elections}, volume={8}, ISSN={2397-3374}, url={http://dx.doi.org/10.1038/s41562-023-01755-x}, DOI={10.1038/s41562-023-01755-x}, number={1}, journal={Nature Human Behaviour}, publisher={Springer Science and Business Media LLC}, author={Navarrete, Carlos and Macedo, Mariana and Colley, Rachael and Zhang, Jingling and Ferrada, Nicole and Mello, Maria Eduarda and Lira, Rodrigo and Bastos-Filho, Carmelo and Grandi, Umberto and Lang, Jérôme and Hidalgo, César A.}, year={2023}, month=Nov, pages={137–148} }
@@ -3427,6 +3487,17 @@ wandji_2026_logic_mcq_nom,NA,10.5281/zenodo.25389518,"Wandji, A., & Moukouop Ngu
   title = {réponses d'étudiants à des QCM de logique mathématique générés automatiquement en français (collecte principale, décembre 2026)},
   publisher = {Zenodo},
   year = {2026},
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+",
+weil_2023_science_process_nom,NA,10.5281/zenodo.7806601,"Weil, A., McHugh, R., & Castellani, B. (2023). Different forms of Scientific Literacy Predict Vaccine Hesitancy and COVID-19 Risk Perception [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7806601",https://zenodo.org/records/7806601,CC BY 4.0,CC BY 4.0,NA,"Which option US adults chose on 15 questions from the Test of Scientific Literacy Skills (TOSLS): 461 people, 6,877 answers. text = the option number; resp = 1 correct, 0 incorrect.","@misc{https://doi.org/10.5281/zenodo.7806601,
+  doi = {10.5281/ZENODO.7806601},
+  url = {https://zenodo.org/doi/10.5281/zenodo.7806601},
+  author = {Weil, Audrey and McHugh, Riley and Castellani, Brynn},
+  language = {en},
+  title = {Different forms of Scientific Literacy Predict Vaccine Hesitancy and COVID-19 Risk Perception},
+  publisher = {Zenodo},
+  year = {2023},
   copyright = {Creative Commons Attribution 4.0 International}
 }
 ",

@@ -464,6 +464,27 @@ local({
           "the automated value replaces a placeholder note and never a human value")
 })
 
+##---------------------------------- construct-name corrections (#4150) ---
+local({
+    f <- tempfile(fileext = ".csv")
+    cor <- data.frame(c("T1", "t2", "gone"), c("A Study Title", "A Study Title", "x"),
+                      c("Depression (PHQ-9)", "Anxiety", "y"), "study title")
+    names(cor) <- CORRECTION_COLS
+    readr::write_csv(cor, f)
+    tag <- data.frame(table = c("t1", "t2", "t3"),
+                      cn = c("A Study Title", "Edited by a person", "A Study Title"),
+                      stringsAsFactors = FALSE)
+    names(tag)[2] <- "construct name"
+    out <- apply_construct_corrections(tag, f, "test")[["construct name"]]
+    check(identical(out, c("Depression (PHQ-9)", "Edited by a person", "A Study Title")),
+          "a correction replaces only the exact recorded value of its own table")
+    check("construct name" %in% auto_cells[["t1"]] && is.null(auto_cells[["t2"]]),
+          "an applied correction is credited in the provenance, a stale one is not")
+    names(cor)[2] <- "old"; readr::write_csv(cor, f)
+    expect_error(apply_construct_corrections(tag, f, "test"), "header does not match",
+                 "a corrections file with another layout stops the run")
+})
+
 cat("\n")
 if (failures > 0L) { cat(failures, "FAILURE(S)\n"); quit(status = 1L) }
 cat("all tests passed\n")

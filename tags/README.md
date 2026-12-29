@@ -8,6 +8,7 @@ The vocabulary is enforced by `TAG_VOCAB` in `metadata/tag_normalize.R`.
 | Path | Holds |
 |---|---|
 | `tags_auto.csv` | Automated tag rows, unioned with the Sheet by `metadata/03_tags.R`; a human row wins |
+| `construct_name_corrections.csv` | Replacements for Sheet construct names that hold a study title. Applied by `metadata/03_tags.R` only while the Sheet cell still holds the recorded value ([decision](decisions/4150_construct_name_corrections.md)) |
 | `nominal_tags_staging.csv` | An empty paste scaffold for the nominal tags Sheet. Deliberately **not** read by `03_tags.R` (see the comment there) |
 | `.claude/skills/irw-auto-tag/` | The tagging skill (also reachable as `../.claude/skills/irw-auto-tag`, a symlink) |
 | `scoring/` | Calibration and scoring runs for the automated tagger |

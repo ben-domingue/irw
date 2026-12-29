@@ -780,3 +780,333 @@ fox_2023_gad7,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Surve
 fox_2023_pss10,cov_country,1,Australia,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
 fox_2023_pss10,cov_country,2,New Zealand,data/fox_2023_conspiracy_stress.py,Study 1 Data Dictionary.csv,Country
 fox_2023_pss10,cov_country,4,USA,data/fox_2023_conspiracy_stress.py,Study 2 Survey Materials.docx,Country (1 = USA in the source; the script recodes it to 4)
+spiridonova_2025_antisocial,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_antisocial,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_deception_detect,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_deception_detect,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_manager_effect,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_manager_effect,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_prosocial,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_prosocial,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_punitiveness,cov_condition,0,Trusting,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_punitiveness,cov_condition,1,Cynical,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Condition; Manager_Condition
+spiridonova_2025_antisocial,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_antisocial,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_antisocial,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_deception_detect,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_deception_detect,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_deception_detect,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_manager_effect,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_manager_effect,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_manager_effect,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_prosocial,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_prosocial,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_prosocial,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_punitiveness,cov_gender,1,Male,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_punitiveness,cov_gender,2,Female,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+spiridonova_2025_punitiveness,cov_gender,3,Other,data/spiridonova_2025_cynical_leaders.py,Study_1.sav; Study_2.sav; Study_3.sav,Gender
+smeets_2026_burnout,cov_clerkship_year,1,1st year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_burnout,cov_clerkship_year,2,2nd year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_burnout,cov_clerkship_year,3,3rd year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_udrq,cov_clerkship_year,1,1st year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_udrq,cov_clerkship_year,2,2nd year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+smeets_2026_udrq,cov_clerkship_year,3,3rd year clerkship,data/smeets_2026_clinical_clerks.py,1_Data_SPSS-format_clinical_clerks_N_=_120.sav,Year_cs
+stavropoulos_2020_asrs,cov_education,1,Primary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_asrs,cov_education,2,Secondary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_asrs,cov_education,3,Intermediate between secondary level and university (eg technical training),data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_asrs,cov_education,4,University/College or equivalent,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_culture,cov_education,1,Primary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_culture,cov_education,2,Secondary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_culture,cov_education,3,Intermediate between secondary level and university (eg technical training),data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_culture,cov_education,4,University/College or equivalent,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_dass21,cov_education,1,Primary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_dass21,cov_education,2,Secondary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_dass21,cov_education,3,Intermediate between secondary level and university (eg technical training),data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_dass21,cov_education,4,University/College or equivalent,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_igds9,cov_education,1,Primary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_igds9,cov_education,2,Secondary school,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_igds9,cov_education,3,Intermediate between secondary level and university (eg technical training),data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+stavropoulos_2020_igds9,cov_education,4,University/College or equivalent,data/stavropoulos_2020_gaming.py,IGRG3.sav,Education
+delasablonniere_2019_life_satisfaction,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_life_satisfaction,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_clarity,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_clarity,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_endorse,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_endorse,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_norms,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_policy_norms,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_prejudice,cov_gender,1,Femme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+delasablonniere_2019_prejudice,cov_gender,2,Homme,data/delasablonniere_2019_integration.py,QC_FR_EJSP_22_11_19.sav,block20_gender
+drenth_2023_epis,cov_gender,0,Vrouw,data/drenth_2023_collaboration.py,1b_IPS.sav,Geslacht
+drenth_2023_epis,cov_gender,1,Man,data/drenth_2023_collaboration.py,1b_IPS.sav,Geslacht
+drenth_2023_quickscan,cov_gender,0,Vrouw,data/drenth_2023_collaboration.py,1b_IPS.sav,Geslacht
+drenth_2023_quickscan,cov_gender,1,Man,data/drenth_2023_collaboration.py,1b_IPS.sav,Geslacht
+drenth_2023_epis,cov_profession,1,Zorg/Welzijn,data/drenth_2023_collaboration.py,1b_IPS.sav,Professional
+drenth_2023_epis,cov_profession,2,Behandelaar,data/drenth_2023_collaboration.py,1b_IPS.sav,Professional
+drenth_2023_quickscan,cov_profession,1,Zorg/Welzijn,data/drenth_2023_collaboration.py,1b_IPS.sav,Professional
+drenth_2023_quickscan,cov_profession,2,Behandelaar,data/drenth_2023_collaboration.py,1b_IPS.sav,Professional
+wolfs_2020_itat,cov_test_version,1,version 1,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
+wolfs_2020_itat,cov_test_version,2,version 2,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
+wolfs_2020_itat,cov_test_version,3,version 3,data/wolfs_2020_itat.py,Processed_Data_ITAT.sav,ITAT_version
+janzing_2024_side_effects,cov_gender,1,male,data/janzing_2024_side_effects.py,Effectiveness_PITA_study_DEF.sav,Gender
+janzing_2024_side_effects,cov_gender,2,female,data/janzing_2024_side_effects.py,Effectiveness_PITA_study_DEF.sav,Gender
+degroot_2022_drawing_support,cov_language,1,Dutch(NL),data/degroot_2022_drawing_support.py,7.Readme.txt,UserLanguage
+degroot_2022_drawing_support,cov_language,2,English(EN),data/degroot_2022_drawing_support.py,7.Readme.txt,UserLanguage
+degroot_2022_drawing_support,cov_parent_gender,1,Female,data/degroot_2022_drawing_support.py,7.Readme.txt,Demoparentgender
+degroot_2022_drawing_support,cov_parent_gender,2,Male,data/degroot_2022_drawing_support.py,7.Readme.txt,Demoparentgender
+degroot_2022_drawing_support,cov_child_gender,1,Female,data/degroot_2022_drawing_support.py,7.Readme.txt,Demochildgender
+degroot_2022_drawing_support,cov_child_gender,2,Male,data/degroot_2022_drawing_support.py,7.Readme.txt,Demochildgender
+hoai_2026_academic_achievement,cov_gender,1,Male,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_academic_achievement,cov_gender,2,Female,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_academic_achievement,cov_gender,3,Other,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_cognitive_presence,cov_gender,1,Male,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_cognitive_presence,cov_gender,2,Female,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_cognitive_presence,cov_gender,3,Other,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_instructional_design_quality,cov_gender,1,Male,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_instructional_design_quality,cov_gender,2,Female,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_instructional_design_quality,cov_gender,3,Other,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_learning_experience,cov_gender,1,Male,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_learning_experience,cov_gender,2,Female,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_learning_experience,cov_gender,3,Other,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_social_presence,cov_gender,1,Male,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_social_presence,cov_gender,2,Female,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_social_presence,cov_gender,3,Other,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_student_engagement,cov_gender,1,Male,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_student_engagement,cov_gender,2,Female,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_student_engagement,cov_gender,3,Other,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_teaching_presence,cov_gender,1,Male,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_teaching_presence,cov_gender,2,Female,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_teaching_presence,cov_gender,3,Other,data/hoai_2026_blended_learning.py,codebook.docx,GENDER
+hoai_2026_academic_achievement,cov_age_band,1,Under 20,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_academic_achievement,cov_age_band,2,20–21,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_academic_achievement,cov_age_band,3,22–23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_academic_achievement,cov_age_band,4,Above 23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_cognitive_presence,cov_age_band,1,Under 20,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_cognitive_presence,cov_age_band,2,20–21,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_cognitive_presence,cov_age_band,3,22–23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_cognitive_presence,cov_age_band,4,Above 23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_instructional_design_quality,cov_age_band,1,Under 20,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_instructional_design_quality,cov_age_band,2,20–21,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_instructional_design_quality,cov_age_band,3,22–23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_instructional_design_quality,cov_age_band,4,Above 23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_learning_experience,cov_age_band,1,Under 20,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_learning_experience,cov_age_band,2,20–21,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_learning_experience,cov_age_band,3,22–23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_learning_experience,cov_age_band,4,Above 23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_social_presence,cov_age_band,1,Under 20,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_social_presence,cov_age_band,2,20–21,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_social_presence,cov_age_band,3,22–23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_social_presence,cov_age_band,4,Above 23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_student_engagement,cov_age_band,1,Under 20,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_student_engagement,cov_age_band,2,20–21,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_student_engagement,cov_age_band,3,22–23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_student_engagement,cov_age_band,4,Above 23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_teaching_presence,cov_age_band,1,Under 20,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_teaching_presence,cov_age_band,2,20–21,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_teaching_presence,cov_age_band,3,22–23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_teaching_presence,cov_age_band,4,Above 23,data/hoai_2026_blended_learning.py,codebook.docx,AGE
+hoai_2026_academic_achievement,cov_year_of_study,1,Year 1,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_academic_achievement,cov_year_of_study,2,Year 2,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_academic_achievement,cov_year_of_study,3,Year 3,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_academic_achievement,cov_year_of_study,4,Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_academic_achievement,cov_year_of_study,5,Above Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_cognitive_presence,cov_year_of_study,1,Year 1,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_cognitive_presence,cov_year_of_study,2,Year 2,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_cognitive_presence,cov_year_of_study,3,Year 3,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_cognitive_presence,cov_year_of_study,4,Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_cognitive_presence,cov_year_of_study,5,Above Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_instructional_design_quality,cov_year_of_study,1,Year 1,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_instructional_design_quality,cov_year_of_study,2,Year 2,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_instructional_design_quality,cov_year_of_study,3,Year 3,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_instructional_design_quality,cov_year_of_study,4,Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_instructional_design_quality,cov_year_of_study,5,Above Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_learning_experience,cov_year_of_study,1,Year 1,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_learning_experience,cov_year_of_study,2,Year 2,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_learning_experience,cov_year_of_study,3,Year 3,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_learning_experience,cov_year_of_study,4,Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_learning_experience,cov_year_of_study,5,Above Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_social_presence,cov_year_of_study,1,Year 1,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_social_presence,cov_year_of_study,2,Year 2,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_social_presence,cov_year_of_study,3,Year 3,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_social_presence,cov_year_of_study,4,Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_social_presence,cov_year_of_study,5,Above Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_student_engagement,cov_year_of_study,1,Year 1,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_student_engagement,cov_year_of_study,2,Year 2,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_student_engagement,cov_year_of_study,3,Year 3,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_student_engagement,cov_year_of_study,4,Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_student_engagement,cov_year_of_study,5,Above Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_teaching_presence,cov_year_of_study,1,Year 1,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_teaching_presence,cov_year_of_study,2,Year 2,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_teaching_presence,cov_year_of_study,3,Year 3,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_teaching_presence,cov_year_of_study,4,Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_teaching_presence,cov_year_of_study,5,Above Year 4,data/hoai_2026_blended_learning.py,codebook.docx,YEAR
+hoai_2026_academic_achievement,cov_major,1,Engineering/Technology,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_academic_achievement,cov_major,2,Economics/Management,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_academic_achievement,cov_major,3,Science,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_academic_achievement,cov_major,4,Other,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_cognitive_presence,cov_major,1,Engineering/Technology,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_cognitive_presence,cov_major,2,Economics/Management,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_cognitive_presence,cov_major,3,Science,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_cognitive_presence,cov_major,4,Other,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_instructional_design_quality,cov_major,1,Engineering/Technology,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_instructional_design_quality,cov_major,2,Economics/Management,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_instructional_design_quality,cov_major,3,Science,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_instructional_design_quality,cov_major,4,Other,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_learning_experience,cov_major,1,Engineering/Technology,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_learning_experience,cov_major,2,Economics/Management,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_learning_experience,cov_major,3,Science,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_learning_experience,cov_major,4,Other,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_social_presence,cov_major,1,Engineering/Technology,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_social_presence,cov_major,2,Economics/Management,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_social_presence,cov_major,3,Science,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_social_presence,cov_major,4,Other,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_student_engagement,cov_major,1,Engineering/Technology,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_student_engagement,cov_major,2,Economics/Management,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_student_engagement,cov_major,3,Science,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_student_engagement,cov_major,4,Other,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_teaching_presence,cov_major,1,Engineering/Technology,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_teaching_presence,cov_major,2,Economics/Management,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_teaching_presence,cov_major,3,Science,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_teaching_presence,cov_major,4,Other,data/hoai_2026_blended_learning.py,codebook.docx,MAJOR
+hoai_2026_academic_achievement,cov_program,1,Standard program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_academic_achievement,cov_program,2,Advanced/High-quality program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_academic_achievement,cov_program,3,Part-time/Work-study program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_cognitive_presence,cov_program,1,Standard program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_cognitive_presence,cov_program,2,Advanced/High-quality program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_cognitive_presence,cov_program,3,Part-time/Work-study program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_instructional_design_quality,cov_program,1,Standard program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_instructional_design_quality,cov_program,2,Advanced/High-quality program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_instructional_design_quality,cov_program,3,Part-time/Work-study program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_learning_experience,cov_program,1,Standard program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_learning_experience,cov_program,2,Advanced/High-quality program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_learning_experience,cov_program,3,Part-time/Work-study program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_social_presence,cov_program,1,Standard program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_social_presence,cov_program,2,Advanced/High-quality program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_social_presence,cov_program,3,Part-time/Work-study program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_student_engagement,cov_program,1,Standard program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_student_engagement,cov_program,2,Advanced/High-quality program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_student_engagement,cov_program,3,Part-time/Work-study program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_teaching_presence,cov_program,1,Standard program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_teaching_presence,cov_program,2,Advanced/High-quality program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_teaching_presence,cov_program,3,Part-time/Work-study program,data/hoai_2026_blended_learning.py,codebook.docx,PROGRAM
+hoai_2026_academic_achievement,cov_university_type,1,Technical university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_academic_achievement,cov_university_type,2,Multidisciplinary university (engineering-oriented),data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_academic_achievement,cov_university_type,3,Regional/National university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_cognitive_presence,cov_university_type,1,Technical university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_cognitive_presence,cov_university_type,2,Multidisciplinary university (engineering-oriented),data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_cognitive_presence,cov_university_type,3,Regional/National university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_instructional_design_quality,cov_university_type,1,Technical university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_instructional_design_quality,cov_university_type,2,Multidisciplinary university (engineering-oriented),data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_instructional_design_quality,cov_university_type,3,Regional/National university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_learning_experience,cov_university_type,1,Technical university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_learning_experience,cov_university_type,2,Multidisciplinary university (engineering-oriented),data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_learning_experience,cov_university_type,3,Regional/National university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_social_presence,cov_university_type,1,Technical university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_social_presence,cov_university_type,2,Multidisciplinary university (engineering-oriented),data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_social_presence,cov_university_type,3,Regional/National university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_student_engagement,cov_university_type,1,Technical university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_student_engagement,cov_university_type,2,Multidisciplinary university (engineering-oriented),data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_student_engagement,cov_university_type,3,Regional/National university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_teaching_presence,cov_university_type,1,Technical university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_teaching_presence,cov_university_type,2,Multidisciplinary university (engineering-oriented),data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+hoai_2026_teaching_presence,cov_university_type,3,Regional/National university,data/hoai_2026_blended_learning.py,codebook.docx,UNIVERSITY_TYPE
+elshanhaby_2026_ai_authenticity,cov_education,1,High school or below,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_ai_authenticity,cov_education,2,Diploma,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_ai_authenticity,cov_education,3,Bachelor’s,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_ai_authenticity,cov_education,4,Postgraduate,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_brand_trust,cov_education,1,High school or below,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_brand_trust,cov_education,2,Diploma,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_brand_trust,cov_education,3,Bachelor’s,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_brand_trust,cov_education,4,Postgraduate,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_manipulation_check,cov_education,1,High school or below,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_manipulation_check,cov_education,2,Diploma,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_manipulation_check,cov_education,3,Bachelor’s,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_manipulation_check,cov_education,4,Postgraduate,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_parasocial_interaction,cov_education,1,High school or below,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_parasocial_interaction,cov_education,2,Diploma,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_parasocial_interaction,cov_education,3,Bachelor’s,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_parasocial_interaction,cov_education,4,Postgraduate,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_purchase_intention,cov_education,1,High school or below,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_purchase_intention,cov_education,2,Diploma,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_purchase_intention,cov_education,3,Bachelor’s,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_purchase_intention,cov_education,4,Postgraduate,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D3_Education
+elshanhaby_2026_ai_authenticity,cov_employment,1,Public sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_ai_authenticity,cov_employment,2,Private sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_ai_authenticity,cov_employment,3,Self-employed/business owner,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_ai_authenticity,cov_employment,4,Student,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_ai_authenticity,cov_employment,5,Not currently employed,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_ai_authenticity,cov_employment,6,Other,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_brand_trust,cov_employment,1,Public sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_brand_trust,cov_employment,2,Private sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_brand_trust,cov_employment,3,Self-employed/business owner,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_brand_trust,cov_employment,4,Student,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_brand_trust,cov_employment,5,Not currently employed,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_brand_trust,cov_employment,6,Other,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_manipulation_check,cov_employment,1,Public sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_manipulation_check,cov_employment,2,Private sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_manipulation_check,cov_employment,3,Self-employed/business owner,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_manipulation_check,cov_employment,4,Student,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_manipulation_check,cov_employment,5,Not currently employed,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_manipulation_check,cov_employment,6,Other,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_parasocial_interaction,cov_employment,1,Public sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_parasocial_interaction,cov_employment,2,Private sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_parasocial_interaction,cov_employment,3,Self-employed/business owner,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_parasocial_interaction,cov_employment,4,Student,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_parasocial_interaction,cov_employment,5,Not currently employed,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_parasocial_interaction,cov_employment,6,Other,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_purchase_intention,cov_employment,1,Public sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_purchase_intention,cov_employment,2,Private sector,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_purchase_intention,cov_employment,3,Self-employed/business owner,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_purchase_intention,cov_employment,4,Student,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_purchase_intention,cov_employment,5,Not currently employed,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_purchase_intention,cov_employment,6,Other,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D4_Employment
+elshanhaby_2026_ai_authenticity,cov_income,1,"<5,000",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_ai_authenticity,cov_income,2,"5,000–9,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_ai_authenticity,cov_income,3,"10,000–14,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_ai_authenticity,cov_income,4,"15,000–19,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_ai_authenticity,cov_income,5,"20,000+",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_ai_authenticity,cov_income,6,Prefer not to say,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_brand_trust,cov_income,1,"<5,000",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_brand_trust,cov_income,2,"5,000–9,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_brand_trust,cov_income,3,"10,000–14,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_brand_trust,cov_income,4,"15,000–19,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_brand_trust,cov_income,5,"20,000+",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_brand_trust,cov_income,6,Prefer not to say,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_manipulation_check,cov_income,1,"<5,000",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_manipulation_check,cov_income,2,"5,000–9,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_manipulation_check,cov_income,3,"10,000–14,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_manipulation_check,cov_income,4,"15,000–19,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_manipulation_check,cov_income,5,"20,000+",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_manipulation_check,cov_income,6,Prefer not to say,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_parasocial_interaction,cov_income,1,"<5,000",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_parasocial_interaction,cov_income,2,"5,000–9,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_parasocial_interaction,cov_income,3,"10,000–14,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_parasocial_interaction,cov_income,4,"15,000–19,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_parasocial_interaction,cov_income,5,"20,000+",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_parasocial_interaction,cov_income,6,Prefer not to say,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_purchase_intention,cov_income,1,"<5,000",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_purchase_intention,cov_income,2,"5,000–9,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_purchase_intention,cov_income,3,"10,000–14,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_purchase_intention,cov_income,4,"15,000–19,999",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_purchase_intention,cov_income,5,"20,000+",data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+elshanhaby_2026_purchase_intention,cov_income,6,Prefer not to say,data/elshanhaby_2026_ai_influencer.py,ai_influencer_disclosure_codebook.csv,D5_Income
+dai_2024_acculturation_index,cov_province,1,北京,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_acculturation_index,cov_province,2,上海,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_acculturation_index,cov_province,3,廣東,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_acculturation_index,cov_province,4,陝西,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_acculturation_index,cov_province,5,四川,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_cultural_difference,cov_province,1,北京,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_cultural_difference,cov_province,2,上海,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_cultural_difference,cov_province,3,廣東,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_cultural_difference,cov_province,4,陝西,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_cultural_difference,cov_province,5,四川,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_self_esteem,cov_province,1,北京,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_self_esteem,cov_province,2,上海,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_self_esteem,cov_province,3,廣東,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_self_esteem,cov_province,4,陝西,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_self_esteem,cov_province,5,四川,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_wellbeing,cov_province,1,北京,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_wellbeing,cov_province,2,上海,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_wellbeing,cov_province,3,廣東,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_wellbeing,cov_province,4,陝西,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
+dai_2024_wellbeing,cov_province,5,四川,data/dai_2024_multicultural_wellbeing.py,data.sav (column heading),Residence_coding北京1上海2廣東3陝西4四川5
