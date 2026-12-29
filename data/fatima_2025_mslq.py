@@ -13,9 +13,9 @@ OUT_DIR = REPO_ROOT / "automated_finding" / "irw_output"
 # DOI: 10.1371/journal.pone.0319763
 # Fatima et al. (2025), "Validation of the Motivated Strategies for
 # Learning Questionnaire among clinical clerkship students in Malaysia".
-# S1 Dataset. CC BY 4.0. N=349. 81-item MSLQ, 1-7 Likert. Several items
-# have an "r" suffix in the source (reverse-worded per the instrument);
-# shipped as raw responses, not reverse-scored. The paper's S1 Appendix
+# S1 Dataset. CC BY 4.0. N=349. 81-item MSLQ, 1-7 Likert. Eight items
+# have an "r" suffix in the source (reverse-worded per the instrument).
+# The source stores them reverse-scored (#4232); shipped as stored. The paper's S1 Appendix
 # (an 8-expert content-validity panel) is a separate small-panel genre,
 # not shipped.
 URL = ("https://journals.plos.org/plosone/article/file"

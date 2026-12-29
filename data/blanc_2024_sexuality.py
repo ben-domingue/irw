@@ -5,8 +5,9 @@
 #   (Spanish women, immigrant women, immigrant women in sex work).
 # Data: one SPSS file with Spanish variable labels (the item stems) and value labels (the anchors). SOS1-16 =
 #       Sexual Opinion Survey, erotophobia-erotophilia (1-7; the value labels run "Totalmente en desacuerdo" ->
-#       "Totalmente de acuerdo" for SOS1 and the reverse for the others, i.e. the file stores the authors'
-#       recoding -- shipped as stored), DeseoSex1-13 = Sexual Desire Inventory-2 (0-7 frequency items, 0-8
+#       "Totalmente de acuerdo" for SOS1 and the reverse for the others. On SOS3, 4, 6, 7, 8, 11 and 13-16 the
+#       file's labels are the wrong way round: TotalSOS is the plain sum of the stored items (#4232).
+#       Values shipped as stored), DeseoSex1-13 = Sexual Desire Inventory-2 (0-7 frequency items, 0-8
 #       intensity items), AsertiviSex1-25 = Hurlbert Index of Sexual Assertiveness (0-4; one AsertiviSex6 cell of
 #       6 is out of range and dropped). Totals are not shipped.
 # License: CC BY 4.0 (Zenodo).
