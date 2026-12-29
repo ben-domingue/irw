@@ -1242,6 +1242,39 @@ arbinaga_2025_perfectionism,cov_gender,1,Male
 arbinaga_2025_perfectionism,cov_gender,2,Female
 arbinaga_2025_sport_anxiety,cov_gender,1,Male
 arbinaga_2025_sport_anxiety,cov_gender,2,Female
+arvanitis_2023_compulsion,cov_gender,1,Male
+arvanitis_2023_compulsion,cov_gender,2,Female
+arvanitis_2023_compulsion,cov_gender,3,Non-binary / third gender
+arvanitis_2023_compulsion,cov_gender,4,Prefer not to say
+arvanitis_2023_compulsion,cov_political_identity,1,Strongly Liberal
+arvanitis_2023_compulsion,cov_political_identity,2,Moderately Liberal
+arvanitis_2023_compulsion,cov_political_identity,3,Slightly Liberal
+arvanitis_2023_compulsion,cov_political_identity,4,Neutral (moderate)
+arvanitis_2023_compulsion,cov_political_identity,5,Slightly Conservative
+arvanitis_2023_compulsion,cov_political_identity,6,Moderately Conservative
+arvanitis_2023_compulsion,cov_political_identity,7,Strongly Conservative
+arvanitis_2023_mfq,cov_gender,1,Male
+arvanitis_2023_mfq,cov_gender,2,Female
+arvanitis_2023_mfq,cov_gender,3,Non-binary / third gender
+arvanitis_2023_mfq,cov_gender,4,Prefer not to say
+arvanitis_2023_mfq,cov_political_identity,1,Strongly Liberal
+arvanitis_2023_mfq,cov_political_identity,2,Moderately Liberal
+arvanitis_2023_mfq,cov_political_identity,3,Slightly Liberal
+arvanitis_2023_mfq,cov_political_identity,4,Neutral (moderate)
+arvanitis_2023_mfq,cov_political_identity,5,Slightly Conservative
+arvanitis_2023_mfq,cov_political_identity,6,Moderately Conservative
+arvanitis_2023_mfq,cov_political_identity,7,Strongly Conservative
+arvanitis_2023_mfv,cov_gender,1,Male
+arvanitis_2023_mfv,cov_gender,2,Female
+arvanitis_2023_mfv,cov_gender,3,Non-binary / third gender
+arvanitis_2023_mfv,cov_gender,4,Prefer not to say
+arvanitis_2023_mfv,cov_political_identity,1,Strongly Liberal
+arvanitis_2023_mfv,cov_political_identity,2,Moderately Liberal
+arvanitis_2023_mfv,cov_political_identity,3,Slightly Liberal
+arvanitis_2023_mfv,cov_political_identity,4,Neutral (moderate)
+arvanitis_2023_mfv,cov_political_identity,5,Slightly Conservative
+arvanitis_2023_mfv,cov_political_identity,6,Moderately Conservative
+arvanitis_2023_mfv,cov_political_identity,7,Strongly Conservative
 asadollahi_2022_short_fesi,cov_education,1,illiterate
 asadollahi_2022_short_fesi,cov_education,2,Literacy Movement or partial or complete primary
 asadollahi_2022_short_fesi,cov_education,3,Average
@@ -2226,6 +2259,32 @@ bauwens_2022_work_pressure,cov_parent_app,2,Nee
 bauwens_2022_work_pressure,cov_parent_app,3,Weet ik niet
 bauwens_2022_work_pressure,cov_temporary,1,Vast contract
 bauwens_2022_work_pressure,cov_temporary,2,Tijdelijk contract
+baysan_2026_ai_attitudes,cov_ai_frequency,1,her gün
+baysan_2026_ai_attitudes,cov_ai_frequency,2,haftada birkaç kez
+baysan_2026_ai_attitudes,cov_ai_frequency,3,ayda birkaç kez
+baysan_2026_ai_attitudes,cov_ai_frequency,4,yılda birkaç kez
+baysan_2026_ai_attitudes,cov_ai_frequency,5,Yapay zeka uygulamalarını kullanmıyorum.
+baysan_2026_ai_attitudes,cov_ai_use,1,evet
+baysan_2026_ai_attitudes,cov_ai_use,2,hayır
+baysan_2026_ai_attitudes,cov_gender,1,kadın
+baysan_2026_ai_attitudes,cov_gender,2,erkek
+baysan_2026_ai_attitudes,cov_grade,1,1.sınıf
+baysan_2026_ai_attitudes,cov_grade,2,2.sınıf
+baysan_2026_ai_attitudes,cov_grade,3,3.sınıf
+baysan_2026_ai_attitudes,cov_grade,4,4.sınıf
+baysan_2026_self_directed_learning,cov_ai_frequency,1,her gün
+baysan_2026_self_directed_learning,cov_ai_frequency,2,haftada birkaç kez
+baysan_2026_self_directed_learning,cov_ai_frequency,3,ayda birkaç kez
+baysan_2026_self_directed_learning,cov_ai_frequency,4,yılda birkaç kez
+baysan_2026_self_directed_learning,cov_ai_frequency,5,Yapay zeka uygulamalarını kullanmıyorum.
+baysan_2026_self_directed_learning,cov_ai_use,1,evet
+baysan_2026_self_directed_learning,cov_ai_use,2,hayır
+baysan_2026_self_directed_learning,cov_gender,1,kadın
+baysan_2026_self_directed_learning,cov_gender,2,erkek
+baysan_2026_self_directed_learning,cov_grade,1,1.sınıf
+baysan_2026_self_directed_learning,cov_grade,2,2.sınıf
+baysan_2026_self_directed_learning,cov_grade,3,3.sınıf
+baysan_2026_self_directed_learning,cov_grade,4,4.sınıf
 beall_2017_scientist_credibility,cov_education,1,Less than high school
 beall_2017_scientist_credibility,cov_education,2,High school graduate
 beall_2017_scientist_credibility,cov_education,3,Some college/tech
@@ -5910,6 +5969,24 @@ dwyer_2019_clinton_activist,cov_gender,1,Female
 dwyer_2019_clinton_activist,cov_gender,2,Male
 dwyer_2019_clinton_cesd,cov_gender,1,Female
 dwyer_2019_clinton_cesd,cov_gender,2,Male
+eichmeier_2019_aot,cov_gender,1,Male
+eichmeier_2019_aot,cov_gender,2,Female
+eichmeier_2019_aot,cov_gender,3,Other
+eichmeier_2019_epistemic_beliefs,cov_gender,1,Male
+eichmeier_2019_epistemic_beliefs,cov_gender,2,Female
+eichmeier_2019_epistemic_beliefs,cov_gender,3,Other
+eichmeier_2019_moralized_rationality,cov_gender,1,Male
+eichmeier_2019_moralized_rationality,cov_gender,2,Female
+eichmeier_2019_moralized_rationality,cov_gender,3,Other
+eichmeier_2019_need_for_affect,cov_gender,1,Male
+eichmeier_2019_need_for_affect,cov_gender,2,Female
+eichmeier_2019_need_for_affect,cov_gender,3,Other
+eichmeier_2019_need_for_closure,cov_gender,1,Male
+eichmeier_2019_need_for_closure,cov_gender,2,Female
+eichmeier_2019_need_for_closure,cov_gender,3,Other
+eichmeier_2019_nfc,cov_gender,1,Male
+eichmeier_2019_nfc,cov_gender,2,Female
+eichmeier_2019_nfc,cov_gender,3,Other
 elshafie_2020_edsc,cov_residence,1,Rural
 elshafie_2020_edsc,cov_residence,2,Urban
 elshafie_2020_edsc,cov_ses,2,Moderate
@@ -7308,6 +7385,18 @@ galindodominguez_2026_reflection,cov_gender,1,Masculino
 galindodominguez_2026_reflection,cov_gender,2,Femenino
 galindodominguez_2026_self_monitoring,cov_gender,1,Masculino
 galindodominguez_2026_self_monitoring,cov_gender,2,Femenino
+gambin_2020_pandemic_diff,cov_education,1,primary education
+gambin_2020_pandemic_diff,cov_education,2,vocational education
+gambin_2020_pandemic_diff,cov_education,3,secondary education
+gambin_2020_pandemic_diff,cov_education,4,post-secondary education
+gambin_2020_pandemic_diff,cov_education,5,postsecondary education -  bachelor's degree
+gambin_2020_pandemic_diff,cov_education,6,higher education
+gambin_2020_phq9,cov_education,1,primary education
+gambin_2020_phq9,cov_education,2,vocational education
+gambin_2020_phq9,cov_education,3,secondary education
+gambin_2020_phq9,cov_education,4,post-secondary education
+gambin_2020_phq9,cov_education,5,postsecondary education -  bachelor's degree
+gambin_2020_phq9,cov_education,6,higher education
 gerbig_2023_ctq,cov_clinical,1,patients
 gerbig_2023_ctq,cov_clinical,2,healthy participants
 gerbig_2023_ctq,cov_diagnosis,0,No mental disorder
@@ -10499,6 +10588,10 @@ kam_2015_tipi,cov_religion,9,Atheist
 kam_2015_tipi,cov_religion,10,Agnostic
 kam_2015_tipi,cov_religion,11,Nothing in particular
 kam_2015_tipi,cov_religion,12,Something else
+karim_2022_phq9,cov_profession,0,Doctor
+karim_2022_phq9,cov_profession,1,Nurse
+karim_2022_phq9,cov_sex,0,Male
+karim_2022_phq9,cov_sex,1,Female
 karim_2026_mhl,cov_education,0,Illiterate
 karim_2026_mhl,cov_education,1,Upto primary
 karim_2026_mhl,cov_education,2,Upto secondary
@@ -11585,6 +11678,82 @@ khan_2023_perceived_purpose,cov_work_experience,1,Less than a year
 khan_2023_perceived_purpose,cov_work_experience,2,Between 1- 5 years
 khan_2023_perceived_purpose,cov_work_experience,3,Between 6-10 years
 khan_2023_perceived_purpose,cov_work_experience,4,More than 10 years
+khashaba_2023_waste_attitude,cov_department,1,Emergency
+khashaba_2023_waste_attitude,cov_department,2,ICU
+khashaba_2023_waste_attitude,cov_department,3,OR
+khashaba_2023_waste_attitude,cov_department,4,4th floor
+khashaba_2023_waste_attitude,cov_department,5,5th floor
+khashaba_2023_waste_attitude,cov_department,6,6th floor
+khashaba_2023_waste_attitude,cov_department,8,Sterilizahon
+khashaba_2023_waste_attitude,cov_department,9,Orthopedic
+khashaba_2023_waste_attitude,cov_department,10,Blood Bank
+khashaba_2023_waste_attitude,cov_department,11,صحة وسلامة
+khashaba_2023_waste_attitude,cov_department,12,Blood Vessels
+khashaba_2023_waste_attitude,cov_department,13,قسم طب الاصابات الجراحية
+khashaba_2023_waste_attitude,cov_department,14,السكن - الحالات الخاصة
+khashaba_2023_waste_attitude,cov_department,15,السكن - العلاج بأجر
+khashaba_2023_waste_attitude,cov_department,16,صيدلية الطوارئ
+khashaba_2023_waste_attitude,cov_department,17,الاشعة
+khashaba_2023_waste_attitude,cov_department,18,زراعة الكبد
+khashaba_2023_waste_attitude,cov_department,19,الاقتصادي
+khashaba_2023_waste_attitude,cov_department,20,مناظير معدة
+khashaba_2023_waste_attitude,cov_department,21,المكاتب الادارية
+khashaba_2023_waste_attitude,cov_department,23,مشرفة شركة
+khashaba_2023_waste_attitude,cov_education,1,primary_prep
+khashaba_2023_waste_attitude,cov_education,2,Secondary_technical
+khashaba_2023_waste_attitude,cov_education,3,Technical institute
+khashaba_2023_waste_attitude,cov_education,4,bachelor
+khashaba_2023_waste_attitude,cov_gender,1,male
+khashaba_2023_waste_attitude,cov_gender,2,female
+khashaba_2023_waste_attitude,cov_hbv_vaccinated,0,No
+khashaba_2023_waste_attitude,cov_hbv_vaccinated,1,Yes
+khashaba_2023_waste_attitude,cov_hcv_infection,0,No
+khashaba_2023_waste_attitude,cov_hcv_infection,1,Yes
+khashaba_2023_waste_attitude,cov_job_description,1,hospital worker
+khashaba_2023_waste_attitude,cov_job_description,2,Company worker
+khashaba_2023_waste_attitude,cov_job_description,3,technician nurse
+khashaba_2023_waste_attitude,cov_job_description,4,bachelor nurse
+khashaba_2023_waste_attitude,cov_job_description,6,Mangement & supervisors
+khashaba_2023_waste_attitude,cov_prior_waste_training,0,No
+khashaba_2023_waste_attitude,cov_prior_waste_training,1,Yes
+khashaba_2023_waste_knowledge,cov_department,1,Emergency
+khashaba_2023_waste_knowledge,cov_department,2,ICU
+khashaba_2023_waste_knowledge,cov_department,3,OR
+khashaba_2023_waste_knowledge,cov_department,4,4th floor
+khashaba_2023_waste_knowledge,cov_department,5,5th floor
+khashaba_2023_waste_knowledge,cov_department,6,6th floor
+khashaba_2023_waste_knowledge,cov_department,8,Sterilizahon
+khashaba_2023_waste_knowledge,cov_department,9,Orthopedic
+khashaba_2023_waste_knowledge,cov_department,10,Blood Bank
+khashaba_2023_waste_knowledge,cov_department,11,صحة وسلامة
+khashaba_2023_waste_knowledge,cov_department,12,Blood Vessels
+khashaba_2023_waste_knowledge,cov_department,13,قسم طب الاصابات الجراحية
+khashaba_2023_waste_knowledge,cov_department,14,السكن - الحالات الخاصة
+khashaba_2023_waste_knowledge,cov_department,15,السكن - العلاج بأجر
+khashaba_2023_waste_knowledge,cov_department,16,صيدلية الطوارئ
+khashaba_2023_waste_knowledge,cov_department,17,الاشعة
+khashaba_2023_waste_knowledge,cov_department,18,زراعة الكبد
+khashaba_2023_waste_knowledge,cov_department,19,الاقتصادي
+khashaba_2023_waste_knowledge,cov_department,20,مناظير معدة
+khashaba_2023_waste_knowledge,cov_department,21,المكاتب الادارية
+khashaba_2023_waste_knowledge,cov_department,23,مشرفة شركة
+khashaba_2023_waste_knowledge,cov_education,1,primary_prep
+khashaba_2023_waste_knowledge,cov_education,2,Secondary_technical
+khashaba_2023_waste_knowledge,cov_education,3,Technical institute
+khashaba_2023_waste_knowledge,cov_education,4,bachelor
+khashaba_2023_waste_knowledge,cov_gender,1,male
+khashaba_2023_waste_knowledge,cov_gender,2,female
+khashaba_2023_waste_knowledge,cov_hbv_vaccinated,0,No
+khashaba_2023_waste_knowledge,cov_hbv_vaccinated,1,Yes
+khashaba_2023_waste_knowledge,cov_hcv_infection,0,No
+khashaba_2023_waste_knowledge,cov_hcv_infection,1,Yes
+khashaba_2023_waste_knowledge,cov_job_description,1,hospital worker
+khashaba_2023_waste_knowledge,cov_job_description,2,Company worker
+khashaba_2023_waste_knowledge,cov_job_description,3,technician nurse
+khashaba_2023_waste_knowledge,cov_job_description,4,bachelor nurse
+khashaba_2023_waste_knowledge,cov_job_description,6,Mangement & supervisors
+khashaba_2023_waste_knowledge,cov_prior_waste_training,0,No
+khashaba_2023_waste_knowledge,cov_prior_waste_training,1,Yes
 khatun_2026_cmars,cov_achievement,1,High Achiever
 khatun_2026_cmars,cov_achievement,2,Medium Achiever
 khatun_2026_cmars,cov_achievement,3,Low Achiever
@@ -12202,6 +12371,104 @@ kubicka_2025_security_scale,cov_weight_group,-1,niedowaga
 kubicka_2025_security_scale,cov_weight_group,0,prawidłowa_waga
 kubicka_2025_security_scale,cov_weight_group,1,nadwaga
 kubicka_2025_security_scale,cov_weight_group,2,otyłość
+kubilay_2023_scam_confidence,cov_age_group,1,18-24 years
+kubilay_2023_scam_confidence,cov_age_group,2,25-34 years
+kubilay_2023_scam_confidence,cov_age_group,3,35 years and above
+kubilay_2023_scam_confidence,cov_attention_fail,0,No
+kubilay_2023_scam_confidence,cov_attention_fail,1,Yes
+kubilay_2023_scam_confidence,cov_education,0,No school
+kubilay_2023_scam_confidence,cov_education,1,Primary school
+kubilay_2023_scam_confidence,cov_education,2,Secondary school
+kubilay_2023_scam_confidence,cov_education,3,Post-Secondary school
+kubilay_2023_scam_confidence,cov_ever_contacted_by_scammer,0,No
+kubilay_2023_scam_confidence,cov_ever_contacted_by_scammer,1,Yes
+kubilay_2023_scam_confidence,cov_ever_scam_victim,0,No
+kubilay_2023_scam_confidence,cov_ever_scam_victim,1,Yes
+kubilay_2023_scam_confidence,cov_female,0,No
+kubilay_2023_scam_confidence,cov_female,1,Yes
+kubilay_2023_scam_confidence,cov_formal_employment,0,No
+kubilay_2023_scam_confidence,cov_formal_employment,1,Yes
+kubilay_2023_scam_confidence,cov_income,1,"below 77,000 KES"
+kubilay_2023_scam_confidence,cov_income,2,"77,001 - 186,000 KES"
+kubilay_2023_scam_confidence,cov_income,3,"186,001 - 295,000 KES"
+kubilay_2023_scam_confidence,cov_income,4,"295,001 - 404,000 KES"
+kubilay_2023_scam_confidence,cov_income,5,"404,001 - 515,000 KES"
+kubilay_2023_scam_confidence,cov_income,6,"over 515,000 KES"
+kubilay_2023_scam_confidence,cov_knows_scam_victim,0,No
+kubilay_2023_scam_confidence,cov_knows_scam_victim,1,Yes
+kubilay_2023_scam_confidence,cov_order_sia_ab,0,No
+kubilay_2023_scam_confidence,cov_order_sia_ab,1,Yes
+kubilay_2023_scam_confidence,cov_phone_internet,0,No
+kubilay_2023_scam_confidence,cov_phone_internet,1,Yes
+kubilay_2023_scam_confidence,cov_phone_shared,0,No
+kubilay_2023_scam_confidence,cov_phone_shared,1,Yes
+kubilay_2023_scam_confidence,cov_phone_social_media,0,No
+kubilay_2023_scam_confidence,cov_phone_social_media,1,Yes
+kubilay_2023_scam_confidence,cov_recent_dfs_use,0,No
+kubilay_2023_scam_confidence,cov_recent_dfs_use,1,Yes
+kubilay_2023_scam_confidence,cov_sim_registered,0,No
+kubilay_2023_scam_confidence,cov_sim_registered,1,Yes
+kubilay_2023_scam_confidence,cov_sim_shared,0,No
+kubilay_2023_scam_confidence,cov_sim_shared,1,Yes
+kubilay_2023_scam_confidence,cov_treatment,0,Control
+kubilay_2023_scam_confidence,cov_treatment,1,Tips (unincentivized)
+kubilay_2023_scam_confidence,cov_treatment,2,Incentives
+kubilay_2023_scam_confidence,cov_treatment,3,Tips (incentivized)
+kubilay_2023_scam_confidence,cov_treatment_incentives,0,No
+kubilay_2023_scam_confidence,cov_treatment_incentives,1,Yes
+kubilay_2023_scam_confidence,cov_treatment_tips,0,No
+kubilay_2023_scam_confidence,cov_treatment_tips,1,Yes
+kubilay_2023_scam_confidence,cov_urban,0,No
+kubilay_2023_scam_confidence,cov_urban,1,Yes
+kubilay_2023_scam_identification,cov_age_group,1,18-24 years
+kubilay_2023_scam_identification,cov_age_group,2,25-34 years
+kubilay_2023_scam_identification,cov_age_group,3,35 years and above
+kubilay_2023_scam_identification,cov_attention_fail,0,No
+kubilay_2023_scam_identification,cov_attention_fail,1,Yes
+kubilay_2023_scam_identification,cov_education,0,No school
+kubilay_2023_scam_identification,cov_education,1,Primary school
+kubilay_2023_scam_identification,cov_education,2,Secondary school
+kubilay_2023_scam_identification,cov_education,3,Post-Secondary school
+kubilay_2023_scam_identification,cov_ever_contacted_by_scammer,0,No
+kubilay_2023_scam_identification,cov_ever_contacted_by_scammer,1,Yes
+kubilay_2023_scam_identification,cov_ever_scam_victim,0,No
+kubilay_2023_scam_identification,cov_ever_scam_victim,1,Yes
+kubilay_2023_scam_identification,cov_female,0,No
+kubilay_2023_scam_identification,cov_female,1,Yes
+kubilay_2023_scam_identification,cov_formal_employment,0,No
+kubilay_2023_scam_identification,cov_formal_employment,1,Yes
+kubilay_2023_scam_identification,cov_income,1,"below 77,000 KES"
+kubilay_2023_scam_identification,cov_income,2,"77,001 - 186,000 KES"
+kubilay_2023_scam_identification,cov_income,3,"186,001 - 295,000 KES"
+kubilay_2023_scam_identification,cov_income,4,"295,001 - 404,000 KES"
+kubilay_2023_scam_identification,cov_income,5,"404,001 - 515,000 KES"
+kubilay_2023_scam_identification,cov_income,6,"over 515,000 KES"
+kubilay_2023_scam_identification,cov_knows_scam_victim,0,No
+kubilay_2023_scam_identification,cov_knows_scam_victim,1,Yes
+kubilay_2023_scam_identification,cov_order_sia_ab,0,No
+kubilay_2023_scam_identification,cov_order_sia_ab,1,Yes
+kubilay_2023_scam_identification,cov_phone_internet,0,No
+kubilay_2023_scam_identification,cov_phone_internet,1,Yes
+kubilay_2023_scam_identification,cov_phone_shared,0,No
+kubilay_2023_scam_identification,cov_phone_shared,1,Yes
+kubilay_2023_scam_identification,cov_phone_social_media,0,No
+kubilay_2023_scam_identification,cov_phone_social_media,1,Yes
+kubilay_2023_scam_identification,cov_recent_dfs_use,0,No
+kubilay_2023_scam_identification,cov_recent_dfs_use,1,Yes
+kubilay_2023_scam_identification,cov_sim_registered,0,No
+kubilay_2023_scam_identification,cov_sim_registered,1,Yes
+kubilay_2023_scam_identification,cov_sim_shared,0,No
+kubilay_2023_scam_identification,cov_sim_shared,1,Yes
+kubilay_2023_scam_identification,cov_treatment,0,Control
+kubilay_2023_scam_identification,cov_treatment,1,Tips (unincentivized)
+kubilay_2023_scam_identification,cov_treatment,2,Incentives
+kubilay_2023_scam_identification,cov_treatment,3,Tips (incentivized)
+kubilay_2023_scam_identification,cov_treatment_incentives,0,No
+kubilay_2023_scam_identification,cov_treatment_incentives,1,Yes
+kubilay_2023_scam_identification,cov_treatment_tips,0,No
+kubilay_2023_scam_identification,cov_treatment_tips,1,Yes
+kubilay_2023_scam_identification,cov_urban,0,No
+kubilay_2023_scam_identification,cov_urban,1,Yes
 kuehner_2017_mw_rumination,cov_sex,0,m
 kuehner_2017_mw_rumination,cov_sex,1,w
 latifi_2026_insect_fear,cov_education_father,1,Illiterate
@@ -17357,6 +17624,34 @@ sadish_2021_covid_beliefs,cov_smartphone,1,Yes
 sadish_2021_covid_beliefs,cov_treatment,1,Voice Call
 sadish_2021_covid_beliefs,cov_treatment,2,Phone Call
 sadish_2021_covid_beliefs,cov_treatment,3,Text Message
+sadish_2021_covid_symptoms,cov_location,1,In Bangalore hostel
+sadish_2021_covid_symptoms,cov_location,2,With family (NOT in Odisha)
+sadish_2021_covid_symptoms,cov_location,3,With family (in Odisha)
+sadish_2021_covid_symptoms,cov_location,998,Other
+sadish_2021_covid_symptoms,cov_religion,1,Hinduism.
+sadish_2021_covid_symptoms,cov_religion,2,Islam.
+sadish_2021_covid_symptoms,cov_religion,3,Christianity
+sadish_2021_covid_symptoms,cov_religion,5,Buddhism.
+sadish_2021_covid_symptoms,cov_religion,998,Other
+sadish_2021_covid_symptoms,cov_smartphone,0,No
+sadish_2021_covid_symptoms,cov_smartphone,1,Yes
+sadish_2021_covid_symptoms,cov_treatment_arm,1,Voice Call
+sadish_2021_covid_symptoms,cov_treatment_arm,2,Phone Call
+sadish_2021_covid_symptoms,cov_treatment_arm,3,Text Message
+sadish_2021_numeracy,cov_location,1,In Bangalore hostel
+sadish_2021_numeracy,cov_location,2,With family (NOT in Odisha)
+sadish_2021_numeracy,cov_location,3,With family (in Odisha)
+sadish_2021_numeracy,cov_location,998,Other
+sadish_2021_numeracy,cov_religion,1,Hinduism.
+sadish_2021_numeracy,cov_religion,2,Islam.
+sadish_2021_numeracy,cov_religion,3,Christianity
+sadish_2021_numeracy,cov_religion,5,Buddhism.
+sadish_2021_numeracy,cov_religion,998,Other
+sadish_2021_numeracy,cov_smartphone,0,No
+sadish_2021_numeracy,cov_smartphone,1,Yes
+sadish_2021_numeracy,cov_treatment_arm,1,Voice Call
+sadish_2021_numeracy,cov_treatment_arm,2,Phone Call
+sadish_2021_numeracy,cov_treatment_arm,3,Text Message
 safdar_2024_cpc,cov_education,1,Bachelors
 safdar_2024_cpc,cov_education,2,Masters
 safdar_2024_cpc,cov_gender,1,Male
@@ -17655,6 +17950,27 @@ schroeter_2015_rq,cov_partnership,0,keine Partnerschaft
 schroeter_2015_rq,cov_partnership,1,Partnerschaft
 schroeter_2015_rq,cov_sex,1,female
 schroeter_2015_rq,cov_sex,2,male
+sekowski_2023_ada,cov_education,1,Elementary
+sekowski_2023_ada,cov_education,2,Basic_Vocational
+sekowski_2023_ada,cov_education,3,Secondary
+sekowski_2023_ada,cov_education,4,Bachelor_s_Degree
+sekowski_2023_ada,cov_education,5,Graduate
+sekowski_2023_ada,cov_gender,0,female
+sekowski_2023_ada,cov_gender,1,male
+sekowski_2023_phq9,cov_education,1,Elementary
+sekowski_2023_phq9,cov_education,2,Basic_Vocational
+sekowski_2023_phq9,cov_education,3,Secondary
+sekowski_2023_phq9,cov_education,4,Bachelor_s_Degree
+sekowski_2023_phq9,cov_education,5,Graduate
+sekowski_2023_phq9,cov_gender,0,female
+sekowski_2023_phq9,cov_gender,1,male
+sekowski_2023_rfq8,cov_education,1,Elementary
+sekowski_2023_rfq8,cov_education,2,Basic_Vocational
+sekowski_2023_rfq8,cov_education,3,Secondary
+sekowski_2023_rfq8,cov_education,4,Bachelor_s_Degree
+sekowski_2023_rfq8,cov_education,5,Graduate
+sekowski_2023_rfq8,cov_gender,0,female
+sekowski_2023_rfq8,cov_gender,1,male
 shen_2025_bsmas,cov_gender,1,male
 shen_2025_bsmas,cov_gender,2,female
 shen_2025_bsmas,cov_homeroom_teacher,1,yes
@@ -19107,6 +19423,288 @@ tenan_2024_emcb,cov_condition,4,Information Nudge
 tenan_2024_emcb,cov_condition,5,Visual Salience Nudge
 teodorini_2020_modafinil_attitudes,cov_sex,1,Male
 teodorini_2020_modafinil_attitudes,cov_sex,2,Female
+teriba_2026_emotion_regulation,cov_age_band,1,18
+teriba_2026_emotion_regulation,cov_age_band,2,19
+teriba_2026_emotion_regulation,cov_age_band,3,20
+teriba_2026_emotion_regulation,cov_age_band,4,21
+teriba_2026_emotion_regulation,cov_age_band,5,22
+teriba_2026_emotion_regulation,cov_age_band,6,23
+teriba_2026_emotion_regulation,cov_age_band,7,24
+teriba_2026_emotion_regulation,cov_age_band,8,25
+teriba_2026_emotion_regulation,cov_age_band,9,26
+teriba_2026_emotion_regulation,cov_age_band,10,27
+teriba_2026_emotion_regulation,cov_age_band,11,28
+teriba_2026_emotion_regulation,cov_age_band,12,29
+teriba_2026_emotion_regulation,cov_college_year,1,1st year
+teriba_2026_emotion_regulation,cov_college_year,2,2nd year
+teriba_2026_emotion_regulation,cov_college_year,3,3rd year
+teriba_2026_emotion_regulation,cov_college_year,4,4th year
+teriba_2026_emotion_regulation,cov_college_year,5,5th year
+teriba_2026_emotion_regulation,cov_college_year,7,7th year
+teriba_2026_emotion_regulation,cov_community_type,1,"Rural (country, agricultural)"
+teriba_2026_emotion_regulation,cov_community_type,2,"Suburban (suburbs, residential)"
+teriba_2026_emotion_regulation,cov_community_type,3,"Urban (city, metropolis)"
+teriba_2026_emotion_regulation,cov_current_athletic_scholarship,1,Yes
+teriba_2026_emotion_regulation,cov_current_athletic_scholarship,2,No
+teriba_2026_emotion_regulation,cov_ever_athletic_scholarship,1,Yes
+teriba_2026_emotion_regulation,cov_ever_athletic_scholarship,2,No
+teriba_2026_emotion_regulation,cov_gender,1,Man
+teriba_2026_emotion_regulation,cov_gender,2,Woman
+teriba_2026_emotion_regulation,cov_gender,3,Transgender Man
+teriba_2026_emotion_regulation,cov_gender,5,Non-Binary/Gender Non-Conforming
+teriba_2026_emotion_regulation,cov_race_ethnicity,1,American Indian
+teriba_2026_emotion_regulation,cov_race_ethnicity,2,African
+teriba_2026_emotion_regulation,cov_race_ethnicity,3,Biracial: Predominantly Asian and Black
+teriba_2026_emotion_regulation,cov_race_ethnicity,4,"Biracial: Predominantly Asian and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_emotion_regulation,cov_race_ethnicity,6,Biracial: Predominantly Asian and White
+teriba_2026_emotion_regulation,cov_race_ethnicity,7,"Biracial: Predominantly Black and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_emotion_regulation,cov_race_ethnicity,8,Biracial: Predominantly Black and Native American
+teriba_2026_emotion_regulation,cov_race_ethnicity,9,Biracial: Predominantly Black and White
+teriba_2026_emotion_regulation,cov_race_ethnicity,10,Black
+teriba_2026_emotion_regulation,cov_race_ethnicity,12,Filipino
+teriba_2026_emotion_regulation,cov_race_ethnicity,13,"Hispanic, Latinx, or Spanish Origin"
+teriba_2026_emotion_regulation,cov_race_ethnicity,14,Indian
+teriba_2026_emotion_regulation,cov_race_ethnicity,16,Korean
+teriba_2026_emotion_regulation,cov_race_ethnicity,19,White
+teriba_2026_emotion_regulation,cov_race_ethnicity,20,Other Asian
+teriba_2026_emotion_regulation,cov_race_ethnicity,21,Other Biracial
+teriba_2026_emotion_regulation,cov_school_type,1,Private college
+teriba_2026_emotion_regulation,cov_school_type,2,Public college
+teriba_2026_grit,cov_age_band,1,18
+teriba_2026_grit,cov_age_band,2,19
+teriba_2026_grit,cov_age_band,3,20
+teriba_2026_grit,cov_age_band,4,21
+teriba_2026_grit,cov_age_band,5,22
+teriba_2026_grit,cov_age_band,6,23
+teriba_2026_grit,cov_age_band,7,24
+teriba_2026_grit,cov_age_band,8,25
+teriba_2026_grit,cov_age_band,9,26
+teriba_2026_grit,cov_age_band,10,27
+teriba_2026_grit,cov_age_band,11,28
+teriba_2026_grit,cov_age_band,12,29
+teriba_2026_grit,cov_college_year,1,1st year
+teriba_2026_grit,cov_college_year,2,2nd year
+teriba_2026_grit,cov_college_year,3,3rd year
+teriba_2026_grit,cov_college_year,4,4th year
+teriba_2026_grit,cov_college_year,5,5th year
+teriba_2026_grit,cov_college_year,7,7th year
+teriba_2026_grit,cov_community_type,1,"Rural (country, agricultural)"
+teriba_2026_grit,cov_community_type,2,"Suburban (suburbs, residential)"
+teriba_2026_grit,cov_community_type,3,"Urban (city, metropolis)"
+teriba_2026_grit,cov_current_athletic_scholarship,1,Yes
+teriba_2026_grit,cov_current_athletic_scholarship,2,No
+teriba_2026_grit,cov_ever_athletic_scholarship,1,Yes
+teriba_2026_grit,cov_ever_athletic_scholarship,2,No
+teriba_2026_grit,cov_gender,1,Man
+teriba_2026_grit,cov_gender,2,Woman
+teriba_2026_grit,cov_gender,3,Transgender Man
+teriba_2026_grit,cov_gender,5,Non-Binary/Gender Non-Conforming
+teriba_2026_grit,cov_race_ethnicity,1,American Indian
+teriba_2026_grit,cov_race_ethnicity,2,African
+teriba_2026_grit,cov_race_ethnicity,3,Biracial: Predominantly Asian and Black
+teriba_2026_grit,cov_race_ethnicity,4,"Biracial: Predominantly Asian and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_grit,cov_race_ethnicity,6,Biracial: Predominantly Asian and White
+teriba_2026_grit,cov_race_ethnicity,7,"Biracial: Predominantly Black and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_grit,cov_race_ethnicity,8,Biracial: Predominantly Black and Native American
+teriba_2026_grit,cov_race_ethnicity,9,Biracial: Predominantly Black and White
+teriba_2026_grit,cov_race_ethnicity,10,Black
+teriba_2026_grit,cov_race_ethnicity,12,Filipino
+teriba_2026_grit,cov_race_ethnicity,13,"Hispanic, Latinx, or Spanish Origin"
+teriba_2026_grit,cov_race_ethnicity,14,Indian
+teriba_2026_grit,cov_race_ethnicity,16,Korean
+teriba_2026_grit,cov_race_ethnicity,19,White
+teriba_2026_grit,cov_race_ethnicity,20,Other Asian
+teriba_2026_grit,cov_race_ethnicity,21,Other Biracial
+teriba_2026_grit,cov_school_type,1,Private college
+teriba_2026_grit,cov_school_type,2,Public college
+teriba_2026_mindset_intelligence,cov_age_band,1,18
+teriba_2026_mindset_intelligence,cov_age_band,2,19
+teriba_2026_mindset_intelligence,cov_age_band,3,20
+teriba_2026_mindset_intelligence,cov_age_band,4,21
+teriba_2026_mindset_intelligence,cov_age_band,5,22
+teriba_2026_mindset_intelligence,cov_age_band,6,23
+teriba_2026_mindset_intelligence,cov_age_band,7,24
+teriba_2026_mindset_intelligence,cov_age_band,8,25
+teriba_2026_mindset_intelligence,cov_age_band,9,26
+teriba_2026_mindset_intelligence,cov_age_band,10,27
+teriba_2026_mindset_intelligence,cov_age_band,11,28
+teriba_2026_mindset_intelligence,cov_age_band,12,29
+teriba_2026_mindset_intelligence,cov_college_year,1,1st year
+teriba_2026_mindset_intelligence,cov_college_year,2,2nd year
+teriba_2026_mindset_intelligence,cov_college_year,3,3rd year
+teriba_2026_mindset_intelligence,cov_college_year,4,4th year
+teriba_2026_mindset_intelligence,cov_college_year,5,5th year
+teriba_2026_mindset_intelligence,cov_college_year,7,7th year
+teriba_2026_mindset_intelligence,cov_community_type,1,"Rural (country, agricultural)"
+teriba_2026_mindset_intelligence,cov_community_type,2,"Suburban (suburbs, residential)"
+teriba_2026_mindset_intelligence,cov_community_type,3,"Urban (city, metropolis)"
+teriba_2026_mindset_intelligence,cov_current_athletic_scholarship,1,Yes
+teriba_2026_mindset_intelligence,cov_current_athletic_scholarship,2,No
+teriba_2026_mindset_intelligence,cov_ever_athletic_scholarship,1,Yes
+teriba_2026_mindset_intelligence,cov_ever_athletic_scholarship,2,No
+teriba_2026_mindset_intelligence,cov_gender,1,Man
+teriba_2026_mindset_intelligence,cov_gender,2,Woman
+teriba_2026_mindset_intelligence,cov_gender,3,Transgender Man
+teriba_2026_mindset_intelligence,cov_gender,5,Non-Binary/Gender Non-Conforming
+teriba_2026_mindset_intelligence,cov_race_ethnicity,1,American Indian
+teriba_2026_mindset_intelligence,cov_race_ethnicity,2,African
+teriba_2026_mindset_intelligence,cov_race_ethnicity,3,Biracial: Predominantly Asian and Black
+teriba_2026_mindset_intelligence,cov_race_ethnicity,4,"Biracial: Predominantly Asian and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_mindset_intelligence,cov_race_ethnicity,6,Biracial: Predominantly Asian and White
+teriba_2026_mindset_intelligence,cov_race_ethnicity,7,"Biracial: Predominantly Black and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_mindset_intelligence,cov_race_ethnicity,8,Biracial: Predominantly Black and Native American
+teriba_2026_mindset_intelligence,cov_race_ethnicity,9,Biracial: Predominantly Black and White
+teriba_2026_mindset_intelligence,cov_race_ethnicity,10,Black
+teriba_2026_mindset_intelligence,cov_race_ethnicity,12,Filipino
+teriba_2026_mindset_intelligence,cov_race_ethnicity,13,"Hispanic, Latinx, or Spanish Origin"
+teriba_2026_mindset_intelligence,cov_race_ethnicity,14,Indian
+teriba_2026_mindset_intelligence,cov_race_ethnicity,16,Korean
+teriba_2026_mindset_intelligence,cov_race_ethnicity,19,White
+teriba_2026_mindset_intelligence,cov_race_ethnicity,20,Other Asian
+teriba_2026_mindset_intelligence,cov_race_ethnicity,21,Other Biracial
+teriba_2026_mindset_intelligence,cov_school_type,1,Private college
+teriba_2026_mindset_intelligence,cov_school_type,2,Public college
+teriba_2026_self_compassion,cov_age_band,1,18
+teriba_2026_self_compassion,cov_age_band,2,19
+teriba_2026_self_compassion,cov_age_band,3,20
+teriba_2026_self_compassion,cov_age_band,4,21
+teriba_2026_self_compassion,cov_age_band,5,22
+teriba_2026_self_compassion,cov_age_band,6,23
+teriba_2026_self_compassion,cov_age_band,7,24
+teriba_2026_self_compassion,cov_age_band,8,25
+teriba_2026_self_compassion,cov_age_band,9,26
+teriba_2026_self_compassion,cov_age_band,10,27
+teriba_2026_self_compassion,cov_age_band,11,28
+teriba_2026_self_compassion,cov_age_band,12,29
+teriba_2026_self_compassion,cov_college_year,1,1st year
+teriba_2026_self_compassion,cov_college_year,2,2nd year
+teriba_2026_self_compassion,cov_college_year,3,3rd year
+teriba_2026_self_compassion,cov_college_year,4,4th year
+teriba_2026_self_compassion,cov_college_year,5,5th year
+teriba_2026_self_compassion,cov_college_year,7,7th year
+teriba_2026_self_compassion,cov_community_type,1,"Rural (country, agricultural)"
+teriba_2026_self_compassion,cov_community_type,2,"Suburban (suburbs, residential)"
+teriba_2026_self_compassion,cov_community_type,3,"Urban (city, metropolis)"
+teriba_2026_self_compassion,cov_current_athletic_scholarship,1,Yes
+teriba_2026_self_compassion,cov_current_athletic_scholarship,2,No
+teriba_2026_self_compassion,cov_ever_athletic_scholarship,1,Yes
+teriba_2026_self_compassion,cov_ever_athletic_scholarship,2,No
+teriba_2026_self_compassion,cov_gender,1,Man
+teriba_2026_self_compassion,cov_gender,2,Woman
+teriba_2026_self_compassion,cov_gender,3,Transgender Man
+teriba_2026_self_compassion,cov_gender,5,Non-Binary/Gender Non-Conforming
+teriba_2026_self_compassion,cov_race_ethnicity,1,American Indian
+teriba_2026_self_compassion,cov_race_ethnicity,2,African
+teriba_2026_self_compassion,cov_race_ethnicity,3,Biracial: Predominantly Asian and Black
+teriba_2026_self_compassion,cov_race_ethnicity,4,"Biracial: Predominantly Asian and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_self_compassion,cov_race_ethnicity,6,Biracial: Predominantly Asian and White
+teriba_2026_self_compassion,cov_race_ethnicity,7,"Biracial: Predominantly Black and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_self_compassion,cov_race_ethnicity,8,Biracial: Predominantly Black and Native American
+teriba_2026_self_compassion,cov_race_ethnicity,9,Biracial: Predominantly Black and White
+teriba_2026_self_compassion,cov_race_ethnicity,10,Black
+teriba_2026_self_compassion,cov_race_ethnicity,12,Filipino
+teriba_2026_self_compassion,cov_race_ethnicity,13,"Hispanic, Latinx, or Spanish Origin"
+teriba_2026_self_compassion,cov_race_ethnicity,14,Indian
+teriba_2026_self_compassion,cov_race_ethnicity,16,Korean
+teriba_2026_self_compassion,cov_race_ethnicity,19,White
+teriba_2026_self_compassion,cov_race_ethnicity,20,Other Asian
+teriba_2026_self_compassion,cov_race_ethnicity,21,Other Biracial
+teriba_2026_self_compassion,cov_school_type,1,Private college
+teriba_2026_self_compassion,cov_school_type,2,Public college
+teriba_2026_sport_satisfaction,cov_age_band,1,18
+teriba_2026_sport_satisfaction,cov_age_band,2,19
+teriba_2026_sport_satisfaction,cov_age_band,3,20
+teriba_2026_sport_satisfaction,cov_age_band,4,21
+teriba_2026_sport_satisfaction,cov_age_band,5,22
+teriba_2026_sport_satisfaction,cov_age_band,6,23
+teriba_2026_sport_satisfaction,cov_age_band,7,24
+teriba_2026_sport_satisfaction,cov_age_band,8,25
+teriba_2026_sport_satisfaction,cov_age_band,9,26
+teriba_2026_sport_satisfaction,cov_age_band,10,27
+teriba_2026_sport_satisfaction,cov_age_band,11,28
+teriba_2026_sport_satisfaction,cov_age_band,12,29
+teriba_2026_sport_satisfaction,cov_college_year,1,1st year
+teriba_2026_sport_satisfaction,cov_college_year,2,2nd year
+teriba_2026_sport_satisfaction,cov_college_year,3,3rd year
+teriba_2026_sport_satisfaction,cov_college_year,4,4th year
+teriba_2026_sport_satisfaction,cov_college_year,5,5th year
+teriba_2026_sport_satisfaction,cov_college_year,7,7th year
+teriba_2026_sport_satisfaction,cov_community_type,1,"Rural (country, agricultural)"
+teriba_2026_sport_satisfaction,cov_community_type,2,"Suburban (suburbs, residential)"
+teriba_2026_sport_satisfaction,cov_community_type,3,"Urban (city, metropolis)"
+teriba_2026_sport_satisfaction,cov_current_athletic_scholarship,1,Yes
+teriba_2026_sport_satisfaction,cov_current_athletic_scholarship,2,No
+teriba_2026_sport_satisfaction,cov_ever_athletic_scholarship,1,Yes
+teriba_2026_sport_satisfaction,cov_ever_athletic_scholarship,2,No
+teriba_2026_sport_satisfaction,cov_gender,1,Man
+teriba_2026_sport_satisfaction,cov_gender,2,Woman
+teriba_2026_sport_satisfaction,cov_gender,3,Transgender Man
+teriba_2026_sport_satisfaction,cov_gender,5,Non-Binary/Gender Non-Conforming
+teriba_2026_sport_satisfaction,cov_race_ethnicity,1,American Indian
+teriba_2026_sport_satisfaction,cov_race_ethnicity,2,African
+teriba_2026_sport_satisfaction,cov_race_ethnicity,3,Biracial: Predominantly Asian and Black
+teriba_2026_sport_satisfaction,cov_race_ethnicity,4,"Biracial: Predominantly Asian and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_sport_satisfaction,cov_race_ethnicity,6,Biracial: Predominantly Asian and White
+teriba_2026_sport_satisfaction,cov_race_ethnicity,7,"Biracial: Predominantly Black and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_sport_satisfaction,cov_race_ethnicity,8,Biracial: Predominantly Black and Native American
+teriba_2026_sport_satisfaction,cov_race_ethnicity,9,Biracial: Predominantly Black and White
+teriba_2026_sport_satisfaction,cov_race_ethnicity,10,Black
+teriba_2026_sport_satisfaction,cov_race_ethnicity,12,Filipino
+teriba_2026_sport_satisfaction,cov_race_ethnicity,13,"Hispanic, Latinx, or Spanish Origin"
+teriba_2026_sport_satisfaction,cov_race_ethnicity,14,Indian
+teriba_2026_sport_satisfaction,cov_race_ethnicity,16,Korean
+teriba_2026_sport_satisfaction,cov_race_ethnicity,19,White
+teriba_2026_sport_satisfaction,cov_race_ethnicity,20,Other Asian
+teriba_2026_sport_satisfaction,cov_race_ethnicity,21,Other Biracial
+teriba_2026_sport_satisfaction,cov_school_type,1,Private college
+teriba_2026_sport_satisfaction,cov_school_type,2,Public college
+teriba_2026_wellbeing_who5,cov_age_band,1,18
+teriba_2026_wellbeing_who5,cov_age_band,2,19
+teriba_2026_wellbeing_who5,cov_age_band,3,20
+teriba_2026_wellbeing_who5,cov_age_band,4,21
+teriba_2026_wellbeing_who5,cov_age_band,5,22
+teriba_2026_wellbeing_who5,cov_age_band,6,23
+teriba_2026_wellbeing_who5,cov_age_band,7,24
+teriba_2026_wellbeing_who5,cov_age_band,8,25
+teriba_2026_wellbeing_who5,cov_age_band,9,26
+teriba_2026_wellbeing_who5,cov_age_band,10,27
+teriba_2026_wellbeing_who5,cov_age_band,11,28
+teriba_2026_wellbeing_who5,cov_age_band,12,29
+teriba_2026_wellbeing_who5,cov_college_year,1,1st year
+teriba_2026_wellbeing_who5,cov_college_year,2,2nd year
+teriba_2026_wellbeing_who5,cov_college_year,3,3rd year
+teriba_2026_wellbeing_who5,cov_college_year,4,4th year
+teriba_2026_wellbeing_who5,cov_college_year,5,5th year
+teriba_2026_wellbeing_who5,cov_college_year,7,7th year
+teriba_2026_wellbeing_who5,cov_community_type,1,"Rural (country, agricultural)"
+teriba_2026_wellbeing_who5,cov_community_type,2,"Suburban (suburbs, residential)"
+teriba_2026_wellbeing_who5,cov_community_type,3,"Urban (city, metropolis)"
+teriba_2026_wellbeing_who5,cov_current_athletic_scholarship,1,Yes
+teriba_2026_wellbeing_who5,cov_current_athletic_scholarship,2,No
+teriba_2026_wellbeing_who5,cov_ever_athletic_scholarship,1,Yes
+teriba_2026_wellbeing_who5,cov_ever_athletic_scholarship,2,No
+teriba_2026_wellbeing_who5,cov_gender,1,Man
+teriba_2026_wellbeing_who5,cov_gender,2,Woman
+teriba_2026_wellbeing_who5,cov_gender,3,Transgender Man
+teriba_2026_wellbeing_who5,cov_gender,5,Non-Binary/Gender Non-Conforming
+teriba_2026_wellbeing_who5,cov_race_ethnicity,1,American Indian
+teriba_2026_wellbeing_who5,cov_race_ethnicity,2,African
+teriba_2026_wellbeing_who5,cov_race_ethnicity,3,Biracial: Predominantly Asian and Black
+teriba_2026_wellbeing_who5,cov_race_ethnicity,4,"Biracial: Predominantly Asian and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_wellbeing_who5,cov_race_ethnicity,6,Biracial: Predominantly Asian and White
+teriba_2026_wellbeing_who5,cov_race_ethnicity,7,"Biracial: Predominantly Black and (Hispanic, Latinx, or Spanish Origin)"
+teriba_2026_wellbeing_who5,cov_race_ethnicity,8,Biracial: Predominantly Black and Native American
+teriba_2026_wellbeing_who5,cov_race_ethnicity,9,Biracial: Predominantly Black and White
+teriba_2026_wellbeing_who5,cov_race_ethnicity,10,Black
+teriba_2026_wellbeing_who5,cov_race_ethnicity,12,Filipino
+teriba_2026_wellbeing_who5,cov_race_ethnicity,13,"Hispanic, Latinx, or Spanish Origin"
+teriba_2026_wellbeing_who5,cov_race_ethnicity,14,Indian
+teriba_2026_wellbeing_who5,cov_race_ethnicity,16,Korean
+teriba_2026_wellbeing_who5,cov_race_ethnicity,19,White
+teriba_2026_wellbeing_who5,cov_race_ethnicity,20,Other Asian
+teriba_2026_wellbeing_who5,cov_race_ethnicity,21,Other Biracial
+teriba_2026_wellbeing_who5,cov_school_type,1,Private college
+teriba_2026_wellbeing_who5,cov_school_type,2,Public college
 thiessen_2023_bfi10,cov_choking_susceptible,0,Not CS
 thiessen_2023_bfi10,cov_choking_susceptible,1,CS
 thiessen_2023_bfi10,cov_gender,1,Male
@@ -22337,6 +22935,578 @@ wu_2015_mpi_neuroticism,cov_suicide_attempt_past_week,1,Yes
 wu_2015_mpi_neuroticism,cov_suicide_attempt_past_week,2,No
 wu_2015_mpi_neuroticism,cov_suicide_attempt_past_year,1,Yes
 wu_2015_mpi_neuroticism,cov_suicide_attempt_past_year,2,No
+xuan_2026_ai_anxiety,cov_age_band,1,18岁以下
+xuan_2026_ai_anxiety,cov_age_band,2,18-20岁
+xuan_2026_ai_anxiety,cov_age_band,3,20-22岁
+xuan_2026_ai_anxiety,cov_age_band,4,22岁以上
+xuan_2026_ai_anxiety,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_ai_anxiety,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_ai_anxiety,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_ai_anxiety,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_ai_anxiety,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_ai_anxiety,cov_gender,1,男
+xuan_2026_ai_anxiety,cov_gender,2,女
+xuan_2026_ai_anxiety,cov_grade,1,大一
+xuan_2026_ai_anxiety,cov_grade,2,大二
+xuan_2026_ai_anxiety,cov_grade,3,大三
+xuan_2026_ai_anxiety,cov_grade,4,大四
+xuan_2026_ai_anxiety,cov_grade,5,研究生
+xuan_2026_ai_anxiety,cov_grade,6,博士
+xuan_2026_ai_anxiety,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_ai_anxiety,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_ai_anxiety,cov_prior_genai_use,1,从来没有用过
+xuan_2026_ai_anxiety,cov_prior_genai_use,2,每月用一两次
+xuan_2026_ai_anxiety,cov_prior_genai_use,3,每周用一两次
+xuan_2026_ai_anxiety,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_ai_anxiety,cov_prior_genai_use,5,每天都在用
+xuan_2026_ai_anxiety,cov_university_type,1,公立
+xuan_2026_ai_anxiety,cov_university_type,2,民办
+xuan_2026_ai_attitude,cov_age_band,1,18岁以下
+xuan_2026_ai_attitude,cov_age_band,2,18-20岁
+xuan_2026_ai_attitude,cov_age_band,3,20-22岁
+xuan_2026_ai_attitude,cov_age_band,4,22岁以上
+xuan_2026_ai_attitude,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_ai_attitude,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_ai_attitude,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_ai_attitude,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_ai_attitude,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_ai_attitude,cov_gender,1,男
+xuan_2026_ai_attitude,cov_gender,2,女
+xuan_2026_ai_attitude,cov_grade,1,大一
+xuan_2026_ai_attitude,cov_grade,2,大二
+xuan_2026_ai_attitude,cov_grade,3,大三
+xuan_2026_ai_attitude,cov_grade,4,大四
+xuan_2026_ai_attitude,cov_grade,5,研究生
+xuan_2026_ai_attitude,cov_grade,6,博士
+xuan_2026_ai_attitude,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_ai_attitude,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_ai_attitude,cov_prior_genai_use,1,从来没有用过
+xuan_2026_ai_attitude,cov_prior_genai_use,2,每月用一两次
+xuan_2026_ai_attitude,cov_prior_genai_use,3,每周用一两次
+xuan_2026_ai_attitude,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_ai_attitude,cov_prior_genai_use,5,每天都在用
+xuan_2026_ai_attitude,cov_university_type,1,公立
+xuan_2026_ai_attitude,cov_university_type,2,民办
+xuan_2026_ai_dependence,cov_age_band,1,18岁以下
+xuan_2026_ai_dependence,cov_age_band,2,18-20岁
+xuan_2026_ai_dependence,cov_age_band,3,20-22岁
+xuan_2026_ai_dependence,cov_age_band,4,22岁以上
+xuan_2026_ai_dependence,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_ai_dependence,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_ai_dependence,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_ai_dependence,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_ai_dependence,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_ai_dependence,cov_gender,1,男
+xuan_2026_ai_dependence,cov_gender,2,女
+xuan_2026_ai_dependence,cov_grade,1,大一
+xuan_2026_ai_dependence,cov_grade,2,大二
+xuan_2026_ai_dependence,cov_grade,3,大三
+xuan_2026_ai_dependence,cov_grade,4,大四
+xuan_2026_ai_dependence,cov_grade,5,研究生
+xuan_2026_ai_dependence,cov_grade,6,博士
+xuan_2026_ai_dependence,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_ai_dependence,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_ai_dependence,cov_prior_genai_use,1,从来没有用过
+xuan_2026_ai_dependence,cov_prior_genai_use,2,每月用一两次
+xuan_2026_ai_dependence,cov_prior_genai_use,3,每周用一两次
+xuan_2026_ai_dependence,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_ai_dependence,cov_prior_genai_use,5,每天都在用
+xuan_2026_ai_dependence,cov_university_type,1,公立
+xuan_2026_ai_dependence,cov_university_type,2,民办
+xuan_2026_ai_readiness,cov_age_band,1,18岁以下
+xuan_2026_ai_readiness,cov_age_band,2,18-20岁
+xuan_2026_ai_readiness,cov_age_band,3,20-22岁
+xuan_2026_ai_readiness,cov_age_band,4,22岁以上
+xuan_2026_ai_readiness,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_ai_readiness,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_ai_readiness,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_ai_readiness,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_ai_readiness,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_ai_readiness,cov_gender,1,男
+xuan_2026_ai_readiness,cov_gender,2,女
+xuan_2026_ai_readiness,cov_grade,1,大一
+xuan_2026_ai_readiness,cov_grade,2,大二
+xuan_2026_ai_readiness,cov_grade,3,大三
+xuan_2026_ai_readiness,cov_grade,4,大四
+xuan_2026_ai_readiness,cov_grade,5,研究生
+xuan_2026_ai_readiness,cov_grade,6,博士
+xuan_2026_ai_readiness,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_ai_readiness,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_ai_readiness,cov_prior_genai_use,1,从来没有用过
+xuan_2026_ai_readiness,cov_prior_genai_use,2,每月用一两次
+xuan_2026_ai_readiness,cov_prior_genai_use,3,每周用一两次
+xuan_2026_ai_readiness,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_ai_readiness,cov_prior_genai_use,5,每天都在用
+xuan_2026_ai_readiness,cov_university_type,1,公立
+xuan_2026_ai_readiness,cov_university_type,2,民办
+xuan_2026_ai_self_efficacy,cov_age_band,1,18岁以下
+xuan_2026_ai_self_efficacy,cov_age_band,2,18-20岁
+xuan_2026_ai_self_efficacy,cov_age_band,3,20-22岁
+xuan_2026_ai_self_efficacy,cov_age_band,4,22岁以上
+xuan_2026_ai_self_efficacy,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_ai_self_efficacy,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_ai_self_efficacy,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_ai_self_efficacy,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_ai_self_efficacy,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_ai_self_efficacy,cov_gender,1,男
+xuan_2026_ai_self_efficacy,cov_gender,2,女
+xuan_2026_ai_self_efficacy,cov_grade,1,大一
+xuan_2026_ai_self_efficacy,cov_grade,2,大二
+xuan_2026_ai_self_efficacy,cov_grade,3,大三
+xuan_2026_ai_self_efficacy,cov_grade,4,大四
+xuan_2026_ai_self_efficacy,cov_grade,5,研究生
+xuan_2026_ai_self_efficacy,cov_grade,6,博士
+xuan_2026_ai_self_efficacy,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_ai_self_efficacy,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_ai_self_efficacy,cov_prior_genai_use,1,从来没有用过
+xuan_2026_ai_self_efficacy,cov_prior_genai_use,2,每月用一两次
+xuan_2026_ai_self_efficacy,cov_prior_genai_use,3,每周用一两次
+xuan_2026_ai_self_efficacy,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_ai_self_efficacy,cov_prior_genai_use,5,每天都在用
+xuan_2026_ai_self_efficacy,cov_university_type,1,公立
+xuan_2026_ai_self_efficacy,cov_university_type,2,民办
+xuan_2026_conditional_knowledge,cov_age_band,1,18岁以下
+xuan_2026_conditional_knowledge,cov_age_band,2,18-20岁
+xuan_2026_conditional_knowledge,cov_age_band,3,20-22岁
+xuan_2026_conditional_knowledge,cov_age_band,4,22岁以上
+xuan_2026_conditional_knowledge,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_conditional_knowledge,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_conditional_knowledge,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_conditional_knowledge,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_conditional_knowledge,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_conditional_knowledge,cov_gender,1,男
+xuan_2026_conditional_knowledge,cov_gender,2,女
+xuan_2026_conditional_knowledge,cov_grade,1,大一
+xuan_2026_conditional_knowledge,cov_grade,2,大二
+xuan_2026_conditional_knowledge,cov_grade,3,大三
+xuan_2026_conditional_knowledge,cov_grade,4,大四
+xuan_2026_conditional_knowledge,cov_grade,5,研究生
+xuan_2026_conditional_knowledge,cov_grade,6,博士
+xuan_2026_conditional_knowledge,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_conditional_knowledge,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_conditional_knowledge,cov_prior_genai_use,1,从来没有用过
+xuan_2026_conditional_knowledge,cov_prior_genai_use,2,每月用一两次
+xuan_2026_conditional_knowledge,cov_prior_genai_use,3,每周用一两次
+xuan_2026_conditional_knowledge,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_conditional_knowledge,cov_prior_genai_use,5,每天都在用
+xuan_2026_conditional_knowledge,cov_university_type,1,公立
+xuan_2026_conditional_knowledge,cov_university_type,2,民办
+xuan_2026_declarative_knowledge,cov_age_band,1,18岁以下
+xuan_2026_declarative_knowledge,cov_age_band,2,18-20岁
+xuan_2026_declarative_knowledge,cov_age_band,3,20-22岁
+xuan_2026_declarative_knowledge,cov_age_band,4,22岁以上
+xuan_2026_declarative_knowledge,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_declarative_knowledge,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_declarative_knowledge,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_declarative_knowledge,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_declarative_knowledge,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_declarative_knowledge,cov_gender,1,男
+xuan_2026_declarative_knowledge,cov_gender,2,女
+xuan_2026_declarative_knowledge,cov_grade,1,大一
+xuan_2026_declarative_knowledge,cov_grade,2,大二
+xuan_2026_declarative_knowledge,cov_grade,3,大三
+xuan_2026_declarative_knowledge,cov_grade,4,大四
+xuan_2026_declarative_knowledge,cov_grade,5,研究生
+xuan_2026_declarative_knowledge,cov_grade,6,博士
+xuan_2026_declarative_knowledge,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_declarative_knowledge,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_declarative_knowledge,cov_prior_genai_use,1,从来没有用过
+xuan_2026_declarative_knowledge,cov_prior_genai_use,2,每月用一两次
+xuan_2026_declarative_knowledge,cov_prior_genai_use,3,每周用一两次
+xuan_2026_declarative_knowledge,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_declarative_knowledge,cov_prior_genai_use,5,每天都在用
+xuan_2026_declarative_knowledge,cov_university_type,1,公立
+xuan_2026_declarative_knowledge,cov_university_type,2,民办
+xuan_2026_external_support,cov_age_band,1,18岁以下
+xuan_2026_external_support,cov_age_band,2,18-20岁
+xuan_2026_external_support,cov_age_band,3,20-22岁
+xuan_2026_external_support,cov_age_band,4,22岁以上
+xuan_2026_external_support,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_external_support,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_external_support,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_external_support,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_external_support,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_external_support,cov_gender,1,男
+xuan_2026_external_support,cov_gender,2,女
+xuan_2026_external_support,cov_grade,1,大一
+xuan_2026_external_support,cov_grade,2,大二
+xuan_2026_external_support,cov_grade,3,大三
+xuan_2026_external_support,cov_grade,4,大四
+xuan_2026_external_support,cov_grade,5,研究生
+xuan_2026_external_support,cov_grade,6,博士
+xuan_2026_external_support,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_external_support,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_external_support,cov_prior_genai_use,1,从来没有用过
+xuan_2026_external_support,cov_prior_genai_use,2,每月用一两次
+xuan_2026_external_support,cov_prior_genai_use,3,每周用一两次
+xuan_2026_external_support,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_external_support,cov_prior_genai_use,5,每天都在用
+xuan_2026_external_support,cov_university_type,1,公立
+xuan_2026_external_support,cov_university_type,2,民办
+xuan_2026_facilitating_conditions,cov_age_band,1,18岁以下
+xuan_2026_facilitating_conditions,cov_age_band,2,18-20岁
+xuan_2026_facilitating_conditions,cov_age_band,3,20-22岁
+xuan_2026_facilitating_conditions,cov_age_band,4,22岁以上
+xuan_2026_facilitating_conditions,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_facilitating_conditions,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_facilitating_conditions,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_facilitating_conditions,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_facilitating_conditions,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_facilitating_conditions,cov_gender,1,男
+xuan_2026_facilitating_conditions,cov_gender,2,女
+xuan_2026_facilitating_conditions,cov_grade,1,大一
+xuan_2026_facilitating_conditions,cov_grade,2,大二
+xuan_2026_facilitating_conditions,cov_grade,3,大三
+xuan_2026_facilitating_conditions,cov_grade,4,大四
+xuan_2026_facilitating_conditions,cov_grade,5,研究生
+xuan_2026_facilitating_conditions,cov_grade,6,博士
+xuan_2026_facilitating_conditions,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_facilitating_conditions,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_facilitating_conditions,cov_prior_genai_use,1,从来没有用过
+xuan_2026_facilitating_conditions,cov_prior_genai_use,2,每月用一两次
+xuan_2026_facilitating_conditions,cov_prior_genai_use,3,每周用一两次
+xuan_2026_facilitating_conditions,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_facilitating_conditions,cov_prior_genai_use,5,每天都在用
+xuan_2026_facilitating_conditions,cov_university_type,1,公立
+xuan_2026_facilitating_conditions,cov_university_type,2,民办
+xuan_2026_information_management,cov_age_band,1,18岁以下
+xuan_2026_information_management,cov_age_band,2,18-20岁
+xuan_2026_information_management,cov_age_band,3,20-22岁
+xuan_2026_information_management,cov_age_band,4,22岁以上
+xuan_2026_information_management,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_information_management,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_information_management,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_information_management,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_information_management,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_information_management,cov_gender,1,男
+xuan_2026_information_management,cov_gender,2,女
+xuan_2026_information_management,cov_grade,1,大一
+xuan_2026_information_management,cov_grade,2,大二
+xuan_2026_information_management,cov_grade,3,大三
+xuan_2026_information_management,cov_grade,4,大四
+xuan_2026_information_management,cov_grade,5,研究生
+xuan_2026_information_management,cov_grade,6,博士
+xuan_2026_information_management,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_information_management,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_information_management,cov_prior_genai_use,1,从来没有用过
+xuan_2026_information_management,cov_prior_genai_use,2,每月用一两次
+xuan_2026_information_management,cov_prior_genai_use,3,每周用一两次
+xuan_2026_information_management,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_information_management,cov_prior_genai_use,5,每天都在用
+xuan_2026_information_management,cov_university_type,1,公立
+xuan_2026_information_management,cov_university_type,2,民办
+xuan_2026_intention_to_learn_ai,cov_age_band,1,18岁以下
+xuan_2026_intention_to_learn_ai,cov_age_band,2,18-20岁
+xuan_2026_intention_to_learn_ai,cov_age_band,3,20-22岁
+xuan_2026_intention_to_learn_ai,cov_age_band,4,22岁以上
+xuan_2026_intention_to_learn_ai,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_intention_to_learn_ai,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_intention_to_learn_ai,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_intention_to_learn_ai,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_intention_to_learn_ai,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_intention_to_learn_ai,cov_gender,1,男
+xuan_2026_intention_to_learn_ai,cov_gender,2,女
+xuan_2026_intention_to_learn_ai,cov_grade,1,大一
+xuan_2026_intention_to_learn_ai,cov_grade,2,大二
+xuan_2026_intention_to_learn_ai,cov_grade,3,大三
+xuan_2026_intention_to_learn_ai,cov_grade,4,大四
+xuan_2026_intention_to_learn_ai,cov_grade,5,研究生
+xuan_2026_intention_to_learn_ai,cov_grade,6,博士
+xuan_2026_intention_to_learn_ai,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_intention_to_learn_ai,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_intention_to_learn_ai,cov_prior_genai_use,1,从来没有用过
+xuan_2026_intention_to_learn_ai,cov_prior_genai_use,2,每月用一两次
+xuan_2026_intention_to_learn_ai,cov_prior_genai_use,3,每周用一两次
+xuan_2026_intention_to_learn_ai,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_intention_to_learn_ai,cov_prior_genai_use,5,每天都在用
+xuan_2026_intention_to_learn_ai,cov_university_type,1,公立
+xuan_2026_intention_to_learn_ai,cov_university_type,2,民办
+xuan_2026_intrinsic_motivation,cov_age_band,1,18岁以下
+xuan_2026_intrinsic_motivation,cov_age_band,2,18-20岁
+xuan_2026_intrinsic_motivation,cov_age_band,3,20-22岁
+xuan_2026_intrinsic_motivation,cov_age_band,4,22岁以上
+xuan_2026_intrinsic_motivation,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_intrinsic_motivation,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_intrinsic_motivation,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_intrinsic_motivation,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_intrinsic_motivation,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_intrinsic_motivation,cov_gender,1,男
+xuan_2026_intrinsic_motivation,cov_gender,2,女
+xuan_2026_intrinsic_motivation,cov_grade,1,大一
+xuan_2026_intrinsic_motivation,cov_grade,2,大二
+xuan_2026_intrinsic_motivation,cov_grade,3,大三
+xuan_2026_intrinsic_motivation,cov_grade,4,大四
+xuan_2026_intrinsic_motivation,cov_grade,5,研究生
+xuan_2026_intrinsic_motivation,cov_grade,6,博士
+xuan_2026_intrinsic_motivation,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_intrinsic_motivation,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_intrinsic_motivation,cov_prior_genai_use,1,从来没有用过
+xuan_2026_intrinsic_motivation,cov_prior_genai_use,2,每月用一两次
+xuan_2026_intrinsic_motivation,cov_prior_genai_use,3,每周用一两次
+xuan_2026_intrinsic_motivation,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_intrinsic_motivation,cov_prior_genai_use,5,每天都在用
+xuan_2026_intrinsic_motivation,cov_university_type,1,公立
+xuan_2026_intrinsic_motivation,cov_university_type,2,民办
+xuan_2026_monitoring,cov_age_band,1,18岁以下
+xuan_2026_monitoring,cov_age_band,2,18-20岁
+xuan_2026_monitoring,cov_age_band,3,20-22岁
+xuan_2026_monitoring,cov_age_band,4,22岁以上
+xuan_2026_monitoring,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_monitoring,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_monitoring,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_monitoring,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_monitoring,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_monitoring,cov_gender,1,男
+xuan_2026_monitoring,cov_gender,2,女
+xuan_2026_monitoring,cov_grade,1,大一
+xuan_2026_monitoring,cov_grade,2,大二
+xuan_2026_monitoring,cov_grade,3,大三
+xuan_2026_monitoring,cov_grade,4,大四
+xuan_2026_monitoring,cov_grade,5,研究生
+xuan_2026_monitoring,cov_grade,6,博士
+xuan_2026_monitoring,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_monitoring,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_monitoring,cov_prior_genai_use,1,从来没有用过
+xuan_2026_monitoring,cov_prior_genai_use,2,每月用一两次
+xuan_2026_monitoring,cov_prior_genai_use,3,每周用一两次
+xuan_2026_monitoring,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_monitoring,cov_prior_genai_use,5,每天都在用
+xuan_2026_monitoring,cov_university_type,1,公立
+xuan_2026_monitoring,cov_university_type,2,民办
+xuan_2026_perceived_autonomy,cov_age_band,1,18岁以下
+xuan_2026_perceived_autonomy,cov_age_band,2,18-20岁
+xuan_2026_perceived_autonomy,cov_age_band,3,20-22岁
+xuan_2026_perceived_autonomy,cov_age_band,4,22岁以上
+xuan_2026_perceived_autonomy,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_perceived_autonomy,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_perceived_autonomy,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_perceived_autonomy,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_perceived_autonomy,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_perceived_autonomy,cov_gender,1,男
+xuan_2026_perceived_autonomy,cov_gender,2,女
+xuan_2026_perceived_autonomy,cov_grade,1,大一
+xuan_2026_perceived_autonomy,cov_grade,2,大二
+xuan_2026_perceived_autonomy,cov_grade,3,大三
+xuan_2026_perceived_autonomy,cov_grade,4,大四
+xuan_2026_perceived_autonomy,cov_grade,5,研究生
+xuan_2026_perceived_autonomy,cov_grade,6,博士
+xuan_2026_perceived_autonomy,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_perceived_autonomy,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_perceived_autonomy,cov_prior_genai_use,1,从来没有用过
+xuan_2026_perceived_autonomy,cov_prior_genai_use,2,每月用一两次
+xuan_2026_perceived_autonomy,cov_prior_genai_use,3,每周用一两次
+xuan_2026_perceived_autonomy,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_perceived_autonomy,cov_prior_genai_use,5,每天都在用
+xuan_2026_perceived_autonomy,cov_university_type,1,公立
+xuan_2026_perceived_autonomy,cov_university_type,2,民办
+xuan_2026_perceived_competence,cov_age_band,1,18岁以下
+xuan_2026_perceived_competence,cov_age_band,2,18-20岁
+xuan_2026_perceived_competence,cov_age_band,3,20-22岁
+xuan_2026_perceived_competence,cov_age_band,4,22岁以上
+xuan_2026_perceived_competence,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_perceived_competence,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_perceived_competence,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_perceived_competence,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_perceived_competence,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_perceived_competence,cov_gender,1,男
+xuan_2026_perceived_competence,cov_gender,2,女
+xuan_2026_perceived_competence,cov_grade,1,大一
+xuan_2026_perceived_competence,cov_grade,2,大二
+xuan_2026_perceived_competence,cov_grade,3,大三
+xuan_2026_perceived_competence,cov_grade,4,大四
+xuan_2026_perceived_competence,cov_grade,5,研究生
+xuan_2026_perceived_competence,cov_grade,6,博士
+xuan_2026_perceived_competence,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_perceived_competence,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_perceived_competence,cov_prior_genai_use,1,从来没有用过
+xuan_2026_perceived_competence,cov_prior_genai_use,2,每月用一两次
+xuan_2026_perceived_competence,cov_prior_genai_use,3,每周用一两次
+xuan_2026_perceived_competence,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_perceived_competence,cov_prior_genai_use,5,每天都在用
+xuan_2026_perceived_competence,cov_university_type,1,公立
+xuan_2026_perceived_competence,cov_university_type,2,民办
+xuan_2026_perceived_relatedness,cov_age_band,1,18岁以下
+xuan_2026_perceived_relatedness,cov_age_band,2,18-20岁
+xuan_2026_perceived_relatedness,cov_age_band,3,20-22岁
+xuan_2026_perceived_relatedness,cov_age_band,4,22岁以上
+xuan_2026_perceived_relatedness,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_perceived_relatedness,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_perceived_relatedness,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_perceived_relatedness,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_perceived_relatedness,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_perceived_relatedness,cov_gender,1,男
+xuan_2026_perceived_relatedness,cov_gender,2,女
+xuan_2026_perceived_relatedness,cov_grade,1,大一
+xuan_2026_perceived_relatedness,cov_grade,2,大二
+xuan_2026_perceived_relatedness,cov_grade,3,大三
+xuan_2026_perceived_relatedness,cov_grade,4,大四
+xuan_2026_perceived_relatedness,cov_grade,5,研究生
+xuan_2026_perceived_relatedness,cov_grade,6,博士
+xuan_2026_perceived_relatedness,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_perceived_relatedness,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_perceived_relatedness,cov_prior_genai_use,1,从来没有用过
+xuan_2026_perceived_relatedness,cov_prior_genai_use,2,每月用一两次
+xuan_2026_perceived_relatedness,cov_prior_genai_use,3,每周用一两次
+xuan_2026_perceived_relatedness,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_perceived_relatedness,cov_prior_genai_use,5,每天都在用
+xuan_2026_perceived_relatedness,cov_university_type,1,公立
+xuan_2026_perceived_relatedness,cov_university_type,2,民办
+xuan_2026_perceived_support,cov_age_band,1,18岁以下
+xuan_2026_perceived_support,cov_age_band,2,18-20岁
+xuan_2026_perceived_support,cov_age_band,3,20-22岁
+xuan_2026_perceived_support,cov_age_band,4,22岁以上
+xuan_2026_perceived_support,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_perceived_support,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_perceived_support,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_perceived_support,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_perceived_support,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_perceived_support,cov_gender,1,男
+xuan_2026_perceived_support,cov_gender,2,女
+xuan_2026_perceived_support,cov_grade,1,大一
+xuan_2026_perceived_support,cov_grade,2,大二
+xuan_2026_perceived_support,cov_grade,3,大三
+xuan_2026_perceived_support,cov_grade,4,大四
+xuan_2026_perceived_support,cov_grade,5,研究生
+xuan_2026_perceived_support,cov_grade,6,博士
+xuan_2026_perceived_support,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_perceived_support,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_perceived_support,cov_prior_genai_use,1,从来没有用过
+xuan_2026_perceived_support,cov_prior_genai_use,2,每月用一两次
+xuan_2026_perceived_support,cov_prior_genai_use,3,每周用一两次
+xuan_2026_perceived_support,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_perceived_support,cov_prior_genai_use,5,每天都在用
+xuan_2026_perceived_support,cov_university_type,1,公立
+xuan_2026_perceived_support,cov_university_type,2,民办
+xuan_2026_perceived_usefulness,cov_age_band,1,18岁以下
+xuan_2026_perceived_usefulness,cov_age_band,2,18-20岁
+xuan_2026_perceived_usefulness,cov_age_band,3,20-22岁
+xuan_2026_perceived_usefulness,cov_age_band,4,22岁以上
+xuan_2026_perceived_usefulness,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_perceived_usefulness,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_perceived_usefulness,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_perceived_usefulness,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_perceived_usefulness,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_perceived_usefulness,cov_gender,1,男
+xuan_2026_perceived_usefulness,cov_gender,2,女
+xuan_2026_perceived_usefulness,cov_grade,1,大一
+xuan_2026_perceived_usefulness,cov_grade,2,大二
+xuan_2026_perceived_usefulness,cov_grade,3,大三
+xuan_2026_perceived_usefulness,cov_grade,4,大四
+xuan_2026_perceived_usefulness,cov_grade,5,研究生
+xuan_2026_perceived_usefulness,cov_grade,6,博士
+xuan_2026_perceived_usefulness,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_perceived_usefulness,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_perceived_usefulness,cov_prior_genai_use,1,从来没有用过
+xuan_2026_perceived_usefulness,cov_prior_genai_use,2,每月用一两次
+xuan_2026_perceived_usefulness,cov_prior_genai_use,3,每周用一两次
+xuan_2026_perceived_usefulness,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_perceived_usefulness,cov_prior_genai_use,5,每天都在用
+xuan_2026_perceived_usefulness,cov_university_type,1,公立
+xuan_2026_perceived_usefulness,cov_university_type,2,民办
+xuan_2026_planning,cov_age_band,1,18岁以下
+xuan_2026_planning,cov_age_band,2,18-20岁
+xuan_2026_planning,cov_age_band,3,20-22岁
+xuan_2026_planning,cov_age_band,4,22岁以上
+xuan_2026_planning,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_planning,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_planning,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_planning,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_planning,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_planning,cov_gender,1,男
+xuan_2026_planning,cov_gender,2,女
+xuan_2026_planning,cov_grade,1,大一
+xuan_2026_planning,cov_grade,2,大二
+xuan_2026_planning,cov_grade,3,大三
+xuan_2026_planning,cov_grade,4,大四
+xuan_2026_planning,cov_grade,5,研究生
+xuan_2026_planning,cov_grade,6,博士
+xuan_2026_planning,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_planning,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_planning,cov_prior_genai_use,1,从来没有用过
+xuan_2026_planning,cov_prior_genai_use,2,每月用一两次
+xuan_2026_planning,cov_prior_genai_use,3,每周用一两次
+xuan_2026_planning,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_planning,cov_prior_genai_use,5,每天都在用
+xuan_2026_planning,cov_university_type,1,公立
+xuan_2026_planning,cov_university_type,2,民办
+xuan_2026_procedural_knowledge,cov_age_band,1,18岁以下
+xuan_2026_procedural_knowledge,cov_age_band,2,18-20岁
+xuan_2026_procedural_knowledge,cov_age_band,3,20-22岁
+xuan_2026_procedural_knowledge,cov_age_band,4,22岁以上
+xuan_2026_procedural_knowledge,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_procedural_knowledge,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_procedural_knowledge,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_procedural_knowledge,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_procedural_knowledge,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_procedural_knowledge,cov_gender,1,男
+xuan_2026_procedural_knowledge,cov_gender,2,女
+xuan_2026_procedural_knowledge,cov_grade,1,大一
+xuan_2026_procedural_knowledge,cov_grade,2,大二
+xuan_2026_procedural_knowledge,cov_grade,3,大三
+xuan_2026_procedural_knowledge,cov_grade,4,大四
+xuan_2026_procedural_knowledge,cov_grade,5,研究生
+xuan_2026_procedural_knowledge,cov_grade,6,博士
+xuan_2026_procedural_knowledge,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_procedural_knowledge,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_procedural_knowledge,cov_prior_genai_use,1,从来没有用过
+xuan_2026_procedural_knowledge,cov_prior_genai_use,2,每月用一两次
+xuan_2026_procedural_knowledge,cov_prior_genai_use,3,每周用一两次
+xuan_2026_procedural_knowledge,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_procedural_knowledge,cov_prior_genai_use,5,每天都在用
+xuan_2026_procedural_knowledge,cov_university_type,1,公立
+xuan_2026_procedural_knowledge,cov_university_type,2,民办
+xuan_2026_regulation_strategies,cov_age_band,1,18岁以下
+xuan_2026_regulation_strategies,cov_age_band,2,18-20岁
+xuan_2026_regulation_strategies,cov_age_band,3,20-22岁
+xuan_2026_regulation_strategies,cov_age_band,4,22岁以上
+xuan_2026_regulation_strategies,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_regulation_strategies,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_regulation_strategies,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_regulation_strategies,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_regulation_strategies,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_regulation_strategies,cov_gender,1,男
+xuan_2026_regulation_strategies,cov_gender,2,女
+xuan_2026_regulation_strategies,cov_grade,1,大一
+xuan_2026_regulation_strategies,cov_grade,2,大二
+xuan_2026_regulation_strategies,cov_grade,3,大三
+xuan_2026_regulation_strategies,cov_grade,4,大四
+xuan_2026_regulation_strategies,cov_grade,5,研究生
+xuan_2026_regulation_strategies,cov_grade,6,博士
+xuan_2026_regulation_strategies,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_regulation_strategies,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_regulation_strategies,cov_prior_genai_use,1,从来没有用过
+xuan_2026_regulation_strategies,cov_prior_genai_use,2,每月用一两次
+xuan_2026_regulation_strategies,cov_prior_genai_use,3,每周用一两次
+xuan_2026_regulation_strategies,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_regulation_strategies,cov_prior_genai_use,5,每天都在用
+xuan_2026_regulation_strategies,cov_university_type,1,公立
+xuan_2026_regulation_strategies,cov_university_type,2,民办
+xuan_2026_self_evaluation,cov_age_band,1,18岁以下
+xuan_2026_self_evaluation,cov_age_band,2,18-20岁
+xuan_2026_self_evaluation,cov_age_band,3,20-22岁
+xuan_2026_self_evaluation,cov_age_band,4,22岁以上
+xuan_2026_self_evaluation,cov_foreign_language_level,1,还没考过任何英语能力等级考试
+xuan_2026_self_evaluation,cov_foreign_language_level,2,已过大学英语四级（CET-4）
+xuan_2026_self_evaluation,cov_foreign_language_level,3,已过大学英语六级（CET-6）
+xuan_2026_self_evaluation,cov_foreign_language_level,4,已过英语专业四级（TEM-4）
+xuan_2026_self_evaluation,cov_foreign_language_level,5,已过英语专业八级（TEM-8）
+xuan_2026_self_evaluation,cov_gender,1,男
+xuan_2026_self_evaluation,cov_gender,2,女
+xuan_2026_self_evaluation,cov_grade,1,大一
+xuan_2026_self_evaluation,cov_grade,2,大二
+xuan_2026_self_evaluation,cov_grade,3,大三
+xuan_2026_self_evaluation,cov_grade,4,大四
+xuan_2026_self_evaluation,cov_grade,5,研究生
+xuan_2026_self_evaluation,cov_grade,6,博士
+xuan_2026_self_evaluation,cov_major,1,理工类（自然科学、工程学、计算科学等）
+xuan_2026_self_evaluation,cov_major,2,人文社科类（心理学、社会学、语言学、文学、经济学、教育学、哲学等）
+xuan_2026_self_evaluation,cov_prior_genai_use,1,从来没有用过
+xuan_2026_self_evaluation,cov_prior_genai_use,2,每月用一两次
+xuan_2026_self_evaluation,cov_prior_genai_use,3,每周用一两次
+xuan_2026_self_evaluation,cov_prior_genai_use,4,几乎每天都用
+xuan_2026_self_evaluation,cov_prior_genai_use,5,每天都在用
+xuan_2026_self_evaluation,cov_university_type,1,公立
+xuan_2026_self_evaluation,cov_university_type,2,民办
 xue_2026_aaai,cov_age,1,25岁及以下
 xue_2026_aaai,cov_age,2,26-35岁
 xue_2026_aaai,cov_age,3,36-45岁
