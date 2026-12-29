@@ -54,5 +54,30 @@ class MergeManifest(unittest.TestCase):
             fv.merge_manifest([self.row("t1", "x")], [self.row("t1", "y", filename="other.tab")])
 
 
+class NewDeposits2026(unittest.TestCase):
+    """What FairVote's 2025+ deposit added (#4153)."""
+
+    def test_round_totals_are_told_from_ballots_by_header(self):
+        self.assertTrue(fv.is_round_totals("candidate\tr1_active_percent\tr1_count\tr1_transfer\n"))
+        self.assertFalse(fv.is_round_totals('"ballotID"\t"rank1"\t"rank2"\n'))
+
+    def test_identifiers_and_candidate_names_are_not_covariates(self):
+        rows = [["Audit Number", "Tabulator CVR", "Precinct", "rank1_ambiguous_candidates",
+                 "rank1_overvote_candidates", "rank1", "rank2"],
+                ["1", "ab", "38", "Beta", "", "Alpha", "Beta"]]
+        with tempfile.TemporaryDirectory() as d:
+            src = Path(d) / "Town_20261103_Council.tab"
+            with open(src, "w", newline="") as f:
+                csv.writer(f, delimiter="\t").writerows(rows)
+            out, _, _ = fv.convert(src, META)
+        self.assertEqual({k for r in out for k in r if k.startswith("cov_")}, {"cov_precinct"})
+
+    def test_long_dc_names_fit(self):
+        self.assertEqual(fv.table_name("WashingtonDC_20261103_Delegate_to_USHouse.tab"),
+                         "rcv_washingtondc_20261103_delegate")
+        self.assertEqual(fv.table_name("WashingtonDC_20261103_EducationBoardWard6.tab"),
+                         "rcv_washingtondc_20261103_boeward6")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -55,6 +55,11 @@ API = "https://dataverse.harvard.edu/api"
 COLLECTIONS = [("10.7910/DVN/AMK8PJ", "irv"), ("10.7910/DVN/STVUET", "stv"), ("10.7910/DVN/04LOQX", "sequential"),
                ("10.7910/DVN/JFM3UW", "irv")]
 
+##A contest whose count is not its collection's. D.C. Code 1-1001.08a(e): the at-large Council general
+##election fills two seats by defeating the last-placed candidate until two remain. FairVote holds the
+##same file in its single-winner deposit and in 10.7910/DVN/QI5BBS, "bottoms up" (#4153).
+METHOD = {"WashingtonDC_20261103_CityCouncilAtLarge.tab": "bottoms_up"}
+
 ##Tokens seen in rank cells, lower-cased with spaces and hyphens removed.
 KNOWN_TOKENS = {"skipped": None, "undervote": None, "overvote": "(overvote)", "writein": "(write-in)",
                 ##Utah's exports (Vineyard 2021) print an unresolved write-in as "uwi" (#3024, 2026-11-01).
@@ -64,7 +69,14 @@ ID_COLS = {"ballotid", "index", "cast.vote.record", "cast_vote_record", "source_
            ##More names for the same thing, met in the last FairVote slices (#3024, 2026-11-01): a Dominion
            ##cast vote record's own numbers (Albany 2022, Boulder 2023), Redondo Beach's ballot id, and the
            ##unnamed index columns of the Cambridge 2021 files. A row's identifier is never a covariate.
-           "ballot_id", "cvr_number", "imprinted_id", "record_id", "unnamed_0", "unnamed: 0", "another_id", "id3"}
+           "ballot_id", "cvr_number", "imprinted_id", "record_id", "unnamed_0", "unnamed: 0", "another_id", "id3",
+           ##Washington DC 2026: the ballot's audit number and its cast vote record hash (#4153).
+           "audit_number", "tabulator_cvr",
+           ##Cambridge 2025: one value per ballot (#4153).
+           "id1"}
+##Alaska 2026 lists, for a first choice read as ambiguous or overvoted, the names of the candidates marked.
+##Candidate names are not stored in the tables (see Layout), so these columns are left out (#4153).
+NAME_COLS = {"rank1_ambiguous_candidates", "rank1_overvote_candidates"}
 RANK = re.compile(r"^rank(\d+)$", re.I)
 ##One file (Easthampton 2021 Mayor) names its rank columns X1..X4; used only when no rank<n> column exists (#3024, 2026-11-01).
 RANK_X = re.compile(r"^X(\d+)$")
@@ -78,7 +90,18 @@ ABBREV = [("citycouncil", "council"), ("boardofeducation", "boe"), ("schoolcommi
           ("senatedistrict", "sd"), ("district", "d"), ("democratic", "dem"), ("republican", "rep"),
           ("governorlieutenantgovernor", "gov"), ("lieutenantgovernor", "ltgov"), ("councilmember", "council"),
           ("supervisor", "sup"), ("partialterm", "pt"), ("official", ""), ("citywide", ""), ("county", ""),
-          ("atlarge", "al"), ("special", "sp")]
+          ("atlarge", "al"), ("special", "sp"),
+          ##Washington DC 2026, to stay within 40 characters (#4153).
+          ("delegatetoushouse", "delegate"), ("educationboard", "boe")]
+##Some deposited files hold round-by-round vote totals (candidate, r1_count, r1_transfer, ...), not
+##ballots (#4153). They are named *_tab1, but so is a ballot file of Portland, Maine (2021 Charter
+##Commission), so the name only says which headers to read.
+MAYBE_TOTALS = re.compile(r"_tab\d+\.tab$", re.I)
+
+
+def is_round_totals(header: str) -> bool:
+    cols = [c.strip().strip('"') for c in header.split("\t")]
+    return cols[0] == "candidate" and "r1_count" in cols
 
 
 def table_name(filename: str) -> str:
@@ -127,15 +150,22 @@ def merge_manifest(old: list[dict], found: list[dict]) -> tuple[list[dict], list
 
 
 def manifest() -> None:
-    found = []
+    found, totals = [], []
     for doi, method in COLLECTIONS:
         with _open(f"{API}/datasets/:persistentId/?persistentId=doi:{doi}") as r:
             v = json.load(r)["data"]["latestVersion"]
         assert v["license"]["name"].startswith("CC0"), (doi, v["license"])
         for f in v["files"]:
             df = f["dataFile"]
+            if MAYBE_TOTALS.search(df["filename"]):
+                with _open(f"{API}/access/datafile/{df['id']}") as r:
+                    header = r.readline().decode("utf-8")
+                if is_round_totals(header):
+                    totals.append(df["filename"])
+                    continue
             found.append({"table": table_name(df["filename"]), "filename": df["filename"], "file_id": df["id"],
-                          "collection": doi, "dataset_version": v["versionNumber"], "method": method,
+                          "collection": doi, "dataset_version": v["versionNumber"],
+                          "method": METHOD.get(df["filename"], method),
                           "filesize": df["filesize"], "md5": df.get("md5", "")})
     old = list(read_manifest().values()) if MANIFEST.exists() else []
     rows, new, notes = merge_manifest(old, found)
@@ -143,6 +173,8 @@ def manifest() -> None:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
+    for n in sorted(totals):
+        print("  SKIP", n, "(round totals, not ballots)")
     for n in notes:
         print("  NOTE", n)
     for t in new:
@@ -174,7 +206,7 @@ def convert(src: Path, meta: dict) -> tuple[list[dict], dict, list[str]]:
     rank_cols = sorted(((int(rank_re.match(h).group(1)), i) for i, h in enumerate(header) if rank_re.match(h)))
     assert rank_cols, f"{src.name}: no rank columns in {header}"
     cov_cols = [(snake(h), i) for i, h in enumerate(header)
-                if not rank_re.match(h) and h.lower() not in ID_COLS and snake(h)[4:] not in ID_COLS]
+                if not rank_re.match(h) and h.lower() not in ID_COLS and snake(h)[4:] not in ID_COLS | NAME_COLS]
     ##The 2023 Minneapolis files lead with a Count column: the number of identical ballots
     ##the row stands for. It is 1 on every row of every file read so far, so it says nothing
     ##and is dropped rather than stored as cov_count. A value other than 1 is a ballot

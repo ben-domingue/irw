@@ -47,7 +47,7 @@ RULES_AHEAD_OF_DATA = ()
 #: Tables joined, per rule set, in the order of counting_rules.csv. A date or key edit
 #: that moves a table from one rule set to another fails here although the total holds.
 JOINED = {
-    "mpls_2009": 22, "mpls_2013": 8, "mpls_2015plus": 58, "ak_2020plus": 115,
+    "mpls_2009": 22, "mpls_2013": 8, "mpls_2015plus": 58, "ak_2020plus": 168,
     "debian_2003": 18, "debian_2015": 8, "debian_2022plus": 7, "nsw_la_1979plus": 279,
     "nyc_2019plus": 127, "oakland_2006plus": 73, "berkeley_2004plus": 36, "sanleandro_2010plus": 21,
     "maine_2016": 10, "maine_2023plus": 1,
@@ -124,12 +124,12 @@ class RulesJoin(unittest.TestCase):
         count per rule set, JOINED, so that a table moving between rule sets fails too.
 
         The jurisdictions whose rules are written down, with the sums of JOINED by jurisdiction: Minneapolis (88),
-        Alaska (115: 63 of 2022 and 52 of 2024), the Debian Project (33) and New South Wales (279), whose
+        Alaska (168: 63 of 2022, 52 of 2024 and 53 of 2026), the Debian Project (33) and New South Wales (279), whose
         tables are also counted on the key below. From the FairVote pool: New York City (127), Oakland (73), Berkeley (36), San Leandro (21), Maine (11), San Francisco (82), Burlington (8), St. Louis Park (4), Minnetonka (7), Bloomington (2), Takoma Park (7), Redondo Beach (5), Pierce County (4), Westbrook (1), Boulder (1), Easthampton (1), Corvallis (2), Las Cruces (3), Santa Fe (3), Portland, Oregon (6), Eastpointe (3), the Utah pilot cities (13), Portland, Maine (7).
         """
         joined = [m[0]["rule_set"] for m in (matching(self.rules, r) for r in self.design) if m]
-        self.assertEqual(len(joined), 942)
-        self.assertEqual(sum(JOINED.values()), 942)
+        self.assertEqual(len(joined), 995)
+        self.assertEqual(sum(JOINED.values()), 995)
         self.assertEqual(dict(Counter(joined)), JOINED)
         self.assertEqual(list(JOINED), [r["rule_set"] for r in self.rules],
                          "JOINED names every rule set once, in the file's order")
