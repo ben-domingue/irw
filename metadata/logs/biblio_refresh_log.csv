@@ -63,8 +63,6 @@ consideration_future_consequences,Original_License,conflict,Permission via Email
 cordova2019_clinical_edu_environment,Description,conflict,"Perception of clinical educational environment by physiotherapy interns (PHEEM, 40 items, Chile)","Perception of clinical educational environment by physiotherapy interns (DREEM-based, Chile)"
 depression_anxiety_stress,Original_License,conflict,Permission via Email,Missing (NA)
 dmirt_forsberg_2024,Derived_License,conflict,GPL-3.0,CC BY 4.0
-dumas_2024_aut_fluency,Description,conflict,"Alternate Uses Task fluency: number of ideas given for each of five objects (bottle, table, tire, shovel, shoe), 5 items, unbounded counts (0-24); N = 326 undergraduates; cov_gender, cov_age, cov_race_ethnicity.","Alternate Uses Task fluency: number of ideas given for each of ten objects (book, rope, fork, brick, pants, bottle, table, tire, shovel, shoe), 10 items, unbounded counts (0-26); N = 326 undergraduates; exposure_sec = 120 (2 minutes per object); itemcov_instruction (useful: asked for useful, practical or helpful uses; original: asked for surprising, eccentric, unusual or original uses); cov_gender, cov_age, cov_race_ethnicity."
-dumas_organisciak_2022_aut_fluency,Description,conflict,"Alternate Uses Task fluency: number of ideas given for each of ten objects (book, bottle, brick, fork, pants, rope, shoe, shovel, table, tire), 10 items, unbounded counts (1-21); N = 92. Same people and prompts as dumas_Organisciak_2022 (id and item link).","Alternate Uses Task fluency: number of ideas given for each of ten objects (book, bottle, brick, fork, pants, rope, shoe, shovel, table, tire), 10 items, unbounded counts (1-21); N = 92; exposure_sec = 120 (2 minutes per object). Same people and prompts as dumas_Organisciak_2022 (id and item link)."
 dussel_2022_hads14,Description,conflict,"14-item Hospital Anxiety and Depression Scale (HADS-14, 0-3 scale, anxiety and depression subscales combined), from a survey of N=780 French hospital workers during the first COVID-19 wave. Same 780 respondents and responses as dussel_2022_hads, which was built from the Frontiers workbook (figshare 36142158); this table was built from the PLOS ONE deposit (pone.0267032.s003). This version has work location and a 6-level profession grouping; the twin has years in service, years since diploma, depression history, hospital site and the 21-level profession variable. Anyone pooling across tables should use only one of each pair.","14-item Hospital Anxiety and Depression Scale (HADS-14, 0-3 scale, anxiety and depression subscales combined), from a survey of N=780 French hospital workers during the first COVID-19 wave."
 dussel_2022_pcl17,Description,conflict,"17-item PTSD Checklist (PCL-17, 1-5 scale), from a survey of N=780 French hospital workers during the first COVID-19 wave. Same 780 respondents and responses as dussel_2022_pcl, which was built from the Frontiers workbook (figshare 36142158); this table was built from the PLOS ONE deposit (pone.0267032.s003). This version has work location and a 6-level profession grouping; the twin has years in service, years since diploma, depression history, hospital site and the 21-level profession variable. Anyone pooling across tables should use only one of each pair.","17-item PTSD Checklist (PCL-17, 1-5 scale), from a survey of N=780 French hospital workers during the first COVID-19 wave."
 encceja_2018_ef_ci,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
@@ -304,6 +302,14 @@ fisher_temperment,Original_License,conflict,Permission via Email,Missing (NA)
 gcbs_brotherton_2013,Original_License,conflict,Permission via Email,Missing (NA)
 gcbs_brotherton_2013_tipi,Original_License,conflict,Permission via Email,Missing (NA)
 gcbs_brotherton_2013_vcl,Original_License,conflict,Permission via Email,Missing (NA)
+gouletpelletier_2025_doubts,Original_License,fill,NA,Permission via Email
+gouletpelletier_2025_dt_emotions,Original_License,fill,NA,Permission via Email
+gouletpelletier_2025_dt_fluency,Original_License,fill,NA,Permission via Email
+gouletpelletier_2025_dt_originality,Original_License,fill,NA,Permission via Email
+gouletpelletier_2025_dt_strategies,Original_License,fill,NA,Permission via Email
+gouletpelletier_2025_dt_thoughts,Original_License,fill,NA,Permission via Email
+gouletpelletier_2025_iri,Original_License,fill,NA,Permission via Email
+gouletpelletier_2025_mistakes,Original_License,fill,NA,Permission via Email
 grit,Original_License,conflict,Permission via Email,Missing (NA)
 guatemala_2024_homes_avenues,Derived_License,conflict,Custom,Permission via Email
 guatemala_2024_homes_country,Derived_License,conflict,Custom,Permission via Email

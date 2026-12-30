@@ -4667,6 +4667,14 @@ gori_2021_dsq40,2,cov_age|cov_sex,554,91,554,19,0.0343,0.1643,ok
 gori_2021_iesr,2,cov_age|cov_sex,554,91,554,19,0.0343,0.1643,ok
 gori_2021_tipi,2,cov_age|cov_sex,554,91,554,19,0.0343,0.1643,ok
 gottfried_2019_bdi2,2,cov_age|cov_gender,126,17,126,2,0.0159,0.1032,ok
+gouletpelletier_2025_doubts,4,cov_age|cov_gender|cov_language|cov_sex,279,59,279,28,0.1004,0.2366,ok
+gouletpelletier_2025_dt_emotions,4,cov_age|cov_gender|cov_language|cov_sex,282,59,282,28,0.0993,0.2376,ok
+gouletpelletier_2025_dt_fluency,4,cov_age|cov_gender|cov_language|cov_sex,282,59,282,28,0.0993,0.2376,ok
+gouletpelletier_2025_dt_originality,4,cov_age|cov_gender|cov_language|cov_sex,281,59,281,29,0.1032,0.2349,ok
+gouletpelletier_2025_dt_strategies,4,cov_age|cov_gender|cov_language|cov_sex,280,59,280,28,0.1,0.2393,ok
+gouletpelletier_2025_dt_thoughts,4,cov_age|cov_gender|cov_language|cov_sex,279,59,279,28,0.1004,0.2401,ok
+gouletpelletier_2025_iri,4,cov_age|cov_gender|cov_language|cov_sex,279,59,279,28,0.1004,0.2366,ok
+gouletpelletier_2025_mistakes,4,cov_age|cov_gender|cov_language|cov_sex,279,59,279,28,0.1004,0.2366,ok
 gps_vangsness_2019,0,,231,1,231,0,0,0,no_qi
 gpt4mcq_young_2025,0,,190,1,190,0,0,0,no_qi
 grace_2011_cricket_song_preference,0,,323,1,323,0,0,0,no_qi
