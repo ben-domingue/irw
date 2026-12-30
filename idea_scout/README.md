@@ -18,6 +18,8 @@ To steer it, fill `ben_verdict` (`pursue`, `maybe` or `no`) and `ben_note` in `i
 | `feasibility.py` | counts the IRW tables and independent sources that meet a filter |
 | `runs/` | abstracts and full text, gitignored |
 
+The cloud environment must allow `api.crossref.org` and `eutils.ncbi.nlm.nih.gov` for full coverage; without them a run sees roughly 70% of the abstracts.
+
 Tests: `python -m pytest idea_scout/tests` (needs pandas). *Journal of Educational Data Mining* and *Survey Research Methods* are not in Crossref, so they are not covered.
 
 ## Steps of a run
@@ -25,9 +27,9 @@ Tests: `python -m pytest idea_scout/tests` (needs pandas). *Journal of Education
 Work in `idea_scout/`. Install pandas and pytest if missing, and run the tests first.
 
 1. **Calibrate.** Read every row of `ideas.csv` and `family_leads.csv`, above all `ben_verdict` and `ben_note`. They outrank the guidance below.
-2. **Fetch.** `python fetch_articles.py`. The run folder is `runs/<today>`. If it fails, retry once, then report the failure; never present a partial run as complete.
+2. **Fetch.** `python fetch_articles.py`. The run folder is `runs/<today>`. If it fails, retry once, then report the failure. If Crossref alone is unreachable it carries on with Europe PMC, which lacks about a dozen of the journals (among them *JEM*, *JEBS*, *EM:IP* and *Large-scale Assessments in Education*): screen what came, and open the PR body with `sources_failed` and `journals_with_nothing` from `fetch_summary.json`. Never present a partial run as complete.
 3. **Pass 1.** Read every `part*.txt` in full, yourself. No keyword filter or script may decide. Write `runs/<today>/verdicts.txt`, one line per article: `id|keep, drop or family|short reason`. Then `python record_screened.py runs/<today>`. Articles without an abstract are only counted; they come back next time.
-4. **Pass 2.** For kept papers run `python fulltext.py runs/<today> <ids>` and read what arrives (at least introduction, method, results summary and discussion). Mark an idea `full_text` only if you did; otherwise `abstract_only`, and then say nothing about its methods beyond the abstract.
+4. **Pass 2.** For kept papers run `python fulltext.py runs/<today> <ids>` and read what arrives; for the rest try the PubMed connector if there is one (at least introduction, method, results summary and discussion). Mark an idea `full_text` only if you did; otherwise `abstract_only`, and then say nothing about its methods beyond the abstract.
 5. **Write the ideas.** At most 10 new rows in `ideas.csv`; none is a fine result. `run_date` is today, `rank` starts at 1 within the run. Leave the count columns and both `ben_` columns empty; `build_list.py` fills the counts. If a new paper supports an idea already listed, do not add a row; mention it in the PR.
 6. **Family leads.** Add to `family_leads.csv` as below.
 7. **Build.** `python build_list.py`. If a count is too low to test the claim, drop the idea and rebuild.
@@ -40,7 +42,7 @@ All of these must be filled in:
 - **Why scale:** what many datasets show that one or two cannot.
 - **Analysis:** what is computed per table, and what is compared across tables.
 - **Data needed**, and the matching `filter` for `feasibility.py` (its header lists the keys). Whatever the metadata cannot express goes in `needs_check`.
-- **Overlap:** the closest IRW vignette or paper, and what is new. Look in `vignettes/` and `research.qmd` of the site repo (`datapages/irw`), and search issues in both repos, closed ones too.
+- **Overlap:** the closest IRW vignette or paper, and what is new. Look in `vignettes/` and `research.qmd` of the site repo (`datapages/irw`, public; read it with `gh api`, or clone it to a folder with another name), and search issues in both repos, closed ones too.
 
 Good sources: a method shown on one or two datasets or only in simulation; simulation conditions that real data can check; an untested assumption or rule of thumb; a disputed finding that item-level data can redo; two literatures that disagree. Prefer live debates in psychometrics.
 

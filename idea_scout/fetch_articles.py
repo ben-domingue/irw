@@ -71,6 +71,38 @@ def crossref_items(J, start, end):
         cursor = m["next-cursor"]
 
 
+def europepmc_items(J, start, end):
+    """The same journals in Europe PMC, by the date a record was created. It lacks about a dozen of the
+    journals but holds abstracts Crossref does not, and it is reachable where Crossref is blocked."""
+    by = {j["issn"].upper(): j for j in J}
+    q = "(" + " OR ".join(f'ISSN:"{i}"' for i in by) + f") AND CREATION_DATE:[{start} TO {end}]"
+    items, cursor = [], "*"
+    while True:
+        r = get("https://www.ebi.ac.uk/europepmc/webservices/rest/search?" + urllib.parse.urlencode(
+            {"query": q, "format": "json", "resultType": "core", "pageSize": 500, "cursorMark": cursor}))
+        L = r["resultList"]["result"]
+        for x in L:
+            jr = x.get("journalInfo", {}).get("journal", {})
+            j = by.get((jr.get("issn") or "").upper()) or by.get((jr.get("essn") or "").upper())
+            title = clean(x.get("title")).rstrip(".")
+            if not x.get("doi"): continue
+            items.append(dict(doi=norm_doi(x["doi"]), title=title, journal=j["journal"] if j else clean(jr.get("title")), tier=j["tier"] if j else "",
+                              authors=[(y.get("lastName") or "") for y in x.get("authorList", {}).get("author", [])], created=x.get("dateOfCreation", ""),
+                              abstract=clean(x.get("abstractText")), abstract_source="europepmc" if x.get("abstractText") else "", pmcid=x.get("pmcid", "")))
+        if len(L) < 500 or r.get("nextCursorMark") in (None, cursor): return items
+        cursor = r["nextCursorMark"]
+
+
+def combine(first, second):
+    """One entry per DOI; the first source wins and the second fills its gaps."""
+    by = {a["doi"]: a for a in first}
+    for b in second:
+        a = by.setdefault(b["doi"], b)
+        a["pmcid"] = a["pmcid"] or b["pmcid"]
+        if not a["abstract"]: a["abstract"], a["abstract_source"] = b["abstract"], b["abstract_source"]
+    return list(by.values())
+
+
 def europepmc(items):
     """Fill missing abstracts and PMC ids. Returns the number of failed requests."""
     by, failed = {a["doi"]: a for a in items}, 0
@@ -139,16 +171,21 @@ def main():
     out = Path(o.out or HERE / "runs" / o.until); out.mkdir(parents=True, exist_ok=True)
     J = list(csv.DictReader(open(HERE / "journals.csv", newline="")))
 
-    found = crossref_items(J, start, end)   # raises if Crossref is unreachable: no partial run
+    got, failed = {}, {}
+    for name, f in (("crossref", crossref_items), ("europepmc", europepmc_items)):
+        try: got[name] = f(J, start, end)
+        except Exception as e: failed[name] = str(e)[:200]
+    if not got: raise SystemExit(f"no source reachable, nothing to screen: {failed}")
+    found = combine(got.get("crossref", []), got.get("europepmc", []))
     n = Counter(a["journal"] for a in found)
     new = keep_new(found, read_seen())
     f1, f2 = europepmc(new), pubmed(new)
     have = [a for a in new if a["abstract"]]
     for i, a in enumerate(have, 1): a["id"] = i
     (out / "articles.json").write_text(json.dumps(have, indent=1))
-    S = dict(window=[start, end], found=len(found), new=len(new), with_abstract=len(have), no_abstract=len(new) - len(have),
+    S = dict(window=[start, end], sources_failed=failed, found_by={k: len(v) for k, v in got.items()}, found=len(found), new=len(new), with_abstract=len(have), no_abstract=len(new) - len(have),
              parts=write_parts(have, out), per_journal=dict(n),
-             journals_empty=[j["journal"] for j in J if not n[j["journal"]]],
+             journals_with_nothing=[j["journal"] for j in J if not n[j["journal"]]],
              europepmc_failed_requests=f1, pubmed_failed_requests=f2)
     (out / "fetch_summary.json").write_text(json.dumps(S, indent=1))
     print(json.dumps(S, indent=1))

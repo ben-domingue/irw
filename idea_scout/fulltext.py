@@ -30,6 +30,12 @@ def main(run, ids):
             doi = next((x.text.lower() for x in a.findall(".//front//article-id") if x.get("pub-id-type") == "doi"), None)
             t = text(a) if doi in want else ""
             if len(t.split()) > 500: (out / f"{want[doi]}.txt").write_text(t); got[want[doi]] = len(t.split())
+    for i in ids:   # Europe PMC, where NCBI is blocked or returned nothing
+        if i in got or not S[i].get("pmcid"): continue
+        try: t = text(ET.fromstring(urllib.request.urlopen(urllib.request.Request(
+            f"https://www.ebi.ac.uk/europepmc/webservices/rest/{S[i]['pmcid']}/fullTextXML", headers={"User-Agent": "article-idea-scout/0.1"}), timeout=30).read()))
+        except Exception as e: err = err or f"Europe PMC: {e}"; continue
+        if len(t.split()) > 500: (out / f"{i}.txt").write_text(t); got[i] = len(t.split())
     for i in ids: print(i, f"ok {got[i]} words" if i in got else f"NOT READ ({(err or 'no body returned') if S[i].get('pmcid') else 'no PMC copy'})")
 
 

@@ -59,3 +59,24 @@ def test_list_orders_runs_and_moves_verdicts():
     md = B.render([idea(claim="Old", run_date="2027-01-01"), idea(claim="New", run_date="2027-01-15"), idea(claim="Bad", ben_verdict="no", ben_note="done before"),
                    idea(claim="Go", ben_verdict="pursue")], [])
     assert md.index("### Go") < md.index("### New") < md.index("### Old") < md.index("Marked no") < md.index("- Bad (done before)")
+
+
+def test_combine_fills_gaps_and_keeps_one_entry_per_doi():
+    x = dict(doi="a", abstract="", abstract_source="", pmcid="")
+    got = A.combine([x], [dict(doi="a", abstract="t", abstract_source="europepmc", pmcid="PMC1"), dict(doi="b", abstract="", abstract_source="", pmcid="")])
+    assert [g["doi"] for g in got] == ["a", "b"] and got[0]["abstract"] == "t" and got[0]["pmcid"] == "PMC1"
+
+
+def test_blocked_crossref_is_reported_and_total_failure_stops(tmp_path, monkeypatch):
+    import json
+    def down(*a): raise OSError("403 Forbidden")
+    row = dict(doi="10.1/new", title="T", journal="Assessment", tier="core", authors=[], created="", abstract="x", abstract_source="europepmc", pmcid="")
+    monkeypatch.setattr(sys, "argv", ["f", "--out", str(tmp_path)])
+    monkeypatch.setattr(A, "crossref_items", down)
+    monkeypatch.setattr(A, "europepmc_items", lambda *a: [row])
+    monkeypatch.setattr(A, "europepmc", lambda i: 0); monkeypatch.setattr(A, "pubmed", lambda i: 0)
+    A.main()
+    s = json.loads((tmp_path / "fetch_summary.json").read_text())
+    assert "crossref" in s["sources_failed"] and s["with_abstract"] == 1
+    monkeypatch.setattr(A, "europepmc_items", down)
+    with pytest.raises(SystemExit): A.main()
