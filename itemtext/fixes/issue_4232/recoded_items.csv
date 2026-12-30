@@ -1,0 +1,63 @@
+table,item,answers,answers_that_change,stored_to_given,also_lost_in_the_script
+gilbert_meta_24,breakfast1_fruit,1083,219,1->2 where the raw answer is 2,raw 2 = always is stored as 1
+gilbert_meta_24,breakfast2_fruit,1065,179,1->2 where the raw answer is 2,raw 2 = always is stored as 1
+gilbert_meta_24,candy,1091,1091,0->1; 1->0,
+gilbert_meta_24,fast_food,1095,1095,0->1; 1->0,
+gilbert_meta_33,i_blf_clt,3220,2690,1->5; 2->4; 3->3; 4->2; 5->1,
+gilbert_meta_33,i_blf_lng,3221,2653,1->5; 2->4; 3->3; 4->2; 5->1,
+gilbert_meta_33,i_blf_qiet,2406,1782,1->5; 2->4; 3->3; 4->2; 5->1,
+gilbert_meta_33,i_blf_trst,2397,1579,1->5; 2->4; 3->3; 4->2; 5->1,
+gilbert_meta_33,o3b1_blf6,2408,1732,1->5; 2->4; 3->3; 4->2; 5->1,
+gilbert_meta_42,locus_of_control_a,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,locus_of_control_c,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,phq_1,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,phq_2,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,phq_3,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,phq_4,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,phq_5,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,phq_6,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,phq_7,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,phq_8,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,phq_9,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,stress_b,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_42,stress_c,1452,1452,0->7; 1->6; 2->5; 3->4; 4->3; 5->2; 6->1; 7->0,
+gilbert_meta_53,q515a,3760,3760,0->1; 1->0,Can't say and Disagree are stored as one code
+gilbert_meta_53,q515b,3760,3760,0->1; 1->0,Can't say and Disagree are stored as one code
+gilbert_meta_53,q515h,3760,3760,0->1; 1->0,Can't say and Disagree are stored as one code
+gilbert_meta_53,q515j,3760,3760,0->1; 1->0,Can't say and Disagree are stored as one code
+gilbert_meta_53,q515k,3760,3760,0->1; 1->0,Can't say and Disagree are stored as one code
+gilbert_meta_53,q515l,3760,3760,0->1; 1->0,Can't say and Disagree are stored as one code
+gilbert_meta_53,q515m,3760,3760,0->1; 1->0,Can't say and Disagree are stored as one code
+gilbert_meta_58,scid11now,4649,4649,0->1; 1->0,No and Sub-threshold are stored as one code
+gilbert_meta_58,scid12now,4654,4654,0->1; 1->0,No and Sub-threshold are stored as one code
+gilbert_meta_60,RR10,5919,5919,0->1; 1->0,
+gilbert_meta_60,RR7,5897,5897,0->1; 1->0,
+gilbert_meta_60,RR8,5908,5908,0->1; 1->0,
+gilbert_meta_60,RR9,5910,5910,0->1; 1->0,
+gilbert_meta_86,efficacy_care,1736,1736,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,efficacy_grasp,1736,1736,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,efficacy_voice,1731,1731,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,elections_fair,1729,1729,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,media_accurate,1738,1738,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,media_inform,1739,1739,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,media_trust,1736,1736,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,norm_court,1732,1732,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,norm_election,1730,1730,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,norm_law,1732,1732,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,norm_vote,1731,1731,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,trust_gov,1733,1733,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+gilbert_meta_86,trust_respond,1735,1735,1->6; 2->5; 3->4; 4->3; 5->2; 6->1,
+mexico_2023_quality_drainage,p4_2_1,77976,77976,0->1; 1->2,
+mexico_2023_quality_drainage,p4_2_2,75467,75467,0->1; 1->2,
+mexico_2023_quality_drainage,p4_2_3,75893,75893,0->1; 1->2,
+mexico_2023_quality_drainage,p4_2_4,77017,77017,0->1; 1->2,
+mexico_2023_quality_lightning,p4_3_1,78681,78681,0->1; 1->2,
+mexico_2023_quality_lightning,p4_3_2,76513,76513,0->1; 1->2,
+mexico_2023_quality_lightning,p4_3_3,77077,77077,0->1; 1->2,
+mexico_2023_quality_water,p4_1_1,78337,78337,0->1; 1->2,
+mexico_2023_quality_water,p4_1_2,78193,78193,0->1; 1->2,
+mexico_2023_quality_water,p4_1_3,76908,76908,0->1; 1->2,
+mexico_2023_quality_water,p4_1_4,76268,76268,0->1; 1->2,
+mexico_2023_quality_water,p4_1_5,77041,77041,0->1; 1->2,
+mexico_2023_quality_water,p4_1_6,73631,73631,0->1; 1->2,
+mexico_2023_quality_water,p4_1_7,73669,73669,0->1; 1->2,

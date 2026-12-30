@@ -1,4 +1,4 @@
-"""Correct the answer labels (for three tables the wording) of 41 live item text tables.
+"""Correct the answer labels (for two tables the wording) of 40 live item text tables.
 
 Usage: build_4232.py OUT_DIR [TEXT_DIR]
 Reads the published copies over the public Redivis API (versions pinned below; no token), or <table>.csv files from TEXT_DIR,
@@ -11,7 +11,7 @@ def seq(prefix, numbers, suffix=""): return [f"{prefix}{n}{suffix}" for n in num
 
 # published copies used: dataset and version, then table: id
 REFS = {
- "datapages.irw_text:07b6:v48_1": {"amarilla_2020_sf12": "mvk6", "assessment_time_fournier_2025_pmpuq": "d42e", "baka2023_olbi": "wrp3", "ecps_sahm_2024_vaccine": "cmev", "eeedprm_bulut_2021": "3qxq", "fatima_2025_mslq": "hxhx", "gilbert_meta_105": "5nn5", "gilbert_meta_106": "9hz9", "gilbert_meta_24": "hpga", "gilbert_meta_33": "2b96", "gilbert_meta_37": "5cjh", "gilbert_meta_42": "8bjg", "gilbert_meta_53": "tfj9", "gilbert_meta_58": "w6wg", "gilbert_meta_60": "m118", "gilbert_meta_84": "fx9d", "gilbert_meta_86": "45vj", "gilbert_meta_98": "n3mz", "lhsbrasil_couto_2023_lhs": "8q33", "mexico_2023_quality_drainage": "ahbv", "mexico_2023_quality_lightning": "wtve", "mexico_2023_quality_water": "ngg7", "mpsycho_lakes": "cqre", "mpsycho_youthdep": "gh6n", "os_tbmwtfs_schubert_2023_bmw3": "xn23", "os_tbmwtfs_schubert_2023_ipip": "q1qw", "peters_2025_att_instr_strength": "1pek", "psychotools_gratitude_gart": "ya8d", "psychotools_gratitude_gq6": "42bs", "suicide_reinbergs_2025_ghsq": "426g", "sv-maia2_randelovic_2021_maas": "mnzg", "sv-maia2_randelovic_2021_maia": "mcsx"},
+ "datapages.irw_text:07b6:v48_1": {"assessment_time_fournier_2025_pmpuq": "d42e", "baka2023_olbi": "wrp3", "ecps_sahm_2024_vaccine": "cmev", "eeedprm_bulut_2021": "3qxq", "fatima_2025_mslq": "hxhx", "gilbert_meta_105": "5nn5", "gilbert_meta_106": "9hz9", "gilbert_meta_22": "x7sq", "gilbert_meta_24": "hpga", "gilbert_meta_33": "2b96", "gilbert_meta_37": "5cjh", "gilbert_meta_42": "8bjg", "gilbert_meta_53": "tfj9", "gilbert_meta_58": "w6wg", "gilbert_meta_60": "m118", "gilbert_meta_84": "fx9d", "gilbert_meta_86": "45vj", "gilbert_meta_98": "n3mz", "lhsbrasil_couto_2023_lhs": "8q33", "mexico_2023_quality_drainage": "ahbv", "mexico_2023_quality_lightning": "wtve", "mexico_2023_quality_water": "ngg7", "mpsycho_youthdep": "gh6n", "os_tbmwtfs_schubert_2023_bmw3": "xn23", "os_tbmwtfs_schubert_2023_ipip": "q1qw", "peters_2025_att_instr_strength": "1pek", "psychotools_gratitude_gart": "ya8d", "psychotools_gratitude_gq6": "42bs", "suicide_reinbergs_2025_ghsq": "426g", "sv-maia2_randelovic_2021_maas": "mnzg", "sv-maia2_randelovic_2021_maia": "mcsx"},
  "datapages.irw_text_2:ae47:v23_0": {"lys_2020_rape_3_kpnts": "ce7d", "much_tte_2025_effort": "0hq8"},
  "datapages.irw_text_3:9g4m:v12_0": {"blanc_2024_sdi": "dpvk", "blanc_2024_sexual_assertiveness": "wh4w", "blanc_2024_sos": "me7j", "karinen_2019_immigrant_attitudes": "3nqm", "karinen_2019_sdo7": "azn3", "karinen_2019_traditionalism": "z589", "yuan_2024_trust": "q5ze", "yuan_2024_ucla": "1zfm"},
  "datapages.irw_text_4:ez5r:v1_25": {"shahi_2026_amr_practice": "3z09"},
@@ -19,13 +19,13 @@ REFS = {
 
 # the label of code c moves to code lo + hi - c
 MIRROR = {
- "amarilla_2020_sf12": [(["RMH3"], 1, 6), (["SF2"], 1, 5)],
  "assessment_time_fournier_2025_pmpuq": [(seq("pmpuq.sv.15_", [2, 4, 8, 9, 10, 11, 13, 14]), 1, 4)],
  "baka2023_olbi": [(seq("OLBI_", [1, 2, 4, 6]), 1, 4)],
  "blanc_2024_sexual_assertiveness": [(seq("AsertiviSex", [1, 2, 6, 8, 9, 10, 11, 13, 14, 19, 20, 24, 25]), 0, 4)],
  "blanc_2024_sos": [(seq("SOS", [3, 4, 6, 7, 8, 11, 13, 14, 15, 16]), 1, 7)],
  "eeedprm_bulut_2021": [(seq("q", [3, 5, 8, 9, 10]), 0, 3)],
  "fatima_2025_mslq": [(seq("Q", [33, 37, 40, 52, 57, 60, 77, 80], "r"), 1, 7)],
+ "gilbert_meta_22": [(["prfsave", "prfavdspnd", "prfsavgood", "prfsavprntprd", "prfsavhappy", "prfsavevrytime"], 0, 3)],
  "gilbert_meta_24": [(["fast_food", "candy"], 0, 1)],
  "gilbert_meta_33": [(["i_blf_lng", "i_blf_clt", "o3b1_blf6", "i_blf_qiet", "i_blf_trst"], 1, 5)],
  "gilbert_meta_58": [(["scid11now", "scid12now"], 0, 1)],
@@ -80,12 +80,10 @@ PROMPT = {"gilbert_meta_42": {**dict.fromkeys(seq("phq_", range(1, 10)), "How ma
                               **dict.fromkeys(["stress_b", "stress_c"], "How many of the last 7 days have you")}}
 # a scale named in another column that would now say the opposite of the labels
 INSTRUMENT = {"lhsbrasil_couto_2023_lhs": ("(1 = Strongly disagree; 4 = Strongly agree)", "(1 = Strongly agree; 4 = Strongly disagree)")}
-# item: the item whose wording (and labels) belongs to it
+# item: the item whose wording belongs to it
 WORDING = {
  "ecps_sahm_2024_vaccine": {f"vaccine_attitudes_{a}_0neutral": f"vaccine_attitudes_{b}_0neutral" for a, b in {9: 2, 2: 3, 3: 4, 4: 5, 5: 6, 6: 9}.items()},
  "eeedprm_bulut_2021": {"q1": "q7", "q2": "q3", "q3": "q9", "q6": "q10", "q7": "q1", "q9": "q6", "q10": "q2"},
- "mpsycho_lakes": {"cog1": "aff1", "cog2": "cog1", "cog3": "aff2", "cog4": "cog2", "cog5": "aff4", "cog6": "aff3", "aff1": "phy1", "aff2": "aff5", "aff3": "phy2",
-                   "aff4": "cog3", "aff5": "cog4", "aff7": "cog5", "phy1": "phy3", "phy2": "cog6", "phy3": "aff7"},
 }
 LABELS = ("option_text", "option_text_translated"); TEXTS = ("item_text", "item_text_translated")
 EMPTY = (None, "", "NA")
@@ -103,13 +101,10 @@ def fix(table, rows):
         src = {i: [dict(r) for r in rows if r["item"] == i] for i in items}
         for new, old in WORDING[table].items():
             assert new in items and old in items, (table, new, old)
-            lab = {num(r["resp"]): r for r in src[old]}
             for r in rows:
                 if r["item"] == new:
                     for c in TEXTS:
                         if c in r: r[c] = src[old][0][c]
-                    if table == "mpsycho_lakes":
-                        for c in col: r[c] = lab[num(r["resp"])][c] if num(r["resp"]) in lab else ""
     for names, lo, hi in MIRROR.get(table, []):
         for i in names:
             g = of(i); assert g, (table, i); old = {num(r["resp"]): {c: r[c] for c in col} for r in g}
@@ -162,7 +157,7 @@ def compare(t, old, new, head):
             for c in FREE:
                 a, b = A[k].get(c, ""), B[k].get(c, "")
                 if c in head and (a or "") != (b or "") and not (a in EMPTY and b in EMPTY): line(k, c, a, b)
-    if t not in RELABEL and t != "mpsycho_lakes":   # no label is lost or invented
+    if t not in RELABEL:   # no label is lost or invented
         count = lambda rows: collections.Counter((r["item"], r["option_text"]) for r in rows if r["option_text"] not in EMPTY); assert count(old) == count(new), t
     texts = lambda rows: collections.Counter({r["item"]: r["item_text"] for r in rows}.values()); assert texts(old) == texts(new), t
     return log
