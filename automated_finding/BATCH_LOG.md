@@ -31859,3 +31859,9 @@ Opened the OSF deposits behind the open leads of `repos_leads_2026-12-23c.csv` a
 - Goulet-Pelletier, Beaudin & Cousineau 2025 (doi:10.1007/s44202-025-00330-x), 282 students. Permission from the first author by email, 2026-12-28.
 - Eight tables, `data/gouletpelletier_2025_creativity.py`: idea counts for four prompts (`exposure_sec` = 180), originality by judge, and six questionnaires.
 - Not built: two one-minute free-association counts (2 items, under the floor). The perfectionism (SCOPE) and openness items are in the deposit only as averages.
+
+## 2026-12-30 -- five candidates from a 2026 psychometrics reading list
+
+- **Built, four tables:** `double_2025_metacog_monitoring_s2` (osf 4jyxb, Study 2; permission on #850), `mori_2026_pi20` (osf qdjg2), and two count tables from figumem, `jendryczko_2020_figumem` and `jahn_2026_figumem` (osf ern58, #4135).
+- **Not built, under the 100-person floor:** Michaelides & Konstantinidou 2026 survey stakes (osf r93jg, doi:10.1177/00131644251395323), 66 people.
+- **Dropped, no licence:** Douglas, Ewell & Brauer 2023 (osf ern4u), logged in `license_blocked_candidates.csv`.
