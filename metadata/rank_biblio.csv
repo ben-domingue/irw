@@ -1799,6 +1799,536 @@ rcv_alaska_20241105_ushouse,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked
   year = {2022}
 }
 ",
+rcv_alaska_20261103_governor,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Governor / Lieutenant Governor, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 286354 ballots with at least one mark (of 290217 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused1,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 1, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 6848 ballots with at least one mark (of 7054 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused10,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 10, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 1 candidate, 2 rank positions offered, 6092 ballots with at least one mark (of 7759 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused11,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 11, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 8513 ballots with at least one mark (of 8709 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused12,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 12, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 7231 ballots with at least one mark (of 7480 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused13,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 13, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 1 candidate, 2 rank positions offered, 5009 ballots with at least one mark (of 6486 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused14,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 14, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 5940 ballots with at least one mark (of 6575 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused15,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 15, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 8185 ballots with at least one mark (of 8332 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused16,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 16, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 8289 ballots with at least one mark (of 8513 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused17,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 17, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 6421 ballots with at least one mark (of 6748 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused18,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 18, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 2446 ballots with at least one mark (of 2524 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused19,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 19, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 1 candidate, 2 rank positions offered, 3482 ballots with at least one mark (of 4249 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused2,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 2, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 7728 ballots with at least one mark (of 8151 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused20,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 20, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 5675 ballots with at least one mark (of 6037 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused21,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 21, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 7624 ballots with at least one mark (of 7850 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused22,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 22, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 4340 ballots with at least one mark (of 4502 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused23,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 23, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 8759 ballots with at least one mark (of 8967 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused24,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 24, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 7610 ballots with at least one mark (of 8466 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused25,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 25, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 8437 ballots with at least one mark (of 8864 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused26,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 26, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 7496 ballots with at least one mark (of 7771 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused27,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 27, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 6509 ballots with at least one mark (of 7065 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused28,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 28, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 7095 ballots with at least one mark (of 7355 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused29,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 29, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 8475 ballots with at least one mark (of 8826 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused3,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 3, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 9135 ballots with at least one mark (of 9342 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused30,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 30, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 8203 ballots with at least one mark (of 8442 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused31,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 31, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 5564 ballots with at least one mark (of 5668 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused32,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 32, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 1 candidate, 2 rank positions offered, 3005 ballots with at least one mark (of 3780 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused33,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 33, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 6736 ballots with at least one mark (of 6904 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused34,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 34, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 7641 ballots with at least one mark (of 7806 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused35,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 35, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 8147 ballots with at least one mark (of 8324 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused36,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 36, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 7749 ballots with at least one mark (of 8094 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused37,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 37, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 4019 ballots with at least one mark (of 4161 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused38,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 38, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 3781 ballots with at least one mark (of 3837 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused39,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 39, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 4245 ballots with at least one mark (of 4326 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused4,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 4, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 1 candidate, 2 rank positions offered, 6687 ballots with at least one mark (of 8061 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused40,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 40, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 2841 ballots with at least one mark (of 2998 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused5,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 5, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 6171 ballots with at least one mark (of 6437 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused6,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 6, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 10138 ballots with at least one mark (of 10340 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused7,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 7, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 7432 ballots with at least one mark (of 7719 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused8,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 8, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 8611 ballots with at least one mark (of 9121 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statehoused9,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska House District 9, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 10426 ballots with at least one mark (of 10752 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenatea,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District A, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 1 candidate, 2 rank positions offered, 12068 ballots with at least one mark (of 15266 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenatec,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District C, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 14924 ballots with at least one mark (of 16821 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenatee,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District E, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 16214 ballots with at least one mark (of 18543 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenateg,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District G, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 11919 ballots with at least one mark (of 13061 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenatei,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District I, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 1 candidate, 2 rank positions offered, 7275 ballots with at least one mark (of 9350 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenatek,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District K, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 1 candidate, 2 rank positions offered, 9914 ballots with at least one mark (of 12461 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenatem,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District M, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 16006 ballots with at least one mark (of 16666 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenateo,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District O, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 16516 ballots with at least one mark (of 17293 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenateq,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District Q, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 14364 ballots with at least one mark (of 14763 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_statesenates,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska Senate District S, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 7769 ballots with at least one mark (of 8011 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_ushouse,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska U.S. Representative, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 288221 ballots with at least one mark (of 290483 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_alaska_20261103_ussenate,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Alaska U.S. Senator, 3 November 2026 (ballot-level columns: ballot type, counting group, district, district type, precinct, precinct portion, voting location): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 289371 ballots with at least one mark (of 290483 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
 rcv_albany_20221108_boeal,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Albany, California Board of Education (Albany Unified School District), at large, 3 seats, 8 November 2022 (ballot-level columns: ballot type, batch id, counting group, precinct portion, tabulator num): proportional (single transferable vote) election, 4 candidates, 5 rank positions offered, 6537 ballots with at least one mark (of 6537 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
   doi = {10.7910/DVN/STVUET},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/STVUET},
@@ -2469,7 +2999,7 @@ rcv_cambridge_20171107_school,NA,10.7910/DVN/STVUET,FairVote. Proportional ranke
   year = {2022}
 }
 ",
-rcv_cambridge_20191105_council,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts City Council (nine seats, at large), 5 November 2019 (ballot-level columns: unnamed 0, id1, id2, id3): proportional (single transferable vote) election, 22 candidates, 15 rank positions offered, 21272 ballots with at least one mark (of 21324 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
+rcv_cambridge_20191105_council,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts City Council (nine seats, at large), 5 November 2019 (ballot-level columns: id2): proportional (single transferable vote) election, 22 candidates, 15 rank positions offered, 21272 ballots with at least one mark (of 21324 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
   doi = {10.7910/DVN/STVUET},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/STVUET},
   author = {Laverty, Sabrina},
@@ -2479,7 +3009,7 @@ rcv_cambridge_20191105_council,NA,10.7910/DVN/STVUET,FairVote. Proportional rank
   year = {2022}
 }
 ",
-rcv_cambridge_20191105_school,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts School Committee (six seats, at large), 5 November 2019 (ballot-level columns: unnamed 0, id1, id2, id3): proportional (single transferable vote) election, 11 candidates, 11 rank positions offered, 19468 ballots with at least one mark (of 21137 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
+rcv_cambridge_20191105_school,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts School Committee (six seats, at large), 5 November 2019 (ballot-level columns: id2): proportional (single transferable vote) election, 11 candidates, 11 rank positions offered, 19468 ballots with at least one mark (of 21137 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
   doi = {10.7910/DVN/STVUET},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/STVUET},
   author = {Laverty, Sabrina},
@@ -2499,7 +3029,7 @@ rcv_cambridge_20211102_council,NA,10.7910/DVN/STVUET,FairVote. Proportional rank
   year = {2022}
 }
 ",
-rcv_cambridge_20211102_school,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts School Committee (six seats, at large), 2 November 2021 (ballot-level columns: unnamed 0, id1, id2, id3): proportional (single transferable vote) election, 10 candidates, 9 rank positions offered, 20085 ballots with at least one mark (of 21841 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
+rcv_cambridge_20211102_school,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts School Committee (six seats, at large), 2 November 2021 (ballot-level columns: id2): proportional (single transferable vote) election, 10 candidates, 9 rank positions offered, 20085 ballots with at least one mark (of 21841 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
   doi = {10.7910/DVN/STVUET},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/STVUET},
   author = {Laverty, Sabrina},
@@ -2509,7 +3039,7 @@ rcv_cambridge_20211102_school,NA,10.7910/DVN/STVUET,FairVote. Proportional ranke
   year = {2022}
 }
 ",
-rcv_cambridge_20231107_council,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts City Council (nine seats, at large), 7 November 2023 (ballot-level columns: id1, id2, id3): proportional (single transferable vote) election, 24 candidates, 15 rank positions offered, 23444 ballots with at least one mark (of 23512 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
+rcv_cambridge_20231107_council,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts City Council (nine seats, at large), 7 November 2023 (ballot-level columns: id2): proportional (single transferable vote) election, 24 candidates, 15 rank positions offered, 23444 ballots with at least one mark (of 23512 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
   doi = {10.7910/DVN/STVUET},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/STVUET},
   author = {Laverty, Sabrina},
@@ -2519,7 +3049,27 @@ rcv_cambridge_20231107_council,NA,10.7910/DVN/STVUET,FairVote. Proportional rank
   year = {2022}
 }
 ",
-rcv_cambridge_20231107_school,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts School Committee (six seats, at large), 7 November 2023 (ballot-level columns: id1, id2, id3): proportional (single transferable vote) election, 45 candidates, 11 rank positions offered, 21352 ballots with at least one mark (of 23092 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
+rcv_cambridge_20231107_school,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts School Committee (six seats, at large), 7 November 2023 (ballot-level columns: id2): proportional (single transferable vote) election, 45 candidates, 11 rank positions offered, 21352 ballots with at least one mark (of 23092 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
+  doi = {10.7910/DVN/STVUET},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/STVUET},
+  author = {Laverty, Sabrina},
+  keywords = {Social Sciences},
+  title = {Proportional ranked choice voting CVRs},
+  publisher = {Harvard Dataverse},
+  year = {2022}
+}
+",
+rcv_cambridge_20251104_council,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts City Council (nine seats, at large), 4 November 2025 (ballot-level columns: id2, ward): proportional (single transferable vote) election, 19 candidates, 15 rank positions offered, 25460 ballots with at least one mark (of 25598 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
+  doi = {10.7910/DVN/STVUET},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/STVUET},
+  author = {Laverty, Sabrina},
+  keywords = {Social Sciences},
+  title = {Proportional ranked choice voting CVRs},
+  publisher = {Harvard Dataverse},
+  year = {2022}
+}
+",
+rcv_cambridge_20251104_school,NA,10.7910/DVN/STVUET,FairVote. Proportional ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/STVUET,https://doi.org/10.7910/DVN/STVUET,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Cambridge, Massachusetts School Committee (six seats, at large), 4 November 2025 (ballot-level columns: id2, ward): proportional (single transferable vote) election, 18 candidates, 15 rank positions offered, 23209 ballots with at least one mark (of 25328 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/stvuet,
   doi = {10.7910/DVN/STVUET},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/STVUET},
   author = {Laverty, Sabrina},
@@ -2829,7 +3379,7 @@ rcv_minnetonka_20231107_councilward4,NA,10.7910/DVN/AMK8PJ,FairVote. Single winn
   year = {2022}
 }
 ",
-rcv_moab_20211102_council,NA,10.7910/DVN/04LOQX,FairVote. Sequential ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/04LOQX,https://doi.org/10.7910/DVN/04LOQX,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Moab, Utah City Council at large (2 seats), 2 November 2021 (ballot-level columns: vote): sequential (repeated instant-runoff) multi-winner election, 6 candidates, 6 rank positions offered, 1831 ballots with at least one mark (of 1847 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/04loqx,
+rcv_moab_20211102_council,NA,10.7910/DVN/04LOQX,FairVote. Sequential ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/04LOQX,https://doi.org/10.7910/DVN/04LOQX,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Moab, Utah City Council at large (2 seats), 2 November 2021 (ballot-level columns: none): sequential (repeated instant-runoff) multi-winner election, 6 candidates, 6 rank positions offered, 1831 ballots with at least one mark (of 1847 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/04loqx,
   doi = {10.7910/DVN/04LOQX},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/04LOQX},
   author = {Laverty, Sabrina},
@@ -6611,7 +7161,7 @@ rcv_nyc_20250624_demcomptroller,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ra
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild1,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 1, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 24595 ballots with at least one mark (of 24595 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild1,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 1, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 24595 ballots with at least one mark (of 24595 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6621,7 +7171,7 @@ rcv_nyc_20250624_demcouncild1,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner rank
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild10,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 10, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 23505 ballots with at least one mark (of 23505 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild10,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 10, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 23505 ballots with at least one mark (of 23505 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6631,7 +7181,7 @@ rcv_nyc_20250624_demcouncild10,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild11,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 11, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 19595 ballots with at least one mark (of 19595 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild11,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 11, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 19595 ballots with at least one mark (of 19595 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6641,7 +7191,7 @@ rcv_nyc_20250624_demcouncild11,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild12,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 12, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 18180 ballots with at least one mark (of 18180 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild12,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 12, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 18180 ballots with at least one mark (of 18180 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6651,7 +7201,7 @@ rcv_nyc_20250624_demcouncild12,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild13,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 13, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 6 candidates, 5 rank positions offered, 11440 ballots with at least one mark (of 11440 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild13,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 13, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 6 candidates, 5 rank positions offered, 11440 ballots with at least one mark (of 11440 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6661,7 +7211,7 @@ rcv_nyc_20250624_demcouncild13,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild14,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 14, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 10216 ballots with at least one mark (of 10216 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild14,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 14, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 10216 ballots with at least one mark (of 10216 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6671,7 +7221,7 @@ rcv_nyc_20250624_demcouncild14,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild16,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 16, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 10240 ballots with at least one mark (of 10240 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild16,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 16, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 10240 ballots with at least one mark (of 10240 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6681,7 +7231,7 @@ rcv_nyc_20250624_demcouncild16,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild17,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 17, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 9328 ballots with at least one mark (of 9328 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild17,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 17, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 9328 ballots with at least one mark (of 9328 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6691,7 +7241,7 @@ rcv_nyc_20250624_demcouncild17,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild19,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 19, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 11590 ballots with at least one mark (of 11590 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild19,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 19, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 11590 ballots with at least one mark (of 11590 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6701,7 +7251,7 @@ rcv_nyc_20250624_demcouncild19,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild2,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 2, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 5 candidates, 5 rank positions offered, 30369 ballots with at least one mark (of 30369 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild2,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 2, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 5 candidates, 5 rank positions offered, 30369 ballots with at least one mark (of 30369 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6711,7 +7261,7 @@ rcv_nyc_20250624_demcouncild2,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner rank
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild21,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 21, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 7875 ballots with at least one mark (of 7875 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild21,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 21, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 7875 ballots with at least one mark (of 7875 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6721,7 +7271,7 @@ rcv_nyc_20250624_demcouncild21,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild25,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 25, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 14855 ballots with at least one mark (of 14855 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild25,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 25, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 14855 ballots with at least one mark (of 14855 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6731,7 +7281,7 @@ rcv_nyc_20250624_demcouncild25,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild28,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 28, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 5 candidates, 5 rank positions offered, 14201 ballots with at least one mark (of 14201 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild28,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 28, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 5 candidates, 5 rank positions offered, 14201 ballots with at least one mark (of 14201 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6741,7 +7291,7 @@ rcv_nyc_20250624_demcouncild28,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild3,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 3, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 29587 ballots with at least one mark (of 29587 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild3,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 3, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 29587 ballots with at least one mark (of 29587 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6751,7 +7301,7 @@ rcv_nyc_20250624_demcouncild3,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner rank
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild30,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 30, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 12827 ballots with at least one mark (of 12827 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild30,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 30, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 12827 ballots with at least one mark (of 12827 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6761,7 +7311,7 @@ rcv_nyc_20250624_demcouncild30,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild33,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 33, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 34166 ballots with at least one mark (of 34166 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild33,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 33, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 34166 ballots with at least one mark (of 34166 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6771,7 +7321,7 @@ rcv_nyc_20250624_demcouncild33,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild35,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 35, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 40528 ballots with at least one mark (of 40528 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild35,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 35, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 40528 ballots with at least one mark (of 40528 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6781,7 +7331,7 @@ rcv_nyc_20250624_demcouncild35,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild36,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 36, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 30499 ballots with at least one mark (of 30499 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild36,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 36, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 30499 ballots with at least one mark (of 30499 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6791,7 +7341,7 @@ rcv_nyc_20250624_demcouncild36,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild38,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 38, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 14349 ballots with at least one mark (of 14349 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild38,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 38, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 14349 ballots with at least one mark (of 14349 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6801,7 +7351,7 @@ rcv_nyc_20250624_demcouncild38,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild39,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 39, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 46593 ballots with at least one mark (of 46593 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild39,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 39, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 46593 ballots with at least one mark (of 46593 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6811,7 +7361,7 @@ rcv_nyc_20250624_demcouncild39,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild4,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 4, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 6 candidates, 5 rank positions offered, 29723 ballots with at least one mark (of 29723 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild4,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 4, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 6 candidates, 5 rank positions offered, 29723 ballots with at least one mark (of 29723 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6821,7 +7371,7 @@ rcv_nyc_20250624_demcouncild4,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner rank
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild41,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 41, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 8 candidates, 5 rank positions offered, 16380 ballots with at least one mark (of 16380 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild41,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 41, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 8 candidates, 5 rank positions offered, 16380 ballots with at least one mark (of 16380 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6831,7 +7381,7 @@ rcv_nyc_20250624_demcouncild41,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild46,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 46, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 16197 ballots with at least one mark (of 16197 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild46,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 46, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 16197 ballots with at least one mark (of 16197 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6841,7 +7391,7 @@ rcv_nyc_20250624_demcouncild46,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild47,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 47, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 13269 ballots with at least one mark (of 13269 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild47,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 47, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 13269 ballots with at least one mark (of 13269 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6851,7 +7401,7 @@ rcv_nyc_20250624_demcouncild47,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild49,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 49, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 12391 ballots with at least one mark (of 12391 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild49,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 49, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 12391 ballots with at least one mark (of 12391 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6861,7 +7411,7 @@ rcv_nyc_20250624_demcouncild49,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild5,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 5, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 33915 ballots with at least one mark (of 33915 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild5,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 5, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 33915 ballots with at least one mark (of 33915 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6871,7 +7421,7 @@ rcv_nyc_20250624_demcouncild5,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner rank
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild7,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 7, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 33277 ballots with at least one mark (of 33277 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild7,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 7, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 33277 ballots with at least one mark (of 33277 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6881,7 +7431,7 @@ rcv_nyc_20250624_demcouncild7,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner rank
   year = {2022}
 }
 ",
-rcv_nyc_20250624_demcouncild8,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 8, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 7 candidates, 5 rank positions offered, 15726 ballots with at least one mark (of 15726 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_demcouncild8,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Democratic primary, City Council District 8, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 7 candidates, 5 rank positions offered, 15726 ballots with at least one mark (of 15726 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6921,7 +7471,7 @@ rcv_nyc_20250624_repcomptroller,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ra
   year = {2022}
 }
 ",
-rcv_nyc_20250624_repcouncild47,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Republican primary, City Council District 47, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 2288 ballots with at least one mark (of 2288 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_repcouncild47,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Republican primary, City Council District 47, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 2288 ballots with at least one mark (of 2288 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6931,7 +7481,7 @@ rcv_nyc_20250624_repcouncild47,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_repcouncild48,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Republican primary, City Council District 48, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 4077 ballots with at least one mark (of 4077 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_repcouncild48,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Republican primary, City Council District 48, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 2 candidates, 3 rank positions offered, 4077 ballots with at least one mark (of 4077 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -6941,7 +7491,7 @@ rcv_nyc_20250624_repcouncild48,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ran
   year = {2022}
 }
 ",
-rcv_nyc_20250624_repcouncild51,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Republican primary, City Council District 51, 24 June 2025 (ballot-level columns: cvr, precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 4070 ballots with at least one mark (of 4070 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_nyc_20250624_repcouncild51,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, New York City Republican primary, City Council District 51, 24 June 2025 (ballot-level columns: precinct, ad, ed): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 4070 ballots with at least one mark (of 4070 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -7731,7 +8281,7 @@ rcv_pierce_20091103_auditor,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked
   year = {2022}
 }
 ",
-rcv_portlandme_20210608_chartertab1,NA,10.7910/DVN/04LOQX,FairVote. Sequential ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/04LOQX,https://doi.org/10.7910/DVN/04LOQX,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Portland, Maine Charter Commission at large (four seats), 8 June 2021 (ballot-level columns: ballot style, cast vote record, precinct): sequential (repeated instant-runoff) multi-winner election, 11 candidates, 11 rank positions offered, 8881 ballots with at least one mark (of 9031 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/04loqx,
+rcv_portlandme_20210608_chartertab1,NA,10.7910/DVN/04LOQX,FairVote. Sequential ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/04LOQX,https://doi.org/10.7910/DVN/04LOQX,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Portland, Maine Charter Commission at large (four seats), 8 June 2021 (ballot-level columns: ballot style, precinct): sequential (repeated instant-runoff) multi-winner election, 11 candidates, 11 rank positions offered, 8881 ballots with at least one mark (of 9031 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/04loqx,
   doi = {10.7910/DVN/04LOQX},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/04LOQX},
   author = {Laverty, Sabrina},
@@ -7781,7 +8331,7 @@ rcv_portlandme_20221108_schoolboardd3,NA,10.7910/DVN/AMK8PJ,FairVote. Single win
   year = {2022}
 }
 ",
-rcv_portlandme_20241105_councilal,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Portland, Maine City Council at large, 5 November 2024 (ballot-level columns: ballot style, cast vote record, precinct): single-winner (instant-runoff) election, 5 candidates, 6 rank positions offered, 33840 ballots with at least one mark (of 39765 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_portlandme_20241105_councilal,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Portland, Maine City Council at large, 5 November 2024 (ballot-level columns: ballot style, precinct): single-winner (instant-runoff) election, 5 candidates, 6 rank positions offered, 33840 ballots with at least one mark (of 39765 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -7791,7 +8341,7 @@ rcv_portlandme_20241105_councilal,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner 
   year = {2022}
 }
 ",
-rcv_portlandme_20241105_councild2,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Portland, Maine City Council District 2, 5 November 2024 (ballot-level columns: ballot style, cast vote record, precinct): single-winner (instant-runoff) election, 5 candidates, 6 rank positions offered, 6594 ballots with at least one mark (of 7573 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_portlandme_20241105_councild2,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Portland, Maine City Council District 2, 5 November 2024 (ballot-level columns: ballot style, precinct): single-winner (instant-runoff) election, 5 candidates, 6 rank positions offered, 6594 ballots with at least one mark (of 7573 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -9111,7 +9661,7 @@ rcv_takoma_20221108_mayor,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked c
   year = {2022}
 }
 ",
-rcv_usvi_20240208_reppresidentialnominee,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, U.S. Virgin Islands Republican presidential caucus, 8 February 2024 (ballot-level columns: cvr): single-winner (instant-runoff) election, 6 candidates, 6 rank positions offered, 260 ballots with at least one mark (of 270 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
+rcv_usvi_20240208_reppresidentialnominee,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, U.S. Virgin Islands Republican presidential caucus, 8 February 2024 (ballot-level columns: none): single-winner (instant-runoff) election, 6 candidates, 6 rank positions offered, 260 ballots with at least one mark (of 270 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,
   doi = {10.7910/DVN/AMK8PJ},
   url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/AMK8PJ},
   author = {Otis, Deb},
@@ -9149,6 +9699,156 @@ rcv_vineyard_20211102_mayor,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked
   title = {Single winner ranked choice voting CVRs},
   publisher = {Harvard Dataverse},
   year = {2022}
+}
+",
+rcv_washingtondc_20261103_anc1b03,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Advisory Neighborhood Commission single-member district 1B03, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 715 ballots with at least one mark (of 821 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_anc1e02,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Advisory Neighborhood Commission single-member district 1E02, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 549 ballots with at least one mark (of 640 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_anc2b02,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Advisory Neighborhood Commission single-member district 2B02, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 593 ballots with at least one mark (of 730 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_anc5a08,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Advisory Neighborhood Commission single-member district 5A08, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 822 ballots with at least one mark (of 916 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_anc5b02,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Advisory Neighborhood Commission single-member district 5B02, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 906 ballots with at least one mark (of 1007 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_anc5b05,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Advisory Neighborhood Commission single-member district 5B05, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 936 ballots with at least one mark (of 1004 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_anc5e02,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Advisory Neighborhood Commission single-member district 5E02, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 695 ballots with at least one mark (of 781 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_anc6a02,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Advisory Neighborhood Commission single-member district 6A02, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 843 ballots with at least one mark (of 1027 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_anc6a06,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Advisory Neighborhood Commission single-member district 6A06, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 819 ballots with at least one mark (of 957 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_boeward6,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC State Board of Education, Ward 6, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 29206 ballots with at least one mark (of 35880 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_councilal,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Council, at large (two seats), 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): two-winner (bottoms-up) election, 4 candidates, 5 rank positions offered, 232770 ballots with at least one mark (of 236533 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_councilward1,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Council, Ward 1, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 4 candidates, 5 rank positions offered, 30053 ballots with at least one mark (of 30727 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_councilward5,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Council, Ward 5, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 33180 ballots with at least one mark (of 33657 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_delegate,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Delegate to the U.S. House of Representatives, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 233625 ballots with at least one mark (of 236852 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
+}
+",
+rcv_washingtondc_20261103_mayor,NA,10.7910/DVN/JFM3UW,"FairVote. Single winner ranked choice voting CVRs, 2025 to present [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/JFM3UW",https://doi.org/10.7910/DVN/JFM3UW,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Washington, DC Mayor, 3 November 2026 (ballot-level columns: ballot status, ballot style, batch, election id, precinct): single-winner (instant-runoff) election, 3 candidates, 4 rank positions offered, 231052 ballots with at least one mark (of 236533 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/jfm3uw,
+  doi = {10.7910/DVN/JFM3UW},
+  url = {https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JFM3UW},
+  author = {Huang, Bryan},
+  keywords = {Social Sciences},
+  title = {Single winner ranked choice voting CVRs 2025-present},
+  publisher = {Harvard Dataverse},
+  year = {2026}
 }
 ",
 rcv_westbrook_20241105_mayor,NA,10.7910/DVN/AMK8PJ,FairVote. Single winner ranked choice voting CVRs [data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/AMK8PJ,https://doi.org/10.7910/DVN/AMK8PJ,CC0 1.0,CC0 1.0,NA,"Ranked-choice cast vote records, Westbrook, Maine Mayor, 5 November 2024 (ballot-level columns: ballot style, precinct): single-winner (instant-runoff) election, 3 candidates, 3 rank positions offered, 9569 ballots with at least one mark (of 10768 in the file). One row per ballot x marked position; item = candidate code c01.. in alphabetical order of the printed names (names not stored), resp = position as marked. Rankings layout (draft irw_rankings family, data/rankings/README.md).","@misc{https://doi.org/10.7910/dvn/amk8pj,

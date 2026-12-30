@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-28T23:38:44+0000",
+  "generated": "2026-12-30T20:35:54+0000",
   "source": "metadata/11_status.R -- local pipeline CSVs, no Redivis calls",
-  "n_tables": 15280,
+  "n_tables": 15288,
   "coverage": {
     "tags": {
       "n": 15274,
-      "pct": 100
+      "pct": 99.9
     },
     "tags_by_column": {
       "age range": {
@@ -78,7 +78,7 @@
       "primary language(s)": {
         "class": "tagger",
         "n": 13870,
-        "pct": 90.8,
+        "pct": 90.7,
         "accuracy": {
           "exact_pct": 90.9,
           "precision_pct": 100,
@@ -92,7 +92,7 @@
       "construct name": {
         "class": "description",
         "n": 13349,
-        "pct": 87.4,
+        "pct": 87.3,
         "note": "free text, not a controlled vocabulary -- a fill rate, not a coverage target (#1837)"
       }
     },
@@ -116,7 +116,7 @@
     },
     "itemtext": {
       "n": 3462,
-      "pct": 22.7
+      "pct": 22.6
     }
   },
   "tags_by_shard": {
@@ -156,9 +156,9 @@
       "pct": 100
     },
     "item_response_warehouse_16": {
-      "n_tables": 565,
+      "n_tables": 573,
       "tagged": 565,
-      "pct": 100
+      "pct": 98.6
     },
     "item_response_warehouse_2": {
       "n_tables": 990,

@@ -1246,7 +1246,9 @@ duboz_2021_pss10,pss10,name
 duboz_2021_swls,swls,name
 dudasova_2021_swls,swls,name
 dudasova_2021_swls,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quality of life|whoqol
+dumas_2024_aut_fluency,count,rule:var_any:exposure_sec|exposure_n
 dumas_Organisciak_2022,rater_mediated,rule:var:rater
+dumas_organisciak_2022_aut_fluency,count,rule:var_any:exposure_sec|exposure_n
 duolingo_en_es__listen,response_time,rule:var:rt
 duolingo_en_es__reverse_tap,response_time,rule:var:rt
 duolingo_en_es__reverse_translate,response_time,rule:var:rt
@@ -2622,6 +2624,8 @@ gori_2020_swls,wellbeing,rule:cname:well.?being|life satisfaction|\bswls\b|quali
 gori_2021_tipi,big_five,curated:review #4090
 gori_2021_tipi,tipi,name
 gottfried_2019_bdi2,depression,rule:cname:depress|\bphq\b|ces.?d\b|\bbdi\b|\bdass\b
+gouletpelletier_2025_dt_fluency,count,rule:var_any:exposure_sec|exposure_n
+gouletpelletier_2025_dt_originality,rater_mediated,rule:var:rater
 grace_2011_cricket_song_preference,longitudinal,rule:meta:longitudinal
 gracio_michelon_2026_panas_na,affect_panas,rule:cname:panas|positive and negative af
 gracio_michelon_2026_panas_pa,affect_panas,rule:cname:panas|positive and negative af
