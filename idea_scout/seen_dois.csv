@@ -1,0 +1,255 @@
+doi,run_date,verdict,reason
+10.1037/met0000608,2026-12-30,drop,"ESM reliability model; IRW has about 20 independent ESM sources, too few to generalize"
+10.1037/met0000767,2026-12-30,keep,fixed vs simulated invariance cutoffs can be compared on thousands of real gender splits
+10.1037/met0000778,2026-12-30,drop,overview of ESM reliability estimators; same thin ESM base as 3
+10.1037/met0000802,2026-12-30,keep,supporting paper for latent-shape idea: estimators compared under assumed latent shapes
+10.1037/met0000806,2026-12-30,drop,"factor vs composite test, small simulation; no claim about real scales to check"
+10.1037/met0000627,2026-12-30,drop,Bayes factor method; needs a hypothesis per instrument
+10.1037/met0000633,2026-12-30,drop,scoring choice in RCTs; Gilbert's IRW work already does this at scale
+10.1037/met0000822,2026-12-30,family,review of forced-choice formats; see forced-choice lead
+10.1037/met0000634,2026-12-30,drop,"metacognitive efficiency under confidence models; psychophysics question, Confidence Database already does it"
+10.1037/met0000642,2026-12-30,drop,growth factors predicting outcomes; not item-level
+10.1037/met0000826,2026-12-30,drop,software tutorial
+10.1037/met0000606,2026-12-30,drop,G-theory tutorial; no claim
+10.1037/met0000636,2026-12-30,drop,ESM careless responding from screen time; one-off mixture work exists and ESM sources are few
+10.1037/met0000644,2026-12-30,drop,sum vs factor scores; answered in the methods deep dive
+10.1037/met0000649,2026-12-30,keep,real tests can say whether mean and SD alone recover reliability
+10.1037/met0000654,2026-12-30,drop,confidence model; psychophysics-specific
+10.1037/met0000655,2026-12-30,keep,"RT as explanation of DIF; needs RT plus group (29 tables), held below the top 10"
+10.1037/met0000658,2026-12-30,drop,proof about factor scores; nothing empirical to settle
+10.1037/met0000827,2026-12-30,drop,parceling for bifactor prediction; needs external outcomes
+10.1037/met0000820,2026-12-30,family,free-generation richness; see free-response lead
+10.1037/met0000692,2026-12-30,drop,community detection for unidimensionality; dimensionality and network vignettes cover it
+10.1037/met0000843,2026-12-30,drop,"hierarchical Likert model with dispersion; new model, no claim about data"
+10.1037/met0000845,2026-12-30,drop,13 careless detectors disagree in one ESM study; needs ESM-specific paradata
+10.1037/met0000864,2026-12-30,drop,two-level MASEM estimation
+10.1037/met0000869,2026-12-30,drop,RT mixture for continuous scales; too few continuous tables with RT
+10.1037/met0000851,2026-12-30,drop,latent interaction estimators
+10.1037/met0000881,2026-12-30,drop,"response shift in interventions; simulation, IL-HTE work covers the IRW side"
+10.1037/met0000873,2026-12-30,drop,transitive DIF clustering; already a one-off here
+10.1037/met0000846,2026-12-30,keep,"hierarchical task model claims Gaussian models halve correlations; only 12 task sources, held"
+10.1037/met0000693,2026-12-30,drop,comment on growth mixtures
+10.1080/00273171.2025.2552304,2026-12-30,drop,"ML misfit detection; method could be run, no claim"
+10.1080/00273171.2025.2557275,2026-12-30,drop,growth mixture estimator
+10.1080/00273171.2025.2565591,2026-12-30,drop,latent regression discontinuity
+10.1080/00273171.2025.2580712,2026-12-30,drop,norming sample size; needs representative norm samples
+10.1080/00273171.2025.2605678,2026-12-30,drop,latent space graded model; LSIRM vignette exists
+10.1080/00273171.2025.2606868,2026-12-30,drop,imputation for moderators
+10.1080/00273171.2025.2612035,2026-12-30,drop,maximal reliability in bifactor models; formula work
+10.1080/00273171.2026.2612769,2026-12-30,drop,"IRTree for aberrant responses and missingness; new model, no claim"
+10.1080/00273171.2026.2628587,2026-12-30,drop,classification accuracy under noninvariance; framework
+10.1080/00273171.2026.2640576,2026-12-30,drop,longitudinal MNLFA; method
+10.1080/00273171.2026.2634293,2026-12-30,drop,software
+10.1080/00273171.2026.2645212,2026-12-30,drop,"IMV in CFA; method shown on more data, no claim"
+10.1080/00273171.2026.2650840,2026-12-30,drop,invariance estimators compared by simulation
+10.1080/00273171.2026.2659610,2026-12-30,keep,bifactor preference as artefact of ignored clustering
+10.1080/00273171.2026.2659616,2026-12-30,drop,RDSEM tutorial
+10.1080/00273171.2026.2683356,2026-12-30,drop,higher-order CDM; Q-matrix tables too few
+10.1080/00273171.2026.2683364,2026-12-30,drop,G-theory on daily relationship ratings; one design
+10.1080/00273171.2026.2672692,2026-12-30,drop,software
+10.1037/apl0001318,2026-12-30,drop,assessment-center ratings; exercise by dimension by assessor data not held
+10.1037/apl0001368,2026-12-30,drop,invariance trees; method
+10.1037/pspp0000593,2026-12-30,keep,"Big Five metatraits as artefact; needs all five domains in one table (needs check), held"
+10.3758/s13428-025-02911-z,2026-12-30,drop,software
+10.3758/s13428-025-02919-5,2026-12-30,drop,gaze index retest; not item responses
+10.3758/s13428-025-02913-x,2026-12-30,keep,data-driven short forms vs simpler choices; many samples of same instrument
+10.3758/s13428-025-02897-8,2026-12-30,keep,supporting paper for retest idea: practice effects and test-specific stability
+10.3758/s13428-025-02933-7,2026-12-30,drop,scale development
+10.3758/s13428-026-02964-8,2026-12-30,drop,dynamic cutoffs for dependent groups; extension of 8
+10.3758/s13428-026-02960-y,2026-12-30,drop,regularized ESEM estimation
+10.3758/s13428-026-02957-7,2026-12-30,drop,referent selection
+10.3758/s13428-025-02929-3,2026-12-30,family,fixations and RT per item; see process-data lead
+10.3758/s13428-025-02921-x,2026-12-30,drop,model plausibility method
+10.3758/s13428-025-02886-x,2026-12-30,drop,tutorial
+10.3758/s13428-026-02968-4,2026-12-30,drop,fit statistic under non-normality
+10.3758/s13428-025-02930-w,2026-12-30,drop,composite moderation
+10.3758/s13428-026-02990-6,2026-12-30,drop,priors for cross-task correlations; few task batteries
+10.3758/s13428-025-02928-4,2026-12-30,drop,MASEM conversion formula
+10.3758/s13428-026-02992-4,2026-12-30,drop,slider vs Likert in one randomized study; format is confounded across IRW tables
+10.3758/s13428-026-02977-3,2026-12-30,drop,EMA event recall
+10.3758/s13428-026-03014-z,2026-12-30,drop,"neural CDM with RT; method could be run, no claim"
+10.3758/s13428-026-03015-y,2026-12-30,drop,test validation
+10.3758/s13428-026-02996-0,2026-12-30,drop,faster EM; speed only
+10.3758/s13428-026-03006-z,2026-12-30,drop,self-report vs task attention; needs paired measures
+10.3758/s13428-026-02986-2,2026-12-30,drop,EIRM tutorial
+10.3758/s13428-026-02994-2,2026-12-30,family,process data model; see process-data lead
+10.3758/s13428-026-02946-w,2026-12-30,drop,primer
+10.3758/s13428-026-03002-3,2026-12-30,drop,test battery development
+10.3758/s13428-026-02974-6,2026-12-30,drop,fit indices with imputed data
+10.3758/s13428-026-03028-7,2026-12-30,drop,test battery development
+10.3758/s13428-026-02991-5,2026-12-30,drop,Q-matrix validation; only 13 tables
+10.3758/s13428-026-03016-x,2026-12-30,drop,new measure
+10.3758/s13428-026-03080-3,2026-12-30,keep,"reliability vs number of options; options rarely vary within an instrument in IRW, held"
+10.3758/s13428-026-03063-4,2026-12-30,drop,scale development
+10.3758/s13428-026-03049-2,2026-12-30,drop,test development
+10.3758/s13428-026-03042-9,2026-12-30,drop,calibration theory
+10.3758/s13428-026-03055-4,2026-12-30,drop,RT in surveys across modes; needs item format manipulated
+10.3758/s13428-026-03123-9,2026-12-30,drop,adaptive testing
+10.3758/s13428-026-03074-1,2026-12-30,drop,Bayesian fit indices simulation
+10.3758/s13428-026-03068-z,2026-12-30,drop,conceptual review
+10.3758/s13428-026-03105-x,2026-12-30,drop,"latent class careless model; overlaps 712, which has the checkable claim"
+10.3758/s13428-026-03095-w,2026-12-30,drop,new weighting algorithm; IRW work found sum scores suffice
+10.3758/s13428-026-03088-9,2026-12-30,drop,joint RT model
+10.3758/s13428-026-03073-2,2026-12-30,drop,LLM workflow
+10.3758/s13428-026-03101-1,2026-12-30,drop,5 vs 7 points; same obstacle as 580
+10.3758/s13428-026-03082-1,2026-12-30,drop,AI item generation
+10.3758/s13428-026-03064-3,2026-12-30,drop,Bayesian multilevel fit simulation
+10.3758/s13428-025-02828-7,2026-12-30,drop,psychometric functions; theory
+10.3758/s13428-026-03148-0,2026-12-30,drop,adaptive testing
+10.3758/s13428-026-03143-5,2026-12-30,drop,vocabulary tests for vector models; not about respondents
+10.3758/s13428-026-03144-4,2026-12-30,drop,guide
+10.3758/s13428-026-03145-3,2026-12-30,drop,single-scale item analysis
+10.3758/s13428-026-03133-7,2026-12-30,drop,LLM-simulated careless data
+10.3758/s13428-026-03121-x,2026-12-30,drop,competence-based test construction
+10.3758/s13428-026-03128-4,2026-12-30,drop,daily cognitive battery
+10.3758/s13428-026-03079-w,2026-12-30,drop,software
+10.3758/s13428-026-03125-7,2026-12-30,drop,local dependence in accuracy and speed; local dependence vignette and copula work cover it
+10.3758/s13428-026-03102-0,2026-12-30,drop,profile analysis method
+10.3758/s13428-026-03108-8,2026-12-30,drop,VAS vs slider experiment
+10.3758/s13428-026-03046-5,2026-12-30,drop,text coding method
+10.3758/s13428-026-03130-w,2026-12-30,drop,recognition-memory measures; single-paradigm question
+10.3758/s13428-026-03167-x,2026-12-30,family,best-worst scaling vs ranking; see best-worst lead
+10.3758/s13428-026-03181-z,2026-12-30,drop,response-style tutorial; claim is better stated in 1004
+10.3758/s13428-026-03165-z,2026-12-30,keep,conditions for careless mixtures checkable against real scales
+10.3758/s13428-026-03170-2,2026-12-30,drop,software
+10.3758/s13428-026-03178-8,2026-12-30,drop,dyadic response model; no other public dyadic item data found in this pass
+10.3758/s13428-026-03163-1,2026-12-30,keep,"random-intercept wording factor; overlaps irw#3197, held"
+10.3758/s13428-026-03195-7,2026-12-30,drop,test standardization
+10.3758/s13428-026-03224-5,2026-12-30,drop,scale development
+10.3758/s13428-026-03221-8,2026-12-30,keep,"fit cutoffs under sparse categories; overlaps 988, held"
+10.3758/s13428-026-03193-9,2026-12-30,keep,"supporting paper for short-form idea: items chosen from text, tested on DASS and IPIP"
+10.3758/s13428-026-03231-6,2026-12-30,drop,test revision
+10.3758/s13428-026-03272-x,2026-12-30,drop,"necessary condition analysis; two-variable method, not item-level"
+10.3758/s13428-026-03228-1,2026-12-30,keep,"zero cells and polychorics; technical, held"
+10.3758/s13428-026-03209-4,2026-12-30,drop,workflow tutorial
+10.1177/25152459251407612,2026-12-30,drop,reporting practices
+10.1177/25152459251407652,2026-12-30,drop,MTMM framework
+10.1177/25152459261466637,2026-12-30,drop,tutorial
+10.1177/10944281251399210,2026-12-30,drop,methodological review
+10.1177/10944281251346404,2026-12-30,drop,AI score reliability
+10.1177/10944281261449198,2026-12-30,drop,software for partial invariance
+10.1177/10944281261421529,2026-12-30,drop,unfolding in SEM; estimation equivalence
+10.1111/peps.70022,2026-12-30,drop,group-level reliability; needs team data
+10.1111/peps.70036,2026-12-30,drop,AI rater reliability
+10.1177/00131644251347530,2026-12-30,drop,factor score predictor
+10.1177/00131644251355485,2026-12-30,drop,LLM content validity; two inventories
+10.1177/00131644251358226,2026-12-30,family,forced-choice dimensionality; see forced-choice lead
+10.1177/00131644251364252,2026-12-30,drop,person fit calibration method
+10.1177/00131644251368335,2026-12-30,drop,item compromise; needs known compromise
+10.1177/00131644251369532,2026-12-30,drop,item fit cutoffs; method
+10.1177/00131644251374302,2026-12-30,drop,guessing as person attribute; guessing vignette covers the ground
+10.1177/00131644251371187,2026-12-30,drop,network vs latent space; both vignettes exist
+10.1177/00131644251395323,2026-12-30,drop,survey stakes experiment; stakes not coded in IRW
+10.1177/00131644251380540,2026-12-30,drop,prevalence-corrected agreement; new coefficient
+10.1177/00131644251380585,2026-12-30,keep,"30 common persons claimed to suffice, from simulation"
+10.1177/00131644241302284,2026-12-30,drop,index derivation
+10.1177/00131644251370605,2026-12-30,drop,Rasch tree DIF simulation
+10.1177/00131644251377381,2026-12-30,keep,factor selection for replicable structure; joins the factor-count idea
+10.1177/00131644251389891,2026-12-30,drop,theory
+10.1177/00131644251396543,2026-12-30,drop,D-scale reliability formula
+10.1177/00131644251376553,2026-12-30,drop,ordinal version of 975
+10.1177/00131644251379773,2026-12-30,drop,path analysis estimators
+10.1177/00131644251379802,2026-12-30,drop,DIF methods; gender_dif vignette
+10.1177/00131644251393444,2026-12-30,drop,fit statistics with nonresponse
+10.1177/00131644251401097,2026-12-30,keep,"collapsing sparse categories; consequence is fit only, held"
+10.1177/00131644251399588,2026-12-30,drop,factor score regression
+10.1177/00131644251393483,2026-12-30,drop,theory
+10.1177/00131644251397428,2026-12-30,drop,scoring reliability from response text; needs texts and double scores
+10.1177/00131644251345120,2026-12-30,keep,dropping items that fail Rasch claimed to be harmful
+10.1177/00131644251395590,2026-12-30,keep,supporting paper for rapid-guessing idea
+10.1177/00131644251405406,2026-12-30,drop,standard setting
+10.1177/00131644261418138,2026-12-30,drop,LLM scoring consistency
+10.1177/00131644261417643,2026-12-30,keep,"kappa moves with prevalence; follows from algebra, held"
+10.1177/00131644261419028,2026-12-30,drop,CFA cannot separate position from wording; item position rarely known
+10.1177/00131644261420391,2026-12-30,drop,MST standard errors
+10.1177/00131644251350536,2026-12-30,drop,index derivation
+10.1177/00131644261422169,2026-12-30,drop,faking with RT; high-stakes personality data not held
+10.1177/00131644261419426,2026-12-30,keep,"rapid-guessing threshold methods, checkable against chance accuracy"
+10.1177/00131644261426972,2026-12-30,drop,already an IRW paper
+10.1177/00131644261440168,2026-12-30,drop,external validity models; needs criteria
+10.1177/00131644261435119,2026-12-30,keep,extreme response style shown only in PISA; authors ask for generalization
+10.1177/00131644261442141,2026-12-30,drop,multiplicity workflow
+10.1177/00131644261451487,2026-12-30,drop,profile index
+10.1177/00131644261448083,2026-12-30,keep,15 retention rules compared by simulation; joins the factor-count idea
+10.1177/00131644261433236,2026-12-30,drop,e-values for DIF; growth of flags with N already studied here
+10.1177/00131644261430762,2026-12-30,keep,text embeddings predict loadings on six scales
+10.1177/00131644251408818,2026-12-30,drop,trend estimation with DIF; linked trend items needed
+10.1177/01466216251360311,2026-12-30,drop,new model
+10.1177/01466216251360544,2026-12-30,drop,classification of stimuli
+10.1177/01466216251371173,2026-12-30,drop,software
+10.1177/01466216251363244,2026-12-30,drop,smoothing choice for equating
+10.1177/01466216251379471,2026-12-30,drop,extreme vs midpoint style simulation; claim is better tested through 1004
+10.1177/01466216251401213,2026-12-30,keep,test-retest needs error independence; item-level waves can test it
+10.1177/01466216251363240,2026-12-30,drop,equating with propensity scores; needs two forms with covariates
+10.1177/01466216251378771,2026-12-30,family,forced-choice software; see forced-choice lead
+10.1177/01466216251415011,2026-12-30,drop,calibration design
+10.1177/01466216251401206,2026-12-30,drop,anchor search in MNLFA
+10.1177/01466216251401214,2026-12-30,keep,"can GGUM fit dominance data; no public claim beyond estimation, held"
+10.1177/01466216251415189,2026-12-30,family,forced-choice model; see forced-choice lead
+10.1177/01466216261422480,2026-12-30,drop,score-based misfit test; method
+10.1177/01466216261420305,2026-12-30,drop,model for non-continuous scoring
+10.1177/01466216261420758,2026-12-30,drop,calibration design
+10.1177/01466216261415631,2026-12-30,drop,priors for G-theory
+10.1177/01466216261425440,2026-12-30,keep,non-normal latent densities matter for equating; real shapes unknown
+10.1177/01466216261425242,2026-12-30,drop,"autoencoder detection; method could be run, no claim"
+10.1177/01466216261446320,2026-12-30,drop,polytomous DIF simulation
+10.1177/01466216261452678,2026-12-30,drop,multistage CDM
+10.1177/01466216261440511,2026-12-30,drop,interval for corrected correlations; summary statistics
+10.1177/01466216261446305,2026-12-30,drop,software
+10.1177/01466216261451502,2026-12-30,drop,DIF in adaptive tests; adaptive data rare
+10.1177/01466216261453386,2026-12-30,drop,item generation models
+10.1177/01466216261452255,2026-12-30,drop,latent mean comparisons simulation
+10.1177/01466216261450968,2026-12-30,drop,link functions; asymmetric IRT vignette
+10.1177/01466216251316559,2026-12-30,drop,test fraud; needs known fraud
+10.1177/01466216251320403,2026-12-30,drop,preknowledge; needs known cases
+10.1177/01466216251322353,2026-12-30,drop,answer copying; needs known cases
+10.1177/01466216261460893,2026-12-30,drop,faking model; simulation of its own assumption
+10.1177/01466216261465629,2026-12-30,drop,software
+10.1177/25152459261450058,2026-12-30,drop,missing data guide
+10.1037/bul0000526,2026-12-30,drop,longitudinal meta-analysis of life events
+10.3758/s13428-026-03191-x,2026-12-30,drop,adaptive executive-function battery simulation
+10.3758/s13428-026-03203-w,2026-12-30,drop,EEG practice
+10.1177/25152459261418960,2026-12-30,drop,prediction from ESM; validation advice
+10.1037/rev0000571,2026-12-30,drop,neural theory
+10.1177/25152459251407631,2026-12-30,drop,stimulus generation
+10.1037/apl0001376,2026-12-30,drop,selection tradeoff curves
+10.1111/peps.70037,2026-12-30,drop,meta-analysis of first impressions
+10.1177/25152459261445951,2026-12-30,drop,commentaries
+10.3758/s13428-026-03031-y,2026-12-30,family,centroids of open word responses; see free-response lead
+10.3758/s13428-026-03092-z,2026-12-30,drop,text annotation dataset
+10.1037/bul0000532,2026-12-30,drop,developmental meta-analysis
+10.3758/s13428-026-03168-w,2026-12-30,drop,Bayes factor simulation; experimental designs
+10.1037/apl0001325,2026-12-30,drop,organizational field study
+10.1037/rev0000557,2026-12-30,drop,aging lexicon model
+10.1037/pspp0000606,2026-12-30,drop,cognitive status transitions
+10.1177/01466216251360562,2026-12-30,drop,correlation search procedure
+10.3758/s13428-026-03210-x,2026-12-30,drop,stimulus tutorial
+10.1111/peps.70034,2026-12-30,drop,organizational field study
+10.3758/s13428-026-03183-x,2026-12-30,drop,ESM monitoring
+10.1037/pspp0000613,2026-12-30,drop,longitudinal meta-analysis; needs paired self-esteem and aggression
+10.1177/25152459261443491,2026-12-30,drop,EEG replication
+10.1177/09567976261446892,2026-12-30,drop,perception experiments
+10.1037/rev0000604,2026-12-30,drop,theory
+10.1037/pspp0000607,2026-12-30,drop,couple panel study
+10.1177/25152459261428024,2026-12-30,drop,replication commentary
+10.3758/s13428-026-02958-6,2026-12-30,drop,number comparison task experiment
+10.1177/09567976261453926,2026-12-30,drop,lay theories survey
+10.1037/pspa0000475,2026-12-30,drop,social projection experiments
+10.1177/09567976261483544,2026-12-30,drop,image memorability
+10.3758/s13428-026-03070-5,2026-12-30,drop,crossed random effects for growth; method
+10.3758/s13428-026-03007-y,2026-12-30,drop,"usable data (trial-level truth ratings), not an idea; note for the data finder"
+10.1037/pspa0000494,2026-12-30,drop,AI support experiments
+10.1037/pspp0000612,2026-12-30,drop,narcissism ESM study
+10.1037/rev0000536,2026-12-30,drop,pain hypothesis
+10.1037/met0000825,2026-12-30,drop,longitudinal interaction maps; LSIRM vignette
+10.1037/met0000831,2026-12-30,drop,causal graphs
+10.1037/apl0001316,2026-12-30,drop,organizational field study
+10.1037/pspi0000531,2026-12-30,drop,AI persuasion experiments
+10.3758/s13428-026-02976-4,2026-12-30,drop,"word norms; usable data, not an idea"
+10.1037/pspi0000515,2026-12-30,drop,allyship experiments
+10.3758/s13428-026-02962-w,2026-12-30,drop,change score model
+10.1037/apl0001324,2026-12-30,drop,organizational field study
+10.3758/s13428-026-03155-1,2026-12-30,drop,review of demand effects
+10.1037/pspp0000589,2026-12-30,drop,ML prediction of reactivity
+10.3758/s13428-026-03218-3,2026-12-30,drop,"word norms; usable data, not an idea"
+10.3758/s13428-026-03120-y,2026-12-30,drop,AI familiarity norms
