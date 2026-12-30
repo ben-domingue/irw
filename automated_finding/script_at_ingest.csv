@@ -1642,6 +1642,7 @@ doring_2024_data_practice_students,core,data/doring_2024_data_literacy.py,2026-1
 doring_2024_data_practice_teachers,core,data/doring_2024_data_literacy.py,2026-12-26
 doring_2024_data_preparation_methods,core,data/doring_2024_data_literacy.py,2026-12-26
 dou_2022_nsscurric7,cov,data/covariance/pmc_article_tables_ax.py,2026-11-25
+double_2025_metacog_monitoring_s2,core,data/double_2025_metacog_monitoring_s2.py,2026-12-30
 drapkina_2025_hls19nav12,cov,data/covariance/pmc_article_tables_bm.py,2026-12-22
 drenth_2023_epis,core,data/drenth_2023_collaboration.py,2026-12-26
 drenth_2023_quickscan,core,data/drenth_2023_collaboration.py,2026-12-26
@@ -3336,6 +3337,7 @@ jackson_2017_social_anxiety,core,data/jackson_2017_public_speaking.py,2026-12-08
 jackson_2017_somatic_anxiety,core,data/jackson_2017_public_speaking.py,2026-12-08
 jackson_2017_worry,core,data/jackson_2017_public_speaking.py,2026-12-08
 jacobs_2017_uewd8,cov,data/covariance/pmc_article_tables_ah.py,2026-11-18
+jahn_2026_figumem,core,data/figumem_2020_2026.R,2026-12-30
 jahrami_2023_ghost10,cov,data/covariance/pmc_article_tables_an.py,2026-11-19
 jahrami_2025_nmpq20,cov,data/covariance/pmc_article_tables_ac.py,2026-11-18
 jang_2017_safety_attitude,core,data/jang_2017_safety.py,2026-12-26
@@ -3377,6 +3379,7 @@ jayadi_2026_emotion,core,data/jayadi_2026_ar_humor_tiktok.py,2026-11-25
 jayadi_2026_humor,core,data/jayadi_2026_ar_humor_tiktok.py,2026-11-25
 jayadi_2026_pi,core,data/jayadi_2026_ar_humor_tiktok.py,2026-11-25
 jehn_1997_ocp54,cov,data/covariance/batch_rpackages5.R,2026-11-18
+jendryczko_2020_figumem,core,data/figumem_2020_2026.R,2026-12-30
 jeon_2026_genai_adaptability,core,data/jeon_2026_genai.py,2026-12-16
 jeon_2026_genai_coolness,core,data/jeon_2026_genai.py,2026-12-16
 jeon_2026_genai_empowerment,core,data/jeon_2026_genai.py,2026-12-16
@@ -4749,6 +4752,7 @@ morenobella_2019_minority_feeling,core,data/morenobella_2019_org_diversity.py,20
 morenobella_2019_org_attitudes,core,data/morenobella_2019_org_diversity.py,2026-12-27
 morenolavaho_2024_paknow9,cov,data/covariance/pmc_article_tables_ag.py,2026-11-18
 morgan_2026_prenatalconflict5,cov,data/covariance/pmc_article_tables_av.py,2026-11-19
+mori_2026_pi20,core,data/mori_2026_pi20.py,2026-12-30
 morillosarto_2025_adolescentdistress5,cov,data/covariance/pmc_article_tables.py,2026-11-17
 moro_2013_serengeti_bushmeat,conj,data/conjoint/moro_2013.py,2026-12-24
 moros_2025_koospf11,cov,data/covariance/pmc_article_tables_n.py,2026-11-17
