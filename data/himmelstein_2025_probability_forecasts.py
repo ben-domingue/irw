@@ -31,8 +31,11 @@ himmelstein_2025_binary_probability: nine yes/no questions, five waves. Each sha
   2024 (wave 7): G1920, G1948, G2404. They are different events, with different outcomes for
   two of the three, so each is two items (_may01, _may31), tied by item_family. The only
   wording deposited for wave 1 is that of the combined wave 1 and 7 export, which says 31 May;
-  the source scores wave 1 against the 1 May outcome, and that is followed here. The source's
-  code says four questions changed; the deposited wording shows three.
+  the source scores wave 1 against the 1 May outcome, and that is followed here. The authors
+  confirmed that wave 1 respondents saw 1 May (S. Ma Zhu, 2026-12-30). The source's code says
+  four questions changed; the deposited wording shows three. S. Ma Zhu thinks the fourth was
+  C1039 (rain in Phoenix) but could not check; the deposited wording gives 31 May for it in
+  every wave, so it stays one item. Its outcome is the same for both dates.
   A tenth yes/no question (C1084) was asked, but the source drops it for want of an outcome
   and it is not in the processed file.
 
