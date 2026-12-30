@@ -1,0 +1,4 @@
+# Raw API logs, cached human IRW pulls, and downloaded benchmark parquets
+raw/
+__pycache__/
+*.pyc

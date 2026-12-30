@@ -1,0 +1,43 @@
+place,answer_format,word,found,reply,prompt_tokens,completion_tokens,finish_reason,cost_usd,tries
+system,False,ANCHOR-4137,True,ANCHOR-4137,103,8,stop,9.06e-06,1
+system,False,BUTTON-4433,True,BUTTON-4433,101,7,stop,8.58e-06,1
+system,False,COPPER-4211,True,COPPER-4211,102,9,stop,9.36e-06,1
+system,False,HARBOR-4285,True,HARBOR-4285,103,9,stop,9.42e-06,1
+system,False,LANTERN-4248,True,LANTERN-4248,103,9,stop,9.42e-06,1
+system,False,MAPLE-4100,True,MAPLE-4100,102,8,stop,9e-06,1
+system,False,PEPPER-4322,True,PEPPER-4322,102,8,stop,9e-06,1
+system,False,SADDLE-4359,True,SADDLE-4359,103,9,stop,9.42e-06,1
+system,False,VIOLET-4174,True,VIOLET-4174,103,9,stop,9.42e-06,1
+system,False,WINTER-4396,True,WINTER-4396,102,8,stop,9e-06,1
+system,True,ANCHOR-4137,False,"{""answer"": ""NONE"" }",138,8,stop,1.116e-05,1
+system,True,BUTTON-4433,True,"{
+  ""answer"": ""BUTTON-4433""
+}",101,17,stop,1.218e-05,1
+system,True,COPPER-4211,False,"{""answer"": ""NONE"" }",138,8,stop,1.116e-05,1
+system,True,HARBOR-4285,False,"{""answer"": ""NONE"" }",138,8,stop,1.116e-05,1
+system,True,LANTERN-4248,False,"{""answer"": ""NONE"" }",138,8,stop,1.116e-05,1
+system,True,MAPLE-4100,False,"{""answer"": ""NONE"" }",138,8,stop,1.116e-05,1
+system,True,PEPPER-4322,False,"{""answer"": ""NONE"" }",138,8,stop,1.116e-05,1
+system,True,SADDLE-4359,False,"{""answer"": ""NONE"" }",138,8,stop,1.116e-05,1
+system,True,VIOLET-4174,False,"{""answer"": ""NONE"" }",138,8,stop,1.116e-05,1
+system,True,WINTER-4396,False,"{""answer"": ""NONE""}",138,7,stop,1.08e-05,1
+user,False,ANCHOR-4137,True,ANCHOR-4137,104,8,stop,9.12e-06,1
+user,False,BUTTON-4433,True,BUTTON-4433,102,7,stop,8.64e-06,1
+user,False,COPPER-4211,True,COPPER-4211,103,9,stop,9.42e-06,1
+user,False,HARBOR-4285,True,HARBOR-4285,104,9,stop,9.48e-06,1
+user,False,LANTERN-4248,True,LANTERN-4248,104,9,stop,9.48e-06,1
+user,False,MAPLE-4100,True,MAPLE-4100,103,8,stop,9.06e-06,1
+user,False,PEPPER-4322,True,PEPPER-4322,103,8,stop,9.06e-06,1
+user,False,SADDLE-4359,True,SADDLE-4359,104,9,stop,9.48e-06,1
+user,False,VIOLET-4174,True,VIOLET-4174,104,9,stop,9.48e-06,1
+user,False,WINTER-4396,True,WINTER-4396,103,8,stop,9.06e-06,1
+user,True,ANCHOR-4137,True,"{""answer"": ""ANCHOR-4137"" }",152,14,stop,1.416e-05,1
+user,True,BUTTON-4433,True,"{""answer"": ""BUTTON-4433"" }",150,13,stop,1.368e-05,1
+user,True,COPPER-4211,True,"{""answer"": ""COPPER-4211""}",151,14,stop,1.41e-05,1
+user,True,HARBOR-4285,True,"{""answer"": ""HARBOR-4285""}",104,14,stop,1.128e-05,1
+user,True,LANTERN-4248,True,"{""answer"": ""LANTERN-4248""}",152,14,stop,1.416e-05,1
+user,True,MAPLE-4100,True,"{""answer"": ""MAPLE-4100"" }",151,14,stop,1.41e-05,1
+user,True,PEPPER-4322,True,"{""answer"": ""PEPPER-4322"" }",151,14,stop,1.41e-05,1
+user,True,SADDLE-4359,True,"{""answer"": ""SADDLE-4359""}",152,15,stop,1.452e-05,1
+user,True,VIOLET-4174,True,"{""answer"": ""VIOLET-4174""}",152,15,stop,1.452e-05,1
+user,True,WINTER-4396,True,"{""answer"": ""WINTER-4396""}",151,13,stop,1.374e-05,1

@@ -1,0 +1,114 @@
+profile_id,ideology,age,ethnicity,gender,education,party,age_words,ideology_norm,ethnicity_norm,gender_norm,education_norm,party_norm
+0,Conservative,30-39,White,Female,College,Strong Republican,thirty to thirty-nine,Conservative,White,Female,College,Strong Republican
+1,Moderate,over 60,white,female,college,Lean Democrat,over sixty,Moderate,White,Female,College,Lean Democrat
+2,Liberal,Over 60,White,Male,Some College,Moderate Democrat,over sixty,Liberal,White,Male,Some College,Moderate Democrat
+3,Conservative,over 60,white,female,some college,Strong Republican,over sixty,Conservative,White,Female,Some College,Strong Republican
+4,Conservative,40-49,White,Female,College,Moderate Republican,forty to forty-nine,Conservative,White,Female,College,Moderate Republican
+5,Liberal,30-39,White,Male,Graduate School,Moderate Republican,thirty to thirty-nine,Liberal,White,Male,Graduate School,Moderate Republican
+6,Moderate,30-39,White,Female,Some College,Lean Republican,thirty to thirty-nine,Moderate,White,Female,Some College,Lean Republican
+7,Moderate,40-49,White,Male,College,Moderate Republican,forty to forty-nine,Moderate,White,Male,College,Moderate Republican
+8,Conservative,over 60,white,female,college,Independent,over sixty,Conservative,White,Female,College,Independent
+9,Liberal,30-39,white,male,college,Moderate Republican,thirty to thirty-nine,Liberal,White,Male,College,Moderate Republican
+10,Liberal,Over 60,White,Female,High School,Lean Democrat,over sixty,Liberal,White,Female,High School,Lean Democrat
+11,Liberal,50-59,White,Female,Some College,Moderate Republican,fifty to fifty-nine,Liberal,White,Female,Some College,Moderate Republican
+12,Liberal,over 60,white,female,college,Moderate Democrat,over sixty,Liberal,White,Female,College,Moderate Democrat
+13,Liberal,30-39,white,male,graduate school,Lean Democrat,thirty to thirty-nine,Liberal,White,Male,Graduate School,Lean Democrat
+14,Liberal,Over 60,White,Female,College,Strong Democrat,over sixty,Liberal,White,Female,College,Strong Democrat
+15,Liberal,30-39,Black,Male,Graduate School,Independent,thirty to thirty-nine,Liberal,Black,Male,Graduate School,Independent
+16,Conservative,30-39,black,male,high school,Lean Republican,thirty to thirty-nine,Conservative,Black,Male,High School,Lean Republican
+17,Liberal,Over 60,Black,Female,College,Moderate Democrat,over sixty,Liberal,Black,Female,College,Moderate Democrat
+18,Liberal,over 60,black,female,college,Strong Democrat,over sixty,Liberal,Black,Female,College,Strong Democrat
+19,Moderate,30-39,black,male,less than high school,Independent,thirty to thirty-nine,Moderate,Black,Male,Less Than High School,Independent
+20,Liberal,18-29,Black,Female,High School,Independent,eighteen to twenty-nine,Liberal,Black,Female,High School,Independent
+21,Liberal,30-39,Black,Female,High School,Independent,thirty to thirty-nine,Liberal,Black,Female,High School,Independent
+22,Moderate,over 60,black,male,graduate school,Strong Democrat,over sixty,Moderate,Black,Male,Graduate School,Strong Democrat
+23,Liberal,over 60,black,male,high school,Moderate Democrat,over sixty,Liberal,Black,Male,High School,Moderate Democrat
+24,Liberal,50-59,black,female,college,Strong Democrat,fifty to fifty-nine,Liberal,Black,Female,College,Strong Democrat
+25,Liberal,over 60,black,male,high school,Lean Democrat,over sixty,Liberal,Black,Male,High School,Lean Democrat
+26,Liberal,Over 60,Black,Female,College,Strong Democrat,over sixty,Liberal,Black,Female,College,Strong Democrat
+27,Liberal,18-29,Black,Male,Less Than High School,Lean Republican,eighteen to twenty-nine,Liberal,Black,Male,Less Than High School,Lean Republican
+28,Moderate,18-29,black,female,high school,Strong Democrat,eighteen to twenty-nine,Moderate,Black,Female,High School,Strong Democrat
+29,Moderate,18-29,hispanic,female,high school,Lean Democrat,eighteen to twenty-nine,Moderate,Hispanic,Female,High School,Lean Democrat
+30,Moderate,30-39,Hispanic,Female,Some College,Moderate Democrat,thirty to thirty-nine,Moderate,Hispanic,Female,Some College,Moderate Democrat
+31,Liberal,40-49,Hispanic,Male,College,Moderate Democrat,forty to forty-nine,Liberal,Hispanic,Male,College,Moderate Democrat
+32,Liberal,over 60,hispanic,female,some college,Lean Democrat,over sixty,Liberal,Hispanic,Female,Some College,Lean Democrat
+33,Liberal,18-29,Hispanic,Female,Some College,Lean Democrat,eighteen to twenty-nine,Liberal,Hispanic,Female,Some College,Lean Democrat
+34,Moderate,30-39,Hispanic,Female,Some College,Moderate Republican,thirty to thirty-nine,Moderate,Hispanic,Female,Some College,Moderate Republican
+35,Liberal,50-59,Other,Female,College,Moderate Republican,fifty to fifty-nine,Liberal,Other,Female,College,Moderate Republican
+36,Conservative,30-39,hispanic,female,college,Moderate Republican,thirty to thirty-nine,Conservative,Hispanic,Female,College,Moderate Republican
+37,Liberal,40-49,hispanic,female,some college,Strong Democrat,forty to forty-nine,Liberal,Hispanic,Female,Some College,Strong Democrat
+38,Moderate,18-29,Hispanic,Male,High School,Lean Democrat,eighteen to twenty-nine,Moderate,Hispanic,Male,High School,Lean Democrat
+39,Conservative,50-59,Other,Male,Some College,Lean Republican,fifty to fifty-nine,Conservative,Other,Male,Some College,Lean Republican
+40,Moderate,50-59,Other,Male,Some College,Moderate Republican,fifty to fifty-nine,Moderate,Other,Male,Some College,Moderate Republican
+41,Conservative,30-39,Other,Female,College,Independent,thirty to thirty-nine,Conservative,Other,Female,College,Independent
+42,Liberal,30-39,White,Female,Graduate School,Moderate Democrat,thirty to thirty-nine,Liberal,White,Female,Graduate School,Moderate Democrat
+43,Liberal,18-29,Black,Female,Some College,Strong Democrat,eighteen to twenty-nine,Liberal,Black,Female,Some College,Strong Democrat
+44,Liberal,30-39,White,Female,High School,Lean Republican,thirty to thirty-nine,Liberal,White,Female,High School,Lean Republican
+45,Conservative,Over 60,White,Female,High School,Strong Republican,over sixty,Conservative,White,Female,High School,Strong Republican
+46,Conservative,50-59,white,female,college,Strong Republican,fifty to fifty-nine,Conservative,White,Female,College,Strong Republican
+47,Liberal,40-49,black,female,high school,Strong Democrat,forty to forty-nine,Liberal,Black,Female,High School,Strong Democrat
+48,Liberal,over 60,white,female,college,Strong Democrat,over sixty,Liberal,White,Female,College,Strong Democrat
+49,Moderate,Over 60,White,Female,High School,Lean Democrat,over sixty,Moderate,White,Female,High School,Lean Democrat
+50,Liberal,Over 60,White,Female,Some College,Lean Democrat,over sixty,Liberal,White,Female,Some College,Lean Democrat
+51,Moderate,40-49,white,female,high school,Independent,forty to forty-nine,Moderate,White,Female,High School,Independent
+52,Liberal,18-29,Hispanic,Female,Some College,Lean Republican,eighteen to twenty-nine,Liberal,Hispanic,Female,Some College,Lean Republican
+53,Conservative,over 60,white,female,college,Strong Republican,over sixty,Conservative,White,Female,College,Strong Republican
+54,Liberal,50-59,Hispanic,Female,High School,Moderate Democrat,fifty to fifty-nine,Liberal,Hispanic,Female,High School,Moderate Democrat
+55,Conservative,over 60,white,female,college,Moderate Republican,over sixty,Conservative,White,Female,College,Moderate Republican
+56,Liberal,Over 60,White,Female,College,Lean Democrat,over sixty,Liberal,White,Female,College,Lean Democrat
+57,Liberal,40-49,white,male,some college,Strong Republican,forty to forty-nine,Liberal,White,Male,Some College,Strong Republican
+58,Liberal,18-29,Hispanic,Male,College,Strong Democrat,eighteen to twenty-nine,Liberal,Hispanic,Male,College,Strong Democrat
+59,Moderate,Over 60,Other,Male,College,Independent,over sixty,Moderate,Other,Male,College,Independent
+60,Liberal,18-29,Hispanic,Male,Some College,Independent,eighteen to twenty-nine,Liberal,Hispanic,Male,Some College,Independent
+61,Liberal,over 60,white,male,high school,Moderate Republican,over sixty,Liberal,White,Male,High School,Moderate Republican
+62,Liberal,18-29,white,male,graduate school,Strong Democrat,eighteen to twenty-nine,Liberal,White,Male,Graduate School,Strong Democrat
+63,Conservative,18-29,White,Male,High School,Strong Republican,eighteen to twenty-nine,Conservative,White,Male,High School,Strong Republican
+64,Liberal,18-29,white,male,some college,Strong Democrat,eighteen to twenty-nine,Liberal,White,Male,Some College,Strong Democrat
+65,Liberal,50-59,White,Male,College,Moderate Republican,fifty to fifty-nine,Liberal,White,Male,College,Moderate Republican
+66,Liberal,40-49,Hispanic,Male,Less Than High School,Lean Democrat,forty to forty-nine,Liberal,Hispanic,Male,Less Than High School,Lean Democrat
+67,Moderate,40-49,white,male,some college,Lean Democrat,forty to forty-nine,Moderate,White,Male,Some College,Lean Democrat
+68,Liberal,Over 60,Hispanic,Male,Some College,Lean Republican,over sixty,Liberal,Hispanic,Male,Some College,Lean Republican
+69,Conservative,40-49,white,male,some college,Strong Republican,forty to forty-nine,Conservative,White,Male,Some College,Strong Republican
+70,Conservative,Over 60,White,Male,Less Than High School,Strong Republican,over sixty,Conservative,White,Male,Less Than High School,Strong Republican
+71,Liberal,50-59,white,female,college,Moderate Democrat,fifty to fifty-nine,Liberal,White,Female,College,Moderate Democrat
+72,Liberal,Over 60,White,Female,Graduate School,Moderate Democrat,over sixty,Liberal,White,Female,Graduate School,Moderate Democrat
+73,Conservative,40-49,black,male,college,Moderate Democrat,forty to forty-nine,Conservative,Black,Male,College,Moderate Democrat
+74,Liberal,Over 60,White,Male,College,Lean Democrat,over sixty,Liberal,White,Male,College,Lean Democrat
+75,Liberal,18-29,White,Female,Some College,Moderate Democrat,eighteen to twenty-nine,Liberal,White,Female,Some College,Moderate Democrat
+76,Conservative,40-49,Other,Female,Some College,Moderate Democrat,forty to forty-nine,Conservative,Other,Female,Some College,Moderate Democrat
+77,Liberal,30-39,white,male,college,Lean Democrat,thirty to thirty-nine,Liberal,White,Male,College,Lean Democrat
+78,Liberal,Over 60,Black,Male,Some College,Lean Democrat,over sixty,Liberal,Black,Male,Some College,Lean Democrat
+79,Liberal,50-59,white,male,graduate school,Moderate Democrat,fifty to fifty-nine,Liberal,White,Male,Graduate School,Moderate Democrat
+80,Conservative,30-39,Black,Female,Some College,Strong Democrat,thirty to thirty-nine,Conservative,Black,Female,Some College,Strong Democrat
+81,Moderate,40-49,Black,Male,Graduate School,Moderate Democrat,forty to forty-nine,Moderate,Black,Male,Graduate School,Moderate Democrat
+82,Moderate,40-49,Black,Female,Some College,Strong Democrat,forty to forty-nine,Moderate,Black,Female,Some College,Strong Democrat
+83,Liberal,30-39,black,male,some college,Moderate Democrat,thirty to thirty-nine,Liberal,Black,Male,Some College,Moderate Democrat
+84,Liberal,over 60,black,male,graduate school,Strong Democrat,over sixty,Liberal,Black,Male,Graduate School,Strong Democrat
+85,Liberal,over 60,white,male,less than high school,Strong Democrat,over sixty,Liberal,White,Male,Less Than High School,Strong Democrat
+86,Liberal,40-49,White,Male,Some College,Moderate Republican,forty to forty-nine,Liberal,White,Male,Some College,Moderate Republican
+87,Conservative,Over 60,White,Female,College,Moderate Republican,over sixty,Conservative,White,Female,College,Moderate Republican
+88,Liberal,30-39,hispanic,female,high school,Lean Republican,thirty to thirty-nine,Liberal,Hispanic,Female,High School,Lean Republican
+89,Conservative,over 60,white,male,some college,Strong Republican,over sixty,Conservative,White,Male,Some College,Strong Republican
+90,Liberal,50-59,White,Female,College,Moderate Republican,fifty to fifty-nine,Liberal,White,Female,College,Moderate Republican
+91,Liberal,30-39,Hispanic,Female,Less Than High School,Moderate Republican,thirty to thirty-nine,Liberal,Hispanic,Female,Less Than High School,Moderate Republican
+92,Liberal,30-39,hispanic,male,some college,Lean Republican,thirty to thirty-nine,Liberal,Hispanic,Male,Some College,Lean Republican
+93,Conservative,over 60,white,male,graduate school,Moderate Republican,over sixty,Conservative,White,Male,Graduate School,Moderate Republican
+94,Conservative,50-59,White,Male,College,Strong Republican,fifty to fifty-nine,Conservative,White,Male,College,Strong Republican
+95,Moderate,over 60,white,male,college,Lean Republican,over sixty,Moderate,White,Male,College,Lean Republican
+96,Liberal,Over 60,White,Male,Some College,Lean Republican,over sixty,Liberal,White,Male,Some College,Lean Republican
+97,Conservative,40-49,white,female,college,Moderate Republican,forty to forty-nine,Conservative,White,Female,College,Moderate Republican
+98,Conservative,30-39,white,female,high school,Moderate Republican,thirty to thirty-nine,Conservative,White,Female,High School,Moderate Republican
+99,Liberal,Over 60,White,Female,High School,Moderate Republican,over sixty,Liberal,White,Female,High School,Moderate Republican
+100,Liberal,Over 60,Hispanic,Female,Some College,Independent,over sixty,Liberal,Hispanic,Female,Some College,Independent
+101,Moderate,Over 60,White,Female,College,Independent,over sixty,Moderate,White,Female,College,Independent
+102,Conservative,40-49,hispanic,male,less than high school,Independent,forty to forty-nine,Conservative,Hispanic,Male,Less Than High School,Independent
+103,Conservative,over 60,black,female,high school,Independent,over sixty,Conservative,Black,Female,High School,Independent
+104,Liberal,40-49,black,male,college,Independent,forty to forty-nine,Liberal,Black,Male,College,Independent
+105,Liberal,Over 60,Hispanic,Female,High School,Independent,over sixty,Liberal,Hispanic,Female,High School,Independent
+106,Liberal,Over 60,Black,Female,High School,Independent,over sixty,Liberal,Black,Female,High School,Independent
+107,Moderate,18-29,white,male,college,Independent,eighteen to twenty-nine,Moderate,White,Male,College,Independent
+108,Moderate,30-39,white,male,high school,Independent,thirty to thirty-nine,Moderate,White,Male,High School,Independent
+109,Liberal,50-59,White,Male,High School,Independent,fifty to fifty-nine,Liberal,White,Male,High School,Independent
+110,Liberal,18-29,White,Male,College,Independent,eighteen to twenty-nine,Liberal,White,Male,College,Independent
+111,Conservative,18-29,Hispanic,Male,High School,Independent,eighteen to twenty-nine,Conservative,Hispanic,Male,High School,Independent
+112,Liberal,30-39,White,Male,Less Than High School,Independent,thirty to thirty-nine,Liberal,White,Male,Less Than High School,Independent
