@@ -26,6 +26,7 @@ python3 -I data/rankings/stephenson_2022_school_choice.py build <raw dir> <out d
 python3 -I data/rankings/sackey_2025_meat_preferences.py build <raw dir> <out dir>  # household rankings of six meats, Ghana
 python3 -I data/rankings/moyo_2021_sweetpotato_tricot.py build <raw dir> <out dir>  # sweetpotato tasting trials, 3 varieties each
 python3 -I data/rankings/wootten_2018_open_government.py build <raw dir> <out dir>  # definitions of open government, Canada
+python3 -I data/rankings/pabulib_krakow.py build <raw dir> <out dir> --stage  # Krakow participatory budgeting 2018-2025 (Pabulib)
 python3 -m irw_validate.rankings --design data/rankings/design_tables.csv <out dir>/*.csv
 ```
 
