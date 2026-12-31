@@ -31865,3 +31865,12 @@ Opened the OSF deposits behind the open leads of `repos_leads_2026-12-23c.csv` a
 - **Built, four tables:** `double_2025_metacog_monitoring_s2` (osf 4jyxb, Study 2; permission on #850), `mori_2026_pi20` (osf qdjg2), and two count tables from figumem, `jendryczko_2020_figumem` and `jahn_2026_figumem` (osf ern58, #4135).
 - **Not built, under the 100-person floor:** Michaelides & Konstantinidou 2026 survey stakes (osf r93jg, doi:10.1177/00131644251395323), 66 people.
 - **Dropped, no licence:** Douglas, Ewell & Brauer 2023 (osf ern4u), logged in `license_blocked_candidates.csv`.
+
+## 2026-12-31 -- Lacko, Prošek & Kubelková 2026: 20 tables with item response times
+
+- **Source:** Zenodo 10.5281/zenodo.25256746 (CC BY 4.0), data descriptor PsyArXiv hupw6. Six unrelated Czech and Slovak samples (D1-D6), 18 instruments.
+- **Built:** 20 tables, `data/lacko_2026_likert_rt.py`, one per instrument and sample, all with `rt`. D3 has two waves. D1 (item format) and D2 (honest or job-applicant instructions) have two rows per person and item, told apart by `trial_condition`. The script checks the paper's totals: 283,442 responses, 283,150 with a response time.
+- **Copied records:** in D4, six participants repeat a neighbouring one on every answer and every response time. Dropped as copying errors (irw#4142). The paper counts them. No other sample has any.
+- **Item text not shipped:** the wording is in the deposit's codebooks, but it belongs to named scales with no grant found. 13 `hold` rows added to the rights register; BFI-2, PID-5, SWLS and SWEMWBS were already blocked. The authors developed the New Prejudice Scale, but at least eight of its items repeat the Attitudes Toward Roma and Modern Racism scales, so it is held too.
+
+**Uploaded 2026-12-31 by Claude** (Ben, in-session): 20 tables to the item_response_warehouse_16 draft (577 -> 597), row-count verified. Not yet released.
