@@ -26,6 +26,7 @@ python3 -I data/rankings/stephenson_2022_school_choice.py build <raw dir> <out d
 python3 -I data/rankings/sackey_2025_meat_preferences.py build <raw dir> <out dir>  # household rankings of six meats, Ghana
 python3 -I data/rankings/moyo_2021_sweetpotato_tricot.py build <raw dir> <out dir>  # sweetpotato tasting trials, 3 varieties each
 python3 -I data/rankings/wootten_2018_open_government.py build <raw dir> <out dir>  # definitions of open government, Canada
+python3 -I data/rankings/pabulib_krakow.py build <raw dir> <out dir> --stage  # Krakow participatory budgeting 2018-2025 (Pabulib)
 python3 -m irw_validate.rankings --design data/rankings/design_tables.csv <out dir>/*.csv
 ```
 
@@ -107,7 +108,7 @@ The tables share a layout but not a meaning: how many positions a ballot offered
 | `source_file`, `collection` | the file converted and the deposit DOI |
 | `jurisdiction`, `date`, `office` | from the file name; `date` ISO |
 | `rules_jurisdiction` | the key this table's counting rules are under in `counting_rules.csv`, when that is not its own `jurisdiction`; empty otherwise, which is the usual case. `jurisdiction` is the data key and names the contest as the source does, so a source that deposits one file per district carries one key per district while its counting rules are written once for the whole state. New South Wales is the first such source: its 279 rows hold 98 district keys and all of them read `New South Wales (Legislative Assembly)`. The chamber is part of the key because the rules differ by chamber (Ben, 2026-10-29, #3024). |
-| `method` | `irv` (single winner), `stv` (proportional, multi-winner), `sequential` (multi-winner by repeated IRV), `bottoms_up` (multi-winner: the last-placed candidate is defeated, round by round, until as many remain as there are seats), `survey`, `rank_order_list`, `jury` (a judging panel), or `unknown`. For FairVote, from which collection the file sits in, unless `METHOD` in `fairvote_cvr.py` names the contest. |
+| `method` | `irv` (single winner), `stv` (proportional, multi-winner), `sequential` (multi-winner by repeated IRV), `bottoms_up` (multi-winner: the last-placed candidate is defeated, round by round, until as many remain as there are seats), `positional` (each position earns fixed points and the options are taken in order of points: Kraków's participatory budget, 3-2-1 points, funded within the budget), `survey`, `rank_order_list`, `jury` (a judging panel), or `unknown`. For FairVote, from which collection the file sits in, unless `METHOD` in `fairvote_cvr.py` names the contest. |
 | `seats` | number of winners; `unknown` until filled from the jurisdiction's own documentation; `na` for a jury ranking |
 | `n_positions` | positions offered on the ballot (K in `rank1..rankK`) |
 | `n_candidates` | distinct candidate codes, excluding reserved values |
