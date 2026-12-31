@@ -33,6 +33,10 @@ Standing rule (Ben, 2026-12-21): **save locally, then convert to a recipe.**
   declined inclusion), the
   pull request says so.
 
+Remove a withdrawn response table's rows from `collections/curated/*.csv` in the
+same pull request. `metadata/10_collections.R` stops the whole metadata pipeline
+when a curated file names a withdrawn table (this happened on 2026-12-31).
+
 Two things a new script gets wrong easily (both missed on #3017, 2026-11-02):
 
 - The `family` it passes to `ledger.record()` is the register's `family`
