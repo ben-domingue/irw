@@ -4,7 +4,8 @@
 ##https://pabulib.org, repository github.com/pabulib/pabulib_files at the commit
 ##pinned below, pb_files/Poland_Krakow_*.pb (152 files: one citywide contest and
 ##18 district contests a year). Original data provider: City of Krakow,
-##https://budzet.krakow.pl. Licence: none stated at source; Pabulib gave written
+##https://budzet.krakow.pl. Terms: pabulib.org/about allows use, adaptation and
+##sharing for non-commercial purposes with credit and a link; Pabulib gave written
 ##permission on 2026-12-31 to reformat and share the files, asking for credit and
 ##a link to Pabulib and to the City of Krakow. Shared as CC BY 4.0, as proposed in
 ##the request.
@@ -140,7 +141,7 @@ def convert(table: str, path: Path, district: str) -> tuple[list[dict], dict, di
                 f"(min_length = max_length = 3); {len(projects)} projects on the ballot"
                 + (f", {unranked} of them ranked by nobody (n_candidates counts those ranked)" if unranked else "")
                 + "; method: positions 1, 2, 3 give 3, 2, 1 points and projects are funded in order of points "
-                "within the budget (rule greedy), for which there is no method value; seats na (the budget, not a "
+                "within the budget (rule greedy); seats na (the budget, not a "
                 "number of winners, limits the result); published votes and score of every project reproduced from "
                 "the ballots; candidate_order not documented; counts computed by pabulib_krakow.py")
     if meta.get("comment"):
@@ -148,7 +149,7 @@ def convert(table: str, path: Path, district: str) -> tuple[list[dict], dict, di
     design = {"table": table, "source_file": path.name, "collection": "github.com/pabulib/pabulib_files",
               "jurisdiction": f"Kraków, Poland ({where})", "date": iso(meta["date_end"]),
               "office": f"participatory budget projects, edition {meta['edition']} ({meta['instance']})",
-              "method": "unknown", "seats": "na", "n_positions": 3, "n_candidates": c["n_candidates"],
+              "method": "positional", "seats": "na", "n_positions": 3, "n_candidates": c["n_candidates"],
               "n_ballots_cast": len(votes), "n_ballots_eligible_est": len(votes),
               "n_ballots_with_marks": c["n_ballots_with_marks"], "n_duplicate_marks": c["n_duplicate_marks"],
               "n_overvotes": 0, "n_writeins": 0, "write_in_allowed": "no", "candidate_order": "unknown",
@@ -178,8 +179,8 @@ def stage(table: str, fname: str, info: dict) -> None:
         "original_license": "Permission via Email", "public_reshare": "Public", "derived_license": "CC BY 4.0",
         "notes": ("Script data/rankings/pabulib_krakow.py. Design record data/rankings/design_tables.csv. Included by "
                   "written permission from Pabulib (2026-12-31), which asks for credit and a link to Pabulib and to the "
-                  "City of Kraków as the original data provider; the request proposed CC BY 4.0 and the reply names no "
-                  "other terms. The source's voter_id is left out. Not on Redivis yet."),
+                  "City of Kraków as the original data provider; the request proposed CC BY 4.0 and the reply asks "
+                  "only for attribution, while pabulib.org/about says non-commercial (read 2026-12-31). The source's voter_id is left out. Not on Redivis yet."),
         "source_via": "Pabulib", "codebook_url": "https://pabulib.org/format",
         "script": "data/rankings/pabulib_krakow.py"}
     tool = HERE.parents[1] / "automated_finding" / "stage_dict_row.py"
