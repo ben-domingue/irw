@@ -286,7 +286,6 @@ blanc_2024_tasb_sample2,Attitudes Toward Sexual Behaviours scale (TASB; Blanc & 
 bled_2021_imagery_phenomenology,"Phenomenological characteristics of visual mental representations (Bled et al. 2021), 3 items",17,105.666666666667,15.6666666666667,9.44923076923077,French,table
 bled_2021_imagery_use,"Use of visual mental representations in everyday life situations (Bled et al., 2021 online questionnaire, items 5-11)",21.4285714285714,112.714285714286,6,9.32,French,table
 blom_2019_sf36,"RAND 36-Item Health Survey 1.0 / MOS 36-Item Short Form Survey (SF-36), version 1",9.57534246575342,52.986301369863,15.013698630137,NA,Norwegian,table
-blotner_2026_people_pleasing,"People Pleasing Scale (Blötner, 2026), 15-item development pool, German (10 items retained in the published scale)",9.13333333333333,47.0666666666667,15.2,4.82333333333333,German,table
 bock_2025_epistemic_beliefs,"Epistemic beliefs about energy modelling and scenarios, 18 agreement items",1,2,17.6,-3.4,en,table
 bock_2025_responsibility,"Perceived responsibility and information asymmetry between modeller and decision-maker / scenario-user, 19 sliders 0-10",1,2,2,-3.4,en,table
 boudreau_2022_police_reform,Support for police-reform proposals (statewide law-enforcement survey),25.75,163.75,94.6,16.3753103448276,English,standard_omission
@@ -397,6 +396,8 @@ candra_2026_cosmetics_brand_knowledge,"Survey on environmentally friendly cosmet
 candra_2026_cosmetics_brand_positioning,"Survey on environmentally friendly cosmetics, Candra & Rosidah 2026",13.75,101,2,15.8047593582888,Indonesian,table
 candra_2026_cosmetics_ewom,"Survey on environmentally friendly cosmetics, Candra & Rosidah 2026",13.6666666666667,77,2,9.08181818181818,Indonesian,table
 candra_2026_cosmetics_repurchase,"Survey on environmentally friendly cosmetics, Candra & Rosidah 2026",11,60.5,2,5.315,Indonesian,table
+cardillo_2026_aap,Assessment of Aesthetic Participation (AAP),13.7241379310345,100.689655172414,6.75,9.86701871657754,English,standard_omission
+cardillo_2026_afs,"Aesthetic Fluency Scale, revised (36 items)",1.80555555555556,12.9166666666667,43,8.79,English,standard_omission
 carney_2023_substance_use,"WHO ASSIST (Alcohol, Smoking and Substance Involvement Screening Test), with the alcohol indicator from the AUDIT (Alcohol Use Disorders Identification Test)",12.5,75.75,30.6875,7.97333333333333,English,standard_omission
 carreira_2021_physician_clothing,Statements on medical clothing (Carreira et al. 2021),13.6666666666667,81.3333333333333,6.46666666666667,NA,Portuguese,table
 carver_2017_puggs_pilot1_attitudes,"Public Understanding of Genetics and Genomics Survey (PUGGS), initial version used in the first pilot study — Section 4: Attitudes towards applications of genetics and genomics",1,2,11,-3.4,Portuguese,table
@@ -512,6 +513,9 @@ cooper_2018_offensive_topics,Humor survey: offensive joke subjects checklist,3.4
 cordellieri_2026_bsss8,"Brief Sensation Seeking Scale (BSSS-8), Italian",1,2,2,-3.4,Italian,table
 cordellieri_2026_rpodd,"Risk perception of distracted driving, 9 items",1,2,2,-3.4,Italian,table
 cordellieri_2026_scedd,"Scale of Cognitive and Emotional Distraction in Driving (SCEDD), 29-item initial pool",1,2,6.2,-3.4,Italian,table
+cordonier_2026_cmq,"Conspiracy Mentality Questionnaire (CMQ), French version",11.4,75.8,11.8571428571429,12.2866666666667,French,table
+cordonier_2026_cmq_experiment,"Conspiracy Mentality Questionnaire (CMQ), French version",11.4,75.8,11.8571428571429,12.2866666666667,French,table
+cordonier_2026_trust,"Trust in institutions, nine items (Cordonier et al. 2026)",3.55555555555556,18.5555555555556,2,NA,French,table
 cordova2019_clinical_edu_environment,"Postgraduate Hospital Educational Environment Measure (PHEEM), Spanish version adapted for physiotherapy interns (Cordova-Leon, Fernandez-Huerta & Rojas-Vargas, 2019) -- dictionary Description says 'DREEM-based' but this is PHEEM, a related but distinct Roff-family environment measure; worth correcting.",10.1,70.9,10.4,10.1537301587302,Spanish,table
 cormier_2024_cognitive_decline,Subjective Cognitive Function (SCF) questionnaire,14,80.1666666666667,2.5,9.01222222222222,English,standard_omission
 cormier_2024_phq4,PHQ-4,18.5,99.25,15.25,7.87587719298246,English,standard_omission
@@ -1811,6 +1815,8 @@ matosaslopez_2022_bars_teaching_blended,"Behavioral Anchored Rating Scales (BARS
 matranga_2019_hpv_knowledge,"VaccinaTion & Hpv Knowledge (THinK) questionnaire (Matranga et al. 2019, PeerJ 7:e6254, Figure 1)",9.75,56.875,4.16666666666667,NA,Italian,table
 maywegpaus_2021_dialls_oer,"DIALLS evaluation of open educational resources (study-authored, after Kirkpatrick & Kirkpatrick 2006): three items each on a resource's application, content, design and value",17.8607594936709,112.101265822785,14,NA,English; German; Portuguese; Hebrew,table
 mboya_2020_gds15,"Geriatric Depression Scale, 15-item short form (GDS-15)",8.86666666666667,43.4666666666667,2.5,2.88,English,standard_omission
+mcmurtrie_2026_cmq,Conspiracy Mentality Questionnaire (CMQ),11.4,75.8,18.0909090909091,12.2866666666667,English,standard_omission
+mcmurtrie_2026_conspiracy,"Belief in conspiracy theories, 16 items (Williams et al.)",16.8125,109,17.6,12.3997252747253,English,standard_omission
 meco_l1_comprehension,"MECO L1 (Multilingual Eye-movement Corpus, first-language reading task): yes/no comprehension questions",5.23305084745763,28.8898305084746,8,-3.4,"Basque,Chinese,Danish,Dutch,English,Estonian,Finnish,German,German; Hindi; English; Chinese; Norwegian; Portuguese; Italian; Finnish; Hebrew; Russian; Dutch; Icelandic; Turkish; Greek; Estonian; Spanish; Serbian; Basque; Korean; Danish,German; Hindi; English; Spanish; Chinese; Norwegian; Portuguese; Italian; Finnish; Hebrew; Russian; Dutch; Icelandic; Turkish; Estonian; Greek; Serbian; Basque; Korean; Danish,German; Hindi; English; Spanish; Chinese; Norwegian; Portuguese; Italian; Finnish; Hebrew; Russian; Greek; Icelandic; Dutch; Estonian; Serbian; Basque; Korean; Danish,German; Hindi; English; Spanish; Chinese; Norwegian; Portuguese; Italian; Finnish; Hebrew; Russian; Icelandic; Dutch; Estonian; Greek; Turkish; Serbian; Korean; Danish,German; Hindi; English; Spanish; Chinese; Norwegian; Portuguese; Italian; Finnish; Hebrew; Russian; Icelandic; Turkish; Dutch; Estonian; Serbian; Basque; Korean; Danish,German; Hindi; English; Spanish; Chinese; Norwegian; Portuguese; Italian; Finnish; Hebrew; Russian; Icelandic; Turkish; Dutch; Greek; Serbian; Basque; Korean; Danish,German; Hindi; English; Spanish; Chinese; Norwegian; Portuguese; Italian; Finnish; Russian; Greek; Icelandic; Turkish; Dutch; Estonian; Serbian; Basque; Korean; Danish,German; Hindi; English; Spanish; Chinese; Norwegian; Portuguese; Italian; Finnish; Turkish; Icelandic; Greek; Estonian; Dutch; Serbian; Basque; Korean; Danish,Greek,Hebrew,Hindi,Icelandic,Italian,Korean,Norwegian,Portuguese,Russian,Serbian,Spanish,Turkish",table
 mede_2025_clim_emotions,"Emotions about climate change (TISP core questionnaire, block CLIM_EMO)",1,8.22222222222222,5.8,NA,English; Albanian; Egyptian Arabic; Modern Arabic; Standard Arabic; Bengali; Bulgarian; Czech; Danish; Dutch; Filipino; Finnish; French; Georgian; German; Greek; Hebrew; Hungarian; Indonesian; Italian; Japanese; Kazakh; Korean; Mandarin (simplified); Mandarin (traditional); Norwegian; Polish; Portuguese; Romanian; Russian; Serbian; Slovak; Slovenian; Spanish; Swedish; Turkish; Ukrainian,table
 mede_2025_clim_polsupport,"Support for environmental policies (TISP core questionnaire, block CLIM_POLSUPPORT)",8.6,55.6,9.66666666666667,NA,English; Albanian; Egyptian Arabic; Modern Arabic; Standard Arabic; Bengali; Bulgarian; Czech; Danish; Dutch; Filipino; Finnish; French; Georgian; German; Greek; Hebrew; Hungarian; Indonesian; Italian; Japanese; Kazakh; Korean; Mandarin (simplified); Mandarin (traditional); Norwegian; Polish; Portuguese; Romanian; Russian; Serbian; Slovak; Slovenian; Spanish; Swedish; Turkish; Ukrainian,table
@@ -1936,6 +1942,13 @@ mhscdc_fried_2020_procrastination,EMA Procrastination scale,11.8,59.4,21.8,NA,un
 mhscdc_fried_2020_se,General Self-Efficacy Scale (Schwarzer & Jerusalem 1995),12.4,65,13.25,7.55818181818182,English,standard_omission
 mhscdc_fried_2020_smartphone,"Smartphone Addiction Scale - Short Version (Kwon, Kim, Cho & Yang 2013)",12.0975609756098,69.0365853658537,12.890243902439,8.18,English,standard_omission
 mhscdc_fried_2020_tired,EMA Tiredness Scale,6.5,34.2,17,NA,unknown,unestablished
+michalski_2026_conspiracy_s1,"Generic Conspiracist Beliefs Scale, five items (Brotherton, French & Pickering 2013)",14.8,95.6,8,NA,Polish,table
+michalski_2026_conspiracy_s2,"Generic Conspiracist Beliefs Scale, five items (Brotherton, French & Pickering 2013)",14.8,95.6,9,NA,Polish,table
+michalski_2026_dictatorship_s1,Dictatorship Endorsement Scale (Michalski et al. 2026),14.8571428571429,88.2857142857143,9,NA,Polish,table
+michalski_2026_dictatorship_s2,Dictatorship Endorsement Scale (Michalski et al. 2026),15.6,91.6,9,NA,Polish,table
+michalski_2026_poland_democratic_state,Poland as a Democratic State Scale (Michalski et al. 2026),13.375,91.25,9,NA,Polish,table
+michalski_2026_polknow_s1,Political knowledge test (Michalski et al. 2026),15.0833333333333,101.25,28.8958333333333,NA,Polish,table
+michalski_2026_polknow_s2,Political knowledge test (Michalski et al. 2026),17,108.9,24.8,NA,Polish,table
 midorikawa_2021_fcv19s,Fear of COVID-19 Scale (FCV-19S),9.71428571428571,62.4285714285714,14,NA,Japanese,table
 miedema_2023_ecs40,"Economic Coercion Scale (ECS) item pool, 40 lifetime-experience items (basis of the ECS-36 and ECS-20)",17.25,94.525,3.5,NA,Bengali,table
 mifsud_2023_worldviews,Worldview vignettes (Mifsud & Sammut 2023),43.8,238.2,5.2,7.00809523809524,English,standard_omission
@@ -2007,7 +2020,6 @@ mpsycho_asti,Data from a scale assessing wisdom,8.72,44.28,11,NA,unknown,unestab
 mpsycho_avlancheprep,"Preparedness items from the out-of-bounds skiing survey (Haegeli, Gunn, & Haider, 2012)",4.8125,32.8125,31.875,6.41666666666667,English,standard_omission
 mpsycho_ceaq,Children responding to empathy scale,10.75,51.125,11.6666666666667,NA,unknown,unestablished
 mpsycho_condom,Condom usage scale,6,33.8333333333333,11,NA,unknown,unestablished
-mpsycho_lakes,Child-focused response to challenge scale,1.3125,21.3125,4.33035714285714,NA,unknown,unestablished
 mpsycho_learnemo,Learning-related emotions for children learning mathematics,3,18.2,5.06666666666667,NA,unknown,unestablished
 mpsycho_rmotivation,Motivation for working on open-source software,8.63888888888889,46.7222222222222,6.5,NA,unknown,unestablished
 mpsycho_rogers_ocd,YaleBrown Obsessive Compulsive Scale - self-report (Y-BOCS-SR),21,124.7,49.26,NA,unknown,unestablished
@@ -2971,6 +2983,8 @@ stolz_2015_death_attitudes,"Attitudes towards death and euthanasia (6 items; Sto
 stoyel_2021_neg_affect,"Positive and Negative Affect Schedule (PANAS), Negative Affect items",1,7,8.4,8.4,English,standard_omission
 stoyel_2021_pos_affect,"Positive and Negative Affect Schedule (PANAS), Positive Affect items",1,7.8,8.4,20.2,English,standard_omission
 stoyel_2021_social_modeling,Modelled behaviours questions (study-developed; Stoyel et al.),11.5714285714286,67.5714285714286,2,7.69882352941177,English,standard_omission
+strakeljahn_2026_ajourney,"A-JOURNEY questionnaire, candidate items",6.70093457943925,36.0560747663551,13,-3.4,German,table
+strakeljahn_2026_dass21,Depression Anxiety Stress Scales (DASS-21),9.66666666666667,50.5238095238095,45.25,NA,German,table
 strohacker_2024_arms_readiness,"Acute Readiness Monitoring Scale (ARMS), shortened 10-item version",4.3,22.5,6.28571428571429,6.62,English,standard_omission
 strojny_2026_gmi,"Gaming Motivation Inventory (GMI), Polish version",7.36363636363636,43.0454545454545,8.57142857142857,6.41666666666667,Polish,table
 su_2024_gad7,"Generalized Anxiety Disorder 7-item scale (GAD-7), Chinese version",6.42857142857143,37.7142857142857,2,6.705,Chinese,table
@@ -3106,6 +3120,7 @@ tian_2021_app_ease_of_use,"Tian, Shi & Cheng (2021) mobile travel app engagement
 tian_2021_app_purchase_intention,"Tian, Shi & Cheng (2021) mobile travel app engagement questionnaire (S1 File, Appendix A)",11,67.6666666666667,7.4,8.75666666666667,English,standard_omission
 tian_2021_app_ui_attractiveness,"Tian, Shi & Cheng (2021) mobile travel app engagement questionnaire (S1 File, Appendix A)",9.66666666666667,60.3333333333333,7.4,9.55,English,standard_omission
 to_2018_smartbuilding_features,"Importance of smart and sustainable building features, questionnaire of To et al. (2018)",8.05882352941176,52.4117647058824,11.4,10.2088888888889,English,table
+tobel_2026_spi,Simulative Profile Index (SPI),11.3619047619048,73.9428571428571,25.047619047619,9.375,English,standard_omission
 tolomeo_2026_icar16,"ICAR-16 sample test, Italian adaptation (Tolomeo, Ceraudo, Balducci & Liuzza 2026)",1,2,2.43137254901961,-3.4,Italian,table
 tomioka_2022_srh_future_needs,"Survey for Nurses: Adolescents and Young Adults with Cancer (Tomioka et al. 2022), Section IV Q9 - future needs for sexual and reproductive support",3.14285714285714,26.2857142857143,2,13.1133333333333,Japanese,table
 tomioka_2022_srh_importance,"Survey for Nurses: Adolescents and Young Adults with Cancer, Section IV (Support for sexual and reproductive issues), Questions 1-2: importance of explaining sexual and reproductive effects",24.5,160.5,7.33333333333333,14.4966923076923,Japanese,table
@@ -3406,6 +3421,8 @@ yuan_2026_sportstourism_staff,Survey on factors in the integration of sports and
 yuan_2026_sportstourism_technology,Survey on factors in the integration of sports and tourism (Yuan et al. 2026),16.8,113.4,4.14285714285714,14.3128571428571,Chinese,table
 zaehl2023_twq_commitment,"Teamwork Quality (TWQ) questionnaire (Hoegl & Gemuenden, 2001) - Commitment (COMT) facet",11.75,65.5,2,7.00954545454545,German,table
 zaehl2023_twq_support,"Teamwork Quality (TWQ) questionnaire (Hoegl & Gemuenden, 2001) - Mutual Support (SPRT) facet",9.66666666666667,67.3333333333333,2,9.95346153846154,German,table
+zajdler_2026_interest,"Trivia statements, interest rating (Zajdler et al. 2026)",9.18333333333333,53.7466666666667,7.66666666666667,7.36857142857143,English,standard_omission
+zajdler_2026_truth,"Trivia statements, truth rating (Zajdler et al. 2026)",9.18333333333333,53.7466666666667,6.5,7.36857142857143,English,standard_omission
 zamzuri_2021_rpap_attitude,"Risk Perception, Attitude and Practice (RPAP) questionnaire on dengue infection, Attitude domain (initial 35-item version, items E1-E10)",17.3,102,5.375,NA,English; Malay,table
 zamzuri_2021_rpap_practice,"Risk Perception, Attitude and Practice (RPAP) questionnaire on dengue infection: Practice domain",10.1538461538462,61.5384615384615,5.375,NA,English; Malay,table
 zamzuri_2021_rpap_risk_perception,"Risk Perception, Attitude and Practice (RPAP) questionnaire on dengue infection: Risk Perception domain",17.5,91.4166666666667,5.375,NA,English; Malay,table

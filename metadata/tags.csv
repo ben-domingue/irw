@@ -851,14 +851,6 @@ audit_brummerhoffman_2021,Adult (18+),NA,Clinical,Affective/mental health,Survey
 audretsch_2021_entrepreneurial_ecosystems,NA,NA,Workplace,NA,Survey/questionnaire,Likert Scale/selected response,NA,NA
 auerswald_2024_online_learning,Adult (18+),NA,Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ger,Four author-developed items on the switch to online-only university teaching during COVID-1
 austin_2021_media_literacy,NA,NA,NA,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,News media literacy
-autism_blotner_2025_s1_aq,Adult (18+),NA,"Internet-based, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,ger,Autism Quotient
-autism_blotner_2025_s1_bes,Adult (18+),NA,"Internet-based, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,ger,Basic Empathy Scale
-autism_blotner_2025_s1_tactics,Adult (18+),NA,"Internet-based, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,ger,Two-Dimensional Machiavellianism Scale
-autism_blotner_2025_s1_views,Adult (18+),NA,"Internet-based, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,ger,Two-Dimensional Machiavellianism Scale
-autism_blotner_2025_s2_acme,Adult (18+),NA,"Internet-based, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,ger,Affective and Cognitive Measure of Empathy
-autism_blotner_2025_s2_aq,Adult (18+),NA,"Internet-based, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,ger,Autism Quotient
-autism_blotner_2025_s2_ffmi,Adult (18+),NA,"Internet-based, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,ger,Five-Factor Machiavellianism Inventory
-autism_blotner_2025_s2_qcae,Adult (18+),NA,"Internet-based, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,ger,Cognitive and Affective Empathy
 autonomysupport_mokken,Child (<18y),NA,Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,dut,Autonomy support ratings of teachers by students
 avci_2024_aktif_gir_yonel,Adult (18+),NA,NA,NA,Survey/questionnaire,Likert Scale/selected response,tur,NA
 avci_2024_bagmsz_gir_yonel,Adult (18+),NA,Workplace,NA,Survey/questionnaire,NA,tur,NA
@@ -1460,13 +1452,6 @@ blaszyk_2023_tipi,Adult (18+),NA,"Targeted/specific, Workplace",Personality,Surv
 bled_2021_imagery_phenomenology,Adult (18+),NA,Targeted/specific,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,fre,Phenomenological characteristics of visual mental representations
 bled_2021_imagery_use,Adult (18+),NA,Targeted/specific,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,fre,Use of visual mental representations across everyday situations
 blom_2019_sf36,Adult (18+),NA,Targeted/specific,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,nor,"SF-36 health survey, 35 of 36 items"
-blotner_2023_sd4_germany,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,ger,"Short Dark Tetrad (SD4): Machiavellianism, narcissism, psychopathy, sadism"
-blotner_2023_sd4_usa,NA,NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,eng,"Short Dark Tetrad (SD4): Machiavellianism, narcissism, psychopathy, sadism"
-blotner_2026_bes,Adult (18+),NA,Educational,Personality,Survey/questionnaire,Likert Scale/selected response,ger,Basic Empathy Scale: affective (11 items) and cognitive (9 items) empathy
-blotner_2026_hexaco60,Adult (18+),NA,"Educational, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,ger,"HEXACO-60 personality domains (honesty-humility, emotionality, extraversion, agreeableness, conscientiousness, openness; 10 items each)"
-blotner_2026_lsrp,Adult (18+),NA,Educational,Personality,Survey/questionnaire,Likert Scale/selected response,ger,Levenson Self-Report Psychopathy Scale: primary (16 items) and secondary (10 items) psychopathy
-blotner_2026_people_pleasing,Adult (18+),NA,"Educational, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,ger,"People pleasing: Responsibility, Neglect of Own Needs, Others' Expectations (15-item development pool, 10 retained)"
-blotner_2026_svo,Adult (18+),NA,Educational,Behavioral,Survey/questionnaire,Likert Scale/selected response,ger,"Social Value Orientation Slider Measure (6 items, nine ordered own/other payoff allocations each)"
 blum_2018_imak_bin,Mixed,"Early (<6y), Adolescent (12-18y)","General/non-specific, Internet-based",Cognitive/educational,Test,Likert Scale/selected response,"ger, eng, spa",Binary Correctness Scoring of Analogical Reasoning Items
 blumel_2018_mrs,Adult (18+),NA,NA,"Affective/mental health, Physical health/functioning",Survey/questionnaire,Likert Scale/selected response,spa,Menopause Rating Scale (MRS)
 bocheva_2025_gabor,Adult (18+),NA,General/non-specific,Cognitive/educational,Test,Likert Scale/selected response,eng,Perceptual decision: orientation discrimination
@@ -1913,6 +1898,9 @@ carballo_2026_sl,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,
 carballo_2026_tc,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,spa,TC (code not expanded in the deposit)
 carbone_2026_fakenews_share,Adult (18+),NA,Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ita,Intention to share news items on social media
 carbone_2026_fakenews_truth,Adult (18+),NA,Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ita,Perceived truthfulness of news items
+cardillo_2026_aap,Adult (18+),NA,"Internet-based, Representative",Behavioral,Survey/questionnaire,Likert Scale/selected response,eng,Participation in arts and aesthetic activities
+cardillo_2026_afs,Adult (18+),NA,"Internet-based, Representative",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Self-reported knowledge of art history (aesthetic fluency)
+cardillo_2026_area,Adult (18+),NA,"Internet-based, Representative",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Responsiveness to art and beauty (AReA)
 caretto_2026_rmeq,Adult (18+),NA,Clinical,Behavioral,Survey/questionnaire,Likert Scale/selected response,ita,"Morningness-Eveningness Questionnaire, reduced form (rMEQ)"
 caretto_2026_seasonality,Adult (18+),NA,Clinical,Behavioral,Survey/questionnaire,Likert Scale/selected response,ita,"Seasonality of appetite, energy and weight"
 carignano_2016_forest,Adult (18+),NA,NA,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,por,"Values given to forests, 12 statements: material and non-material"
@@ -2643,6 +2631,12 @@ cordero_2026_hyperbolic_discounting,Adult (18+),NA,Educational,Opinion/attitude,
 cordero_2026_perceived_risk,Adult (18+),NA,Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,spa,Perceived risk of electric vehicles
 cordero_2026_social_influence,Adult (18+),NA,Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,spa,Social influence on using electric vehicles
 cordero_2026_use_intention,Adult (18+),NA,Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,spa,Intention to use electric transportation
+cordonier_2026_cmq,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,fre,Conspiracy mentality
+cordonier_2026_cmq_experiment,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,fre,Conspiracy mentality
+cordonier_2026_crt,Adult (18+),NA,"Internet-based, Representative",Cognitive/educational,Test,Constructed Response,fre,Analytical thinking (cognitive reflection)
+cordonier_2026_new_age,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,fre,New Age beliefs
+cordonier_2026_paranormal,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,fre,Paranormal beliefs
+cordonier_2026_trust,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,fre,Trust in institutions
 cordova2019_clinical_edu_environment,NA,NA,Educational,NA,Survey/questionnaire,Likert Scale/selected response,spa,NA
 cordova_2026_self_efficacy,Adult (18+),NA,Workplace,Personality,Survey/questionnaire,Likert Scale/selected response,spa,Professional self-efficacy
 cordova_2026_who5,Adult (18+),NA,Workplace,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,spa,Well-being (WHO-5 adaptation)
@@ -4665,6 +4659,14 @@ gori_2021_dsq40,Adult (18+),NA,"General/non-specific, Internet-based",Personalit
 gori_2021_iesr,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,ita,Impact of Event Scale-Revised (IES-R)
 gori_2021_tipi,Adult (18+),NA,"General/non-specific, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,ita,Ten Item Personality Inventory (I-TIPI)
 gottfried_2019_bdi2,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,cze,"Depression, Beck Depression Inventory-II"
+gouletpelletier_2025_doubts,Mixed,Adolescent (12-18y),"Educational, General/non-specific",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Doubts about actions (Frost Multidimensional Perfectionism Scale)
+gouletpelletier_2025_dt_emotions,Mixed,Adolescent (12-18y),"Educational, General/non-specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Emotions felt during divergent thinking tasks
+gouletpelletier_2025_dt_fluency,Mixed,Adolescent (12-18y),"Educational, General/non-specific",Cognitive/educational,Test,Constructed Response,eng,Divergent thinking fluency (classic and emotional prompts)
+gouletpelletier_2025_dt_originality,Mixed,Adolescent (12-18y),"Educational, General/non-specific",Cognitive/educational,Observational rating,Constructed Response,eng,"Divergent thinking originality, rated by two judges (snapshot scoring)"
+gouletpelletier_2025_dt_strategies,Mixed,Adolescent (12-18y),"Educational, General/non-specific","Behavioral, Cognitive/educational",Survey/questionnaire,Likert Scale/selected response,eng,Strategies used during divergent thinking tasks
+gouletpelletier_2025_dt_thoughts,Mixed,Adolescent (12-18y),"Educational, General/non-specific","Affective/mental health, Cognitive/educational",Survey/questionnaire,Likert Scale/selected response,eng,Focus and feelings during divergent thinking tasks
+gouletpelletier_2025_iri,Mixed,Adolescent (12-18y),"Educational, General/non-specific",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Interpersonal Reactivity Index (IRI)
+gouletpelletier_2025_mistakes,Mixed,Adolescent (12-18y),"Educational, General/non-specific",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Concern over mistakes (Frost Multidimensional Perfectionism Scale)
 gps_vangsness_2019,Adult (18+),NA,Educational,Behavioral,Survey/questionnaire,Likert Scale/selected response,eng,Lay’s General Procrastination Scale
 gpt4mcq_young_2025,Adult (18+),NA,Educational,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,ChatGPT-4 Multiple-choice item
 grace_2011_cricket_song_preference,Not applicable (non-person),NA,Animal,Behavioral,Test,NA,NA,"Song preference in female crickets, choice between two pulse rates, 6 trials"
@@ -6222,6 +6224,7 @@ javadizadeh_2022_service_quality,Adult (18+),NA,Workplace,Opinion/attitude,Surve
 javadizadeh_2022_staffing,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Staffing
 javadizadeh_2022_training,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Training
 javadizadeh_2022_trust,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Trust
+javelle_2026_bfi2s,Adult (18+),NA,"Internet-based, Targeted/specific",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Big Five personality traits (BFI-2-S)
 jaya_2025_robot_info_adoption,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Info adoption
 jaya_2025_robot_info_credibility,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Info credibility
 jaya_2025_robot_info_quality,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ind,Info quality
@@ -7063,6 +7066,26 @@ kuyu_2026_scs,Adult (18+),NA,General/non-specific,Personality,Survey/questionnai
 laakasuo_2017_moral_dilemmas,Mixed,NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,NA,Moral dilemma judgments
 laakasuo_2017_sdo16,Mixed,NA,General/non-specific,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,NA,Social Dominance Orientation scale (SDO-16)
 laakasuo_2017_tdds,Mixed,NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,NA,Three Domain Disgust Scale (TDDS)
+lacko_2026_d1_alss,Adult (18+),NA,"Educational, General/non-specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,cze,Academic life satisfaction
+lacko_2026_d1_brs,Adult (18+),NA,"Educational, General/non-specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,cze,Bayesian racism (belief that using ethnic stereotypes is rational)
+lacko_2026_d2_bfi2_conscientiousness,Adult (18+),NA,"Educational, General/non-specific",Personality,Survey/questionnaire,Likert Scale/selected response,cze,"Conscientiousness (three BFI-2 items), honest and job-applicant instructions"
+lacko_2026_d3_bfi2s,Adult (18+),NA,"General/non-specific, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,cze,"Big Five Inventory-2 Short Form (BFI-2-S), Czech"
+lacko_2026_d3_dirty_dozen,Adult (18+),NA,"General/non-specific, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,cze,Dark Triad (Dirty Dozen)
+lacko_2026_d3_mcsds,Adult (18+),NA,"General/non-specific, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,cze,"Social desirability (Marlowe-Crowne, 13 items)"
+lacko_2026_d3_modern_racism,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,cze,Modern racism
+lacko_2026_d3_new_prejudice,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,cze,Prejudice toward ethnic minorities (New Prejudice Scale)
+lacko_2026_d3_rwa,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,cze,Right-wing authoritarianism (RWA short form)
+lacko_2026_d3_sdo,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,cze,Social dominance orientation (SDO7 short form)
+lacko_2026_d3_social_cohesion,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,cze,Neighbourhood social cohesion and trust
+lacko_2026_d3_swemwbs,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,cze,Mental wellbeing (SWEMWBS)
+lacko_2026_d3_swls,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,cze,Life satisfaction (SWLS)
+lacko_2026_d4_bfi2s,Adult (18+),NA,"Educational, General/non-specific",Personality,Survey/questionnaire,Likert Scale/selected response,cze,"Big Five Inventory-2 Short Form (BFI-2-S), Czech"
+lacko_2026_d4_pid5bfm,Adult (18+),NA,"Educational, General/non-specific",Personality,Survey/questionnaire,Likert Scale/selected response,cze,Maladaptive personality traits (PID5BF+M)
+lacko_2026_d5_cfs,Adult (18+),NA,"General/non-specific, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,slo,Cognitive flexibility (Martin & Rubin scale)
+lacko_2026_d6_atrs,Adult (18+),NA,"Educational, General/non-specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,slo,Anti-Roma attitudes (blatant stereotyping)
+lacko_2026_d6_cds,Adult (18+),NA,"Educational, General/non-specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,slo,Cultural deprovincialisation
+lacko_2026_d6_cfs,Adult (18+),NA,"Educational, General/non-specific",Personality,Survey/questionnaire,Likert Scale/selected response,slo,Cognitive flexibility (Martin & Rubin scale)
+lacko_2026_d6_tolerance,Adult (18+),NA,"Educational, General/non-specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,slo,Tolerance of difference
 lai_2023_parent_relation_father,Child (<18y),"Child (6-12y), Adolescent (12-18y)",Educational,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 lai_2023_parent_relation_mother,Child (<18y),"Child (6-12y), Adolescent (12-18y)","Educational, Program-based",NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
 lai_2023_peer_relationship,Child (<18y),"Child (6-12y), Adolescent (12-18y)",Educational,NA,Survey/questionnaire,Likert Scale/selected response,chi,NA
@@ -8487,6 +8510,16 @@ mclean_2022_pals,NA,NA,Educational,"Behavioral, Opinion/attitude",Survey/questio
 mclean_2022_psps,NA,NA,Educational,Personality,Survey/questionnaire,Likert Scale/selected response,eng,Perfectionistic Self-Presentation Scale - short form
 mclean_2022_rses,NA,NA,Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Rosenberg Self-Esteem Scale (RSES)
 mcmi_mokken,Adult (18+),NA,Clinical,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,dut,Million clinical multiaxial inventory
+mcmurtrie_2026_aot,Adult (18+),NA,"General/non-specific, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Actively open-minded thinking
+mcmurtrie_2026_closure,Adult (18+),NA,"General/non-specific, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Need for closure
+mcmurtrie_2026_cmq,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Conspiracy mentality
+mcmurtrie_2026_connectedness,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Social connectedness
+mcmurtrie_2026_conspiracy,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Belief in specific conspiracy theories
+mcmurtrie_2026_dichotomous,Adult (18+),NA,"General/non-specific, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,eng,Dichotomous thinking
+mcmurtrie_2026_discontent,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Societal discontent
+mcmurtrie_2026_loneliness,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Loneliness
+mcmurtrie_2026_paranoia,Adult (18+),NA,"General/non-specific, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,Paranoia
+mcmurtrie_2026_precarity,Adult (18+),NA,"General/non-specific, Internet-based",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Financial strain
 mealor_2016_scsq,Mixed,NA,"Educational, General/non-specific","Cognitive/educational, Personality",Survey/questionnaire,Likert Scale/selected response,eng,Sussex Cognitive Styles Questionnaire (SCSQ)
 meco_l1_comprehension,Adult (18+),NA,Educational,Cognitive/educational,Test,Likert Scale/selected response,"dut, est, eng, fin, ger, gre, heb, ita, kor, nor, rus, spa, tur, baq, por, chi, dan, hin, ice, srp",Reading comprehension
 mede_2025_clim_emotions,Adult (18+),NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,NA,NA
@@ -8696,6 +8729,16 @@ mhscdc_fried_2020_ps,Adult (18+),NA,"Educational, Internet-based",Affective/ment
 mhscdc_fried_2020_se,Adult (18+),NA,"Educational, Internet-based",Personality,Survey/questionnaire,Likert Scale/selected response,eng,General Self-Efficacy Scale (GSE)
 mhscdc_fried_2020_smartphone,Adult (18+),NA,"Educational, Internet-based",Behavioral,Survey/questionnaire,Likert Scale/selected response,eng,EMA Smartphone Scale
 mhscdc_fried_2020_tired,Adult (18+),NA,"Educational, Internet-based",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,eng,EMA Tiredness Scale
+michalski_2026_conspiracy_s1,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,pol,Generic conspiracy beliefs
+michalski_2026_conspiracy_s2,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,pol,Generic conspiracy beliefs
+michalski_2026_democracy_support,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,pol,Support for democracy
+michalski_2026_dictatorship_s1,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,pol,Endorsement of dictatorship
+michalski_2026_dictatorship_s2,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,pol,Endorsement of dictatorship
+michalski_2026_national_identification,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,pol,National identification
+michalski_2026_national_narcissism,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,pol,National (collective) narcissism
+michalski_2026_poland_democratic_state,Adult (18+),NA,"Internet-based, Representative",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,pol,Perception of Poland as a democratic state
+michalski_2026_polknow_s1,Adult (18+),NA,"Internet-based, Representative",Cognitive/educational,Test,Likert Scale/selected response,pol,Knowledge of the Polish political system
+michalski_2026_polknow_s2,Adult (18+),NA,"Internet-based, Representative",Cognitive/educational,Test,Likert Scale/selected response,pol,Knowledge of the Polish political system
 michel_2024_bsi,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,NA,Brief Symptom Inventory (BSI-53)
 midorikawa_2021_fcv19s,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,jpn,Fear of COVID-19 Scale (FCV-19S)
 miedema_2023_ecs40,NA,NA,NA,NA,Survey/questionnaire,Likert Scale/selected response,ben,NA
@@ -12640,6 +12683,11 @@ stoyel_2021_social_modeling,Adult (18+),NA,Targeted/specific,Opinion/attitude,Su
 stoyel_2021_sociocult_info,NA,NA,Program-based,NA,Survey/questionnaire,Likert Scale/selected response,eng,NA
 stoyel_2021_sociocult_pressure,NA,NA,NA,NA,Survey/questionnaire,Likert Scale/selected response,eng,NA
 stoyel_2021_tv_internalization,NA,NA,"Internet-based, Program-based",NA,Survey/questionnaire,Likert Scale/selected response,eng,NA
+strakeljahn_2026_ajourney,Adult (18+),NA,Targeted/specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,ger,Trans-related stressors and resilience
+strakeljahn_2026_dass21,Adult (18+),NA,Targeted/specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,ger,"Depression, anxiety and stress"
+strakeljahn_2026_sfq,Adult (18+),NA,Targeted/specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,ger,Social functioning
+strakeljahn_2026_ssev,Adult (18+),NA,Targeted/specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,ger,Suicidal thoughts and behaviour
+strakeljahn_2026_wemwbs,Adult (18+),NA,Targeted/specific,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,ger,Mental well-being
 stress_deboeck2012,Mixed,NA,General/non-specific,"Affective/mental health, Cognitive/educational",Survey/questionnaire,Likert Scale/selected response,eng,Tree-Based Item Response Models of the GLMM Family
 stripp_2021_spnq,Adult (18+),NA,Internet-based,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,dan,Spiritual needs
 stripp_2021_who5,Adult (18+),NA,Internet-based,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,dan,Well-being (WHO-5)
@@ -13231,6 +13279,7 @@ to_2018_smartbuilding_intention,Adult (18+),NA,Workplace,Opinion/attitude,Survey
 to_2018_smartbuilding_job_relevance,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,NA,"Job relevance, smart building technologies"
 to_2018_smartbuilding_norms,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,NA,"Subjective norm, smart building technologies"
 to_2018_smartbuilding_usefulness,Adult (18+),NA,Workplace,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,NA,"Perceived usefulness, smart building technologies"
+tobel_2026_spi,Adult (18+),NA,"General/non-specific, Internet-based",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,"Vividness, complexity and control of mental imagery"
 todor_2020_ikdc,NA,NA,Clinical,NA,Survey/questionnaire,Likert Scale/selected response,rum,NA
 toledanotoledano_2018_anxiety,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,spa,21-item anxiety inventory
 toledanotoledano_2018_bdi2,Adult (18+),NA,"Clinical, Targeted/specific",Affective/mental health,Survey/questionnaire,Likert Scale/selected response,spa,Beck Depression Inventory-II (BDI-II)
@@ -13822,6 +13871,8 @@ vocabulary_iq_survey,Mixed,NA,Internet-based,Personality,Survey/questionnaire,Li
 vogel_2024_attribute_valence_s3,Adult (18+),NA,General/non-specific,NA,Survey/questionnaire,Likert Scale/selected response,ger,Emotional valence of citizen attributes (Study 3)
 vogel_2024_citizen_attributes_s2,Adult (18+),NA,General/non-specific,NA,Survey/questionnaire,Likert Scale/selected response,ger,Implicit citizenship theories: adjective fit (Study 2)
 vogel_2024_citizen_attributes_s3,Adult (18+),NA,General/non-specific,NA,Survey/questionnaire,Likert Scale/selected response,ger,Implicit citizenship theories: adjective fit (Study 3)
+vollbracht_2026_hexaco_likert,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Likert Scale/selected response,ger,HEXACO personality traits
+vollbracht_2026_hexaco_vas,Adult (18+),NA,General/non-specific,Personality,Survey/questionnaire,Slider/continuous,ger,HEXACO personality traits
 vollbracht_et_al_2026_ambulatory_assessment,Adult (18+),NA,General/non-specific,Affective/mental health,Survey/questionnaire,Mixed,eng,Psychometric properties in ambulatory assessment
 vonborck_2026_kidkindl_selfesteem,Child (<18y),Child (6-12y),Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,NA,Self-esteem
 vonborck_2026_ppasc,Child (<18y),Child (6-12y),Educational,Physical health/functioning,Survey/questionnaire,Likert Scale/selected response,NA,Perceived physical ability
@@ -14101,6 +14152,8 @@ weinhandl_2026_ai_school_si,Mixed,Adolescent (12-18y),Educational,Opinion/attitu
 weinhandl_2026_ai_school_ub,Mixed,Adolescent (12-18y),Educational,Behavioral,Survey/questionnaire,Likert Scale/selected response,ger,"Use of AI, 3 items"
 weinhandl_2026_ai_school_valu,Mixed,Adolescent (12-18y),Educational,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,ger,"Perceived value of AI for learning, 4 items"
 weinhandl_2026_ai_school_zyn,Mixed,Adolescent (12-18y),Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,ger,"Value of and interest in school (cynicism items, worded positively), 4 items"
+weiss_2026_hexaco60,Adult (18+),NA,"Clinical, Targeted/specific",Personality,Survey/questionnaire,Likert Scale/selected response,ger,HEXACO personality traits
+weiss_2026_pid5sf,Adult (18+),NA,"Clinical, Targeted/specific","Affective/mental health, Personality",Survey/questionnaire,Likert Scale/selected response,ger,Maladaptive personality traits (PID-5)
 wekker_2018_mfsq,NA,NA,Clinical,NA,Survey/questionnaire,Likert Scale/selected response,dut,NA
 welcome_2018_arhq,Adult (18+),NA,Educational,Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Adult Reading History Questionnaire (ARHQ)
 wellbeing_kocar_2025_ls,NA,NA,Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,tur,Life satisfaction
@@ -14909,6 +14962,8 @@ zaheer_2026_purchase_intention,Adult (18+),NA,Internet-based,Opinion/attitude,Su
 zaheer_2026_trust_in_influencer,Adult (18+),NA,Internet-based,Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Trust in influencer
 zahra_2026_driving_anger,Adult (18+),NA,Internet-based,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,ind,"Driving anger, Driving Anger Scale short form (14 items), motorcycle riders"
 zahra_2026_verbal_aggression,Adult (18+),NA,Internet-based,Behavioral,Survey/questionnaire,Likert Scale/selected response,ind,Verbal aggressive expression while riding
+zajdler_2026_interest,Adult (18+),NA,"Internet-based, Targeted/specific",Opinion/attitude,Survey/questionnaire,Likert Scale/selected response,eng,Interest in trivia statements
+zajdler_2026_truth,Adult (18+),NA,"Internet-based, Targeted/specific",Cognitive/educational,Survey/questionnaire,Likert Scale/selected response,eng,Judged truth of trivia statements (truth effect)
 zambrano_2011_faces,Child (<18y),NA,Educational,Affective/mental health,Survey/questionnaire,Likert Scale/selected response,spa,"Family cohesion and adaptability (FACES, 20 items)"
 zamzuri_2021_rpap_attitude,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,"eng, may",NA
 zamzuri_2021_rpap_practice,NA,NA,Internet-based,NA,Survey/questionnaire,Likert Scale/selected response,"eng, may",NA
