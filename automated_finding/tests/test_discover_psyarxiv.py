@@ -162,6 +162,23 @@ class Ledger(Dir):
         self.assertIn("qqqqq", str(e.exception))
 
 
+class OsfRefusal(Dir):
+    def test_refused_osf_deposit_waits_for_a_local_run(self):
+        with mock.patch.object(px, "_osf_refuses", True), \
+                mock.patch.object(px.bu, "_landing_url", lambda u: "https://osf.io/abcde/"), \
+                mock.patch.object(px.reserved, "is_reserved", lambda *a: False):
+            r = px.open_deposit("https://doi.org/10.17605/OSF.IO/ABCDE", lambda d, u: False)
+        self.assertEqual(r["flag"], "needs_local")
+        self.assertFalse(px.due({"flag": "needs_local", "tries": "1", "last_tried": "2026-12-01"}, DAY))
+
+    def test_pending_fetches_only_those(self):
+        px.write_csv(px.SEEN, px.SEEN_COLS, [{"id": i, "has_data": 1, "flag": f, "last_tried": "2026-12-30", "tries": 1}
+                                             for i, f in (("aaaaa", "good"), ("bbbbb", "needs_local"))])
+        with mock.patch.object(px, "api_get", lambda u: {**paper("bbbbb"), "dataLinks": ["https://osf.io/z"]}):
+            px.fetch("", "", DAY, pending=True)
+        self.assertEqual([p["id"] for p in px.read_jsonl(px.RUN / "papers.jsonl")], ["bbbbb"])
+
+
 class Pacing(unittest.TestCase):
     def test_429_is_waited_out(self):
         answers = [mock.Mock(status_code=429, headers={"Retry-After": "7"}), mock.Mock(status_code=200)]

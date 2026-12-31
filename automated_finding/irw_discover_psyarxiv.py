@@ -5,7 +5,7 @@ posted after 2026-12-03. This reads PsyArXiv's own API (docs:
 https://www.psyarxiv.org/api), which needs no key and gives each preprint's
 declared data links.
 
-    python irw_discover_psyarxiv.py fetch  [--days 7 | --from D --to D]
+    python irw_discover_psyarxiv.py fetch  [--days 7 | --from D --to D | --pending]
     python irw_discover_psyarxiv.py triage [--max-minutes 40]
     python irw_discover_psyarxiv.py verdicts runs/psyarxiv/verdicts.txt
     python irw_discover_psyarxiv.py build
@@ -77,10 +77,13 @@ LEAD_COLS = ["found", "id", "title", "first_posted", "deposit", "flag", "data_fi
              "verdict", "verdict_reason", "ben_verdict", "ben_note"]
 
 # Best first: the flag kept for a deposit is the best of its files.
-RANK = ["good", "human_assistance", "pii_suspected", "below_min_n", "not_item_response",
+RANK = ["good", "human_assistance", "needs_local", "pii_suspected", "below_min_n", "not_item_response",
         "file_too_large", "license_restricted", "already_in_irw", "not_public",
         "download_failed", "error", "no_resolver", "no_usable_file"]
 RETRY = {"not_public", "download_failed", "error"}
+# OSF answers 403 to cloud servers (seen 2026-12-31) and 200 to a personal computer.
+# Such a deposit is `needs_local`, never `not_public`: `fetch --pending` picks it up.
+_osf_refuses = False
 # A deposit nobody could open is a lead only if the abstract says so.
 LEAD_FLAGS = {"good", "human_assistance"}
 VERDICTS = {"likely", "unclear", "unlikely"}
@@ -180,10 +183,11 @@ def due(row: dict, today: dt.date) -> bool:
             and (today - dt.date.fromisoformat(row["last_tried"])).days >= RETRY_DAYS)
 
 
-def fetch(start: str, end: str, today: dt.date) -> None:
+def fetch(start: str, end: str, today: dt.date, pending: bool = False) -> None:
     seen = {r["id"]: r for r in read_csv(SEEN)}
-    listed = list_window(start, end)
-    retry = {i for i, r in seen.items() if due(r, today)}
+    listed = [] if pending else list_window(start, end)
+    retry = {i for i, r in seen.items()
+             if (r["flag"] == "needs_local" if pending else due(r, today))}
     # A link can be added after posting: look again at papers that had none.
     todo = [p for p in listed if p["id"] not in seen
             or (p["hasData"] and seen[p["id"]]["has_data"] == "0")]
@@ -213,7 +217,7 @@ def fetch(start: str, end: str, today: dt.date) -> None:
             f"## {p['id']} | data link: {'yes' if p['links'] else 'no'}\n{p['title']}\n"
             f"Tags: {', '.join(p.get('tags') or [])}\n{p.get('abstract') or '(no abstract)'}"
             for p in papers[n:n + 40]) + "\n", encoding="utf-8")
-    print(f"window {start}..{end}: {len(listed)} listed, {len(papers)} to handle "
+    print(f"{'pending OSF deposits' if pending else f'window {start}..{end}'}: {len(listed)} listed, {len(papers)} to handle "
           f"({sum(bool(p['links']) for p in papers)} with data links, {len(retry)} retries)")
 
 
@@ -404,6 +408,8 @@ def open_deposit(link: str, known) -> dict | None:
         doi = doi_m.group(0) if doi_m else ""
         if reserved.is_reserved(doi, landing, link):
             return None
+        if _osf_refuses and host_group(landing) == "osf":
+            return {"flag": "needs_local", "reasons": "OSF refuses this machine; run `fetch --pending` elsewhere"}
         if known(doi, landing) or known("", link):
             return {"flag": "already_in_irw", "reasons": "deposit already in IRW or logged by an earlier run"}
         if host_group(landing) == "github":
@@ -432,6 +438,13 @@ def open_deposit(link: str, known) -> dict | None:
                 + (f" HTTP {private.group(1)}" if private else "")}
 
 
+def osf_refuses() -> bool:
+    try:
+        return requests.get("https://api.osf.io/v2/", headers=UA, timeout=30).status_code == 403
+    except requests.RequestException:
+        return False
+
+
 def known_deposits():
     exclude = du._load_auto_exclusions()
     ledgers = seen_set.seen_set()
@@ -446,6 +459,10 @@ def known_deposits():
 def triage(max_minutes: float) -> None:
     bu.UA = UA
     bu.requests = Paced()
+    global _osf_refuses
+    _osf_refuses = osf_refuses()
+    if _osf_refuses:
+        print("OSF REFUSES THIS MACHINE (403): its deposits are recorded as needs_local")
     bu.TABULAR_EXT = TABLES + (".zip",)      # make the shared resolvers list archives too
 
     done = {(r["id"], r["n"]) for r in read_jsonl(RUN / "results.jsonl")}
@@ -612,6 +629,7 @@ def main(argv=None) -> None:
     f.add_argument("--days", type=int, default=7)
     f.add_argument("--from", dest="start")
     f.add_argument("--to", dest="end")
+    f.add_argument("--pending", action="store_true", help="only papers whose OSF deposit is still unopened")
     t = sub.add_parser("triage")
     t.add_argument("--max-minutes", type=float, default=40)
     sub.add_parser("verdicts").add_argument("path")
@@ -622,7 +640,7 @@ def main(argv=None) -> None:
     today = dt.date.today()
     if a.cmd == "fetch":
         fetch(a.start or (today - dt.timedelta(days=a.days)).isoformat(),
-              a.end or today.isoformat(), today)
+              a.end or today.isoformat(), today, a.pending)
     elif a.cmd == "triage":
         triage(a.max_minutes)
     elif a.cmd == "verdicts":

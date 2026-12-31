@@ -633,6 +633,8 @@ New PsyArXiv preprints, read from PsyArXiv's own API (`www.psyarxiv.org/api/v1`,
 
 Extra flags: `not_public` (401, 403, 404 or 410), `no_resolver` (host we cannot read), `no_data_link` (none declared).
 
+**OSF refuses cloud servers** (403, seen 2026-12-31), so the cloud task records those deposits as `needs_local`. From a personal computer, on the task's branch: `python irw_discover_psyarxiv.py fetch --pending`, then steps 2 to 4 below.
+
 **Steps of a run** (a cloud task does this daily, in `automated_finding/`):
 
 1. `python reserved.py selftest`, then `python irw_discover_psyarxiv.py fetch`. The window is the last 7 days, so a missed day costs nothing. If the API cannot be reached, stop and report it.
