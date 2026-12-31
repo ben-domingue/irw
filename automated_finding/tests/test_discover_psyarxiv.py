@@ -162,6 +162,16 @@ class Ledger(Dir):
         self.assertIn("qqqqq", str(e.exception))
 
 
+class Pacing(unittest.TestCase):
+    def test_429_is_waited_out(self):
+        answers = [mock.Mock(status_code=429, headers={"Retry-After": "7"}), mock.Mock(status_code=200)]
+        slept = []
+        with mock.patch.object(px.time, "sleep", slept.append):
+            r = px.Paced()._call(lambda u: answers.pop(0), "https://throttled.example/x")
+        self.assertEqual(r.status_code, 200)
+        self.assertGreater(slept[-1], 6)
+
+
 class Listing(unittest.TestCase):
     def test_short_listing_is_an_error(self):
         with mock.patch.object(px, "api_get", lambda u, p: {"total": 300, "results": [paper("aaaaa")]}):

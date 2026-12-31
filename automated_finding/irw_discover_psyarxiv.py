@@ -64,7 +64,9 @@ MAX_FILES = 6                      # files opened per deposit
 MAX_LINKS = 4                      # deposits opened per preprint
 MAX_BYTES = 60 * 1024 * 1024       # per data file, zipped or not
 MAX_ZIP = 120 * 1024 * 1024        # per archive
-TWO_AT_ONCE = {"zenodo", "github"}
+TWO_AT_ONCE = {"github"}
+MIN_GAP = {"zenodo.org": 2.5, "api.osf.io": 1.0}   # seconds between requests; others 0.5
+MAX_WAIT = 300                     # longest single wait on a 429
 RETRY_DAYS, MAX_TRIES = 7, 4       # deposits are often still private on day one
 
 TABLES = tuple(bu.TABULAR_EXT)     # members read from an archive: never a zip in a zip
@@ -216,6 +218,39 @@ def fetch(start: str, end: str, today: dt.date) -> None:
 
 
 # -- triage ------------------------------------------------------------------
+
+class Paced:
+    """`requests` for the shared resolvers, with a gap per host and a wait on 429.
+    Without it one throttled minute at Zenodo reads as a string of dead deposits."""
+    _next, _lock = defaultdict(float), threading.Lock()
+
+    def __getattr__(self, name):
+        return getattr(requests, name)
+
+    def _call(self, fn, url, **kw):
+        host = urlparse(url).netloc.lower()
+        for attempt in range(4):
+            with self._lock:
+                at = max(time.time(), self._next[host])
+                self._next[host] = at + MIN_GAP.get(host, 0.5)
+            time.sleep(max(0, at - time.time()))
+            resp = fn(url, **kw)
+            if resp.status_code != 429 or attempt == 3:
+                return resp
+            try:
+                wait = float(resp.headers.get("Retry-After") or 0)
+            except ValueError:
+                wait = 0
+            with self._lock:       # hold every thread off this host, not just this one
+                self._next[host] = max(self._next[host], time.time()
+                                       + min(MAX_WAIT, wait or 30 * 2 ** attempt))
+
+    def get(self, url, **kw):
+        return self._call(requests.get, url, **kw)
+
+    def head(self, url, **kw):
+        return self._call(requests.head, url, **kw)
+
 
 _DATA_NAME = re.compile(r"data|raw|resp|item|survey|study|wave|exp", re.I)
 _SKIP_MEMBER = re.compile(r"(^|/)(__MACOSX|\.git|node_modules|renv|\._)|sessioninfo", re.I)
@@ -410,6 +445,7 @@ def known_deposits():
 
 def triage(max_minutes: float) -> None:
     bu.UA = UA
+    bu.requests = Paced()
     bu.TABULAR_EXT = TABLES + (".zip",)      # make the shared resolvers list archives too
 
     done = {(r["id"], r["n"]) for r in read_jsonl(RUN / "results.jsonl")}
