@@ -1633,7 +1633,7 @@ bullock_2023_supernatural_belief,24172,7,2016,12,11.9900793650794,2014.333333333
 bullock_2023_threat,28147,5,2012,14,13.9895626242545,2010.5,0.999254473161034,id| item| resp| cov_sample| cov_age| cov_gender| cov_country| cov_religion,item_response_warehouse_8,FALSE,0.3994,0.3142,0.3142,0,0.3837,4
 bunce_2025_emotion_attribution,10080,101,140,72,72,140,1,id| item| resp| cov_age| cov_gender| cov_order,item_response_warehouse_14,FALSE,0.382,0.5752,0.5752,0,0.2786,2
 bunce_2025_emotion_familiarity,150000,2,600,250,250,600,1,id| item| resp,item_response_warehouse_14,FALSE,0.5783,0.2936,0.2948,0.836,0,0
-bunce_2025_emotion_norms,150000,1000,250,3,600,50000,200,id| item| resp| rater,item_response_warehouse_14,FALSE,0.0615,0.539,0.539,0,0,0
+bunce_2025_emotion_norms,150000,1001,250,3,600,50000,200,id| item| resp| rater,item_response_warehouse_14,FALSE,0.0615,0.539,0.539,0,0,0
 burchert_2019_momentary_mood,34892,5,185,17,188.605405405405,2052.47058823529,11.0944356120827,id| item| resp| wave| cov_age| cov_sex,item_response_warehouse_7,TRUE,0.3684,0.2861,0.2861,0,0.1568,2
 burchert_2019_phq9,1604,4,180,9,8.91111111111111,178.222222222222,0.990123456790124,id| item| resp| cov_age| cov_sex,item_response_warehouse_7,FALSE,0.412,0.5775,0.5775,0,0.1611,2
 burgess_2025_soas,1194,3,120,6,9.95,199,1.65833333333333,id| item| resp| wave| cov_child_gender| cov_child_ethnicity| cov_child_age| cov_parent_gender| cov_parent_ethnicity| cov_parent_age,item_response_warehouse_4,TRUE,0.1382,0.5237,0.5237,0,0.3583,2
@@ -5341,7 +5341,7 @@ himmelstein-shipley_abstraction-2025,66416,2,1186,56,56,1186,1,id| item| resp| w
 himmelstein-shipley_vocabulary-2025,47480,2,1187,40,40,1187,1,id| item| resp| wave| cov_session_id,item_response_warehouse_2,TRUE,1,0.2583,0.2594,0.65,0,0
 himmelstein_2025_bin_probability,71610,101,1194,150,59.9748743718593,477.4,0.399832495812395,id| item| resp| wave| cov_superforecaster| itemcov_bin_range| itemcov_resolution| itemcov_unit| itemcov_resolved| item_family,item_response_warehouse_12,TRUE,0.3956,-0.9011,0.9011,0.0067,0,0
 himmelstein_2025_binary_probability,15054,101,1194,12,12.608040201005,1254.5,1.05067001675042,id| item| resp| wave| cov_superforecaster| itemcov_resolved| item_family,item_response_warehouse_12,TRUE,0.4549,0.1671,0.1671,0,0,0
-himmelstein_2025_quantile_forecasts,286530,1000,1194,180,239.974874371859,1591.83333333333,1.33319374651033,id| item| resp| wave| cov_superforecaster| itemcov_quantile| itemcov_resolution| itemcov_unit| item_family,item_response_warehouse_12,TRUE,0.0016,0.0258,0.0334,1,0,0
+himmelstein_2025_quantile_forecasts,286530,16474,1194,180,239.974874371859,1591.83333333333,1.33319374651033,id| item| resp| wave| cov_superforecaster| itemcov_quantile| itemcov_resolution| itemcov_unit| item_family,item_response_warehouse_12,TRUE,0.0016,0.0258,0.0334,1,0,0
 hindarwati_2025_iwb,1779,5,446,4,3.98878923766816,444.75,0.99719730941704,id| item| resp,item_response_warehouse_2,FALSE,0.0718,0.4664,0.4664,0,0,0
 hindarwati_2025_ks,1338,5,446,3,3,446,1,id| item| resp,item_response_warehouse_2,FALSE,0.0263,0.4078,0.4078,0,0,0
 hindarwati_2025_tl,2230,5,446,5,5,446,1,id| item| resp,item_response_warehouse_2,FALSE,0.0454,0.5529,0.5529,0,0,0

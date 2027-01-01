@@ -243,6 +243,12 @@ jobs:
         working-directory: metadata
         run: Rscript tests/test_coverage.R
 
+      # Redivis lists at most 1,000 distinct values, so n_categories read 1000
+      # for any table with more (found reviewing #4264).
+      - name: n_categories past the 1,000-value list
+        working-directory: metadata
+        run: Rscript tests/test_count_categories.R
+
       # The dictionary union (#1732). Runs offline -- dict_union.R touches no
       # network -- so the merge rule is checked on every PR rather than only
       # when someone remembers to run it. Its load-bearing assertion is that a
