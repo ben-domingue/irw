@@ -456,3 +456,91 @@ doi,run_date,verdict,reason
 10.1037/bul0000537,2026-12-30,drop,fear extinction meta-analysis
 10.1214/25-aoas2099,2026-12-30,drop,dose-finding design
 10.1214/24-aoas1985,2026-12-30,drop,somatic hypermutation
+10.1186/s40536-026-00334-6,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1177/00491241261500734,2027-01-01,drop,survey operations or mode study needing paradata or designs IRW lacks
+10.1186/s40536-026-00337-3,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1177/10944281261491765,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.1177/10944281261491767,2027-01-01,drop,statistical method outside item response data
+10.1017/jdm.2026.10058,2027-01-01,drop,task-format experiment on one study's own design
+10.1017/pan.2026.10065,2027-01-01,drop,statistical method outside item response data
+10.1017/pan.2026.10068,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1027/1015-5759/a000971,2027-01-01,drop,validation or short form of a single instrument
+10.1111/peps.70049,2027-01-01,drop,"substantive psychology or organizational study, no item-level claim"
+10.1111/jedm.70072,2027-01-01,drop,LLM item generation or classification with expert panels
+10.1027/1015-5759/a000975,2027-01-01,drop,validation or short form of a single instrument
+10.1017/pan.2026.10072,2027-01-01,drop,statistical method outside item response data
+10.1177/00491241261509386,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1186/s40536-026-00335-5,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.3102/10769986261508535,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.3102/10769986261506585,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1111/jedm.70073,2027-01-01,keep,"claims model-assigned partial credit helps scoring; overlaps nominal_imv and datapages/irw#285, no row"
+10.3102/10769986261503308,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1017/psy.2026.10163,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.1111/jedm.70076,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1017/pan.2026.10066,2027-01-01,drop,statistical method outside item response data
+10.1186/s40536-026-00338-2,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1111/peps.70050,2027-01-01,drop,"substantive psychology or organizational study, no item-level claim"
+10.1177/00491241261497672,2027-01-01,drop,"study of names or party placements, not a claim to test across tables"
+10.1111/jedm.70074,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1111/emip.70055,2027-01-01,drop,LLM item generation or classification with expert panels
+10.1111/emip.70054,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.1027/1015-5759/a000941,2027-01-01,drop,validation or short form of a single instrument
+10.1027/1015-5759/a000944,2027-01-01,drop,validation or short form of a single instrument
+10.1017/pan.2026.10076,2027-01-01,drop,statistical method outside item response data
+10.1186/s40536-026-00336-4,2027-01-01,drop,survey operations or mode study needing paradata or designs IRW lacks
+10.1017/pan.2026.10074,2027-01-01,drop,statistical method outside item response data
+10.1017/jdm.2026.10059,2027-01-01,drop,"substantive psychology or organizational study, no item-level claim"
+10.1186/s40536-026-00343-5,2027-01-01,keep,longitudinal noninvariance rejected statistically but small in practice; testable across many wave tables
+10.3102/10769986261511005,2027-01-01,keep,"effect size for how much DIF moves group differences; already scoped as datapages/irw#515, no row"
+10.1111/jedm.70077,2027-01-01,keep,"difficulty predicted from item-text embeddings; covered by item_text_difficulty vignette, no row"
+10.1111/jedm.70071,2027-01-01,drop,LLM item generation or classification with expert panels
+10.1214/26-aoas2180,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2203,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2208,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2214,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2225,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2227,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2237,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2239,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2240,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2242,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2244,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2245,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2246,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2247,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2248,2027-01-01,keep,"context-specific competitor strength; comps metadata records no context variables, no row"
+10.1214/26-aoas2250,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2251,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2253,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2255,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2257,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2258,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2259,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2261,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.1214/26-aoas2262,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2263,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2264,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2265,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2266,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2267,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2269,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2271,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2272,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2277,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2280,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2286,2027-01-01,drop,statistical method outside item response data
+10.1186/s40536-026-00345-3,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1186/s40536-026-00341-7,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1186/s40536-026-00339-1,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1111/jedm.70078,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1017/pan.2026.10073,2027-01-01,drop,statistical method outside item response data
+10.1017/pan.2026.10067,2027-01-01,drop,"study of names or party placements, not a claim to test across tables"
+10.1177/00491241261517274,2027-01-01,drop,"study of names or party placements, not a claim to test across tables"
+10.1177/00491241261517276,2027-01-01,drop,survey operations or mode study needing paradata or designs IRW lacks
+10.1177/01466216261519794,2027-01-01,keep,"alpha from available responses claimed to match FIML; simulation only, answer matters too little for a row"
+10.1111/emip.70057,2027-01-01,drop,task-format experiment on one study's own design
+10.1177/00131644261514455,2027-01-01,keep,threshold dispersion predicts a new rater better than kappa; needs reference classifications IRW rater tables lack
+10.1111/bmsp.70091,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1177/10731911261514621,2027-01-01,drop,validation or short form of a single instrument
+10.1080/00273171.2026.2780296,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1177/25152459251363986,2027-01-01,drop,"review, guideline, tutorial or commentary"
