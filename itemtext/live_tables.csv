@@ -1,4 +1,4 @@
-# item-text tables in the Redivis shards as of 2026-12-27
+# item-text tables in the Redivis shards as of 2027-01-01
 # status=published: a reader can fetch it. status=draft: uploaded, not released yet.
 # generated -- do not hand-edit; rerun itemtext/refresh_live_tables.py (irw#1828)
 table,shard,status
@@ -334,7 +334,6 @@ blanc_2024_tasb_sample2,irw_text_4,published
 bled_2021_imagery_phenomenology,irw_text_3,published
 bled_2021_imagery_use,irw_text_3,published
 blom_2019_sf36,irw_text_4,published
-blotner_2026_people_pleasing,irw_text_3,published
 bock_2025_epistemic_beliefs,irw_text_3,published
 bock_2025_responsibility,irw_text_3,published
 boudreau_2022_police_reform,irw_text,published
@@ -443,6 +442,8 @@ candra_2026_cosmetics_brand_knowledge,irw_text_4,published
 candra_2026_cosmetics_brand_positioning,irw_text_4,published
 candra_2026_cosmetics_ewom,irw_text_4,published
 candra_2026_cosmetics_repurchase,irw_text_4,published
+cardillo_2026_aap,irw_text_4,published
+cardillo_2026_afs,irw_text_4,published
 carney_2023_substance_use,irw_text,published
 carreira_2021_physician_clothing,irw_text_4,published
 carver_2017_puggs_pilot1_attitudes,irw_text,published
@@ -556,6 +557,9 @@ cooper_2018_offensive_topics,irw_text,published
 cordellieri_2026_bsss8,irw_text_3,published
 cordellieri_2026_rpodd,irw_text_3,published
 cordellieri_2026_scedd,irw_text_3,published
+cordonier_2026_cmq,irw_text_4,published
+cordonier_2026_cmq_experiment,irw_text_4,published
+cordonier_2026_trust,irw_text_4,published
 cordova2019_clinical_edu_environment,irw_text,published
 cormier_2024_cognitive_decline,irw_text,published
 cormier_2024_phq4,irw_text,published
@@ -1835,6 +1839,8 @@ matosaslopez_2022_bars_teaching_blended,irw_text_3,published
 matranga_2019_hpv_knowledge,irw_text_2,published
 maywegpaus_2021_dialls_oer,irw_text_3,published
 mboya_2020_gds15,irw_text_2,published
+mcmurtrie_2026_cmq,irw_text_4,published
+mcmurtrie_2026_conspiracy,irw_text_4,published
 meco_l1_comprehension,irw_text_3,published
 mede_2025_clim_emotions,irw_text_2,published
 mede_2025_clim_polsupport,irw_text_2,published
@@ -1959,6 +1965,13 @@ mhscdc_fried_2020_procrastination,irw_text,published
 mhscdc_fried_2020_se,irw_text_2,published
 mhscdc_fried_2020_smartphone,irw_text_2,published
 mhscdc_fried_2020_tired,irw_text,published
+michalski_2026_conspiracy_s1,irw_text_4,published
+michalski_2026_conspiracy_s2,irw_text_4,published
+michalski_2026_dictatorship_s1,irw_text_4,published
+michalski_2026_dictatorship_s2,irw_text_4,published
+michalski_2026_poland_democratic_state,irw_text_4,published
+michalski_2026_polknow_s1,irw_text_4,published
+michalski_2026_polknow_s2,irw_text_4,published
 midorikawa_2021_fcv19s,irw_text_4,published
 miedema_2023_ecs40,irw_text_3,published
 mifsud_2023_worldviews,irw_text_4,published
@@ -2030,7 +2043,6 @@ mpsycho_asti,irw_text,published
 mpsycho_avlancheprep,irw_text_2,published
 mpsycho_ceaq,irw_text,published
 mpsycho_condom,irw_text,published
-mpsycho_lakes,irw_text,published
 mpsycho_learnemo,irw_text,published
 mpsycho_rmotivation,irw_text,published
 mpsycho_rogers_ocd,irw_text,published
@@ -2978,6 +2990,8 @@ stolz_2015_death_attitudes,irw_text_3,published
 stoyel_2021_neg_affect,irw_text_2,published
 stoyel_2021_pos_affect,irw_text_2,published
 stoyel_2021_social_modeling,irw_text_2,published
+strakeljahn_2026_ajourney,irw_text_4,published
+strakeljahn_2026_dass21,irw_text_4,published
 strohacker_2024_arms_readiness,irw_text_2,published
 strojny_2026_gmi,irw_text_3,published
 su_2024_gad7,irw_text_3,published
@@ -3113,6 +3127,7 @@ tian_2021_app_ease_of_use,irw_text_4,published
 tian_2021_app_purchase_intention,irw_text_4,published
 tian_2021_app_ui_attractiveness,irw_text_4,published
 to_2018_smartbuilding_features,irw_text_4,published
+tobel_2026_spi,irw_text_4,published
 tolomeo_2026_icar16,irw_text_3,published
 tomioka_2022_srh_future_needs,irw_text_2,published
 tomioka_2022_srh_importance,irw_text_2,published
@@ -3409,6 +3424,8 @@ yuan_2026_sportstourism_staff,irw_text_4,published
 yuan_2026_sportstourism_technology,irw_text_4,published
 zaehl2023_twq_commitment,irw_text_2,published
 zaehl2023_twq_support,irw_text_2,published
+zajdler_2026_interest,irw_text_4,published
+zajdler_2026_truth,irw_text_4,published
 zamzuri_2021_rpap_attitude,irw_text_2,published
 zamzuri_2021_rpap_practice,irw_text_2,published
 zamzuri_2021_rpap_risk_perception,irw_text_2,published
