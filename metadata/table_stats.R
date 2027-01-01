@@ -47,6 +47,8 @@ count_resp_via_query<-function(tab) {
   n
 }
 
+source("count_categories.R")
+
 f<-function(tab) {
   getvars<-function(tab) {
       variables <- tab$list_variables() 
@@ -63,12 +65,7 @@ f<-function(tab) {
       #n_categories<-stats$resp$numDistinct #see june 13 2025 email 'Redivis API deprecation notice for "statistics" property on variable.get endpoint'
       resp.index<-which(nms=="resp")
       variable<-variables[[resp.index]]
-      out<-variable$get_statistics()
-      out<-out$frequencyDistribution
-      z<-lapply(out,function(x) x$value)
-      z<-z[!sapply(z,is.null)]
-      ncats<-as.numeric(unlist(z))
-      n_categories<-length(ncats[!is.na(ncats)])
+      n_categories<-count_categories(variable$get_statistics())
       ##
       n_participants<-stats$id$numDistinct
       n_items<-stats$item$numDistinct
