@@ -1784,7 +1784,9 @@ liuzza_2018_tdds_short,"Study 2 administered seven TDDS items labelled TDD1-TDD7
 liuzza_2018_dsr,DSS12_C and DSS16_C (DS-R catch items) are not shipped; _R items as answered.,,2026-10-15
 liuzza_2018_pvd,"Values are stored 19-25 in the deposit (seven distinct values, a 7-point scale with an export offset); shipped as deposited rather than re-based.",,2026-10-15
 liuzza_2018_sdo,SDO9_R-SDO16_R are as answered (README: 'must be reverse scored').,,2026-10-15
-blanc_2024_sos,"Value labels run 'Totalmente en desacuerdo' -> 'Totalmente de acuerdo' for SOS1 and the reverse for SOS2-16, i.e. the file stores the authors' item-direction recoding; shipped as stored (see item text).",,2026-10-15
+blanc_2024_sos,"The file's value labels run the wrong way for SOS3, 4, 6, 7, 8, 11, 13, 14, 15 and 16: TotalSOS is the plain sum of the stored items, so 7 means agreement on these ten, as on SOS1. The item text gives the corrected labels.",#4232,2026-12-29
+psychotools_gratitude_gart,losd_2 to losd_6 are stored reverse-scored for ids 412 to 1405 (ages 14 to 19) and as answered for ids 1 to 411 (ages 10 to 13). The answer labels hold for ids 1 to 411 only; for the others 9 means strong disagreement.,#4232,2026-12-29
+peters_2025_att_instr_strength,"The end labels are those of the English form. Some translated forms print the ends the other way round: Dutch, Hungarian, Spanish, German and Indonesian for inffamlong and inffrielong; Romanian, Brazilian Portuguese and Italian for reasunifl; Brazilian Portuguese and Italian for reasbifl. Do not pool languages on these items without turning them.",#4232,2026-12-29
 blanc_2024_sexual_assertiveness,One AsertiviSex6 cell of 6 (out of range) was dropped.,,2026-10-15
 bakker_2021_authoritarianism,"treat = 1 when the political questions preceded the trait items. Items are forced choices between two child qualities (1 and 5 are the two qualities, 3 = 'Both'); the deposit's id column is a sample flag and ships as cov_sample.",,2026-10-15
 bakker_2021_bfi15,treat = 1 when the political questions followed the trait items (politics2nd).,,2026-10-15

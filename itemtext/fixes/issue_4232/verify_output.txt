@@ -1,0 +1,42 @@
+assessment_time_fournier_2025_pmpuq        items   8  answers without a row 0, outside the labels 0  scale of 15:  0.01 -> 0.21 
+baka2023_olbi                              items   4  answers without a row 0, outside the labels 0  scale of 8:  0.09 -> 0.34 
+blanc_2024_sdi                             items   2  answers without a row 0, outside the labels 0 
+blanc_2024_sexual_assertiveness            items  13  answers without a row 0, outside the labels 0  scale of 24:  0.04 -> 0.19 
+blanc_2024_sos                             items  10  answers without a row 0, outside the labels 0  scale of 16:  0.06 -> 0.33 
+ecps_sahm_2024_vaccine                     items   6  answers without a row 0, outside the labels 0 
+eeedprm_bulut_2021                         items   9  answers without a row 0, outside the labels 0 
+fatima_2025_mslq                           items   8  answers without a row 0, outside the labels 0  scale of 9:  0.12 -> 0.22 
+gilbert_meta_105                           items   8  answers without a row 0, outside the labels 0 
+gilbert_meta_106                           items   5  answers without a row 0, outside the labels 0 
+gilbert_meta_22                            items   6  answers without a row 0, outside the labels 0  scale of 16:  0.07 -> 0.19 
+gilbert_meta_24                            items   2  answers without a row 0, outside the labels 0  scale of 13:  0.04 -> 0.06 
+gilbert_meta_33                            items   5  answers without a row 0, outside the labels 0  scale of 8:  0.24 -> 0.27 
+gilbert_meta_37                            items   7  answers without a row 0, outside the labels 0 
+gilbert_meta_42                            items  12  answers without a row 0, outside the labels 0 
+gilbert_meta_53                            items  14  answers without a row 0, outside the labels 0  scale of 6:  0.10 -> 0.26 
+gilbert_meta_58                            items   2  answers without a row 0, outside the labels 0 
+gilbert_meta_60                            items   4  answers without a row 0, outside the labels 0  scale of 9:  0.08 -> 0.12 
+gilbert_meta_84                            items   5  answers without a row 0, outside the labels 0 
+gilbert_meta_86                            items  13  answers without a row 0, outside the labels 0  scale of 8:  0.60 -> 0.60 
+gilbert_meta_98                            items   2  answers without a row 0, outside the labels 0  scale of 6:  0.08 -> 0.50 
+karinen_2019_immigrant_attitudes           items   3  answers without a row 0, outside the labels 0  scale of 6: -0.09 -> 0.76 
+karinen_2019_sdo7                          items   8  answers without a row 0, outside the labels 0  scale of 16:  0.00 -> 0.56 
+karinen_2019_traditionalism                items   3  answers without a row 0, outside the labels 0  scale of 6: -0.00 -> 0.49 
+lhsbrasil_couto_2023_lhs                   items  20  answers without a row 0, outside the labels 0  scale of 20:  0.32 -> 0.32 
+lys_2020_rape_3_kpnts                      items   8  answers without a row 0, outside the labels 0  scale of 16:  0.08 -> 0.29 
+mexico_2023_quality_drainage               items   4  answers without a row 0, outside the labels 0 
+mexico_2023_quality_lightning              items   3  answers without a row 0, outside the labels 0 
+mexico_2023_quality_water                  items   7  answers without a row 0, outside the labels 0 
+mpsycho_youthdep                           items  13  answers without a row 0, outside the labels 0  scale of 26: -0.01 -> 0.23 
+much_tte_2025_effort                       items   1  answers without a row 0, outside the labels 0  scale of 5:  0.18 -> 0.36 
+os_tbmwtfs_schubert_2023_bmw3              items   2  answers without a row 0, outside the labels 0  scale of 4: -0.13 -> 0.50 
+os_tbmwtfs_schubert_2023_ipip              items  24  answers without a row 0, outside the labels 0  scale of 10:  0.03 -> 0.31 
+psychotools_gratitude_gq6                  items   2  answers without a row 0, outside the labels 0  scale of 6:  0.10 -> 0.37 
+shahi_2026_amr_practice                    items   5  answers without a row 0, outside the labels 0  scale of 8: -0.00 -> 0.14 
+suicide_reinbergs_2025_ghsq                items   1  answers without a row 0, outside the labels 0  scale of 9:  0.20 -> 0.37 
+sv-maia2_randelovic_2021_maas              items  15  answers without a row 0, outside the labels 0  scale of 15:  0.34 -> 0.34 
+sv-maia2_randelovic_2021_maia              items   9  answers without a row 0, outside the labels 0  scale of 15:  0.06 -> 0.23 
+yuan_2024_trust                            items   2  answers without a row 0, outside the labels 0  scale of 4:  0.03 -> 0.46 
+yuan_2024_ucla                             items   9  answers without a row 0, outside the labels 0  scale of 20:  0.07 -> 0.30 
+40 tables, 284 items, 1,541,130 answers | 28 scales, median correlation 0.07 -> 0.32, higher in 25
+VERDICT: PASS
