@@ -40,8 +40,11 @@ COLUMNS = ["table", "dataset", "kind", "withdrawn", "reason", "family", "refs",
 #: `out_of_scope`: not item responses, e.g. a table whose only "response" is a
 #: physical measure such as amount consumed (#1700).
 #: `consent`: the participants' consent does not cover redistribution.
+#: `author_request`: the author asked for the data not to be in IRW, whatever
+#: the licence says.
 REASONS = {"rights", "wrong_data", "duplicate", "personal_data", "misnamed",
-           "unlicensed", "source_withdrawn", "out_of_scope", "consent"}
+           "unlicensed", "source_withdrawn", "out_of_scope", "consent",
+           "author_request"}
 KINDS = {"whole", "partial"}
 
 

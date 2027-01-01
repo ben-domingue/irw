@@ -3399,6 +3399,48 @@ cao_2024_work_stress,cov_teaching_years_band,5,16-20年
 cao_2024_work_stress,cov_university_type,1,双一流高校
 cao_2024_work_stress,cov_university_type,2,一本高校
 cao_2024_work_stress,cov_university_type,3,二本高校
+cardillo_2026_aap,cov_conservatism_economic,1,Very liberal
+cardillo_2026_aap,cov_conservatism_economic,2,Liberal
+cardillo_2026_aap,cov_conservatism_economic,3,Slightly liberal
+cardillo_2026_aap,cov_conservatism_economic,4,Moderate; middle of the road
+cardillo_2026_aap,cov_conservatism_economic,5,Slightly conservative
+cardillo_2026_aap,cov_conservatism_economic,6,Conservative
+cardillo_2026_aap,cov_conservatism_economic,7,Very conservative
+cardillo_2026_aap,cov_conservatism_social,1,Very liberal
+cardillo_2026_aap,cov_conservatism_social,2,Liberal
+cardillo_2026_aap,cov_conservatism_social,3,Slightly liberal
+cardillo_2026_aap,cov_conservatism_social,4,Moderate; middle of the road
+cardillo_2026_aap,cov_conservatism_social,5,Slightly conservative
+cardillo_2026_aap,cov_conservatism_social,6,Conservative
+cardillo_2026_aap,cov_conservatism_social,7,Very conservative
+cardillo_2026_afs,cov_conservatism_economic,1,Very liberal
+cardillo_2026_afs,cov_conservatism_economic,2,Liberal
+cardillo_2026_afs,cov_conservatism_economic,3,Slightly liberal
+cardillo_2026_afs,cov_conservatism_economic,4,Moderate; middle of the road
+cardillo_2026_afs,cov_conservatism_economic,5,Slightly conservative
+cardillo_2026_afs,cov_conservatism_economic,6,Conservative
+cardillo_2026_afs,cov_conservatism_economic,7,Very conservative
+cardillo_2026_afs,cov_conservatism_social,1,Very liberal
+cardillo_2026_afs,cov_conservatism_social,2,Liberal
+cardillo_2026_afs,cov_conservatism_social,3,Slightly liberal
+cardillo_2026_afs,cov_conservatism_social,4,Moderate; middle of the road
+cardillo_2026_afs,cov_conservatism_social,5,Slightly conservative
+cardillo_2026_afs,cov_conservatism_social,6,Conservative
+cardillo_2026_afs,cov_conservatism_social,7,Very conservative
+cardillo_2026_area,cov_conservatism_economic,1,Very liberal
+cardillo_2026_area,cov_conservatism_economic,2,Liberal
+cardillo_2026_area,cov_conservatism_economic,3,Slightly liberal
+cardillo_2026_area,cov_conservatism_economic,4,Moderate; middle of the road
+cardillo_2026_area,cov_conservatism_economic,5,Slightly conservative
+cardillo_2026_area,cov_conservatism_economic,6,Conservative
+cardillo_2026_area,cov_conservatism_economic,7,Very conservative
+cardillo_2026_area,cov_conservatism_social,1,Very liberal
+cardillo_2026_area,cov_conservatism_social,2,Liberal
+cardillo_2026_area,cov_conservatism_social,3,Slightly liberal
+cardillo_2026_area,cov_conservatism_social,4,Moderate; middle of the road
+cardillo_2026_area,cov_conservatism_social,5,Slightly conservative
+cardillo_2026_area,cov_conservatism_social,6,Conservative
+cardillo_2026_area,cov_conservatism_social,7,Very conservative
 cassidy_2024_ab,cov_anxiety_experience,1,I have been diagnosed with an anxiety disorder
 cassidy_2024_ab,cov_anxiety_experience,2,"I have never been diagnosed with an anxiety disorder, but I think I have one or more"
 cassidy_2024_ab,cov_anxiety_experience,3,I'm fairly sure I don't have an anxiety disorder

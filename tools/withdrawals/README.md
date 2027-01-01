@@ -29,8 +29,13 @@ Standing rule (Ben, 2026-12-21): **save locally, then convert to a recipe.**
   `withdraw_pisa_oecd_2026_12_21.py` shows the shape (`SNAPSHOT=1`).
 - Where users can still obtain the source themselves, the withdrawn table gets
   a recipe in `recipes/` in the same piece of work. If no recipe is possible
-  (wrong data, personal data in the source, a source nobody can obtain), the
+  (wrong data, personal data in the source, a source nobody can obtain, an author who
+  declined inclusion), the
   pull request says so.
+
+Remove a withdrawn response table's rows from `collections/curated/*.csv` in the
+same pull request. `metadata/10_collections.R` stops the whole metadata pipeline
+when a curated file names a withdrawn table (this happened on 2026-12-31).
 
 Two things a new script gets wrong easily (both missed on #3017, 2026-11-02):
 
@@ -59,7 +64,8 @@ is the reverse index -- one row per withdrawn table, whatever the reason.
   `misnamed`, `unlicensed`, `source_withdrawn` (the author took the source
   deposit down), `out_of_scope` (not item responses, e.g. a physical measure
   such as amount consumed; #1700), `consent` (the participants' consent
-  does not cover redistribution). A `rights` row names the register `family`.
+  does not cover redistribution), `author_request` (the author asked for the
+  data not to be in IRW, whatever the licence says). A `rights` row names the register `family`.
 - `dataset` ending in `*` means the script found the shard at run time and
   did not record which one.
 - `itemtext/tests/test_withdrawals.py` fails a pull request that adds a script
