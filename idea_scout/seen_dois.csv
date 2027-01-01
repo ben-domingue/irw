@@ -253,3 +253,294 @@ doi,run_date,verdict,reason
 10.1037/pspp0000589,2026-12-30,drop,ML prediction of reactivity
 10.3758/s13428-026-03218-3,2026-12-30,drop,"word norms; usable data, not an idea"
 10.3758/s13428-026-03120-y,2026-12-30,drop,AI familiarity norms
+10.1177/01466216261519394,2026-12-30,drop,MST assembly simulation; no empirical claim
+10.1214/26-aoas2278,2026-12-30,drop,survival forests method
+10.1177/01466216261519788,2026-12-30,drop,software for latent class models
+10.1177/01466216261516111,2026-12-30,drop,cut-score mapping simulation
+10.1214/26-aoas2274,2026-12-30,drop,vaccine surrogate endpoints
+10.1177/01466216261516354,2026-12-30,drop,software for language DIF in TIMSS
+10.1177/00131644261516750,2026-12-30,keep,how often Likert group comparisons depend on equal spacing
+10.1177/01466216261515128,2026-12-30,keep,structural zeros on symptom scales; standard IRT overstates slopes
+10.1177/01466216261515147,2026-12-30,drop,software; checks are model recovery only
+10.1177/00131644261511023,2026-12-30,drop,profile arithmetic; no claim that could fail
+10.1177/01466216261515136,2026-12-30,keep,misreading of reversed items varies by item
+10.1177/01466216261513361,2026-12-30,drop,software for DIF with external anchors
+10.1177/01466216261516341,2026-12-30,keep,omitted halo creates false rater-bias flags; check rater data volume
+10.1177/01466216261513136,2026-12-30,drop,cloned items need experimental design
+10.1177/01466216261513138,2026-12-30,drop,imputation simulation
+10.1177/01466216261511022,2026-12-30,drop,PCTree DIF illustration
+10.1177/00131644261487937,2026-12-30,keep,item-text embeddings reproduce factor structure
+10.1177/01466216261506473,2026-12-30,drop,software
+10.1177/01466216261513035,2026-12-30,drop,software for routing
+10.1111/bmsp.70079,2026-12-30,drop,multilevel sample size replication
+10.1177/00131644261502667,2026-12-30,drop,analytic note GRM and CTT
+10.1177/01466216261506862,2026-12-30,drop,"tailored IRT fit cutoffs; related to listed invariance-cutoff idea, simulation only"
+10.1177/01466216261506348,2026-12-30,drop,DIF method simulation
+10.1111/bmsp.70084,2026-12-30,drop,answer-copying statistic
+10.1111/bmsp.70086,2026-12-30,drop,norming method
+10.1037/met0000886,2026-12-30,drop,regression variable selection
+10.1177/00131644261498237,2026-12-30,drop,bifactor invariance simulation
+10.1017/psy.2026.10164,2026-12-30,drop,model for RT and response style; no testable claim stated
+10.1177/00131644261493446,2026-12-30,drop,optimal weights procedure
+10.1177/00131644261500455,2026-12-30,drop,forced-choice block simulation
+10.1017/psy.2026.10162,2026-12-30,drop,commentary on ALT models
+10.1177/00131644261505065,2026-12-30,drop,procedural note
+10.1017/psy.2026.10155,2026-12-30,drop,rejoinder
+10.1017/psy.2026.10158,2026-12-30,keep,factor versus network indistinguishability in panel data
+10.1037/met0000883,2026-12-30,drop,DSEM power tool
+10.1017/psy.2026.10151,2026-12-30,drop,commentary
+10.1017/psy.2026.10152,2026-12-30,drop,commentary
+10.1017/psy.2026.10156,2026-12-30,drop,commentary
+10.1214/26-aoas2230,2026-12-30,drop,microbiome counts
+10.1177/10731911261514620,2026-12-30,drop,single-sample correlates
+10.1177/10731911261513809,2026-12-30,drop,scale development
+10.1177/10731911261514999,2026-12-30,drop,scale development
+10.1177/10731911261513919,2026-12-30,drop,single instrument invariance
+10.1080/00273171.2026.2776336,2026-12-30,drop,essay on null hypotheses
+10.1177/10731911261514629,2026-12-30,drop,scale development
+10.1177/10731911261511456,2026-12-30,drop,compliance predictors in one study
+10.1177/10731911261512416,2026-12-30,drop,fluency test norms; no open data stated
+10.1177/10731911261506902,2026-12-30,drop,interview shortening on one archive
+10.1177/10731911261512798,2026-12-30,drop,clinical validity study
+10.1177/10731911261513930,2026-12-30,drop,naming error analysis
+10.1177/10731911261517837,2026-12-30,drop,single instrument invariance
+10.1177/10731911261514839,2026-12-30,drop,interview acceptance
+10.1177/10731911261513805,2026-12-30,drop,discrimination correlates
+10.1080/00273171.2026.2777076,2026-12-30,drop,text sentiment scoring
+10.1177/10731911261514183,2026-12-30,drop,single scale cross-cultural validation
+10.1177/10731911261511067,2026-12-30,drop,one short form; no general claim
+10.1177/10731911261512811,2026-12-30,drop,scale development
+10.1177/10731911261510512,2026-12-30,drop,single instrument validation
+10.1080/00273171.2026.2776352,2026-12-30,drop,ANCOVA effect sizes
+10.1037/pas0001522,2026-12-30,drop,WISC short forms clinical
+10.1177/10731911261510109,2026-12-30,drop,single-sample DIF
+10.1177/10731911261503856,2026-12-30,drop,single scale validation
+10.1080/00273171.2026.2777074,2026-12-30,drop,reliable change simulation
+10.1177/10731911261506880,2026-12-30,drop,scale development
+10.1037/pas0001519,2026-12-30,drop,single instrument validation
+10.1037/pas0001529,2026-12-30,drop,time-frame experiment on three instruments; needs randomized instructions
+10.1037/rev0000658,2026-12-30,drop,theory of procrastination
+10.1177/10731911261507536,2026-12-30,drop,"IRT of infant tasks, one cohort"
+10.1177/10731911261509717,2026-12-30,drop,scoring index for one task
+10.1177/10731911261511420,2026-12-30,drop,scale development
+10.1037/pas0001523,2026-12-30,drop,service use survey
+10.1037/pas0001520,2026-12-30,drop,scale development
+10.1037/pas0001524,2026-12-30,drop,incremental validity
+10.1037/rev0000656,2026-12-30,drop,pitch perception
+10.1080/00273171.2026.2747342,2026-12-30,drop,meta-analysis power
+10.1037/rev0000657,2026-12-30,drop,diffusion model misfit
+10.1080/00273171.2026.2755902,2026-12-30,drop,"ML for intensive longitudinal, simulation"
+10.1037/pas0001517,2026-12-30,drop,short form in one sample
+10.1037/rev0000663,2026-12-30,drop,theory article
+10.1177/10731911261505222,2026-12-30,drop,speech classification
+10.1177/10731911261505214,2026-12-30,keep,within-person symptom structure has more dimensions than between-person
+10.1037/pas0001525,2026-12-30,drop,validity test classification
+10.1080/00273171.2026.2755903,2026-12-30,drop,model for omitted and not-reached items
+10.1177/10731911261503855,2026-12-30,drop,EMA frequency experiment
+10.1177/10731911261503873,2026-12-30,drop,clinical predictors
+10.1093/poq/nfag035,2026-12-30,drop,election trust trends
+10.1037/rev0000655,2026-12-30,drop,checklist
+10.1037/rev0000662,2026-12-30,drop,eyewitness model tests
+10.1177/10731911261503818,2026-12-30,drop,single instrument validation
+10.1177/10731911261503857,2026-12-30,drop,trait coverage of a diagnosis
+10.1177/10731911261506887,2026-12-30,drop,single instrument validation
+10.1037/rev0000649,2026-12-30,drop,semantic cognition model
+10.1080/00273171.2026.2766871,2026-12-30,drop,Bayesian MIRT method
+10.1177/10731911261503860,2026-12-30,drop,commentary
+10.1177/10731911261506906,2026-12-30,drop,review on LLM rating
+10.1177/10731911261503862,2026-12-30,drop,paradata profiles in one sample
+10.1177/10731911261502287,2026-12-30,drop,construct correlates
+10.1037/pas0001516,2026-12-30,drop,underreporting moderation
+10.1037/bul0000541,2026-12-30,drop,Flynn meta-analysis of scores
+10.1093/poq/nfag032,2026-12-30,drop,web tracking incentives
+10.1037/rev0000660,2026-12-30,drop,dyadic design argument
+10.1080/00273171.2026.2738738,2026-12-30,drop,network tutorial
+10.1037/pas0001521,2026-12-30,drop,scale comparison small groups
+10.1037/rev0000654,2026-12-30,drop,speech model
+10.3758/s13428-026-03270-z,2026-12-30,family,property listing is free-response generation; supports existing lead
+10.1037/apl0001451,2026-12-30,drop,workplace AI survey
+10.3758/s13428-026-03261-0,2026-12-30,drop,new beat task
+10.3758/s13428-026-03233-4,2026-12-30,drop,priming app
+10.3758/s13428-026-03268-7,2026-12-30,drop,MDS tutorial
+10.1093/poq/nfag019,2026-12-30,drop,cultural moderation of political trust
+10.1037/rev0000659,2026-12-30,drop,perceptual confidence model
+10.1037/apl0001460,2026-12-30,drop,diversity experiments
+10.1177/09567976261511008,2026-12-30,drop,LLM reappraisal
+10.1037/apl0001447,2026-12-30,drop,narcissism profiles
+10.1037/apl0001450,2026-12-30,drop,retail turnover
+10.1037/apl0001431,2026-12-30,drop,rumination diary
+10.3758/s13428-026-03273-w,2026-12-30,drop,speech annotation tool
+10.3758/s13428-026-03259-8,2026-12-30,drop,gaze replication
+10.1177/09567976261504331,2026-12-30,drop,mimicry replication
+10.1037/apl0001435,2026-12-30,drop,team performance
+10.3758/s13428-026-03258-9,2026-12-30,drop,topic modeling tutorial
+10.1177/09567976261506952,2026-12-30,drop,participant explanation protocol
+10.1093/poq/nfag033,2026-12-30,drop,AI attitudes latent classes
+10.1037/apl0001454,2026-12-30,family,forced-choice block design with about 6000 people; bears on forced-choice watch lead
+10.1177/09567976261508789,2026-12-30,drop,planning task
+10.1177/09567976261511007,2026-12-30,drop,object perception
+10.3758/s13428-026-03248-x,2026-12-30,drop,frequency tagging
+10.3758/s13428-026-03245-0,2026-12-30,drop,fMRI tutorial
+10.3758/s13428-026-03215-6,2026-12-30,drop,eye tracker error
+10.1177/09567976261505442,2026-12-30,drop,demographic reminder replication
+10.1037/apl0001444,2026-12-30,drop,leader empathy
+10.1037/apl0001448,2026-12-30,drop,stressor-affect mega-analysis
+10.3758/s13428-026-03239-y,2026-12-30,drop,sleep data donation
+10.3758/s13428-026-03254-z,2026-12-30,drop,ESM software tutorial
+10.1037/apl0001443,2026-12-30,drop,first impression ratings
+10.3758/s13428-026-03232-5,2026-12-30,drop,reading corpus
+10.1037/apl0001449,2026-12-30,drop,review
+10.1093/poq/nfag020,2026-12-30,drop,invariance of one ANES index
+10.1037/apl0001437,2026-12-30,drop,cross-lagged field study
+10.3758/s13428-026-03257-w,2026-12-30,drop,LLM age-of-acquisition norms
+10.1037/apl0001456,2026-12-30,drop,attitude-performance meta-analysis
+10.3758/s13428-026-03250-3,2026-12-30,drop,eye movement toolbox
+10.3758/s13428-026-03244-1,2026-12-30,drop,video recall method
+10.3758/s13428-026-03242-3,2026-12-30,drop,EEG toolbox
+10.3758/s13428-026-03240-5,2026-12-30,drop,macaque vision
+10.3758/s13428-026-03246-z,2026-12-30,drop,digit span process model
+10.3758/s13428-026-03247-y,2026-12-30,drop,blink detection
+10.3758/s13428-026-03237-0,2026-12-30,drop,identifiability of latent procedures
+10.1037/apl0001446,2026-12-30,drop,SJT faking meta-analysis
+10.3758/s13428-026-03236-1,2026-12-30,drop,forecasting emotion series; no claim about measurement
+10.1093/poq/nfag031,2026-12-30,drop,identity scale development
+10.3758/s13428-026-03182-y,2026-12-30,drop,face stimuli database
+10.1037/apl0001442,2026-12-30,drop,SJT construct meta-analysis
+10.3758/s13428-026-03226-3,2026-12-30,drop,speech comprehensibility tool
+10.1177/09567976261498041,2026-12-30,keep,children's errors move toward related distractors with age
+10.1037/bul0000539,2026-12-30,drop,fear extinction review
+10.1037/bul0000538,2026-12-30,drop,power and risk meta-analysis
+10.1037/bul0000536,2026-12-30,drop,editorial
+10.1037/bul0000543,2026-12-30,drop,speech register meta-analysis
+10.1177/09567976261498023,2026-12-30,drop,movie preferences
+10.1177/09567976261496284,2026-12-30,drop,affect variability task
+10.1177/09567976261505374,2026-12-30,drop,commentary on abortion attitudes
+10.1214/26-aoas2140,2026-12-30,drop,brain network regression
+10.1177/09567976261495567,2026-12-30,drop,working memory experiments
+10.1007/s11136-026-04463-x,2026-12-30,drop,responder definitions small sample
+10.1037/pspp0000628,2026-12-30,drop,loneliness panel
+10.1037/pspi0000542,2026-12-30,drop,sharing experiments
+10.1007/s11136-026-04458-8,2026-12-30,drop,parent-child discrepancy
+10.1007/s11136-026-04459-7,2026-12-30,drop,review of PRO reporting
+10.1007/s11136-026-04442-2,2026-12-30,drop,EQ-5D review
+10.1037/pspi0000539,2026-12-30,drop,community fit studies
+10.1007/s11136-026-04449-9,2026-12-30,drop,mediation
+10.1007/s11136-026-04452-0,2026-12-30,drop,EQ-5D item variants
+10.1007/s11136-026-04451-1,2026-12-30,drop,content validity interviews
+10.1007/s11136-026-04436-0,2026-12-30,drop,disease HRQoL survey
+10.1007/s11136-026-04435-1,2026-12-30,drop,instrument comparison
+10.1037/pspp0000624,2026-12-30,drop,interest development
+10.1007/s11136-026-04456-w,2026-12-30,drop,small HRQoL study
+10.1037/pspp0000622,2026-12-30,drop,attachment change
+10.1007/s11136-026-04441-3,2026-12-30,drop,new item bank
+10.1037/pspa0000504,2026-12-30,drop,shared experience studies
+10.1007/s11136-026-04447-x,2026-12-30,drop,social determinants
+10.1007/s11136-026-04448-w,2026-12-30,drop,scoping review
+10.1007/s11136-026-04444-0,2026-12-30,drop,longitudinal mediation
+10.1007/s11136-026-04454-y,2026-12-30,drop,systematic review
+10.1037/pspi0000534,2026-12-30,drop,power and sexuality
+10.1037/pspp0000625,2026-12-30,drop,loneliness stability panels
+10.1037/pspa0000502,2026-12-30,drop,disclosure experiments
+10.1007/s11136-026-04390-x,2026-12-30,drop,instrument validity in older adults
+10.1037/pspa0000498,2026-12-30,drop,free speech experiments
+10.1037/pspa0000496,2026-12-30,drop,moral belief coherence
+10.1007/s11136-026-04446-y,2026-12-30,drop,single instrument validation
+10.1007/s11136-026-04445-z,2026-12-30,drop,symptom network in one trial
+10.1007/s11136-026-04391-w,2026-12-30,drop,short form development
+10.1007/s11136-026-04453-z,2026-12-30,drop,drug trial meta-analysis
+10.1007/s11136-026-04443-1,2026-12-30,drop,registry pilot
+10.1007/s11136-026-04438-y,2026-12-30,drop,age and one utility index
+10.1007/s11136-026-04450-2,2026-12-30,drop,framework commentary
+10.1007/s11136-026-04437-z,2026-12-30,drop,score mapping one cohort
+10.1037/pspa0000506,2026-12-30,drop,crying studies
+10.1037/bul0000537,2026-12-30,drop,fear extinction meta-analysis
+10.1214/25-aoas2099,2026-12-30,drop,dose-finding design
+10.1214/24-aoas1985,2026-12-30,drop,somatic hypermutation
+10.1186/s40536-026-00334-6,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1177/00491241261500734,2027-01-01,drop,survey operations or mode study needing paradata or designs IRW lacks
+10.1186/s40536-026-00337-3,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1177/10944281261491765,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.1177/10944281261491767,2027-01-01,drop,statistical method outside item response data
+10.1017/jdm.2026.10058,2027-01-01,drop,task-format experiment on one study's own design
+10.1017/pan.2026.10065,2027-01-01,drop,statistical method outside item response data
+10.1017/pan.2026.10068,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1027/1015-5759/a000971,2027-01-01,drop,validation or short form of a single instrument
+10.1111/peps.70049,2027-01-01,drop,"substantive psychology or organizational study, no item-level claim"
+10.1111/jedm.70072,2027-01-01,drop,LLM item generation or classification with expert panels
+10.1027/1015-5759/a000975,2027-01-01,drop,validation or short form of a single instrument
+10.1017/pan.2026.10072,2027-01-01,drop,statistical method outside item response data
+10.1177/00491241261509386,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1186/s40536-026-00335-5,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.3102/10769986261508535,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.3102/10769986261506585,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1111/jedm.70073,2027-01-01,keep,"claims model-assigned partial credit helps scoring; overlaps nominal_imv and datapages/irw#285, no row"
+10.3102/10769986261503308,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1017/psy.2026.10163,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.1111/jedm.70076,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1017/pan.2026.10066,2027-01-01,drop,statistical method outside item response data
+10.1186/s40536-026-00338-2,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1111/peps.70050,2027-01-01,drop,"substantive psychology or organizational study, no item-level claim"
+10.1177/00491241261497672,2027-01-01,drop,"study of names or party placements, not a claim to test across tables"
+10.1111/jedm.70074,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1111/emip.70055,2027-01-01,drop,LLM item generation or classification with expert panels
+10.1111/emip.70054,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.1027/1015-5759/a000941,2027-01-01,drop,validation or short form of a single instrument
+10.1027/1015-5759/a000944,2027-01-01,drop,validation or short form of a single instrument
+10.1017/pan.2026.10076,2027-01-01,drop,statistical method outside item response data
+10.1186/s40536-026-00336-4,2027-01-01,drop,survey operations or mode study needing paradata or designs IRW lacks
+10.1017/pan.2026.10074,2027-01-01,drop,statistical method outside item response data
+10.1017/jdm.2026.10059,2027-01-01,drop,"substantive psychology or organizational study, no item-level claim"
+10.1186/s40536-026-00343-5,2027-01-01,keep,longitudinal noninvariance rejected statistically but small in practice; testable across many wave tables
+10.3102/10769986261511005,2027-01-01,keep,"effect size for how much DIF moves group differences; already scoped as datapages/irw#515, no row"
+10.1111/jedm.70077,2027-01-01,keep,"difficulty predicted from item-text embeddings; covered by item_text_difficulty vignette, no row"
+10.1111/jedm.70071,2027-01-01,drop,LLM item generation or classification with expert panels
+10.1214/26-aoas2180,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2203,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2208,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2214,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2225,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2227,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2237,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2239,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2240,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2242,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2244,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2245,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2246,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2247,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2248,2027-01-01,keep,"context-specific competitor strength; comps metadata records no context variables, no row"
+10.1214/26-aoas2250,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2251,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2253,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2255,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2257,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2258,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2259,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2261,2027-01-01,drop,"review, guideline, tutorial or commentary"
+10.1214/26-aoas2262,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2263,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2264,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2265,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2266,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2267,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2269,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2271,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2272,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2277,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2280,2027-01-01,drop,statistical method outside item response data
+10.1214/26-aoas2286,2027-01-01,drop,statistical method outside item response data
+10.1186/s40536-026-00345-3,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1186/s40536-026-00341-7,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1186/s40536-026-00339-1,2027-01-01,drop,"substantive findings from large-scale or survey data, no psychometric claim to test at scale"
+10.1111/jedm.70078,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1017/pan.2026.10073,2027-01-01,drop,statistical method outside item response data
+10.1017/pan.2026.10067,2027-01-01,drop,"study of names or party placements, not a claim to test across tables"
+10.1177/00491241261517274,2027-01-01,drop,"study of names or party placements, not a claim to test across tables"
+10.1177/00491241261517276,2027-01-01,drop,survey operations or mode study needing paradata or designs IRW lacks
+10.1177/01466216261519794,2027-01-01,keep,"alpha from available responses claimed to match FIML; simulation only, answer matters too little for a row"
+10.1111/emip.70057,2027-01-01,drop,task-format experiment on one study's own design
+10.1177/00131644261514455,2027-01-01,keep,threshold dispersion predicts a new rater better than kappa; needs reference classifications IRW rater tables lack
+10.1111/bmsp.70091,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1177/10731911261514621,2027-01-01,drop,validation or short form of a single instrument
+10.1080/00273171.2026.2780296,2027-01-01,drop,method with no claim that item responses across many tables could refute
+10.1177/25152459251363986,2027-01-01,drop,"review, guideline, tutorial or commentary"
