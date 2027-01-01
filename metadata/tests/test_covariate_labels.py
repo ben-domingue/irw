@@ -327,6 +327,18 @@ class PendingTest(unittest.TestCase):
         self.assertEqual(again[:4], (labels, coverage, pending, pending_cov))
 
 
+    def test_promote_drops_tables_that_are_no_longer_live(self):
+        lab = lambda t: dict(table=t, covariate="cov_x", code="1", label="l")
+        rec = lambda t: dict(table=t, covariate="cov_x")
+        manual = [dict(table="gone", covariate="cov_x", code="1", label="l", script="data/g.py",
+                       source_file="g.csv", source_column="")]
+        labels, coverage, pending, pending_cov, moved = pp.promote(
+            {"a"}, [lab("a"), lab("gone")], [rec("a"), rec("gone")], [lab("later")], [rec("later")], manual)
+        self.assertEqual([r["table"] for r in labels + coverage], ["a", "a"])
+        self.assertEqual([r["table"] for r in pending + pending_cov], ["later", "later"])
+        self.assertEqual(moved, set())
+
+
 class CommittedPendingTest(unittest.TestCase):
     """pending.csv holds only tables that are not live: stage 23 empties the rest."""
 

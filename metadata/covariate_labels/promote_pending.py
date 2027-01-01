@@ -14,6 +14,8 @@ it runs in CI, in the same pipeline run that makes the tables live:
   (then the live files win: they came from a fuller build);
 * ``manual.csv`` rows for a live table whose pair is not in the live files
   yet are added, as ``build.py`` would add them;
+* rows in the live files for a table that is no longer live (withdrawn) are
+  dropped, as ``build.py`` would drop them;
 * everything else in the pending files stays, waiting for its release.
 
 Before this existed the gap ratchet failed main on the first pipeline run
@@ -35,6 +37,8 @@ _spec.loader.exec_module(cb)
 
 def promote(live, labels, coverage, pending, pending_coverage, manual):
     """Returns (labels, coverage, pending, pending_coverage, moved tables)."""
+    labels = [r for r in labels if r["table"] in live]
+    coverage = [r for r in coverage if r["table"] in live]
     have = {(r["table"], r["covariate"]) for r in labels} | {(r["table"], r["covariate"]) for r in coverage}
     moved = {r["table"] for r in pending + pending_coverage if r["table"] in live}
     labels = labels + [r for r in pending if r["table"] in live and (r["table"], r["covariate"]) not in have]
@@ -66,11 +70,14 @@ def main():
         cb.write_csv(cb.PENDING, pending, cb.COLUMNS)
         cb.write_csv(cb.PENDING_COVERAGE, pending_cov, cb.COVERAGE_COLUMNS)
     waiting = {r["table"] for r in pending + pending_cov}
+    dropped = {r["table"] for r in labels0 + coverage0} - live
     print(f"covariate_labels: {len(moved)} table(s) promoted from pending "
           f"({len(labels) - len(labels0)} label rows, {len(coverage) - len(coverage0)} coverage rows); "
           f"{len(waiting)} still waiting for release")
     for t in sorted(moved):
         print(f"  promoted {t}")
+    for t in sorted(dropped):
+        print(f"  dropped {t} (no longer live)")
 
 
 if __name__ == "__main__":
