@@ -1,4 +1,4 @@
-# Coverage audit -- 2026-12-31
+# Coverage audit -- 2027-01-01
 
 Denominator: **18784 live tables** (18746 after excluding 38 withdrawn). Definitions in the header of `metadata/17_coverage.R`; per-table rows in `coverage_matrix.csv`. Report-only: nothing here is fixed automatically.
 

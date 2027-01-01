@@ -21,9 +21,6 @@ anunciacao_2025_personality_succorance,Derived_License,conflict,CC BY 4.0,Permis
 Aspirations_Sonmez_2022,Original_License,conflict,Permission via Email,Missing (NA)
 brain_hemisphere,Original_License,conflict,Permission via Email,Missing (NA)
 broadband_inventories,Original_License,conflict,Permission via Email,Missing (NA)
-cardillo_2026_aap,Original_License,fill,NA,CC BY 4.0
-cardillo_2026_afs,Original_License,fill,NA,CC BY 4.0
-cardillo_2026_area,Original_License,fill,NA,CC BY 4.0
 cdm_timss07,Description,conflict,Subsample of TIMSS 2007 grade 4 mathematics items from Austria (booklets 4 and 5) with Q matrix,Subsample of TIMSS items from Australia with Q matrix
 close_relationships,Original_License,conflict,Permission via Email,Missing (NA)
 COACH_Chen_2022_CSQ,Description,conflict,"Consultation Satisfaction Questionnaire short form (CSQ-9), items 1-8, 5-point agree-disagree",Client Satisfaction Questionnaire 8-item
@@ -63,16 +60,9 @@ colombia_2023_politics_voting,Derived_License,conflict,Custom,Permission via Ema
 colombia_2023_politics_wellbeing,Derived_License,conflict,Custom,Permission via Email
 conner_2017_vitality,Description,conflict,"SF-36 Vitality (energy/fatigue) subscale, 4 items scored 0-100 in steps of 20 (6 ordinal levels), baseline/follow-up, N=171. The 'worn out' and 'tired' items are stored already reverse-scored.","Subjective Vitality Scale (4 items, 0-100 continuous), baseline/follow-up, N=171."
 consideration_future_consequences,Original_License,conflict,Permission via Email,Missing (NA)
-cordonier_2026_cmq,Original_License,fill,NA,CC BY 4.0
-cordonier_2026_cmq_experiment,Original_License,fill,NA,CC BY 4.0
-cordonier_2026_crt,Original_License,fill,NA,CC BY 4.0
-cordonier_2026_new_age,Original_License,fill,NA,CC BY 4.0
-cordonier_2026_paranormal,Original_License,fill,NA,CC BY 4.0
-cordonier_2026_trust,Original_License,fill,NA,CC BY 4.0
 cordova2019_clinical_edu_environment,Description,conflict,"Perception of clinical educational environment by physiotherapy interns (PHEEM, 40 items, Chile)","Perception of clinical educational environment by physiotherapy interns (DREEM-based, Chile)"
 depression_anxiety_stress,Original_License,conflict,Permission via Email,Missing (NA)
 dmirt_forsberg_2024,Derived_License,conflict,GPL-3.0,CC BY 4.0
-double_2025_metacog_monitoring_s2,Original_License,fill,NA,Permission via Email
 dussel_2022_hads14,Description,conflict,"14-item Hospital Anxiety and Depression Scale (HADS-14, 0-3 scale, anxiety and depression subscales combined), from a survey of N=780 French hospital workers during the first COVID-19 wave. Same 780 respondents and responses as dussel_2022_hads, which was built from the Frontiers workbook (figshare 36142158); this table was built from the PLOS ONE deposit (pone.0267032.s003). This version has work location and a 6-level profession grouping; the twin has years in service, years since diploma, depression history, hospital site and the 21-level profession variable. Anyone pooling across tables should use only one of each pair.","14-item Hospital Anxiety and Depression Scale (HADS-14, 0-3 scale, anxiety and depression subscales combined), from a survey of N=780 French hospital workers during the first COVID-19 wave."
 dussel_2022_pcl17,Description,conflict,"17-item PTSD Checklist (PCL-17, 1-5 scale), from a survey of N=780 French hospital workers during the first COVID-19 wave. Same 780 respondents and responses as dussel_2022_pcl, which was built from the Frontiers workbook (figshare 36142158); this table was built from the PLOS ONE deposit (pone.0267032.s003). This version has work location and a 6-level profession grouping; the twin has years in service, years since diploma, depression history, hospital site and the 21-level profession variable. Anyone pooling across tables should use only one of each pair.","17-item PTSD Checklist (PCL-17, 1-5 scale), from a survey of N=780 French hospital workers during the first COVID-19 wave."
 encceja_2018_ef_ci,Derived_License,conflict,CC BY-ND 3.0,CC BY 4.0
@@ -352,9 +342,6 @@ ipip_openpsychometrics_ad,Original_License,conflict,Permission via Email,Missing
 ipip_openpsychometrics_as,Original_License,conflict,Permission via Email,Missing (NA)
 ipip_openpsychometrics_do,Original_License,conflict,Permission via Email,Missing (NA)
 ipip_openpsychometrics_sc,Original_License,conflict,Permission via Email,Missing (NA)
-jahn_2026_figumem,Original_License,fill,NA,CC BY 4.0
-javelle_2026_bfi2s,Original_License,fill,NA,CC BY 4.0
-jendryczko_2020_figumem,Original_License,fill,NA,CC BY 4.0
 joreskog_moustaki_2001,Derived_License,conflict,Custom,Missing (NA)
 joreskog_moustaki_2001,Original_License,conflict,Transcribed from a published table (no data licence),Missing (NA)
 jovanovic_2026_conscientiousness_bfi,Derived_License,conflict,CC BY 4.0,"Permission via Email, CC BY 4.0"
@@ -372,40 +359,10 @@ karabiyik_2020_intentions,Derived_License,conflict,CC0 1.0,CC0
 karabiyik_2020_intentions,Original_License,conflict,CC0 1.0,CC0
 karabiyik_2020_prescriptive_norms,Derived_License,conflict,CC0 1.0,CC0
 karabiyik_2020_prescriptive_norms,Original_License,conflict,CC0 1.0,CC0
-lacko_2026_d1_alss,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d1_brs,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d2_bfi2_conscientiousness,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_bfi2s,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_dirty_dozen,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_mcsds,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_modern_racism,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_new_prejudice,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_rwa,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_sdo,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_social_cohesion,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_swemwbs,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d3_swls,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d4_bfi2s,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d4_pid5bfm,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d5_cfs,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d6_atrs,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d6_cds,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d6_cfs,Original_License,fill,NA,CC BY 4.0
-lacko_2026_d6_tolerance,Original_License,fill,NA,CC BY 4.0
 li_2024_bdyz,Description,conflict,"4-item Expressive Suppression subscale of the ERQ (Gross & John, 2003; 1-7 Likert; deposit ships the items labelled 1/2/6/9), same sample as li_2024_fa","4-item body-image scale subset (items 1/2/6/9 only, 1-7 Likert), same sample as li_2024_fa"
 machivallianism_test_main,Original_License,conflict,Permission via Email,Missing (NA)
 machivallianism_test_tipi,Original_License,conflict,Permission via Email,Missing (NA)
 machivallianism_test_vcl,Original_License,conflict,Permission via Email,Missing (NA)
-mcmurtrie_2026_aot,Original_License,fill,NA,CC BY 4.0
-mcmurtrie_2026_closure,Original_License,fill,NA,CC BY 4.0
-mcmurtrie_2026_cmq,Original_License,fill,NA,CC BY 4.0
-mcmurtrie_2026_connectedness,Original_License,fill,NA,CC BY 4.0
-mcmurtrie_2026_conspiracy,Original_License,fill,NA,CC BY 4.0
-mcmurtrie_2026_dichotomous,Original_License,fill,NA,CC BY 4.0
-mcmurtrie_2026_discontent,Original_License,fill,NA,CC BY 4.0
-mcmurtrie_2026_loneliness,Original_License,fill,NA,CC BY 4.0
-mcmurtrie_2026_paranoia,Original_License,fill,NA,CC BY 4.0
-mcmurtrie_2026_precarity,Original_License,fill,NA,CC BY 4.0
 MEFSIRODGAS_Nileksela_2023_freq,URL__for_data_,conflict,https://osf.io/khwzy/,https://osf.io/khwzy/?view_only=
 MEFSIRODGAS_Nileksela_2023_severity,URL__for_data_,conflict,https://osf.io/khwzy/,https://osf.io/khwzy/?view_only=
 mexico_2023_quality_administration,Derived_License,conflict,Custom,Permission via Email
@@ -470,18 +427,7 @@ mexico_2025_q4safety_conflicts,Derived_License,conflict,Custom,Permission via Em
 mexico_2025_q4safety_govperformance,Derived_License,conflict,Custom,Permission via Email
 mexico_2025_q4safety_harassment,Derived_License,conflict,Custom,Permission via Email
 mexico_2025_q4safety_perception,Derived_License,conflict,Custom,Permission via Email
-michalski_2026_conspiracy_s1,Original_License,fill,NA,CC BY 4.0
-michalski_2026_conspiracy_s2,Original_License,fill,NA,CC BY 4.0
-michalski_2026_democracy_support,Original_License,fill,NA,CC BY 4.0
-michalski_2026_dictatorship_s1,Original_License,fill,NA,CC BY 4.0
-michalski_2026_dictatorship_s2,Original_License,fill,NA,CC BY 4.0
-michalski_2026_national_identification,Original_License,fill,NA,CC BY 4.0
-michalski_2026_national_narcissism,Original_License,fill,NA,CC BY 4.0
-michalski_2026_poland_democratic_state,Original_License,fill,NA,CC BY 4.0
-michalski_2026_polknow_s1,Original_License,fill,NA,CC BY 4.0
-michalski_2026_polknow_s2,Original_License,fill,NA,CC BY 4.0
 mindfulness_assessment,Original_License,conflict,Permission via Email,Missing (NA)
-mori_2026_pi20,Original_License,fill,NA,CC BY 4.0
 NAMPRB_Siwiak_2024_AOT,Original_License,conflict,Permission via Email,Missing (NA)
 NAMPRB_Siwiak_2024_BSR10,Original_License,conflict,Permission via Email,Missing (NA)
 NAMPRB_Siwiak_2024_DESRPL,Original_License,conflict,Permission via Email,Missing (NA)
@@ -516,14 +462,8 @@ sexual_compulsivity,Original_License,conflict,Permission via Email,Missing (NA)
 sexual_selfconcept,Original_License,conflict,Permission via Email,Missing (NA)
 short_dark_triad,Original_License,conflict,Permission via Email,Missing (NA)
 spelling2pronounce_edwards2023,Original_License,conflict,Permission via Email,Missing (NA)
-strakeljahn_2026_ajourney,Original_License,fill,NA,CC BY 4.0
-strakeljahn_2026_dass21,Original_License,fill,NA,CC BY 4.0
-strakeljahn_2026_sfq,Original_License,fill,NA,CC BY 4.0
-strakeljahn_2026_ssev,Original_License,fill,NA,CC BY 4.0
-strakeljahn_2026_wemwbs,Original_License,fill,NA,CC BY 4.0
 test_taking_patterns_over_time,Derived_License,conflict,CC0 1.0,CC BY 4.0
 tma,Original_License,conflict,Permission via Email,Missing (NA)
-tobel_2026_spi,Original_License,fill,NA,CC BY 4.0
 transyouth_leshin_2026_parents_anx,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
 transyouth_leshin_2026_parents_dep,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
 transyouth_leshin_2026_parents_posaff,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
@@ -532,12 +472,6 @@ transyouth_leshin_2026_youth_anx,Original_License,conflict,CC BY-NC 4.0,CC BY-NC
 transyouth_leshin_2026_youth_dep,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
 transyouth_leshin_2026_youth_posaff,Original_License,conflict,CC BY-NC 4.0,CC BY-NC-SA 4.0
 vocabulary_iq,Original_License,conflict,Permission via Email,Missing (NA)
-vollbracht_2026_hexaco_likert,Original_License,fill,NA,CC BY 4.0
-vollbracht_2026_hexaco_vas,Original_License,fill,NA,CC BY 4.0
-weiss_2026_hexaco60,Original_License,fill,NA,CC BY 4.0
-weiss_2026_pid5sf,Original_License,fill,NA,CC BY 4.0
 wilkins_2018_phq9,Derived_License,conflict,CC0 1.0,CC0
 wilkins_2018_phq9,Original_License,conflict,CC0 1.0,CC0
 xu2024_noncompliance,Original_License,conflict,CC0 1.0,CC0
-zajdler_2026_interest,Original_License,fill,NA,CC BY 4.0
-zajdler_2026_truth,Original_License,fill,NA,CC BY 4.0
