@@ -2543,8 +2543,10 @@ Owed:
   carries raw covariate codes (`cov_sex` = 2, `cov_education` = 5) where
   `blotner_2026_bes` carries labels (`female`, `university`) -- a covariate
   value-label gap on the 2025 table.
-- [ ] **osf.io/b4adh** adds only ~644 respondents on the 10 retained items and is
-  private. Not worth waiting on; Blotner is a repeat contributor if we want it.
+- [x] **Closed 2026-12-31: the author asked that none of their datasets be in IRW.**
+  All 15 Blotner tables and the item text were withdrawn that day
+  (`tools/withdrawals/withdraw_blotner_2026_12_31.py`). Do not rebuild them, do
+  not build osf.io/b4adh, and do not ask again.
 
 ## Repos batch 2026-10-20: 87 tables UPLOADED, release owed (2026-10-20)
 

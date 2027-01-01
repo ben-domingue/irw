@@ -1250,8 +1250,6 @@ rollcall_house,Description; URL (for data); Reference; Original License; Custom 
 rollcall_senate,Description; URL (for data); Reference; Original License; Custom License (source); Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 armour_2017_pcl5,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 briganti_2019_csws,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-blotner_2023_sd4_germany,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-blotner_2023_sd4_usa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 korner_2022_gpsps_s1,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 korner_2022_gpsps_s2_partner,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 korner_2022_gpsps_s3_clinical,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
@@ -3394,11 +3392,6 @@ henderson_2023_lapanel_tipi,Description; URL (for data); Reference; DOI (for dat
 zheng_2018_hfmd_eq5d,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
 henderson_2023_lapanel_comfort,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
 henderson_2023_lapanel_policy_support,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
-blotner_2026_people_pleasing,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-blotner_2026_hexaco60,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-blotner_2026_lsrp,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-blotner_2026_bes,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
-blotner_2026_svo,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-11-25
 andreu_sanchez_2023_panas,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
 andreu_sanchez_2023_information_sources,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
 andreu_sanchez_2023_lifestyle,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-11-25
@@ -12091,3 +12084,77 @@ fouqueray_2024_norms,Description; URL (for data); Reference; DOI (for data); Ori
 fouqueray_2024_outlook,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-27
 fouqueray_2024_reasons,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-27
 janzing_2024_side_effects,Description; URL (for data); Reference; DOI (for data); Original License; Public Reshare?; Derived License; Contributor,automated,2026-12-27
+gouletpelletier_2025_dt_fluency,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-30
+gouletpelletier_2025_dt_originality,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-30
+gouletpelletier_2025_iri,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-30
+gouletpelletier_2025_mistakes,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-30
+gouletpelletier_2025_doubts,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-30
+gouletpelletier_2025_dt_emotions,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-30
+gouletpelletier_2025_dt_strategies,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-30
+gouletpelletier_2025_dt_thoughts,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-30
+double_2025_metacog_monitoring_s2,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mori_2026_pi20,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+jendryczko_2020_figumem,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+jahn_2026_figumem,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d1_brs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d1_alss,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d2_bfi2_conscientiousness,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_new_prejudice,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_modern_racism,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_bfi2s,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_dirty_dozen,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_swls,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_social_cohesion,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_swemwbs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_mcsds,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_sdo,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d3_rwa,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d4_bfi2s,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d4_pid5bfm,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d5_cfs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d6_cfs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d6_cds,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d6_tolerance,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+lacko_2026_d6_atrs,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+javelle_2026_bfi2s,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+cardillo_2026_aap,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+cardillo_2026_area,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+cardillo_2026_afs,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_national_identification,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_national_narcissism,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_democracy_support,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_poland_democratic_state,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_conspiracy_s1,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_dictatorship_s1,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_polknow_s1,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_conspiracy_s2,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_dictatorship_s2,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+michalski_2026_polknow_s2,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+weiss_2026_hexaco60,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+weiss_2026_pid5sf,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+vollbracht_2026_hexaco_likert,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+vollbracht_2026_hexaco_vas,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+strakeljahn_2026_ajourney,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+strakeljahn_2026_dass21,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+strakeljahn_2026_wemwbs,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+strakeljahn_2026_sfq,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+strakeljahn_2026_ssev,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+zajdler_2026_truth,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+zajdler_2026_interest,Description; URL (for data); Reference; DOI (for paper); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+cordonier_2026_cmq,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+cordonier_2026_trust,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+cordonier_2026_crt,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+cordonier_2026_new_age,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+cordonier_2026_paranormal,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+cordonier_2026_cmq_experiment,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_conspiracy,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_cmq,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_paranoia,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_discontent,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_loneliness,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_connectedness,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_precarity,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_aot,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_dichotomous,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+mcmurtrie_2026_closure,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31
+tobel_2026_spi,Description; URL (for data); Reference; DOI (for paper); DOI (for data); Original License; Public Reshare?; Derived License; Notes; Contributor,automated,2026-12-31

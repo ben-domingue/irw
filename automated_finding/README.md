@@ -621,6 +621,33 @@ endpoint has one wired up — it rides on the persistent seen-DOI stores
 --dry-run             list what would be searched, download nothing
 ```
 
+### `irw_discover_psyarxiv.py`
+New PsyArXiv preprints, read from PsyArXiv's own API (`www.psyarxiv.org/api/v1`, no key). PsyArXiv left OSF in early December 2026, so `api.osf.io` lists none posted after 2026-12-03. No search terms: every preprint in the window is handled once, and its declared data links are opened with the resolvers and triage used for the repositories. It also reads GitHub repositories and tables inside `.zip` files, and opens up to 6 files per deposit.
+
+| File | What it is |
+|---|---|
+| `PSYARXIV_LEADS.md` | the list to read, generated |
+| `leads/psyarxiv_leads.csv` | one row per lead; fill `ben_verdict` (`build`, `skip`, `later`) to settle one |
+| `psyarxiv_seen.csv` | every preprint handled, with its best flag; private or failed deposits are retried weekly, up to 4 tries |
+| `runs/psyarxiv/` | abstracts and raw results, gitignored |
+
+Extra flags: `not_public` (401, 403, 404 or 410), `no_resolver` (host we cannot read), `no_data_link` (none declared).
+
+**OSF refuses cloud servers** (403, seen 2026-12-31), so the cloud task records those deposits as `needs_local`. From a personal computer, on the task's branch: `python irw_discover_psyarxiv.py fetch --pending`, then steps 2 to 4 below.
+
+**Steps of a run** (a cloud task does this daily, in `automated_finding/`):
+
+1. `python reserved.py selftest`, then `python irw_discover_psyarxiv.py fetch`. The window is the last 7 days, so a missed day costs nothing. If the API cannot be reached, stop and report it.
+2. `python irw_discover_psyarxiv.py triage`. Exit code 3 means the time limit was reached: run it again until it finishes.
+3. Read every `runs/psyarxiv/abstracts*.txt` yourself; no keyword filter may decide. Write `runs/psyarxiv/verdicts.txt`, one line `id|verdict|reason` for each paper that is a lead in `leads/psyarxiv_leads.csv` or that you judge `likely`. Then `python irw_discover_psyarxiv.py verdicts runs/psyarxiv/verdicts.txt`.
+   - `likely`: people (or raters, or models) answered many items, and one row per person and item plausibly exists. Tests, scales, surveys, repeated trials, ratings of many stimuli.
+   - `unclear`: cannot tell from the abstract and the file read.
+   - `unlikely`: meta-analyses, reviews, simulations, summary scores only, text corpora, imaging, or a reanalysis of data the IRW has. Say which.
+   - For a paper with no declared data, `likely` also needs the abstract to say that data are available.
+4. `python irw_discover_psyarxiv.py build`.
+
+A lead is a pointer, not a finding: before a table is built, the licence, the identifiers screen and duplicates still get the checks in the skill. The preprint's own licence never covers the data.
+
 ### `term_gap.py` / `repo_term_scout.py` — finding terms we are not searching
 
 Search terms were always invented, never derived. These two close the loop
